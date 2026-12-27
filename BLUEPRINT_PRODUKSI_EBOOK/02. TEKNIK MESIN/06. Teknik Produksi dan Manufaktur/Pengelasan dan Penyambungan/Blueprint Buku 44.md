@@ -2,5395 +2,3873 @@
 
 <h2>Daftar Bab Buku 44</h2>
 
-<p><strong>Batas Cakupan:</strong> Submerged arc welding (SAW): prinsip, flux, produktivitas tinggi; wire feeder dan traktor SAW; las otomatis di industri berat (kapal, boiler, struktur); las robotik sekilas (integrasi → rumpun Robotika dan Sistem Robot Cerdas di Kontrol Mekatronika dan Robotika); kontrol kualitas las otomatis; contoh lini produksi. TIDAK membahas pemrograman robot las detail (milik rumpun Robotika dan Sistem Robot Cerdas di Kontrol Mekatronika dan Robotika), tidak membahas pengelasan sinar (milik Buku 46 (Teknik Produksi dan Manufaktur)), dan tidak membahas K3 las asap (milik Buku 50 (Teknik Produksi dan Manufaktur))</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas pengelasan busur terendam (<em>submerged arc welding</em> / SAW) dan sistem mekanisasi-otomatisasi berat secara mendalam: fisika busur terendam, neraca panas dan produktivitas deposisi, kimia serta klasifikasi fluks (ISO 14174:2019), kombinasi kawat-fluks (AWS A5.17/A5.23 dan ISO 14171), sumber daya listrik CV/CC/AC gelombang kotak, perangkat kepala las dan traktor, manipulator kolom-boom dan rotator, varian multi-kawat (tandem, twin-wire, strip cladding, narrow-gap), metalurgi HAZ, aplikasi material (baja karbon, Cr-Mo, tahan karat), prosedur pelat tebal dan industri berat, diagnosis cacat, K3 serta limbah fluks, inspeksi NDT dan kualifikasi WPS/PQR (ASME BPVC Section IX Tabel QW-254 &amp; AWS D1.1/D1.1M:2020), ekonomi produksi, hingga digitalisasi parameter dan proyek terpadu. Pengelasan busur manual/terbuka (SMAW, GMAW, GTAW, FCAW) merujuk Buku 41–43, sedangkan las resistansi serta sinar energi tinggi (laser/elektron) dibahas masing-masing pada Buku 45 dan Buku 46.</p>
+
+<p><strong>Daftar Pustaka Utama Terverifikasi:</strong></p>
+<ul>
+
+  <li>American Welding Society (AWS). <em>Welding Handbook, Volume 2, Part 1: Welding Processes</em> — Chapter 6: Submerged Arc Welding (WHC2.06). <a href="https://pubs.aws.org/p/934/whc206-submerged-arc-welding">pubs.aws.org</a></li>
+
+  <li>American Welding Society (AWS). (2020). <em>AWS D1.1/D1.1M:2020 — Structural Welding Code — Steel</em> (24th ed.). ISBN 978-1-64322-087-1.</li>
+
+  <li>ASME. <em>Boiler and Pressure Vessel Code (BPVC), Section IX — Welding, Brazing, and Fusing Qualifications</em>, Tabel QW-254 &amp; QW-254.1 (Submerged-Arc Welding).</li>
+
+  <li>ISO. (2019). <em>ISO 14174:2019 — Welding consumables — Fluxes for submerged arc welding</em> (3rd ed., menggantikan ISO 14174:2012).</li>
+
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</h2></summary>
+<summary><h2>Bab 1: Prinsip Fisika Busur Terendam pada SAW</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meletakkan dasar fisika busur listrik di bawah selimut fluks granular, mekanisme lebur kawat elektroda, dan neraca panas pengelasan SAW arus tinggi.</p>
 
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Anatomi rongga busur dan lapisan terak cair</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji anatomi rongga busur dan lapisan terak cair secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas.</p>
+  <p>Menguraikan geometri rongga busur di bawah timbunan fluks granular, distribusi plasma logam, serta pembentukan kubah terak pelindung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menguraikan geometri rongga busur di bawah timbunan fluks granular, distribusi plasma logam, serta pembentukan kubah terak pelindung.</li>
+
+    <li>Parameter dan konsep kunci: Lapisan fluks granular setebal h_f = 25–50 mm; rongga gas ionisasi; tekanan busur.</li>
+
+    <li>Penerapan operasional dan verifikasi: Hitung kedalaman minimum timbunan fluks h_f agar tidak terjadi kilatan busur terbuka (arc flash) menggunakan hubungan empiris h_f ≥ 0,035·I + 12 mm pada arus I (A).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lapisan fluks granular setebal h_f = 25–50 mm; rongga gas ionisasi; tekanan busur; tegangan permukaan terak cair; perpindahan massa semprot dan globul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung kedalaman minimum timbunan fluks h_f agar tidak terjadi kilatan busur terbuka (arc flash) menggunakan hubungan empiris h_f ≥ 0,035·I + 12 mm pada arus I (A); periksa kestabilan rongga dari tegangan busur U.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pengelasan pelat kapal baja karbon dengan I = 650 A dan U = 30 V, batas bawah tinggi fluks adalah 0,035(650) + 12 = 34,8 mm; praktik bengkel memakai 40 mm. Latihan: tentukan tinggi fluks aman untuk I = 900 A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup fisika rongga busur satu kawat pada posisi datar (1G/1F); komposisi oksida fluks dan klasifikasi kimia diserahkan ke Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — WPS dan PQR mengikat parameter las yang sah. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: posisi las 1G sampai 6G menaikkan kesulitan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem SMAW serbaguna untuk konstruksi dan perbaikan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas dengan pakem zona terpengaruh panas (HAZ) berubah sifatnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi prasyarat bagi analisis transfer logam (Bab 1B) dan desain nozel corong fluks (Bab 6C); merujuk ke AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menumpuk fluks terlalu tipis sehingga busur menyala terbuka dan menimbulkan porositas atmosfer, atau terlalu tebal hingga gas terjebak sebagai pockmark pada permukaan manik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Keseimbangan masukan panas dan efisiensi termal busur</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji keseimbangan masukan panas dan efisiensi termal busur secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas.</p>
+  <p>Menghitung masukan panas linier (heat input) pada SAW dengan mempertimbangkan efisiensi termal η yang jauh lebih tinggi dibanding las busur terbuka.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Menghitung masukan panas linier (heat input) pada SAW dengan mempertimbangkan efisiensi termal η yang jauh lebih tinggi dibanding las busur terbuka.</li>
+
+    <li>Parameter dan konsep kunci: Masukan panas E (kJ/mm); efisiensi termal η = 0,85–0,95; tegangan busur U (V).</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan persamaan E = η · (U · I) / (1000 · v) dengan v dalam mm/s (atau dikali 60 bila v dalam mm/min).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Masukan panas E (kJ/mm); efisiensi termal η = 0,85–0,95; tegangan busur U (V); arus las I (A); kecepatan jalan v (mm/s atau mm/min).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan persamaan E = η · (U · I) / (1000 · v) dengan v dalam mm/s (atau dikali 60 bila v dalam mm/min); bandingkan terhadap batas masukan panas maksimum pada WPS ASTM/ASME.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan I = 700 A, U = 32 V, v = 600 mm/min (10 mm/s), dan η = 0,90, diperoleh E = 0,90 × 32 × 700 / 10000 = 2,02 kJ/mm. Latihan: hitung kecepatan minimum agar E ≤ 2,5 kJ/mm pada I = 800 A, U = 34 V.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada neraca energi linier 1D pada alur tunggal; pemodelan distribusi suhu 3D dan laju pendinginan HAZ dibahas pada Bab 9B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Memakai hasil pengamatan rongga busur (Bab 1A) dan menjadi input langsung perhitungan laju deposisi (Bab 2A) serta ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SMAW serbaguna untuk konstruksi dan perbaikan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai efisiensi termal SMAW (0,75–0,80) untuk SAW sehingga masukan panas aktual pada HAZ terhitung terlalu rendah dan merusak ketangguhan impak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
+  <summary><h3>C. Pengaruh polaritas DCEP, DCEN, dan AC gelombang kotak</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengaruh polaritas dcep, dcen, dan ac gelombang kotak secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan karakteristik penetrasi, laju lebur kawat, dan efek tiupan busur (arc blow) di antara arus searah polaritas positif, negatif, dan bolak-balik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Membandingkan karakteristik penetrasi, laju lebur kawat, dan efek tiupan busur (arc blow) di antara arus searah polaritas positif, negatif, dan bolak-balik.</li>
+
+    <li>Parameter dan konsep kunci: DCEP (Direct Current Electrode Positive); DCEN (Direct Current Electrode Negative); AC (Alternating Current) sinusoidal dan gelombang persegi.</li>
+
+    <li>Penerapan operasional dan verifikasi: Pilih polaritas melalui matriks keputusan: DCEP untuk penetrasi dalam dan pembersihan oksida.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>DCEP (Direct Current Electrode Positive); DCEN (Direct Current Electrode Negative); AC (Alternating Current) sinusoidal dan gelombang persegi; rasio penetrasi terhadap lebar manik (P/W).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih polaritas melalui matriks keputusan: DCEP untuk penetrasi dalam dan pembersihan oksida; DCEN untuk laju deposisi +25%–35% lebih tinggi pada pelapisan ulang (cladding); AC untuk meminimalkan tiupan busur magnetik pada arus &gt; 800 A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada pelapisan tangki baja karbon, perubahan dari DCEP 600 A ke DCEN 600 A menaikkan laju lebur dari sekitar 7,8 kg/jam ke 10,1 kg/jam (+29%) dengan penetrasi berkurang ~20%. Latihan: tentukan polaritas untuk pengelasan root pelat 25 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pemilihan polaritas sumber daya tunggal; koordinasi fasa Scott-T untuk kawat tandem AC dibahas pada Bab 8B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem posisi las 1G sampai 6G menaikkan kesulitan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Melanjutkan analisis panas (Bab 1B) dan memandu pengaturan sumber daya arus konstan vs tegangan konstan (Bab 5A) sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cacat: porositas, undercut, fusi tak sempurna, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan DCEP tinggi pada sambungan sudut baja feromagnetik tanpa kompensasi sehingga terjadi arc blow parah dan takik sisi (undercut).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Mekanisme lebur kawat dan resistansi stick-out</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji mekanisme lebur kawat dan resistansi stick-out secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis pemanasan awal Joule (I²R) pada panjang julur kawat bebas (electrical stick-out / ESO) dari ujung contact tip hingga titik busur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Menganalisis pemanasan awal Joule (I²R) pada panjang julur kawat bebas (electrical stick-out / ESO) dari ujung contact tip hingga titik busur.</li>
+
+    <li>Parameter dan konsep kunci: ESO / contact-tip-to-work distance (CTWD) dalam mm; resistivitas listrik kawat ρ (Ω·m); luas penampang kawat A (mm²).</li>
+
+    <li>Penerapan operasional dan verifikasi: Evaluasi kenaikan daya pemanasan awal kawat dengan rumus P_R = I² · ρ · L_ESO / A.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ESO / contact-tip-to-work distance (CTWD) dalam mm; resistivitas listrik kawat ρ (Ω·m); luas penampang kawat A (mm²); kontribusi pemanasan resistansi P_R = I² · (ρ·L/A).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Evaluasi kenaikan daya pemanasan awal kawat dengan rumus P_R = I² · ρ · L_ESO / A; kendalikan CTWD agar rasio penetrasi tetap stabil ketika laju umpan kawat dinaikkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kawat Ø 3,2 mm (A = 8,04 mm²) dengan ρ = 1,6×10⁻⁷ Ω·m pada I = 650 A dan ESO = 35 mm menghasilkan R ≈ 0,00070 Ω dan P_R ≈ 296 W. Latihan: hitung kenaikan P_R bila ESO diperbesar ke 60 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus untuk kawat pejal karbon dan paduan rendah; kawat berinti logam/fluks (metal-cored SAW) dibahas di Bab 4D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem cacat: porositas, undercut, fusi tak sempurna; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menyambungkan sifat arus polaritas (Bab 1C) dengan desain kepala pengelasan traktor (Bab 6B); mengacu pada AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suhu interpass dijaga sesuai prosedur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membiarkan CTWD berubah-ubah sepanjang pelat bergelombang sehingga arus aktual dan kedalaman penetrasi turun tajam pada zona celah lebar.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Perbandingan kuantitatif SAW terhadap SMAW, GMAW, dan FCAW</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perbandingan kuantitatif saw terhadap smaw, gmaw, dan fcaw secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun perbandingan berbasis data produktivitas, efisiensi deposisi, kandungan hidrogen difusibel, dan fleksibilitas posisi kerja.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menyusun perbandingan berbasis data produktivitas, efisiensi deposisi, kandungan hidrogen difusibel, dan fleksibilitas posisi kerja.</li>
+
+    <li>Parameter dan konsep kunci: Laju deposisi (kg/jam); efisiensi deposisi (% massa logam las terhadap massa elektroda); duty cycle atau arc-on time (%).</li>
+
+    <li>Penerapan operasional dan verifikasi: Susun tabel keputusan pemilihan proses dengan pembobotan empat kriteria: ketebalan pelat t, panjang alur lurus L, target arc-on time, dan kebutuhan posisi di luar datar.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Laju deposisi (kg/jam); efisiensi deposisi (% massa logam las terhadap massa elektroda); duty cycle atau arc-on time (%); batas posisi pengelasan (1G/1F/2F).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun tabel keputusan pemilihan proses dengan pembobotan empat kriteria: ketebalan pelat t, panjang alur lurus L, target arc-on time, dan kebutuhan posisi di luar datar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk alur longitudinal pelat 30 mm sepanjang 6 m, SAW kawat tunggal Ø 4,0 mm (10 kg/jam, duty cycle 65%) menuntaskan deposisi 3,2× lebih cepat daripada GMAW semi-otomatis (3,8 kg/jam, duty cycle 35%). Latihan: evaluasi titik impas untuk sambungan pendek 0,8 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulang prosedur operasional SMAW/GMAW yang telah tuntas pada Buku 41–43; fokus hanya pada posisi SAW sebagai proses produksi berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: las SAW dan Otomatis: Ketika Mesin Mengelas untuk dipakai pada bab berikutnya, "Model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup fondasi Bab 1 dan menjadi dasar pemilihan ekonomi lini produksi pada Bab 16A; selaras dengan AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan SAW untuk sambungan pendek penuh rintangan atau posisi vertikal/overhead yang justru menurunkan waktu busur bersih.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h2></summary>
+<summary><h2>Bab 2: Produktivitas, Geometri Manik, dan Laju Deposisi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem; Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah; Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem; Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi laju deposisi, rasio dilusi logam induk, bentuk geometri manik las, dan faktor pengisian alur pada pengelasan SAW industri.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>A. Model laju deposisi per ampere dan diameter kawat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji model laju deposisi per ampere dan diameter kawat secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung massa logam las yang terdeposisi per satuan waktu berdasarkan rapat arus kawat, polaritas, dan panjang stick-out.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok hubungan dasar las robotik sekilas (integrasi → rumpun Robotika pada subbab ini</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Menghitung massa logam las yang terdeposisi per satuan waktu berdasarkan rapat arus kawat, polaritas, dan panjang stick-out.</li>
+
+    <li>Parameter dan konsep kunci: Laju deposisi D_r (kg/jam); faktor deposisi k_d (kg/A·jam); rapat arus j = I / A (A/mm²).</li>
+
+    <li>Penerapan operasional dan verifikasi: Terapkan estimasi D_r = k_d · I (dengan k_d tipikal 0,012–0,018 kg/A·jam untuk DCEP standar dan meningkat saat ESO diperpanjang).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Laju deposisi D_r (kg/jam); faktor deposisi k_d (kg/A·jam); rapat arus j = I / A (A/mm²); massa jenis baja ρ_s = 7850 kg/m³.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Terapkan estimasi D_r = k_d · I (dengan k_d tipikal 0,012–0,018 kg/A·jam untuk DCEP standar dan meningkat saat ESO diperpanjang); verifikasi dengan penimbangan kupon uji sebelum produksi massal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kawat Ø 4,0 mm pada DCEP 750 A dengan k_d = 0,0145 kg/A·jam menghasilkan D_r ≈ 10,9 kg/jam. Latihan: estimasi waktu busur murni untuk mengisi alur bervolume 4,2×10⁵ mm³ (3,30 kg).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab berikutnya ("Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada baja karbon-mangan padat; baja tahan karat austenitik memiliki faktor resistansi berbeda dan dibahas pada Bab 10C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, las robotik sekilas (integrasi → rumpun Robotika dan Sistem meletakkan bekal bagi seluruh rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ke depan, hasilnya diteruskan ke "Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WPS dan PQR mengikat parameter las yang sah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memakai masukan energi (Bab 1B) dan memandu perhitungan kebutuhan konsumsi fluks (Bab 2E); merujuk ke AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona terpengaruh panas (HAZ) berubah sifatnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyamakan laju deposisi dengan laju produktivitas lantai pabrik tanpa memasukkan waktu setup, slag chipping, dan reposisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah</h3></summary>
+  <summary><h3>B. Geometri penetrasi, lebar manik, dan faktor bentuk (shape factor)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji geometri penetrasi, lebar manik, dan faktor bentuk (shape factor) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las robotik sekilas (integrasi → rumpun Robotika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis rasio lebar terhadap kedalaman penetrasi (W/P) sebagai indikator risiko retak pembekuan garis tengah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme las robotik sekilas (integrasi → rumpun Robotika dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Menganalisis rasio lebar terhadap kedalaman penetrasi (W/P) sebagai indikator risiko retak pembekuan garis tengah.</li>
+
+    <li>Parameter dan konsep kunci: Lebar manik W (mm); penetrasi P (mm); tinggi penguatan (reinforcement) R_h (mm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Periksa kriteria anti-retak pembekuan: jaga S_f = W/P ≥ 1,2–1,5 untuk baja paduan rendah.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Istilah penyusunnya — las robotik sekilas (integrasi → rumpun Robotika; sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lebar manik W (mm); penetrasi P (mm); tinggi penguatan (reinforcement) R_h (mm); weld shape factor S_f = W / P.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa kriteria anti-retak pembekuan: jaga S_f = W/P ≥ 1,2–1,5 untuk baja paduan rendah; bila P terlalu dalam akibat arus berlebih dan tegangan rendah, naikkan tegangan U sebesar 2–4 V atau turunkan I.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem suhu interpass dijaga sesuai prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Manik dengan W = 14 mm dan P = 12 mm memberi S_f = 1,17 (zona rawan retak garis tengah pada pelat terkekang). Dengan U dinaikkan dari 29 V ke 33 V, W menjadi 18 mm dan P = 10,5 mm (S_f = 1,71). Latihan: diagnosis manik dengan W = 11 mm, P = 11 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada makro-geometri penampang melintang manik tunggal; pengujian mikrostruktur dendrites dibahas di Bab 9C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
+  <p>Terkait langsung dengan pencegahan cacat retak panas (Bab 13B) dan aturan batas profil AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem WPS dan PQR mengikat parameter las yang sah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengejar penetrasi maksimum dengan menurunkan tegangan secara ekstrem hingga manik berbentuk paku (nail-shaped) yang sangat rentan retak pembekuan.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>C. Perhitungan dilusi logam induk dan perubahan komposisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perhitungan dilusi logam induk dan perubahan komposisi secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengukur fraksi peleburan pelat dasar di dalam logam las akhir agar komposisi kimia serta sifat mekanis tetap sesuai spesifikasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Mengukur fraksi peleburan pelat dasar di dalam logam las akhir agar komposisi kimia serta sifat mekanis tetap sesuai spesifikasi.</li>
+
+    <li>Parameter dan konsep kunci: Luas lebur logam induk A_b (mm²); luas logam pengisi A_f (mm²); persentase dilusi %D = [A_b / (A_b + A_f)] × 100%..</li>
+
+    <li>Penerapan operasional dan verifikasi: Ambil foto makro penampang etsa nital, ukur A_b dan A_f dengan planimeter/perangkat lunak citra, hitung %D, lalu tentukan konsentrasi unsur akhir C_w = %D·C_b + (1−%D)·C_f.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Istilah penyusunnya — las robotik sekilas (integrasi → rumpun Robotika; sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Luas lebur logam induk A_b (mm²); luas logam pengisi A_f (mm²); persentase dilusi %D = [A_b / (A_b + A_f)] × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ambil foto makro penampang etsa nital, ukur A_b dan A_f dengan planimeter/perangkat lunak citra, hitung %D, lalu tentukan konsentrasi unsur akhir C_w = %D·C_b + (1−%D)·C_f.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem SMAW serbaguna untuk konstruksi dan perbaikan diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sambungan tumpul satu lintasan pelat 16 mm memiliki A_b = 110 mm² dan A_f = 65 mm² sehingga %D = 62,9%. Bila baja dasar mengandung 0,18% C dan kawat 0,08% C, karbon logam las ≈ 0,143%. Latihan: hitung %C bila %D turun menjadi 35%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah") dan subbab berikutnya ("Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada sambungan baja karbon/paduan rendah; pelapisan anti-korosi stainless/Inconel dengan strip cladding dibahas pada Bab 8D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pada akhir subbab, pembaca sanggup membedakan las robotik sekilas (integrasi → rumpun Robotika dari sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan las robotik sekilas (integrasi → rumpun Robotika dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem WPS dan PQR mengikat parameter las yang sah pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar pengendalian paduan lewat fluks aktif/netral (Bab 3C) sesuai ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cacat: porositas, undercut, fusi tak sempurna, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan dilusi tinggi pada pass akar sehingga kandungan karbon atau fosfor pelat dasar mengeras dan memicu retak dingin.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>D. Optimasi sudut alur dan volume pengisian sambungan tumpul</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji optimasi sudut alur dan volume pengisian sambungan tumpul secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las robotik sekilas (integrasi → rumpun Robotika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang persiapan kampuh (bevel) I-groove, V-groove sempit, double-V, dan U-groove untuk menekan tonase logam las dan distorsi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Merancang persiapan kampuh (bevel) I-groove, V-groove sempit, double-V, dan U-groove untuk menekan tonase logam las dan distorsi.</li>
+
+    <li>Parameter dan konsep kunci: Luas penampang kampuh A_g (mm²); bukaan akar r_0 (mm); tebal muka akar r_f (mm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Bandingkan luas kampuh single-V (A_g = t²·tan(θ/2)) terhadap double-V simetris (A_g ≈ 0,5·t²·tan(θ/2)).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las robotik sekilas (integrasi → rumpun Robotika dan Sistem dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Luas penampang kampuh A_g (mm²); bukaan akar r_0 (mm); tebal muka akar r_f (mm); sudut kampuh θ (°); panjang sambungan L (m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem bertumpu pada pakem kelompok ini: WPS dan PQR mengikat parameter las yang sah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan luas kampuh single-V (A_g = t²·tan(θ/2)) terhadap double-V simetris (A_g ≈ 0,5·t²·tan(θ/2)); tambahkan faktor penguatan mahkota 10%–15% untuk menghitung kebutuhan kawat total.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem diambil kasus yang memuat las robotik sekilas (integrasi → rumpun Robotika, lalu las robotik sekilas (integrasi → rumpun Robotika dan Sistem dikerjakan mengikuti pakem SMAW serbaguna untuk konstruksi dan perbaikan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las robotik sekilas (integrasi → rumpun Robotika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las robotik sekilas (integrasi → rumpun Robotika dan Sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada pelat t = 40 mm dengan θ = 60°, single-V membutuhkan A_g ≈ 924 mm² (7,25 kg/m), sedangkan double-V simetris hanya ~462 mm² (3,63 kg/m), menghemat 50% logam las dan waktu busur. Latihan: hitung penghematan untuk kampuh narrow-gap 10°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup kalkulasi kekuatan struktur kampuh statis/dinamis yang diatur dalam kode desain struktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan pakem zona terpengaruh panas (HAZ) berubah sifatnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan data volume untuk penjadwalan lintasan multi-pass (Bab 11A) dan analisis biaya kawat/fluks (Bab 16B); mengacu AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih single-V lebar pada pelat tebal &gt; 30 mm sehingga konsumsi kawat membengkak dua kali lipat dan distorsi sudut tidak terkendali.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>E. Rasio konsumsi fluks terhadap kawat dan manajemen daur ulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji rasio konsumsi fluks terhadap kawat dan manajemen daur ulang secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las robotik sekilas (integrasi → rumpun Robotika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung kebutuhan massa fluks per kilogram kawat yang dilebur serta membedakan fluks terlebur menjadi terak dengan fluks berlebih yang dapat dihisap ulang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Menghitung kebutuhan massa fluks per kilogram kawat yang dilebur serta membedakan fluks terlebur menjadi terak dengan fluks berlebih yang dapat dihisap ulang.</li>
+
+    <li>Parameter dan konsep kunci: Flux-to-wire ratio R_fw (kg fluks/kg kawat, tipikal 0,9–1,3 untuk fluks aglomerasi dan 1,1–1,5 untuk fluks lebur); fraksi debu halus (fines)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan persamaan massa fluks W_flux = R_fw · W_wire.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Flux-to-wire ratio R_fw (kg fluks/kg kawat, tipikal 0,9–1,3 untuk fluks aglomerasi dan 1,1–1,5 untuk fluks lebur); fraksi debu halus (fines).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan persamaan massa fluks W_flux = R_fw · W_wire; saring fluks hasil vakum melalui ayakan standar 20×80 mesh atau spesifikasi pabrikan dan buang partikel halus serta serpihan terak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem WPS dan PQR mengikat parameter las yang sah pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk mendeposisikan 120 kg kawat dengan R_fw = 1,05, konsumsi bersih fluks adalah 126 kg (sekitar 4–5 sak @25 kg), ditambah cadangan 15% untuk losses dan pembuangan fines. Latihan: hitung penghematan dari sistem vakum siklon tertutup.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengendalian kelembapan oven pemanggang dan baku mutu hidrogen dibahas tersendiri pada Bab 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem suhu interpass dijaga sesuai prosedur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
+  <p>Melengkapi neraca massa Bab 2A dan mendasari perencanaan unit vakum fluks otomatis (Bab 6C) serta ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem cacat: porositas, undercut, fusi tak sempurna pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk las robotik sekilas (integrasi → rumpun Robotika dan Sistem untuk dipakai pada bab berikutnya, "Teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kembali terak halus yang dihancurkan (recrushed slag) tanpa kualifikasi khusus yang secara tegas dilarang atau dibatasi oleh ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</h2></summary>
+<summary><h2>Bab 3: Kimia dan Klasifikasi Fluks SAW (ISO 14174)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur); Penerapan las otomatis di industri berat (kapal, boiler, struktur) pada kasus nyata; Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah struktur pembuatan fluks, indeks kebasaan Boniszewski, perilaku metalurgi aktif versus netral, dan pengendalian kelembapan hidrogen difusibel.</p>
 
   <details>
-  <summary><h3>A. Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fluks lebur (fused), aglomerasi (agglomerated), dan campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji fluks lebur (fused), aglomerasi (agglomerated), dan campuran secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las otomatis di industri berat (kapal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan proses manufaktur, keragaman ukuran butir, homogenitas kimia, daya serap kelembapan, dan kesesuaian kapasitas arus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian las otomatis di industri berat (kapal dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Membandingkan proses manufaktur, keragaman ukuran butir, homogenitas kimia, daya serap kelembapan, dan kesesuaian kapasitas arus.</li>
+
+    <li>Parameter dan konsep kunci: Fused flux (kode F pada ISO 14174); agglomerated flux (kode A); mixed flux (kode M).</li>
+
+    <li>Penerapan operasional dan verifikasi: Cocokkan jenis fluks ke aplikasi: pilih fused flux untuk stabilitas daur ulang tinggi dan daya tahan kelembapan rendah pada baja karbon standar.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las otomatis di industri berat (kapal, boiler, struktur) dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — cacat: porositas, undercut, fusi tak sempurna. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fused flux (kode F pada ISO 14174); agglomerated flux (kode A); mixed flux (kode M); rentang ukuran butir granul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las otomatis di industri berat (kapal, boiler, struktur) bertumpu pada pakem kelompok ini: zona terpengaruh panas (HAZ) berubah sifatnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las otomatis di industri berat (kapal, boiler, struktur) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cocokkan jenis fluks ke aplikasi: pilih fused flux untuk stabilitas daur ulang tinggi dan daya tahan kelembapan rendah pada baja karbon standar; pilih agglomerated flux untuk kemampuan paduan mangan/silikon dan kadar hidrogen sangat rendah (H5).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) diambil kasus yang memuat las otomatis di industri berat (kapal, lalu las otomatis di industri berat (kapal, boiler, struktur) dikerjakan mengikuti pakem GTAW presisi; inklusi tungsten adalah cacat khasnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las otomatis di industri berat (kapal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las otomatis di industri berat (kapal, boiler, struktur) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Fluks aglomerasi kelas aluminat-basa (AB) mampu mencapai kadar oksigen logam las ~300 ppm dan impak Charpy &gt; 80 J pada −40 °C, sedangkan fluks lebur asam menghasilkan oksigen &gt; 600 ppm. Latihan: tentukan tipe fluks untuk bejana tekan cryogenic.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada teknologi pembuatan fluks; penamaan lengkap kawat-fluks AWS A5.17/A5.23 dibahas pada Bab 4A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, las otomatis di industri berat (kapal, boiler, struktur) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) dengan pakem suhu interpass dijaga sesuai prosedur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las otomatis di industri berat (kapal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok hubungan dasar las otomatis di industri berat (kapal pada subbab ini</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Unsur istilah yang menyusunnya (las otomatis di industri berat (kapal; boiler; struktur)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem cacat: porositas, undercut, fusi tak sempurna pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan las otomatis di industri berat (kapal, boiler, struktur) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan las otomatis di industri berat (kapal, boiler, struktur) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem posisi las 1G sampai 6G menaikkan kesulitan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
+  <p>Mendasari pilihan kimia oksida pada Bab 3B dan prosedur pengeringan oven pada Bab 3D sesuai ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las otomatis di industri berat (kapal, boiler, struktur) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengasumsikan fluks aglomerasi kebal air seperti fluks lebur sehingga disimpan di gudang terbuka tanpa pemanggangan ulang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan las otomatis di industri berat (kapal, boiler, struktur) pada kasus nyata</h3></summary>
+  <summary><h3>B. Indeks kebasaan (Basicity Index) dan kadar oksigen logam las</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji indeks kebasaan (basicity index) dan kadar oksigen logam las secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Pada akhir subbab, pembaca sanggup membedakan las otomatis di industri berat (kapal dari boiler dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur).</p>
+  <p>Menggunakan indeks kebasaan Boniszewski/Tuliani untuk memprediksi kebersihan terak, kandungan inklusi oksida, dan ketangguhan impak logam las.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan las otomatis di industri berat (kapal dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Menggunakan indeks kebasaan Boniszewski/Tuliani untuk memprediksi kebersihan terak, kandungan inklusi oksida, dan ketangguhan impak logam las.</li>
+
+    <li>Parameter dan konsep kunci: Basicity Index BI = (CaO + MgO + BaO + SrO + Na₂O + K₂O + Li₂O + CaF₂ + ½(MnO + FeO)) / (SiO₂ + ½(Al₂O₃ + TiO₂ + ZrO₂)) dalam % berat..</li>
+
+    <li>Penerapan operasional dan verifikasi: Klasifikasikan fluks: asam (BI &lt; 0,9), netral (0,9 ≤ BI ≤ 1,2), semi-basa (1,2 &lt; BI &lt; 2,0), dan basa (BI ≥ 2,0).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las otomatis di industri berat (kapal, boiler, struktur) dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — posisi las 1G sampai 6G menaikkan kesulitan. Pembaca dikenalkan pada kosakata pokoknya — las otomatis di industri berat (kapal; boiler; struktur) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Basicity Index BI = (CaO + MgO + BaO + SrO + Na₂O + K₂O + Li₂O + CaF₂ + ½(MnO + FeO)) / (SiO₂ + ½(Al₂O₃ + TiO₂ + ZrO₂)) dalam % berat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las otomatis di industri berat (kapal, boiler, struktur) bertumpu pada pakem kelompok ini: WPS dan PQR mengikat parameter las yang sah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las otomatis di industri berat (kapal, boiler, struktur) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Klasifikasikan fluks: asam (BI &lt; 0,9), netral (0,9 ≤ BI ≤ 1,2), semi-basa (1,2 &lt; BI &lt; 2,0), dan basa (BI ≥ 2,0); gunakan BI ≥ 1,8 untuk aplikasi ketangguhan tinggi pada suhu sub-nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) diambil kasus yang memuat las otomatis di industri berat (kapal, lalu las otomatis di industri berat (kapal, boiler, struktur) dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las otomatis di industri berat (kapal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las otomatis di industri berat (kapal, boiler, struktur) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah fluks dengan CaO+MgO+CaF₂ = 48%, MnO = 4%, SiO₂ = 22%, Al₂O₃ = 16% memberi BI = (48 + 2) / (22 + 8) = 1,67 (semi-basa). Latihan: hitung BI bila SiO₂ diturunkan ke 14% dan CaO dinaikkan ke 56%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>BI merupakan indikator kecenderungan metalurgi, bukan pengganti uji Charpy V-Notch aktual pada kualifikasi PQR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) dengan pakem SMAW serbaguna untuk konstruksi dan perbaikan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerjemahkan klasifikasi tipe kimia (MS, CS, AB, FB) pada ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3) dan memandu metalurgi HAZ di Bab 9D. <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada las otomatis di industri berat (kapal, boiler, struktur), kekeliruan khas pembaca adalah tertukar antara las otomatis di industri berat (kapal dan boiler, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyimpulkan bahwa BI tinggi otomatis memberi tampilan manik paling halus; pada praktiknya fluks basa memiliki lepas terak yang lebih kaku di kampuh dalam.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>C. Perilaku metalurgi: fluks aktif, netral, dan paduan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perilaku metalurgi: fluks aktif, netral, dan paduan secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Pada akhir subbab, pembaca sanggup membedakan las otomatis di industri berat (kapal dari boiler dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur).</p>
+  <p>Menganalisis perpindahan unsur Si dan Mn dari terak ke kolam las cair dan bahaya pengerasan saat tegangan busur melambung pada pengelasan multi-lintasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai las otomatis di industri berat (kapal dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Menganalisis perpindahan unsur Si dan Mn dari terak ke kolam las cair dan bahaya pengerasan saat tegangan busur melambung pada pengelasan multi-lintasan.</li>
+
+    <li>Parameter dan konsep kunci: Pick-up/burn-out ΔSi, ΔMn (%); kelas fluks aktif vs netral; efek tegangan busur U pada rasio konsumsi fluks terhadap kawat..</li>
+
+    <li>Penerapan operasional dan verifikasi: Kendalikan jumlah lintasan: batasi fluks aktif hanya pada 1–2 lintasan (single/two-pass) pelat tipis atau baja berkarat ringan.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — las otomatis di industri berat (kapal; boiler; struktur) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pick-up/burn-out ΔSi, ΔMn (%); kelas fluks aktif vs netral; efek tegangan busur U pada rasio konsumsi fluks terhadap kawat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kendalikan jumlah lintasan: batasi fluks aktif hanya pada 1–2 lintasan (single/two-pass) pelat tipis atau baja berkarat ringan; wajibkan fluks netral pada sambungan tebal multi-pass (&gt; 25 mm) untuk mencegah penumpukan Si/Mn berlebih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada pelat 40 mm dengan fluks aktif, kenaikan U dari 28 V ke 35 V meningkatkan pick-up Si sebesar +0,25% dan Mn +0,35%, mendorong kekerasan logam las melampaui 240 HV dan memicu retak melintang. Latihan: evaluasi batas tegangan untuk PQR multi-pass.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Penerapan las otomatis di industri berat (kapal, boiler, struktur) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada interaksi kimia terak–logam baja karbon-mangan; paduan Cr-Mo dibahas di Bab 10B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan las otomatis di industri berat (kapal, boiler, struktur) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
+  <p>Mengaitkan dilusi (Bab 2C) dengan variabel esensial QW-404.9/404.10 pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las otomatis di industri berat (kapal, boiler, struktur) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem posisi las 1G sampai 6G menaikkan kesulitan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengganti merek fluks tanpa memverifikasi kelas aktif/netral sehingga melanggar variabel esensial PQR dan gagal uji lentur.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>D. Pengendalian kelembapan, baking oven, dan hidrogen difusibel</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengendalian kelembapan, baking oven, dan hidrogen difusibel secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Pada akhir subbab, pembaca sanggup membedakan las otomatis di industri berat (kapal dari boiler dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur).</p>
+  <p>Merancang SOP penyimpanan, pengeringan ulang (re-baking), dan pengujian kadar hidrogen difusibel (H4/H5/H10) untuk mencegah retak dingin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait las otomatis di industri berat (kapal dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Merancang SOP penyimpanan, pengeringan ulang (re-baking), dan pengujian kadar hidrogen difusibel (H4/H5/H10) untuk mencegah retak dingin.</li>
+
+    <li>Parameter dan konsep kunci: Temperatur baking T_b (°C); waktu tahan t_b (jam); kadar hidrogen difusibel H_D (mL/100 g logam las terdeposisi).</li>
+
+    <li>Penerapan operasional dan verifikasi: Terapkan protokol fluks aglomerasi: simpan pada RH &lt; 60% dan T &gt; 20 °C.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — las otomatis di industri berat (kapal; boiler; struktur) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Temperatur baking T_b (°C); waktu tahan t_b (jam); kadar hidrogen difusibel H_D (mL/100 g logam las terdeposisi); kelembapan relatif gudang RH (%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan protokol fluks aglomerasi: simpan pada RH &lt; 60% dan T &gt; 20 °C; bake kembali pada 300–350 °C selama 2 jam sebelum dipakai; simpan di hopper berpemanas (100–150 °C) saat produksi berlangsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem cacat: porositas, undercut, fusi tak sempurna pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Fluks aglomerasi yang terekspos RH 85% selama 24 jam dapat meningkatkan H_D dari 3,8 mL/100 g ke &gt; 11 mL/100 g. Setelah re-baking 325 °C selama 2 jam, H_D turun kembali di bawah 4,5 mL/100 g. Latihan: susun log kendali hopper untuk shift 12 jam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur kromatografi gas/merkuri uji hidrogen spesifik merujuk ISO 3690 dan tidak diuraikan mendalam di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
+  <p>Terhubung dengan risiko retak dingin di Bab 13A dan kepatuhan kode struktur AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memanggang fluks aglomerasi di atas suhu batas pabrikan (&gt; 400 °C) sehingga pengikat silikat rusak dan ukuran butir hancur.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>E. Pengendalian pelepasan terak dan stabilitas alur sempit</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengendalian pelepasan terak dan stabilitas alur sempit secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las otomatis di industri berat (kapal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengevaluasi viskositas, suhu beku, dan koefisien ekspansi termal terak agar mudah terkelupas sendiri (self-peeling) pada kampuh sempit maupun fillet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam las otomatis di industri berat (kapal dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Mengevaluasi viskositas, suhu beku, dan koefisien ekspansi termal terak agar mudah terkelupas sendiri (self-peeling) pada kampuh sempit maupun fillet.</li>
+
+    <li>Parameter dan konsep kunci: Indeks viskositas terak η_s; selisih koefisien ekspansi termal α_slag − α_weld; sudut kontak terak terhadap tepi alur..</li>
+
+    <li>Penerapan operasional dan verifikasi: Sesuaikan tipe fluks terhadap geometri sambungan: gunakan fluks cepat beku (fast-freezing) beralumina tinggi untuk pengelasan pipa melingkar berdiameter kecil, dan fluks cair lambat untuk alur datar lebar guna mencegah permukaan kasar.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las otomatis di industri berat (kapal, boiler, struktur), dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Indeks viskositas terak η_s; selisih koefisien ekspansi termal α_slag − α_weld; sudut kontak terak terhadap tepi alur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las otomatis di industri berat (kapal, boiler, struktur).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sesuaikan tipe fluks terhadap geometri sambungan: gunakan fluks cepat beku (fast-freezing) beralumina tinggi untuk pengelasan pipa melingkar berdiameter kecil, dan fluks cair lambat untuk alur datar lebar guna mencegah permukaan kasar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) yang memuat las otomatis di industri berat (kapal: diketahui dan ditanyakan ditulis lebih dulu, pakem posisi las 1G sampai 6G menaikkan kesulitan diterapkan pada las otomatis di industri berat (kapal, boiler, struktur) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las otomatis di industri berat (kapal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pengelasan tangki berdiameter 1,2 m, penggantian dari fluks CaF₂ sangat encer ke fluks aluminat-basa (AB) menghentikan tumpahan logam cair dan mengurangi waktu chipping terak hingga 40%. Latihan: pilih jenis fluks untuk sambungan double-bevel 15°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait las otomatis di industri berat (kapal, boiler, struktur)") dan subbab berikutnya ("Sintesis sementara mengenai las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup robot pembersih terak mekanis; peralatan otomatisasi dibahas pada Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem zona terpengaruh panas (HAZ) berubah sifatnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyimpulkan Bab 3 dan menyambung ke pemilihan kawat elektroda di Bab 4A; sesuai ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las otomatis di industri berat (kapal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai las otomatis di industri berat (kapal dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las otomatis di industri berat (kapal, boiler, struktur) dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — GTAW presisi; inklusi tungsten adalah cacat khasnya. Pembaca dikenalkan pada kosakata pokoknya — las otomatis di industri berat (kapal; boiler; struktur) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las otomatis di industri berat (kapal, boiler, struktur) bertumpu pada pakem kelompok ini: SMAW serbaguna untuk konstruksi dan perbaikan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las otomatis di industri berat (kapal, boiler, struktur) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) diambil kasus yang memuat las otomatis di industri berat (kapal, lalu las otomatis di industri berat (kapal, boiler, struktur) dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las otomatis di industri berat (kapal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las otomatis di industri berat (kapal, boiler, struktur) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) untuk dipakai pada bab berikutnya, "Teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait las otomatis di industri berat (kapal, boiler, struktur) dengan pakem posisi las 1G sampai 6G menaikkan kesulitan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa terak yang melekat kuat di akar kampuh sempit dengan memukul kasar sehingga meninggalkan inklusi terak pada pass berikutnya.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h2></summary>
+<summary><h2>Bab 4: Kawat Elektroda dan Kombinasi Kawat-Fluks</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian las robotik sekilas (integrasi → rumpun Robotika dan Sistem dan kedudukannya dalam bab ini; Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah; Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem; Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas standar klasifikasi kawat-fluks AWS A5.17/A5.23 dan ISO 14171, pemilihan diameter kawat, lapisan tembaga, serta kawat berinti logam.</p>
 
   <details>
-  <summary><h3>A. Pengertian las robotik sekilas (integrasi → rumpun Robotika dan Sistem dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Sistem penamaan kombinasi kawat-fluks AWS A5.17 dan ISO 14171</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji sistem penamaan kombinasi kawat-fluks aws a5.17 dan iso 14171 secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membaca kode lengkap F7A2-EM12K dan padanannya di ISO 14171 secara tepat untuk verifikasi sertifikat uji pabrik (MTC).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian las robotik sekilas (integrasi → rumpun Robotika dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Membaca kode lengkap F7A2-EM12K dan padanannya di ISO 14171 secara tepat untuk verifikasi sertifikat uji pabrik (MTC).</li>
+
+    <li>Parameter dan konsep kunci: Prefiks F (flux); angka kekuatan tarik (×10 ksi); kondisi perlakuan panas (A = as-welded, P = PWHT).</li>
+
+    <li>Penerapan operasional dan verifikasi: Urai setiap digit dari MTC terhadap persyaratan WPS: pastikan sifat mekanis terakreditasi dengan pasangan fluks yang sama persis, bukan kombinasi silang tanpa uji ulang.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las robotik sekilas (integrasi → rumpun Robotika dan Sistem dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Prefiks F (flux); angka kekuatan tarik (×10 ksi); kondisi perlakuan panas (A = as-welded, P = PWHT); kode suhu impak Charpy (2 = −20 °F / −29 °C); kawat EM12K (sedang Mn, killed Si).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem bertumpu pada pakem kelompok ini: suhu interpass dijaga sesuai prosedur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Urai setiap digit dari MTC terhadap persyaratan WPS: pastikan sifat mekanis terakreditasi dengan pasangan fluks yang sama persis, bukan kombinasi silang tanpa uji ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem diambil kasus yang memuat las robotik sekilas (integrasi → rumpun Robotika, lalu las robotik sekilas (integrasi → rumpun Robotika dan Sistem dikerjakan mengikuti pakem zona terpengaruh panas (HAZ) berubah sifatnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las robotik sekilas (integrasi → rumpun Robotika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las robotik sekilas (integrasi → rumpun Robotika dan Sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kombinasi F7A4-EH14 menunjukkan kekuatan tarik 70–95 ksi (480–655 MPa), kondisi as-welded, impak ≥ 27 J pada −40 °F (−40 °C), dengan kawat tinggi Mn. Latihan: tafsirkan kode F7P2-EA2-A2 untuk bejana tekan Cr-Mo.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup baja karbon dan paduan rendah; standar baja tahan karat (AWS A5.9/A5.22) disinggung ringkas pada Bab 10C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, las robotik sekilas (integrasi → rumpun Robotika dan Sistem meletakkan bekal bagi seluruh rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ke depan, hasilnya diteruskan ke "Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pada akhir subbab, pembaca sanggup membedakan las robotik sekilas (integrasi → rumpun Robotika dari sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme las robotik sekilas (integrasi → rumpun Robotika dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las robotik sekilas (integrasi → rumpun Robotika dan Sistem dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — las robotik sekilas (integrasi → rumpun Robotika; sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem bertumpu pada pakem kelompok ini: zona terpengaruh panas (HAZ) berubah sifatnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem diambil kasus yang memuat las robotik sekilas (integrasi → rumpun Robotika, lalu las robotik sekilas (integrasi → rumpun Robotika dan Sistem dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las robotik sekilas (integrasi → rumpun Robotika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las robotik sekilas (integrasi → rumpun Robotika dan Sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Pengertian las robotik sekilas (integrasi → rumpun Robotika dan Sistem dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian las robotik sekilas (integrasi → rumpun Robotika dan Sistem dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan pakem posisi las 1G sampai 6G menaikkan kesulitan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi prasyarat verifikasi QW-404.33/404.35 pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, kekeliruan khas pembaca adalah tertukar antara las robotik sekilas (integrasi → rumpun Robotika dan sistem, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyamakan performa mekanis satu merek kawat pada dua fluks berbeda padahal kode F7A2 hanya sah untuk kombinasi pasangan uji tersebut.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>B. Pemilihan diameter kawat (1,6 mm hingga 6,4 mm)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pemilihan diameter kawat (1,6 mm hingga 6,4 mm) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pada akhir subbab, pembaca sanggup membedakan las robotik sekilas (integrasi → rumpun Robotika dari sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
+  <p>Menetapkan rentang arus optimal dan rapat arus sesuai diameter kawat agar penetrasi, stabilitas busur, dan lebar manik terkendali.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menetapkan rentang arus optimal dan rapat arus sesuai diameter kawat agar penetrasi, stabilitas busur, dan lebar manik terkendali.</li>
+
+    <li>Parameter dan konsep kunci: Diameter kawat d_w (mm); rentang arus kerja I_min–I_max (A); rapat arus kerja j (tipikal 50–120 A/mm² pada SAW)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan kurva rapat arus: pilih Ø 2,4–3,2 mm untuk arus 350–550 A (pelat tipis 6–12 mm).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diameter kawat d_w (mm); rentang arus kerja I_min–I_max (A); rapat arus kerja j (tipikal 50–120 A/mm² pada SAW).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan kurva rapat arus: pilih Ø 2,4–3,2 mm untuk arus 350–550 A (pelat tipis 6–12 mm); Ø 4,0 mm untuk 500–800 A (pelat 12–30 mm); Ø 4,8–5,0 mm untuk 700–1000 A (pelat tebal &gt; 30 mm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kawat Ø 3,2 mm (A = 8,04 mm²) pada 500 A bekerja di j = 62,2 A/mm² (stabil); menaikkan arus ke 950 A tanpa memperbesar kawat mendorong j = 118 A/mm² yang memicu penetrasi berlebih dan burn-through. Latihan: pilih diameter untuk I = 750 A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan multi-kawat (tandem/twin) dibahas tersendiri pada Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem suhu interpass dijaga sesuai prosedur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las robotik sekilas (integrasi → rumpun Robotika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem posisi las 1G sampai 6G menaikkan kesulitan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SMAW serbaguna untuk konstruksi dan perbaikan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las robotik sekilas (integrasi → rumpun Robotika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las robotik sekilas (integrasi → rumpun Robotika dan Sistem dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem bertumpu pada pakem kelompok ini: GTAW presisi; inklusi tungsten adalah cacat khasnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem diambil kasus yang memuat las robotik sekilas (integrasi → rumpun Robotika, lalu las robotik sekilas (integrasi → rumpun Robotika dan Sistem dikerjakan mengikuti pakem WPS dan PQR mengikat parameter las yang sah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las robotik sekilas (integrasi → rumpun Robotika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las robotik sekilas (integrasi → rumpun Robotika dan Sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan pakem suhu interpass dijaga sesuai prosedur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berinteraksi langsung dengan pemilihan contact tip dan roda umpan kawat pada Bab 6A sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, kekeliruan khas pembaca adalah tertukar antara las robotik sekilas (integrasi → rumpun Robotika dan sistem, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan kawat terlalu besar pada arus rendah sehingga busur berkedip tidak stabil dan terjadi cacat lack of fusion.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>C. Kualitas lapisan tembaga, pengumpanan, dan cacat permukaan kawat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji kualitas lapisan tembaga, pengumpanan, dan cacat permukaan kawat secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pada akhir subbab, pembaca sanggup membedakan las robotik sekilas (integrasi → rumpun Robotika dari sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
+  <p>Mengevaluasi peran pelapisan tembaga tipis pada kawat baja terhadap konduktivitas listrik di contact tip, ketahanan karat, dan kelancaran gulungan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam las robotik sekilas (integrasi → rumpun Robotika dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Mengevaluasi peran pelapisan tembaga tipis pada kawat baja terhadap konduktivitas listrik di contact tip, ketahanan karat, dan kelancaran gulungan.</li>
+
+    <li>Parameter dan konsep kunci: Ketebalan lapisan Cu (μm); cast (diameter lingkar alami kawat); helix (kelengkungan keluar bidang).</li>
+
+    <li>Penerapan operasional dan verifikasi: Periksa sertifikat dan inspeksi visual gulungan (drum/spool): pastikan cast dan helix berada dalam batas AWS A5.17, bebas karat putih/cokelat, dan tidak menumpuk serpihan tembaga di dalam liner.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketebalan lapisan Cu (μm); cast (diameter lingkar alami kawat); helix (kelengkungan keluar bidang); cacat sliver atau oli residu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa sertifikat dan inspeksi visual gulungan (drum/spool): pastikan cast dan helix berada dalam batas AWS A5.17, bebas karat putih/cokelat, dan tidak menumpuk serpihan tembaga di dalam liner.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem posisi las 1G sampai 6G menaikkan kesulitan diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kawat dengan cast terlalu sempit meningkatkan gesekan di dalam contact tip hingga arus fluktuatif ±45 A dan memicu cacat undercut berkala setiap 150 mm. Latihan: rancang daftar periksa inspeksi penerimaan drum kawat 250 kg.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengujian laboratorium kimia tebal lapisan Cu dengan spektroskopi tidak dirinci di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem cacat: porositas, undercut, fusi tak sempurna dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah gangguan sistem umpan kawat (Bab 6A) serta menjaga integritas permukaan manik dari porositas hidrogen (Bab 13C); sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan pelumas berlebihan atau kain berminyak untuk melicinkan kawat yang berakibat ledakan gas dan porositas cacing (wormhole).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>D. Kawat berinti logam (metal-cored SAW) untuk deposisi tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji kawat berinti logam (metal-cored saw) untuk deposisi tinggi secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las robotik sekilas (integrasi → rumpun Robotika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis keunggulan laju deposisi dan fleksibilitas komposisi paduan kawat tubular berinti logam dibanding kawat pejal pada arus tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai las robotik sekilas (integrasi → rumpun Robotika dalam teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: cacat: porositas, undercut, fusi tak sempurna</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menganalisis keunggulan laju deposisi dan fleksibilitas komposisi paduan kawat tubular berinti logam dibanding kawat pejal pada arus tinggi.</li>
+
+    <li>Parameter dan konsep kunci: Rapat arus efektif pada selubung (sheath) baja; rasio pengisian serbuk logam (fill ratio); efisiensi deposisi (%)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Evaluasi perbandingan laju lebur per ampere antara solid wire dan metal-cored SAW pada pelat baja tahan cuaca atau baja bertekanan tinggi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rapat arus efektif pada selubung (sheath) baja; rasio pengisian serbuk logam (fill ratio); efisiensi deposisi (%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Evaluasi perbandingan laju lebur per ampere antara solid wire dan metal-cored SAW pada pelat baja tahan cuaca atau baja bertekanan tinggi; periksa ulang sensitivitas stick-out karena resistansi lebih tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem WPS dan PQR mengikat parameter las yang sah diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada DCEP 650 A, kawat metal-cored Ø 4,0 mm mampu mencapai laju deposisi 12,2 kg/jam dibanding 9,8 kg/jam untuk kawat pejal Ø 4,0 mm (+24%), dengan penetrasi lebih dangkal dan lebih lebar. Latihan: tentukan nilai tambah pada lapisan cladding 5 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada aplikasi SAW tertutup; FCAW gas-shielded atau self-shielded berada di cakupan Buku 43.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem untuk dipakai pada bab berikutnya, "Mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi opsi peningkatan produktivitas sebelum beralih ke sistem tandem (Bab 8A); mengacu pada AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai parameter tegangan kawat pejal tanpa penyesuaian sehingga profil penetrasi akar menjadi terlalu dangkal dan gagal uji ultrasonik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Manajemen penyimpanan, keterlacakan nomor heat, dan drum 250–450 kg</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji manajemen penyimpanan, keterlacakan nomor heat, dan drum 250–450 kg secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun prosedur pelacakan batch/lot kawat elektroda dan fluks dari gudang hingga kupon las produksi sesuai standar sistem mutu.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menyusun prosedur pelacakan batch/lot kawat elektroda dan fluks dari gudang hingga kupon las produksi sesuai standar sistem mutu.</li>
+
+    <li>Parameter dan konsep kunci: Heat number / lot number; masa simpan; penandaan drum dan palet.</li>
+
+    <li>Penerapan operasional dan verifikasi: Terapkan sistem FIFO (First-In, First-Out) dengan label tahan air berisi nomor heat, kode AWS, dan nomor WPS yang diizinkan.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Heat number / lot number; masa simpan; penandaan drum dan palet; rekonsiliasi sisa gulungan terhadap WPS aktif.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan sistem FIFO (First-In, First-Out) dengan label tahan air berisi nomor heat, kode AWS, dan nomor WPS yang diizinkan; simpan drum di atas palet pada ruang tertutup bersirkulasi kering.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah pabrik fabrikasi struktur jembatan menandai 12 drum kawat EM12K dengan kode QR yang terhubung langsung ke MTC dan log harian operator untuk audit AWS D1.1. Latihan: susun diagram alir keterlacakan dari gudang ke sambungan selesai.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Audit sertifikasi ISO 9001 umum berada di luar cakupan teknis proses SAW.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 dan menjadi syarat audit QA/QC pada Bab 15C; selaras dengan ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur sisa kawat dari dua nomor heat berbeda tanpa persetujuan inspektur sehingga memutus rantai keterlacakan bila terjadi kegagalan uji NDT.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h2></summary>
+<summary><h2>Bab 5: Sumber Daya Listrik dan Karakteristik Kurva Statis SAW</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi; Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi; Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi; Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan sumber daya Constant Voltage (CV), Constant Current (CC), serta teknologi inverter digital dan modulasi bentuk gelombang pada SAW.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>A. Karakteristik Constant Voltage (CV) untuk kawat berdiameter kecil–sedang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji karakteristik constant voltage (cv) untuk kawat berdiameter kecil–sedang secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mekanisme pengaturan panjang busur mandiri (self-regulating arc) pada sumber daya tegangan konstan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung submerged arc welding (SAW): prinsip pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menjelaskan mekanisme pengaturan panjang busur mandiri (self-regulating arc) pada sumber daya tegangan konstan.</li>
+
+    <li>Parameter dan konsep kunci: Kurva statis V-I datar (kemiringan −1 hingga −4 V/100 A); kecepatan umpan kawat (WFS); arus hubung singkat.</li>
+
+    <li>Penerapan operasional dan verifikasi: Setel tegangan busur U langsung pada sumber daya dan kendalikan arus I melalui penyesuaian WFS.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kurva statis V-I datar (kemiringan −1 hingga −4 V/100 A); kecepatan umpan kawat (WFS); arus hubung singkat; waktu respons dinamik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Setel tegangan busur U langsung pada sumber daya dan kendalikan arus I melalui penyesuaian WFS; gunakan mode CV untuk kawat tunggal Ø ≤ 4,0 mm dan operasi kecepatan tinggi di atas 400 mm/min.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ketika tinggi pelat naik 2 mm sehingga busur memendek, arus pada sumber daya CV melonjak dari 550 A ke 640 A dan melebur kawat lebih cepat hingga panjang busur kembali stabil dalam &lt; 0,1 detik. Latihan: prediksi respons arus bila kecepatan umpan dinaikkan 15%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab berikutnya ("Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada sumber daya tunggal DC/AC; koordinasi sumber daya ganda dibahas pada Bab 8B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi meletakkan bekal bagi seluruh rangkaian mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil submerged arc welding (SAW): prinsip dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait submerged arc welding (SAW): prinsip dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem posisi las 1G sampai 6G menaikkan kesulitan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem suhu interpass dijaga sesuai prosedur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Unsur istilah yang menyusunnya (submerged arc welding (SAW): prinsip; flux; produktivitas tinggi) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi yang memuat submerged arc welding (SAW): prinsip: diketahui dan ditanyakan ditulis lebih dulu, pakem posisi las 1G sampai 6G menaikkan kesulitan diterapkan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada submerged arc welding (SAW): prinsip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem GTAW presisi; inklusi tungsten adalah cacat khasnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendasari pengendalian otomatis kepala traktor (Bab 6B) dan mengacu pada AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona terpengaruh panas (HAZ) berubah sifatnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba menyetel arus langsung dari kenop tegangan sumber daya CV sehingga menimbulkan lonjakan lebar manik tanpa peningkatan penetrasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>B. Karakteristik Constant Current (CC) untuk kawat besar dan arus tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji karakteristik constant current (cc) untuk kawat besar dan arus tinggi secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai submerged arc welding (SAW): prinsip — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis sumber daya berkarakteristik menurun (drooping) yang dipasangkan dengan pengumpan kawat peka tegangan (voltage-sensing wire feeder).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam submerged arc welding (SAW): prinsip dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menganalisis sumber daya berkarakteristik menurun (drooping) yang dipasangkan dengan pengumpan kawat peka tegangan (voltage-sensing wire feeder).</li>
+
+    <li>Parameter dan konsep kunci: Kurva statis V-I menurun tajam; pengontrol umpan kawat umpan balik tegangan; stabilitas penetrasi pada arus &gt; 800 A..</li>
+
+    <li>Penerapan operasional dan verifikasi: Atur arus I langsung pada sumber daya dan kendalikan tegangan U melalui sensitivitas WFS.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kurva statis V-I menurun tajam; pengontrol umpan kawat umpan balik tegangan; stabilitas penetrasi pada arus &gt; 800 A.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Atur arus I langsung pada sumber daya dan kendalikan tegangan U melalui sensitivitas WFS; terapkan pada kawat Ø ≥ 4,8 mm, pelat tebal, dan pengelasan arus besar hingga 1200–1500 A.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi yang memuat submerged arc welding (SAW): prinsip: diketahui dan ditanyakan ditulis lebih dulu, pakem WPS dan PQR mengikat parameter las yang sah diterapkan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada submerged arc welding (SAW): prinsip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pengelasan bejana tekan Ø 5,0 mm dengan I = 950 A, mode CC memastikan arus panas konstan meski permukaan pelat bergelombang 4 mm, sementara motor feeder otomatis menyesuaikan kecepatan kawat. Latihan: bandingkan risiko burn-through mode CC vs CV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup rangkaian elektronika daya internal inverter atau skema PCB.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem zona terpengaruh panas (HAZ) berubah sifatnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berpasangan dengan analisis stick-out (Bab 1D) dan instalasi kolom-boom (Bab 7A); merujuk ke AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang motor wire feeder kecepatan konstan biasa pada sumber daya CC yang mengakibatkan kawat menempel di pelat atau terbakar ke contact tip.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>C. Inverter digital dan AC gelombang kotak (square-wave AC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji inverter digital dan ac gelombang kotak (square-wave ac) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pada akhir subbab, pembaca sanggup membedakan submerged arc welding (SAW): prinsip dari flux dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
+  <p>Mengevaluasi keuntungan efisiensi energi, faktor daya, pengendalian frekuensi (30–200 Hz), dan pengaturan rasio balance polaritas EN/EP pada inverter SAW modern.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai submerged arc welding (SAW): prinsip dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Mengevaluasi keuntungan efisiensi energi, faktor daya, pengendalian frekuensi (30–200 Hz), dan pengaturan rasio balance polaritas EN/EP pada inverter SAW modern.</li>
+
+    <li>Parameter dan konsep kunci: Frekuensi AC f (Hz); persentase balance (% EP vs % EN); offset arus.</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan waveform balance 50%–70% EN saat membutuhkan laju deposisi maksimum dan 50%–70% EP saat membutuhkan penetrasi akar lebih dalam tanpa memicu arc blow magnetik.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Frekuensi AC f (Hz); persentase balance (% EP vs % EN); offset arus; efisiensi konversi listrik (η_el &gt; 88%); faktor daya (cos φ &gt; 0,95).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi bertumpu pada pakem kelompok ini: WPS dan PQR mengikat parameter las yang sah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan waveform balance 50%–70% EN saat membutuhkan laju deposisi maksimum dan 50%–70% EP saat membutuhkan penetrasi akar lebih dalam tanpa memicu arc blow magnetik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diambil kasus yang memuat submerged arc welding (SAW): prinsip, lalu submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dikerjakan mengikuti pakem posisi las 1G sampai 6G menaikkan kesulitan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data submerged arc welding (SAW): prinsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga submerged arc welding (SAW): prinsip, flux, produktivitas tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Unit inverter AC/DC 1000 A menurunkan konsumsi daya reaktif pabrik sebesar ~28% dibandingkan trafo-penyearah SCR generasi lama pada output beban 750 A / 32 V. Latihan: hitung penghematan energi tahunan untuk 2000 jam busur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Topik harmonisa jaringan listrik skala gardu induk berada di ranah Teknik Kelistrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan mekanisme di balik submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan pakem cacat: porositas, undercut, fusi tak sempurna; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas opsi polaritas Bab 1C dan mendasari sistem monitoring digital IoT di Bab 17C sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah parameter balance/offset pada mesin inverter tanpa merekamnya pada instruksi kerja WPS yang terukur.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penentuan kapasitas duty cycle dan ukuran kabel daya berat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji penentuan kapasitas duty cycle dan ukuran kabel daya berat secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung rating duty cycle yang dibutuhkan pada operasi SAW kontinu serta menentukan luas penampang kabel las untuk meminimalkan jatuh tegangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menghitung rating duty cycle yang dibutuhkan pada operasi SAW kontinu serta menentukan luas penampang kabel las untuk meminimalkan jatuh tegangan.</li>
+
+    <li>Parameter dan konsep kunci: Duty cycle DC (%) pada siklus 10 menit; arus maksimum rating I_r; arus operasi I_op.</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan persamaan I_op,maks = I_r · √(DC_r / DC_op).</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Duty cycle DC (%) pada siklus 10 menit; arus maksimum rating I_r; arus operasi I_op; resistansi kabel R_c (Ω/m); jatuh tegangan ΔV = 2·I·L·R_c.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan persamaan I_op,maks = I_r · √(DC_r / DC_op); untuk operasi SAW otomatis berdurasi panjang wajib dipilih rating 100% duty cycle; batasi jatuh tegangan total kabel primer/sekunder ≤ 2–3 V.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mesin 1000 A pada 60% duty cycle hanya aman dipakai kontinu (100%) pada I = 1000 × √0,60 ≈ 775 A. Untuk arus kontinu 900 A, wajib menggunakan sumber daya 1000–1250 A @ 100% DC. Latihan: tentukan ukuran kabel Cu untuk jarak 25 m pada 900 A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Standar instalasi proteksi panel utama mengacu pada kode kelistrikan lokal (PUIL/NEC) yang tidak diuraikan penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjamin keandalan operasi berkelanjutan pada traktor (Bab 6B) dan kolom-boom (Bab 7A); mengacu pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan sambungan kabel kendor atau klem massa berkarat yang memanaskan titik sambungan dan mengganggu pembacaan tegangan busur nyata.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Masalah arc blow magnetik dan teknik mitigasi di arus tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji masalah arc blow magnetik dan teknik mitigasi di arus tinggi secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis penyebab pembelokan busur akibat medan magnet asimetris di tepi pelat dan menerapkan strategi penempatan klem massa atau peralihan ke AC.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Mendiagnosis penyebab pembelokan busur akibat medan magnet asimetris di tepi pelat dan menerapkan strategi penempatan klem massa atau peralihan ke AC.</li>
+
+    <li>Parameter dan konsep kunci: Distribusi rapat fluks magnet B; arus kritis munculnya arc blow (umumnya &gt; 600 A DC); konfigurasi kabel massa ganda (split ground)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Terapkan urutan mitigasi: (1) arahkan pengelasan menjauhi klem massa, (2) pasang run-on/run-off tabs, (3) bagi kabel massa secara simetris di kedua ujung benda kerja, dan (4) beralih ke AC bila masalah berlanjut.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Distribusi rapat fluks magnet B; arus kritis munculnya arc blow (umumnya &gt; 600 A DC); konfigurasi kabel massa ganda (split ground).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan urutan mitigasi: (1) arahkan pengelasan menjauhi klem massa, (2) pasang run-on/run-off tabs, (3) bagi kabel massa secara simetris di kedua ujung benda kerja, dan (4) beralih ke AC bila masalah berlanjut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada penyambungan pelat girder 20 m pada DCEP 850 A, penambahan pelat run-off 300 mm dan klem massa simetris menurunkan cacat undercut tepi dari 18% panjang las menjadi &lt; 1%. Latihan: buat skema penempatan klem massa untuk las tangki silinder.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis medan elektromagnetik elemen hingga 3D berada di luar ruang lingkup operasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 dan mengaitkan masalah tegangan/arus dengan defect prevention di Bab 13D; sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan klem massa tunggal tepat di ujung start pengelasan pada baja tebal sehingga busur terdorong ke belakang dan merusak bentuk manik.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h2></summary>
+<summary><h2>Bab 6: Komponen Kepala Las, Wire Feeder, Traktor, dan Penanganan Fluks</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah; Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem; Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem; Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan perangkat keras inti SAW mekanis: mekanisme pengumpan kawat, contact tip, traktor jalan, serta unit penyalur dan vakum pemulihan fluks.</p>
 
   <details>
-  <summary><h3>A. Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah</h3></summary>
+  <summary><h3>A. Sistem pengumpan kawat (wire feeder) dan roda penggerak</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji sistem pengumpan kawat (wire feeder) dan roda penggerak secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las robotik sekilas (integrasi → rumpun Robotika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis torsi motor, konfigurasi drive roll 2-roda vs 4-roda, serta pelurus kawat (wire straightener) agar umpan kawat bebas selip.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme las robotik sekilas (integrasi → rumpun Robotika dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Menganalisis torsi motor, konfigurasi drive roll 2-roda vs 4-roda, serta pelurus kawat (wire straightener) agar umpan kawat bebas selip.</li>
+
+    <li>Parameter dan konsep kunci: Kecepatan umpan kawat WFS (m/min); gaya jepit drive roll; radius kelengkungan keluar straightener.</li>
+
+    <li>Penerapan operasional dan verifikasi: Pilih roda beralur V-groove untuk kawat pejal keras dan U-groove untuk kawat lunak/metal-cored.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Istilah penyusunnya — las robotik sekilas (integrasi → rumpun Robotika; sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kecepatan umpan kawat WFS (m/min); gaya jepit drive roll; radius kelengkungan keluar straightener; encoder tachometer umpan balik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih roda beralur V-groove untuk kawat pejal keras dan U-groove untuk kawat lunak/metal-cored; kalibrasi straightener agar ujung kawat berputar dalam lingkaran ≤ 15 mm sebelum masuk contact tip.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem posisi las 1G sampai 6G menaikkan kesulitan diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Penyesuaian gaya tekan drive roll berlebih pada kawat Ø 4,0 mm menyebabkan pipih (ovalization) dan selip arus di contact tip hingga 180 mm/min fluktuasi WFS. Latihan: susun prosedur kalibrasi kecepatan WFS dengan tachometer genggam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail perancangan motor DC/servo internal berada di ranah Mekatronika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, las robotik sekilas (integrasi → rumpun Robotika dan Sistem meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem suhu interpass dijaga sesuai prosedur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berinteraksi langsung dengan sifat fisik kawat di Bab 4C dan kontrol digital di Bab 6B sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMAW serbaguna untuk konstruksi dan perbaikan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengencangkan tekanan roller secara maksimal sehingga serpihan logam menyumbat liner dan memicu ketidakstabilan busur.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>B. Traktor SAW otomatis: stabilitas jalur dan penjejakan alur</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji traktor saw otomatis: stabilitas jalur dan penjejakan alur secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pada akhir subbab, pembaca sanggup membedakan las robotik sekilas (integrasi → rumpun Robotika dari sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
+  <p>Mengkaji anatomi traktor SAW portabel (rail-mounted vs self-guided), toleransi kecepatan jalan, dan mekanisme roda pemandu alur (guide wheels).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok kegagalan model las robotik sekilas (integrasi → rumpun Robotika pada subbab ini</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Mengkaji anatomi traktor SAW portabel (rail-mounted vs self-guided), toleransi kecepatan jalan, dan mekanisme roda pemandu alur (guide wheels).</li>
+
+    <li>Parameter dan konsep kunci: Kecepatan jalan v (mm/min); deviasi kelurusan jalur (± mm/m); akurasi posisi kawat terhadap sumbu kampuh (± 0,5 mm)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Atur roda pemandu mekanis tepat di depan corong fluks agar kawat mengikuti alur.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kecepatan jalan v (mm/min); deviasi kelurusan jalur (± mm/m); akurasi posisi kawat terhadap sumbu kampuh (± 0,5 mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Atur roda pemandu mekanis tepat di depan corong fluks agar kawat mengikuti alur; uji kecepatan jalan aktual dengan stopwatch pada lintasan 1000 mm tanpa busur sebelum pengelasan produksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem SMAW serbaguna untuk konstruksi dan perbaikan diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Traktor yang melaju pada 500 mm/min tanpa pemeriksaan rel mengalami deviasi 3 mm sepanjang 4 m, memicu lack of sidewall fusion. Dengan rel pemandu magnetik, deviasi turun ke &lt; 0,4 mm. Latihan: buat SOP dry-run traktor untuk sambungan pelat dek kapal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sensor penglihatan laser 3D aktif untuk pelacakan otomatis dibahas tersendiri di Bab 7D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme las robotik sekilas (integrasi → rumpun Robotika dan Sistem langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem GTAW presisi; inklusi tungsten adalah cacat khasnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pada akhir subbab, pembaca sanggup membedakan las robotik sekilas (integrasi → rumpun Robotika dari sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggabungkan catu daya (Bab 5A) dengan eksekusi multi-lintasan pelat panjang (Bab 11B) sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cacat: porositas, undercut, fusi tak sempurna); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengandalkan angka dial potensiometer traktor tanpa memverifikasi kecepatan linier aktual akibat perubahan beban kabel tarik.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>C. Hopper fluks, katup distribusi, dan sistem pemulihan vakum</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji hopper fluks, katup distribusi, dan sistem pemulihan vakum secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las robotik sekilas (integrasi → rumpun Robotika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang suplai fluks gravitasi/bertekanan dan sistem pemulihan vakum siklon yang memisahkan terak kasar dan debu halus secara kontinu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Merancang suplai fluks gravitasi/bertekanan dan sistem pemulihan vakum siklon yang memisahkan terak kasar dan debu halus secara kontinu.</li>
+
+    <li>Parameter dan konsep kunci: Kapasitas hopper (kg); tekanan udara pemanas/transportasi (bar); suhu pemanas hopper (°C).</li>
+
+    <li>Penerapan operasional dan verifikasi: Pastikan corong fluks berada tepat mengelilingi kawat (concentric delivery) sehingga tinggi timbunan merata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kapasitas hopper (kg); tekanan udara pemanas/transportasi (bar); suhu pemanas hopper (°C); filter pemisah debu (bag filter).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan corong fluks berada tepat mengelilingi kawat (concentric delivery) sehingga tinggi timbunan merata; atur jarak nozel vakum minimal 350–500 mm di belakang busur agar terak sudah cukup membeku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Unit vakum terlalu dekat (150 mm) menyedot fluks cair dan menghasilkan permukaan manik berkerut serta porositas. Pemunduran ke 450 mm menjaga permukaan mulus dan suhu terak tetap terkendali. Latihan: hitung kapasitas hopper minimum untuk 1 jam busur kontinu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aspek perancangan kipas sentrifugal dan ducting industri dibahas pada disiplin Termofluida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las robotik sekilas (integrasi → rumpun Robotika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem suhu interpass dijaga sesuai prosedur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las robotik sekilas (integrasi → rumpun Robotika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem untuk dipakai pada bab berikutnya, "Model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SMAW serbaguna untuk konstruksi dan perbaikan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
+  <p>Terhubung langsung dengan rasio konsumsi dan saringan fluks pada Bab 2E serta ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem posisi las 1G sampai 6G menaikkan kesulitan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai udara tekan bengkel yang mengandung oli dan air untuk sistem dorong fluks tanpa air dryer sehingga menaikkan kadar hidrogen difusibel.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Desain contact tip, pendinginan air, dan isolasi termal kepala las</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji desain contact tip, pendinginan air, dan isolasi termal kepala las secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih material paduan tembaga (Cu-Cr-Zr) dan sistem pendinginan aktif untuk operasi arus ekstrem (&gt; 800 A) berdurasi panjang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Memilih material paduan tembaga (Cu-Cr-Zr) dan sistem pendinginan aktif untuk operasi arus ekstrem (&gt; 800 A) berdurasi panjang.</li>
+
+    <li>Parameter dan konsep kunci: Diameter lubang dalam contact tip (+0,1–0,2 mm di atas d_w); laju alir air pendingin (L/min); temperatur keluar maksimum air (≤ 45 °C)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Inspeksi keausan ovalitas lubang tip tiap 4–8 jam busur kontinu.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diameter lubang dalam contact tip (+0,1–0,2 mm di atas d_w); laju alir air pendingin (L/min); temperatur keluar maksimum air (≤ 45 °C).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Inspeksi keausan ovalitas lubang tip tiap 4–8 jam busur kontinu; ganti contact tip bila celah melonggar &gt; 0,3 mm atau terjadi percikan lengket (arcing inside tip) yang mengacaukan CTWD.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada arus kontinu 1000 A, penggunaan contact tip tembaga murni bertahan ~12 jam busur, sedangkan tip Cu-Cr-Zr tahan aus mencapai ~38 jam dengan penurunan deviasi titik busur. Latihan: hitung jadwal pergantian tip untuk lini dua shift.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup simulasi CFD aliran pendingin internal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan pemanasan Joule (Bab 1D) dengan keandalan peralatan otomasi (Bab 7A) sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengoperasikan kepala las arus besar tanpa memeriksa sumbatan air pendingin hingga isolator kepala las meleleh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sistem kontrol lokal, tombol start-stop, dan fitur crater-fill</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji sistem kontrol lokal, tombol start-stop, dan fitur crater-fill secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan fungsi slope-in (soft start), run-in speed, burnback time, dan pengisian kawah (crater fill) untuk menutup ujung manik bebas cacat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Memanfaatkan fungsi slope-in (soft start), run-in speed, burnback time, dan pengisian kawah (crater fill) untuk menutup ujung manik bebas cacat.</li>
+
+    <li>Parameter dan konsep kunci: Waktu burnback (ms); tegangan/arus crater fill; jarak delay pergerakan traktor (start delay).</li>
+
+    <li>Penerapan operasional dan verifikasi: Program urutan siklus: (1) buka katup fluks 1–2 s lebih awal, (2) nyalakan busur di kecepatan run-in lambat, (3) aktifkan gerak traktor setelah kolam terbentuk, (4) turunkan arus secara bertahap pada akhir lintasan.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu burnback (ms); tegangan/arus crater fill; jarak delay pergerakan traktor (start delay); waktu dwell akhir.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Program urutan siklus: (1) buka katup fluks 1–2 s lebih awal, (2) nyalakan busur di kecepatan run-in lambat, (3) aktifkan gerak traktor setelah kolam terbentuk, (4) turunkan arus secara bertahap pada akhir lintasan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tanpa siklus crater-fill 2 detik (penurunan 750 A ke 350 A), ujung alur mengalami retak bintang sepanjang 14 mm yang wajib dipotong. Penambahan slope-out menghilangkannya 100%. Latihan: rancang diagram waktu (timing chart) untuk start/stop SAW.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Arsitektur PLC dan SCADA lini pabrik penuh dibahas pada Bab 7E.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dan menjadi input bagi pencegahan cacat awal/akhir pada Bab 13D serta AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan arus secara mendadak sambil membiarkan traktor berhenti sehingga meninggalkan cekungan dalam dan retak kawah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h2></summary>
+<summary><h2>Bab 7: Otomatisasi Berat: Kolom-Boom, Positioner, dan Pelacakan Alur</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui besaran penentu dan hubungan dasar submerged arc welding (SAW): prinsip, flux, produktivitas tinggi; Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah; Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata; Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas infrastruktur mekanisasi skala pabrik berat untuk fabrikasi pipa, bejana tekan, menara turbin angin, dan girder jembatan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>A. Konfigurasi kolom-boom (column and boom manipulator)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji konfigurasi kolom-boom (column and boom manipulator) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis ruang lingkup jangkauan horizontal/vertikal, kekakuan lendutan ujung boom, dan stabilitas kecepatan konstan pada lengan manipulator.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok hubungan dasar submerged arc welding (SAW): prinsip pada subbab ini</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Menganalisis ruang lingkup jangkauan horizontal/vertikal, kekakuan lendutan ujung boom, dan stabilitas kecepatan konstan pada lengan manipulator.</li>
+
+    <li>Parameter dan konsep kunci: Tinggi kerja H_m (m); panjang jangkauan boom L_b (m); defleksi izin ujung boom (mm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Verifikasi kekakuan mekanis boom saat terbentang penuh: jaga simpangan vertikal ≤ ±0,5 mm selama lintas kerja.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tinggi kerja H_m (m); panjang jangkauan boom L_b (m); defleksi izin ujung boom (mm); beban maksimum kepala las + hopper (kg).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi kekakuan mekanis boom saat terbentang penuh: jaga simpangan vertikal ≤ ±0,5 mm selama lintas kerja; tambahkan penyangga kabel fleksibel agar tidak menarik ujung boom.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi yang memuat submerged arc welding (SAW): prinsip: diketahui dan ditanyakan ditulis lebih dulu, pakem SMAW serbaguna untuk konstruksi dan perbaikan diterapkan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada submerged arc welding (SAW): prinsip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Manipulator 5 m × 5 m dengan beban kepala ganda 120 kg mengalami lendutan ujung 4,2 mm saat tidak dikompensasi; kalibrasi counter-weight dan panduan linear memangkasnya menjadi 0,6 mm. Latihan: pilih ukuran boom untuk mengelas internal tangki Ø 3,5 m sepanjang 8 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan elemen hingga rangka baja manipulator tidak dibahas rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi meletakkan bekal bagi seluruh rangkaian model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ke depan, hasilnya diteruskan ke "Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memanfaatkan kepala las dari Bab 6 dan berpasangan dengan rotator/turning roll di Bab 7B; merujuk AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cacat: porositas, undercut, fusi tak sempurna); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjalankan manipulator tanpa memeriksa leveling lantai sehingga kelengkungan jalur merusak konsistensi CTWD.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah</h3></summary>
+  <summary><h3>B. Rotator pipa dan welding turning roll untuk sambungan melingkar</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji rotator pipa dan welding turning roll untuk sambungan melingkar secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kecepatan rotasi tangki/pipa agar kecepatan linier pengelasan (surface speed) konstan di berbagai diameter dan menjaga stabilitas geseran aksial (anti-drift).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme submerged arc welding (SAW): prinsip dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menghitung kecepatan rotasi tangki/pipa agar kecepatan linier pengelasan (surface speed) konstan di berbagai diameter dan menjaga stabilitas geseran aksial (anti-drift).</li>
+
+    <li>Parameter dan konsep kunci: Diameter luar OD (mm); kecepatan sudut ω (rpm); kecepatan permukaan v = π · OD · ω (mm/min).</li>
+
+    <li>Penerapan operasional dan verifikasi: Hitung kecepatan putar ω = v / (π · OD).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diameter luar OD (mm); kecepatan sudut ω (rpm); kecepatan permukaan v = π · OD · ω (mm/min); offset posisi busur dari puncak jam 12 (20–50 mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung kecepatan putar ω = v / (π · OD); posisikan elektroda sedikit mendahului puncak jam 12 (arah naik/uphill offset) agar terak cair tidak mengalir ke depan kolam las.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk bejana Ø 2400 mm dengan target v = 600 mm/min, kecepatan putar adalah 600 / (π × 2400) = 0,080 rpm (1 putaran = 12,57 menit), dengan offset elektroda 35 mm sebelum titik puncak. Latihan: hitung ω untuk pipa Ø 800 mm dengan v = 500 mm/min.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Topik pengelasan pipa orbital GTAW berdiameter kecil dibahas terpisah pada Buku 42.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem cacat: porositas, undercut, fusi tak sempurna; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
+  <p>Menyediakan data pergerakan untuk prosedur sambungan melingkar (Bab 12A) dan selaras dengan ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suhu interpass dijaga sesuai prosedur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menempatkan kawat tepat melewati puncak jam 12 sehingga kolam las mengalir deras menuruni lereng dan membentuk manik cembung tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata</h3></summary>
+  <summary><h3>C. Welding positioner meja putar dan tilting untuk sambungan fillet</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji welding positioner meja putar dan tilting untuk sambungan fillet secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pada akhir subbab, pembaca sanggup membedakan submerged arc welding (SAW): prinsip dari flux dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
+  <p>Menggunakan meja putar miring 45° untuk mengubah pengelasan fillet posisi horizontal (2F) menjadi datar (1F) yang jauh lebih produktif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan submerged arc welding (SAW): prinsip dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Menggunakan meja putar miring 45° untuk mengubah pengelasan fillet posisi horizontal (2F) menjadi datar (1F) yang jauh lebih produktif.</li>
+
+    <li>Parameter dan konsep kunci: Kapasitas beban meja (ton); pusat gravitasi eksentrik (eccentricity e); torsi miring T = m·g·e (N·m).</li>
+
+    <li>Penerapan operasional dan verifikasi: Cek amplop beban (load rating chart) positioner sebelum menjepit komponen berat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kapasitas beban meja (ton); pusat gravitasi eksentrik (eccentricity e); torsi miring T = m·g·e (N·m); sudut kemiringan optimal 45°.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek amplop beban (load rating chart) positioner sebelum menjepit komponen berat; putar benda kerja agar sumbu simetri fillet berada tepat di bidang datar sehingga arus bisa dinaikkan 25%–40%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem posisi las 1G sampai 6G menaikkan kesulitan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan mengubah posisi fillet 2F ke 1F pada meja miring 45°, ukuran kaki las 10 mm dapat dicapai dalam satu lintasan tunggal pada 680 A dibanding dua lintasan terpisah pada 480 A. Latihan: hitung torsi untuk flens 800 kg dengan jarak CG 300 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain hidrolik pengunci meja positioner berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
+  <p>Meningkatkan kapabilitas penerapan AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel) untuk sambungan stiffener struktural. <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SMAW serbaguna untuk konstruksi dan perbaikan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melebihi batas torsi eksentrik positioner sehingga menimbulkan slip roda gigi dan membahayakan keselamatan operator.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>D. Sistem pelacakan alur (seam tracking): taktil mekanis vs sensor laser</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji sistem pelacakan alur (seam tracking): taktil mekanis vs sensor laser secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan keandalan probe taktil elektro-mekanis dan sensor triangulasi laser optik dalam mengoreksi ketidaklurusan potongan pelat secara waktu nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; kerangka kerja terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Membandingkan keandalan probe taktil elektro-mekanis dan sensor triangulasi laser optik dalam mengoreksi ketidaklurusan potongan pelat secara waktu nyata.</li>
+
+    <li>Parameter dan konsep kunci: Resolusi pembacaan (± mm); waktu tunda (lag distance) antara sensor dan busur; batas toleransi debu/fluks.</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan probe taktil pada alur V/U yang dalam dan bersih.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Unsur istilah yang menyusunnya (submerged arc welding (SAW): prinsip; flux; produktivitas tinggi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Resolusi pembacaan (± mm); waktu tunda (lag distance) antara sensor dan busur; batas toleransi debu/fluks; mekanisme sumbu koreksi X-Z.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan probe taktil pada alur V/U yang dalam dan bersih; gunakan sensor laser non-kontak untuk kecepatan tinggi atau kampuh sempit, dengan menempatkan pelindung udara (air knife) agar asap/fluks tidak mengaburkan lensa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem WPS dan PQR mengikat parameter las yang sah pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada jalur produksi pelat pipa spiral berkecepatan 1,8 m/min, sensor laser terintegrasi sumbu servo mempertahankan posisi kawat dalam toleransi ±0,25 mm meski terjadi pergeseran tepi pelat 4 mm. Latihan: susun perbandingan biaya-manfaat sensor untuk bengkel fabrikasi sedang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemrograman algoritma visi komputer pengolahan citra berada di ranah Ilmu Komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem posisi las 1G sampai 6G menaikkan kesulitan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
+  <p>Menutup kelemahan deviasi mekanis traktor (Bab 6B) dan mendukung pengelasan multi-kawat tandem (Bab 8A); mengacu AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasang sensor terlalu jauh di depan busur tanpa kalibrasi jarak kompensasi tunda sehingga koreksi motor terjadi pada segmen yang salah.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>E. Integrasi PLC, interlock keselamatan, dan antarmuka sel otomatis</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji integrasi plc, interlock keselamatan, dan antarmuka sel otomatis secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil submerged arc welding (SAW): prinsip dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang logika pengamanan otomatis (interlock) antara gerakan boom, rotasi pipa, suplai fluks, dan tirai penghenti darurat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai submerged arc welding (SAW): prinsip dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Merancang logika pengamanan otomatis (interlock) antara gerakan boom, rotasi pipa, suplai fluks, dan tirai penghenti darurat.</li>
+
+    <li>Parameter dan konsep kunci: Emergency stop (E-stop) kategori 0/1; batas limit switch; sinyal interlock arc-on / motion-enable.</li>
+
+    <li>Penerapan operasional dan verifikasi: Terapkan hierarki interlock wajib: gerakan boom/rotator hanya aktif jika izin keselamatan terpenuhi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Emergency stop (E-stop) kategori 0/1; batas limit switch; sinyal interlock arc-on / motion-enable; integrasi log data WPS digital.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan hierarki interlock wajib: gerakan boom/rotator hanya aktif jika izin keselamatan terpenuhi; busur mati otomatis saat kecepatan putar turun di bawah ambang aman atau stok fluks hopper kritis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Penambahan interlock aliran fluks mencegah 100% kejadian burn-through akibat kehabisan fluks saat operator memantau dua kepala las sekaligus di shift malam. Latihan: gambar blok diagram interlock dasar untuk sel kolom-boom + turning roll.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan protokol keamanan siber jaringan industri dibahas di ranah Keamanan Sistem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk submerged arc welding (SAW): prinsip, flux, produktivitas tinggi untuk dipakai pada bab berikutnya, "Mekanisme di balik wire feeder dan traktor SAW". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
+  <p>Menjadi jembatan menuju pengelasan robotik integratif (Bab 17) dan menutup Bab 7; selaras dengan standar keselamatan mesin. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membypass limit switch atau sensor aliran fluks demi mengejar target output harian yang berujung kerusakan alat fatal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik wire feeder dan traktor SAW</h2></summary>
+<summary><h2>Bab 8: Varian Produktivitas Tinggi: Tandem, Twin-Wire, dan Strip Cladding</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui besaran penentu dan hubungan dasar wire feeder dan traktor SAW; Mekanisme wire feeder dan traktor SAW langkah demi langkah; Bukti, data, dan contoh pendukung wire feeder dan traktor SAW; Salah tafsir yang lazim mengenai wire feeder dan traktor SAW. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik wire feeder dan traktor SAW sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas teknologi SAW multi-elektroda untuk memaksimalkan tonase deposisi pada pabrik pipa, kapal, menara angin, dan pelapisan tahan korosi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar wire feeder dan traktor SAW</h3></summary>
+  <summary><h3>A. SAW tandem dua kawat (single pool) dan multi-wire</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji saw tandem dua kawat (single pool) dan multi-wire secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian mekanisme di balik wire feeder dan traktor SAW. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai wire feeder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis penempatan dua hingga empat kawat berurutan sepanjang sumbu alur dengan catu daya terpisah untuk mendongkrak kecepatan las hingga 2–3 kali lipat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik wire feeder dan traktor SAW</li>
-    <li>Pokok hubungan dasar wire feeder pada subbab ini</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Menganalisis penempatan dua hingga empat kawat berurutan sepanjang sumbu alur dengan catu daya terpisah untuk mendongkrak kecepatan las hingga 2–3 kali lipat.</li>
+
+    <li>Parameter dan konsep kunci: Lead electrode (DCEP, penetrasi); trail electrode (AC, pelebaran &amp; perataan manik); jarak antar kawat s (15–30 mm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Atur kawat depan pada DCEP untuk penetrasi akar dan kawat belakang pada AC dengan arus sedikit lebih rendah guna membentuk profil manik mulus bebas undercut tanpa memicu interferensi medan magnet.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Unsur istilah yang menyusunnya (wire feeder; traktor SAW) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik wire feeder dan traktor SAW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Lead electrode (DCEP, penetrasi); trail electrode (AC, pelebaran &amp; perataan manik); jarak antar kawat s (15–30 mm); sudut tarik/dorong (5°–15°).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Atur kawat depan pada DCEP untuk penetrasi akar dan kawat belakang pada AC dengan arus sedikit lebih rendah guna membentuk profil manik mulus bebas undercut tanpa memicu interferensi medan magnet.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sistem tandem DCEP 800 A + AC 650 A pada jarak 22 mm mencapai laju deposisi ~21 kg/jam dan kecepatan 1,35 m/min pada sambungan pelat 25 mm, dibanding ~10 kg/jam pada kawat tunggal. Latihan: atur ulang polaritas dan jarak untuk mengurangi tinggi mahkota.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik wire feeder dan traktor SAW. Ruang subbab berikutnya ("Mekanisme wire feeder dan traktor SAW langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konfigurasi 4–5 kawat khusus lini pipa LSAW skala besar hanya disinggung prinsipnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, wire feeder dan traktor SAW meletakkan bekal bagi seluruh rangkaian mekanisme di balik wire feeder dan traktor SAW. Ke depan, hasilnya diteruskan ke "Mekanisme wire feeder dan traktor SAW langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WPS dan PQR mengikat parameter las yang sah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengembangkan sistem kawat tunggal (Bab 2A) dan memanfaatkan kurva AC square-wave (Bab 5C) sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada wire feeder dan traktor SAW ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMAW serbaguna untuk konstruksi dan perbaikan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengoperasikan dua kawat DC bersebelahan terlalu rapat sehingga kedua busur saling tarik-menarik atau menolak (magnetic interference).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme wire feeder dan traktor SAW langkah demi langkah</h3></summary>
+  <summary><h3>B. Sinkronisasi fasa Scott-T pada konfigurasi AC-AC</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji sinkronisasi fasa scott-t pada konfigurasi ac-ac secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian mekanisme di balik wire feeder dan traktor SAW. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai wire feeder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan pengaturan selisih fasa 90° antara dua sumber daya AC menggunakan transformator Scott-T atau sinkronisasi digital inverter.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme wire feeder dalam mekanisme di balik wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Menjelaskan pengaturan selisih fasa 90° antara dua sumber daya AC menggunakan transformator Scott-T atau sinkronisasi digital inverter.</li>
+
+    <li>Parameter dan konsep kunci: Sudut beda fasa θ_p (ideal 90°–120°); kestabilan kolam las panjang; interferensi busur elektrodinamika..</li>
+
+    <li>Penerapan operasional dan verifikasi: Verifikasi hubungan beda fasa saat komisioning dengan osiloskop/power analyzer.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Istilah penyusunnya — wire feeder; traktor SAW — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik wire feeder dan traktor SAW. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sudut beda fasa θ_p (ideal 90°–120°); kestabilan kolam las panjang; interferensi busur elektrodinamika.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi hubungan beda fasa saat komisioning dengan osiloskop/power analyzer; pertahankan arus puncak bergantian sehingga satu busur tetap aktif ketika busur lain melintasi titik nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada tandem pipa baja X70, pergeseran fasa dari 0° (saling tolak) ke 90° memangkas percikan di bawah fluks dan menghasilkan keseragaman penetrasi dengan variasi kedalaman &lt; 0,8 mm. Latihan: identifikasi gejala gangguan fasa dari profil makro.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik wire feeder dan traktor SAW. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar wire feeder dan traktor SAW") dan subbab berikutnya ("Bukti, data, dan contoh pendukung wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persamaan rangkaian transformator Scott-T 3-fasa ke 2-fasa secara detail dibahas pada disiplin Teknik Kelistrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas materi AC inverter Bab 5C dan dikaitkan dengan QW-410.10/410.15 pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada wire feeder dan traktor SAW ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona terpengaruh panas (HAZ) berubah sifatnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan verifikasi urutan fasa kabel saat instalasi ulang mesin sehingga dua kawat bekerja saling berlawanan arah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung wire feeder dan traktor SAW</h3></summary>
+  <summary><h3>C. SAW twin-wire (dua kawat sejajar satu sumber daya)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji saw twin-wire (dua kawat sejajar satu sumber daya) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian mekanisme di balik wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan susunan dua kawat kecil berdampingan yang disuplai satu catu daya untuk memperlebar jembatan kolam las (bridging) pada celah fit-up buruk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam mekanisme di balik wire feeder dan traktor SAW</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung wire feeder pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Membandingkan susunan dua kawat kecil berdampingan yang disuplai satu catu daya untuk memperlebar jembatan kolam las (bridging) pada celah fit-up buruk.</li>
+
+    <li>Parameter dan konsep kunci: Jarak sejajar antar kawat (8–12 mm); diameter kawat kecil (2,0–2,4 mm); orientasi sejajar (tandem-twin) vs melintang (transverse-twin)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan transverse-twin bila celah akar bervariasi (gap bridging) dan tandem-twin untuk kecepatan deposisi tinggi dengan penetrasi terkendali.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: wire feeder dan traktor SAW dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (wire feeder; traktor SAW) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik wire feeder dan traktor SAW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jarak sejajar antar kawat (8–12 mm); diameter kawat kecil (2,0–2,4 mm); orientasi sejajar (tandem-twin) vs melintang (transverse-twin).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada wire feeder dan traktor SAW bertumpu pada pakem kelompok ini: cacat: porositas, undercut, fusi tak sempurna. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal wire feeder dan traktor SAW dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan transverse-twin bila celah akar bervariasi (gap bridging) dan tandem-twin untuk kecepatan deposisi tinggi dengan penetrasi terkendali; total arus terbagi merata ke dua ujung kawat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik wire feeder dan traktor SAW diambil kasus yang memuat wire feeder, lalu wire feeder dan traktor SAW dikerjakan mengikuti pakem posisi las 1G sampai 6G menaikkan kesulitan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data wire feeder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga wire feeder dan traktor SAW harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengganti satu kawat Ø 4,0 mm (650 A) dengan dua kawat Ø 2,4 mm paralel (650 A total) menaikkan rapat arus per kawat sebesar 39% dan memperlebar manik 30%, sangat efektif pada pelat tipis berjarak renggang 3 mm. Latihan: pilih orientasi twin untuk las fillet pelat 10 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme wire feeder dan traktor SAW langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup sistem multi-kawat robotik GMAW.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme wire feeder dan traktor SAW langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan mekanisme di balik wire feeder dan traktor SAW dengan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai wire feeder dan traktor SAW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian mekanisme di balik wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai wire feeder dalam mekanisme di balik wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: wire feeder dan traktor SAW dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (wire feeder; traktor SAW) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik wire feeder dan traktor SAW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada wire feeder dan traktor SAW bertumpu pada pakem kelompok ini: posisi las 1G sampai 6G menaikkan kesulitan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal wire feeder dan traktor SAW dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik wire feeder dan traktor SAW diambil kasus yang memuat wire feeder, lalu wire feeder dan traktor SAW dikerjakan mengikuti pakem GTAW presisi; inklusi tungsten adalah cacat khasnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data wire feeder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga wire feeder dan traktor SAW harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung wire feeder dan traktor SAW") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan mekanisme di balik wire feeder dan traktor SAW dengan pakem SMAW serbaguna untuk konstruksi dan perbaikan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi opsi peningkatan efisiensi Bab 8A dan kontrol fit-up pada Bab 11C; sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada wire feeder dan traktor SAW, kekeliruan khas pembaca adalah tertukar antara wire feeder dan traktor SAW, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai nozzle contact tip tunggal yang aus untuk dua kawat sehingga terjadi pembagian arus timpang dan satu kawat melebur lebih cepat.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan wire feeder dan traktor SAW</h3></summary>
+  <summary><h3>D. SAW strip cladding untuk pelapisan tahan korosi dan aus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji saw strip cladding untuk pelapisan tahan korosi dan aus secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian mekanisme di balik wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguraikan penggunaan elektroda pita datar (strip 30–120 mm) untuk melapisi bagian dalam bejana tekan dengan dilusi sangat rendah (&lt; 10%–12%).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan wire feeder dalam mekanisme di balik wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Menguraikan penggunaan elektroda pita datar (strip 30–120 mm) untuk melapisi bagian dalam bejana tekan dengan dilusi sangat rendah (&lt; 10%–12%).</li>
+
+    <li>Parameter dan konsep kunci: Lebar strip b (mm, tipikal 60 mm); tebal strip (0,5 mm); arus per lebar (10–15 A/mm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Operasikan pada DCEP atau DCEN dengan fluks aglomerasi khusus netral/basa dan kemiringan kecil.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: wire feeder dan traktor SAW dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — WPS dan PQR mengikat parameter las yang sah. Unsur istilah yang menyusunnya (wire feeder; traktor SAW) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik wire feeder dan traktor SAW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Lebar strip b (mm, tipikal 60 mm); tebal strip (0,5 mm); arus per lebar (10–15 A/mm); persentase dilusi (%D target 8%–12%); overlay 309L/316L/Inconel 625.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada wire feeder dan traktor SAW bertumpu pada pakem kelompok ini: suhu interpass dijaga sesuai prosedur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal wire feeder dan traktor SAW dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Operasikan pada DCEP atau DCEN dengan fluks aglomerasi khusus netral/basa dan kemiringan kecil; ukur dilusi melalui analisis kimia unsur Fe, Cr, dan Ni pada kedalaman 1,5 mm di atas permukaan pelat induk.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik wire feeder dan traktor SAW diambil kasus yang memuat wire feeder, lalu wire feeder dan traktor SAW dikerjakan mengikuti pakem GTAW presisi; inklusi tungsten adalah cacat khasnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data wire feeder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga wire feeder dan traktor SAW harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Strip 309L berukuran 60 × 0,5 mm pada 750 A dan 26 V menghasilkan ketebalan lapisan tunggal ~4,5 mm dengan laju deposisi 16 kg/jam dan dilusi Fe hanya ~9,5%, memenuhi batas korosi satu lintasan. Latihan: hitung jumlah lintasan overlap 5 mm untuk melapisi dinding selebar 1,2 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai wire feeder dan traktor SAW") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ketentuan uji korosi intergranular ASTM A262 dibahas pada buku rekayasa korosi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan mekanisme di balik wire feeder dan traktor SAW dengan pakem zona terpengaruh panas (HAZ) berubah sifatnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan konsep dilusi (Bab 2C) dengan variabel overlay khusus QW-254.1 (HFO/CRO) pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada wire feeder dan traktor SAW, kekeliruan khas pembaca adalah tertukar antara wire feeder dan traktor SAW, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menaikkan arus berlebih saat pelapisan sehingga dilusi Fe melonjak di atas 18% dan mengorbankan ketahanan korosi lapisan baja tahan karat.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW</h3></summary>
+  <summary><h3>E. Narrow-gap SAW (NG-SAW) untuk pelat super tebal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji narrow-gap saw (ng-saw) untuk pelat super tebal secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian mekanisme di balik wire feeder dan traktor SAW. Pada akhir subbab, pembaca sanggup membedakan wire feeder dari traktor SAW dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik wire feeder dan traktor SAW.</p>
+  <p>Mengevaluasi desain alur paralel sempit (lebar 16–22 mm) pada pelat setebal 80–300 mm guna menekan tonase logam las dan distorsi residual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam wire feeder dalam mekanisme di balik wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Mengevaluasi desain alur paralel sempit (lebar 16–22 mm) pada pelat setebal 80–300 mm guna menekan tonase logam las dan distorsi residual.</li>
+
+    <li>Parameter dan konsep kunci: Lebar celah kampuh w_g (mm); sudut bevel 0°–2°; teknik penempatan kawat bergeser kiri-kanan (two-pass per layer).</li>
+
+    <li>Penerapan operasional dan verifikasi: Jalankan dua lintasan per lapisan dengan jarak ujung kawat tepat 1–2 mm dari dinding samping menggunakan kontrol laser/taktil.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti wire feeder dan traktor SAW sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — wire feeder; traktor SAW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik wire feeder dan traktor SAW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lebar celah kampuh w_g (mm); sudut bevel 0°–2°; teknik penempatan kawat bergeser kiri-kanan (two-pass per layer); kepala las ramping terisolasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur wire feeder dan traktor SAW diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi wire feeder dan traktor SAW pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jalankan dua lintasan per lapisan dengan jarak ujung kawat tepat 1–2 mm dari dinding samping menggunakan kontrol laser/taktil; pastikan terak terangkat tuntas sebelum lintasan kedua dimulai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus wire feeder dari awal sampai akhir: rumusan soal, penerapan pakem suhu interpass dijaga sesuai prosedur pada wire feeder dan traktor SAW, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data wire feeder yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang wire feeder dan traktor SAW dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada pelat bejana tekan 150 mm, NG-SAW menurunkan volume logam las hingga 62% dibandingkan kampuh double-U konvensional, sekaligus memangkas waktu pengelasan total dari 48 jam menjadi 19 jam. Latihan: rancang toleransi kelurusan alur untuk pelat 120 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik wire feeder dan traktor SAW. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan wire feeder dan traktor SAW") dan subbab berikutnya ("Sintesis sementara mengenai wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengelasan celah sempit menggunakan proses laser-hybrid berada di cakupan Buku 46.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil wire feeder dan traktor SAW sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 8 dan terhubung dengan penghematan biaya volume di Bab 2D serta Bab 16B sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai wire feeder dan traktor SAW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian mekanisme di balik wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai wire feeder dalam mekanisme di balik wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; kerangka kerja terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — wire feeder; traktor SAW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik wire feeder dan traktor SAW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik wire feeder dan traktor SAW untuk dipakai pada bab berikutnya, "Pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem suhu interpass dijaga sesuai prosedur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan fluks berterak keras pada alur sangat sempit sehingga sisa terak terjepit di sudut dinding (slag entrapment) dan memicu penolakan RT/UT.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h2></summary>
+<summary><h2>Bab 9: Metalurgi Las SAW dan Siklus Termal HAZ</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah; Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi; Batas keabsahan dan kegagalan model submerged arc welding (SAW): prinsip, flux, produktivitas tinggi; Salah tafsir yang lazim mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas transfer panas 3D, parameter pendinginan t8/5, transformasi fasa di daerah terpengaruh panas (HAZ), serta pengendalian tegangan sisa.</p>
 
   <details>
-  <summary><h3>A. Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah</h3></summary>
+  <summary><h3>A. Model perpindahan panas Rosenthal dan zona HAZ</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji model perpindahan panas rosenthal dan zona haz secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai submerged arc welding (SAW): prinsip — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan solusi analitis perpindahan panas konduksi pelat tebal (3D) dan tipis (2D) untuk memetakan lebar zona peleburan dan HAZ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme submerged arc welding (SAW): prinsip dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menerapkan solusi analitis perpindahan panas konduksi pelat tebal (3D) dan tipis (2D) untuk memetakan lebar zona peleburan dan HAZ.</li>
+
+    <li>Parameter dan konsep kunci: Konduktivitas termal k (W/m·K); difusivitas termal α (m²/s); suhu lebur T_m (°C).</li>
+
+    <li>Penerapan operasional dan verifikasi: Tentukan apakah kondisi aliran panas termasuk pelat tebal (3D) atau tipis (2D) berdasarkan ketebalan relatif τ.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konduktivitas termal k (W/m·K); difusivitas termal α (m²/s); suhu lebur T_m (°C); suhu awal T_0 (°C); masukan panas E (J/mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi bertumpu pada pakem kelompok ini: SMAW serbaguna untuk konstruksi dan perbaikan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tentukan apakah kondisi aliran panas termasuk pelat tebal (3D) atau tipis (2D) berdasarkan ketebalan relatif τ; hitung lebar isoterm transformasi A_c1 (727 °C) untuk memperkirakan lebar total HAZ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diambil kasus yang memuat submerged arc welding (SAW): prinsip, lalu submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dikerjakan mengikuti pakem GTAW presisi; inklusi tungsten adalah cacat khasnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data submerged arc welding (SAW): prinsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga submerged arc welding (SAW): prinsip, flux, produktivitas tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kenaikan T_0 (preheat) dari 25 °C menjadi 150 °C pada masukan panas E = 2,0 kJ/mm meningkatkan lebar HAZ sekitar 30%–35% sekaligus melambatkan pendinginan logam las secara signifikan. Latihan: identifikasi faktor yang paling efektif mempersempit CGHAZ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simulasi numerik elemen hingga (FEM) non-linier dengan sifat material berubah terhadap suhu dibahas pada literatur lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi meletakkan bekal bagi seluruh rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan pakem posisi las 1G sampai 6G menaikkan kesulitan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memanfaatkan nilai masukan panas E dari Bab 1B dan menjadi input perhitungan waktu pendinginan t8/5 pada Bab 9B. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, kekeliruan khas pembaca adalah tertukar antara submerged arc welding (SAW): prinsip dan flux, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan rumus pelat tebal 3D pada pelat tipis 8 mm sehingga memprediksi laju pendinginan yang jauh lebih cepat dari kenyataan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>B. Waktu pendinginan t8/5 dan prediksi kekerasan martensit</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji waktu pendinginan t8/5 dan prediksi kekerasan martensit secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pada akhir subbab, pembaca sanggup membedakan submerged arc welding (SAW): prinsip dari flux dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
+  <p>Menghitung selang waktu pendinginan antara 800 °C dan 500 °C (t8/5) sebagai parameter penentu pembentukan martensit, bainit, atau ferit acicular.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung submerged arc welding (SAW): prinsip pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Menghitung selang waktu pendinginan antara 800 °C dan 500 °C (t8/5) sebagai parameter penentu pembentukan martensit, bainit, atau ferit acicular.</li>
+
+    <li>Parameter dan konsep kunci: Waktu pendinginan t8/5 (s); faktor geometri sambungan F_2/F_3; karbon ekuivalen CE_IIW atau P_cm.</li>
+
+    <li>Penerapan operasional dan verifikasi: Hitung t8/5 untuk kondisi 3D: t8/5 = (6700 − 5·T_0) · E · (1/(500−T_0) − 1/(800−T_0)) · F_3 (mengikuti EN 1011-2).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Unsur istilah yang menyusunnya (submerged arc welding (SAW): prinsip; flux; produktivitas tinggi) diurai lebih dulu, sebab kekeliruan pada pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Waktu pendinginan t8/5 (s); faktor geometri sambungan F_2/F_3; karbon ekuivalen CE_IIW atau P_cm; kekerasan puncak maksimum HV_max.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung t8/5 untuk kondisi 3D: t8/5 = (6700 − 5·T_0) · E · (1/(500−T_0) − 1/(800−T_0)) · F_3 (mengikuti EN 1011-2); bandingkan terhadap rentang optimal baja (umumnya 8–30 s untuk baja HSLA).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk masukan panas E = 2,5 kJ/mm dan preheat T_0 = 100 °C pada pelat tebal (F_3 = 1,0), t8/5 meningkat signifikan dibanding pengelasan cepat 1,2 kJ/mm tanpa preheat, menekan HV_max di bawah 300 HV. Latihan: hitung dampak penurunan E ke 1,5 kJ/mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada baja karbon-mangan dan HSLA; diagram CCT baja paduan khusus dibahas pada Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pada akhir subbab, pembaca sanggup membedakan submerged arc welding (SAW): prinsip dari flux dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok kegagalan model submerged arc welding (SAW): prinsip pada subbab ini</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem posisi las 1G sampai 6G menaikkan kesulitan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai submerged arc welding (SAW): prinsip dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem cacat: porositas, undercut, fusi tak sempurna; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
+  <p>Menghubungkan termal Bab 9A dengan pencegahan retak dingin di Bab 13A sesuai kaidah AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem posisi las 1G sampai 6G menaikkan kesulitan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menaikkan masukan panas tanpa batas demi mencegah retak dingin hingga t8/5 melampaui 50 s dan memicu butir kasar rapuh di CGHAZ.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>C. Transformasi mikrostruktur logam las: ferit acicular vs batas butir</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji transformasi mikrostruktur logam las: ferit acicular vs batas butir secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai submerged arc welding (SAW): prinsip — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan peran inklusi oksida halus (Ti-O, Mn-Si-O) dalam menginisiasi nukleasi ferit acicular (AF) yang memaksimalkan ketangguhan retak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait submerged arc welding (SAW): prinsip dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Menjelaskan peran inklusi oksida halus (Ti-O, Mn-Si-O) dalam menginisiasi nukleasi ferit acicular (AF) yang memaksimalkan ketangguhan retak.</li>
+
+    <li>Parameter dan konsep kunci: Ferit acicular (AF); grain boundary ferrite (GBF); Widmanstätten ferrite (WF).</li>
+
+    <li>Penerapan operasional dan verifikasi: Amati mikrograf optik (200×–500×) spesimen etsa nital 2%.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Unsur istilah yang menyusunnya (submerged arc welding (SAW): prinsip; flux; produktivitas tinggi) diurai lebih dulu, sebab kekeliruan pada pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ferit acicular (AF); grain boundary ferrite (GBF); Widmanstätten ferrite (WF); struktur dendrites kolumnar; suhu transisi ulet-getas (DBTT).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Amati mikrograf optik (200×–500×) spesimen etsa nital 2%; ukur fraksi fasa AF menggunakan point counting ASTM E562; targetkan &gt; 60% AF dengan jaringan GBF tipis untuk mencapai ketangguhan impak tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Penambahan jejak Ti (0,015%–0,03%) dan B (0,002%–0,004%) pada sistem kawat-fluks SAW menaikkan fraksi AF dari 28% menjadi 72%, meningkatkan energi serap Charpy −40 °C dari 22 J ke 95 J. Latihan: identifikasi penyebab dominasi Widmanstätten ferrite.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis difraksi elektron EBSD atau TEM inklusi nano berada di luar cakupan produksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi bertumpu pada pakem kelompok ini: cacat: porositas, undercut, fusi tak sempurna. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diambil kasus yang memuat submerged arc welding (SAW): prinsip, lalu submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dikerjakan mengikuti pakem GTAW presisi; inklusi tungsten adalah cacat khasnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data submerged arc welding (SAW): prinsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga submerged arc welding (SAW): prinsip, flux, produktivitas tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") dan subbab berikutnya ("Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan pakem WPS dan PQR mengikat parameter las yang sah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berinteraksi langsung dengan indeks kebasaan dan kadar oksigen fluks pada Bab 3B (ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3)). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, kekeliruan khas pembaca adalah tertukar antara submerged arc welding (SAW): prinsip dan flux, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap kadar oksigen serendah mungkin (&lt; 100 ppm) selalu paling baik pada SAW; faktanya oksigen 250–350 ppm dibutuhkan sebagai benih nukleasi AF.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>D. Peran pengelasan multi-pass dalam penghalusan butir (tempering effect)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji peran pengelasan multi-pass dalam penghalusan butir (tempering effect) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok submerged arc welding (SAW): prinsip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis efek siklus termal lintasan berikutnya yang menormalisasi sebagian zona butir kasar (reheated CGHAZ) di bawahnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai submerged arc welding (SAW): prinsip dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Menganalisis efek siklus termal lintasan berikutnya yang menormalisasi sebagian zona butir kasar (reheated CGHAZ) di bawahnya.</li>
+
+    <li>Parameter dan konsep kunci: Intercritical reheated CGHAZ (ICCGHAZ); local brittle zones (LBZ); rasio ketebalan tumpang tindih.</li>
+
+    <li>Penerapan operasional dan verifikasi: Rencanakan tumpang tindih manik sebesar 30%–45% dan jaga suhu antar-lintasan ≤ 250 °C untuk baja struktural (atau ≤ 150 °C untuk baja TMCP/QT) agar porsi ICCGHAZ yang rapuh dapat diminimalkan.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Intercritical reheated CGHAZ (ICCGHAZ); local brittle zones (LBZ); rasio ketebalan tumpang tindih; temperatur antar-lintasan (interpass T_ip).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rencanakan tumpang tindih manik sebesar 30%–45% dan jaga suhu antar-lintasan ≤ 250 °C untuk baja struktural (atau ≤ 150 °C untuk baja TMCP/QT) agar porsi ICCGHAZ yang rapuh dapat diminimalkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi yang memuat submerged arc welding (SAW): prinsip: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada submerged arc welding (SAW): prinsip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pelat 50 mm, teknik lintasan bertumpuk terkendali berhasil memotong fraksi LBZ sebesar 45%, sehingga uji CTOD pada −10 °C melewati ambang batas 0,25 mm. Latihan: tetapkan rentang T_ip untuk pelat baja kekuatan tinggi S460.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup mekanika retakan linier-elastis tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem zona terpengaruh panas (HAZ) berubah sifatnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendasari urutan lintasan multi-pass di Bab 11A sesuai ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengelas lintasan berikutnya secara terburu-buru sebelum suhu interpass turun sehingga seluruh zona las kehilangan kekuatan luluh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Tegangan sisa, distorsi angular, dan teknik penyeimbangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji tegangan sisa, distorsi angular, dan teknik penyeimbangan secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung dan memitigasi penyusutan melintang, lengkungan longitudinal, serta distorsi sudut pada komponen besar berarus tinggi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menghitung dan memitigasi penyusutan melintang, lengkungan longitudinal, serta distorsi sudut pada komponen besar berarus tinggi.</li>
+
+    <li>Parameter dan konsep kunci: Penyusutan melintang Δs (mm); sudut distorsi β (°); tegangan sisa tarik puncak (mendekati tegangan luluh σ_y).</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan kampuh double-V simetris, pengelasan bolak-balik seimbang setiap 2–3 pass, dan penguncian jepit (strongback/presetting) dengan sudut lawan 1°–3° untuk mengompensasi penyusutan pendinginan.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyusutan melintang Δs (mm); sudut distorsi β (°); tegangan sisa tarik puncak (mendekati tegangan luluh σ_y); urutan pengelasan seimbang (back-step / double-sided).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan kampuh double-V simetris, pengelasan bolak-balik seimbang setiap 2–3 pass, dan penguncian jepit (strongback/presetting) dengan sudut lawan 1°–3° untuk mengompensasi penyusutan pendinginan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Balok H-girder sepanjang 12 m dengan pelat flens 32 mm mengalami bowing 18 mm saat dilas satu sisi penuh; penerapan pengelasan bergantian dua sisi menekan distorsi akhir menjadi 2,5 mm. Latihan: rancang urutan las seimbang untuk pelat dek kotak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pelepasan tegangan getaran (vibratory stress relief) hanya disebut sebagai opsi sekunder.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan melengkapi perencanaan volume double-V di Bab 2D serta PWHT pada Bab 10D. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memotong strongback dengan palu keras sehingga merusak permukaan pelat dasar dan menciptakan takik konsentrasi tegangan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h2></summary>
+<summary><h2>Bab 10: Material Teknik dalam Aplikasi SAW: Karbon, Paduan, dan Stainless</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dan kedudukannya dalam bab ini; Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah; Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata; Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyesuaikan parameter, preheat, kontrol interpass, dan perlakuan panas pasca-las (PWHT) untuk berbagai kelas material rekayasa industri.</p>
 
   <details>
-  <summary><h3>A. Pengertian submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Baja karbon dan baja HSLA untuk struktur dan kapal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji baja karbon dan baja hsla untuk struktur dan kapal secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil submerged arc welding (SAW): prinsip dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan aturan praktis preheat dan batasan masukan panas pada baja struktural ASTM A36, A572 Gr. 50, serta baja kapal AH36/DH36.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian submerged arc welding (SAW): prinsip dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menetapkan aturan praktis preheat dan batasan masukan panas pada baja struktural ASTM A36, A572 Gr. 50, serta baja kapal AH36/DH36.</li>
+
+    <li>Parameter dan konsep kunci: Karbon ekuivalen CE_IIW = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15; ambang CE &gt; 0,40%–0,45%; suhu preheat minimum T_p,min (°C)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Hitung CE_IIW dari sertifikat material (MTC), lalu tetapkan preheat sesuai tabel ketebalan gabungan AWS D1.1 (misalnya 65–120 °C untuk t &gt; 38 mm pada baja struktural standar).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karbon ekuivalen CE_IIW = C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15; ambang CE &gt; 0,40%–0,45%; suhu preheat minimum T_p,min (°C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung CE_IIW dari sertifikat material (MTC), lalu tetapkan preheat sesuai tabel ketebalan gabungan AWS D1.1 (misalnya 65–120 °C untuk t &gt; 38 mm pada baja struktural standar).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi yang memuat submerged arc welding (SAW): prinsip: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada submerged arc welding (SAW): prinsip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pelat ASTM A572 Gr. 50 dengan C = 0,18%, Mn = 1,25%, V = 0,04% memiliki CE_IIW = 0,18 + 0,208 + 0,008 = 0,396% (mampu las baik, butuh preheat rendah pada ketebalan sedang). Latihan: hitung ulang jika C = 0,22% dan Cr = 0,30%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada baja karbon struktural biasa; baja pipa minyak API 5L X70–X80 memerlukan kontrol TMCP lebih ketat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ke depan, hasilnya diteruskan ke "Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai submerged arc welding (SAW): prinsip — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme submerged arc welding (SAW): prinsip dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (submerged arc welding (SAW): prinsip; flux; produktivitas tinggi) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi yang memuat submerged arc welding (SAW): prinsip: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada submerged arc welding (SAW): prinsip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu langsung pada tabel preheat AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel) dan perhitungan t8/5 Bab 9B. <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (posisi las 1G sampai 6G menaikkan kesulitan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung CE hanya dari spesifikasi nominal katalog baja tanpa memeriksa komposisi aktual panas (heat) pada MTC.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata</h3></summary>
+  <summary><h3>B. Baja paduan rendah Cr-Mo (P11, P22, P91) untuk suhu tinggi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji baja paduan rendah cr-mo (p11, p22, p91) untuk suhu tinggi secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Pada akhir subbab, pembaca sanggup membedakan submerged arc welding (SAW): prinsip dari flux dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi.</p>
+  <p>Mengelola risiko pengerasan martensit, retak ulang panas (reheat cracking), dan kebutuhan preheat kontinu hingga PWHT pada peralatan pembangkit listrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan submerged arc welding (SAW): prinsip dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Mengelola risiko pengerasan martensit, retak ulang panas (reheat cracking), dan kebutuhan preheat kontinu hingga PWHT pada peralatan pembangkit listrik.</li>
+
+    <li>Parameter dan konsep kunci: Baja 1,25Cr-0,5Mo (P11), 2,25Cr-1Mo (P22), 9Cr-1Mo-V (P91); suhu preheat 150–250 °C; post-heating dehydrogenation (DHT)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Pertahankan suhu preheat secara kontinu selama pengelasan dan jeda antar-shift.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Baja 1,25Cr-0,5Mo (P11), 2,25Cr-1Mo (P22), 9Cr-1Mo-V (P91); suhu preheat 150–250 °C; post-heating dehydrogenation (DHT).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pertahankan suhu preheat secara kontinu selama pengelasan dan jeda antar-shift; segera lakukan penahanan hidrogen (DHT 300–350 °C) atau PWHT sebelum benda kerja mendingin ke suhu ruang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pengelasan bejana Cr-Mo P22 tebal 65 mm menggunakan kawat EB3 dan fluks basa netral dengan T_p = 175 °C, T_ip ≤ 260 °C, serta PWHT 690 °C selama 2,5 jam untuk mencapai ketangguhan dan kekuatan mulur penuh. Latihan: identifikasi bahaya pendinginan prematur pada P91.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan metalurgi pengelasan pipa P92 superkritis dibahas di literatur pembangkit listrik khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme submerged arc welding (SAW): prinsip, flux, produktivitas tinggi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
+  <p>Mengaitkan klasifikasi logam pengisi paduan (Bab 4A) dan aturan wajib PWHT pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suhu interpass dijaga sesuai prosedur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membiarkan sambungan baja Cr-Mo mendingin hingga suhu kamar semalaman sebelum PWHT yang hampir pasti memicu retak tertunda.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
+  <summary><h3>C. Baja tahan karat austenitik (304L, 316L) dan pengendalian ferit</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji baja tahan karat austenitik (304l, 316l) dan pengendalian ferit secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai submerged arc welding (SAW): prinsip — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengendalikan masukan panas rendah, suhu interpass ketat, serta kandungan delta-ferit (FN 4–10) guna mencegah retak panas dan presipitasi karbida kromium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Mengendalikan masukan panas rendah, suhu interpass ketat, serta kandungan delta-ferit (FN 4–10) guna mencegah retak panas dan presipitasi karbida kromium.</li>
+
+    <li>Parameter dan konsep kunci: Ferrite Number (FN); diagram WRC-1992; rasio Cr_eq / Ni_eq.</li>
+
+    <li>Penerapan operasional dan verifikasi: Pilih kawat pengisi yang sedikit berlebih Cr (mis. 308L untuk 304L) agar FN akhir berada pada 5–10.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ferrite Number (FN); diagram WRC-1992; rasio Cr_eq / Ni_eq; suhu interpass maksimum T_ip ≤ 150 °C; sensitisasi (450–850 °C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi bertumpu pada pakem kelompok ini: cacat: porositas, undercut, fusi tak sempurna. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih kawat pengisi yang sedikit berlebih Cr (mis. 308L untuk 304L) agar FN akhir berada pada 5–10; batasi masukan panas ≤ 1,5 kJ/mm dan pakai fluks netral/basa bebas penambahan karbon.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diambil kasus yang memuat submerged arc welding (SAW): prinsip, lalu submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dikerjakan mengikuti pakem WPS dan PQR mengikat parameter las yang sah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data submerged arc welding (SAW): prinsip dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga submerged arc welding (SAW): prinsip, flux, produktivitas tinggi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penggunaan fluks aktif tinggi silika pada baja 316L meningkatkan risiko retak mikro dan mengurangi ketahanan korosi pitting. Peralihan ke fluks basa rendah karbon menjaga FN = 7 dan lolos uji korosi. Latihan: hitung posisi titik las pada diagram WRC-1992.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Baja tahan karat dupleks dan super-dupleks memerlukan kontrol keseimbangan fasa 50/50 yang lebih spesifik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dengan pakem zona terpengaruh panas (HAZ) berubah sifatnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan submerged arc welding (SAW): prinsip, flux, produktivitas tinggi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai submerged arc welding (SAW): prinsip — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan submerged arc welding (SAW): prinsip dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi</li>
-    <li>Pokok flux pada subbab ini</li>
-    <li>Pokok produktivitas tinggi pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — submerged arc welding (SAW): prinsip; flux; produktivitas tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur submerged arc welding (SAW): prinsip, flux, produktivitas tinggi diringkas oleh pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi submerged arc welding (SAW): prinsip, flux, produktivitas tinggi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus submerged arc welding (SAW): prinsip dari awal sampai akhir: rumusan soal, penerapan pakem posisi las 1G sampai 6G menaikkan kesulitan pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data submerged arc welding (SAW): prinsip yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang submerged arc welding (SAW): prinsip, flux, produktivitas tinggi" sebagai bekal masuk; tanpa bekal itu, submerged arc welding (SAW): prinsip, flux, produktivitas tinggi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem cacat: porositas, undercut, fusi tak sempurna; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil submerged arc welding (SAW): prinsip, flux, produktivitas tinggi sebagai bahan mentahnya.</p>
+  <p>Menerapkan konsep dilusi (Bab 2C) dan fluks netral (Bab 3C) sesuai ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada submerged arc welding (SAW): prinsip, flux, produktivitas tinggi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami submerged arc welding (SAW): prinsip, flux, produktivitas tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suhu interpass dijaga sesuai prosedur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan sikat kawat baja karbon untuk membersihkan terak stainless sehingga memicu karat permukaan dan kontaminasi besi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Perlakuan panas pasca-las (PWHT): parameter dan pemantauan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perlakuan panas pasca-las (pwht): parameter dan pemantauan secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang siklus pemanasan, penahanan (soaking), dan laju pendinginan PWHT untuk melepaskan tegangan sisa dan melunakkan mikrostruktur keras.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Merancang siklus pemanasan, penahanan (soaking), dan laju pendinginan PWHT untuk melepaskan tegangan sisa dan melunakkan mikrostruktur keras.</li>
+
+    <li>Parameter dan konsep kunci: Laju pemanasan/pendinginan (°C/jam, mis. ≤ 220 °C/jam ÷ t/25 mm); suhu tahan T_pwht (°C); waktu tahan t_pwht (1 jam per 25 mm tebal)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Pasang termokopel langsung pada permukaan pelat (minimal 2 titik pada zona tebal dan tipis).</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju pemanasan/pendinginan (°C/jam, mis. ≤ 220 °C/jam ÷ t/25 mm); suhu tahan T_pwht (°C); waktu tahan t_pwht (1 jam per 25 mm tebal).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pasang termokopel langsung pada permukaan pelat (minimal 2 titik pada zona tebal dan tipis); kendalikan laju pemanasan terkendali di atas 300–400 °C dan tahan sesuai kode konstruksi yang berlaku.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bejana tekan baja karbon P1 setebal 50 mm menjalani PWHT pada 620 ± 15 °C selama 2 jam penuh dengan laju pendinginan terkendali ≤ 110 °C/jam hingga 425 °C sebelum pendinginan udara bebas. Latihan: susun grafik siklus waktu-suhu PWHT untuk pelat 75 mm.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemanasan lokal induksi pada pipa lapangan besar dibahas ringkas pada Bab 12.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti pengendalian tegangan sisa (Bab 9E) dan mematuhi variabel QW-407 pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur suhu PWHT hanya dari termokopel udara tungku tanpa menempelkan pada benda kerja sehingga inti pelat belum mencapai suhu tahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengelasan baja beda jenis (dissimilar metal) dengan buttering</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengelasan baja beda jenis (dissimilar metal) dengan buttering secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan teknik lapisan transisi (buttering) untuk menyambungkan baja karbon-mangan dengan baja tahan karat atau Cr-Mo.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menerapkan teknik lapisan transisi (buttering) untuk menyambungkan baja karbon-mangan dengan baja tahan karat atau Cr-Mo.</li>
+
+    <li>Parameter dan konsep kunci: Lapisan buttering (2–3 lapis); elektroda transisi ER309L/ENiCrFe-3; perbedaan koefisien ekspansi termal (CTE)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Lakukan buttering pada sisi baja karbon memakai kawat tahan karat paduan tinggi (309L) atau paduan nikel, selesaikan PWHT pada baja karbon bila disyaratkan, baru sambung dengan sisi stainless.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lapisan buttering (2–3 lapis); elektroda transisi ER309L/ENiCrFe-3; perbedaan koefisien ekspansi termal (CTE).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan buttering pada sisi baja karbon memakai kawat tahan karat paduan tinggi (309L) atau paduan nikel, selesaikan PWHT pada baja karbon bila disyaratkan, baru sambung dengan sisi stainless.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penyambungan pipa baja karbon A106B ke flens 316L dengan buttering 309L tebal 6 mm dan penyambungan akhir ER316L menjaga antarmuka bebas martensit keras dan retak kelelahan termal. Latihan: tentukan pilihan kawat pengisi pada diagram Schaeffler.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis umur fatik termomekanis jangka panjang di luar cakupan produksi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 dan memandu verifikasi komposisi dilusi pada Bab 2C serta ASTM/ASME; merujuk AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan pengelasan langsung baja karbon ke 316L dengan kawat 316L sehingga terbentuk lapisan martensit getas di zona antarmuka.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)</h2></summary>
+<summary><h2>Bab 11: Teknik Pengelasan Sambungan Tumpul dan Fillet Pelat Tebal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur); Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah; Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memberikan panduan praktis lapangan untuk tata urutan multi-pass, backing strip, pengelasan dua sisi dengan back-gouging, dan pengendalian distorsi.</p>
 
   <details>
-  <summary><h3>A. Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pengelasan tumpul satu sisi dengan ceramic/flux backing</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengelasan tumpul satu sisi dengan ceramic/flux backing secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las otomatis di industri berat (kapal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan pemasangan bantalan keramik atau fluks-tembaga (backing) untuk menghasilkan tembusan penuh (CJP) tanpa operasi pembalik pelat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian las otomatis di industri berat (kapal dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menjelaskan pemasangan bantalan keramik atau fluks-tembaga (backing) untuk menghasilkan tembusan penuh (CJP) tanpa operasi pembalik pelat.</li>
+
+    <li>Parameter dan konsep kunci: Celah akar r_0 (mm); tebal muka akar; tinggi penetrasi sisi belakang.</li>
+
+    <li>Penerapan operasional dan verifikasi: Pasang bantalan keramik rapat terhadap permukaan bawah pelat dengan klem pegas merata.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Celah akar r_0 (mm); tebal muka akar; tinggi penetrasi sisi belakang; kesesuaian pelat landasan (backing bar permanen vs lepas).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pasang bantalan keramik rapat terhadap permukaan bawah pelat dengan klem pegas merata; gunakan arus root cukup untuk menyatukan dinding namun terkendali agar tidak menembus bantalan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem suhu interpass dijaga sesuai prosedur pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada fabrikasi pelat lambung kapal 16 mm, metode one-side SAW dengan flux-copper backing berhasil meniadakan pekerjaan membalik panel raksasa dan memangkas waktu siklus di galangan hingga 35%. Latihan: buat toleransi fit-up celah akar untuk one-side SAW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus sambungan posisi datar (1G); backing bar baja permanen dibatasi oleh kriteria fatik pada struktur dinamis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, las otomatis di industri berat (kapal, boiler, struktur) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las otomatis di industri berat (kapal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok hubungan dasar las otomatis di industri berat (kapal pada subbab ini</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las otomatis di industri berat (kapal, boiler, struktur) dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las otomatis di industri berat (kapal, boiler, struktur) bertumpu pada pakem kelompok ini: suhu interpass dijaga sesuai prosedur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las otomatis di industri berat (kapal, boiler, struktur) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) diambil kasus yang memuat las otomatis di industri berat (kapal, lalu las otomatis di industri berat (kapal, boiler, struktur) dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las otomatis di industri berat (kapal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las otomatis di industri berat (kapal, boiler, struktur) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) dengan pakem posisi las 1G sampai 6G menaikkan kesulitan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memakai optimasi kampuh (Bab 2D) dan mematuhi kualifikasi sambungan pada AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada las otomatis di industri berat (kapal, boiler, struktur), kekeliruan khas pembaca adalah tertukar antara las otomatis di industri berat (kapal dan boiler, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan celah udara antara pelat dan bantalan keramik sehingga logam cair menerobos keluar dan menyebabkan cacat burn-through.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah</h3></summary>
+  <summary><h3>B. Pengelasan tumpul dua sisi dan teknik back-gouging</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengelasan tumpul dua sisi dan teknik back-gouging secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las otomatis di industri berat (kapal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merancang prosedur pengelasan sisi pertama, pembersihan akar dari sisi belakang (carbon-arc gouging + grinding), hingga pengelasan penutup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme las otomatis di industri berat (kapal dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Merancang prosedur pengelasan sisi pertama, pembersihan akar dari sisi belakang (carbon-arc gouging + grinding), hingga pengelasan penutup.</li>
+
+    <li>Parameter dan konsep kunci: Kedalaman gouging hingga logam sehat (sound metal); rasio lebar-kedalaman alur gouging (≥ 1:1); pemeriksaan PT/MT pasca-gouging..</li>
+
+    <li>Penerapan operasional dan verifikasi: Las sisi pertama minimum 30%–40% tebal pelat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las otomatis di industri berat (kapal, boiler, struktur), dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kedalaman gouging hingga logam sehat (sound metal); rasio lebar-kedalaman alur gouging (≥ 1:1); pemeriksaan PT/MT pasca-gouging.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las otomatis di industri berat (kapal, boiler, struktur).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Las sisi pertama minimum 30%–40% tebal pelat; balik pelat, lakukan gouging pada akar sisi pertama hingga garis fusi bersih bebas terak, haluskan dengan gerinda, uji MT/PT, lalu selesaikan sisi kedua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) yang memuat las otomatis di industri berat (kapal: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada las otomatis di industri berat (kapal, boiler, struktur) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las otomatis di industri berat (kapal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada sambungan pelat girder 40 mm double-V, pencukilan arka karbon (CAC-A) diikuti penggerindaan ringan dan uji partikel magnetik berhasil mendeteksi inklusi terak akar sebelum ditutup pass sisi kedua. Latihan: susun lembar kerja inspeksi pra-tutup back-gouging.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Parameter keselamatan asap/bising CAC-A secara mendalam dibahas di Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem GTAW presisi; inklusi tungsten adalah cacat khasnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyokong pemenuhan mutu CJP pada sambungan struktural kritis sesuai ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada las otomatis di industri berat (kapal, boiler, struktur) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMAW serbaguna untuk konstruksi dan perbaikan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menutup sisi kedua tanpa membersihkan karbon residu sisa CAC-A sehingga terbentuk retak dan porositas tersembunyi sepanjang akar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>C. Pengelasan fillet horizontal (2F) dan datar (1F) untuk girder</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengelasan fillet horizontal (2f) dan datar (1f) untuk girder secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las otomatis di industri berat (kapal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan batas arus maksimum dan jarak elektroda pada sambungan T/fillet agar bentuk kaki las simetris dan bebas undercut.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai las otomatis di industri berat (kapal dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Menentukan batas arus maksimum dan jarak elektroda pada sambungan T/fillet agar bentuk kaki las simetris dan bebas undercut.</li>
+
+    <li>Parameter dan konsep kunci: Ukuran kaki las (leg size w); tenggorokan efektif a = 0,707·w; sudut kemiringan kawat (30°–45°).</li>
+
+    <li>Penerapan operasional dan verifikasi: Untuk 2F ukuran w ≤ 8 mm dapat dicapai dalam 1 lintasan tunggal.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Unsur istilah yang menyusunnya (las otomatis di industri berat (kapal; boiler; struktur)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ukuran kaki las (leg size w); tenggorokan efektif a = 0,707·w; sudut kemiringan kawat (30°–45°); offset titik bidik dari sudut dalam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk 2F ukuran w ≤ 8 mm dapat dicapai dalam 1 lintasan tunggal; bila w &gt; 8 mm gunakan multi-pass atau miringkan benda kerja menjadi 1F dengan positioner (Bab 7C) untuk menaikkan batas ukuran 1 lintasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sambungan web-to-flange balok jembatan dengan fillet 12 mm pada posisi 1F berhasil dilas dengan 2 lintasan seimbang DCEP 680 A, menghasilkan tenggorokan efektif 8,5 mm tanpa overlap di kaki bawah. Latihan: tentukan offset kawat untuk mencegah bias logam pada pelat vertikal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sambungan fillet pada posisi vertikal/overhead tidak dikerjakan menggunakan SAW.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
+  <p>Memakai posisi meja putar (Bab 7C) dan mengacu pada batas ukuran profil fillet AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las otomatis di industri berat (kapal, boiler, struktur) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SMAW serbaguna untuk konstruksi dan perbaikan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai arus terlalu tinggi pada posisi 2F sehingga logam las melorot ke bawah membentuk manik tidak simetris dan undercut pada pelat vertikal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>D. Strategi urutan multi-pass (fill &amp; cap layer) dan bead placement</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji strategi urutan multi-pass (fill &amp; cap layer) dan bead placement secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las otomatis di industri berat (kapal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menata posisi tumpang tindih manik pengisian dan lapis penutup (capping) agar tinggi penguatan seragam dan tidak meninggalkan lembah terjebak terak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang las otomatis di industri berat (kapal dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Menata posisi tumpang tindih manik pengisian dan lapis penutup (capping) agar tinggi penguatan seragam dan tidak meninggalkan lembah terjebak terak.</li>
+
+    <li>Parameter dan konsep kunci: Tumpang tindih antar manik (40%–50% lebar manik); jumlah lintasan per lapisan; tinggi penguatan izin (maks. 2–3 mm sesuai kode)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Mulai pengisian dengan manik pinggir yang bersatu rapi ke dinding alur, isi tengahnya untuk meratakan profil, lalu tutup dengan capping halus yang sedikit melebar (1–2 mm) di atas tepi bevel.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tumpang tindih antar manik (40%–50% lebar manik); jumlah lintasan per lapisan; tinggi penguatan izin (maks. 2–3 mm sesuai kode).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Mulai pengisian dengan manik pinggir yang bersatu rapi ke dinding alur, isi tengahnya untuk meratakan profil, lalu tutup dengan capping halus yang sedikit melebar (1–2 mm) di atas tepi bevel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem posisi las 1G sampai 6G menaikkan kesulitan pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pelat 36 mm diisi dengan 14 lintasan terpola (root + 2×2 fill + 3 fill + 3 fill + 3 cap) pada E = 2,1 kJ/mm, menghasilkan tinggi mahkota rata 1,8 mm bebas takik sisi. Latihan: sketsakan susunan lintasan untuk double-U groove 45 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)") dan subbab berikutnya ("Sintesis sementara mengenai las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pola ayunan (weaving) pada SAW sangat jarang dipakai kecuali aplikasi khusus overlay.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem suhu interpass dijaga sesuai prosedur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
+  <p>Menerapkan efek temper multi-pass (Bab 9D) dan standar inspeksi visual pada Bab 15A; sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat lembah cekung terlalu dalam di antara dua manik pengisian yang mengunci terak saat lapisan berikutnya menimpanya.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>E. Penggunaan run-on/run-off tabs dan tack weld berkualitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji penggunaan run-on/run-off tabs dan tack weld berkualitas secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Pada akhir subbab, pembaca sanggup membedakan las otomatis di industri berat (kapal dari boiler dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur).</p>
+  <p>Menjelaskan pemasangan pelat perpanjangan start/stop serta tata cara las titik (tack weld) agar ujung pelat bebas cacat kawah dan pergeseran celah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai las otomatis di industri berat (kapal dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Menjelaskan pemasangan pelat perpanjangan start/stop serta tata cara las titik (tack weld) agar ujung pelat bebas cacat kawah dan pergeseran celah.</li>
+
+    <li>Parameter dan konsep kunci: Panjang minimum run-on/run-off tab (50–100 mm, tebal &amp; material setara pelat); panjang tack weld (50–75 mm); jarak spasi antar tack..</li>
+
+    <li>Penerapan operasional dan verifikasi: Pasang tab ekstensi di kedua ujung sambungan sehingga kondisi busur stabil sepenuhnya sebelum masuk benda kerja.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las otomatis di industri berat (kapal, boiler, struktur), dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Panjang minimum run-on/run-off tab (50–100 mm, tebal &amp; material setara pelat); panjang tack weld (50–75 mm); jarak spasi antar tack.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las otomatis di industri berat (kapal, boiler, struktur).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pasang tab ekstensi di kedua ujung sambungan sehingga kondisi busur stabil sepenuhnya sebelum masuk benda kerja; periksa setiap tack weld dari retak dan ratakan ujungnya (feathering) sebelum dilintasi SAW.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) yang memuat las otomatis di industri berat (kapal: diketahui dan ditanyakan ditulis lebih dulu, pakem zona terpengaruh panas (HAZ) berubah sifatnya diterapkan pada las otomatis di industri berat (kapal, boiler, struktur) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las otomatis di industri berat (kapal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pemakaian run-on tab 80 mm di awal sambungan struktur baja menghilangkan cacat kurang penetrasi sepanjang 45 mm yang sebelumnya sering terjadi pada awal lintasan. Latihan: rancang prosedur pemeriksaan tack weld sebelum produksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas klem hidrolik khusus galangan kapal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang las otomatis di industri berat (kapal, boiler, struktur) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WPS dan PQR mengikat parameter las yang sah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 11 dan melengkapi pengendalian arc blow (Bab 5E) serta crater-fill (Bab 6E) sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati tack weld yang retak dengan asumsi akan melebur oleh arus besar SAW, padahal retak tersebut sering merambat ke permukaan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h2></summary>
+<summary><h2>Bab 12: Aplikasi Industri Berat: Pipa, Bejana Tekan, Kapal, dan Struktur</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem; Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem; Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata; Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan studi penerapan SAW terintegrasi pada empat sektor utama: bejana tekan, pipa energi, menara angin/lepas pantai, dan konstruksi jembatan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>A. Sambungan melingkar (circumferential) dan longitudinal bejana tekan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji sambungan melingkar (circumferential) dan longitudinal bejana tekan secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las robotik sekilas (integrasi → rumpun Robotika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan persyaratan ASME BPVC Section VIII Div. 1 dan Section IX pada pengelasan shell silinder dan head elipsoidal bertekanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok hubungan dasar las robotik sekilas (integrasi → rumpun Robotika pada subbab ini</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; kerangka kerja terkait: cacat: porositas, undercut, fusi tak sempurna</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Menerapkan persyaratan ASME BPVC Section VIII Div. 1 dan Section IX pada pengelasan shell silinder dan head elipsoidal bertekanan.</li>
+
+    <li>Parameter dan konsep kunci: Efisiensi sambungan las (Joint Efficiency E = 1,0 dengan RT penuh); PWHT wajib berdasarkan ketebalan; kualifikasi uji impak &amp; tekuk samping..</li>
+
+    <li>Penerapan operasional dan verifikasi: Mulai dengan pengelasan sambungan longitudinal shell menggunakan kolom-boom, lakukan NDT 100%, kemudian gabungkan antar-shell melalui sambungan melingkar di atas turning roll dengan prosedur berimbang.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las robotik sekilas (integrasi → rumpun Robotika dan Sistem dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Istilah penyusunnya — las robotik sekilas (integrasi → rumpun Robotika; sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Efisiensi sambungan las (Joint Efficiency E = 1,0 dengan RT penuh); PWHT wajib berdasarkan ketebalan; kualifikasi uji impak &amp; tekuk samping.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem bertumpu pada pakem kelompok ini: zona terpengaruh panas (HAZ) berubah sifatnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Mulai dengan pengelasan sambungan longitudinal shell menggunakan kolom-boom, lakukan NDT 100%, kemudian gabungkan antar-shell melalui sambungan melingkar di atas turning roll dengan prosedur berimbang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem diambil kasus yang memuat las robotik sekilas (integrasi → rumpun Robotika, lalu las robotik sekilas (integrasi → rumpun Robotika dan Sistem dikerjakan mengikuti pakem posisi las 1G sampai 6G menaikkan kesulitan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las robotik sekilas (integrasi → rumpun Robotika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las robotik sekilas (integrasi → rumpun Robotika dan Sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah kolom distilasi baja SA-516 Gr. 70 tebal 48 mm dilas dengan tandem SAW eksternal dan single-wire internal, lolos uji radiografi 100% dan uji hidrostatis 1,3× tekanan desain. Latihan: petakan daftar dokumen WPS/PQR dan NDE yang diperlukan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain ketebalan dinding bejana bertekanan mengikuti kode konstruksi dan di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, las robotik sekilas (integrasi → rumpun Robotika dan Sistem meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan turning roll (Bab 7B), PWHT (Bab 10D), dan QW-254 pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, kekeliruan khas pembaca adalah tertukar antara las robotik sekilas (integrasi → rumpun Robotika dan sistem, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghilangkan uji impak Charpy pada zona HAZ saat kualifikasi PQR untuk bejana yang beroperasi di suhu dingin.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>B. Pabrikasi pipa saluran migas LSAW dan HSAW (spiral)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pabrikasi pipa saluran migas lsaw dan hsaw (spiral) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Pada akhir subbab, pembaca sanggup membedakan las robotik sekilas (integrasi → rumpun Robotika dari sistem dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
+  <p>Membedakan jalur produksi pipa longitudinal SAW (JCOE/UOE) dan pipa spiral (helical SAW) menurut standar API 5L.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Membedakan jalur produksi pipa longitudinal SAW (JCOE/UOE) dan pipa spiral (helical SAW) menurut standar API 5L.</li>
+
+    <li>Parameter dan konsep kunci: Baja pipa TMCP (X65, X70, X80); dua sisi (ID/OD) multi-kawat; toleransi kelurusan, ovalitas, dan batas pengujian DWTT..</li>
+
+    <li>Penerapan operasional dan verifikasi: Terapkan pengelasan berkecepatan tinggi 1,5–2,2 m/min pada lintasan dalam (ID) dan luar (OD) memakai fluks aluminat-basa berkadar oksigen rendah untuk menjaga ketangguhan retak pada tekanan tinggi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Baja pipa TMCP (X65, X70, X80); dua sisi (ID/OD) multi-kawat; toleransi kelurusan, ovalitas, dan batas pengujian DWTT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Terapkan pengelasan berkecepatan tinggi 1,5–2,2 m/min pada lintasan dalam (ID) dan luar (OD) memakai fluks aluminat-basa berkadar oksigen rendah untuk menjaga ketangguhan retak pada tekanan tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lini pipa HSAW diameter 1219 mm menggunakan kombinasi kawat tandem ID dan triple-wire OD untuk mencapai keluaran kontinu &gt; 450 ton baja per hari dengan toleransi kelurusan ≤ 0,2% panjang pipa. Latihan: bandingkan keunggulan logistik coil baja spiral vs pelat datar LSAW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji korosi asam HIC/SSC untuk layanan sour gas tidak diuraikan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan las robotik sekilas (integrasi → rumpun Robotika dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las robotik sekilas (integrasi → rumpun Robotika dan Sistem, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las robotik sekilas (integrasi → rumpun Robotika dan Sistem.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem yang memuat las robotik sekilas (integrasi → rumpun Robotika: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las robotik sekilas (integrasi → rumpun Robotika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memanfaatkan teknologi multi-wire (Bab 8A) dan pelacakan laser (Bab 7D) sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (WPS dan PQR mengikat parameter las yang sah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menunda pemeriksaan ultrasonik otomatis (AUT) pasca-las sehingga cacat berulang pada ratusan meter pipa tidak segera terdeteksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>C. Konstruksi girder jembatan dan rangka baja struktur</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji konstruksi girder jembatan dan rangka baja struktur secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan aturan kelelahan (fatigue), penghalusan transisi profil las, dan toleransi geometri jembatan baja pada AWS D1.5 dan D1.1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok kegagalan model las robotik sekilas (integrasi → rumpun Robotika pada subbab ini</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Menguraikan aturan kelelahan (fatigue), penghalusan transisi profil las, dan toleransi geometri jembatan baja pada AWS D1.5 dan D1.1.</li>
+
+    <li>Parameter dan konsep kunci: Kategori detail fatik; profil mulus bebas undercut; sambungan web-to-flange fillet otomatis.</li>
+
+    <li>Penerapan operasional dan verifikasi: Pastikan transisi permukaan pada penyambungan pelat beda ketebalan digerinda mulus searah gaya tarik utama.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las robotik sekilas (integrasi → rumpun Robotika dan Sistem dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — SMAW serbaguna untuk konstruksi dan perbaikan. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kategori detail fatik; profil mulus bebas undercut; sambungan web-to-flange fillet otomatis; transisi pelat berbeda tebal (taper 1:2,5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem bertumpu pada pakem kelompok ini: WPS dan PQR mengikat parameter las yang sah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan transisi permukaan pada penyambungan pelat beda ketebalan digerinda mulus searah gaya tarik utama; verifikasi kualitas las sambungan tegak lurus tegangan dengan RT/UT 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem diambil kasus yang memuat las robotik sekilas (integrasi → rumpun Robotika, lalu las robotik sekilas (integrasi → rumpun Robotika dan Sistem dikerjakan mengikuti pakem suhu interpass dijaga sesuai prosedur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las robotik sekilas (integrasi → rumpun Robotika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las robotik sekilas (integrasi → rumpun Robotika dan Sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pabrik jembatan menuntaskan las web-to-flange sepanjang 24 m menggunakan traktor kembar (twin-carriage) secara serentak dari kedua sisi web sehingga kelengkungan balok turun di bawah 3 mm. Latihan: susun daftar kriteria inspeksi visual jembatan baja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan pembebanan lalu lintas jembatan berada di ranah Teknik Sipil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan pakem zona terpengaruh panas (HAZ) berubah sifatnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Istilah penyusunnya — las robotik sekilas (integrasi → rumpun Robotika; sistem — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
+  <p>Mengintegrasikan pengelasan fillet (Bab 11C) dan kontrol distorsi (Bab 9E) sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem posisi las 1G sampai 6G menaikkan kesulitan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membiarkan cekungan undercut 1,0 mm pada flens tarik bawah jembatan yang memperpendek umur fatik secara drastis.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
+  <summary><h3>D. Pabrikasi menara turbin angin (wind tower) dan monopile lepas pantai</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pabrikasi menara turbin angin (wind tower) dan monopile lepas pantai secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok las robotik sekilas (integrasi → rumpun Robotika tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menangani penyambungan pelat melingkar tebal 30–100 mm berdiameter 4–8 m dengan tuntutan ketangguhan sub-nol dan siklus hidup 25 tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menangani penyambungan pelat melingkar tebal 30–100 mm berdiameter 4–8 m dengan tuntutan ketangguhan sub-nol dan siklus hidup 25 tahun.</li>
+
+    <li>Parameter dan konsep kunci: Ketahanan fatik laut dalam; standar EN 1090 / DNV-OS-C401; tingkat ketelitian alignment silinder (± 2 mm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan stasiun tandem/twin SAW terkoordinasi untuk menyelesaikan penyambungan flens tempa dan dinding baja S355ML.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las robotik sekilas (integrasi → rumpun Robotika dan Sistem dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — zona terpengaruh panas (HAZ) berubah sifatnya. Unsur istilah yang menyusunnya (las robotik sekilas (integrasi → rumpun Robotika; sistem) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ketahanan fatik laut dalam; standar EN 1090 / DNV-OS-C401; tingkat ketelitian alignment silinder (± 2 mm); produksi multi-bay otomatis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem bertumpu pada pakem kelompok ini: WPS dan PQR mengikat parameter las yang sah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan stasiun tandem/twin SAW terkoordinasi untuk menyelesaikan penyambungan flens tempa dan dinding baja S355ML; wajibkan pencatatan digital masukan panas pada setiap lintasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem diambil kasus yang memuat las robotik sekilas (integrasi → rumpun Robotika, lalu las robotik sekilas (integrasi → rumpun Robotika dan Sistem dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las robotik sekilas (integrasi → rumpun Robotika dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las robotik sekilas (integrasi → rumpun Robotika dan Sistem harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Monopile fondasi turbin angin lepas pantai setebal 85 mm memerlukan lebih dari 1,2 ton kawat SAW per sambungan melingkar dan dilas nonstop memakai dual-column boom bersuhu interpass terjaga. Latihan: hitung kebutuhan kawat dan jumlah shift untuk satu cincin Ø 6 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sistem pelapisan cat proteksi katodik lepas pantai berada di disiplin Korosi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem dengan pakem suhu interpass dijaga sesuai prosedur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dan Sistem</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las robotik sekilas (integrasi → rumpun Robotika dan Sistem secara tepat dalam rangkaian bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las robotik sekilas (integrasi → rumpun Robotika — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan las robotik sekilas (integrasi → rumpun Robotika dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem</li>
-    <li>Pokok sistem pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Pembaca dikenalkan pada kosakata pokoknya — las robotik sekilas (integrasi → rumpun Robotika; sistem — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las robotik sekilas (integrasi → rumpun Robotika dan Sistem diringkas oleh pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las robotik sekilas (integrasi → rumpun Robotika dan Sistem pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las robotik sekilas (integrasi → rumpun Robotika dari awal sampai akhir: rumusan soal, penerapan pakem suhu interpass dijaga sesuai prosedur pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las robotik sekilas (integrasi → rumpun Robotika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang las robotik sekilas (integrasi → rumpun Robotika dan Sistem" sebagai bekal masuk; tanpa bekal itu, las robotik sekilas (integrasi → rumpun Robotika dan Sistem kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar wire feeder dan traktor SAW". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem cacat: porositas, undercut, fusi tak sempurna; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las robotik sekilas (integrasi → rumpun Robotika dan Sistem sebagai bahan mentahnya.</p>
+  <p>Menggabungkan Narrow-Gap/tandem (Bab 8) dan keterlacakan kawat-fluks (Bab 4E) sesuai ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada las robotik sekilas (integrasi → rumpun Robotika dan Sistem rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai las robotik sekilas (integrasi → rumpun Robotika dan Sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem zona terpengaruh panas (HAZ) berubah sifatnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melakukan pengelasan di ruang terbuka pabrik tanpa perlindungan angin/lembap sehingga fluks aglomerasi menyerap embun malam hari.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pabrikasi panel dek dan lambung galangan kapal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pabrikasi panel dek dan lambung galangan kapal secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengoptimalkan pengelasan panel datar berskala besar (panel line) dengan kombinasi SAW one-side dan pengelasan gantry pengaku otomatis.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Mengoptimalkan pengelasan panel datar berskala besar (panel line) dengan kombinasi SAW one-side dan pengelasan gantry pengaku otomatis.</li>
+
+    <li>Parameter dan konsep kunci: Panel line flow; pelat baja kapal grade A/B/AH36/DH36; pengelasan stiffener ganda simultan.</li>
+
+    <li>Penerapan operasional dan verifikasi: Sambungkan pelat-pelat dasar menjadi panel besar memakai one-side SAW flux-backing, lakukan inspeksi RT spot/full sesuai klasifikasi, lalu las profil pengaku (bulb flat/T-beam) dengan portal gantry kembar.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panel line flow; pelat baja kapal grade A/B/AH36/DH36; pengelasan stiffener ganda simultan; efisiensi lantai galangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sambungkan pelat-pelat dasar menjadi panel besar memakai one-side SAW flux-backing, lakukan inspeksi RT spot/full sesuai klasifikasi, lalu las profil pengaku (bulb flat/T-beam) dengan portal gantry kembar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penerapan portal gantry 4-kepala las simultan memangkas waktu penyambungan 12 profil pengaku sepanjang 16 m dari 2 hari kerja menjadi hanya 4,5 jam dengan kualitas konsisten. Latihan: buat peta hambatan (bottleneck) pada alur produksi panel kapal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan klasifikasi detail badan kapal (ABS/DNV/BKI) dirujuk pada dokumen resmi masing-masing biro.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan menjadi jembatan analisis kelayakan investasi otomasi pada Bab 16C. <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa penyesuaian gap lebar &gt; 5 mm pada panel line menggunakan pengisian darurat tanpa persetujuan inspektur kelas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertanyaan terbuka seputar wire feeder dan traktor SAW</h2></summary>
+<summary><h2>Bab 13: Diagnosis dan Pencegahan Cacat Khas Pengelasan SAW</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian wire feeder dan traktor SAW dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung wire feeder dan traktor SAW; Penerapan wire feeder dan traktor SAW pada kasus nyata; Batas keabsahan dan kegagalan model wire feeder dan traktor SAW. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar wire feeder dan traktor SAW sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan cacat spesifik pada proses SAW, mekanisme pembentukannya, cara pendeteksian, serta langkah korektif terukur di lantai produksi.</p>
 
   <details>
-  <summary><h3>A. Pengertian wire feeder dan traktor SAW dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Retak dingin akibat hidrogen (hydrogen-induced cracking / HIC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji retak dingin akibat hidrogen (hydrogen-induced cracking / hic) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis tiga syarat utama HIC (hidrogen difusibel, mikrostruktur keras/martensit, tegangan sisa tarik) serta waktu tunda kemunculannya (hingga 48 jam).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian wire feeder dalam pertanyaan terbuka seputar wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menganalisis tiga syarat utama HIC (hidrogen difusibel, mikrostruktur keras/martensit, tegangan sisa tarik) serta waktu tunda kemunculannya (hingga 48 jam).</li>
+
+    <li>Parameter dan konsep kunci: Retak bawah manik (underbead); retak kaki (toe crack); retak melintang.</li>
+
+    <li>Penerapan operasional dan verifikasi: Lakukan audit segitiga pencegahan: (1) keringkan/re-bake fluks sesuai Bab 3D, (2) naikkan preheat &amp; tahan interpass untuk melambatkan t8/5, dan (3) periksa kesesuaian kawat-fluks berhidrogen rendah.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — wire feeder; traktor SAW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar wire feeder dan traktor SAW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Retak bawah manik (underbead); retak kaki (toe crack); retak melintang; waktu tunda NDT (24–48 jam pasca-las untuk baja kuat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: suhu interpass dijaga sesuai prosedur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lakukan audit segitiga pencegahan: (1) keringkan/re-bake fluks sesuai Bab 3D, (2) naikkan preheat &amp; tahan interpass untuk melambatkan t8/5, dan (3) periksa kesesuaian kawat-fluks berhidrogen rendah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pengelasan pelat tebal 55 mm di musim hujan memunculkan retak melintang 36 jam kemudian. Audit menunjukkan fluks tidak dipanggang ulang (H_D = 12 mL/100 g). Pengeringan ulang 325 °C dan preheat 125 °C membasmi cacat tersebut. Latihan: susun pohon diagnosis akar masalah HIC.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar wire feeder dan traktor SAW. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji laboratorium Tekken atau Implant cracking dibahas di literatur metalurgi lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, wire feeder dan traktor SAW meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung wire feeder dan traktor SAW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar wire feeder dan traktor SAW</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung wire feeder pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: wire feeder dan traktor SAW dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — wire feeder; traktor SAW — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar wire feeder dan traktor SAW. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada wire feeder dan traktor SAW bertumpu pada pakem kelompok ini: zona terpengaruh panas (HAZ) berubah sifatnya. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal wire feeder dan traktor SAW dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar wire feeder dan traktor SAW diambil kasus yang memuat wire feeder, lalu wire feeder dan traktor SAW dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data wire feeder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga wire feeder dan traktor SAW harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar wire feeder dan traktor SAW. Ruang subbab sebelumnya ("Pengertian wire feeder dan traktor SAW dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan wire feeder dan traktor SAW pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian wire feeder dan traktor SAW dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan wire feeder dan traktor SAW pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar wire feeder dan traktor SAW dengan pakem posisi las 1G sampai 6G menaikkan kesulitan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan wire feeder dan traktor SAW pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai wire feeder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan wire feeder dalam pertanyaan terbuka seputar wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: wire feeder dan traktor SAW dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — WPS dan PQR mengikat parameter las yang sah. Istilah penyusunnya — wire feeder; traktor SAW — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar wire feeder dan traktor SAW. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada wire feeder dan traktor SAW bertumpu pada pakem kelompok ini: suhu interpass dijaga sesuai prosedur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal wire feeder dan traktor SAW dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar wire feeder dan traktor SAW diambil kasus yang memuat wire feeder, lalu wire feeder dan traktor SAW dikerjakan mengikuti pakem GTAW presisi; inklusi tungsten adalah cacat khasnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data wire feeder dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga wire feeder dan traktor SAW harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung wire feeder dan traktor SAW") dan subbab berikutnya ("Batas keabsahan dan kegagalan model wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar wire feeder dan traktor SAW dengan pakem zona terpengaruh panas (HAZ) berubah sifatnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengacu pada kelembapan fluks (Bab 3D), preheat (Bab 10A), dan pengendalian HIC pada AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada wire feeder dan traktor SAW, kekeliruan khas pembaca adalah tertukar antara wire feeder dan traktor SAW, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melakukan inspeksi ultrasonik terlalu dini (&lt; 4 jam) pada baja kekuatan tinggi sehingga melewatkan retak dingin yang muncul terlambat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model wire feeder dan traktor SAW</h3></summary>
+  <summary><h3>B. Retak pembekuan (solidification / centerline cracking)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji retak pembekuan (solidification / centerline cracking) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai wire feeder — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengidentifikasi pengaruh rasio bentuk manik W/P yang terlalu sempit, pengotor belerang/fosfor (S, P), dan celah pengekangan kaku terhadap retak garis tengah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar wire feeder dan traktor SAW</li>
-    <li>Pokok kegagalan model wire feeder pada subbab ini</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Mengidentifikasi pengaruh rasio bentuk manik W/P yang terlalu sempit, pengotor belerang/fosfor (S, P), dan celah pengekangan kaku terhadap retak garis tengah.</li>
+
+    <li>Parameter dan konsep kunci: Weld shape factor S_f = W/P; segregasi S/P rendah titik lebur; retak sepanjang sumbu longitudinal pusat las.</li>
+
+    <li>Penerapan operasional dan verifikasi: Perlebar manik las dengan menaikkan tegangan busur (+2 hingga +4 V) atau menurunkan arus las.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Istilah penyusunnya — wire feeder; traktor SAW — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar wire feeder dan traktor SAW. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Weld shape factor S_f = W/P; segregasi S/P rendah titik lebur; retak sepanjang sumbu longitudinal pusat las; retak kawah akhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perlebar manik las dengan menaikkan tegangan busur (+2 hingga +4 V) atau menurunkan arus las; kurangi kecepatan jalan agar kolam las tidak terlalu memanjang; kendalikan pengotor dari baja dasar maupun minyak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem SMAW serbaguna untuk konstruksi dan perbaikan diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Celah sambungan akar yang terisi manik dalam sempit (W = 9 mm, P = 13 mm, S_f = 0,69) mengalami retak memanjang sepanjang 350 mm. Penyetelan ulang parameter ke S_f = 1,42 meniadakan retak pada 20 pelat berikutnya. Latihan: rancang uji verifikasi W/P pada kupon uji.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan wire feeder dan traktor SAW pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemodelan termo-mekanis kekuatan film cair interdendritik tidak dirinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan wire feeder dan traktor SAW pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem cacat: porositas, undercut, fusi tak sempurna dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai wire feeder dan traktor SAW</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Pada akhir subbab, pembaca sanggup membedakan wire feeder dari traktor SAW dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar wire feeder dan traktor SAW.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai wire feeder dalam pertanyaan terbuka seputar wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Pembaca dikenalkan pada kosakata pokoknya — wire feeder; traktor SAW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar wire feeder dan traktor SAW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem SMAW serbaguna untuk konstruksi dan perbaikan diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model wire feeder dan traktor SAW") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem cacat: porositas, undercut, fusi tak sempurna dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memanfaatkan rumus shape factor Bab 2B dan siklus crater-fill Bab 6E sesuai AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada wire feeder dan traktor SAW ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (WPS dan PQR mengikat parameter las yang sah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menutup retak garis tengah dengan menimpa manik baru tanpa mencukil habis retak asal hingga ke logam sehat.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW</h3></summary>
+  <summary><h3>C. Porositas permukaan, pockmarks, dan lubang gas cacing</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji porositas permukaan, pockmarks, dan lubang gas cacing secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan porositas internal dari pockmark/wormhole akibat uap air, karat tebal, primer cat terlalu tebal, atau tekanan timbunan fluks berlebih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam wire feeder dalam pertanyaan terbuka seputar wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; kerangka kerja terkait: cacat: porositas, undercut, fusi tak sempurna</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Membedakan porositas internal dari pockmark/wormhole akibat uap air, karat tebal, primer cat terlalu tebal, atau tekanan timbunan fluks berlebih.</li>
+
+    <li>Parameter dan konsep kunci: Pockmark permukaan; wormhole memanjang; batas ketebalan primer pre-construction (umumnya ≤ 15–20 μm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Bersihkan karat, kerak pabrik (mill scale), oli, dan air menggunakan blasting/pengeringan api.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Pembaca dikenalkan pada kosakata pokoknya — wire feeder; traktor SAW — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar wire feeder dan traktor SAW, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pockmark permukaan; wormhole memanjang; batas ketebalan primer pre-construction (umumnya ≤ 15–20 μm); kebersihan permukaan (Sa 2,5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bersihkan karat, kerak pabrik (mill scale), oli, dan air menggunakan blasting/pengeringan api; sesuaikan ketebalan lapisan fluks ke batas minimum aman agar gas dapat keluar ke permukaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem GTAW presisi; inklusi tungsten adalah cacat khasnya diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Munculnya garis porositas cacing sepanjang 2 m di atas alur disebabkan oleh lapisan cat primer anti-karat yang tergenang terlalu tebal (65 μm). Penggerindaan jalur alur sebelum SAW memulihkan kualitas radiografi penuh. Latihan: buat checklist kebersihan alur pra-las.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar wire feeder dan traktor SAW. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai wire feeder dan traktor SAW") dan subbab berikutnya ("Sintesis sementara mengenai wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klasifikasi penerimaan ukuran/distribusi porositas kuantitatif merujuk kode pengujian di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai wire feeder dan traktor SAW", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem zona terpengaruh panas (HAZ) berubah sifatnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan tinggi fluks (Bab 1A) dan kebersihan bahan (Bab 4C) dengan standar ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan embun atau genangan air di sudut bevel pada shift pagi dan langsung mengelasnya dengan asumsi panas tinggi akan menguapkan seluruh air.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai wire feeder dan traktor SAW</h3></summary>
+  <summary><h3>D. Inklusi terak (slag inclusions) dan kurang fusi (lack of fusion)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji inklusi terak (slag inclusions) dan kurang fusi (lack of fusion) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan wire feeder dan traktor SAW secara tepat dalam rangkaian pertanyaan terbuka seputar wire feeder dan traktor SAW. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok wire feeder tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menelusuri penyebab terperangkapnya terak di sudut kampuh sempit, ketidaklurusan penempatan kawat, dan pembersihan antar-lintasan yang kurang tuntas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai wire feeder dalam pertanyaan terbuka seputar wire feeder dan traktor SAW</li>
-    <li>Pokok traktor SAW pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; kerangka kerja terkait: cacat: porositas, undercut, fusi tak sempurna</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Menelusuri penyebab terperangkapnya terak di sudut kampuh sempit, ketidaklurusan penempatan kawat, dan pembersihan antar-lintasan yang kurang tuntas.</li>
+
+    <li>Parameter dan konsep kunci: Continuous slag line (slag track); lack of sidewall fusion (LOSF); kesalahan offset kawat (&gt; 1,5 mm).</li>
+
+    <li>Penerapan operasional dan verifikasi: Periksa ketepatan posisi kawat terhadap sumbu kampuh, pastikan tidak ada cekungan dalam akibat susunan bead buruk, bersihkan setiap sisa terak sudut memakai palu/sikat mekanis sebelum lintasan berikutnya.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah wire feeder dan traktor SAW, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (wire feeder; traktor SAW) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar wire feeder dan traktor SAW umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Continuous slag line (slag track); lack of sidewall fusion (LOSF); kesalahan offset kawat (&gt; 1,5 mm); kecepatan jalan terlalu tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks wire feeder dan traktor SAW.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada wire feeder dan traktor SAW, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa ketepatan posisi kawat terhadap sumbu kampuh, pastikan tidak ada cekungan dalam akibat susunan bead buruk, bersihkan setiap sisa terak sudut memakai palu/sikat mekanis sebelum lintasan berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar wire feeder dan traktor SAW yang memuat wire feeder: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada wire feeder dan traktor SAW baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada wire feeder diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada wire feeder dan traktor SAW, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Inspeksi UT menemukan cacat linier memanjang di dinding kanan pada kedalaman 18 mm. Penyebabnya adalah pergeseran guide wheel sebesar 3,5 mm ke kiri sehingga panas tidak melebur sisi kanan. Latihan: diagnosis perbedaan sinyal UT antara inklusi terak dan retak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar wire feeder dan traktor SAW dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik pemrograman inspeksi phased-array UT (PAUT) dibahas di literatur NDT khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam wire feeder dan traktor SAW" sebagai bekal masuk; tanpa bekal itu, wire feeder dan traktor SAW kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar wire feeder dan traktor SAW untuk dipakai pada bab berikutnya, "Keterkaitan contoh lini produksi dengan bahasan lain di buku ini". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terkait dengan pelacakan alur (Bab 7D) dan bead placement multi-pass (Bab 11D) sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan kecepatan jalan tanpa menyesuaikan arus untuk mengejar target produksi sehingga menimbulkan lack of fusion masif di akar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Cacat profil: undercut, overlap, dan tinggi penguatan berlebih</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji cacat profil: undercut, overlap, dan tinggi penguatan berlebih secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengatasi cacat bentuk permukaan yang menurunkan kekuatan fatik akibat tegangan busur, arus, atau sudut elektroda yang tidak selaras.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Mengatasi cacat bentuk permukaan yang menurunkan kekuatan fatik akibat tegangan busur, arus, atau sudut elektroda yang tidak selaras.</li>
+
+    <li>Parameter dan konsep kunci: Kedalaman undercut izin (≤ 0,8–1,0 mm atau lebih ketat pada struktur dinamis); batas tinggi mahkota (≤ 2–3 mm); sudut tarik/dorong..</li>
+
+    <li>Penerapan operasional dan verifikasi: Untuk mengatasi undercut: turunkan kecepatan jalan atau arus, sesuaikan sudut kawat, dan pastikan tegangan cukup lebar. Untuk mengatasi overlap/cembung: naikkan tegangan 1–2 V atau tambah kecepatan jalan.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kedalaman undercut izin (≤ 0,8–1,0 mm atau lebih ketat pada struktur dinamis); batas tinggi mahkota (≤ 2–3 mm); sudut tarik/dorong.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk mengatasi undercut: turunkan kecepatan jalan atau arus, sesuaikan sudut kawat, dan pastikan tegangan cukup lebar. Untuk mengatasi overlap/cembung: naikkan tegangan 1–2 V atau tambah kecepatan jalan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pengelasan struktur jembatan, undercut 1,4 mm di sepanjang kaki las sisi atas berhasil dihilangkan dengan menurunkan arus capping dari 650 A ke 540 A dan menaikkan U sebesar 1,5 V. Latihan: susun matriks perbaikan cepat bagi operator SAW.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Standar penerimaan visual detail pada masing-masing aplikasi dirinci pada Bab 15A.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan merujuk pada batas profil geometri AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggerinda undercut secara dalam untuk menyamarkannya tanpa mengelas ulang (welding repair) sehingga mengurangi ketebalan efektif pelat.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Keterkaitan contoh lini produksi dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 14: Keselamatan, Kesehatan Kerja (K3), dan Manajemen Limbah Fluks</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian contoh lini produksi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh lini produksi; Bukti, data, dan contoh pendukung contoh lini produksi; Penerapan contoh lini produksi pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan contoh lini produksi dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas bahaya spesifik operasional SAW (debu silika/fluorida, asap las, radiasi kilat busur, arus tinggi) serta pengelolaan terak sisa.</p>
 
   <details>
-  <summary><h3>A. Pengertian contoh lini produksi dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Identifikasi bahaya asap, debu fluks, dan senyawa fluorida/mangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji identifikasi bahaya asap, debu fluks, dan senyawa fluorida/mangan secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lini produksi secara tepat dalam rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh lini produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengevaluasi risiko paparan inhalasi debu halus fluks, uap fluorida, oksida mangan, dan silika kristalin meskipun busur SAW tertutup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian contoh lini produksi dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; kerangka kerja terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Mengevaluasi risiko paparan inhalasi debu halus fluks, uap fluorida, oksida mangan, dan silika kristalin meskipun busur SAW tertutup.</li>
+
+    <li>Parameter dan konsep kunci: Nilai Ambang Batas (NAB/TLV-TWA) Mn, F, SiO₂; ventilasi lokal hisap (LEV); respirator partikulat P95/P100 atau PAPR..</li>
+
+    <li>Penerapan operasional dan verifikasi: Ukur konsentrasi debu total dan respirable di zona pernapasan operator saat pengisian hopper, pembersihan vakum, dan pemecahan terak.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh lini produksi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Istilah penyusunnya — contoh lini produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Nilai Ambang Batas (NAB/TLV-TWA) Mn, F, SiO₂; ventilasi lokal hisap (LEV); respirator partikulat P95/P100 atau PAPR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh lini produksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh lini produksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ukur konsentrasi debu total dan respirable di zona pernapasan operator saat pengisian hopper, pembersihan vakum, dan pemecahan terak; pasang sistem LEV tepat di area sumber debu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan contoh lini produksi dengan bahasan lain di buku ini yang memuat contoh lini produksi: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada contoh lini produksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh lini produksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh lini produksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Walaupun asap busur SAW jauh lebih rendah dibanding SMAW/FCAW, pengukuran udara saat pengosongan sak fluks 25 kg secara manual menunjukkan lonjakan debu di atas 8 mg/m³. Pemasangan hopper tertutup dan vakum siklon menurunkannya ke &lt; 1,5 mg/m³. Latihan: buat peta zona paparan debu di area SAW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh lini produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail medis patologi manganisme atau silikosis berada di bidang Kedokteran Kerja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh lini produksi meletakkan bekal bagi seluruh rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh lini produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem zona terpengaruh panas (HAZ) berubah sifatnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh lini produksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lini produksi secara tepat dalam rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh lini produksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar contoh lini produksi pada subbab ini</li>
-    <li>Kerangka: cacat: porositas, undercut, fusi tak sempurna; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh lini produksi, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Pembaca dikenalkan pada kosakata pokoknya — contoh lini produksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan contoh lini produksi dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh lini produksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh lini produksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan contoh lini produksi dengan bahasan lain di buku ini yang memuat contoh lini produksi: diketahui dan ditanyakan ditulis lebih dulu, pakem SMAW serbaguna untuk konstruksi dan perbaikan diterapkan pada contoh lini produksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh lini produksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh lini produksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan contoh lini produksi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian contoh lini produksi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung contoh lini produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh lini produksi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh lini produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh lini produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem suhu interpass dijaga sesuai prosedur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi tata kelola pemulihan fluks (Bab 6C) serta mematuhi pedoman keselamatan industri ANSI Z49.1. <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh lini produksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cacat: porositas, undercut, fusi tak sempurna); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap pengelasan SAW bebas asap sepenuhnya sehingga tidak menyediakan ventilasi atau masker debu bagi operator pembersih terak.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung contoh lini produksi</h3></summary>
+  <summary><h3>B. Bahaya listrik arus besar, ruang terbatas, dan prosedur LOTO</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji bahaya listrik arus besar, ruang terbatas, dan prosedur loto secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lini produksi secara tepat dalam rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh lini produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan prosedur kerja aman pada tegangan terbuka mesin SAW (60–80 V DC/AC), kabel arus besar (1000+ A), dan kerja di dalam tangki silinder.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh lini produksi pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menetapkan prosedur kerja aman pada tegangan terbuka mesin SAW (60–80 V DC/AC), kabel arus besar (1000+ A), dan kerja di dalam tangki silinder.</li>
+
+    <li>Parameter dan konsep kunci: Lock-Out Tag-Out (LOTO); grounding pelindung bodi mesin; izin kerja ruang terbatas (confined space permit).</li>
+
+    <li>Penerapan operasional dan verifikasi: Terapkan LOTO pada sakelar utama setiap kali mengganti contact tip, membersihkan feeder, atau memperbaiki kabel.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh lini produksi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — contoh lini produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lock-Out Tag-Out (LOTO); grounding pelindung bodi mesin; izin kerja ruang terbatas (confined space permit); pemantauan oksigen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh lini produksi diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh lini produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan LOTO pada sakelar utama setiap kali mengganti contact tip, membersihkan feeder, atau memperbaiki kabel; pastikan sirkuit klem massa terisolasi dengan baik dari struktur crane pabrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh lini produksi dari awal sampai akhir: rumusan soal, penerapan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya pada contoh lini produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh lini produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh lini produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Seorang teknisi yang mengabaikan isolasi saat membersihkan spool kawat pada mesin berenergi berpotensi tersengat tegangan terbuka dan terjepit motor feeder. Pemasangan sakelar interlock penutup reel mencegah kecelakaan tersebut. Latihan: susun daftar periksa LOTO sebelum pergantian kawat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh lini produksi") dan subbab berikutnya ("Penerapan contoh lini produksi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Regulasi detil izin masuk ruang terbatas mengikuti undang-undang K3 lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh lini produksi" sebagai bekal masuk; tanpa bekal itu, contoh lini produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan contoh lini produksi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh lini produksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan contoh lini produksi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lini produksi secara tepat dalam rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh lini produksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan contoh lini produksi pada kasus nyata dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh lini produksi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Istilah penyusunnya — contoh lini produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh lini produksi diringkas oleh pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh lini produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh lini produksi dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada contoh lini produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh lini produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh lini produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh lini produksi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model contoh lini produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh lini produksi" sebagai bekal masuk; tanpa bekal itu, contoh lini produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model contoh lini produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem suhu interpass dijaga sesuai prosedur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh lini produksi sebagai bahan mentahnya.</p>
+  <p>Terkait langsung dengan pemeliharaan sumber daya (Bab 5D) dan interlock sel (Bab 7E). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh lini produksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan klem massa ke rantai sling pengangkat (crane) sehingga arus ratusan ampere merusak baja sling dan memicu jatuh beban.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model contoh lini produksi</h3></summary>
+  <summary><h3>C. Perlindungan mata dari kilatan busur (arc flash) dan percikan terak panas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perlindungan mata dari kilatan busur (arc flash) dan percikan terak panas secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lini produksi secara tepat dalam rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh lini produksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan alat pelindung diri (APD) yang tepat saat busur terbuka secara tidak sengaja dan ketika membersihkan serpihan terak bersuhu tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model contoh lini produksi pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Menentukan alat pelindung diri (APD) yang tepat saat busur terbuka secara tidak sengaja dan ketika membersihkan serpihan terak bersuhu tinggi.</li>
+
+    <li>Parameter dan konsep kunci: Kacamata keselamatan UV side-shield; helm las shade 10–12 (wajib tersedia saat penyetelan awal); sarung tangan kulit tahan panas.</li>
+
+    <li>Penerapan operasional dan verifikasi: Wajibkan kacamata UV bening sepanjang waktu di area kerja, kenakan helm las saat menyalakan busur pertama (start test) untuk mengantisipasi timbunan fluks kurang tebal, dan gunakan pelindung wajah saat chipping terak panas.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh lini produksi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Unsur istilah yang menyusunnya (contoh lini produksi) diurai lebih dulu, sebab kekeliruan pada keterkaitan contoh lini produksi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kacamata keselamatan UV side-shield; helm las shade 10–12 (wajib tersedia saat penyetelan awal); sarung tangan kulit tahan panas; pelindung wajah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh lini produksi diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh lini produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Wajibkan kacamata UV bening sepanjang waktu di area kerja, kenakan helm las saat menyalakan busur pertama (start test) untuk mengantisipasi timbunan fluks kurang tebal, dan gunakan pelindung wajah saat chipping terak panas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh lini produksi dari awal sampai akhir: rumusan soal, penerapan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya pada contoh lini produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh lini produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh lini produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kilatan busur SAW mendadak akibat selang fluks tersumbat menyebabkan trauma mata (arc eye) pada operator yang hanya memakai kacamata biasa. Penggunaan pelindung mata gelap standar saat start-up meniadakan risiko tersebut. Latihan: tetapkan matriks APD per tugas operator SAW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan contoh lini produksi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh lini produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perawatan medis luka bakar atau trauma mata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan contoh lini produksi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, contoh lini produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh lini produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh lini produksi sebagai bahan mentahnya.</p>
+  <p>Selaras dengan kontrol tinggi fluks (Bab 1A) dan ketentuan keselamatan umum AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengetuk terak panas yang masih membara tanpa pelindung wajah hingga serpihan kaca terak melenting ke wajah.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang contoh lini produksi</h3></summary>
+  <summary><h3>D. Ergonomi penanganan drum kawat dan sak fluks berat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji ergonomi penanganan drum kawat dan sak fluks berat secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lini produksi secara tepat dalam rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh lini produksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengurangi risiko cedera tulang belakang melalui penggunaan alat bantu angkat (jib crane, vakum lifter, spool dispenser) pada material habis pakai bervolume besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh lini produksi dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: cacat: porositas, undercut, fusi tak sempurna</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Mengurangi risiko cedera tulang belakang melalui penggunaan alat bantu angkat (jib crane, vakum lifter, spool dispenser) pada material habis pakai bervolume besar.</li>
+
+    <li>Parameter dan konsep kunci: Batas angkat manual (ergonomi ≤ 20–25 kg); berat drum kawat 250–450 kg; sak fluks 25 kg.</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan forklift/crane dengan pengait tersertifikasi untuk memindahkan drum kawat, serta sistem vakum pengisi otomatis untuk menuang fluks ke hopper di atas boom guna meniadakan angkat beban di tangga.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh lini produksi dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — WPS dan PQR mengikat parameter las yang sah. Istilah penyusunnya — contoh lini produksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Batas angkat manual (ergonomi ≤ 20–25 kg); berat drum kawat 250–450 kg; sak fluks 25 kg; posisi kontrol traktor/manipulator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh lini produksi bertumpu pada pakem kelompok ini: suhu interpass dijaga sesuai prosedur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh lini produksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan forklift/crane dengan pengait tersertifikasi untuk memindahkan drum kawat, serta sistem vakum pengisi otomatis untuk menuang fluks ke hopper di atas boom guna meniadakan angkat beban di tangga.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan contoh lini produksi dengan bahasan lain di buku ini diambil kasus yang memuat contoh lini produksi, lalu contoh lini produksi dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh lini produksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh lini produksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penggantian pemuatan manual sak 25 kg ke hopper setinggi 3 m dengan sistem vakum pneumatik menghemat waktu pengisian 65% sekaligus menghilangkan keluhan nyeri punggung bawah operator. Latihan: audit postur kerja operator pada stasiun pengelasan pipa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan contoh lini produksi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh lini produksi") dan subbab berikutnya ("Sintesis sementara mengenai contoh lini produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi ergonomi biometrik penuh (RULA/REBA) dibahas pada rumpun K3 dan Ergonomi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh lini produksi" sebagai bekal masuk; tanpa bekal itu, contoh lini produksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh lini produksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan keterkaitan contoh lini produksi dengan bahasan lain di buku ini dengan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Terhubung langsung dengan pengelolaan penyimpanan material habis pakai pada Bab 4E. <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengangkat drum kawat berkapasitas 300 kg dengan tali non-standar atau menaiki tangga vertikal sambil memikul sak fluks.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai contoh lini produksi</h3></summary>
+  <summary><h3>E. Pengelolaan limbah terak sisa (slag) dan debu halus (fines)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengelolaan limbah terak sisa (slag) dan debu halus (fines) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lini produksi secara tepat dalam rangkaian keterkaitan contoh lini produksi dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh lini produksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang prosedur pengumpulan, pengujian karakteristik limbah, serta opsi pemanfaatan ulang atau pembuangan ramah lingkungan terak kaca SAW.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai contoh lini produksi dalam keterkaitan contoh lini produksi dengan bahasan lain di buku ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Merancang prosedur pengumpulan, pengujian karakteristik limbah, serta opsi pemanfaatan ulang atau pembuangan ramah lingkungan terak kaca SAW.</li>
+
+    <li>Parameter dan konsep kunci: Klasifikasi limbah B3/non-B3 (uji TCLP logam berat); rasio terak terhadap logam las (~0,8–1,1 kg/kg); pemanfaatan sekunder (agregat non-struktural/blasting bila lolos uji)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Pisahkan terak beku bersih dari limbah oli/majun, uji kandungan logam berat (Cr, Mn, Ni, Ba, F) sesuai regulasi lingkungan setempat, lalu salurkan ke pengolah berizin atau pemanfaatan yang disetujui.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh lini produksi sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Unsur istilah yang menyusunnya (contoh lini produksi) diurai lebih dulu, sebab kekeliruan pada keterkaitan contoh lini produksi dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Klasifikasi limbah B3/non-B3 (uji TCLP logam berat); rasio terak terhadap logam las (~0,8–1,1 kg/kg); pemanfaatan sekunder (agregat non-struktural/blasting bila lolos uji).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh lini produksi diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh lini produksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pisahkan terak beku bersih dari limbah oli/majun, uji kandungan logam berat (Cr, Mn, Ni, Ba, F) sesuai regulasi lingkungan setempat, lalu salurkan ke pengolah berizin atau pemanfaatan yang disetujui.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh lini produksi dari awal sampai akhir: rumusan soal, penerapan pakem zona terpengaruh panas (HAZ) berubah sifatnya pada contoh lini produksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh lini produksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh lini produksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu lini produksi kapal yang mengonsumsi 40 ton kawat/tahun menghasilkan sekitar 38 ton limbah terak padat; uji TCLP rutin memastikan klasifikasi limbah tepat dan memungkinkan pemanfaatan terak terverifikasi. Latihan: buat neraca limbah bulanan untuk lini produksi pipa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan contoh lini produksi dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh lini produksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perizinan pengelolaan limbah B3 spesifik mengikuti regulasi nasional/daerah yang berlaku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh lini produksi" sebagai bekal masuk; tanpa bekal itu, contoh lini produksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan contoh lini produksi dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada kontrol kualitas las otomatis". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem cacat: porositas, undercut, fusi tak sempurna; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh lini produksi sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 14 dan melengkapi neraca massa fluks pada Bab 2E serta ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuang terak kaca dan debu halus fluks sembarangan ke tanah terbuka atau mencampurnya dengan limbah domestik.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Besaran dan hubungan kunci pada kontrol kualitas las otomatis</h2></summary>
+<summary><h2>Bab 15: Inspeksi, NDT, dan Kualifikasi Prosedur (WPS/PQR) SAW</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar kontrol kualitas las otomatis; Mekanisme kontrol kualitas las otomatis langkah demi langkah; Penerapan kontrol kualitas las otomatis pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada kontrol kualitas las otomatis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas inspeksi visual, uji tak merusak (RT/UT/MT), uji mekanis destruktif, serta variabel esensial kualifikasi prosedur pengelasan SAW.</p>
 
   <details>
-  <summary><h3>A. Pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Inspeksi visual (VT) dan kriteria keberterimaan profil SAW</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji inspeksi visual (vt) dan kriteria keberterimaan profil saw secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontrol kualitas las otomatis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melaksanakan pemeriksaan visual pra-las, selama pengelasan, dan pasca-las menggunakan weld gauge untuk memastikan kesesuaian geometri dan bebas cacat permukaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian kontrol kualitas las otomatis dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Melaksanakan pemeriksaan visual pra-las, selama pengelasan, dan pasca-las menggunakan weld gauge untuk memastikan kesesuaian geometri dan bebas cacat permukaan.</li>
+
+    <li>Parameter dan konsep kunci: Weld gauge (cam gauge/bridge cam); tinggi penguatan; ukuran kaki fillet.</li>
+
+    <li>Penerapan operasional dan verifikasi: Periksa: (1) pra-las (kebersihan, celah, posisi tack), (2) saat las (parameter arus/tegangan/kecepatan, suhu interpass), dan (3) pasca-las (buang terak penuh, ukur profil, verifikasi bebas retak kawah).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Pembaca dikenalkan pada kosakata pokoknya — kontrol kualitas las otomatis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada kontrol kualitas las otomatis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Weld gauge (cam gauge/bridge cam); tinggi penguatan; ukuran kaki fillet; kedalaman undercut; kelurusan sumbu; bebas pockmark.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa: (1) pra-las (kebersihan, celah, posisi tack), (2) saat las (parameter arus/tegangan/kecepatan, suhu interpass), dan (3) pasca-las (buang terak penuh, ukur profil, verifikasi bebas retak kawah).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem SMAW serbaguna untuk konstruksi dan perbaikan diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pemeriksaan visual pasca-las dengan bridge cam gauge mengidentifikasi kelebihan penguatan 4,2 mm pada sambungan tumpul pelat 25 mm (melebihi batas 3,0 mm AWS D1.1), sehingga dapat segera diratakan sebelum uji RT. Latihan: buat formulir checklist VT lengkap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas angka toleransi spesifik tiap kelas struktur mengacu langsung pada kode kontrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kontrol kualitas las otomatis meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem posisi las 1G sampai 6G menaikkan kesulitan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar kontrol kualitas las otomatis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrol kualitas las otomatis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis</li>
-    <li>Pokok hubungan dasar kontrol kualitas las otomatis pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrol kualitas las otomatis sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Unsur istilah yang menyusunnya (kontrol kualitas las otomatis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada kontrol kualitas las otomatis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrol kualitas las otomatis diringkas oleh pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrol kualitas las otomatis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrol kualitas las otomatis dari awal sampai akhir: rumusan soal, penerapan pakem suhu interpass dijaga sesuai prosedur pada kontrol kualitas las otomatis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrol kualitas las otomatis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrol kualitas las otomatis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Ruang subbab sebelumnya ("Pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme kontrol kualitas las otomatis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme kontrol kualitas las otomatis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SMAW serbaguna untuk konstruksi dan perbaikan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrol kualitas las otomatis sebagai bahan mentahnya.</p>
+  <p>Menjadi garis pertahanan pertama sebelum uji NDT volumetrik pada Bab 15B sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kontrol kualitas las otomatis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cacat: porositas, undercut, fusi tak sempurna, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menilai permukaan manik las sebelum seluruh sisa terak kaca dan oksida di sudut kaki benar-benar bersih.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme kontrol kualitas las otomatis langkah demi langkah</h3></summary>
+  <summary><h3>B. Pengujian tak merusak volumetrik: Radiografi (RT) dan Ultrasonik (UT)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pengujian tak merusak volumetrik: radiografi (rt) dan ultrasonik (ut) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Pada akhir subbab, pembaca sanggup membedakan kontrol kualitas las otomatis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis.</p>
+  <p>Memilih antara RT dan UT/PAUT berdasarkan ketebalan pelat, orientasi cacat (retak pipih vs porositas bulat), serta persyaratan kode proyek.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme kontrol kualitas las otomatis langkah demi langkah dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Memilih antara RT dan UT/PAUT berdasarkan ketebalan pelat, orientasi cacat (retak pipih vs porositas bulat), serta persyaratan kode proyek.</li>
+
+    <li>Parameter dan konsep kunci: Radiographic Testing (RT, film/digital); Ultrasonic Testing (UT/PAUT); sensitivitas indikator kualitas citra (IQI).</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan RT untuk kemudahan deteksi porositas dan inklusi terak pada pelat tipis–sedang (&lt; 30 mm).</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Istilah penyusunnya — kontrol kualitas las otomatis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Radiographic Testing (RT, film/digital); Ultrasonic Testing (UT/PAUT); sensitivitas indikator kualitas citra (IQI); rasio deteksi cacat planar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: cacat: porositas, undercut, fusi tak sempurna. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan RT untuk kemudahan deteksi porositas dan inklusi terak pada pelat tipis–sedang (&lt; 30 mm); prioritaskan UT/PAUT untuk pelat tebal (&gt; 30 mm) karena sangat tajam mendeteksi retak dingin dan lack of fusion dinding samping.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pelat bejana tekan 60 mm, uji UT sudut 45° dan 60° mendeteksi lack of sidewall fusion seluas 2 × 25 mm yang gagal tampak pada gambar film RT akibat orientasi paralel sinar. Latihan: susun strategi kombinasi RT+UT untuk sambungan T-joint kritis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar kontrol kualitas las otomatis") dan subbab berikutnya ("Penerapan kontrol kualitas las otomatis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur kalibrasi blok referensi V1/V2 dan interpretasi film lengkap dirujuk pada standar NDT ISO 17636/17640.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar kontrol kualitas las otomatis" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kontrol kualitas las otomatis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WPS dan PQR mengikat parameter las yang sah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menangani verifikasi cacat internal Bab 13 dan mendukung pemenuhan kode pada ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontrol kualitas las otomatis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (cacat: porositas, undercut, fusi tak sempurna); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengandalkan RT semata untuk sambungan kampuh sempit (narrow-gap) di mana cacat lack of fusion dinding samping tegak lurus arah sinar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan kontrol kualitas las otomatis pada kasus nyata</h3></summary>
+  <summary><h3>C. Kualifikasi WPS dan PQR menurut ASME Section IX (QW-254)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji kualifikasi wps dan pqr menurut asme section ix (qw-254) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrol kualitas las otomatis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan variabel esensial, esensial tambahan (supplementary essential), dan non-esensial khusus proses SAW untuk menyusun dokumen WPS yang sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan kontrol kualitas las otomatis pada kasus nyata dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+
+    <li>Membedakan variabel esensial, esensial tambahan (supplementary essential), dan non-esensial khusus proses SAW untuk menyusun dokumen WPS yang sah.</li>
+
+    <li>Parameter dan konsep kunci: Variabel esensial (P-Number, F-Number, A-Number, kombinasi kawat-fluks, recrushed slag, PWHT); suplemen (heat input, interpass); non-esensial (CTWD, teknik string/weave)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Saat menyusun atau merevisi WPS, periksa setiap baris Tabel QW-254.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Pembaca dikenalkan pada kosakata pokoknya — kontrol kualitas las otomatis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada kontrol kualitas las otomatis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Variabel esensial (P-Number, F-Number, A-Number, kombinasi kawat-fluks, recrushed slag, PWHT); suplemen (heat input, interpass); non-esensial (CTWD, teknik string/weave).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Saat menyusun atau merevisi WPS, periksa setiap baris Tabel QW-254; setiap perubahan variabel esensial wajib didukung uji kupon PQR baru dan pengujian mekanis lengkap (tarik, tekuk, dan impak bila disyaratkan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem zona terpengaruh panas (HAZ) berubah sifatnya diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Perubahan dari satu kawat ke dua kawat (single to multiple electrodes, QW-410.10) merupakan variabel non-esensial pada ASME IX bila tidak menyangkut ketangguhan impak, tetapi penambahan/penghapusan fluks daur ulang (recrushed slag, QW-404.36) adalah variabel esensial. Latihan: evaluasi 5 skenario perubahan parameter di bengkel terhadap QW-254.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Ruang subbab sebelumnya ("Mekanisme kontrol kualitas las otomatis langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan kualifikasi AWS D1.1 prequalified WPS memiliki pengecualian tersendiri dibanding ASME IX.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kontrol kualitas las otomatis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem cacat: porositas, undercut, fusi tak sempurna dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi payung hukum seluruh parameter Bab 1–12 sesuai ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontrol kualitas las otomatis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (WPS dan PQR mengikat parameter las yang sah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menukar merek atau klasifikasi fluks (QW-404.33/35) pada lantai produksi tanpa menerbitkan kualifikasi PQR baru.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai kontrol kualitas las otomatis</h3></summary>
+  <summary><h3>D. Uji mekanis destruktif: tarik, tekuk, impak Charpy, dan makro</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji uji mekanis destruktif: tarik, tekuk, impak charpy, dan makro secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrol kualitas las otomatis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merancang pemotongan dan evaluasi kupon uji PQR untuk memverifikasi kekuatan, keuletan, ketangguhan retak, serta kebersihan makro-struktur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kontrol kualitas las otomatis dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; kerangka kerja terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Merancang pemotongan dan evaluasi kupon uji PQR untuk memverifikasi kekuatan, keuletan, ketangguhan retak, serta kebersihan makro-struktur.</li>
+
+    <li>Parameter dan konsep kunci: Uji tarik melintang (transverse tensile); uji tekuk samping (side bend, mandrel 4t); uji impak Charpy V-Notch (CVN, J).</li>
+
+    <li>Penerapan operasional dan verifikasi: Ambil minimal 2 spesimen tarik, 4 spesimen tekuk samping (untuk t ≥ 19 mm), serta set 3 spesimen Charpy masing-masing pada weld metal, fusion line, FL+2 mm, dan FL+5 mm sesuai tuntutan kode.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrol kualitas las otomatis sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Pembaca dikenalkan pada kosakata pokoknya — kontrol kualitas las otomatis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada kontrol kualitas las otomatis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji tarik melintang (transverse tensile); uji tekuk samping (side bend, mandrel 4t); uji impak Charpy V-Notch (CVN, J); uji kekerasan (HV10).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrol kualitas las otomatis diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrol kualitas las otomatis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ambil minimal 2 spesimen tarik, 4 spesimen tekuk samping (untuk t ≥ 19 mm), serta set 3 spesimen Charpy masing-masing pada weld metal, fusion line, FL+2 mm, dan FL+5 mm sesuai tuntutan kode.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrol kualitas las otomatis dari awal sampai akhir: rumusan soal, penerapan pakem SMAW serbaguna untuk konstruksi dan perbaikan pada kontrol kualitas las otomatis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrol kualitas las otomatis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrol kualitas las otomatis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kupon uji pelat S355 tebal 40 mm mencatat kekuatan tarik 540 MPa (putus di logam dasar), 4/4 side bend bebas retak &gt; 3,2 mm, dan rata-rata Charpy −20 °C sebesar 88 J (WM) serta 72 J (FL+2 mm). Latihan: tentukan penyebab kegagalan side bend tepat di garis fusi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Ruang subbab sebelumnya ("Penerapan kontrol kualitas las otomatis pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail mesin uji servo-hidrolik dan kalibrasi ekstensometer dibahas di rumpun Pengujian Material.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kontrol kualitas las otomatis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem suhu interpass dijaga sesuai prosedur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrol kualitas las otomatis sebagai bahan mentahnya.</p>
+  <p>Memvalidasi performa kombinasi kawat-fluks (Bab 4A) dan mikrostruktur Bab 9C secara kuantitatif. <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kontrol kualitas las otomatis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem posisi las 1G sampai 6G menaikkan kesulitan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengambil spesimen Charpy di daerah tengah tebal tanpa memverifikasi lokasi notch terhadap garis fusi (fusion line) yang telah dietsa.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait kontrol kualitas las otomatis</h3></summary>
+  <summary><h3>E. Kualifikasi operator las (WOPQ) dan pengawasan mutu kontinu</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji kualifikasi operator las (wopq) dan pengawasan mutu kontinu secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontrol kualitas las otomatis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan kualifikasi juru las manual dengan kualifikasi operator mesin las otomatis (welding operator) serta audit kepatuhan harian (monitoring WPS).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait kontrol kualitas las otomatis dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; dimensi hitung terkait: cacat: porositas, undercut, fusi tak sempurna</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Membedakan kualifikasi juru las manual dengan kualifikasi operator mesin las otomatis (welding operator) serta audit kepatuhan harian (monitoring WPS).</li>
+
+    <li>Parameter dan konsep kunci: Welding Operator Performance Qualification (WOPQ); batas masa berlaku kualifikasi (6 bulan continuity log); kalibrasi meteran mesin las (ammeter/voltmeter)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Lakukan uji kinerja operator pada pengaturan traktor/manipulator aktual yang diikuti inspeksi RT/UT sepanjang 150–300 mm.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Unsur istilah yang menyusunnya (kontrol kualitas las otomatis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada kontrol kualitas las otomatis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Welding Operator Performance Qualification (WOPQ); batas masa berlaku kualifikasi (6 bulan continuity log); kalibrasi meteran mesin las (ammeter/voltmeter).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lakukan uji kinerja operator pada pengaturan traktor/manipulator aktual yang diikuti inspeksi RT/UT sepanjang 150–300 mm; periksa kalibrasi panel voltmeter/ammeter sumber daya setidaknya sekali setahun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Audit internal menemukan penunjuk arus pada panel sumber daya menunjukkan 650 A padahal clamp meter terkalibrasi membaca 745 A (+14,6%), menyebabkan heat input melampaui batas WPS. Kalibrasi ulang mencegah risiko penolakan PQR. Latihan: rancang formulir log kontinuitas operator 6 bulanan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kontrol kualitas las otomatis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persyaratan sertifikasi personal pihak ketiga (CSWIP/CWI) tidak diuraikan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kontrol kualitas las otomatis" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem suhu interpass dijaga sesuai prosedur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 15 dan menjadi penjamin kepatuhan ISO 3834 serta AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam kontrol kualitas las otomatis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian besaran dan hubungan kunci pada kontrol kualitas las otomatis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontrol kualitas las otomatis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kontrol kualitas las otomatis dalam besaran dan hubungan kunci pada kontrol kualitas las otomatis</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrol kualitas las otomatis sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Unsur istilah yang menyusunnya (kontrol kualitas las otomatis) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada kontrol kualitas las otomatis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrol kualitas las otomatis diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrol kualitas las otomatis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrol kualitas las otomatis dari awal sampai akhir: rumusan soal, penerapan pakem posisi las 1G sampai 6G menaikkan kesulitan pada kontrol kualitas las otomatis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrol kualitas las otomatis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrol kualitas las otomatis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada kontrol kualitas las otomatis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kontrol kualitas las otomatis" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada kontrol kualitas las otomatis untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan kontrol kualitas las otomatis". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrol kualitas las otomatis sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap operator mesin otomatis tidak perlu kualifikasi karena mesin yang mengelas, padahal kesalahan setel parameter sangat fatal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Contoh penerapan gagasan kontrol kualitas las otomatis</h2></summary>
+<summary><h2>Bab 16: Ekonomi Produksi, Estimasi Biaya, dan Perbandingan Proses</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini; Mekanisme kontrol kualitas las otomatis langkah demi langkah; Bukti, data, dan contoh pendukung kontrol kualitas las otomatis; Batas keabsahan dan kegagalan model kontrol kualitas las otomatis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan kontrol kualitas las otomatis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyusun kalkulasi biaya pengelasan per meter atau per kilogram logam las, analisis titik impas otomasi, serta optimalisasi waktu busur aktif.</p>
 
   <details>
-  <summary><h3>A. Pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Struktur biaya las: tenaga kerja, kawat, fluks, listrik, dan overhead</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji struktur biaya las: tenaga kerja, kawat, fluks, listrik, dan overhead secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontrol kualitas las otomatis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memecah total biaya pengelasan menjadi empat komponen utama guna menemukan penghematan terbesar di lini produksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian kontrol kualitas las otomatis dalam contoh penerapan gagasan kontrol kualitas las otomatis</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+
+    <li>Memecah total biaya pengelasan menjadi empat komponen utama guna menemukan penghematan terbesar di lini produksi.</li>
+
+    <li>Parameter dan konsep kunci: Biaya tenaga kerja &amp; overhead (C_L = (L_r/D_r) · (1/DC)); biaya kawat (C_w); biaya fluks (C_f = R_fw · C_w_flux).</li>
+
+    <li>Penerapan operasional dan verifikasi: Hitung total biaya per kg logam las terdeposisi: C_tot = C_L + C_w + C_f + C_e.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Istilah penyusunnya — kontrol kualitas las otomatis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kontrol kualitas las otomatis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Biaya tenaga kerja &amp; overhead (C_L = (L_r/D_r) · (1/DC)); biaya kawat (C_w); biaya fluks (C_f = R_fw · C_w_flux); biaya energi listrik (C_e).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung total biaya per kg logam las terdeposisi: C_tot = C_L + C_w + C_f + C_e; fokuskan pengurangan biaya pada porsi tenaga kerja dan overhead yang biasanya mencapai 60%–75% dari total biaya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada tarif tenaga kerja + overhead Rp180.000/jam dan D_r = 10 kg/jam pada duty cycle 55%, biaya tenaga kerja hanya Rp32.727/kg dibanding SMAW manual (1,8 kg/jam, DC 25% = Rp400.000/kg). Latihan: hitung penghematan total untuk proyek 2.500 kg logam las.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kontrol kualitas las otomatis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme kontrol kualitas las otomatis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup analisis perpajakan, depresiasi akuntansi lengkap, atau pembiayaan bank.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kontrol kualitas las otomatis meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Ke depan, hasilnya diteruskan ke "Mekanisme kontrol kualitas las otomatis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem zona terpengaruh panas (HAZ) berubah sifatnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme kontrol kualitas las otomatis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Pada akhir subbab, pembaca sanggup membedakan kontrol kualitas las otomatis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan kontrol kualitas las otomatis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kontrol kualitas las otomatis langkah demi langkah dalam contoh penerapan gagasan kontrol kualitas las otomatis</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: WPS dan PQR mengikat parameter las yang sah. Unsur istilah yang menyusunnya (kontrol kualitas las otomatis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kontrol kualitas las otomatis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem cacat: porositas, undercut, fusi tak sempurna diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kontrol kualitas las otomatis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kontrol kualitas las otomatis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SMAW serbaguna untuk konstruksi dan perbaikan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memanfaatkan laju deposisi Bab 2A dan rasio fluks Bab 2E serta AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontrol kualitas las otomatis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (posisi las 1G sampai 6G menaikkan kesulitan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya membandingkan harga kawat per kilogram antara SAW dan SMAW tanpa memasukkan faktor efisiensi waktu busur (arc-on time).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung kontrol kualitas las otomatis</h3></summary>
+  <summary><h3>B. Analisis efisiensi arc-on time dan hambatan (bottleneck) lini</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji analisis efisiensi arc-on time dan hambatan (bottleneck) lini secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontrol kualitas las otomatis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengukur proporsi waktu busur menyala efektif terhadap jam kerja total shift serta menekan waktu tunggu crane, fit-up, dan pembersihan terak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan kontrol kualitas las otomatis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kontrol kualitas las otomatis pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Mengukur proporsi waktu busur menyala efektif terhadap jam kerja total shift serta menekan waktu tunggu crane, fit-up, dan pembersihan terak.</li>
+
+    <li>Parameter dan konsep kunci: Operating factor / duty cycle (OF = t_arc / t_total × 100%); waktu setup/handling; rasio tenaga bantu terhadap operator..</li>
+
+    <li>Penerapan operasional dan verifikasi: Lakukan pengamatan time-study selama 1 shift penuh: kelompokkan waktu ke dalam kategori (1) arc-on, (2) fit-up/reposisi, (3) pembersihan/inspeksi, dan (4) tunggu crane/gangguan.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kontrol kualitas las otomatis dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — cacat: porositas, undercut, fusi tak sempurna. Pembaca dikenalkan pada kosakata pokoknya — kontrol kualitas las otomatis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan kontrol kualitas las otomatis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Operating factor / duty cycle (OF = t_arc / t_total × 100%); waktu setup/handling; rasio tenaga bantu terhadap operator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kontrol kualitas las otomatis bertumpu pada pakem kelompok ini: SMAW serbaguna untuk konstruksi dan perbaikan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kontrol kualitas las otomatis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Lakukan pengamatan time-study selama 1 shift penuh: kelompokkan waktu ke dalam kategori (1) arc-on, (2) fit-up/reposisi, (3) pembersihan/inspeksi, dan (4) tunggu crane/gangguan; perbaiki porsi waktu tunggu terbesar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan kontrol kualitas las otomatis diambil kasus yang memuat kontrol kualitas las otomatis, lalu kontrol kualitas las otomatis dikerjakan mengikuti pakem zona terpengaruh panas (HAZ) berubah sifatnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kontrol kualitas las otomatis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kontrol kualitas las otomatis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah bengkel bejana tekan menemukan OF stasiun SAW hanya 32% karena menunggu crane overhead selama 1,8 jam/shift. Penambahan jib crane bantu khusus untuk pengisian fluks menaikkan OF menjadi 58%. Latihan: hitung kenaikan output tahunan dari peningkatan OF tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kontrol kualitas las otomatis. Ruang subbab sebelumnya ("Mekanisme kontrol kualitas las otomatis langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik penyeimbangan lini perakitan skala besar dibahas pada Manajemen Operasi Manufaktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kontrol kualitas las otomatis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan kontrol kualitas las otomatis dengan pakem WPS dan PQR mengikat parameter las yang sah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model kontrol kualitas las otomatis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrol kualitas las otomatis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan kontrol kualitas las otomatis</li>
-    <li>Pokok kegagalan model kontrol kualitas las otomatis pada subbab ini</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrol kualitas las otomatis sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (kontrol kualitas las otomatis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan kontrol kualitas las otomatis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrol kualitas las otomatis diringkas oleh pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrol kualitas las otomatis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrol kualitas las otomatis dari awal sampai akhir: rumusan soal, penerapan pakem cacat: porositas, undercut, fusi tak sempurna pada kontrol kualitas las otomatis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrol kualitas las otomatis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrol kualitas las otomatis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan kontrol kualitas las otomatis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kontrol kualitas las otomatis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kontrol kualitas las otomatis" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrol kualitas las otomatis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai kontrol kualitas las otomatis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kontrol kualitas las otomatis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kontrol kualitas las otomatis dalam contoh penerapan gagasan kontrol kualitas las otomatis</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Istilah penyusunnya — kontrol kualitas las otomatis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kontrol kualitas las otomatis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem posisi las 1G sampai 6G menaikkan kesulitan diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kontrol kualitas las otomatis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kontrol kualitas las otomatis") dan subbab berikutnya ("Pertanyaan terbuka terkait kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kontrol kualitas las otomatis" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem zona terpengaruh panas (HAZ) berubah sifatnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Terkait langsung dengan pemakaian positioner (Bab 7C) dan penanganan material (Bab 14D). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kontrol kualitas las otomatis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (WPS dan PQR mengikat parameter las yang sah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menambah kecepatan jalan mesin SAW untuk menaikkan output padahal hambatan sebenarnya berada pada antrean pemotongan bevel di stasiun hulu.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait kontrol kualitas las otomatis</h3></summary>
+  <summary><h3>C. Perhitungan payback period investasi traktor, kolom-boom, dan tandem</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perhitungan payback period investasi traktor, kolom-boom, dan tandem secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kontrol kualitas las otomatis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengevaluasi kelayakan finansial upgrade dari GMAW/FCAW ke SAW tunggal, atau dari SAW tunggal ke sistem tandem/narrow-gap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait kontrol kualitas las otomatis dalam contoh penerapan gagasan kontrol kualitas las otomatis</li>
-    <li>Kerangka: SMAW serbaguna untuk konstruksi dan perbaikan; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+
+    <li>Mengevaluasi kelayakan finansial upgrade dari GMAW/FCAW ke SAW tunggal, atau dari SAW tunggal ke sistem tandem/narrow-gap.</li>
+
+    <li>Parameter dan konsep kunci: Investasi awal I_0; penghematan biaya operasional tahunan ΔC_op; Payback Period (PB = I_0 / ΔC_op).</li>
+
+    <li>Penerapan operasional dan verifikasi: Hitung total investasi (mesin + manipulator + instalasi + pelatihan + kualifikasi PQR), bagi dengan penghematan tahunan berbasis volume jam produksi aktual yang realistis.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kontrol kualitas las otomatis, dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: SMAW serbaguna untuk konstruksi dan perbaikan. Istilah penyusunnya — kontrol kualitas las otomatis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan kontrol kualitas las otomatis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Investasi awal I_0; penghematan biaya operasional tahunan ΔC_op; Payback Period (PB = I_0 / ΔC_op); Return on Investment (ROI).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GTAW presisi; inklusi tungsten adalah cacat khasnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kontrol kualitas las otomatis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kontrol kualitas las otomatis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung total investasi (mesin + manipulator + instalasi + pelatihan + kualifikasi PQR), bagi dengan penghematan tahunan berbasis volume jam produksi aktual yang realistis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan kontrol kualitas las otomatis yang memuat kontrol kualitas las otomatis: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada kontrol kualitas las otomatis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kontrol kualitas las otomatis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kontrol kualitas las otomatis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Investasi sistem kolom-boom + tandem SAW senilai Rp1,6 miliar menghemat biaya produksi Rp950 juta/tahun pada proyek pipa dan tangki kontinu, sehingga payback period tercapai dalam ~1,68 tahun (20 bulan). Latihan: hitung sensitivitas PB bila utilisasi pabrik turun ke 60%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kontrol kualitas las otomatis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kontrol kualitas las otomatis") dan subbab berikutnya ("Sintesis sementara mengenai kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis arus kas terdiskonto (NPV/IRR) lintas tahun dijelaskan pada disiplin Manajemen Keuangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kontrol kualitas las otomatis" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kontrol kualitas las otomatis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem cacat: porositas, undercut, fusi tak sempurna dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan data produktivitas Bab 8 dengan keputusan pengadaan modal industri berat (Bab 12). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membeli lini kolom-boom mahal ketika volume sambungan lurus pendek dan bervariasi sehingga utilisasi mesin jatuh di bawah 25%.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai kontrol kualitas las otomatis</h3></summary>
+  <summary><h3>D. Optimalisasi biaya melalui pemilihan kampuh dan minimasi over-welding</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji optimalisasi biaya melalui pemilihan kampuh dan minimasi over-welding secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kontrol kualitas las otomatis secara tepat dalam rangkaian contoh penerapan gagasan kontrol kualitas las otomatis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kontrol kualitas las otomatis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengkuantifikasi lonjakan biaya tak terlihat akibat kelebihan ukuran kaki fillet (over-welding) maupun sudut kampuh terlalu lebar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai kontrol kualitas las otomatis dalam contoh penerapan gagasan kontrol kualitas las otomatis</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Mengkuantifikasi lonjakan biaya tak terlihat akibat kelebihan ukuran kaki fillet (over-welding) maupun sudut kampuh terlalu lebar.</li>
+
+    <li>Parameter dan konsep kunci: Volume fillet V ∝ w² (kuadrat ukuran kaki las); faktor kelebihan mahkota; biaya rework perbaikan cacat (3×–5× biaya las awal)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Kontrol ketat ukuran kaki las w sesuai gambar desain: kelebihan w sebesar +2 mm pada ukuran 8 mm meningkatkan volume logam las sebesar (10²/8² − 1) = +56% tanpa nilai tambah desain.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kontrol kualitas las otomatis sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: cacat: porositas, undercut, fusi tak sempurna. Pembaca dikenalkan pada kosakata pokoknya — kontrol kualitas las otomatis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan kontrol kualitas las otomatis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Volume fillet V ∝ w² (kuadrat ukuran kaki las); faktor kelebihan mahkota; biaya rework perbaikan cacat (3×–5× biaya las awal).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kontrol kualitas las otomatis diringkas oleh pakem kelompok berikut: posisi las 1G sampai 6G menaikkan kesulitan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kontrol kualitas las otomatis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kontrol ketat ukuran kaki las w sesuai gambar desain: kelebihan w sebesar +2 mm pada ukuran 8 mm meningkatkan volume logam las sebesar (10²/8² − 1) = +56% tanpa nilai tambah desain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kontrol kualitas las otomatis dari awal sampai akhir: rumusan soal, penerapan pakem suhu interpass dijaga sesuai prosedur pada kontrol kualitas las otomatis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kontrol kualitas las otomatis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kontrol kualitas las otomatis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada proyek girder jembatan dengan 1.000 m sambungan fillet 8 mm, disiplin menjaga toleransi agar tidak melar ke 10 mm menghemat lebih dari 1,1 ton logam las dan 110 jam busur. Latihan: hitung dampak finansial pengurangan cacat rework dari 6% menjadi 1,5%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan kontrol kualitas las otomatis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kontrol kualitas las otomatis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengendalian toleransi pemotongan CNC plasma/laser dibahas di rumpun Teknologi Pemesinan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kontrol kualitas las otomatis" sebagai bekal masuk; tanpa bekal itu, kontrol kualitas las otomatis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan kontrol kualitas las otomatis untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur)". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kontrol kualitas las otomatis sebagai bahan mentahnya.</p>
+  <p>Mengintegrasikan optimasi sudut alur (Bab 2D) dan pencegahan cacat (Bab 13) sesuai AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan operator menambah ukuran fillet ekstra dengan dalih &#x27;lebih besar lebih aman&#x27; yang justru memboroskan biaya dan menambah distorsi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Benchmarking SAW terhadap Laser-Hybrid dan Electron Beam</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji benchmarking saw terhadap laser-hybrid dan electron beam secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun panduan batas kompetitif kapan SAW tetap paling ekonomis dan kapan proses sinar energi tinggi (Buku 46) mulai mengungguli.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menyusun panduan batas kompetitif kapan SAW tetap paling ekonomis dan kapan proses sinar energi tinggi (Buku 46) mulai mengungguli.</li>
+
+    <li>Parameter dan konsep kunci: Ambang ketebalan t; toleransi fit-up celah (SAW toleran 1–3 mm vs laser &lt; 0,2 mm); biaya modal awal.</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan perbandingan 4 sumbu: (1) biaya persiapan kampuh, (2) biaya modal fasilitas, (3) kecepatan per meter, dan (4) kemudahan kualifikasi standar AWS/ASME.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ambang ketebalan t; toleransi fit-up celah (SAW toleran 1–3 mm vs laser &lt; 0,2 mm); biaya modal awal; fleksibilitas lokasi pabrik/galangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan perbandingan 4 sumbu: (1) biaya persiapan kampuh, (2) biaya modal fasilitas, (3) kecepatan per meter, dan (4) kemudahan kualifikasi standar AWS/ASME.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pelat tebal 20–50 mm dengan pemotongan plasma standar (toleransi celah ±1,5 mm), SAW memberikan total biaya per meter 25%–40% lebih rendah dibanding Laser-Hybrid yang menuntut pemesinan milling presisi. Latihan: petakan rentang ketebalan optimal tiap proses.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan fisika las laser dan elektron dibahas mendalam pada Blueprint Buku 46.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 dan menjaga batas cakupan antara rumpun buku SAW dan proses modern Buku 46. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti SAW ke las laser hanya berdasarkan kecepatan jalan tanpa menghitung mahalnya biaya permesinan presisi dan proteksi ruang radiasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur)</h2></summary>
+<summary><h2>Bab 17: Transformasi Digital, Pemantauan Waktu Nyata, dan Las Robotik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur); Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah; Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjembatani pengelasan otomatis mekanis (SAW) menuju integrasi digital Industri 4.0, pemantauan parameter berbasis data, serta pengantar sel las robotik.</p>
 
   <details>
-  <summary><h3>A. Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Perekaman data parameter digital (weld data logging) dan kepatuhan WPS</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perekaman data parameter digital (weld data logging) dan kepatuhan wps secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las otomatis di industri berat (kapal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan sistem akuisisi data real-time untuk mencatat arus, tegangan, kecepatan jalan, WFS, dan heat input setiap sentimeter sambungan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian las otomatis di industri berat (kapal dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: suhu interpass dijaga sesuai prosedur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Menerapkan sistem akuisisi data real-time untuk mencatat arus, tegangan, kecepatan jalan, WFS, dan heat input setiap sentimeter sambungan.</li>
+
+    <li>Parameter dan konsep kunci: Sampling rate (Hz); batas alarm deviasi (±10% I/U dari WPS); format arsip keterlacakan (PDF/CSV bertanda stempel waktu)..</li>
+
+    <li>Penerapan operasional dan verifikasi: Tetapkan batas atas/bawah parameter WPS di dalam perangkat lunak pencatat.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sampling rate (Hz); batas alarm deviasi (±10% I/U dari WPS); format arsip keterlacakan (PDF/CSV bertanda stempel waktu).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tetapkan batas atas/bawah parameter WPS di dalam perangkat lunak pencatat; konfigurasikan alarm visual atau penghentian terkendali bila masukan panas keluar rentang selama &gt; 2 detik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem posisi las 1G sampai 6G menaikkan kesulitan pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sistem data logging terpasang pada kolom-boom menara angin mencatat 4,2 juta baris data per proyek, memotong waktu verifikasi audit klien dari 3 hari menjadi &lt; 2 jam dengan bukti elektronik utuh. Latihan: rancang ambang alarm untuk WPS E = 1,8–2,4 kJ/mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Arsitektur basis data cloud dan keamanan siber enterprise dibahas pada bidang Ilmu Komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, las otomatis di industri berat (kapal, boiler, struktur) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WPS dan PQR mengikat parameter las yang sah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las otomatis di industri berat (kapal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok hubungan dasar las otomatis di industri berat (kapal pada subbab ini</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las otomatis di industri berat (kapal, boiler, struktur), dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: posisi las 1G sampai 6G menaikkan kesulitan. Pembaca dikenalkan pada kosakata pokoknya — las otomatis di industri berat (kapal; boiler; struktur) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: zona terpengaruh panas (HAZ) berubah sifatnya. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las otomatis di industri berat (kapal, boiler, struktur).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur) yang memuat las otomatis di industri berat (kapal: diketahui dan ditanyakan ditulis lebih dulu, pakem suhu interpass dijaga sesuai prosedur diterapkan pada las otomatis di industri berat (kapal, boiler, struktur) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las otomatis di industri berat (kapal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian las otomatis di industri berat (kapal, boiler, struktur) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem GTAW presisi; inklusi tungsten adalah cacat khasnya dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung penegakan variabel esensial ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW) secara digital. <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada las otomatis di industri berat (kapal, boiler, struktur) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (zona terpengaruh panas (HAZ) berubah sifatnya); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencatat parameter WPS secara manual di kertas pada akhir shift menggunakan angka rata-rata yang tidak menangkap lonjakan sesaat.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah</h3></summary>
+  <summary><h3>B. Deteksi anomali busur dan pemeliharaan prediktif kepala las</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji deteksi anomali busur dan pemeliharaan prediktif kepala las secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Pada akhir subbab, pembaca sanggup membedakan las otomatis di industri berat (kapal dari boiler dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur).</p>
+  <p>Menganalisis sinyal derau tegangan, arus motor feeder, dan temperatur air pendingin untuk mengantisipasi keausan contact tip atau sumbatan fluks sebelum cacat muncul.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme las otomatis di industri berat (kapal dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: GTAW presisi; inklusi tungsten adalah cacat khasnya; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Menganalisis sinyal derau tegangan, arus motor feeder, dan temperatur air pendingin untuk mengantisipasi keausan contact tip atau sumbatan fluks sebelum cacat muncul.</li>
+
+    <li>Parameter dan konsep kunci: Standar deviasi tegangan σ_U; tren torsi motor wire feeder; suhu keluar pendingin.</li>
+
+    <li>Penerapan operasional dan verifikasi: Pantau kenaikan bertahap arus rata-rata dan fluktuasi σ_U sebagai tanda dini pembesaran lubang contact tip.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: las otomatis di industri berat (kapal, boiler, struktur) dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Pembaca dikenalkan pada kosakata pokoknya — las otomatis di industri berat (kapal; boiler; struktur) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Standar deviasi tegangan σ_U; tren torsi motor wire feeder; suhu keluar pendingin; ambang batas perawatan berbasis kondisi (CBM).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada las otomatis di industri berat (kapal, boiler, struktur) bertumpu pada pakem kelompok ini: cacat: porositas, undercut, fusi tak sempurna. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal las otomatis di industri berat (kapal, boiler, struktur) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pantau kenaikan bertahap arus rata-rata dan fluktuasi σ_U sebagai tanda dini pembesaran lubang contact tip; jadwalkan penggantian saat jeda antar-shift sebelum memicu stop darurat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur) diambil kasus yang memuat las otomatis di industri berat (kapal, lalu las otomatis di industri berat (kapal, boiler, struktur) dikerjakan mengikuti pakem GTAW presisi; inklusi tungsten adalah cacat khasnya sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data las otomatis di industri berat (kapal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga las otomatis di industri berat (kapal, boiler, struktur) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Peningkatan bertahap torsi motor feeder sebesar 22% selama 6 jam terdeteksi otomatis sebagai hambatan kawat di liner. Pembersihan dini menghemat 1,5 jam waktu henti tak terencana. Latihan: susun daftar parameter sensor untuk perawatan prediktif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pelatihan model machine learning deep neural network berada di luar cakupan produksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur) dengan pakem SMAW serbaguna untuk konstruksi dan perbaikan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pemeliharaan komponen fisik Bab 6D dan peningkatan operating factor Bab 16B. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada las otomatis di industri berat (kapal, boiler, struktur), kekeliruan khas pembaca adalah tertukar antara las otomatis di industri berat (kapal dan boiler, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mematikan peringatan kondisi alat karena dianggap mengganggu ritme kerja hingga mesin mengalami kegagalan fatal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>C. Sekilas integrasi las robotik (penghubung ke rumpun Robotika)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji sekilas integrasi las robotik (penghubung ke rumpun robotika) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai las otomatis di industri berat (kapal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menempatkan peran robot artikulasi 6-sumbu dalam ekosistem pengelasan otomatis dan menjelaskan mengapa mayoritas robot industri memakai GMAW/laser dibanding SAW.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai las otomatis di industri berat (kapal dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+
+    <li>Menempatkan peran robot artikulasi 6-sumbu dalam ekosistem pengelasan otomatis dan menjelaskan mengapa mayoritas robot industri memakai GMAW/laser dibanding SAW.</li>
+
+    <li>Parameter dan konsep kunci: Robot 6-DOF; reach/payload; batas berat hopper fluks &amp; kawat tebal.</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan panduan ruang lingkup: SAW diotomasi lewat traktor, gantry, atau kolom-boom untuk pelat berat lurus/melingkar, sedangkan lengan robotik dipakai untuk sambungan 3D kompleks bervolume produksi tinggi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah las otomatis di industri berat (kapal, boiler, struktur), dibaca persis dalam pakem kelompok Pengelasan dan Penyambungan: zona terpengaruh panas (HAZ) berubah sifatnya. Pembaca dikenalkan pada kosakata pokoknya — las otomatis di industri berat (kapal; boiler; struktur) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Robot 6-DOF; reach/payload; batas berat hopper fluks &amp; kawat tebal; kesesuaian posisi kerja (flat vs multi-posisi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks las otomatis di industri berat (kapal, boiler, struktur).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan panduan ruang lingkup: SAW diotomasi lewat traktor, gantry, atau kolom-boom untuk pelat berat lurus/melingkar, sedangkan lengan robotik dipakai untuk sambungan 3D kompleks bervolume produksi tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur) yang memuat las otomatis di industri berat (kapal: diketahui dan ditanyakan ditulis lebih dulu, pakem posisi las 1G sampai 6G menaikkan kesulitan diterapkan pada las otomatis di industri berat (kapal, boiler, struktur) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada las otomatis di industri berat (kapal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada las otomatis di industri berat (kapal, boiler, struktur), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sel robotik GMAW mengelas 60 komponen rangka kursi per jam pada pelat 3 mm, sementara sistem SAW tandem menyelesaikan sambungan shell tebal 40 mm sepanjang 15 m secara lurus tanpa manipulasi 3D. Latihan: klasifikasikan 5 contoh komponen ke jalur manipulator SAW vs sel robotik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kinematika, invers kinematika, dan pemrograman offline robotik dibahas mendalam pada cabang Kontrol, Mekatronika, dan Robotika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme las otomatis di industri berat (kapal, boiler, struktur) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem cacat: porositas, undercut, fusi tak sempurna dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga batas cakupan judul buku dan merujuk ke AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06). <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada las otomatis di industri berat (kapal, boiler, struktur) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMAW serbaguna untuk konstruksi dan perbaikan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memaksakan lengan robot payload kecil menggendong hopper fluks SAW dan gulungan kawat tebal yang melampaui kapasitas torsi sendi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang las otomatis di industri berat (kapal, boiler, struktur)</h3></summary>
+  <summary><h3>D. Pemantauan optik permukaan dan kontrol suhu interpass infra-merah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pemantauan optik permukaan dan kontrol suhu interpass infra-merah secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan las otomatis di industri berat (kapal, boiler, struktur) secara tepat dalam rangkaian batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil las otomatis di industri berat (kapal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan pirometer infra-merah (IR) dan kamera termal untuk menjaga suhu interpass secara otomatis di stasiun pengelasan multi-pass.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang las otomatis di industri berat (kapal dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur)</li>
-    <li>Pokok boiler pada subbab ini</li>
-    <li>Pokok struktur) pada subbab ini</li>
-    <li>Kerangka: WPS dan PQR mengikat parameter las yang sah; kerangka kerja terkait: zona terpengaruh panas (HAZ) berubah sifatnya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+
+    <li>Menggunakan pirometer infra-merah (IR) dan kamera termal untuk menjaga suhu interpass secara otomatis di stasiun pengelasan multi-pass.</li>
+
+    <li>Parameter dan konsep kunci: Emisivitas permukaan baja/terak (ε ≈ 0,80–0,90); jarak ukur sensor; batas atas T_ip.</li>
+
+    <li>Penerapan operasional dan verifikasi: Kalibrasi pembacaan sensor IR terhadap termokopel kontak sebelum shift dimulai.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti las otomatis di industri berat (kapal, boiler, struktur) sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: GTAW presisi; inklusi tungsten adalah cacat khasnya. Istilah penyusunnya — las otomatis di industri berat (kapal; boiler; struktur) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Emisivitas permukaan baja/terak (ε ≈ 0,80–0,90); jarak ukur sensor; batas atas T_ip; interlocking mulai lintasan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur las otomatis di industri berat (kapal, boiler, struktur) diringkas oleh pakem kelompok berikut: WPS dan PQR mengikat parameter las yang sah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi las otomatis di industri berat (kapal, boiler, struktur) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalibrasi pembacaan sensor IR terhadap termokopel kontak sebelum shift dimulai; integrasikan dengan PLC agar lintasan berikutnya tertahan otomatis bila permukaan masih melebihi batas T_ip.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus las otomatis di industri berat (kapal dari awal sampai akhir: rumusan soal, penerapan pakem cacat: porositas, undercut, fusi tak sempurna pada las otomatis di industri berat (kapal, boiler, struktur), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data las otomatis di industri berat (kapal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang las otomatis di industri berat (kapal, boiler, struktur) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pemasangan pirometer IR di depan kawat las menghilangkan waktu jeda pemeriksaan manual dengan tempilstick dan memastikan 100% kepatuhan T_ip ≤ 220 °C pada pelat baja kekuatan tinggi. Latihan: identifikasi penyebab galat emisivitas pada baja mengilap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis citra termografi presisi tinggi untuk deteksi retak bawah permukaan memerlukan kalibrasi riset lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai las otomatis di industri berat (kapal, boiler, struktur)" sebagai bekal masuk; tanpa bekal itu, las otomatis di industri berat (kapal, boiler, struktur) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang las otomatis di industri berat (kapal, boiler, struktur) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem zona terpengaruh panas (HAZ) berubah sifatnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil las otomatis di industri berat (kapal, boiler, struktur) sebagai bahan mentahnya.</p>
+  <p>Menjaga disiplin metalurgi interpass Bab 9D dan Bab 10C secara otomatis. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membaca sensor IR tepat pada zona terak yang sedang menyala atau permukaan baja baru digerinda mengilap sehingga nilai suhu meleset puluhan derajat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Konsep Digital Twin produksi dan kesiapan audit ISO 3834</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji konsep digital twin produksi dan kesiapan audit iso 3834 secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum integrasi seluruh rekam jejak digital (MTC material, PQR, log busur, NDT, hingga tanda tangan inspektur) ke dalam berkas mutu elektronik tunggal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Merangkum integrasi seluruh rekam jejak digital (MTC material, PQR, log busur, NDT, hingga tanda tangan inspektur) ke dalam berkas mutu elektronik tunggal.</li>
+
+    <li>Parameter dan konsep kunci: Manufacturing Data Record (MDR) digital; ISO 3834-2 (persyaratan mutu komprehensif); ketertelusuran 100% komponen kritis..</li>
+
+    <li>Penerapan operasional dan verifikasi: Hubungkan ID komponen fisik (barcode/QR) dengan seluruh catatan otomatis dari pemotongan hingga uji hidrostatis/NDT sehingga paket MDR siap diserahkan bersamaan saat barang selesai.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Manufacturing Data Record (MDR) digital; ISO 3834-2 (persyaratan mutu komprehensif); ketertelusuran 100% komponen kritis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hubungkan ID komponen fisik (barcode/QR) dengan seluruh catatan otomatis dari pemotongan hingga uji hidrostatis/NDT sehingga paket MDR siap diserahkan bersamaan saat barang selesai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Digitalisasi MDR pada fabrikasi modul anjungan lepas pantai memangkas biaya administrasi dokumen mutu sebesar 40% dan mempercepat pelepasan pengiriman (release gate) hingga 5 hari kerja. Latihan: buat kerangka indeks folder MDR digital untuk satu bejana tekan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Implementasi ERP perusahaan skala besar dibahas di Manajemen Operasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dan memperkuat kepatuhan standar internasional Bab 15C. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan data log mesin di kartu memori lokal tanpa cadangan server (backup) sehingga riwayat audit hilang saat modul rusak.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas</h2></summary>
+<summary><h2>Bab 18: Proyek Terpadu: Perancangan Prosedur SAW dari Gambar ke Release</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Las SAW dan Otomatis: Ketika Mesin Mengelas" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengelasan dan Penyambungan). Isi bab bergerak melalui penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini; Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini memandu pembaca merangkai seluruh prinsip, perhitungan, pemilihan material, kontrol mutu, dan anggaran menjadi satu paket kerja SAW lengkap siap produksi.</p>
 
   <details>
-  <summary><h3>A. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+  <summary><h3>A. Analisis gambar teknik, kode desain, dan batas cakupan proyek</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji analisis gambar teknik, kode desain, dan batas cakupan proyek secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerjemahkan simbol pengelasan AWS/ISO, ketebalan, jenis material, dan kode rujukan (D1.1/ASME VIII) menjadi spesifikasi kerja awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; kerangka kerja terkait: cacat: porositas, undercut, fusi tak sempurna</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Menerjemahkan simbol pengelasan AWS/ISO, ketebalan, jenis material, dan kode rujukan (D1.1/ASME VIII) menjadi spesifikasi kerja awal.</li>
+
+    <li>Parameter dan konsep kunci: Simbol las CJP/PJP; toleransi celah; spesifikasi material (ASTM/EN).</li>
+
+    <li>Penerapan operasional dan verifikasi: Susun lembar tinjauan kontrak (contract review) yang merinci: (1) daftar sambungan kritis, (2) aksesibilitas posisi datar/manipulator, (3) kode rujukan, dan (4) syarat sertifikasi khusus.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — WPS dan PQR mengikat parameter las yang sah. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Simbol las CJP/PJP; toleransi celah; spesifikasi material (ASTM/EN); syarat uji impak/PWHT; tingkat inspeksi NDT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: posisi las 1G sampai 6G menaikkan kesulitan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun lembar tinjauan kontrak (contract review) yang merinci: (1) daftar sambungan kritis, (2) aksesibilitas posisi datar/manipulator, (3) kode rujukan, dan (4) syarat sertifikasi khusus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem cacat: porositas, undercut, fusi tak sempurna sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah studi kasus penyambungan pelat jembatan 32 mm A709 Gr. 50W membutuhkan CJP double-V, uji Charpy −20 °C, dan UT 100%. Hasil tinjauan menetapkan SAW tandem eksternal/internal di atas traktor. Latihan: ekstrak seluruh syarat las dari gambar sketsa bejana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis tegangan desain struktur dan pemilihan tebal dinding bukan tugas perancang prosedur las.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas dengan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menarik benang merah dari Bab 1, Bab 10, Bab 12, dan AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memulai penulisan WPS tanpa memeriksa klausul persyaratan tambahan klien (supplementary specifications) pada kontrak.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>B. Perhitungan parameter, heat input, dan urutan lintasan awal (pWPS)</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji perhitungan parameter, heat input, dan urutan lintasan awal (pwps) secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun Preliminary Welding Procedure Specification (pWPS) lengkap berisi kawat-fluks, polaritas, arus, tegangan, kecepatan, ESO, dan proyeksi jumlah lintasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: posisi las 1G sampai 6G menaikkan kesulitan; dimensi hitung terkait: WPS dan PQR mengikat parameter las yang sah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+
+    <li>Menyusun Preliminary Welding Procedure Specification (pWPS) lengkap berisi kawat-fluks, polaritas, arus, tegangan, kecepatan, ESO, dan proyeksi jumlah lintasan.</li>
+
+    <li>Parameter dan konsep kunci: pWPS; rentang target E (kJ/mm); proyeksi D_r (kg/jam).</li>
+
+    <li>Penerapan operasional dan verifikasi: Hitung luas kampuh (Bab 2D), pilih pasangan kawat-fluks sesuai ketangguhan (Bab 4A), tentukan parameter tiap pass (root, fill, cap) dengan E terkendali, lalu cek shape factor W/P ≥ 1,3.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengelasan dan Penyambungan: suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>pWPS; rentang target E (kJ/mm); proyeksi D_r (kg/jam); perhitungan volume kampuh; target T_p dan T_ip.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: SMAW serbaguna untuk konstruksi dan perbaikan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung luas kampuh (Bab 2D), pilih pasangan kawat-fluks sesuai ketangguhan (Bab 4A), tentukan parameter tiap pass (root, fill, cap) dengan E terkendali, lalu cek shape factor W/P ≥ 1,3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem cacat: porositas, undercut, fusi tak sempurna pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>pWPS sambungan tumpul 32 mm menggunakan kawat Ø 4,0 mm EM12K + fluks aluminat-basa: root DCEP 580 A / 29 V / 450 mm/min (E = 2,02 kJ/mm); fill 680 A / 31 V / 550 mm/min (E = 2,07 kJ/mm). Latihan: selesaikan tabel parameter untuk 8 lintasan penuh.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>pWPS belum sah untuk produksi massal sebelum lulus uji kupon PQR dan disetujui.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Memadukan rumus Bab 1B, Bab 2A/2B, Bab 3B, dan ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SMAW serbaguna untuk konstruksi dan perbaikan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyalin nilai arus/tegangan mentah dari proyek lain berjenis pelat lebih tipis sehingga memicu burn-through atau retak panas.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. Eksekusi uji kupon PQR, pengujian NDT, dan validasi mekanis</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji eksekusi uji kupon pqr, pengujian ndt, dan validasi mekanis secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas.</p>
+  <p>Mengawal pengelasan pelat uji PQR dengan pencatatan parameter aktual, melaksanakan NDT pasca-las, serta mengevaluasi hasil uji laboratorium destruktif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: suhu interpass dijaga sesuai prosedur; dimensi hitung terkait: posisi las 1G sampai 6G menaikkan kesulitan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Mengawal pengelasan pelat uji PQR dengan pencatatan parameter aktual, melaksanakan NDT pasca-las, serta mengevaluasi hasil uji laboratorium destruktif.</li>
+
+    <li>Parameter dan konsep kunci: As-welded parameter record; hasil RT/UT kupon; nilai tarik/tekuk/Charpy.</li>
+
+    <li>Penerapan operasional dan verifikasi: Pastikan setiap parameter aktual dicatat langsung oleh pengamat independen menggunakan instrumen terkalibrasi.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — GTAW presisi; inklusi tungsten adalah cacat khasnya. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>As-welded parameter record; hasil RT/UT kupon; nilai tarik/tekuk/Charpy; verifikasi kekerasan HAZ (HV10 maks.).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: posisi las 1G sampai 6G menaikkan kesulitan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan setiap parameter aktual dicatat langsung oleh pengamat independen menggunakan instrumen terkalibrasi; terbitkan WPS final hanya bila seluruh uji memenuhi batas kode tanpa syarat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem SMAW serbaguna untuk konstruksi dan perbaikan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kupon PQR jembatan 32 mm menghasilkan parameter aktual E = 1,98–2,14 kJ/mm, lulus UT 100%, kuat tarik 555 MPa, 4/4 side bend mulus, Charpy −20 °C rata-rata 84 J, dan kekerasan puncak HAZ 248 HV. Latihan: evaluasi keputusan bila satu sampel Charpy jatuh tepat di ambang batas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Re-test kupon mengikuti ketentuan spesifik masing-masing kode (mis. ASME IX QW-190 / AWS D1.1).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas dengan pakem WPS dan PQR mengikat parameter las yang sah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan seluruh tahapan Bab 15A–15D secara terintegrasi. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjalankan pengujian PQR oleh operator paling ahli dengan persiapan ekstra rapi yang tidak dapat ditiru oleh lantai produksi harian.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Estimasi kebutuhan material, jadwal siklus, dan biaya proyek</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji estimasi kebutuhan material, jadwal siklus, dan biaya proyek secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas.</p>
+  <p>Menyusun Bill of Materials (BOM) kawat, fluks, pelat run-on/off, jadwal stasiun kerja, serta anggaran terpadu untuk pengadaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; dimensi hitung terkait: SMAW serbaguna untuk konstruksi dan perbaikan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+
+    <li>Menyusun Bill of Materials (BOM) kawat, fluks, pelat run-on/off, jadwal stasiun kerja, serta anggaran terpadu untuk pengadaan.</li>
+
+    <li>Parameter dan konsep kunci: Total massa kawat (kg); total massa fluks (kg); total jam busur &amp; jam shift (OF).</li>
+
+    <li>Penerapan operasional dan verifikasi: Gunakan rumus luas kampuh × panjang total sambungan × faktor penguatan/losses.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — suhu interpass dijaga sesuai prosedur. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Total massa kawat (kg); total massa fluks (kg); total jam busur &amp; jam shift (OF); estimasi biaya produksi total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: cacat: porositas, undercut, fusi tak sempurna. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan rumus luas kampuh × panjang total sambungan × faktor penguatan/losses; terapkan R_fw (Bab 2E) untuk fluks dan OF aktual bengkel (Bab 16B) untuk menghitung jumlah hari kerja realistis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem SMAW serbaguna untuk konstruksi dan perbaikan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk 20 unit girder masing-masing memiliki 48 m sambungan web-to-flange (total 960 m), estimasi kebutuhan kawat adalah 410 kg, fluks 450 kg, dan durasi stasiun kerja 14 shift @8 jam pada OF 55%. Latihan: tambahkan cadangan 10% untuk pengadaan akhir.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup biaya logistik pengapalan luar negeri atau asuransi proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas dengan pakem WPS dan PQR mengikat parameter las yang sah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan estimasi Bab 2D/2E dan pemodelan biaya Bab 16A/16B. <strong>Sumber:</strong> AWS Welding Handbook Vol. 2 Part 1, Ch. 6 (WHC2.06).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghitung kebutuhan kawat dan fluks tambahan untuk pelat uji PQR, run-on/off tabs, dan potensi perbaikan minor.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>E. Pelepasan produksi (release gate), audit akhir, dan serah terima MDR</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji pelepasan produksi (release gate), audit akhir, dan serah terima mdr secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menutup siklus kerja dengan pertemuan pra-produksi (kick-off), validasi checklist kesiapan stasiun SAW, pengawasan harian, serta kompilasi akhir MDR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: zona terpengaruh panas (HAZ) berubah sifatnya; kerangka kerja terkait: GTAW presisi; inklusi tungsten adalah cacat khasnya</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+
+    <li>Menutup siklus kerja dengan pertemuan pra-produksi (kick-off), validasi checklist kesiapan stasiun SAW, pengawasan harian, serta kompilasi akhir MDR.</li>
+
+    <li>Parameter dan konsep kunci: Release gate produksi; lembar inspeksi pra-las; checklist K3 &amp; LOTO.</li>
+
+    <li>Penerapan operasional dan verifikasi: Lakukan audit kesiapan sebelum start produksi penuh: (1) kawat-fluks tersertifikasi &amp; teroven, (2) mesin terkalibrasi, (3) WPS terpasang di stasiun kerja, dan (4) operator terkualifikasi aktif.</li>
+
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengelasan dan Penyambungan — cacat: porositas, undercut, fusi tak sempurna. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Release gate produksi; lembar inspeksi pra-las; checklist K3 &amp; LOTO; arsip MDR final.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: posisi las 1G sampai 6G menaikkan kesulitan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Lakukan audit kesiapan sebelum start produksi penuh: (1) kawat-fluks tersertifikasi &amp; teroven, (2) mesin terkalibrasi, (3) WPS terpasang di stasiun kerja, dan (4) operator terkualifikasi aktif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem suhu interpass dijaga sesuai prosedur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Seluruh 20 balok jembatan lolos inspeksi UT 100%, dokumentasi MDR digital terkumpul lengkap dalam 1 paket terindeks, dan diserahkan ke klien 2 hari lebih awal dari jadwal kontrak. Latihan: susun daftar periksa serah terima akhir proyek SAW.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap pemeliharaan jembatan pasca-konstruksi di lapangan berada di luar cakupan manufaktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Pengelasan dan Penyambungan. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: las SAW dan Otomatis: Ketika Mesin Mengelas dengan pakem GTAW presisi; inklusi tungsten adalah cacat khasnya; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup integrasi prosedur Bab 18A–18D sebelum evaluasi pembelajaran pasca-proyek (Bab 18F); mengacu pada AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel). <strong>Sumber:</strong> AWS D1.1/D1.1M:2020 (Structural Welding Code — Steel).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memulai produksi massal dengan dokumen WPS masih berstatus &#x27;draft&#x27; menunggu tanda tangan insinyur las atau hasil laboratorium.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Evaluasi kinerja pasca-proyek (lessons learned) dan pembaruan WPS induk</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab ini mengkaji evaluasi kinerja pasca-proyek (lessons learned) dan pembaruan wps induk secara terukur untuk mendukung pengoperasian dan pengendalian mutu pengelasan SAW.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis tingkat cacat aktual (repair rate), konsumsi kawat-fluks riil, serta waktu siklus stasiun SAW untuk menyempurnakan perpustakaan WPS perusahaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+
+    <li>Menganalisis tingkat cacat aktual (repair rate), konsumsi kawat-fluks riil, serta waktu siklus stasiun SAW untuk menyempurnakan perpustakaan WPS perusahaan.</li>
+
+    <li>Parameter dan konsep kunci: Repair rate (% panjang las cacat terhadap total panjang las); variansi konsumsi kawat/fluks aktual vs BOM; rasio OF rencana vs aktual..</li>
+
+    <li>Penerapan operasional dan verifikasi: Bandingkan metrik proyek terhadap target awal: catat setiap cacat berulang pada register tindakan korektif (CAR), perbarui faktor kehilangan fluks pada templat BOM, dan arsipkan WPS efektif ke basis data mutu.</li>
+
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Repair rate (% panjang las cacat terhadap total panjang las); variansi konsumsi kawat/fluks aktual vs BOM; rasio OF rencana vs aktual.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan metrik proyek terhadap target awal: catat setiap cacat berulang pada register tindakan korektif (CAR), perbarui faktor kehilangan fluks pada templat BOM, dan arsipkan WPS efektif ke basis data mutu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Evaluasi 960 m sambungan girder mencatat repair rate aktual 0,8% (target ≤ 2,0%), konsumsi fluks aktual +4% di atas estimasi, dan OF rata-rata 57%. Temuan tersebut langsung menjadi baseline proyek jembatan berikutnya. Latihan: rancang ringkasan 1 halaman lessons learned proyek SAW.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup evaluasi klaim komersial atau kontrak hukum subkontraktor.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian 18 bab (91 subbab) Blueprint Buku 44 dengan siklus umpan balik berkelanjutan menuju ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3) dan ASME BPVC Section IX, Tabel QW-254 &amp; QW-254.1 (SAW). <strong>Sumber:</strong> ISO 14174:2019 (Fluxes for submerged arc welding, edisi ke-3).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup proyek segera setelah serah terima fisik tanpa menganalisis data cacat sehingga kesalahan setelan terulang pada proyek berikutnya.</p>
 
   </details>
 
