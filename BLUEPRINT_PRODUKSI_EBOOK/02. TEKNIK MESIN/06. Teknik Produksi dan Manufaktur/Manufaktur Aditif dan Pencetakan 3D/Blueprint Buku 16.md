@@ -15,3387 +15,3387 @@
 <p><strong>Batas Cakupan:</strong> PolyJet dan material jetting: resin multi-warna dan multi-material; HP Multi Jet Fusion (MJF): agen fusing dan detailing; prospek produksi seri (part consolidation); perbandingan biaya per bagian versus PBF dan binder jetting; studi kasus jig, fixture, dan housing elektronik. TIDAK membahas kimia resin/agen secara mendalam (milik rumpun Polimer, Keramik, dan Komposit di Material dan Metalurgi), tidak membahas elektronika printing (milik bidang 04 KELISTRIKAN), dan tidak membahas PBF dan DED (milik Buku 14–15 (Teknik Produksi dan Manufaktur)).</p>
 
 <details>
-<summary><h2>Bab 1: Peta DED dan Binder Jetting dalam Ekosistem Manufaktur Aditif</h2></summary>
+<summary><h2>Bab 1: Peta Proses Multi-Material dan Produksi Seri: PolyJet serta MJF</h2></summary>
 
-<p><strong>Catatan:</strong> Menempatkan DED dan Binder Jetting secara akurat menurut ISO/ASTM 52900:2021 serta menegaskan batasnya terhadap PBF (Buku 14).</p>
+<p><strong>Catatan:</strong> Menempatkan Material Jetting (PolyJet) dan Powder Bed Fusion berbasis agen (HP MJF) sesuai ISO/ASTM 52900:2021 serta menegaskan batasnya dari PBF logam dan DED.</p>
 
   <details>
-  <summary><h3>A. Definisi Resmi DED dan BJT Menurut ISO/ASTM 52900:2021</h3></summary>
+  <summary><h3>A. Klasifikasi ISO/ASTM 52900:2021: Material Jetting vs MJF</h3></summary>
 
-  <p><strong>Catatan:</strong> Membedakan cara pembentukan benda <em>single-step</em> (DED) dan <em>multi-step</em> (BJT).</p>
+  <p><strong>Catatan:</strong> Membedakan mekanisme penyemprotan tetesan fotopolimer UV dari peleburan ranjang serbuk polimer berbantuan lampu inframerah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengklasifikasikan DED dan BJT di antara tujuh kategori AM berdasarkan wujud bahan baku dan mekanisme penyatuan.</p>
+  <p>Memetakan perbedaan prinsip kerja PolyJet (Material Jetting) dan HP MJF (Powder Bed Fusion) berdasarkan wujud bahan baku dan sumber energi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>DED (<em>Directed Energy Deposition</em>): energi termal terfokus melelehkan material <strong>saat dideposisikan</strong> (<em>single-step</em>)</li>
-    <li>BJT (<em>Binder Jetting</em>): pengikat cair disemprot selektif ke atas hamparan serbuk (<em>multi-step</em> — wajib <em>debinding/sintering</em>)</li>
-    <li>Berbeda dari PBF (<strong>Buku 14</strong>): pada PBF serbuk sudah terhampar diam lalu dilebur laser/elektron di tempat</li>
-    <li>Buku ini tidak membahas produksi serbuk, desain pola pengecoran (Buku 32), maupun <em>PBF</em> (Buku 14)</li>
+    <li>Material Jetting (PolyJet/MJP): menyemprotkan tetesan resin cair lalu memadatkan seketika dengan sinar UV</li>
+    <li>HP Multi Jet Fusion (MJF): menyemprotkan fusing dan detailing agent di atas ranjang serbuk PA12/TPU lalu melebur dengan lampu IR</li>
+    <li>PolyJet unggul pada multi-warna penuh, gradasi kekakuan Shore A, dan permukaan sangat halus</li>
+    <li>MJF unggul pada produksi seri komponen fungsional polimer tanpa penyangga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>DED = Directed Energy Deposition; BJT = Binder Jetting; <em>single-step</em> vs <em>multi-step</em> process.</p>
+  <p>Laju volumetrik bangun Q_v (cm^3/jam); ketebalan lapisan t_L (µm); waktu siklus per lapisan tau_L (s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Cek apakah energi termal melebur material saat turun dari <em>nozzle</em> (DED) atau mengikat serbuk dulu dengan lem cair (BJT). 2) Gunakan kode resmi ISO/ASTM 52900:2021 pada dokumen teknik.</p>
+  <p>Q_v,MJF = A_b × t_L × (3600 / tau_L) dengan A_b luas bidang bangun (cm^2) dan t_L dalam cm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbaikan bilah turbin dengan robot laser penabur serbuk termasuk DED (1 dari 7 kategori AM), sedangkan pencetakan 500 komponen gigi baja dengan <em>printhead</em> tinta pengikat lalu disinter termasuk BJT. Latihan: kategori mana yang tergolong proses <em>multi-step</em> menurut ISO/ASTM 52900:2021? (Kunci: BJT). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: kotak bangun MJF seluas A_b = 1.064 cm^2 (380 × 280 mm), t_L = 0,008 cm (80 µm), dan tau_L = 10,5 s menghasilkan Q_v = 2.918 cm^3/jam volume ranjang. Latihan: bila rasio pengepakan komponen 10%, berapa volume komponen bersih per jam? (Kunci: 291,8 cm^3/jam). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas PBF (SLS/SLM, milik <strong>Buku 14</strong>) maupun MEX/VPP.</p>
+  <p>Tidak membahas PBF logam atau DED (milik Buku 14 dan Buku 15).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pintu masuk seluruh istilah di Bab 2 sampai Bab 18.</p>
+  <p>Menjadi dasar istilah untuk Bab 2–7 (PolyJet) dan Bab 8–13 (MJF).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira komponen logam BJT yang baru keluar dari <em>printer</em> (<em>green part</em>) sudah bisa langsung menahan beban mekanis.</p>
+  <p>Mengklasifikasikan MJF ke dalam Material Jetting hanya karena memakai printhead inkjet.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Karakteristik Utama: Laju Deposito, Resolusi, dan Skala Komponen</h3></summary>
+  <summary><h3>B. Peran Komplementer PolyJet dan MJF dalam Pengembangan Produk</h3></summary>
 
-  <p><strong>Catatan:</strong> Membandingkan keunggulan kecepatan DED dan produktivitas massal BJT dibanding PBF.</p>
+  <p><strong>Catatan:</strong> Menjelaskan kapan tim rekayasa beralih dari prototipe visual/haptik PolyJet ke produksi seri fungsional MJF.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan perbandingan laju deposisi [kg/jam], biaya bahan, dan ukuran komponen untuk pemilihan awal.</p>
+  <p>Menentukan pasangan teknologi tepat pada setiap fase siklus pengembangan produk dari konsep hingga pra-seri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>WAAM (DED kawat-busur): laju deposisi <strong>2–15 kg/jam</strong>, ukuran komponen hingga 5–6 m+</li>
-    <li>PBF (pembanding <strong>Buku 14</strong>): laju deposisi lambat ~0,1–0,5 kg/jam dengan resolusi sangat halus</li>
-    <li>BJT logam: kecepatan cetak tinggi karena <em>printhead</em> menyapu satu baris sekaligus (cocok volume menengah–tinggi)</li>
-    <li>Bahan kawat las DED (€5–15/kg) jauh lebih murah dibanding serbuk teratomisasi PBF (€50–200/kg)</li>
+    <li>Fase konsep dan ergonomi: PolyJet mencetak tombol karet, gagang overmold, dan housing transparan sekaligus</li>
+    <li>Fase uji fungsi dan lingkungan: MJF PA12 mencetak snap-fit, braket, dan saluran fluida kedap air</li>
+    <li>Fase transisi ke injeksi: MJF memenuhi kebutuhan 50–10.000 unit sebelum cetakan baja jadi</li>
+    <li>Menghindari pemborosan biaya dengan memisahkan uji visual dan uji beban</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>m_dot = laju deposisi massa [kg/jam]; <em>buy-to-fly</em> = rasio massa awal terhadap akhir.</p>
+  <p>Biaya unit prototipe visual C_vis (USD); biaya unit fungsional C_func (USD); waktu tunggu T_lead (hari).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bandingkan massa komponen akhir terhadap laju deposisi. 2) Untuk part besar &gt; 10 kg, evaluasi DED kawat; untuk batch ratusan part kecil–menengah, evaluasi BJT.</p>
+  <p>Prosedur pemilihan tahap: (1) uji ergonomi/warna → PolyJet; (2) uji jatuh/tekanan/seri → MJF; (3) volume sangat tinggi → cetak injeksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mencetak komponen baja 15 kg di WAAM (5 kg/jam) hanya butuh 3 jam deposisi murni, dibanding PBF (0,3 kg/jam) yang butuh 50 jam (16,7× lebih lama!). Latihan: hitung jam deposisi murni untuk part 20 kg pada laju 4 kg/jam. (Kunci: 5 jam). (Sumber: MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
+  <p>Contoh: peluncuran perangkat medis memakai 3 unit PolyJet multi-warna untuk uji dokter, lalu 250 unit MJF PA12 untuk uji fungsi lapangan sebelum cetakan injeksi disetujui. Latihan: sebutkan teknologi paling tepat untuk prototipe seal elastis Shore A 40 bertumpang-tindih dengan bodi kaku dalam satu cetak. (Kunci: PolyJet). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a); RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Waktu total tetap harus ditambah persiapan dan pemesinan akhir CNC.</p>
+  <p>Kimia formulasi resin dasar berada pada rumpun Polimer, Keramik, dan Komposit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari pemilihan proses di Bab 16–17.</p>
+  <p>Menghubungkan strategi produk ke analisis ekonomi Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memilih PBF berbiaya mahal untuk mencetak flensa baja besar berdiameter 1,5 meter.</p>
+  <p>Memakai PolyJet resin kaku standar untuk menguji beban struktural panas jangka panjang.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Tiga Sumber Energi DED: Laser, Berkas Elektron, dan Busur Plasma/Las</h3></summary>
+  <summary><h3>C. Perbandingan Ringkas dengan SLS, SLA, dan FDM</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengenali variasi sistem DED komersial sesuai standar ASTM F3187-16(2023).</p>
+  <p><strong>Catatan:</strong> Menempatkan posisi PolyJet dan MJF terhadap tiga proses polimer lain tanpa mengulang bahasan mendalamnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan DED-LB (laser), DED-EB (elektron/vakum), dan DED-Arc (WAAM/PTA).</p>
+  <p>Membandingkan kebutuhan support, kepadatan permukaan, dan isotropi mekanik antar-proses polimer utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>DED-LB (laser + serbuk/kawat): paling presisi untuk perbaikan cetakan, bilah turbin, dan <em>cladding</em></li>
-    <li>DED-EB (berkas elektron + kawat dalam <strong>vakum</strong>): sangat bersih untuk Titanium dirgantara besar</li>
-    <li>DED-Arc / WAAM (MIG/TIG/CMT/PTA + kawat): paling murah dan tercepat untuk struktur besar</li>
-    <li>Atmosfer pelindung: gas inert (Argon/Helium/Campuran) untuk laser &amp; busur; vakum untuk berkas elektron</li>
+    <li>SLS dan MJF sama-sama mencetak PA12 bebas penyangga; MJF lebih cepat lewat lampu IR seluruh bidang</li>
+    <li>SLA/MSLA unggul biaya rendah untuk resin tunggal detail tinggi namun perlu penyangga padat</li>
+    <li>FDM ekonomis untuk prototipe kasar tetapi sangat anisotropik pada sumbu Z</li>
+    <li>PolyJet satu-satunya platform multi-material sejati dengan gradasi Shore A 27–95</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>DED-LB = laser; DED-EB = electron beam; DED-Arc/WAAM = busur listrik; PTA = plasma transferred arc.</p>
+  <p>Rasio isotropi kekuatan I_z = UTS_Z / UTS_XY (mendekati 1,0 menunjukkan sifat merata).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi ukuran komponen dan kepekaan paduan terhadap oksigen. 2) Pilih DED-LB untuk presisi perbaikan, DED-EB untuk Ti besar, atau WAAM untuk struktur baja ekonomis.</p>
+  <p>MJF umumnya menunjukkan I_z ≈ 0,90–0,98 karena pemanasan inframerah menembus antar-lapisan lebih seragam dibanding laser tunggal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbaikan tepi <em>mold</em> baja perkakas setebal 2 mm paling tepat memakai DED-LB karena <em>heat input</em> kecil sehingga distorsi minimal. Latihan: varian DED mana yang wajib beroperasi di dalam ruang vakum? (Kunci: DED-EB). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
+  <p>Contoh: spesimen MJF PA12 mencatat UTS_XY = 48 MPa dan UTS_Z = 45 MPa sehingga I_z = 0,94 (hampir isotropik). Latihan: jika FDM memiliki UTS_XY = 40 MPa dan UTS_Z = 22 MPa, hitung I_z FDM tersebut. (Kunci: 0,55). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perancangan internal sumber laser maupun mesin las CMT.</p>
+  <p>Tidak menguraikan fisika laser CO2 SLS maupun optik LCD MSLA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi peta teknis bagi Bab 2–6.</p>
+  <p>Menjadi jembatan menuju matriks keputusan lintas proses Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mencoba memperbaiki mata pisau tipis dengan busur WAAM berpanas tinggi hingga benda meleleh.</p>
+  <p>Menganggap seluruh komponen hasil cetak 3D polimer memiliki kekuatan sumbu Z yang sama lemah.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Alur Kerja Green → Brown → Sintered Part pada Binder Jetting</h3></summary>
+  <summary><h3>D. Batas Cakupan Buku 16 dan Antarmuka Lintas Bidang</h3></summary>
 
-  <p><strong>Catatan:</strong> Memahami transformasi wujud yang menentukan dimensi dan kekuatan akhir komponen BJT.</p>
+  <p><strong>Catatan:</strong> Menegaskan wilayah kajian Buku 16 terhadap Buku 14–15, cabang material, dan bidang Kelistrikan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjelaskan empat kondisi fisik berurutan pada BJT logam/keramik sebelum komponen siap dipakai.</p>
+  <p>Mengidentifikasi pemilik bahasan untuk topik kimia resin, elektronika cetak, dan proses logam aditif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1) <em>Green part</em>: serbuk terikat lem cair — sangat rapuh, harus ditangani hati-hati saat <em>depowdering</em></li>
-    <li>2) <em>Cured part</em>: dipanaskan rendah agar pengikat mengeras (<em>curing</em>) dan menaikkan kekuatan angkut</li>
-    <li>3) <em>Brown part</em>: pengikat dibakar keluar (<em>debinding</em>) — sangat rapuh sebelum atom logam menyatu</li>
-    <li>4) <em>Sintered part</em>: dipanaskan dekat titik leleh agar partikel menyatu dan <strong>menyusut 15–20% linear</strong></li>
+    <li>Cakupan inti: PolyJet multi-material, HP MJF fusing/detailing agent, konsolidasi komponen, ekonomi seri, dan studi kasus jig/fixture/housing</li>
+    <li>Rujukan keluar: kimia sintesis fotopolimer/agen (Polimer, Keramik, dan Komposit)</li>
+    <li>Rujukan keluar: pencetakan jalur konduktif/PCB (04 Kelistrikan)</li>
+    <li>Rujukan keluar: PBF logam dan DED (Buku 14–15)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Green strength</em> [MPa]; <em>debinding</em> = pembuangan pengikat; <em>shrinkage</em> = penyusutan dimensi linear [%].</p>
+  <p>Matriks batas cakupan memetakan parameter masukan/keluaran tanpa duplikasi teori dasar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan <em>handling</em> hati-hati selama fase <em>green</em> dan <em>brown</em>. 2) Perbesar model CAD awal untuk mengompensasi penyusutan <em>sintering</em>. 3) Verifikasi densitas akhir pasca-sinter.</p>
+  <p>Cek tiga syarat gerbang sebelum menyusun spesifikasi: apakah terkait PolyJet/MJF, bukan metalurgi logam, dan bukan desain sirkuit listrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: komponen baja BJT berukuran cetak <em>green</em> 100 mm yang menyusut linear 18% akan menghasilkan ukuran akhir 100 × (1 - 0,18) = 82 mm. Latihan: bila ukuran akhir yang diinginkan 50 mm dan penyusutan 20%, berapa ukuran cetak <em>green</em> awal? (Kunci: 62,5 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: housing elektronik MJF dirancang di Buku 16 (dinding, boss sekrup, snap-fit), sementara jalur antena tercetaknya diserahkan ke bidang 04 Kelistrikan. Latihan: sebutkan pemilik bahasan untuk sintesis kimia monomer akrilat fotopolimer. (Kunci: rumpun Polimer, Keramik, dan Komposit). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kimia <em>debinding</em> dan metalurgi <em>sintering</em> mendalam berada pada rumpun Metalurgi Serbuk.</p>
+  <p>Hanya mendefinisikan batas cakupan tingkat buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi benang merah Bab 9–14.</p>
+  <p>Mengikat seluruh Bab 2–18 agar bebas tumpang tindih dengan buku tetangga.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mencetak BJT pada skala CAD 1:1 tanpa faktor kompensasi penyusutan <em>sintering</em>.</p>
+  <p>Menyelipkan bab penuh reaksi polimerisasi radikal bebas di dalam buku produksi mekanikal.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas Cakupan Buku 15 vs Buku 14, Buku 32, dan Bidang Material</h3></summary>
+  <summary><h3>E. Alur Kerja Produksi End-to-End PolyJet dan MJF</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjaga agar tidak terjadi pengulangan materi antar-buku di Cabang 06 dan Bidang Material.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memetakan ruang lingkup tepat Buku 15 dibanding buku tetangga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Buku 15 (buku ini): <strong>DED</strong> (laser/EB/arc + perbaikan/<em>cladding</em>) dan <strong>BJT</strong> (logam, keramik, pasir + <em>sintering</em> operasional &amp; kompensasi susut)</li>
-    <li><strong>Buku 14</strong>: PBF (SLS polimer dan SLM logam)</li>
-    <li><strong>Buku 32</strong>: desain pola pengecoran konvensional (berbeda dari cetakan pasir cetak BJT)</li>
-    <li>Rumpun <strong>Metalurgi Serbuk &amp; Polimer/Keramik</strong>: produksi serbuk &amp; teori <em>sintering</em> metalurgi/keramik penuh</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas cakupan lintas rumpun; <em>additive shaping</em> vs <em>powder metallurgy</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Gunakan Buku 15 untuk proses deposisi langsung dan pengikat serbuk. 2) Rujuk buku tetangga bila memerlukan desain cetakan cor penuh atau atomisasi serbuk.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cara mencetak cetakan pasir (<em>sand core</em>) tanpa pola kayu dibahas di Buku 15 (BJT pasir), sedangkan perhitungan sistem saluran tuang (<em>gating</em>) logam cair berada pada rumpun Pengecoran (<strong>Buku 31–32</strong>). Latihan: buku mana yang membahas <em>Selective Laser Melting</em> (SLM)? (Kunci: Buku 14). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Berfungsi sebagai pagar cakupan seluruh 18 bab Buku 15.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mencegah duplikasi materi di Cabang 06.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur teori <em>laser powder bed</em> SLM ke dalam prosedur pengoperasian robot WAAM.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Prinsip Kerja dan Subsistem Mesin DED (ASTM F3187)</h2></summary>
-
-<p><strong>Catatan:</strong> Membedah empat subsistem inti mesin DED sesuai ASTM F3187-16(2023): sumber panas, manipulator, pengumpan bahan, dan kontrol.</p>
-
-  <details>
-  <summary><h3>A. Empat Subsistem Fundamental Mesin DED</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengenali hubungan antar-komponen utama agar proses deposisi menghasilkan lajur las (<em>bead</em>) seragam.</p>
+  <p><strong>Catatan:</strong> Memetakan tahapan operasional dari penyiapan model CAD/3MF hingga kontrol mutu akhir.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memetakan peran sumber panas, <em>positioner</em> (CNC/robot), pengumpan (<em>feeder</em>), dan perangkat lunak kontrol.</p>
+  <p>Menyusun urutan stasiun kerja serta titik periksa mutu untuk produksi PolyJet dan MJF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1) Sumber panas terfokus (LB, EB, atau busur plasma/las Arc)</li>
-    <li>2) <em>Positioner/manipulator</em> (gantry CNC 3–5 sumbu atau lengan robot industri 6-sumbu)</li>
-    <li>3) Mekanisme pengumpan bahan baku (<em>powder feeder</em> gas pembawa atau <em>wire feeder</em> gulungan)</li>
-    <li>4) Sistem kontrol komputer yang menyinkronkan laju gerak, daya, dan laju umpan secara waktu-nyata</li>
+    <li>Alur PolyJet: persiapan file warna/Shore (3MF/VRML) → cetak → lepas support gel/water-soluble → UV post-cure opsional</li>
+    <li>Alur MJF: nesting 3D → cetak &amp; pendinginan ranjang → unpacking &amp; bead blasting → vapor smoothing/dyeing → QC</li>
+    <li>Perbedaan waktu pendinginan: PolyJet langsung siap lepas support, MJF perlu 12–48 jam pendinginan lambat</li>
+    <li>Titik tahan mutu (hold point) di setiap perpindahan stasiun</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>v_t = kecepatan gerak kepala deposisi (<em>travel speed</em>) [mm/s]; m_f = laju umpan serbuk/kawat [g/menit].</p>
+  <p>Total waktu penyelesaian lead time T_tot = T_prep + T_build + T_cool + T_post + T_qc (jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan kalibrasi koordinat kepala <em>nozzle</em> terhadap meja kerja (<em>TCP calibration</em>). 2) Sinkronkan saat <em>start/stop</em>: tunda umpan sepersekian detik agar tidak ada gumpalan awal. 3) Pantau kestabilan laju umpan sepanjang cetak.</p>
+  <p>Pada MJF, T_cool alami dapat memakan 50% total siklus kecuali menggunakan unit pendinginan cepat (fast cooling).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: robot DED berjalan pada v_t = 10 mm/s dengan laju umpan serbuk m_f = 18 g/menit (0,30 g/s) → massa serbuk yang disemprot per mm lintasan = 0,30 / 10 = 0,030 g/mm. Latihan: hitung massa per mm lintasan bila m_f = 24 g/menit (0,40 g/s) dan v_t = 20 mm/s. (Kunci: 0,020 g/mm). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: pekerjaan MJF membutuhkan T_prep = 1 jam, T_build = 10 jam, T_cool = 12 jam, T_post = 2 jam, dan T_qc = 1 jam → T_tot = 26 jam. Latihan: jika fast cooling memangkas T_cool menjadi 4 jam, berapa T_tot baru? (Kunci: 18 jam). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pemrograman kinematika <em>inverse</em> lengan robot.</p>
+  <p>Sistem penjadwalan ERP pabrik berada pada cabang teknik industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari parameter proses DED di Bab 3.</p>
+  <p>Menjadi acuan perencanaan kapasitas produksi seri Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menjalankan gerak robot tanpa kalibrasi ulang titik fokus <em>nozzle</em> (<em>TCP</em>) setelah ganti <em>tip</em>.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Feedstock DED: Serbuk vs Kawat (Wire vs Powder)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memilih bentuk bahan baku yang paling tepat berdasarkan efisiensi pemakaian, presisi, dan biaya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membandingkan rasio pemanfaatan bahan (<em>catchment efficiency</em>), fleksibilitas paduan, dan penyimpanan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><strong>Serbuk</strong> (DED-LB): ukuran umumnya lebih kasar dari PBF (45–150 μm), mudah mencampur dua paduan (<em>in-situ alloying/FGM</em>), namun <em>catchment efficiency</em> hanya ~50–80%</li>
-    <li><strong>Kawat</strong> (WAAM/DED-EB): efisiensi pemanfaatan bahan mendekati <strong>~100%</strong>, jauh lebih murah (€5–15/kg), dan bebas risiko ledakan debu logam</li>
-    <li>Keterbatasan kawat: tidak semua paduan keras tersedia dalam bentuk kawat gulungan</li>
-    <li>Kesesuaian standar kawat las: AWS A5.02 / A5.14 / A5.16 (dirujuk ASTM F3187)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>η_catch = efisiensi tangkap serbuk [%]; d_wire = diameter kawat [mm, lazim 0,8–1,6 mm].</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pilih kawat bila mengutamakan biaya rendah, kecepatan tinggi, dan keamanan debu. 2) Pilih serbuk bila membutuhkan gradasi paduan (<em>FGM</em>) atau perbaikan lokal presisi tinggi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila DED serbuk menyemprot 10 kg serbuk dengan <em>catchment efficiency</em> 65%, maka hanya 6,5 kg yang menempel menjadi benda dan 3,5 kg terbuang/perlu disaring ulang. Latihan: berapa kg material yang menempel dari 20 kg serbuk pada efisiensi tangkap 75%? (Kunci: 15 kg). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Produksi atomisasi serbuk dan <em>wire drawing</em> dibahas di bidang Material.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memengaruhi perhitungan biaya material di Bab 17.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan 100% serbuk yang disemprot <em>nozzle</em> DED langsung menyatu menjadi benda.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Desain Nozzle Koaksial vs Lateral dan Gas Pelindung</h3></summary>
-
-  <p><strong>Catatan:</strong> Memastikan aliran serbuk dan gas inert melindungi kolam leleh dari oksidasi di segala arah gerak.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan <em>nozzle</em> koaksial (<em>axisymmetric</em>) dari <em>nozzle</em> samping (<em>lateral/off-axis</em>).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Nozzle</em> koaksial: serbuk mengelilingi sinar laser secara simetris — sifat deposisi sama ke segala arah gerak (ideal untuk 3D kompleks!)</li>
-    <li><em>Nozzle</em> lateral: sederhana dan murah namun sangat peka terhadap arah gerak (<em>leading</em> vs <em>trailing</em>)</li>
-    <li>Gas pelindung (<em>shielding gas</em>): Argon mengalir koaksial atau melalui <em>trailing shield</em> untuk mendinginkan logam panas bebas oksidasi</li>
-    <li>Untuk Titanium skala besar, gunakan <em>purge chamber</em> atau <em>glove box</em> penuh</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Coaxial nozzle</em>; <em>shielding gas</em> [L/menit]; <em>working distance</em> = jarak ujung <em>nozzle</em> ke permukaan [mm].</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Jaga <em>working distance</em> tepat di titik temu fokus laser dan kerucut serbuk. 2) Bersihkan ujung <em>nozzle</em> secara berkala dari percikan <em>spatter</em> yang mengacaukan aliran gas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pergeseran <em>working distance</em> sebesar +3 mm di luar fokus menurunkan efisiensi tangkap serbuk secara tajam dan melebarkan <em>bead</em> sehingga akurasi dinding berkurang. Latihan: mengapa <em>nozzle</em> koaksial lebih disukai daripada lateral untuk mencetak komponen 3D berputar? (Kunci: deposisi seragam ke segala arah gerak). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup desain fluida CFD internal saluran <em>nozzle</em>.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjaga stabilitas kolam leleh Bab 3.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan pemakaian <em>trailing shield</em> saat mendepositkan Titanium di ruang terbuka.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Peran Substrat, Pengikatan Awal, dan Pengendalian Distorsi</h3></summary>
-
-  <p><strong>Catatan:</strong> Memahami mengapa substrat harus cukup kaku dan bersih untuk menahan tegangan tarik ratusan lapisan las.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan persiapan permukaan, <em>clamping</em>, dan ketebalan substrat dasar DED.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Substrat wajib bersih dari karat, cat, oli, dan kelembapan (risiko porositas &amp; retak)</li>
-    <li>Substrat terlalu tipis akan melengkung parah (<em>bowing</em>) akibat penumpukan panas deposisi</li>
-    <li>Pemanasan awal substrat (<em>preheat</em>) menurunkan laju pendinginan ekstrem pada baja karbon/perkakas</li>
-    <li>Pada aplikasi perbaikan, permukaan lama harus dimesin rata (<em>prep machining</em>) sebelum deposisi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Substratum</em> = pelat/benda dasar; <em>dilution</em> = pencampuran substrat ke <em>bead</em> pertama [%].</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bersihkan permukaan substrat dengan pelarut dan sikat baja tahan karat. 2) Jepit kuat (<em>rigid clamping</em>) ke meja kerja. 3) Gunakan preheat bila paduan peka retak dingin.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada deposisi WAAM baja selebar 100 mm, memakai pelat dasar tebal 20 mm (bukan 6 mm) menekan kelengkungan ujung secara drastis selama cetak. Latihan: sebutkan dua cacat akibat permukaan substrat masih berminyak saat deposisi dimulai. (Kunci: porositas gas dan ikatan/<em>fusion</em> lemah). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; ASTM F3413-19e1, Guide for Additive Manufacturing — Design — Directed Energy Deposition).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perhitungan tegangan klem hidrolik mekanis.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mendasari prosedur persiapan perbaikan di Bab 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba mendepositkan lapisan las di atas permukaan baja berkarat tanpa pembersihan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemantauan In-Situ Dasar pada DED (Kamera, Pirometer, &amp; Tinggi Lapis)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjaga kestabilan jarak <em>nozzle</em> (<em>standoff distance</em>) dan suhu antar-lapisan selama cetak besar.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menggunakan sensor optik/pirometer untuk mengendalikan <em>interpass temperature</em> dan tinggi <em>bead</em>.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Interpass temperature</em>: jika logam bawah belum cukup dingin, kolam leleh makin melebar dan dinding ambruk (<em>slumping</em>)</li>
-    <li>Pirometer atau kamera termal memantau suhu sebelum lapisan berikutnya dimulai</li>
-    <li>Sensor laser profil (<em>height sensor</em>) mencegah <em>nozzle</em> makin jauh atau menabrak benda</li>
-    <li>Data arus, tegangan, dan v_t direkam kontinu untuk <em>batch traceability</em></li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Interpass temperature</em> [°C]; <em>dwell time</em> = waktu jeda pendinginan antar-lapisan [detik]; <em>slumping</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan batas suhu antar-lapisan (<em>max interpass</em>) per paduan. 2) Sisipkan jeda pendinginan (<em>dwell</em>) bila suhu melampaui batas. 3) Pantau tinggi dinding aktual tiap 5–10 lapisan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memberi <em>dwell time</em> 30 detik setiap lapisan pada dinding WAAM berdaya tinggi menurunkan suhu antar-lapisan dari 450°C ke 280°C sehingga ketebalan dinding tetap rata. Latihan: apa akibatnya bila lapisan baru langsung ditumpuk saat lapisan bawah masih terlalu panas? (Kunci: kolam leleh melebar dan dinding melorot/<em>slumping</em>). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kontrol umpan balik <em>closed-loop AI</em> penuh.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2 ke kontrol mutu Bab 15.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memangkas seluruh <em>dwell time</em> demi cepat selesai hingga struktur baja miring meleleh.</p>
+  <p>Membongkar ranjang serbuk MJF saat suhu inti masih &gt;120 °C sehingga komponen melengkung dan oksidasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Parameter Proses DED dan Kontrol Kualitas Bead</h2></summary>
+<summary><h2>Bab 2: Prinsip Kerja dan Arsitektur Sistem PolyJet / Material Jetting</h2></summary>
 
-<p><strong>Catatan:</strong> Menguasai hubungan daya, kecepatan gerak, laju umpan, dan tumpang tindih lintasan untuk menghasilkan deposisi padat.</p>
+<p><strong>Catatan:</strong> Mengulas cara kepala cetak inkjet meneteskan resin fotopolimer, pengerasan UV langsung, serta sistem penyangga larut air.</p>
 
   <details>
-  <summary><h3>A. Parameter Inti: Daya (P), Kecepatan (v_t), dan Laju Umpan (m_f)</h3></summary>
+  <summary><h3>A. Mekanisme Penyemprotan Tetesan dan Pengerasan UV Seketika</h3></summary>
 
-  <p><strong>Catatan:</strong> Menghitung masukan panas (<em>heat input</em>) dan rasio energi per massa agar ikatan sempurna tanpa <em>over-dilution</em>.</p>
+  <p><strong>Catatan:</strong> Menjelaskan siklus per-lapisan cetak PolyJet dari penyemprotan, perataan roller, hingga curing lampu UV.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menerapkan rumus <em>linear heat input</em> (HI) dan energi spesifik massa (E_m) pada DED.</p>
+  <p>Menghitung jumlah lapisan total dan resolusi vertikal pada mode cetak High Quality vs High Speed.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>HI = η × P / v_t dalam [J/mm] (dengan η efisiensi termal sumber: busur ~0,7–0,85; laser ~0,3–0,6)</li>
-    <li>Rasio <em>deposition</em>: M_L = m_f / v_t dalam [g/mm]</li>
-    <li>Jika HI terlalu kecil → kurang leleh (<em>lack of fusion</em>); terlalu besar → <em>dilution</em> tinggi dan <em>HAZ</em> lebar</li>
-    <li>Gunakan metode uji lintasan tunggal (<em>single bead test</em>) sebelum mencetak 3D</li>
+    <li>Printhead piezoelektrik menyemprotkan tetesan resin pikoliter pada resolusi tinggi</li>
+    <li>Roller perata meratakan kelebihan resin agar tinggi tiap lapisan presisi</li>
+    <li>Lampu UV LED/merkuri langsung mengeraskan lapisan saat lintasan berlangsung</li>
+    <li>Pilihan tebal lapisan Stratasys: 14–27 µm (standar/HQ) hingga 55 µm (Super High Speed)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>HI = Heat Input [J/mm]; P = daya [W]; v_t = kecepatan gerak [mm/s]; η = efisiensi penyerapan termal.</p>
+  <p>Tebal lapisan t_L (µm); resolusi cetak X/Y (DPI, misal 2.400 × 300 DPI atau 1.200 × 300 DPI mode HQ); tinggi model H (mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung HI untuk pengaturan awal. 2) Potong lintasan tunggal untuk mengukur lebar W, tinggi H, dan penetrasi D. 3) Sesuaikan rasio P/v_t dan m_f hingga profil bead simetris.</p>
+  <p>Jumlah lapisan N_L = ceil((H × 1000) / t_L).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: WAAM (η = 0,80) bekerja pada P = 3.200 W dan v_t = 8 mm/s → HI = 0,80 × 3.200 / 8 = 320 J/mm. Latihan: hitung HI bila DED-LB (η = 0,40) bekerja pada P = 1.500 W dan v_t = 12 mm/s. (Kunci: 50 J/mm). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
+  <p>Contoh: model tinggi H = 28 mm dicetak pada t_L = 14 µm (HQ) versus t_L = 27 µm (HS). Penyelesaian: N_HQ = 2.000 lapisan; N_HS = 1.038 lapisan. Latihan: hitung N_L untuk model setinggi 44 mm pada mode Super High Speed 55 µm. (Kunci: 800 lapisan). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Efisiensi η aktual dipengaruhi material dan jarak fokus.</p>
+  <p>Tidak membahas kimia fotoinisiator polimerisasi UV.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dipakai sebagai dasar parameter perbaikan &amp; <em>cladding</em> Bab 5–6.</p>
+  <p>Menentukan kehalusan permukaan dan waktu cetak pada Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menaikkan kecepatan umpan kawat tanpa menambah daya sehingga kawat tidak meleleh sempurna (<em>stubbing</em>).</p>
+  <p>Menyamakan resolusi vertikal 14–30 µm dengan jaminan toleransi dimensi ±14 µm.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Rasio Dilution dan Ikatan Metalurgi di Antarmuka</h3></summary>
+  <summary><h3>B. Akurasi Dimensi, Penyimpangan 1-Sigma vs 2-Sigma</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjaga agar lapisan pertama menyatu kuat dengan substrat namun tidak terlalu banyak mengencerkan komposisi pelapis.</p>
+  <p><strong>Catatan:</strong> Menerjemahkan data akurasi katalog PolyJet menjadi pita toleransi desain yang realistis.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung persentase <em>dilution</em> dari luas penampang potongan melintang <em>single bead</em>.</p>
+  <p>Menghitung deviasi tipikal PolyJet untuk komponen di bawah dan di atas 100 mm.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rumus: Dilution (%) = [A_sub / (A_sub + A_dep)] × 100%</li>
-    <li>A_sub = luas area substrat yang ikut meleleh; A_dep = luas <em>bead</em> di atas permukaan substrat</li>
-    <li>Untuk <em>cladding</em> tahan korosi/aus: target <em>dilution</em> rendah (umumnya <strong>5–15%</strong>) agar sifat pelapis murni terjaga</li>
-    <li>Jika <em>dilution</em> 0% → ikatan sangat lemah (hanya menempel); terlalu tinggi (&gt; 30%) → sifat pelapis encer</li>
+    <li>Deviasi Stratasys pada resin kaku Vero: di bawah 100 mm ±100–150 µm (1σ) atau ±180 µm (2σ)</li>
+    <li>Di atas 100 mm: ±200 µm atau ±0,06–0,2% panjang komponen (tergantung seri mesin)</li>
+    <li>Mode glossy memberi permukaan sangat mulus; mode matte menghasilkan tekstur seragam namun lebih kasar</li>
+    <li>Pengaruh posisi di tray dan penyusutan UV ringan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Dilution</em> = rasio pencampuran substrat [%]; A_sub [mm²]; A_dep [mm²].</p>
+  <p>Batas deviasi 1-sigma (67% populasi) dan 2-sigma (95% populasi) terhadap model STL nominal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Potong melintang sampel <em>bead</em>, poles dan etsa ringan. 2) Ukur A_sub dan A_dep melalui perangkat lunak citra. 3) Atur P dan m_f agar <em>dilution</em> berada di target aplikasi.</p>
+  <p>Untuk fitur &lt;100 mm gunakan batas konservatif ±0,18–0,20 mm; untuk &gt;100 mm gunakan max(±0,20 mm; ±0,2%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pengukuran penampang <em>cladding</em> menunjukkan A_sub = 0,4 mm² dan A_dep = 3,6 mm² → Dilution = 0,4 / (0,4 + 3,6) × 100% = 10% (ideal untuk <em>cladding</em>!). Latihan: hitung persen <em>dilution</em> bila A_sub = 1,0 mm² dan A_dep = 3,0 mm². (Kunci: 25%). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: panjang housing L = 160 mm pada kelas 2σ (±0,2%): deviasi = ±0,32 mm. Latihan: hitung deviasi untuk fitur L = 250 mm pada spesifikasi ±0,06% (minimal ±0,20 mm). (Kunci: ±0,20 mm, karena 0,06% × 250 = 0,15 mm &lt; 0,20 mm). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Diagram komposisi kimia antarmuka lengkap dirujuk ke bidang Material.</p>
+  <p>Pengukuran CMM tingkat lanjut dibahas pada Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sangat kritis untuk aplikasi <em>cladding</em> Bab 6.</p>
+  <p>(Sumber: Stratasys (2025)). Menjadi dasar pemilihan toleransi jig dan fixture Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menilai keberhasilan <em>cladding</em> hanya dari tampak luar halus tanpa mengecek <em>dilution</em> penampang.</p>
+  <p>Mengutip angka 1σ (67%) sebagai jaminan 100% lulus inspeksi produksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Stepover (Hatch Spacing) dan Permukaan Rata Multi-Lintasan</h3></summary>
+  <summary><h3>C. Material Penyangga Gel dan Larut Air (Water-Soluble Support)</h3></summary>
 
-  <p><strong>Catatan:</strong> Mencegah munculnya lembah (<em>valley</em>) berpori di antara dua jalur las berdampingan.</p>
+  <p><strong>Catatan:</strong> Membandingkan strategi pelepasan support untuk geometri rapuh, rongga tipis, dan elastomer.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menetapkan rasio <em>stepover</em> optimal (s = 0,55–0,74 × W) untuk permukaan lapisan yang rata.</p>
+  <p>Memilih metode pembersihan penyangga yang tepat agar dinding tipis tidak patah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk profil <em>bead</em> melengkung parabola, jarak lintasan ideal (<em>overlap</em>) umumnya sekitar 26–45% (s ≈ 0,55–0,74 W)</li>
-    <li>Terlalu jauh (s &gt; 0,8 W) meninggalkan lembah dalam yang memicu porositas antar-jalur</li>
-    <li>Terlalu dekat (s &lt; 0,5 W) menyebabkan penumpukan panas dan permukaan miring naik tak rata</li>
-    <li>Nilai <em>stepover</em> optimal diverifikasi lewat uji bidang <em>single layer</em> 5–10 lintasan</li>
+    <li>Support gel (SUP705) dilepas dengan semprotan air bertekanan (waterjet)</li>
+    <li>Support larut air (SUP706 / water-soluble) direndam larutan basa ringan/air untuk geometri rapuh</li>
+    <li>Permukaan yang bersentuhan dengan support cenderung tampak lebih matte dibanding permukaan bebas</li>
+    <li>Pengeringan sempurna diperlukan sebelum pengujian mekanik atau perakitan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>s = <em>stepover / hatch spacing</em> [mm]; W = lebar satu <em>bead</em> [mm]; <em>overlap</em> = (W - s) / W [%].</p>
+  <p>Tekanan semprot maksimum aman p_jet (bar); waktu perendaman t_soak (jam); rasio volume support V_sup / V_part.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ukur lebar W satu <em>bead</em> uji. 2) Kalikan 0,65–0,70 sebagai titik awal <em>stepover</em>. 3) Cetak bidang 5 jalur berdampingan lalu periksa kerataan atasnya.</p>
+  <p>Jika dinding tipis &lt;0,8 mm atau elastomer lunak, wajib pakai metode perendaman larut air untuk mencegah sobek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lebar satu lintasan W = 3,0 mm; dengan <em>stepover</em> s = 2,0 mm, maka <em>overlap</em> = (3,0 - 2,0) / 3,0 = 33,3% (umumnya memberi lapisan padat rata). Latihan: hitung jarak <em>stepover</em> untuk <em>overlap</em> 30% bila W = 4,0 mm. (Kunci: 2,8 mm). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; ASTM F3413-19e1, Guide for Additive Manufacturing — Design — Directed Energy Deposition).</p>
+  <p>Contoh: komponen elastomer dengan dinding 0,5 mm dan rongga internal tidak boleh disemprot waterjet langsung; gunakan perendaman teragitasi. Latihan: sebutkan dampak estetika utama pada permukaan PolyJet yang menempel di support. (Kunci: permukaan tampak lebih matte/kusam). (Sumber: PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Model geometris parabola <em>flat-top</em> lanjutan di luar cakupan buku ini.</p>
+  <p>Pengolahan limbah air basa laboratorium mengikuti SOP K3 lingkungan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin kepadatan saat menumpuk lapisan di Bab 4.</p>
+  <p>Mempengaruhi aturan orientasi desain PolyJet Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengatur <em>stepover</em> sama dengan lebar <em>bead</em> (s = W) hingga muncul alur celah antar-jalur.</p>
+  <p>Mengarahkan semprotan waterjet tekanan penuh jarak dekat ke rusuk tipis 0,5 mm.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Ketebalan Lapisan (Layer Height) dan Kompensasi Ujung Lintasan</h3></summary>
+  <summary><h3>D. Perbedaan Istilah PolyJet (Stratasys) vs MJP (3D Systems)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menghindari dinding miring atau bagian ujung (<em>start/stop</em>) yang ambles akibat panas tidak seragam.</p>
+  <p><strong>Catatan:</strong> Menjelaskan kesamaan dan perbedaan utama dua merek dominan dalam keluarga Material Jetting.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menerapkan penyesuaian daya atau arah bolak-balik (<em>bidirectional</em>) untuk meratakan tinggi lapisan.</p>
+  <p>Memetakan perbedaan jenis material penyangga dan arsitektur ruang cetak antara PolyJet dan MultiJet Printing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ujung awal <em>start</em> cenderung lebih tinggi (dingin), ujung akhir <em>stop</em> cenderung lebih rendah (<em>crater</em>)</li>
-    <li>Ubah arah cetak tiap lapisan (<em>alternating start/stop</em>) agar tinggi dinding tetap seimbang</li>
-    <li>Sesuaikan kenaikan sumbu Z (ΔZ) tepat sama dengan tinggi rata-rata lapisan aktual</li>
-    <li>Jika ΔZ lebih besar dari tinggi aktual, jarak fokus makin menjauh sampai akhirnya gagal deposisi</li>
+    <li>PolyJet adalah merek Stratasys; MultiJet Printing (MJP) adalah merek 3D Systems</li>
+    <li>Keduanya sama-sama memakai tetesan fotopolimer UV dari printhead inkjet</li>
+    <li>MJP banyak menggunakan penyangga lilin (wax support) yang dilelehkan di oven</li>
+    <li>PolyJet menonjol pada pencampuran digital multi-material dan warna penuh Pantone</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>ΔZ = kenaikan tinggi sumbu Z per lapisan [mm]; <em>crater</em> = cekungan akhir lintasan.</p>
+  <p>Material Jetting (MJT) adalah nama baku netral vendor sesuai ISO/ASTM 52900:2021.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Cetak dinding uji 10 lapisan. 2) Bagi tinggi total terukur dengan 10 untuk mendapatkan ΔZ aktual. 3) Masukkan nilai tersebut ke perangkat lunak <em>slicer</em>.</p>
+  <p>Saat menulis spesifikasi tender umum, gunakan istilah netral Material Jetting dan cantumkan target Shore/akurasi/warna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dinding 10 lapisan terukur setinggi 14,0 mm → tinggi lapisan efektif ΔZ = 1,40 mm (bukan angka tebakan 1,60 mm!). Latihan: bila dinding 20 lapisan terukur 36 mm, berapa ΔZ aktual yang harus dimasukkan ke program? (Kunci: 1,80 mm). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: model anatomi pembuluh darah sangat halus diuntungkan oleh lilin leleh MJP yang tidak meninggalkan bekas gores, sedangkan gagang overmold multi-durometer unggul di PolyJet. Latihan: sebutkan nama resmi netral vendor bagi PolyJet dan MJP menurut ISO/ASTM. (Kunci: Material Jetting). (Sumber: PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide; ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pemrograman kompensasi otomatis berbasis sensor laser.</p>
+  <p>Tidak membahas perbandingan harga kontrak lisensi antar-vendor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi strategi <em>toolpath</em> Bab 4.</p>
+  <p>Melengkapi pemahaman istilah Bab 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Selalu memulai seluruh lapisan dari satu titik sudut yang sama hingga terbentuk gundukan tinggi sebelah.</p>
+  <p>Mencampurkan file resin dan parameter kalibrasi MJP ke dalam mesin PolyJet.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Cacat Khas DED: Porositas Gas, Retak Panas, dan Kurang Fusi</h3></summary>
+  <summary><h3>E. Stabilitas Termal dan Umur Pakai Fotopolimer PolyJet</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengenali jenis cacat dominan pada DED agar tindakan koreksi tepat sasaran.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan penyebab porositas gas vs <em>lack of fusion</em> vs retak pembekuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Porositas gas</em> (bulat): kelembapan serbuk/kawat, oli pada substrat, atau <em>shielding gas</em> bocor</li>
-    <li><em>Lack of fusion</em> (memanjang di antara <em>bead</em>): HI rendah atau <em>stepover</em> terlalu lebar</li>
-    <li><em>Hot cracking/solidification crack</em>: paduan rentan retak atau tegangan tarik pengekangan tinggi</li>
-    <li>Gunakan pemeriksaan <em>dye penetrant</em> (PT) atau radiografi (RT/UT) sesuai kekritisan part</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Lack of fusion</em> (LoF); porositas gas; <em>hot cracking</em>; PT/UT = uji <em>NDT</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Klasifikasikan bentuk cacat (bulat vs tajam/garis). 2) Untuk bulat, periksa kelembapan &amp; aliran gas; untuk tajam antar-jalur, periksa HI &amp; <em>stepover</em>. 3) Catat koreksi parameter pada lembar uji.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ditemukan deretan pori bulat berdiameter 0,3 mm di sepanjang garis pertama — inspeksi mengungkap permukaan substrat masih menyisakan jejak cairan pembersih belum kering. Latihan: sebutkan penyebab paling sering dari pori bulat merata di seluruh volume deposit DED. (Kunci: kelembapan bahan atau kegagalan gas pelindung). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Analisis fraktografi metalurgi mendalam berada di bidang Material.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 3 dengan inspeksi mutu Bab 15.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menaikkan daya laser saat melihat pori bulat padahal penyebabnya kelembapan serbuk.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 4: Desain dan Toolpath untuk DED (ASTM F3413)</h2></summary>
-
-<p><strong>Catatan:</strong> Memahami keterbatasan geometri DED yang berbeda jauh dari PBF karena tidak memakai hamparan serbuk penopang.</p>
-
-  <details>
-  <summary><h3>A. Aturan Sudut Overhang dan Sumbu Tambahan (5-Axis DED)</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengatasi ketiadaan <em>support</em> serbuk dengan memanfaatkan gerak miring kepala deposisi atau meja putar.</p>
+  <p><strong>Catatan:</strong> Menguraikan keterbatasan suhu defleksi panas (HDT) dan degradasi sinar UV terhadap resin PolyJet.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menerapkan batas sudut <em>overhang</em> DED 3-sumbu vs kemampuan 5-sumbu/robot.</p>
+  <p>Menilai batas suhu operasi komponen PolyJet menggunakan data HDT dan Tg.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada DED 3-sumbu murni, batas sudut <em>overhang</em> umumnya jauh lebih ketat (<strong>maks ~20–30° dari vertikal</strong>, berbeda dari 45° PBF!)</li>
-    <li>Solusi utama DED: gunakan meja putar/miring (<strong>5-sumbu atau robot 6-sumbu</strong>) sehingga deposisi selalu tegak lurus permukaan (<em>gravity-aligned</em>)</li>
-    <li>Hindari merancang struktur kisi <em>lattice</em> halus di DED — gunakan PBF (<strong>Buku 14</strong>) untuk itu</li>
-    <li>Rujukan desain resmi: ASTM F3413-19e1</li>
+    <li>Resin kaku Vero memiliki HDT sekitar 45–57 °C @ 1,82 MPa dan Tg 47–65 °C</li>
+    <li>Resin tahan panas tinggi (High Temp) dan silicone-like tertentu (data sheet hingga 150–200 °C tanpa beban) tetap perlu uji aplikasi</li>
+    <li>Paparan sinar matahari/UV berlebih dalam jangka panjang dapat menguningkan dan membuat resin getas</li>
+    <li>Kelonggaran mekanik (creep) terjadi lebih cepat pada beban kontinu dibanding nilon MJF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>θ_max = sudut miring maksimum 3-sumbu [°]; <em>indexer</em> = meja putar-miring (<em>tilt-rotary</em>).</p>
+  <p>Heat Deflection Temperature (HDT, °C); Glass Transition Temperature (Tg, °C); perpanjangan saat patah (%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi fitur miring pada model CAD. 2) Putar <em>indexer</em> agar arah semprot <em>nozzle</em> tetap mengarah normal terhadap permukaan. 3) Verifikasi tidak ada tabrakan bodi <em>nozzle</em> dengan dinding yang sudah jadi (<em>collision check</em>).</p>
+  <p>Aturan aman desain: suhu kerja kontinu T_op &lt;= HDT - 10 °C untuk mencegah pelunakan struktur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mencetak flensa pipa bercabang 45° dengan DED 3-sumbu cenderung melorot, namun dengan meja miring 45° (<em>5-sumbu</em>) sudut efektif menjadi 0° vertikal (sangat stabil!). Latihan: mengapa DED sulit mencetak jembatan datar tanpa <em>support</em>? (Kunci: tidak ada hamparan serbuk penopang dan kolam leleh logam cair langsung jatuh akibat gravitasi). (Sumber: ASTM F3413-19e1, Guide for Additive Manufacturing — Design — Directed Energy Deposition).</p>
+  <p>Contoh: resin Vero dengan HDT = 51 °C @ 1,82 MPa hanya disarankan untuk suhu kerja kontinu &lt;= 41 °C. Latihan: mengapa komponen PolyJet luar ruang perlu dilapisi clear coat anti-UV? (Kunci: menahan degradasi UV yang menguningkan dan merapuhkan fotopolimer). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a); PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup simulasi <em>collision avoidance</em> kode G-code kompleks.</p>
+  <p>Mekanisme kimia fotodegradasi radikal tidak dibahas mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan perbedaan besar DfAM antara DED dan PBF (<strong>Buku 14</strong>).</p>
+  <p>(Sumber: Stratasys (2025)). Menjadi alasan peralihan ke MJF PA12 untuk uji lingkungan Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengirim desain <em>overhang</em> 60° dan kisi <em>lattice</em> dari file SLM langsung ke mesin DED.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Ketebalan Dinding Minimum dan Machining Allowance DED</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyesuaikan desain komponen <em>near-net-shape</em> DED agar siap dimesin akhir menjadi produk presisi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menetapkan tambahan daging logam (<em>allowance</em>) sesuai ukuran <em>bead</em> DED-LB maupun WAAM.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Lebar dinding minimum ditentukan oleh lebar 1 <em>bead</em>: DED-LB sekitar 0,8–2,0 mm, WAAM sekitar 3–8 mm</li>
-    <li>Permukaan <em>as-deposited</em> WAAM sangat bergelombang sehingga wajib diberi <em>machining allowance</em> <strong>1,5–3,0 mm per sisi</strong> (bahkan lebih untuk part besar)</li>
-    <li>DED-LB lebih halus sehingga <em>allowance</em> umumnya <strong>0,5–1,5 mm per sisi</strong></li>
-    <li>Desain fitur internal dengan akses pahat CNC (<em>accessible surfaces</em>)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Near-net-shape</em>; <em>machining allowance</em> [mm/sisi]; <em>waviness</em> permukaan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ukur ketebalan dinding jadi yang diinginkan. 2) Tambahkan <em>allowance</em> 2 sisi sesuai varian DED. 3) Verifikasi ketebalan total lebih besar dari lebar minimum 1 <em>bead</em>.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dinding akhir mesin 10,0 mm dibuat dengan WAAM (<em>allowance</em> 2,0 mm/sisi) → tebal cetak <em>near-net-shape</em> = 10,0 + (2 × 2,0) = 14,0 mm (nanti disayat rata 2 mm di kiri dan 2 mm di kanan). Latihan: hitung tebal cetak DED-LB jika target akhir 6,0 mm dan <em>allowance</em> 1,0 mm/sisi. (Kunci: 8,0 mm). (Sumber: ASTM F3413-19e1, Guide for Additive Manufacturing — Design — Directed Energy Deposition; MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Rincian parameter pemotongan CNC akhir dibahas di cabang Teknologi Pemesinan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar proses hibrida DED + CNC di Bab 6D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mendesain model WAAM dengan tebal 1:1 tanpa kelebihan bahan untuk perataan CNC.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pola Toolpath Kontinu untuk Meminimalkan Start/Stop</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengurangi jumlah titik awal–akhir lintasan guna menekan cacat <em>crater</em> dan penumpukan gundukan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih jalur <em>continuous contour</em> atau <em>spiral/oscillation</em> dibanding banyak segmen terputus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Setiap titik <em>start/stop</em> berisiko menimbulkan cacat tinggi lokal atau porositas kecil</li>
-    <li>Pola <em>spiral</em> kontinu sangat baik untuk bentuk silinder, pipa, dan tangki</li>
-    <li>Pada dinding tebal WAAM, gunakan gerakan ayun (<em>weaving/oscillation</em>) untuk membentuk lebar lebih merata</li>
-    <li>Hati-hati agar tidak menumpuk titik persilangan lintasan (<em>crossing paths</em>) di satu lokasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Continuous toolpath</em>; <em>weaving</em>; <em>crossing point</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa jumlah titik <em>start/stop</em> per lapisan di perangkat lunak <em>CAM DED</em>. 2) Kurangi titik terputus dengan menggabung kontur. 3) Geser titik sambung (<em>seam</em>) secara acak antar-lapisan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mengubah jalur cincin berdiameter 200 mm dari 4 segmen terputus menjadi 1 jalur <em>spiral</em> kontinu memangkas jumlah titik <em>start/stop</em> dari 4 menjadi 0 titik per putaran (-100% cacat sambungan!). Latihan: mengapa titik <em>seam</em> (awal/akhir lapisan) sebaiknya digeser sudutnya pada tiap lapisan baru? (Kunci: agar potensi cacat tidak menumpuk membentuk garis lemah vertikal). (Sumber: ASTM F3413-19e1, Guide for Additive Manufacturing — Design — Directed Energy Deposition).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pengembangan algoritma <em>slicing</em> berbasis MATLAB/Python.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi kontrol tinggi lapisan Bab 3D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan semua awal/akhir lapisan menumpuk tepat di satu garis vertikal lurus.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Strategi Deposito Hibrida di Atas Komponen Jadi (Add-On Features)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan keunggulan unik DED: menambahkan sirip, bos baut, atau flensa di atas blok logam hasil tempa/bubut.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Merancang pembagian bagian dasar konvensional vs fitur tambahan DED.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari PBF, DED sangat mudah mencetak fitur baru di atas permukaan benda yang sudah ada (<em>pre-machined</em>)</li>
-    <li>Memangkas drastis waktu cetak total dan menjaga sifat mekanis unggul bagian dasar tempa</li>
-    <li>Syarat: kompatibilitas metalurgi kedua paduan &amp; permukaan datar bersih siap deposisi</li>
-    <li>Ideal untuk modifikasi cetakan atau penambahan bos dudukan pada <em>casing</em> besar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Add-on feature</em>; <em>substrate compatibility</em>; <em>hybrid part</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi volume blok sederhana vs fitur tambahan kecil. 2) Kerjakan blok dasar dengan CNC/tempa. 3) Gunakan DED hanya untuk menumbuhkan fitur tambahan di atasnya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menumbuhkan 4 bos baut seberat 0,8 kg di atas pipa tempa seberat 40 kg dengan DED jauh lebih murah dibanding membubut blok pejal seberat 80 kg (<em>buy-to-fly</em> turun drastis!). Latihan: berapa kg bahan awal dihemat dibanding membuang 40 kg menjadi beram CNC? (Kunci: ~39,2 kg). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; ASTM F3413-19e1, Guide for Additive Manufacturing — Design — Directed Energy Deposition).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mekanisme las dua logam tak sejenis (<em>dissimilar metals</em>) dirujuk ke cabang Pengelasan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengarah ke aplikasi perbaikan Bab 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencetak seluruh benda besar dari nol dengan DED padahal bagian bawahnya cukup pelat baja standar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Daftar Cek Desain Sebelum Memulai Simulasi Toolpath DED</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghindari tabrakan fisik <em>nozzle</em> dan kegagalan geometri sebelum program dikirim ke robot.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjalankan tinjauan 5 poin kelayakan fisik DED.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>1) Pastikan tidak ada sudut <em>overhang</em> tajam tanpa dukungan meja 5-sumbu</li>
-    <li>2) Pastikan <em>allowance</em> CNC memadai (0,5–1,5 mm laser; 1,5–3,0 mm WAAM)</li>
-    <li>3) Cek ruang bebas bodi <em>nozzle</em> agar tidak menabrak dinding sekitar (<em>accessibility</em>)</li>
-    <li>4) Gunakan substrat kaku bersih; 5) Kurangi jumlah <em>start/stop</em> per lapisan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Accessibility check</em>; <em>collision envelope</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Jalankan simulasi grafis 3D <em>toolpath</em> robot/CNC penuh sebelum uji kering (<em>dry run</em>). 2) Periksa jarak bebas minimum antara <em>nozzle</em> dan dinding benda.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: simulasi mendeteksi bodi <em>nozzle</em> miring menyentuh sisi flensa tinggi pada sudut 35°; memutar meja <em>indexer</em> 15° meloloskan jalur tanpa tabrakan. Latihan: sebutkan dua pemeriksaan wajib saat melakukan <em>dry run</em> program DED. (Kunci: jarak aman/<em>collision check</em> dan kesesuaian urutan gerak/TCP). (Sumber: ASTM F3413-19e1, Guide for Additive Manufacturing — Design — Directed Energy Deposition).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Menutup blok desain DED menuju aplikasi perbaikan &amp; <em>cladding</em> Bab 5–6.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengantar pembaca ke Bab 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menjalankan program robot baru berdaya penuh tanpa melakukan <em>dry run</em> terlebih dahulu.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan Cepat DED-LB vs WAAM untuk Struktur Besar</h3></summary>
-
-  <p><strong>Catatan:</strong> Membantu pembaca memilih varian DED tepat saat merancang komponen baru.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membandingkan kecepatan, resolusi, <em>allowance</em>, dan biaya investasi antara DED-LB dan WAAM.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>DED-LB (laser serbuk): laju lebih lambat (~0,2–1,5 kg/jam), presisi lebih baik, <em>allowance</em> tipis, cocok untuk perbaikan presisi</li>
-    <li>WAAM (busur kawat): laju sangat tinggi (2–15 kg/jam), bahan murah (€5–15/kg), <em>allowance</em> lebih tebal, cocok untuk part struktur raksasa</li>
-    <li>Keduanya membutuhkan proses <em>finish machining</em> CNC pada bidang fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Komparasi DED-LB vs WAAM; efisiensi biaya per kg deposit.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan berat total dan ketebalan dinding minimum komponen. 2) Untuk fitur kecil/tipis bernilai mahal pilih DED-LB; untuk massa besar &gt; 10 kg pilih WAAM.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mencetak komponen baja 50 kg pada WAAM (5 kg/jam) memakan 10 jam deposisi (bahan ~€500), sedangkan di DED-LB (0,5 kg/jam) butuh 100 jam (10× lebih lama!). Latihan: jika biaya kawat €10/kg dan serbuk €80/kg, berapa rasio biaya bahan per kg antara WAAM dan DED serbuk? (Kunci: 1:8). (Sumber: MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks; ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perbandingan harga beli mesin tiap merek.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 1C dan Bab 4.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memilih WAAM berarus tinggi untuk memperbaiki alur cetakan mikro selebar 1 mm.</p>
+  <p>Memakai resin Vero standar untuk jig penyolderan atau kompartemen mesin mobil bersuhu 80 °C.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Aplikasi Utama DED 1: Perbaikan (Repair) dan Remanufacturing</h2></summary>
+<summary><h2>Bab 3: Material Digital, Multi-Warna, dan Gradasi Shore A pada PolyJet</h2></summary>
 
-<p><strong>Catatan:</strong> Mengapa perbaikan komponen mahal bernilai tinggi adalah salah satu aplikasi paling menguntungkan dari teknologi DED.</p>
+<p><strong>Catatan:</strong> Mendalami kemampuan pencampuran voxel resin kaku, elastomer, transparan, dan warna penuh untuk simulasi produk realistis.</p>
 
   <details>
-  <summary><h3>A. Mengapa Repair Lebih Menguntungkan daripada Mengganti Baru</h3></summary>
+  <summary><h3>A. Pencampuran Digital Kaku–Elastomer (Shore A 27 hingga 95)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menunjukkan nilai ekonomi dan keberlanjutan memulihkan hanya bagian yang aus atau rusak.</p>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana pencampuran tetesan resin kaku dan elastomer menghasilkan nilai kekerasan digital menengah.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan biaya dan waktu henti (<em>lead time</em>) perbaikan DED dibanding pemesanan suku cadang baru.</p>
+  <p>Memilih tingkat kekerasan Shore A yang sesuai untuk gasket, grip lunak, tombol, dan overmold.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Komponen industri bernilai tinggi (bilah turbin, <em>shaft</em> besar, cetakan injeksi/tempa) sering hanya aus di <strong>5–15% volume permukaannya</strong></li>
-    <li>Penggantian unit baru memakan waktu tunggu berminggu-minggu hingga berbulan-bulan (<em>downtime</em> mahal)</li>
-    <li>DED menumbuhkan kembali logam tepat di zona aus dengan <em>heat input</em> terkendali (meminimalkan distorsi!)</li>
-    <li>Sering memangkas biaya perbaikan hingga 40–70% dibanding membeli baru</li>
+    <li>Kombinasi resin kaku (Vero) dan elastomer (Agilus30/Tango) dalam satu voxel menghasilkan Shore A 27–95</li>
+    <li>Material mirip silikon (AR-G1L Shore A 35, AR-G1H Shore A 65) mencapai elongasi patah 160%</li>
+    <li>Tidak perlu proses cetak dua tahap atau pengeleman terpisah</li>
+    <li>Keterbatasan: ketahanan sobek dan elastisitas jangka panjang masih di bawah karet cetak kompresi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Remanufacturing</em> = pemulihan ke spesifikasi seperti baru; <em>lead time</em> = waktu tunggu pengadaan [hari/minggu].</p>
+  <p>Skala kekerasan elastomer Shore A (0–100); skala polimer kaku Shore D (Vero ≈ 85–88 Shore D).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Inspeksi dimensi komponen aus dengan <em>3D scanner</em> untuk menghitung tepat volume logam yang hilang. 2) Bandingkan biaya perbaikan DED + CNC terhadap harga unit baru + <em>downtime</em>.</p>
+  <p>Pemilihan praktis: A 30–40 untuk seal sangat lunak; A 50–65 untuk grip ergonomis; A 80–95 untuk bumper/kaki tahan geser.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: harga sebuah <em>die</em> tempa baru Rp200 juta (<em>lead time</em> 12 minggu); perbaikan lokal area aus 1,5 kg dengan DED-LB + <em>finish CNC</em> hanya menelan Rp65 juta (hemat 67,5%!) dan selesai dalam 1 minggu. Latihan: hitung persen penghematan jika biaya perbaikan Rp45 jt dibanding harga baru Rp150 jt. (Kunci: 70%). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: gagang bor listrik didesain dengan inti kaku Shore D 86 dilapisi zona genggaman digital Shore A 60 dalam satu pekerjaan cetak. Latihan: rentang Shore A berapa yang tersedia dari kombinasi elastomer dan resin kaku pada katalog Stratasys? (Kunci: Shore A 27 hingga Shore A 95). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a); PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup penilaian kelayakan retak fatik kritis dirgantara penuh.</p>
+  <p>Pengujian kimia ketahanan oli/pelarut elastomer dirujuk ke data sheet resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan konsep <em>add-on</em> Bab 4D dengan kasus industri nyata.</p>
+  <p>Menentukan desain antarmuka ikatan mekanik pada Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Membuang komponen baja mahal yang hanya aus 2 mm di permukaan kontak.</p>
+  <p>Menganggap sifat pantul balik (compression set) elastomer PolyJet setara silikon injeksi penuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Alur Kerja Perbaikan 6 Langkah: Scan → Prep → Deposit → Finish</h3></summary>
+  <summary><h3>B. Material Kaku, Tough, dan Transparan Optik</h3></summary>
 
-  <p><strong>Catatan:</strong> Menetapkan urutan baku perbaikan komponen aus agar hasil menyatu kuat dan kembali ke ukuran nominal.</p>
+  <p><strong>Catatan:</strong> Membandingkan kekuatan tarik, modulus elastis, dan kejernihan optik resin Vero, VeroClear, dan ToughONE.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjalankan enam tahap perbaikan DED secara disiplin dan terdokumentasi.</p>
+  <p>Menilai pemilihan resin kaku atau transparan untuk lensa prototipe dan rumah komponen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1) <strong>Pembersihan &amp; Inspeksi NDT</strong>: buang oli, karat, serta cek retak dalam (PT/UT)</li>
-    <li>2) <strong>Pemindaian 3D</strong>: petakan geometri aus untuk membuat <em>toolpath</em> khusus</li>
-    <li>3) <strong>Pemesinan Awal (<em>Prep Machining</em>)</strong>: gerinda/potong habis lapisan retak atau aus hingga logam sehat</li>
-    <li>4–6) <strong>Deposisi DED</strong> (+<em>allowance</em>) → <strong><em>Stress relief</em> bila perlu</strong> → <strong><em>Finish CNC</em> &amp; inspeksi akhir</strong></li>
+    <li>Vero kaku: kekuatan tarik 55–70 MPa (beberapa varian 50–65 MPa), modulus 2,6–3,5 GPa</li>
+    <li>ToughONE: ketahanan impak Izod 90 J/m dengan elongasi 22–58% untuk fungsi snap-fit</li>
+    <li>VeroUltraClearS: transmisi cahaya tinggi setelah pemolesan dan pelapisan bening</li>
+    <li>Perbedaan sifat antara mode cepat dan kualitas tinggi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Prep machining</em> = pembuangan area rusak sebelum deposisi; <em>build-up</em> = penumpukan logam baru.</p>
+  <p>Kekuatan tarik UTS (MPa); modulus elastisitas E (GPa); ketahanan impak Izod notched (J/m).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Jangan pernah mendepositkan logam baru langsung di atas retak yang belum digerinda habis! 2) Lakukan <em>reverse engineering</em> cepat dari hasil <em>3D scan</em>. 3) Uji kembali dengan NDT pasca-<em>finish CNC</em>.</p>
+  <p>Hitung regangan luluh pendekatan epsilon ≈ sigma / E untuk memeriksa batas tekuk klip.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada <em>shaft</em> turbin aus sedalam 1,2 mm, permukaan dibubut turun ke 2,0 mm untuk membuang logam lelah, lalu dibangun kembali +3,5 mm dengan DED-LB, dan dibubut akhir ke ukuran nominal. Latihan: mengapa lapisan permukaan yang retak wajib dibuang dulu sebelum deposisi DED? (Kunci: agar retak tidak merambat ulang ke lapisan logam baru). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: perbandingan impak Izod menunjukkan ToughONE (90 J/m) jauh lebih tangguh dibanding resin kaku konvensional (14–30 J/m). Latihan: sebutkan pasca-proses utama agar prototipe VeroClear benar-benar bening optik. (Kunci: pengamplasan halus, pemolesan, dan pelapisan clear coat). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Prosedur perbaikan las kode ASME/AWS khusus dibahas pada cabang Pengelasan.</p>
+  <p>Perhitungan indeks bias lensa optik presisi tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi panduan eksekusi perbaikan Bab 5C–E.</p>
+  <p>Mendukung aplikasi housing transparan Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Langsung menutup retak permukaan dengan deposit baru tanpa membuang akar retaknya.</p>
+  <p>Mengharapkan hasil langsung bening seperti kaca tanpa menghilangkan bekas permukaan matte.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Studi Kasus Ringkas: Perbaikan Cetakan Injeksi &amp; Die Tempa</h3></summary>
+  <summary><h3>C. Pencetakan Multi-Warna Penuh dan Profil Warna</h3></summary>
 
-  <p><strong>Catatan:</strong> Memanfaatkan <em>heat input</em> rendah DED-LB untuk memperpanjang umur cetakan mahal.</p>
+  <p><strong>Catatan:</strong> Mengatur format berkas 3MF/OBJ/VRML dan kalibrasi warna agar prototipe menyerupai produk akhir.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menilai keunggulan DED-LB dibanding las TIG manual pada baja perkakas keras.</p>
+  <p>Memilih format berkas CAD yang tepat untuk mempertahankan informasi tekstur dan warna voxel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Las TIG manual memiliki <em>HAZ</em> lebar dan sangat bergantung keterampilan tangan (rawan retak &amp; distorsi)</li>
-    <li>DED-LB memberi panas sangat terfokus sehingga zona terpengaruh panas (<em>HAZ</em>) sempit dan lebih seragam</li>
-    <li>Dapat menggunakan serbuk paduan tahan aus yang lebih keras di permukaan tepi potong</li>
-    <li>Suhu <em>preheat</em> moderat tetap disarankan untuk baja karbon/perkakas tinggi</li>
+    <li>Format STL tidak menyimpan data warna atau material multi-bagian</li>
+    <li>Gunakan format 3MF, OBJ+MTL, atau VRML untuk memetakan tekstur grafis dan transparansi</li>
+    <li>Pencocokan warna industri menggunakan acuan Pantone tervalidasi</li>
+    <li>Keterbatasan lapisan permukaan tipis saat diampelas (warna dapat terkelupas)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>HAZ = <em>Heat-Affected Zone</em> [mm]; <em>hardfacing</em> = pelapisan keras tahan aus.</p>
+  <p>Ruang warna cetak CMYKW (Cyan, Magenta, Yellow, Black, White) plus resin bening.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bersihkan permukaan cetakan dari sisa plastik/pelumas. 2) Gunakan DED-LB dengan <em>stepover</em> rapat dan daya stabil. 3) Poles atau <em>EDM/CNC</em> kembali ke kontur rongga asli.</p>
+  <p>Prosedur ekspor: (1) pastikan tiap bodi padat terpisah tertutup rapat; (2) tetapkan warna/tekstur per bodi atau peta UV; (3) ekspor sebagai 3MF; (4) verifikasi di perangkat lunak slicer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tepi cetakan <em>die casting</em> yang aus selebar 4 mm dapat diperbaiki dengan DED-LB ber-<em>HAZ</em> &lt; 0,5 mm (jauh lebih sempit dibanding las TIG konvensional ~2–3 mm). Latihan: sebutkan satu keunggulan utama DED-LB dibanding las TIG manual untuk perbaikan cetakan presisi. (Kunci: <em>HAZ</em> jauh lebih sempit dan distorsi lebih kecil). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: prototipe kemasan botol parfum dengan label teks tajam diekspor ke 3MF agar teks tertanam rapi di bawah lapisan transparan luar. Latihan: mengapa format STL tidak cocok untuk ekspor warna multi-material PolyJet? (Kunci: STL hanya menyimpan jaring segitiga geometri tanpa metadata warna/material). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perlakuan panas pengerasan penuh baja perkakas.</p>
+  <p>Teori manajemen warna ICC tingkat percetakan offset tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi contoh aplikasi industri Bab 16.</p>
+  <p>Menjadi input langsung pada persiapan berkas Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengelas baja perkakas keras tanpa <em>preheat</em> sehingga muncul retak tepat di batas <em>HAZ</em>.</p>
+  <p>Mengampelas permukaan luar model berwarna tipis hingga lapisan warna dasar putih terekspos.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Studi Kasus Ringkas: Perbaikan Bilah Turbin (Blade Tip Repair)</h3></summary>
+  <summary><h3>D. Antarmuka Ikatan Multi-Material dan Interlock Mekanik</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan perbaikan komponen superalloy mahal yang menuntut kontrol oksigen dan presisi tinggi.</p>
+  <p><strong>Catatan:</strong> Merancang sambungan antara zona kaku dan lunak agar tidak terkelupas saat ditekuk berulang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami alasan DED-LB sangat sesuai untuk memulihkan ujung bilah turbin yang tererosi.</p>
+  <p>Memperkuat ikatan antarmuka dua material berbeda dengan gradien digital atau kaitan mekanik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Erosi di ujung bilah memperbesar <em>tip clearance</em> dan menurunkan efisiensi turbin</li>
-    <li>Pemulihan ujung bilah memakai serbuk <em>superalloy</em> (misal Inconel/Co-base) di dalam ruang ber-Argon</li>
-    <li>Menuntut keselarasan koordinat sangat presisi agar mengikuti dinding tipis bilah</li>
-    <li>Ditutup dengan pemeriksaan NDT ketat (PT/RT)</li>
+    <li>Ikatan kimia antar-fotopolimer pada PolyJet cukup kuat untuk beban ringan</li>
+    <li>Pada beban tarik/kupas tinggi, tambahkan transisi gradien bertahap sepanjang 2–4 mm</li>
+    <li>Sisipkan fitur mechanical interlock (dovetail/lubang jangkar) antara elastomer dan inti kaku</li>
+    <li>Hindari sudut tajam 90 derajat di garis batas dua material</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Tip clearance</em> = celah ujung bilah [mm]; <em>blade tip restoration</em>.</p>
+  <p>Panjang zona transisi L_tr (mm); tegangan kupas antarmuka sigma_p (MPa).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pindai tiap bilah secara individual (tiap bilah bekas memiliki keausan sedikit berbeda!). 2) Sesuaikan jalur <em>toolpath</em> otomatis (<em>adaptive path</em>). 3) Verifikasi tidak ada retak mikro pasca-perbaikan.</p>
+  <p>Kombinasi zona transisi bertahap dan kaitan mekanik membagi konsentrasi tegangan di tepi sambungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memulihkan ujung bilah setinggi 3 mm pada 60 bilah turbin hanya memakan biaya sebagian kecil dari harga satu set bilah <em>superalloy</em> baru. Latihan: mengapa pemindaian 3D per bilah penting sebelum deposisi perbaikan dimulai? (Kunci: karena profil aus tiap bilah bekas tidak seragam). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: tombol karet tekan pada housing kaku diberi bibir pengunci bawah (undercut) selebar 1,2 mm agar tidak lepas setelah ratusan kali tekan. Latihan: mengapa transisi gradien lebih tahan sobek daripada batas keras tajam? (Kunci: mencegah lonjakan konsentrasi tegangan akibat lompatan modulus elastis). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kualifikasi penerbangan resmi tetap mengacu regulasi otoritas dirgantara.</p>
+  <p>Analisis mekanika retak antarmuka bimaterial FEM berada di luar cakupan bab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 5B dengan NDT Bab 15.</p>
+  <p>Diterapkan pada aturan DfAM PolyJet Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai satu jalur <em>toolpath</em> kaku untuk semua bilah bekas yang tinggi ausnya berbeda-beda.</p>
+  <p>Menempelkan lapisan tipis elastomer 0,5 mm rata di atas permukaan licin tanpa kunci mekanik.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Batas Teknis Kapan Komponen Tidak Layak Diperbaiki</h3></summary>
+  <summary><h3>E. Keterbatasan Bahan Silicone-Like dan Penyimpanan Kartrid</h3></summary>
 
-  <p><strong>Catatan:</strong> Menentukan secara objektif kapan perbaikan DED harus dihentikan dan diganti unit baru.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menerapkan kriteria penolakan perbaikan berdasarkan retak dalam, kelelahan massal, dan rasio biaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Retak telah menembus penampang inti struktural yang kritis</li>
-    <li>Material dasar sudah mengalami degradasi termal/merambat (<em>creep</em>) merata di seluruh volume</li>
-    <li>Biaya perbaikan DED + CNC + NDT melampaui ~60–70% harga komponen baru</li>
-    <li>Utamakan keselamatan operasi bila riwayat beban komponen tidak jelas</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas ekonomi perbaikan (60–70% harga baru); <em>creep</em> = mulur suhu tinggi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung rasio Biaya Perbaikan / Harga Baru. 2) Verifikasi kondisi inti dengan UT/PT. 3) Bila melampaui batas ekonomi atau cacat struktural, rekomendasikan ganti baru.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poros berharga Rp80 juta mengalami retak fatik dalam dan butuh biaya perbaikan Rp64 juta (80% harga baru!) — rekomendasi profesional adalah <strong>ganti baru</strong>. Latihan: bila harga baru Rp100 jt dan biaya perbaikan Rp50 jt (50%), apakah masih layak diperbaiki secara ekonomi (asumsi mutu inti baik)? (Kunci: ya, di bawah batas 60–70%). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Menutup pembahasan <em>repair</em> menuju <em>cladding</em> di Bab 6.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengantar pembaca ke Bab 6.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memaksakan perbaikan pada komponen kritis yang sudah retak tembus demi menghemat biaya sesaat.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Aplikasi Utama DED 2: Cladding, Hardfacing, dan Struktur Hibrida</h2></summary>
-
-<p><strong>Catatan:</strong> Memanfaatkan DED untuk melapisi permukaan tahan aus/korosi serta membangun komponen besar hibrida.</p>
-
-  <details>
-  <summary><h3>A. Perbedaan Cladding vs Manufaktur Aditif 3D Menurut ASTM F3187</h3></summary>
-
-  <p><strong>Catatan:</strong> Meluruskan definisi teknis antara pelapisan permukaan merata dan pembangunan geometri 3D.</p>
+  <p><strong>Catatan:</strong> Memahami masa simpan kartrid resin UV serta perbedaan perilaku silicone-like dibanding silikon cor.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami catatan resmi ASTM F3187: <em>cladding</em> seragam tidak dikategorikan AM murni kecuali membentuk fitur 3D dari CAD.</p>
+  <p>Menyusun checklist penyimpanan dan kontrol masa kedaluwarsa kartrid resin PolyJet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Laser cladding / hardfacing</em>: melapisi permukaan dengan 1–3 lapisan logam unggul (tahan aus, korosi, atau erosi)</li>
-    <li>Memungkinkan penggunaan baja karbon murah di inti + paduan mahal (Stellite/Inconel) hanya di kulit luar!</li>
-    <li>Wajib menjaga <em>dilution</em> rendah (<strong>5–15%</strong>) agar sifat pelapis tidak encer tercampur baja dasar</li>
-    <li>Menurut ASTM F3187, pelapisan seragam disebut <em>surfacing</em>, namun peralatannya identik dengan DED</li>
+    <li>Kartrid resin sensitif terhadap suhu tinggi dan paparan cahaya</li>
+    <li>Masa simpan terbatas (lazim 12–18 bulan) sehingga wajib sistem FIFO</li>
+    <li>Material silicone-like menawarkan detail halus 30 µm dan dinding 0,3–0,5 mm, tetapi bukan silikon medis/industri murni</li>
+    <li>Flushing garis material saat berganti warna/jenis boros resin bila tidak dijadwalkan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Laser cladding</em>; <em>surfacing</em>; <em>dilution</em> rendah [5–15%].</p>
+  <p>First-In First-Out (FIFO) untuk rotasi inventori kartrid dan limbah purge volume V_purge (g).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pilih material pelapis sesuai jenis keausan (abrasi, erosi, korosi). 2) Atur P dan m_f untuk menjaga <em>dilution</em> rendah. 3) Verifikasi ketebalan pelapis efektif pasca-bubut akhir.</p>
+  <p>Kelompokkan pekerjaan dengan kombinasi resin yang sama untuk meminimalkan limbah purge.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: melapisi poros baja karbon dengan 2 mm Inconel 625 tahan korosi laut jauh lebih murah dibanding membuat seluruh poros 50 kg dari Inconel pejal. Latihan: berapa target rentang <em>dilution</em> ideal untuk pelapisan tahan korosi? (Kunci: 5–15%). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: satu kali ganti jenis resin membuang purge 80–150 g; menggabungkan 5 pesanan ke satu tray memangkas biaya resin limbah hingga &gt;60%. Latihan: sebutkan perbedaan utama AR-G1L dan AR-G1H menurut data sheet PROTIQ. (Kunci: AR-G1L Shore A 35, tahan panas hingga 200 °C; AR-G1H Shore A 65, lebih stabil dimensi, hingga 150 °C). (Sumber: PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pelapisan semprot termal (<em>HVOF / thermal spray</em>).</p>
+  <p>Sertifikasi biokompatibilitas ISO 10993 dirujuk ke bidang 05 Kedokteran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan perhitungan <em>dilution</em> Bab 3B.</p>
+  <p>Memengaruhi kalkulasi biaya bahan terbuang di Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai <em>heat input</em> terlalu tinggi saat <em>cladding</em> hingga <em>dilution</em> melonjak 40% dan lapisan kehilangan ketahanan korosi.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hardfacing Tahan Aus pada Komponen Tambang dan Perminyakan</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengenali peran <em>metal matrix composite</em> (MMC) seperti karbida tungsten (WC) dalam matriks nikel/kobalt.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan keuntungan <em>laser cladding</em> dibanding pengelasan manual untuk pelapis tahan abrasi ekstrem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Powder-fed DED</em> dapat mencampur partikel keras (WC) ke dalam matriks logam ulet secara presisi</li>
-    <li>Panas laser terkontrol mencegah partikel karbida larut berlebihan menjadi rapuh</li>
-    <li>Umur pakai komponen bor, <em>valve seat</em>, dan <em>screw conveyor</em> dapat meningkat 2–4 kali lipat</li>
-    <li>Hati-hati risiko retak bila lapisan terlalu tebal sekaligus pada substrat keras</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>MMC = Metal Matrix Composite; WC = tungsten carbide; <em>abrasive wear</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan <em>heat input</em> cukup rendah agar partikel karbida tetap utuh tersebar merata. 2) Gunakan <em>preheat</em> bila substrat peka retak. 3) Lakukan uji kekerasan (HRC/HV) pasca-deposisi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>valve seat</em> yang dilapisi paduan keras bertahan 24 bulan operasi dibanding 8 bulan tanpa pelapis (umur pakai 3,0× lebih lama!). Latihan: jika umur komponen naik dari 6 bulan ke 18 bulan, berapa kali lipat peningkatan umurnya? (Kunci: 3,0×). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Kimia komposisi paduan karbida lengkap dibahas di bidang Material.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi aplikasi DED sektor berat.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menaikkan daya laser berlebih hingga partikel karbida terbakar habis menjadi fasa getas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Material Bergradasi Fungsional (Functionally Graded Materials — FGM)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan dua pengumpan serbuk (<em>dual powder feeder</em>) untuk mengubah komposisi paduan lapis demi lapis.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan konsep transisi bertahap antara dua logam berbeda guna mengurangi retak antarmuka.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sambungan langsung dua logam tak sejenis kerap retak karena perbedaan koefisien muai termal (CTE)</li>
-    <li>Dengan dua <em>hopper</em> serbuk, komposisi digeser bertahap (misal 100% A → 75/25 → 50/50 → 25/75 → 100% B)</li>
-    <li>Menurunkan lonjakan tegangan termal di bidang batas</li>
-    <li>Masih banyak dipakai pada riset, dirgantara, dan cetakan suhu ekstrem</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>FGM = Functionally Graded Material; CTE = koefisien muai termal [10^-6/K]; <em>dual feeder</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Verifikasi tidak terbentuk fasa intermetalik rapuh di komposisi tengah (cek diagram fasa!). 2) Rencanakan perubahan laju umpan dua <em>feeder</em> per lapisan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: transisi bertahap 5 lapisan (perubahan 25% tiap langkah) menyebarkan tegangan muai termal dibanding lonjakan mendadak 100% dalam 1 lapisan. Latihan: bila rasio berubah 20% per lapisan dari A ke B (0%→20%→40%→60%→80%→100%), berapa jumlah lapisan transisinya? (Kunci: 5 langkah perubahan / 6 level). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Diagram fasa biner/terner penuh berada pada bidang Material dan Metalurgi.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan keunggulan unik <em>powder DED</em> dibanding kawat.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur dua logam sembarangan tanpa memeriksa risiko terbentuknya fasa intermetalik getas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sel Hibrida DED + CNC (All-in-One Hybrid Machine)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggabungkan proses penumbuhan logam dan pemesinan presisi dalam satu kali pencekaman (<em>single setup</em>).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan urutan bergantian <em>deposit → finish</em> untuk mengakses fitur dalam sebelum tertutup.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keunggulan besar: permukaan rongga dalam dapat diratakan dengan CNC <em>sebelum</em> bagian atasnya ditutup deposisi baru</li>
-    <li>Menghilangkan kesalahan <em>re-clamping</em> antar-mesin terpisah</li>
-    <li>Tantangan: manajemen pemisahan cairan pendingin (<em>coolant</em>) dan serbuk kering di dalam satu ruang kerja</li>
-    <li>Biaya investasi mesin tinggi namun sangat cepat untuk komponen kompleks bernilai tinggi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Hybrid DED+CNC</em>; <em>single setup</em>; <em>coolant-powder contamination</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rencanakan titik pergantian antara mode DED dan mode CNC di <em>CAM</em>. 2) Gunakan <em>dry machining</em> atau semprotan pembersih tuntas sebelum kembali ke mode deposisi laser.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: saluran dalam yang tidak mungkin dijangkau pahat CNC setelah tertutup dapat dibubut halus saat tinggi masih 40 mm, lalu dilanjutkan deposisi DED hingga 100 mm. Latihan: sebutkan satu tantangan operasional utama dalam mesin gabungan DED + CNC. (Kunci: menjaga serbuk kering bebas kontaminasi cairan pendingin CNC). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup panduan operasional satu merek mesin hibrida spesifik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 4B dan Bab 4D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kembali menembakkan laser deposisi di atas permukaan yang masih basah oleh <em>cutting fluid</em>.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Aplikasi WAAM untuk Struktur Baja Raksasa</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperlihatkan peluang WAAM dalam membuat baling-baling kapal, node jembatan, dan bejana tekanan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi batas ukuran dan keunggulan waktu tunggu WAAM.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Komponen skala meter (100 mm hingga 6 m+) dicetak dengan robot las kawat berkecepatan 2–15 kg/jam</li>
-    <li>Limbah material turun drastis (~5–10%) dibanding pemesinan blok pejal (~70–90% limbah beram!)</li>
-    <li>Wajib pemesinan akhir pada bidang kontak dan uji NDT untuk porositas/retak</li>
-    <li>Sangat menjanjikan untuk suku cadang maritim/energi <em>on-demand</em></li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>WAAM = Wire Arc Additive Manufacturing; limbah material 5–10% vs 70–90% CNC.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Evaluasi apakah ukuran part melebihi ruang kerja PBF (umumnya &lt; 400–500 mm). 2) Gunakan WAAM + CNC untuk komponen besar bervolume rendah.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: node struktural baja seberat 120 kg hanya menghasilkan ~10 kg limbah material di WAAM (8,3%) dibanding pemotongan blok pejal yang bisa membuang 250 kg beram! Latihan: hitung rasio limbah jika 10 kg terbuang dari 100 kg total kawat yang dipakai. (Kunci: 10%). (Sumber: MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Menutup seluruh blok DED (Bab 2–6) dan membuka blok Binder Jetting (Bab 7–14).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Transisi langsung ke Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung akurasi permukaan WAAM tanpa memperhitungkan kebutuhan <em>finish machining</em>.</p>
+  <p>Menghiraukan tanggal kedaluwarsa resin sehingga viskositas naik dan merusak printhead.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Prinsip Kerja Binder Jetting (BJT) untuk Logam, Keramik, &amp; Pasir</h2></summary>
+<summary><h2>Bab 4: Desain untuk PolyJet (DfAM Multi-Material)</h2></summary>
 
-<p><strong>Catatan:</strong> Memahami proses manufaktur aditif tanpa peleburan di ruang cetak yang membuka jalan bagi produksi massal.</p>
+<p><strong>Catatan:</strong> Menerjemahkan resolusi halus dan penyangga larut air PolyJet menjadi panduan geometri dinding, rongga, orientasi, dan toleransi.</p>
 
   <details>
-  <summary><h3>A. Mekanisme Cetak Binder Jetting: Inkjet di Atas Powder Bed</h3></summary>
+  <summary><h3>A. Ketebalan Dinding Minimum dan Fitur Detail Halus</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengenal rantai kerja cetak dingin (<em>room temperature</em>) yang memisahkan tahap pembentukan geometri dari tahap pemadatan.</p>
+  <p><strong>Catatan:</strong> Menetapkan ketebalan dinding aman sesuai kekakuan resin dan kebutuhan pembersihan support.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjelaskan siklus empat langkah per lapisan pada mesin BJT.</p>
+  <p>Membedakan tebal dinding minimum untuk resin kaku, elastomer, dan komponen yang dibersihkan waterjet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>1) <em>Spreading</em>: <em>roller/recoater</em> meratakan lapisan tipis serbuk (t = 30–100 μm logam, lebih tebal untuk pasir)</li>
-    <li>2) <em>Jetting</em>: <em>printhead inkjet</em> meneteskan pengikat cair (<em>liquid binder</em>) tepat pada penampang 2D</li>
-    <li>3) <em>Drying/heating</em>: lampu inframerah mengeringkan sebagian pelarut agar <em>green layer</em> stabil</li>
-    <li>4) Turunkan platform satu langkah t dan ulangi hingga seluruh <em>build box</em> penuh</li>
+    <li>Fitur mikro tanpa beban dapat dicetak hingga 0,3–0,5 mm (silicone-like) atau 0,6 mm (kaku)</li>
+    <li>Untuk dinding panjang yang dibersihkan waterjet, gunakan minimal 1,0–1,5 mm</li>
+    <li>Area kecil tipis berongga berisiko bengkok saat support melarut</li>
+    <li>Perkuat rusuk dasar dengan fillet R &gt;= 0,5 mm</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>BJT = Binder Jetting; <em>binder saturation</em> = persen rongga pori terisi pengikat [%]; <em>green layer</em>.</p>
+  <p>Tebal dinding t_w (mm); panjang dinding bebas L_w (mm); rasio kerampingan L_w / t_w.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan <em>printhead nozzle</em> tidak tersumbat (<em>nozzle check</em> sebelum cetak). 2) Atur <em>binder saturation</em> agar ikatan kuat tanpa merembes (<em>bleeding</em>) ke luar batas geometri.</p>
+  <p>Bila L_w / t_w &gt; 20 pada dinding elastomer, pilih support larut air agar tidak robek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mesin BJT mampu menyapu satu pelat lebar 400 mm dalam beberapa detik karena ribuan <em>nozzle inkjet</em> bekerja serentak — menghasilkan puluhan hingga ratusan part dalam satu <em>build box</em> tanpa <em>support</em>! Latihan: sebutkan perbedaan paling mendasar antara BJT dan PBF (SLM) dalam menyatukan serbuk. (Kunci: BJT memakai pengikat cair pada suhu rendah lalu disinter terpisah, SLM melebur langsung dengan laser). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering; ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary).</p>
+  <p>Contoh: selongsong elastomer sepanjang 20 mm dengan dinding 0,5 mm memiliki L_w/t_w = 40 (sangat rentan). Wajib pakai perendaman larut air. Latihan: berapa tebal dinding minimum praktis agar aman disemprot waterjet? (Kunci: 1,0–1,5 mm). (Sumber: PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fisika reologi tetesan <em>inkjet</em> mendalam berada di luar cakupan buku ini.</p>
+  <p>Aturan dinding MJF PA12 dibahas terpisah pada Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pintu masuk bagi seluruh blok BJT (Bab 7–14).</p>
+  <p>Menindaklanjuti sifat support Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap BJT dapat menghasilkan komponen padat akhir tanpa melalui tungku <em>sintering</em>.</p>
+  <p>Mendesain sirip tipis 0,4 mm sepanjang 50 mm lalu dibersihkan memakai waterjet tekanan tinggi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Binder Jetting Logam vs Keramik vs Pasir Cetak (Sand Casting)</h3></summary>
+  <summary><h3>B. Orientasi Cetak, Mode Glossy vs Matte, dan Efek Tangga</h3></summary>
 
-  <p><strong>Catatan:</strong> Membedakan tujuan, ukuran serbuk, dan tahap pasca-cetak ketiga varian material utama BJT.</p>
+  <p><strong>Catatan:</strong> Mengatur posisi model di tray untuk memaksimalkan kehalusan visual, ketepatan lubang, dan kecepatan cetak.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memilih varian BJT yang tepat sesuai kebutuhan industri.</p>
+  <p>Menghitung tinggi Z tray dan memprediksi pengaruh orientasi terhadap waktu cetak serta kualitas permukaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li><strong>Logam</strong> (misal SS316L, 17-4PH, IN625): serbuk halus (~5–25 μm <em>MIM-grade</em>), wajib <em>debinding &amp; sintering</em> hingga padat &gt; 95–99%</li>
-    <li><strong>Keramik</strong> (misal Al2O3, SiC): bentuk kompleks berpori/padat; <em>sintering</em> keramik mendalam merujuk rumpun <strong>Polimer, Keramik, dan Komposit</strong></li>
-    <li><strong>Pasir cetak</strong> (<em>silica/chromite sand</em>): untuk <strong>cetakan cor &amp; inti (<em>core</em>)</strong> besar; tidak disinter, langsung dipakai menuang logam cair (tidak mengulang desain pola cor <strong>Buku 32</strong>!)</li>
-    <li>Ketiganya berbagi keunggulan bebas <em>support</em> dan kebebasan <em>nesting</em> 3D</li>
+    <li>Waktu cetak PolyJet sangat bergantung pada tinggi maksimum Z di tray</li>
+    <li>Meletakkan komponen datar menekan waktu cetak tetapi memperluas bidang support bawah</li>
+    <li>Orientasi glossy menghasilkan permukaan mengilap bebas kontak support pada sisi atas</li>
+    <li>Sumbu lubang kritis sebaiknya menghadap vertikal agar bentuk lingkaran lebih presisi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>MIM-grade powder</em> = serbuk halus ~5–25 μm; <em>sand core</em> = inti cetakan pasir cor.</p>
+  <p>Tinggi tumpuan maksimum Z_max (mm); luas proyeksi bawah A_proj (cm^2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan material utama. 2) Untuk logam, siapkan kapasitas tungku <em>sintering</em>. 3) Untuk cetakan pasir, koordinasikan ukuran inti dengan tim pengecoran.</p>
+  <p>Minimalkan Z_max untuk memangkas waktu cetak; pilih mode matte bila keseragaman tampilan seluruh sisi lebih diutamakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pembuatan inti pasir (<em>sand core</em>) rumit untuk blok mesin otomotif dengan BJT memangkas waktu pembuatan dari 6 minggu (<em>tooling</em> kotak inti) menjadi 3 hari cetak langsung! Latihan: varian BJT mana yang <strong>tidak</strong> memerlukan tahap <em>sintering</em> tungku suhu tinggi pasca-cetak? (Kunci: BJT pasir cetak). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering; ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary).</p>
+  <p>Contoh: pelat 100 × 40 × 10 mm dicetak tidur (Z = 10 mm) selesai jauh lebih cepat daripada dicetak berdiri (Z = 100 mm). Latihan: sisi mana yang selalu mendapat permukaan mengilap pada mode glossy? (Kunci: sisi atas yang tidak bersentuhan dengan material support). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Desain pola pengecoran berada di <strong>Buku 32</strong>; teori keramik berada di rumpun Polimer, Keramik, dan Komposit.</p>
+  <p>Pengaruh orientasi termal MJF dibahas pada Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi gambaran cakupan BJT di Bab 1E.</p>
+  <p>Mengoptimalkan biaya waktu cetak pada Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan resep serbuk kasar SLM (15–45 μm) ke BJT logam tanpa mengecek apakah mampu tersinter padat.</p>
+  <p>Meletakkan satu komponen tinggi ramping berdampingan dengan 10 pelat tipis sehingga waktu cetak seluruh tray melonjak.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengapa Binder Jetting Logam Cocok untuk Produksi Volume Tinggi</h3></summary>
+  <summary><h3>C. Desain Rongga Tertutup, Lubang Drainase, dan Saluran Dalam</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan keuntungan ekonomi BJT dibanding SLM saat jumlah komponen meningkat ke ratusan atau ribuan.</p>
+  <p><strong>Catatan:</strong> Mencegah terperangkapnya resin atau gel support di dalam komponen berongga.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan kecepatan <em>printhead</em> + <em>batch sintering</em> terhadap pemindaian titik laser tunggal SLM.</p>
+  <p>Merancang lubang drainase agar support dapat dikeluarkan bersih dari rongga internal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tidak ada laser yang harus menyusuri seluruh luas penampang titik demi titik</li>
-    <li><em>Build box</em> dapat ditumpuk penuh secara 3D (karena <strong>tanpa <em>support</strong></em> logam)</li>
-    <li>Satu tungku <em>sintering</em> besar dapat memproses ratusan part sekaligus dalam satu siklus</li>
-    <li>Sangat bersaing melawan proses MIM (<em>Metal Injection Molding</em>) pada volume kecil–menengah (tanpa biaya cetakan!)</li>
+    <li>Rongga tanpa lubang membuang resin mahal dan berpotensi retak karena perbedaan ekspansi</li>
+    <li>Tambahkan minimal dua lubang drainase diameter &gt;= 2–3 mm</li>
+    <li>Untuk saluran sempit berkelok, wajib pakai support larut air</li>
+    <li>Hindari kantong buntu dalam model transparan yang merusak kejernihan visual</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>MIM = Metal Injection Molding; <em>3D nesting</em>; <em>batch sintering</em>.</p>
+  <p>Diameter lubang drainase d_dr (mm); panjang saluran L_ch (mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Evaluasi volume produksi tahunan (puluhan vs ribuan unit). 2) Perhitungkan biaya tetap tungku <em>sintering</em> dibagi jumlah komponen dalam satu <em>batch</em>.</p>
+  <p>Pastikan kedua lubang saling terhubung untuk memungkinkan pembilasan sirkulasi larutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam satu <em>build box</em> BJT dapat dimuat 200 komponen kecil sekaligus, menurunkan biaya per part menjadi mendekati seperlima biaya cetak SLM untuk geometri seragam. Latihan: sebutkan dua alasan mengapa BJT mampu mencetak jauh lebih banyak unit per jam dibanding SLM. (Kunci: <em>printhead</em> bekerja paralel dan komponen bisa ditumpuk 3D tanpa <em>support</em>). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: casing pompa transparan diberi lubang d = 3 mm di kedua ujung agar cairan pembersih support mengalir mulus. Latihan: sebutkan dua risiko rongga internal tertutup penuh tanpa lubang drainase. (Kunci: jebakan support/resin mahal dan potensi retak/distorsi). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perbandingan investasi pabrik MIM penuh.</p>
+  <p>Lubang buang serbuk MJF dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar analisis biaya Bab 17.</p>
+  <p>Menghubungkan desain rongga ke efisiensi biaya bahan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan BJT hanya untuk mencetak 1 komponen besar kritis dirgantara bervolume 1 unit.</p>
+  <p>Mencetak model anatomi jantung dengan pembuluh buntu menggunakan support gel non-larut.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Peran Karakteristik Serbuk dan Packing Density pada BJT</h3></summary>
+  <summary><h3>D. Celah Perakitan, Engsel, dan Print-in-Place Multi-Material</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan mengapa kepadatan hamparan awal menentukan besar kecilnya penyusutan <em>sintering</em>.</p>
+  <p><strong>Catatan:</strong> Merancang celah gerak (clearance) antar-bagian kaku dan sambungan lentur hidup (living hinge).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengaitkan <em>green density</em> dengan target densitas akhir dan deformasi benda.</p>
+  <p>Menetapkan celah minimum agar dua bagian kaku terpisah bersih setelah support dilepas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Serbuk BJT logam umumnya lebih halus (MIM-grade) agar energi permukaan tinggi mempercepat <em>sintering</em></li>
-    <li>Makin tinggi <em>packing density</em> awal di hamparan (misal 55–60%), makin kecil penyusutan yang dibutuhkan menuju padat</li>
-    <li>Serbuk bimodal (campuran halus + sedikit lebih kasar) kadang dipakai untuk mengisi rongga antar-partikel</li>
-    <li>Rujukan karakterisasi serbuk: ISO/ASTM 52907:2019</li>
+    <li>Celah minimum antar-bagian gerak kaku lazim 0,3–0,5 mm</li>
+    <li>Living hinge dapat dicetak langsung memakai elastomer Shore A 60–85 tanpa celah</li>
+    <li>Pastikan rongga celah dapat diakses larutan pelarut support</li>
+    <li>Tambahkan toleransi lebih longgar pada bagian yang menempel ke permukaan matte</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Green density</em> = fraksi padat part sebelum <em>sintering</em> [%]; <em>bimodal powder</em>.</p>
+  <p>Celah nominal radial c_r (mm) dan ketebalan engsel elastomer t_h (mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Verifikasi PSD dan <em>tap density</em> serbuk sesuai spesifikasi mesin BJT. 2) Jaga ruang penyimpanan kering karena serbuk halus sangat mudah menggumpal oleh lembap.</p>
+  <p>Gunakan c_r &gt;= 0,4 mm bila panjang kontak &gt;10 mm agar support larut sempurna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila <em>green density</em> hanya 50% dan target padat akhir 98%, maka penyusutan volume sangat besar (~1 - 50/98 = 49% volume, atau ~20% linear!). Latihan: jika <em>green density</em> naik menjadi 60% menuju target 98%, berapa persen penyusutan volume teoritisnya? (Kunci: 1 - 60/98 ≈ 38,8%). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering; ISO/ASTM 52907:2019 / 52928, Powder characterization &amp; lifecycle control).</p>
+  <p>Contoh: kotak dengan tutup engsel lunak memakai elastomer Shore A 70 tebal 1,2 mm dan pengunci snap-fit bercelah 0,4 mm. Latihan: celah minimum berapa yang disarankan untuk bagian bergerak print-in-place PolyJet? (Kunci: 0,3–0,5 mm). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Produksi serbuk MIM-grade berada di rumpun Metalurgi Serbuk.</p>
+  <p>Analisis fatik engsel plastik cetak injeksi berada di rumpun desain polimer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat serbuk ke penyusutan <em>sintering</em> Bab 9.</p>
+  <p>Menjadi jembatan ke aplikasi jig/fixture multi-material Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai serbuk terlalu kasar yang menghasilkan komponen tetap berpori parah meski sudah disinter lama.</p>
+  <p>Memakai celah 0,05 mm untuk engsel kaku sehingga menyatu saat curing UV.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Interaksi Pengikat–Serbuk (Wetting &amp; Binder Saturation)</h3></summary>
+  <summary><h3>E. Daftar Periksa Persiapan Berkas CAD ke Slicer PolyJet</h3></summary>
 
-  <p><strong>Catatan:</strong> Memastikan pengikat cair menembus lapisan dengan pas sehingga ikatan kuat dan tepi tajam.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengelola keseimbangan <em>binder saturation</em> antara terlalu kering (rapuh) dan terlalu basah (bleeding).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li><em>Saturation</em> terlalu rendah (&lt; 50%): ikatan antar-butir lemah, <em>green part</em> hancur saat <em>depowdering</em></li>
-    <li><em>Saturation</em> terlalu tinggi (&gt; 100%): cairan meluber ke serbuk sekitar (<em>bleeding</em>), dimensi membengkak dan sudut tumpul</li>
-    <li>Pengeringan (<em>drying</em>) antar-lapisan penting untuk menjaga keseimbangan uap pelarut</li>
-    <li>Kelebihan pengikat juga meninggalkan residu karbon yang mengganggu saat <em>debinding/sintering</em></li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Binder saturation</em> [%]; <em>bleeding</em> = rembesan cairan; <em>carbon pickup</em> = sisa karbon.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Jalankan uji cetak balok mini (<em>green strength bar</em>) pada 3 tingkat saturasi berbeda. 2) Pilih nilai terendah yang tetap memberi kekuatan <em>handling</em> aman.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada <em>build</em> uji, saturasi 55% mudah retak saat disikat, 95% menghasilkan tepi mengembang +0,3 mm, sedangkan 75% memberi tepi tajam dan cukup kuat diangkat. Latihan: sebutkan dua akibat buruk jika <em>binder saturation</em> disetel terlalu tinggi. (Kunci: <em>bleeding</em>/kehilangan akurasi dimensi dan sisa karbon berlebih). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Formulasi kimia polimer pengikat berada di luar cakupan buku ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan kualitas <em>green part</em> untuk Bab 8.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menaikkan saturasi pengikat setinggi mungkin semata agar <em>green part</em> terasa keras.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Penanganan Green Part, Curing, Depowdering, dan Debinding</h2></summary>
-
-<p><strong>Catatan:</strong> Mengawal fase paling rapuh pada rantai Binder Jetting sebelum part masuk ke suhu <em>sintering</em>.</p>
-
-  <details>
-  <summary><h3>A. Tahap Curing: Menguatkan Ikatan Green Part Sebelum Digali</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengeraskan pengikat di dalam <em>build box</em> agar komponen tahan disentuh saat penggalian serbuk.</p>
+  <p><strong>Catatan:</strong> Memastikan model multi-bodi bersih dari kesalahan jaring segitiga dan siap cetak tanpa revisi berulang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjalankan proses pemanasan rendah (<em>curing</em>) yang merata di seluruh volume <em>build box</em>.</p>
+  <p>Menjalankan audit file 3MF/OBJ sebelum menekan tombol cetak pada tray mahal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Suhu <em>curing</em> tipikal berkisar ~180–220°C (tergantung jenis pengikat polimer) selama beberapa jam</li>
-    <li>Panas harus menembus sampai inti <em>build box</em> agar bagian tengah sama kuatnya dengan tepi luar</li>
-    <li>Jika <em>curing</em> kurang lama, komponen bagian dalam mudah patah saat <em>depowdering</em></li>
-    <li>Dinginkan ruang <em>box</em> perlahan sebelum dibuka agar tidak timbul retak termal</li>
+    <li>Pastikan setiap volume material tertutup rapat (watertight manifold)</li>
+    <li>Cek tidak ada tumpang tindih geometri antar-bodi berbeda material</li>
+    <li>Tetapkan urutan nama material dan nilai Shore secara eksplisit</li>
+    <li>Sertakan catatan mode glossy/matte dan jenis support yang diminta</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Curing</em> = pengerasan termal pengikat [°C]; <em>green strength</em> [MPa].</p>
+  <p>Status integritas mesh (manifold = YA, self-intersection = 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Atur suhu dan waktu <em>curing</em> sesuai manual sistem pengikat + ukuran <em>build box</em>. 2) Pastikan sensor suhu <em>oven</em> terkalibrasi merata.</p>
+  <p>Prosedur 4 langkah: (1) cek mesh; (2) cek batas tumpang tindih; (3) tetapkan pemetaan material; (4) verifikasi pratinjau penampang lapisan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>build box</em> besar 300×300×200 mm membutuhkan waktu <em>curing</em> lebih lama (misal 6 jam) dibanding <em>box</em> kecil (2 jam) agar panas konduksi mencapai tengah hamparan serbuk. Latihan: mengapa komponen di tengah <em>build box</em> lebih rawan rapuh bila waktu <em>curing</em> terlalu singkat? (Kunci: serbuk bersifat isolator panas sehingga inti paling lambat mencapai suhu <em>curing</em>). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: dua bodi (grip karet dan bodi kaku) saling tumpang tindih 0,2 mm dalam CAD; diperbaiki dengan boolean subtract sebelum ekspor 3MF agar slicer tidak bingung. Latihan: mengapa boolean subtract wajib pada rakitan multi-material? (Kunci: menghindari konflik dua jenis resin menempati voxel yang sama). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kimia <em>cross-linking</em> resin pengikat.</p>
+  <p>Algoritma perbaikan STL otomatis perangkat lunak komersial tidak dijabarkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan kekuatan mekanis untuk <em>depowdering</em> Bab 8B.</p>
+  <p>Menutup blok PolyJet sebelum memasuki teknologi HP MJF pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Langsung menggali <em>build box</em> sebelum suhu dan durasi <em>curing</em> tercapai penuh.</p>
+  <p>Mengirim file rakitan mentah yang belum dipisahkan materialnya ke operator mesin.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Depowdering Halus pada Komponen Green yang Rapuh</h3></summary>
+  <summary><h3>F. Validasi Warna dan Kesesuaian Toleransi Prototipe PolyJet</h3></summary>
 
-  <p><strong>Catatan:</strong> Membersihkan serbuk lepas tanpa mematahkan fitur tipis atau ujung komponen.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menggunakan teknik kuas lembut, hembusan udara sangat pelan, dan penyedotan terkendali.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Berbeda dari SLM, <em>green part</em> BJT bisa patah hanya karena jatuh dari ketinggian beberapa sentimeter</li>
-    <li>Gunakan kuas halus, <em>air knife</em> bertekanan rendah, dan tatakan berbusa empuk</li>
-    <li>Pastikan lubang <em>escape hole</em> pada komponen berongga bersih tuntas sebelum masuk tungku</li>
-    <li>Saring kembali serbuk lepas untuk dipakai ulang (jaga kadar lembap rendah)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Soft depowdering</em>; <em>handling tray</em>; <em>escape hole</em>.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Gali serbuk lapis demi lapis dari atas dengan hati-hati. 2) Bersihkan sudut sempit dengan sikat halus. 3) Pindahkan langsung ke nampan (<em>sinter tray</em>) khusus menggunakan penjepit berlapis lunak.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tim menurunkan tingkat kerusakan <em>green part</em> (<em>breakage rate</em>) dari 12% menjadi 2% hanya dengan beralih ke meja <em>depowdering</em> berbusa dan prosedur hembus tekanan rendah. Latihan: bila 196 dari 200 part utuh pasca-<em>depowdering</em>, berapa % tingkat keberhasilannya? (Kunci: 98%). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Keselamatan debu logam mengikuti prinsip Kelas D yang sama dengan Bab 5E.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 8A ke <em>debinding</em> Bab 8C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membersihkan komponen <em>green</em> BJT dengan <em>bead blasting</em> tekanan tinggi (langsung hancur!).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Proses Debinding: Mengeluarkan Pengikat Menjadi Brown Part</h3></summary>
-
-  <p><strong>Catatan:</strong> Membakar atau menguraikan polimer pengikat secara perlahan agar komponen tidak melepuh atau retak.</p>
+  <p><strong>Catatan:</strong> Memastikan warna, transparansi, dan dimensi prototipe multi-material sesuai spesifikasi desain sebelum diserahkan ke pemangku kepentingan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengelola laju kenaikan suhu lambat (<em>ramp rate</em>) dan aliran gas pembawa uap pengikat.</p>
+  <p>Menyusun kriteria penerimaan warna visual dan dimensi akhir untuk prototipe PolyJet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Umumnya dijalankan sebagai bagian awal di dalam tungku <em>sintering</em> (<em>thermal debinding</em>)</li>
-    <li>Kenaikan suhu terlalu cepat membuat gas pengikat memuai mendadak → timbul gelembung (<em>blistering</em>), retak, atau ledakan mikro!</li>
-    <li>Pasca-<em>debinding</em>, komponen berada di status <strong><em>brown part</strong></em> — sangat rapuh dan berpori terbuka</li>
-    <li>Pastikan ventilasi gas buang tungku lancar dan terkendali</li>
+    <li>Cocokkan sampel warna cetak terhadap acuan Pantone di bawah pencahayaan standar D65</li>
+    <li>Uji kejernihan optik lensa VeroUltraClearS setelah pemolesan dan clear coat</li>
+    <li>Verifikasi kesesuaian fitur tekan dan elastomer Shore A 27–95 secara manual</li>
+    <li>Catat deviasi dimensi kritis terhadap batas katalog ±0,10–0,20 mm</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Thermal debinding</em>; <em>ramp rate</em> [°C/menit]; <em>brown part</em> = part tanpa pengikat sebelum tersinter.</p>
+  <p>Indeks beda warna Delta E dan standar pencahayaan ruang inspeksi D65.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Terapkan <em>ramp rate</em> sangat lambat (sering 0,5–2°C/menit) melewati rentang suhu penguraian pengikat (misal 200–500°C). 2) Tahan (<em>dwell</em>) agar gas pengikat keluar tuntas. 3) Baru lanjut naik ke suhu <em>sintering</em>.</p>
+  <p>Prosedur verifikasi akhir: (1) inspeksi visual warna; (2) ukur 3 dimensi utama; (3) uji fungsi tombol/seal; (4) dokumentasi foto persetujuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bagian dinding tebal 20 mm membutuhkan waktu <em>dwell debinding</em> lebih lama dibanding dinding 3 mm agar uap gas dari inti sempat berdifusi keluar lewat pori terbuka. Latihan: apa cacat yang muncul bila laju kenaikan suhu saat <em>debinding</em> terlalu cepat? (Kunci: <em>blistering</em>/gelembung atau retak). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: prototipe kemasan transparan disetujui setelah lensa jernih lolos inspeksi D65 dan ukuran tutup berada pada 45,00 ± 0,15 mm. Latihan: standar sumber cahaya apa yang umum digunakan untuk evaluasi visual warna? (Kunci: pencahayaan standar D65). (Sumber: Stratasys (2025)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kimia <em>solvent/catalytic debinding</em> lanjutan dirujuk ke rumpun Metalurgi Serbuk.</p>
+  <p>Tidak menggantikan uji kelelahan siklus ribuan kali pada komponen produksi seri MJF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan wajib menuju <em>sintering</em> Bab 9.</p>
+  <p>Menutup Bab 4 sebelum memasuki HP Multi Jet Fusion pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memanaskan komponen tebal langsung ke 1.300°C tanpa tahap <em>debinding</em> lambat.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menjaga Kualitas Permukaan dan Geometri Selama Transisi Brown</h3></summary>
-
-  <p><strong>Catatan:</strong> Mencegah komponen berubah bentuk sebelum ikatan metalurgi permanen terbentuk.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih bahan nampan (<em>setter</em>) dan penopang <em>sintering</em> yang tepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Saat bertransisi ke <em>brown part</em>, gesekan dengan alas nampan menahan penyusutan sehingga bagian bawah bisa melengkung atau retak (<em>drag crack</em>)</li>
-    <li>Gunakan <em>setter plate</em> keramik datar dan pelapis pemisah (<em>release coating</em> tipis) agar komponen mudah meluncur saat menyusut</li>
-    <li>Untuk <em>overhang</em> ekstrem yang berat, gunakan <em>ceramic support/setter</em> cetak khusus</li>
-    <li>Jangan menumpuk <em>brown part</em> bertingkat tanpa sekat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p><em>Setter plate</em> = tatakan tahan panas; <em>drag crack</em> = retak akibat gesekan alas saat menyusut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pilih alas keramik kompatibel yang tidak bereaksi dengan logam pada suhu tinggi. 2) Ratakan posisi part agar pusat massa stabil. 3) Sisakan ruang susut antar-part di atas nampan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bagian panjang 120 mm yang menyusut 18% akan menggeser kedua ujungnya masing-masing ~10,8 mm ke arah tengah — alas licin mencegah ujung tersangkut dan retak! Latihan: hitung total selisih panjang jika benda 150 mm menyusut 20%. (Kunci: 30 mm; tiap ujung bergeser 15 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Teori keramik <em>setter</em> mendalam berada di rumpun Polimer, Keramik, dan Komposit.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi kesiapan masuk tungku <em>sintering</em> Bab 9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan komponen <em>brown</em> langsung di atas nampan baja kasar yang ikut menempel saat disinter.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Daftar Cek Kesiapan Masuk Tungku Sintering</h3></summary>
-
-  <p><strong>Catatan:</strong> Memastikan seluruh komponen <em>green</em> telah siap melewati transformasi suhu tinggi tanpa gagal massal.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjalankan ceklis 5 poin pra-<em>sintering</em>.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>1) Seluruh <em>green part</em> lulus inspeksi visual bebas retak <em>handling</em></li>
-    <li>2) Lubang <em>escape</em> bersih bebas sisa serbuk lepas</li>
-    <li>3) Jarak antar-part di atas <em>setter</em> cukup &amp; stabil</li>
-    <li>4) Resep <em>debinding + sintering</em> sesuai paduan dan tebal dinding maksimum</li>
-    <li>5) Atmosfer gas tungku (<em>Argon/Hidrogen/Vakum</em>) terverifikasi cukup</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ceklis pra-<em>sintering</em>; atmosfer tungku.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Timbang beberapa part sampel sebelum masuk tungku untuk perhitungan penyusutan massa/karbon. 2) Catat posisi tiap part di peta nampan (<em>furnace map</em>). 3) Jalankan siklus pemanasan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memetakan posisi 40 komponen pada <em>furnace map</em> membantu mendeteksi apakah sudut belakang tungku memiliki suhu sedikit lebih rendah bila muncul variasi densitas. Latihan: mengapa mencatat posisi tiap part di dalam tungku sangat membantu saat investigasi mutu? (Kunci: untuk mendeteksi ketidakmerataan suhu lokal di dalam tungku). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Menutup tahap <em>green/brown</em> menuju <em>sintering</em> &amp; kompensasi penyusutan Bab 9.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengantar pembaca ke Bab 9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengisi tungku <em>sintering</em> penuh tanpa jarak dan tanpa peta penempatan komponen.</p>
+  <p>Menilai kecocokan warna PolyJet di bawah lampu ruangan kekuningan yang tidak terkalibrasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Sintering Pasca-Cetak dan Kompensasi Penyusutan (Shrinkage)</h2></summary>
+<summary><h2>Bab 5: Prinsip Kerja dan Arsitektur Sistem HP Multi Jet Fusion (MJF)</h2></summary>
 
-<p><strong>Catatan:</strong> Memahami perubahan dimensi 15–20% pada Binder Jetting serta cara mengompensasinya agar ukuran akhir tepat.</p>
+<p><strong>Catatan:</strong> Membedah proses peleburan serbuk polimer menggunakan agen fusing, agen detailing, dan lampu inframerah.</p>
 
   <details>
-  <summary><h3>A. Mekanisme Sintering (Sekilas): Difusi Menutup Pori</h3></summary>
+  <summary><h3>A. Mekanisme Agen Fusing, Agen Detailing, dan Lampu Inframerah</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan bagaimana partikel logam menyatu menjadi padat tanpa meleleh penuh menjadi cairan.</p>
+  <p><strong>Catatan:</strong> Menjelaskan peran ganda kedua agen kimia dalam menghasilkan geometri tajam dan bagian dalam yang padat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengenali perubahan struktur dan densitas selama <em>sintering</em> (ρ_rel dari ~55% menuju 95–99%).</p>
+  <p>Membedakan fungsi termal fusing agent dan detailing agent di atas ranjang serbuk PA12.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Sintering</em> berlangsung di bawah titik leleh logam (umumnya ~75–90% suhu leleh absolut dalam Kelvin)</li>
-    <li>Atom berdifusi membentuk leher (<em>necking</em>) antar-partikel, lalu mengecilkan dan menutup pori</li>
-    <li>Target densitas akhir BJT logam umumnya <strong>95–99%</strong> (<em>as-sintered</em>); untuk &gt; 99,5% sering dilanjutkan <strong>HIP</strong></li>
-    <li>Batas tegas: teori termodinamika <em>sintering</em> keramik → rumpun <strong>Polimer/Keramik/Komposit</strong>; logam → <strong>Metalurgi Serbuk</strong></li>
+    <li>Fusing agent (gelap/penyerap IR) disemprotkan di area yang harus meleleh dan menyatu</li>
+    <li>Detailing agent (berbasis air/pendingin) disemprotkan tepat di tepi batas untuk mencegah thermal bleed</li>
+    <li>Lampu inframerah (IR) menyapu seluruh lebar bidang sekaligus sehingga jauh lebih cepat dari laser titik tunggal</li>
+    <li>Lapisan setebal 80 µm dicetak dengan laju ~10,5 s per lapisan pada mode seimbang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>T_sinter ≈ 0,75–0,90 × T_m (K); <em>necking</em> = penyambungan leher antar-partikel; ρ_rel [%].</p>
+  <p>Resolusi printhead termal 1.200 dpi; laju tetesan 30 juta tetesan per detik; tebal lapisan t_L = 0,08 mm.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan <em>sintering</em> dilakukan pada atmosfer tepat (Argon/Hidrogen/Vakum) untuk mencegah oksidasi serbuk halus. 2) Ukur densitas Archimedes pada kupon <em>witness</em> setelah dingin.</p>
+  <p>Profil energi termal dikontrol otomatis oleh kamera termal atas (top-down thermal camera) untuk menjaga suhu homogen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baja tahan karat SS316L memiliki titik leleh ~1.400°C (1.673 K); suhu <em>sintering</em> umum berada di kisaran 1.350–1.380°C (~0,97–0,99 T_m pada skala Kelvin untuk densifikasi cepat). Latihan: mengapa atmosfer udara biasa tidak boleh dipakai saat <em>sintering</em> baja/titanium BJT? (Kunci: oksidasi hebat menghalangi ikatan difusi antar-partikel). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: ketajaman tepi lubang MJF diperoleh karena detailing agent menguap di perbatasan bagian padat dan serbuk bebas sehingga menahan rembesan panas. Latihan: apa akibatnya jika detailing agent gagal menyemprot di tepi lubang kecil? (Kunci: thermal bleed melelehkan serbuk sekitar sehingga lubang menyempit/oval). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Metalurgi <em>sintering</em> mendalam berada pada rumpun Metalurgi Serbuk dan Material Maju.</p>
+  <p>Kimia formula paten agen HP tidak dibahas mendalam (rumpun Polimer/Kimia).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari perhitungan penyusutan Bab 9B.</p>
+  <p>Menjadi dasar pemahaman kompensasi lubang MJF Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menaikkan suhu <em>sintering</em> melampaui titik solidus terlalu jauh hingga komponen meleleh ambruk (<em>slumping</em>).</p>
+  <p>Menganggap proses MJF hanya membutuhkan satu jenis cairan pengikat seperti Binder Jetting.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung Faktor Skala Kompensasi Penyusutan (Scaling Factor)</h3></summary>
+  <summary><h3>B. Siklus Termal Ranjang: Pemanasan, Peleburan, dan Pendinginan</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengubah ukuran cetak <em>green</em> lebih besar dari CAD agar tepat menyusut ke ukuran target akhir.</p>
+  <p><strong>Catatan:</strong> Menguraikan peran suhu dasar ranjang dalam mencegah pelengkungan dan menjaga keseragaman sifat mekanik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan rumus kompensasi anisotropik S_i = L_green / L_sintered = 1 / (1 - s_i) pada sumbu X, Y, Z.</p>
+  <p>Menghitung rasio daur ulang serbuk dan memetakan kurva suhu siklus MJF PA12.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penyusutan linier BJT logam lazim berkisar <strong>15–20%</strong> (s ≈ 0,15–0,20)</li>
-    <li>Rumus kompensasi tepat: <strong>Scale Factor = 1 / (1 - s)</strong> (bukan 1 + s!)</li>
-    <li>Penyusutan sering <strong>anisotropik</strong>: sumbu <strong>Z</strong> biasanya menyusut <strong>1–3% lebih besar</strong> daripada X dan Y akibat gravitasi dan arah <em>spreading</em></li>
-    <li>Nilai s_x, s_y, s_z diperoleh dari pencetakan kupon kalibrasi di tungku aktual</li>
+    <li>Serbuk dipanaskan mendekati titik lelehnya (PA12 Tm ≈ 187 °C DSC) sebelum agen disemprotkan</li>
+    <li>Peleburan selektif terjadi dengan lonjakan energi IR ringan hanya pada area ber-fusing agent</li>
+    <li>Pendinginan lambat di dalam build unit menekan tegangan sisa internal</li>
+    <li>Keterbatasan: tidak seperti logam, serbuk PA12 berlebih wajib dicampur serbuk segar (refresh ratio lazim 20% segar / 80% daur ulang)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>s_i = fraksi penyusutan linear sumbu i [desimal]; SF_i = faktor skala CAD = 1 / (1 - s_i).</p>
+  <p>Titik leleh DSC T_m = 187 °C; densitas curah serbuk 0,425 g/cm^3; densitas komponen 1,01 g/cm^3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Cetak kupon kalibrasi (misal balok 30×30×30 mm) dan ukur akurat sebelum (L_g) dan sesudah (L_s) <em>sintering</em>. 2) Hitung s_i = (L_g - L_s) / L_g. 3) Terapkan SF_i = 1 / (1 - s_i) di perangkat lunak <em>prep</em>.</p>
+  <p>Rasio kebutuhan serbuk segar per pekerjaan: m_fresh = r_fresh × m_total_bed.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika penyusutan terukur s = 0,20 (20%), faktor skala yang benar adalah SF = 1 / (1 - 0,20) = 1,250 (bukan 1,20!). Cek: 100 × 1,25 × (1 - 0,20) = 100,0 mm! (Jika memakai 1,20, hasilnya cuma 96 mm!). Latihan: hitung SF untuk penyusutan linear s = 0,18. (Kunci: 1 / 0,82 ≈ 1,2195). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: satu ranjang MJF memuat 20 kg serbuk dengan rasio penyegaran standar r_fresh = 20%. Maka dibutuhkan minimal 4 kg serbuk baru dan 16 kg serbuk daur ulang. Latihan: jika komponen menyerap 3 kg, berapa serbuk sisa yang masih bisa disimpan ulang (asumsi rugi 5%)? (Kunci: 16,15 kg). (Sumber: ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances; RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Model simulasi <em>sintering</em> elemen hingga (FEA) penuh di luar cakupan buku ini.</p>
+  <p>Parameter sintesis polimer PA12 tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sangat menentukan ketepatan dimensi akhir komponen BJT di Bab 15.</p>
+  <p>Menghubungkan daur ulang serbuk ke struktur biaya Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan rumus salah SF = 1 + s sehingga ukuran akhir komponen meleset beberapa persen terlalu kecil.</p>
+  <p>Memakai 100% serbuk daur ulang tanpa tambahan serbuk segar sehingga permukaan menjadi kasar seperti kulit jeruk (orange peel).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Faktor Penyebab Distorsi Saat Sintering (Gravitasi &amp; Gesekan)</h3></summary>
+  <summary><h3>C. Kepadatan Kemas (Packing Density) dan Pengaturan Panas Ruang</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengenali mengapa bagian panjang tipis atau <em>overhang</em> dapat melendut (<em>sagging</em>) saat suhu mendekati titik leleh.</p>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana distribusi komponen 3D memengaruhi kestabilan suhu dan biaya per bagian.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menerapkan desain tulang pengaku dan penopang <em>setter</em> untuk menahan gaya gravitasi.</p>
+  <p>Menghitung kepadatan kemas ranjang (packing density) untuk mengoptimalkan satu siklus MJF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada suhu <em>sintering</em>, kekuatan logam sangat rendah sehingga berat sendiri dapat membuat <em>overhang</em> melendut</li>
-    <li>Gesekan antara dasar part dan <em>setter</em> menyebabkan bagian bawah menyusut lebih lambat (<em>elephant's foot</em>)</li>
-    <li>Perbedaan tebal dinding ekstrem memicu laju pemanasan dan penyusutan tidak seragam</li>
-    <li>Simulasi <em>sintering</em> atau <em>trial build</em> membantu melakukan <em>pre-distortion</em> pada model CAD</li>
+    <li>Packing density tipikal MJF berada pada kisaran 8–12% (bisa mencapai ~15% dengan penyusunan cermat)</li>
+    <li>Terlalu padat di satu sudut memicu penumpukan panas (thermal sink) dan warpage</li>
+    <li>Terlalu renggang membuat biaya tetap siklus terbagi ke sedikit unit</li>
+    <li>Susun komponen secara simetris dan sisakan jarak aman minimal 5–8 mm antar-bagian</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Sagging</em> = lendutan akibat gravitasi; <em>elephant's foot</em> = pelebaran dasar akibat gesekan alas.</p>
+  <p>Packing density rho_pack = (sum V_part / V_build_box) × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Usahakan ketebalan dinding seragam pada desain BJT. 2) Tambahkan <em>setter</em> di bawah jembatan panjang. 3) Evaluasi <em>pre-compensation</em> geometri setelah satu kali <em>trial</em>.</p>
+  <p>Volume kotak bangun standar Seri 4200/5200: 380 × 280 × 380 mm ≈ 40.432 cm^3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <em>bridge</em> tanpa penopang sepanjang 40 mm melendut 1,5 mm pada suhu <em>sintering</em> 1.360°C; menambahkan penopang keramik sementara menghilangkan lendutan tersebut. Latihan: sebutkan dua penyebab utama distorsi komponen logam saat berada di dalam tungku <em>sintering</em>. (Kunci: gravitasi/<em>sagging</em> dan gesekan dengan alas <em>setter</em>). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: 80 housing masing-masing bervolume 45 cm^3 dimasukkan ke kotak bangun 40.432 cm^3 → rho_pack = (3.600 / 40.432) × 100% = 8,9%. Latihan: berapa unit maksimum agar rho_pack tidak melampaui 12%? (Kunci: 107 unit). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perangkat lunak simulasi <em>sintering</em> komersial.</p>
+  <p>Algoritma auto-nesting perangkat lunak tidak dijabarkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar DfAM khusus BJT di Bab 10.</p>
+  <p>Langsung menentukan biaya unit produksi seri pada Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengharapkan komponen berbentuk huruf L tipis panjang keluar lurus sempurna tanpa penopang <em>setter</em>.</p>
+  <p>Menumpuk seluruh komponen besar rapat di dasar kotak bangun tanpa jarak pendinginan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Infiltrasi Perunggu dan HIP sebagai Opsi Pemadatan Tambahan</h3></summary>
+  <summary><h3>D. Perbedaan Mode Cetak Balanced, Fast, dan Mechanical</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengenal dua jalur tambahan bila densitas <em>as-sintered</em> belum cukup tinggi untuk aplikasi tertentu.</p>
+  <p><strong>Catatan:</strong> Memilih profil parameter cetak sesuai prioritas kecepatan, kekuatan, atau kehalusan permukaan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan tujuan infiltrasi logam titik leleh rendah (misal perunggu) dari HIP.</p>
+  <p>Membandingkan trade-off antara waktu per lapisan, kekuatan tarik, dan kerapatan komponen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li><em>Infiltration</em> (klasik pada 420SS + Bronze): mengisi sisa pori terbuka dengan perunggu cair (~60/40) — sangat stabil dimensinya (shrinkage sangat kecil!)</li>
-    <li>HIP (<em>Hot Isostatic Pressing</em>): menutup sisa pori tertutup pasca-<em>sintering</em> (bila densitas <em>as-sintered</em> sudah &gt; 92–95%!) hingga mendekati 99,9%+</li>
-    <li>Biaya HIP menambah beban harga per part sehingga hanya dipilih untuk kebutuhan beban lelah kritis</li>
-    <li>Rincian metalurgi HIP berada di bidang Material</li>
+    <li>Mode Balanced: kompromi terbaik antara kecepatan (~10,5 s/lapisan), akurasi, dan sifat mekanik</li>
+    <li>Mode Fast: memangkas waktu siklus untuk prototipe fungsional cepat</li>
+    <li>Mode Mechanical: memaksimalkan kepadatan dan kekuatan tarik/elongasi</li>
+    <li>Perubahan mode wajib diikuti verifikasi ulang toleransi fitur kritis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Infiltration</em> = pengisian pori dengan logam cair lain; <em>closed porosity</em> = pori tertutup syarat HIP.</p>
+  <p>Waktu per lapisan tau_L (s); profil sapuan roller (1× roll, 2× inject pada mode balanced).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pastikan pori sudah tertutup (ρ_rel &gt; 92–95%) sebelum mengirim part BJT ke HIP. 2) Pilih <em>bronze infiltration</em> bila fokus utama stabilitas dimensi dan ketahanan aus cetakan murah.</p>
+  <p>Estimasi waktu cetak Z: T_build = ceil(H_max / 0,08) × tau_L / 3600 (jam).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: komponen BJT SS316L <em>as-sintered</em> mencapai densitas 97% (pori sudah tertutup); siklus HIP menaikkan densitas ke ~99,8% dan mendongkrak kekuatan lelah secara signifikan. Latihan: mengapa komponen berdensitas 85% (pori masih terbuka ke permukaan) belum efektif diproses HIP tanpa pembungkus? (Kunci: gas Argon bertekanan masuk ke pori terbuka sehingga tidak menekan rongga dari luar). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: kotak bangun setinggi H_max = 320 mm pada mode balanced (tau_L = 10,5 s) membutuhkan 4.000 lapisan × 10,5 s = 11,67 jam. Latihan: bila tinggi bangun dipangkas menjadi 200 mm, berapa waktu cetak? (Kunci: 7,29 jam). (Sumber: ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Rincian suhu/tekanan HIP lengkap berada pada rumpun Perlakuan Panas.</p>
+  <p>Parameter firmware internal produsen mesin bersifat tertutup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi opsi pasca-cetak Bab 14.</p>
+  <p>Mempengaruhi penjadwalan throughput harian Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengirim <em>brown part</em> atau part sangat berpori langsung ke fasilitas HIP.</p>
+  <p>Mengubah mode cetak ke Fast pada produksi seri yang sudah dikualifikasi pada mode Balanced.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Ringkasan Penyusutan dan Toleransi Tipikal Binder Jetting Logam</h3></summary>
+  <summary><h3>E. Arsitektur Processing Station: Pendinginan dan Pembersihan</h3></summary>
 
-  <p><strong>Catatan:</strong> Menyediakan ekspektasi realistis akurasi dimensi bagi desainer dan pembeli.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membandingkan toleransi BJT <em>as-sintered</em> dengan SLM dan CNC.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Toleransi tipikal BJT <em>as-sintered</em>: sekitar <strong>±0,5–1,0%</strong> dimensi (pada ukuran besar bisa lebih lebar tanpa simulasi/kalibrasi ketat)</li>
-    <li>Untuk toleransi presisi (±0,02–0,05 mm), tetap wajib tambahkan <em>machining allowance</em> untuk CNC akhir</li>
-    <li>Kekasaran <em>as-sintered</em> sering lebih halus dibanding SLM (Ra ≈ 4–8 μm) karena memakai serbuk halus</li>
-    <li>Kalibrasi faktor skala rutin saat ganti lot serbuk menjaga konsistensi dimensi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Toleransi ±0,5–1,0%; Ra ≈ 4–8 μm.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Evaluasi apakah fitur fungsional muat di toleransi ±0,5–1%. 2) Beri <em>allowance</em> CNC khusus pada lubang pasak dan dudukan <em>bearing</em>.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada komponen 100 mm dengan toleransi BJT ±0,5%, deviasi wajar adalah <strong>±0,50 mm</strong> (jauh lebih lebar dari SLM ±0,15 mm). Latihan: hitung rentang ukuran akhir yang wajar untuk panjang nominal 80 mm dengan toleransi ±1,0%. (Kunci: 79,2–80,8 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Menutup blok sintering menuju desain BJT Bab 10.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengantar pembaca ke Bab 10.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menulis toleransi ketat ±0,02 mm pada gambar komponen BJT <em>as-sintered</em> tanpa rencana <em>finish machining</em>.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Desain untuk Binder Jetting (DfAM BJT)</h2></summary>
-
-<p><strong>Catatan:</strong> Menjabarkan aturan ketebalan dinding, keseragaman massa, lubang pembuang serbuk, kestabilan berdiri, dan penyangga setter pada BJT.</p>
-
-  <details>
-  <summary><h3>A. Ketebalan Dinding Minimum dan Keseragaman Penampang</h3></summary>
-
-  <p><strong>Catatan:</strong> Mencegah patah hijau dan retak diferensial selama debinding/sintering.</p>
+  <p><strong>Catatan:</strong> Memahami peran stasiun pemrosesan terintegrasi untuk mengekstrak komponen dari kue serbuk panas secara aman.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan ketebalan dinding minimum aman dan rasio transisi penampang pada komponen BJT logam.</p>
+  <p>Menyusun alur kerja dari build unit keluar printer hingga komponen siap bead blasting.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dinding logam BJT disarankan minimal 1,5–2,0 mm untuk fitur panjang</li>
-    <li>Hindari dinding terlalu tebal (&gt;15–20 mm) agar debinding merata</li>
-    <li>Rasio ketebalan maksimum terhadap minimum ideal &lt;= 3:1</li>
-    <li>Lakukan shelling pada bos padat dengan transisi fillet mulus</li>
+    <li>Build unit beroda dipindahkan dari printer ke processing station tanpa mengganggu cetak berikutnya</li>
+    <li>Pendinginan alami maupun cepat menurunkan suhu hingga aman disentuh dan stabil dimensi</li>
+    <li>Pemulihan serbuk otomatis menyaring dan mencampur ulang rasio 80/20</li>
+    <li>Pengendalian debu polimer tertutup meningkatkan keamanan operator</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketebalan akhir t_w (mm); ketebalan hijau cetak t_g = t_w × k_X (mm); rasio R_t = t_max / t_min.</p>
+  <p>Waktu putar build unit (turnaround time) menentukan kebutuhan jumlah troli cadangan per printer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika R_t &gt; 3, lakukan shelling atau buat transisi tirus sepanjang l_t &gt;= 3 × (t_max - t_min).</p>
+  <p>Satu printer idealnya didukung minimal 2 build unit agar cetak baru langsung mulai saat batch lama mendingin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bos t_max = 18 mm ke pelat t_min = 4 mm memiliki R_t = 4,5 (&gt;3). Setelah di-shell menjadi 10 mm, R_t = 2,5. Latihan: hitung panjang tirus minimum untuk sambungan 10 mm ke 4 mm. (Kunci: 18 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: bila T_build = 11 jam dan T_cool = 12 jam, satu build unit membatasi utilisasi printer di bawah 48%. Dua build unit menaikkan utilisasi hingga &gt;90%. Latihan: hitung kenaikan output mingguan dengan 2 build unit pada contoh tersebut. (Kunci: hampir 2 kali lipat). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Aturan dinding DED dibahas pada Bab 4; buku ini hanya mengatur BJT.</p>
+  <p>Rancangan sistem HVAC pabrik berada pada rumpun utilitas pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggunakan faktor skala k_X dari Bab 9.</p>
+  <p>Mendukung analisis kapasitas lini seri Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyalin blok padat CNC langsung ke BJT tanpa shelling.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Lubang Pembuang Serbuk (Escape Hole) dan Rongga Tertutup</h3></summary>
-
-  <p><strong>Catatan:</strong> Memastikan serbuk tak terikat dapat dikeluarkan tuntas dari rongga dalam.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Merancang diameter dan posisi lubang pembuang serbuk untuk saluran internal komponen BJT.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rongga tertutup memerangkap serbuk yang ikut tersinter padat</li>
-    <li>Diameter lubang buang minimum BJT logam lazim 3–5 mm</li>
-    <li>Gunakan minimal dua lubang berseberangan untuk aliran udara</li>
-    <li>Sumbat las atau tutup ulir dipasang pasca-sinter bila perlu</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Diameter lubang buang akhir d_esc (mm); panjang jalur L_ch (mm); rasio aspek L_ch / d_esc.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertahankan L_ch / d_esc &lt;= 10 dan d_esc &gt;= 3 mm (atau &gt;= 5 mm bila ada belokan 90 derajat).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rongga sepanjang L_ch = 45 mm dengan satu belokan memakai d_esc = 5 mm (cetak 5 × 1,20 = 6,0 mm). Latihan: hitung ukuran cetak untuk L_ch = 70 mm lurus dengan batas rasio 10 dan k_X = 1,20. (Kunci: 8,4 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas saluran mikro penukar kalor PBF (Buku 14).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mendukung tahap depowdering pada Bab 7.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Merancang lubang buang 1,5 mm sepanjang 60 mm lalu berharap serbuk keluar bersih.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Rasio Aspek Tinggi dan Kestabilan Komponen Hijau</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengendalikan risiko roboh dan creep komponen ramping selama pemindahan dan sintering.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mengevaluasi rasio tinggi-terhadap-alas untuk menentukan orientasi stabil di atas setter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Serbuk menopang selama cetak tetapi tidak saat depowdering dan sintering</li>
-    <li>Rasio slenderness R_s = H / B menentukan stabilitas berdiri bebas</li>
-    <li>Orientasikan komponen ramping secara horizontal bila R_s &gt; 5</li>
-    <li>Tambahkan fillet pangkal pin minimal R &gt;= 1,0 mm</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tinggi komponen H (mm); lebar alas tumpuan B (mm); rasio kestabilan R_s = H / B.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Batas aman berdiri bebas selama sintering umumnya R_s &lt;= 4–5.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: silinder B = 8 mm, H = 48 mm memiliki R_s = 6,0 (&gt;5, berisiko miring/roboh). Solusi: baringkan di atas setter. Latihan: tentukan tinggi maksimum aman jika batas R_s = 4,5 dan B = 10 mm. (Kunci: 45 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Analisis buckling elastis baja dingin merujuk pada mekanika bahan dasar.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan geometri hijau ke desain setter Bab 8.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menumpuk komponen tinggi ramping vertikal demi menghemat luas rak tungku.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Fitur Tumpuan Datar dan Pengendalian Gesekan Alas</h3></summary>
-
-  <p><strong>Catatan:</strong> Meminimalkan slumping dan distorsi trapezoid pada kaki komponen tersinter.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung tekanan kontak tumpuan komponen di atas pelat keramik setter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sisi paling datar diletakkan menghadap ke bawah saat sintering</li>
-    <li>Pembagian beban merata menurunkan lekukan permukaan bawah</li>
-    <li>Chamfer dasar 0,5–1,0 mm mengompensasi pelebaran kaki bawah</li>
-    <li>Gunakan lapisan bubuk pemisah alumina/zirkonia sebagai pelumas kering</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Berat komponen W = m × g (N); luas tumpuan datar A_base (m^2); tekanan kontak p_k = W / A_base (kPa).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan p_k serendah mungkin dan merata di seluruh kaki agar gesekan tidak memicu retak.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: massa 1,2 kg (W = 11,77 N) di atas A_base = 0,0006 m^2 memberi p_k = 19,6 kPa. Latihan: hitung p_k bila luas dasar digandakan menjadi 0,0012 m^2. (Kunci: 9,8 kPa). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penyangga leleh logam PBF (Buku 14).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menurunkan efek elephant foot yang dibahas pada Bab 9.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menumpu komponen berat pada dua rusuk sempit hingga bengkok dan lengket di setter.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Toleransi Fitur, Emboss, dan Celah Perakitan BJT</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan panduan realistis untuk huruf timbul, celah rakit, dan allowance CNC.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung toleransi as-sintered umum dan celah minimum dua komponen rakit BJT.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Huruf emboss minimum: tinggi 5 mm, lebar garis 0,8 mm, kedalaman 0,5 mm</li>
-    <li>Toleransi as-sintered umum: ±0,25 mm atau ±1% (mana lebih besar)</li>
-    <li>Celah print-in-place tidak disarankan rapat karena potensi pengikatan sinter</li>
-    <li>Beri allowance gerinda/CNC pada dudukan bearing dan ulir presisi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Toleransi umum T_bjt = ±max(0,25 mm; 0,01 × L_t).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Celah nominal perakitan tanpa mesin akhir harus &gt;= 2 × |T_bjt|.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua komponen L_t = 60 mm memiliki T_bjt = ±0,60 mm sehingga celah aman &gt;= 1,20 mm. Latihan: hitung T_bjt untuk fitur nominal 18 mm. (Kunci: ±0,25 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Toleransi cetakan pasir mengikuti standar pengecoran Buku 32.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi acuan inspeksi dimensi Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencantumkan suaian press-fit H7/p6 langsung as-sintered tanpa CNC akhir.</p>
+  <p>Membeli printer kedua saat hambatan sebenarnya adalah kekurangan build unit pendinginan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Aplikasi Utama Binder Jetting</h2></summary>
+<summary><h2>Bab 6: Material Utama HP MJF dan Karakteristik Mekaniknya</h2></summary>
 
-<p><strong>Catatan:</strong> Memetakan segmen logam volume tinggi, keramik kompleks, dan cetakan pasir cetak beserta batas tegas ke Buku 32.</p>
+<p><strong>Catatan:</strong> Mengulas sifat mekanik, termal, kimia, dan batasan pakai PA12, PA11, TPU, serta PA12 glass-filled.</p>
 
   <details>
-  <summary><h3>A. Produksi Seri Komponen Logam Kecil-Menengah</h3></summary>
+  <summary><h3>A. PA12 (Nilon 12): Tulang Punggung Produksi Fungsional</h3></summary>
 
-  <p><strong>Catatan:</strong> Menentukan titik manis ekonomi BJT dibanding MIM dan CNC.</p>
+  <p><strong>Catatan:</strong> Memetakan sifat mekanik standar ISO/ASTM untuk PA12 MJF sebagai material acuan utama.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung titik impas volume produksi komponen logam antara BJT dan MIM.</p>
+  <p>Memeriksa kelayakan kekuatan tarik, lentur, dan kekerasan PA12 untuk desain braket atau housing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Volume ideal BJT: ratusan hingga puluhan ribu unit tanpa biaya tooling cetakan</li>
-    <li>Contoh komponen: tuas presisi, rumah sensor, nosel, bracket otomotif</li>
-    <li>Unggul saat desain masih sering berubah antar-versi</li>
-    <li>Meringkas rantai pasok suku cadang seri kecil</li>
+    <li>Kekuatan tarik (XY/Z): hingga 48 MPa (ISO 527-1 / ASTM D638)</li>
+    <li>Modulus elastisitas: 1.700–1.800 MPa; kekuatan lentur: 65–70 MPa (ISO 178)</li>
+    <li>Elongasi patah: 20% (XY) / 15% (Z); Izod impact: 3,5 kJ/m^2 (ASTM D256)</li>
+    <li>Kekerasan Shore D: 80 (ASTM D2240); ketahanan kimia sangat baik terhadap oli dan bahan bakar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Biaya perkakas MIM C_tool (USD); biaya variabel MIM c_v,MIM; biaya variabel BJT c_v,BJT.</p>
+  <p>Nilai uji standar pada kondisi 23 °C dan kelembapan relatif 50%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Titik impas volume: N_BE = C_tool / (c_v,BJT - c_v,MIM).</p>
+  <p>Gunakan faktor aman statis n_s &gt;= 2,0 terhadap tegangan kerja untuk mengompensasi variasi batch dan suhu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: C_tool = USD 45.000, c_v,MIM = USD 6, c_v,BJT = USD 18 memberi N_BE = 3.750 unit. Latihan: hitung N_BE bila c_v,BJT turun menjadi USD 15. (Kunci: 5.000 unit). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: braket PA12 (UTS = 48 MPa) dirancang memikul tegangan kerja 18 MPa → faktor aman aktual = 48/18 = 2,67 (lolos &gt;= 2,0). Latihan: hitung batas tegangan kerja maksimum jika n_s ditetapkan 2,5. (Kunci: 19,2 MPa). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan biaya penuh lintas DED dan PBF ada di Bab 17.</p>
+  <p>Sifat mekanik pada suhu ekstrem &gt;-20 °C atau &gt;100 °C wajib diuji tersendiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan perhitungan batch tungku Bab 1.</p>
+  <p>Menjadi acuan perbandingan terhadap resin PolyJet Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memilih BJT untuk pelat stamping sederhana berjumlah 100.000 unit/tahun.</p>
+  <p>Memakai data katalog PA12 kering langsung untuk aplikasi beban terus-menerus di suhu 90 °C.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Komponen Keramik Kompleks dan Filter Suhu Tinggi</h3></summary>
+  <summary><h3>B. PA11 dan Komposit PA12 Glass-Bead (GF/GB)</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengevaluasi potensi BJT untuk alumina dan silikon karbida.</p>
+  <p><strong>Catatan:</strong> Memilih alternatif berbasis hayati ulet (PA11) atau kaku berdimensi stabil (PA12 GB).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung porositas total filter keramik hasil BJT.</p>
+  <p>Membedakan skenario penggunaan PA11 tahan impak dan PA12 GB tahan panas/kaku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bebas penyangga keras untuk kisi dan geometri berongga</li>
-    <li>Tantangan penyusutan besar (&gt;20% linier) dan sensitivitas retak</li>
-    <li>Opsi reaction bonding atau sintering suhu sangat tinggi</li>
-    <li>Aplikasi: filter gas panas, penukar kalor korosif, isolator</li>
+    <li>PA11: keuletan lebih tinggi (elongasi lebih besar), cocok untuk prostetik, klip fleksibel, dan uji tabrak</li>
+    <li>PA12 Glass-Bead (GB): kekakuan tinggi dan stabilitas dimensi baik untuk jig/fixture serta housing kaku</li>
+    <li>Penambahan serat/manik kaca menurunkan elongasi sehingga kurang cocok untuk snap-fit lentur</li>
+    <li>Keausan lebih cepat pada alat potong jika PA12 GB perlu dimesin ulang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Densitas ukur rho_ukur (g/cm^3); densitas teoritis rho_teoritis (g/cm^3); porositas P_tot = 1 - rho_ukur/rho_teoritis.</p>
+  <p>Modulus lentur E_f (MPa) sebagai indikator kekakuan relatif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Target porositas fungsional filter keramik lazim berada di kisaran 25–45%.</p>
+  <p>Aturan seleksi: pilih PA11 bila butuh tahan bentur/tekuk; pilih PA12 GB bila butuh kekakuan tinggi dan minim creep.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: filter alumina (rho_teoritis = 3,95) dengan rho_ukur = 2,60 memberi P_tot = 34,2%. Latihan: hitung rho_ukur untuk target porositas tepat 25%. (Kunci: 2,96 g/cm^3). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: fixture pengelasan ringan non-logam memilih PA12 GB karena membutuhkan defleksi rendah saat dijepit, sementara engsel pelindung memilih PA11. Latihan: mengapa PA12 GB kurang ideal untuk kait snap-fit yang sering ditekuk? (Kunci: pengisi kaca menaikkan kekakuan namun menurunkan elongasi/kelenturan sehingga mudah patah). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Sintering keramik mendalam milik rumpun Polimer, Keramik, dan Komposit.</p>
+  <p>Formulasi komposit serat karbon kontinu berada di luar lingkup MJF standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas klasifikasi material Bab 6.</p>
+  <p>Mendukung aplikasi jig dan fixture Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengasumsikan keramik BJT otomatis setara keramik hot-pressed tanpa infiltrasi.</p>
+  <p>Menggunakan PA12 GB untuk menggantikan klip lentur tipis tanpa memeriksa regangan patah.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Cetakan Pasir dan Inti Cor (Batas ke Buku 32)</h3></summary>
+  <summary><h3>C. Elastomer TPU dari Ranjang Serbuk MJF</h3></summary>
 
-  <p><strong>Catatan:</strong> Menjelaskan percepatan pembuatan sand mold dan core tanpa pola kayu/logam.</p>
+  <p><strong>Catatan:</strong> Membandingkan TPU MJF bebas penyangga terhadap elastomer cetak PolyJet.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menilai mutu pengikat pasir cetak menggunakan uji Loss on Ignition (LOI).</p>
+  <p>Menentukan kapan memilih TPU MJF untuk komponen elastis fungsional.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pasir silika/zircon 100–200 µm dengan resin furan atau silikat anorganik</li>
-    <li>Tanpa tahap sintering sehingga waktu kirim sangat cepat</li>
-    <li>Cocok untuk inti kompleks blok mesin dan impelor besar</li>
-    <li>Pemisahan tegas terhadap desain gating/riser Buku 32</li>
+    <li>TPU serbuk menghasilkan komponen elastis tanpa struktur penyangga sama sekali</li>
+    <li>Cocok untuk peredam getar, bantalan, grip, dan selang fleksibel bervolume seri</li>
+    <li>Tidak memiliki kehalusan detail mikro 30 µm atau multi-warna seperti silicone-like PolyJet</li>
+    <li>Tahan abrasi dan sobek tinggi untuk pemakaian berulang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Massa kering m_kering (g); massa sisa bakar m_bakar (g); LOI = [(m_kering - m_bakar) / m_kering] × 100%.</p>
+  <p>Kekerasan elastomer khas TPU MJF (lazim Shore A 80–95) dan ketahanan sobek.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Target LOI rendah (&lt;2–3%) menekan cacat gas blowhole saat penuangan logam.</p>
+  <p>Pilih PolyJet silicone-like untuk prototipe sangat lunak/detail halus (Shore A 35–65); pilih TPU MJF untuk bagian elastis fungsional seri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sampel 50 g tersisa 49,1 g memberi LOI = 1,8% (aman). Latihan: hitung LOI jika massa sisa 48,2 g. (Kunci: 3,6%). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: bantalan peredam getar mesin diproduksi 500 unit memakai TPU MJF karena bebas support dan tahan sobek. Latihan: sebutkan keunggulan utama TPU MJF dibanding silicone-like PolyJet. (Kunci: bebas penyangga dan sifat mekanik/ketahanan sobek lebih cocok untuk komponen fungsional seri). (Sumber: PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Desain pola pengecoran, gating, dan riser sepenuhnya milik Buku 32.</p>
+  <p>Kimia kopolimer TPU dirujuk ke rumpun Polimer, Keramik, dan Komposit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyerahkan cetakan siap tuang ke alur pengecoran Buku 32.</p>
+  <p>Memperjelas pilihan elastomer antara Bab 3 dan Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menambah resin furan berlebih hingga memicu porositas gas di dinding hasil cor.</p>
+  <p>Mencari kekerasan Shore A 30 sangat lunak dari serbuk TPU MJF standar.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Konsolidasi Komponen dan Pengurangan Rakitan</h3></summary>
+  <summary><h3>D. Performa Kedap Air (Watertightness) PA12 MJF</h3></summary>
 
-  <p><strong>Catatan:</strong> Menilai pengurangan SKU, las, dan gasket melalui desain cetak tunggal.</p>
+  <p><strong>Catatan:</strong> Menilai keunggulan densitas tinggi MJF untuk saluran fluida dan katup industri bertekanan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung rasio reduksi bagian dan penghematan perakitan per unit.</p>
+  <p>Memverifikasi desain komponen katup MJF PA12 menggunakan acuan uji tekanan ISO 9393 / EN ISO 16135.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengurangi potensi kebocoran di sambungan baut/gasket</li>
-    <li>Memangkas waktu perakitan dan stok suku cadang</li>
-    <li>Pertimbangkan biaya penggantian jika satu area aus cepat</li>
-    <li>Gunakan matriks konsolidasi versus desain modular</li>
+    <li>Riset menunjukkan katup bola PA12 MJF memenuhi ketahanan tekanan nominal PN10 (1 MPa)</li>
+    <li>Berbeda dengan SLS dan FFF berperekat yang sering terbatas sekitar 0,45 MPa sebelum rembes</li>
+    <li>Uji tekanan air memakai durasi penahanan konstan (+2% / -1%) setelah pengondisian suhu ±2 °C</li>
+    <li>Perlakuan vapor smoothing makin menyegel pori permukaan luar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah komponen awal n_0 dan akhir n_1; reduksi bagian R_p = (n_0 - n_1)/n_0 × 100%.</p>
+  <p>Tekanan nominal PN10 = 1,0 MPa (10 bar) pada suhu acuan 20 °C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Penghematan rakit S_assy = (t_0 - t_1) × c_labor + selisih biaya pengikat/gasket.</p>
+  <p>Prosedur uji: kondisikan sampel minimal 1 jam pada suhu target, buang udara terperangkap, naikkan tekanan bertahap &gt;= 30 s hingga tekanan uji, lalu tahan sesuai standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: manifold 8 bagian (USD 34) diringkas menjadi 2 bagian (USD 6) memberi R_p = 75% dan hemat USD 28/unit. Latihan: hitung R_p jika diringkas menjadi 1 bagian. (Kunci: 87,5%). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: sebuah katup bola MJF PA12 lulus uji cangkang dan dudukan pada 1 MPa tanpa kebocoran, melampaui batas ~0,45 MPa pembanding SLS/FFF berperekat. Latihan: berapa nilai tekanan nominal dalam bar untuk kelas PN10? (Kunci: 10 bar). (Sumber: ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Optimasi topologi komputasional dirujuk ke rumpun simulasi rekayasa.</p>
+  <p>Kode perancangan pipa industri penuh mengacu pada rumpun teknik perpipaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung perhitungan TCO Bab 17.</p>
+  <p>Mendukung aplikasi housing elektronik tahan air (IP67) Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menggabungkan bagian aus cepat dengan rangka utama mahal sehingga perawatan boros.</p>
+  <p>Menurunkan ketebalan dinding saluran bertekanan tanpa memperhitungkan konsentrasi tegangan ulir.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Validasi Fungsi Penukar Kalor dan Nosel Fluida</h3></summary>
+  <summary><h3>E. Penyerapan Air, Ketahanan Kimia, dan Penuaan PA12</h3></summary>
 
-  <p><strong>Catatan:</strong> Merancang uji tekanan dan kebocoran pada batch percontohan BJT.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung tekanan uji hidrostatik untuk komponen fluida hasil BJT.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Uji kebocoran hidrostatik dan pneumatik pasca-sinter</li>
-    <li>Verifikasi pressure drop saluran internal terhadap target desain</li>
-    <li>Validasi ketahanan siklus termal sebelum rilis seri</li>
-    <li>Dokumentasi persetujuan pilot run pelanggan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tekanan desain P_design (MPa); faktor uji f_p (lazim 1,3–1,5); tekanan uji P_test = f_p × P_design.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tidak boleh ada rembesan atau penurunan tekanan melebihi batas spesifikasi selama waktu tahan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: penukar kalor P_design = 1,2 MPa dengan f_p = 1,5 diuji pada P_test = 1,8 MPa. Latihan: hitung P_test untuk nosel P_design = 0,8 MPa dengan f_p = 1,5. (Kunci: 1,2 MPa). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Desain kode bejana tekan ASME BPVC VIII dibahas pada rumpun terpisah.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan aplikasi ke uji NDT Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melewatkan uji kebocoran pada dinding tipis pasca-pemesinan permukaan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Post-Processing Akhir dan Finishing DED serta BJT</h2></summary>
-
-<p><strong>Catatan:</strong> Menyatukan prosedur pemesinan CNC akhir, penghalusan permukaan, perlakuan panas, dan pelepasan substrat.</p>
-
-  <details>
-  <summary><h3>A. Pemesinan CNC Akhir (Finishing) dan Probing Datum</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyesuaikan strategi pemotongan pada stok tebal WAAM dan stok tipis BJT.</p>
+  <p><strong>Catatan:</strong> Menilai stabilitas dimensi komponen nilon PA12 di lingkungan lembap dan berminyak.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memperkirakan kekasaran permukaan teoretis bubut akhir komponen cladding/BJT.</p>
+  <p>Membandingkan keunggulan penyerapan air rendah PA12 dibanding nilon PA6/PA66.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggunaan telinga datum sementara untuk penjepitan stabil</li>
-    <li>Probing otomatis CNC menyelaraskan sumbu terhadap pergeseran cetak</li>
-    <li>Pemilihan pahat karbida berlapis untuk paduan nikel dan titanium</li>
-    <li>Penghindaran getaran chatter pada dinding tipis</li>
+    <li>PA12 menyerap air jauh lebih sedikit dibanding PA6 sehingga dimensi lebih stabil</li>
+    <li>Tahan baik terhadap hidrokarbon, oli pelumas, alkohol, dan larutan garam encer</li>
+    <li>Kurang tahan terhadap asam mineral pekat dan pelarut fenol</li>
+    <li>Penyegelan vapor smoothing menurunkan penyerapan kelembapan permukaan lebih jauh</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Laju pemakanan f (mm/rev); jari-jari ujung pahat r_e (mm); kekasaran teoretis R_a = f^2 / (32 × r_e).</p>
+  <p>Kenaikan massa penyerapan air jenuh w_abs (%) dan perubahan dimensi delta_L/L.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi hasil mm ke mikrometer dengan mengalikan 1.000.</p>
+  <p>Untuk lingkungan basah atau luar ruang kontinu, tambahkan uji rendam dan opsi vapor smoothing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: f = 0,10 mm/rev dan r_e = 0,8 mm memberi R_a = 0,39 µm teoretis. Latihan: hitung R_a teoretis jika f naik menjadi 0,20 mm/rev. (Kunci: 1,56 µm). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: komponen housing sensor otomotif terpapar oli mesin dan percikan air tetap stabil berkat sifat kimia PA12. Latihan: mengapa PA12 lebih disukai daripada PA6 untuk dudukan presisi di iklim lembap? (Kunci: penyerapan air PA12 lebih rendah sehingga perubahan dimensinya kecil). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Detail pemrograman CAM lima sumbu berada pada rumpun pemesinan CNC.</p>
+  <p>Uji ketahanan korosi kimia khusus merujuk pada tabel kompatibilitas pemasok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti stok kelonggaran Bab 4 dan Bab 10.</p>
+  <p>Menutup kajian material menuju aturan toleransi Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menjepit komponen DED tanpa probing awal hingga lubang meleset dari sumbu.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Shot Peening, Abrasive Flow, dan Electropolishing</h3></summary>
-
-  <p><strong>Catatan:</strong> Meningkatkan kehalusan permukaan luar maupun saluran dalam komponen.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung persentase penurunan kekasaran permukaan dan dampak pengurangan tebal dinding.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sandblasting membersihkan kerak ringan pasca-sinter</li>
-    <li>Shot peening menyuntikkan tegangan sisa tekan peningkat umur lelah</li>
-    <li>Electropolishing dan AFM menghaluskan saluran internal kompleks</li>
-    <li>Pantau pengurangan tebal dinding agar tetap aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kekasaran awal R_a,0 (µm); akhir R_a,f (µm); reduksi eta_R = [(R_a,0 - R_a,f) / R_a,0] × 100%.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan tebal dinding akhir t_akhir = t_awal - 2 × delta_t &gt;= batas minimum desain.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: R_a turun dari 8,0 ke 1,6 µm menghasilkan eta_R = 80%. Latihan: jika electropolishing memangkas 25 µm per sisi pada dinding 2,00 mm, berapa tebal akhir? (Kunci: 1,95 mm). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pengelolaan limbah cair kimia mengikuti regulasi K3 dan lingkungan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan permukaan sebelum uji penetran PT Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Melakukan electropolishing berlebih pada ulir presisi hingga longgar.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perlakuan Panas Pasca-Cetak: Stress Relief dan Aging</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengatur tegangan sisa DED serta penguatan presipitasi baja 17-4PH/Inconel.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membedakan kebutuhan stress relief antara komponen DED dan BJT.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>DED wajib stress relief sebelum dipotong dari pelat dasar</li>
-    <li>BJT didinginkan lambat seragam di tungku sehingga tegangan sisa rendah</li>
-    <li>Aging 17-4PH H900 (482 °C, 1 jam) menaikkan kekerasan hingga 40–44 HRC</li>
-    <li>Kendalikan laju pendinginan guna menekan distorsi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suhu tahan T_ht (°C); waktu tahan t_ht (jam); kekerasan target HRC.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ikuti jadwal suhu dan media pendinginan standar AMS/ASTM sesuai paduan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 17-4PH disinter lalu di-aging H900 pada 482 °C selama 1 jam. Latihan: mengapa DED wajib stress relief sebelum potong baseplate sedangkan BJT jarang perlu? (Kunci: gradien termal lokal DED tinggi, sedangkan BJT dicetak suhu ruang dan didinginkan lambat). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Diagram transformasi baja TTT/CCT rinci merujuk ke metalurgi fisik.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mendukung pencapaian sifat mekanik Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memotong Inconel DED sebelum stress relief hingga bilah menjepit kawat EDM.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pelepasan Komponen DED dari Pelat Dasar</h3></summary>
-
-  <p><strong>Catatan:</strong> Memilih bandsaw atau wire EDM sesuai kekerasan material dan nilai komponen.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung estimasi waktu potong wire EDM untuk penampang kaki komponen DED.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Bandsaw cepat untuk baja karbon/tahan karat sederhana</li>
-    <li>Wire EDM memberi celah kerf sempit (~0,3 mm) untuk titanium/Inconel</li>
-    <li>Sisakan offset potong 3–5 mm di model CAD cetak</li>
-    <li>Antisipasi pelepasan tegangan sisa di ujung potongan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas penampang potong A_potong (mm^2); laju potong luas A_rate (mm^2/menit); waktu t_edm = A_potong / A_rate.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan waktu setup dan pembersihan saat menyusun jadwal pengiriman.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kaki 60 × 80 mm (4.800 mm^2) pada A_rate = 35 mm^2/menit butuh 137,1 menit (2,29 jam). Latihan: hitung t_edm untuk luas 3.000 mm^2. (Kunci: 85,7 menit). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pemeliharaan mesin EDM kawat tidak dibahas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyumbang ke model biaya pasca-proses Bab 17.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memodelkan dasar komponen tepat di z = 0 tanpa offset potong.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Gerbang Verifikasi Kelengkapan Post-Processing</h3></summary>
-
-  <p><strong>Catatan:</strong> Memastikan seluruh catatan perlakuan panas, blasting, dan datum tuntas sebelum NDT.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menyusun checklist pelepasan batch dari stasiun finishing ke inspeksi akhir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Cocokkan grafik suhu tungku dan sertifikat HIP (bila ada)</li>
-    <li>Periksa residu media blasting dan serpihan serbuk di lubang</li>
-    <li>Verifikasi penandaan nomor seri lot di area tegangan rendah</li>
-    <li>Tahan unit bila dokumen traveler belum lengkap</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kelengkapan dokumen pelepasan (release gate) harus 100% sebelum inspeksi NDT akhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Audit traveler: nomor seri fisik wajib cocok dengan rekaman furnace, HIP, dan status finishing.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari 40 braket BJT, 2 unit tanpa stempel electropolishing ditahan untuk verifikasi ulang. Latihan: sebutkan dokumen wajib batch ber-HIP. (Kunci: grafik tekanan-suhu-waktu siklus HIP dan identitas lot). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menggantikan inspeksi volumetrik pada Bab 13.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pintu masuk langsung menuju Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengukir kode laser terlalu dalam di zona tegangan tinggi hingga memicu retak lelah.</p>
+  <p>Memakai PA12 MJF pada sistem pompa asam sulfat pekat tanpa validasi kimia.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Inspeksi Mutu, Densitas, dan Uji NDT</h2></summary>
+<summary><h2>Bab 7: Toleransi As-Printed, Kompensasi CAD, dan Standar MJF</h2></summary>
 
-<p><strong>Catatan:</strong> Menguraikan uji densitas Archimedes, metalografi, NDT (PT/UT/RT/CT), metrologi CMM, dan kupon saksi.</p>
+<p><strong>Catatan:</strong> Menerjemahkan sifat termal MJF menjadi tabel toleransi realistis dan offset kompensasi CAD untuk lubang, pin, dan ulir.</p>
 
   <details>
-  <summary><h3>A. Uji Densitas Metode Archimedes</h3></summary>
+  <summary><h3>A. Pita Toleransi Umum MJF (±0,3 mm atau ±0,2%)</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengukur kepadatan relatif dan porositas sisa komponen DED atau BJT.</p>
+  <p><strong>Catatan:</strong> Mengganti aturan umum ISO 2768 logam dengan spesifikasi toleransi MJF yang realistis.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung densitas sampel, kepadatan relatif, dan porositas dari penimbangan udara-cairan.</p>
+  <p>Menghitung pita toleransi as-printed MJF untuk ukuran nominal di bawah dan di atas 152 mm.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Timbang massa kering m_dry dan massa terendam fluida m_wet</li>
-    <li>Cegah gelembung udara menempel atau masuk ke pori terbuka</li>
-    <li>Bandingkan terhadap densitas teoritis paduan acuan</li>
-    <li>Letakkan kupon uji di beberapa sudut rak tungku</li>
+    <li>Spesifikasi umum MJF PA12: ±0,012 inci (±0,30 mm) atau ±0,2%, mana yang lebih besar</li>
+    <li>Batas tetap ±0,30 mm berlaku hingga sekitar 152 mm (6 inci)</li>
+    <li>Di atas 152 mm, batas persentase ±0,2% yang mendominasi (misal 380 mm → ±0,76 mm)</li>
+    <li>Jangan menempel catatan ISO 2768-f/m logam pada gambar nilon cetak</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>rho_s = [m_dry / (m_dry - m_wet)] × rho_f; rho_rel = (rho_s / rho_theo) × 100%; P = 100% - rho_rel.</p>
+  <p>T_MJF = ±max(0,30 mm; 0,002 × L_nom) untuk dimensi as-printed.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan rho_f air ≈ 0,998 g/cm^3 pada suhu ruang 20 derajat Celsius.</p>
+  <p>Untuk fitur &lt;10 mm, ISO 2768-f (±0,10 mm) mustahil tercapai as-printed karena ukuran partikel serbuk 50–60 µm dan kekasaran Ra ~10 µm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: SS316L (rho_theo = 7,99) dengan m_dry = 25,40 g dan m_wet = 22,12 g memberi rho_s = 7,728 g/cm^3 (96,7%; P = 3,3%). Latihan: hitung rho_rel bila m_wet = 22,18 g. (Kunci: 98,5%). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: hitung toleransi as-printed MJF untuk panjang 50 mm, 203 mm, dan 380 mm. Penyelesaian: 50 mm → ±0,30 mm; 203 mm → ±0,41 mm; 380 mm → ±0,76 mm. Latihan: berapa toleransi untuk komponen panjang 254 mm? (Kunci: ±0,51 mm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Standar ASTM B962 penuh mengatur komponen sinter berpori.</p>
+  <p>Toleransi pasca-pemesinan CNC akhir mengikuti standar permesinan terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memvalidasi kinerja sintering Bab 8.</p>
+  <p>Menjadi dasar gambar teknik dan kontrak vendor Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Merendam sampel berpori terbuka tanpa penyegelan lilin sehingga densitas semu terlalu tinggi.</p>
+  <p>Mencantumkan catatan umum ISO 2768-m pada gambar produksi MJF PA12 tanpa pengecualian.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Metalografi Cross-Section dan Klasifikasi Cacat</h3></summary>
+  <summary><h3>B. Perbedaan Akurasi Bidang XY vs Sumbu Vertikal Z</h3></summary>
 
-  <p><strong>Catatan:</strong> Membedakan pori gas bulat dari cacat kurang fusi tajam yang kritis terhadap kelelahan.</p>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa resolusi printhead 1.200 dpi tidak menjamin ketepatan sumbu Z setara XY.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung fraksi luas pori dan faktor bentuk sirkularitas cacat.</p>
+  <p>Memosisikan fitur dimensi kritis di dalam bidang XY agar variabilitas terjaga minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Tahap preparasi: potong, mount, grinding, polishing, etsa</li>
-    <li>Pori gas bulat memiliki sirkularitas C mendekati 0,8–1,0</li>
-    <li>Kurang fusi/delaminasi memanjang tajam memiliki C &lt; 0,4</li>
-    <li>Periksa ketebalan dilusi dan bebas retak di antarmuka cladding</li>
+    <li>Tepi bidang XY ditentukan langsung oleh kepala cetak 1.200 dpi</li>
+    <li>Sumbu Z tersusun dari lapisan 80 µm yang rentan efek tangga (stair stepping) dan Z-growth</li>
+    <li>Meskipun kekuatan tarik hampir isotropik, akurasi dimensi tetap anisotropik</li>
+    <li>Letakkan lubang kritis dengan sumbu sejajar Z sehingga lingkarannya berada di bidang XY</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Fraksi luas pori A_p = (luas pori / luas citra) × 100%; sirkularitas C = (4 × pi × A) / P_kel^2.</p>
+  <p>Orientasi sumbu kritis terhadap bidang datar X-Y mesin cetak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil beberapa bidang foto di zona atas, tengah, dan bawah agar hasil representatif.</p>
+  <p>Kaidah tata letak: fitur lingkaran/dudukan presisi wajib berorientasi datar di bidang XY.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: luas pori 0,08 mm^2 pada area 10 mm^2 memberi A_p = 0,80%. Latihan: hitung sirkularitas pori A = 0,05 mm^2 dan keliling P_kel = 1,2 mm. (Kunci: 0,44, cenderung kritis). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: lubang poros berdiameter 20 mm dicetak dengan sumbu vertikal menghasilkan kebulatan lebih baik daripada lubang horizontal yang sedikit oval. Latihan: mengapa lereng landai kritis pada sumbu Z dapat memakan habis pita toleransi? (Kunci: efek tangga lapisan 80 µm membuat pembacaan kaliper dan CMM berbeda). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup analisis TEM skala atomik.</p>
+  <p>Pemodelan Z-growth per posisi rak mesin tidak dijabarkan matematis penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi uji densitas global Archimedes pada subbab A.</p>
+  <p>Diterapkan langsung pada strategi nesting Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan mutu seluruh komponen hanya dari satu potongan kecil di tengah.</p>
+  <p>Mengukur lereng tangga MJF memakai kaliper datar lalu menyimpulkan alat ukur rusak.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Uji Tak Rusak: PT, UT, RT, dan X-Ray CT</h3></summary>
+  <summary><h3>C. Offset Kompensasi CAD untuk Lubang dan Pin</h3></summary>
 
-  <p><strong>Catatan:</strong> Memilih metode NDT sesuai kekasaran, ketebalan, dan kekritisan cacat.</p>
+  <p><strong>Catatan:</strong> Mencegah penyempitan lubang akibat thermal bleed serta penyusutan ke arah pusat dinding.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung resolusi voxel teoritis pemindaian X-Ray CT berdasarkan ukuran objek.</p>
+  <p>Menerapkan koreksi diameter lubang vertikal, lubang horizontal, dan pin pada berkas CAD.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>PT mendeteksi retak permukaan terbuka (efektif setelah CNC/halus)</li>
-    <li>UT memeriksa delaminasi internal dinding DED tebal yang rata</li>
-    <li>RT memetakan pori internal komponen sedang</li>
-    <li>CT memberi citra volumetrik 3D terbaik namun berbiaya tinggi</li>
+    <li>Lubang vertikal (sumbu Z) tercetak lebih kecil: perbesar diameter +0,15 hingga +0,30 mm di CAD</li>
+    <li>Lubang horizontal (sumbu XY) lebih kecil dan agak oval: perbesar +0,20 hingga +0,40 mm</li>
+    <li>Pin atau tiang silinder tercetak nominal hingga sedikit besar: kurangi -0,05 hingga -0,10 mm</li>
+    <li>Contoh nyata: lubang desain 5,0 mm sering terukur 4,7–4,8 mm bila tanpa offset</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Diameter objek D_obj (µm); lebar detektor piksel N_pix; resolusi voxel v_ct ≈ D_obj / N_pix.</p>
+  <p>Offset kompensasi CAD Delta_d (mm); diameter CAD baru d_CAD = d_nom + Delta_d.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cacat terdeteksi andal umumnya berukuran minimal 2–3 voxel.</p>
+  <p>Terapkan tabel offset awal di prototipe pertama lalu verifikasi ulang sebelum membekukan file produksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: detektor 2.000 piksel memindai komponen 40 mm memberi v_ct = 20 µm. Latihan: hitung v_ct jika diameter naik ke 100 mm. (Kunci: 50 µm). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
+  <p>Contoh: lubang baut vertikal nominal d_nom = 5,0 mm diberi offset +0,25 mm sehingga d_CAD = 5,25 mm. Latihan: tentukan rentang d_CAD awal untuk lubang horizontal nominal 8,0 mm. (Kunci: 8,20–8,40 mm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kualifikasi personel NDT resmi (ISO 9712 / ASNT) merujuk ke badan sertifikasi.</p>
+  <p>Tidak menggantikan proses reaming/bor bila toleransi lubang &lt;= ±0,05 mm.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi syarat penerimaan komponen kritis Bab 15.</p>
+  <p>Menurunkan risiko kegagalan perakitan pada studi kasus Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Melakukan uji PT pada permukaan WAAM kasar as-built sehingga penuh indikasi palsu.</p>
+  <p>Menggunakan offset lubang yang sama untuk pin luar sehingga sambungan macet.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Metrologi Dimensi: CMM dan Optical 3D Scanner</h3></summary>
+  <summary><h3>D. Celah Bidang Kontak, Snap-Fit, dan Ulir Internal</h3></summary>
 
-  <p><strong>Catatan:</strong> Menyelaraskan pemilihan alat ukur dengan toleransi gambar teknik GD&amp;T.</p>
+  <p><strong>Catatan:</strong> Merancang sambungan mekanik PA12 agar bebas seret akibat kekasaran permukaan 10 µm Ra.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan batas ketidakpastian maksimum alat ukur berdasarkan kaidah 1:10.</p>
+  <p>Menetapkan celah minimum untuk bidang temu, snap-fit, dan ulir cetak pada MJF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pemindai optik cepat menghasilkan peta warna deviasi global</li>
-    <li>CMM sentuh unggul untuk datum, kerataan, dan pusat lubang</li>
-    <li>Suhu ruang metrologi standar wajib dijaga 20 ± 1 derajat Celsius</li>
-    <li>Target kapabilitas pengukuran %GRR &lt;= 10% untuk seri</li>
+    <li>Bidang kontak datar: beri celah 0,2–0,4 mm untuk mengatasi gesekan puncak kekasaran</li>
+    <li>Snap-fit: beri celah minimum 0,3 mm agar tidak mengunci permanen saat menyusut</li>
+    <li>Ulir internal cetak: modelkan ke batas longgar (misal H9) dengan offset ~0,5 mm</li>
+    <li>Untuk beban tinggi atau bongkar-pasang sering, gunakan heat-set brass insert</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketidakpastian pengukuran U_m (µm); pita toleransi penuh T (µm).</p>
+  <p>Celah permukaan c_face (mm) dan offset ulir cetak Delta_th (mm).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah praktis rule of ten: U_m &lt;= T / 10.</p>
+  <p>Aturan praktis ulir: diameter &lt;= M4 sebaiknya memakai sisipan kuningan panas (heat-set insert) atau ulir tap pasca-cetak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: toleransi total T = 100 µm menuntut alat ukur dengan U_m &lt;= 10 µm. Latihan: apakah CMM dengan U_m = 4 µm layak untuk T = 50 µm? (Kunci: Ya, 4 &lt;= 5 µm). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites; ISO/ASTM 52920).</p>
+  <p>Contoh: dua bagian casing yang saling meluncur diberi celah 0,30 mm pada sisi kontak dan sambungan baut memakai sisipan kuningan M3. Latihan: berapa celah minimum aman untuk sambungan bergerak pada panduan Makerly PA12? (Kunci: 0,3 mm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Kalibrasi internal interferometer laser mesin CMM tidak dibahas.</p>
+  <p>Perhitungan torsi pengencangan baut baja-kuningan mengikuti katalog produsen insert.</p>
 
   <h4>Keterkaitan</h4>
-  <p>(Sumber: Stratasys (2025)). Memberi data umpan balik deviasi e_j untuk iterasi Bab 9.</p>
+  <p>Diaplikasikan pada desain housing elektronik Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengukur komponen panas langsung keluar dari tungku sehingga hasil meleset.</p>
+  <p>Mencetak ulir halus M2 langsung pada ranjang serbuk PA12 tanpa sisipan logam.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Uji Mekanik Kupon Saksi (Witness Coupon)</h3></summary>
+  <summary><h3>E. Pengaruh Post-Processing (Bead Blasting &amp; Vapor Smoothing) terhadap Dimensi</h3></summary>
 
-  <p><strong>Catatan:</strong> Memantau anisotropi sifat tarik dan kekerasan pada tiap batch produksi.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung derajat anisotropi kekuatan tarik antara orientasi XY dan Z.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Sertakan kupon orientasi datar (XY) dan tegak (Z) bersama komponen</li>
-    <li>Lakukan uji tarik sesuai ASTM E8/E8M untuk sigma_y, UTS, dan elongasi</li>
-    <li>Uji kekerasan mikro/makro sepanjang antarmuka cladding DED</li>
-    <li>Arsipkan kupon saksi untuk kebutuhan audit pelanggan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kuat tarik XY (sigma_XY) dan Z (sigma_Z); derajat anisotropi An = |sigma_XY - sigma_Z| / sigma_XY × 100%.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Target ideal produksi teroptimasi: An &lt;= 5–10%.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sigma_XY = 520 MPa dan sigma_Z = 485 MPa memberi An = 6,7%. Latihan: hitung An baru bila sigma_Z naik ke 505 MPa. (Kunci: 2,9%). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Uji perambatan retak fatigue da/dN berada di luar bab ini.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memasok data material terverifikasi untuk Bab 14.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencetak kupon saksi hanya di arah XY sehingga menyembunyikan lemahnya ikatan Z.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Material Utama untuk DED dan BJT</h2></summary>
-
-<p><strong>Catatan:</strong> Merangkum profil operasional paduan baja tahan karat, nikel, titanium, baja perkakas, dan non-logam BJT.</p>
-
-  <details>
-  <summary><h3>A. Baja Tahan Karat SS316L dan 17-4PH</h3></summary>
-
-  <p><strong>Catatan:</strong> Membandingkan kemampuan cetak, sintering, dan penguatan dua baja tahan karat terpopuler.</p>
+  <p><strong>Catatan:</strong> Memperhitungkan pengikisan mikro permukaan agar press-fit tetap tepat setelah finishing.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung faktor keamanan statis komponen katup berbasis SS316L dan 17-4PH.</p>
+  <p>Membedakan spesifikasi toleransi as-printed dan as-finished pada gambar teknik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>SS316L sangat ramah las (DED) dan mudah disinter (96–99% BJT)</li>
-    <li>17-4PH dapat di-aging H900 hingga kekuatan luluh &gt;1.000 MPa</li>
-    <li>Kontrol karbon krusial menjaga ketahanan korosi intergranular</li>
-    <li>Digunakan luas pada katup fluida, makanan, dan perkakas</li>
+    <li>Bead blasting membuang serbuk sisa dan mengikis sekitar 10–20 µm permukaan</li>
+    <li>Vapor smoothing melelehkan puncak kekasaran hingga ~2 µm Ra dan menyegel pori</li>
+    <li>Vapor smoothing dapat mengurangi tebal dinding 0,01–0,03 mm dan membulatkan tepi tajam</li>
+    <li>Selalu cantumkan di gambar apakah toleransi berlaku as-printed atau as-finished</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kekuatan luluh sigma_y (MPa); tegangan kerja sigma_kerja (MPa); faktor aman n_s = sigma_y / sigma_kerja.</p>
+  <p>Pengurangan dimensi per sisi delta_s (µm); kekasaran permukaan awal (10 µm Ra) vs akhir (~2 µm Ra).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Target faktor aman beban statis lazim n_s &gt;= 1,5–2,5.</p>
+  <p>Untuk dimensi kritis lebih ketat dari ±0,30 mm, tinggalkan stok machining lalu proses face/bore/ream.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: SS316L (sigma_y = 200 MPa) pada beban 85 MPa memberi n_s = 2,35. Latihan: hitung n_s jika diganti 17-4PH H900 (sigma_y = 1.050 MPa) pada beban sama. (Kunci: 12,35). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: pin berdiameter 10,00 mm mengalami pengurangan 0,02 mm per sisi pasca-vapor smoothing sehingga diameter menyusut menjadi 9,96 mm (mengubah press-fit). Latihan: berapa kekasaran Ra tipikal PA12 MJF setelah vapor smoothing? (Kunci: sekitar 2 µm Ra). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Teori korosi elektrokimia mendalam merujuk pada rumpun ilmu material.</p>
+  <p>Rincian bahan kimia pelarut vapor smoothing dilindungi paten vendor mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan kontrol atmosfer karbon Bab 8.</p>
+  <p>Menghubungkan desain toleransi ke post-processing Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengharapkan sifat keuletan penuh pada komponen BJT berdensitas baru 91%.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Paduan Super Basis Nikel (Inconel 625 dan 718)</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengulas ketahanan korosi laut dan suhu tinggi serta pengendalian fase Laves.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung angka PREN untuk membandingkan ketahanan korosi pitting paduan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Inconel 625 unggul pada cladding pipa migas dan lingkungan laut</li>
-    <li>Inconel 718 mengeras melalui presipitasi fase gamma-double-prime</li>
-    <li>Jaga suhu antar-lapisan agar segregasi Nb dan fase Laves getas terkendali</li>
-    <li>Membutuhkan pahat CNC tahan panas dan kecepatan potong rendah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pitting Resistance Equivalent Number: PREN = %Cr + 3,3 × %Mo + 16 × %N.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>PREN &gt; 40 umumnya menunjukkan ketahanan pitting tinggi di air laut.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Inconel 625 (Cr 21,5%, Mo 9,0%, N 0,02%) memberi PREN = 51,52. Latihan: hitung PREN untuk 316L (Cr 17%, Mo 2,5%, N 0,05%). (Kunci: 26,05). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Metalurgi paduan kristal tunggal tidak dibahas mendalam.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mendukung aplikasi cladding Bab 3 dan turbin Bab 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memacu arus WAAM Inconel tanpa jeda pendinginan hingga memicu retak panas.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Paduan Titanium (Ti-6Al-4V) dan Kendali Oksigen</h3></summary>
-
-  <p><strong>Catatan:</strong> Menekankan syarat vakum/inert ketat dan keunggulan kekuatan spesifik titanium.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Membandingkan kekuatan spesifik Ti-6Al-4V terhadap baja tahan karat 17-4PH.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Rasio kekuatan-terhadap-berat sangat tinggi (~2 kali baja struktural)</li>
-    <li>Membentuk lapisan alfa-case getas bila terpapar O2/N2 di atas 400 °C</li>
-    <li>EBAM vakum dan ruang argon &lt;100 ppm adalah standar aman</li>
-    <li>Sintering Ti-6Al-4V di BJT sangat menantang karena ikatan oksigen permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kekuatan spesifik sigma_sp = sigma_y / (rho / 1000) dalam satuan kN·m/kg.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Batas kadar oksigen ASTM Grade 5: w_O &lt;= 0,20% massa.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ti-6Al-4V (850 MPa, 4.430 kg/m^3) = 191,9 kN·m/kg vs 17-4PH (1.050 MPa, 7.800 kg/m^3) = 134,6 kN·m/kg. Latihan: berapa massa 17-4PH setara kekuatan luluh 2,0 kg Ti-6Al-4V? (Kunci: ~2,85 kg). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Aplikasi implan medis biokompatibel mengacu ke bidang 05 Kedokteran.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan preform dirgantara Bab 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mencetak Ti-6Al-4V hanya memakai gas torch tanpa trailing shield.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Baja Perkakas (H13, M2, Maraging)</h3></summary>
-
-  <p><strong>Catatan:</strong> Mencegah retak dingin martensitik melalui pemanasan awal dan temper segera.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan alasan wajib preheating dan tempering pada perbaikan die baja perkakas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Karbon tinggi memicu martensit getas saat pendinginan cepat DED</li>
-    <li>Panaskan substrat H13 ke 250–400 °C sebelum deposisi</li>
-    <li>Lakukan tempering segera sebelum komponen dingin ke suhu ruang</li>
-    <li>BJT memungkinkan pembuatan saluran pendingin cetakan yang rumit</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suhu pemanasan awal T_pre (°C); suhu awal martensit M_s (°C); target kekerasan HRC.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertahankan T_pre dekat atau sedikit di bawah M_s lalu lakukan siklus temper ganda.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perbaikan die H13 dipanaskan awal 320 °C lalu langsung di-temper 550 °C. Latihan: cacat utama apa yang timbul jika H13 dideposisi pada substrat 25 °C? (Kunci: retak dingin martensitik / cold cracking). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pelapisan PVD/CVD permukaan pahat potong tidak dibahas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi studi kasus perbaikan die Bab 5.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membiarkan die H13 dingin mendadak di udara terbuka sebelum ditransfer ke oven temper.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Ringkasan Material Non-Logam BJT: Pasir, Keramik, Karbida</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan panduan cepat pemilihan non-logam BJT beserta buku rujukan lintas rumpun.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memilih kelas material non-logam BJT yang tepat untuk aplikasi pengecoran atau aus berat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pasir silika/zircon: cetakan cor skala besar tanpa sintering (Buku 32)</li>
-    <li>Alumina/zirkonia: isolator listrik dan komponen korosif</li>
-    <li>WC-Co: perkakas potong dan komponen tahan abrasi ekstrem</li>
-    <li>Perhatikan kompatibilitas resin pengikat terhadap suhu layanan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Matriks kualitatif kekerasan, suhu kerja maksimum, dan kebutuhan sintering.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih pasir untuk cetakan tuang logam; pilih WC-Co untuk komponen tahan aus berat.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: inti pendingin blok aluminium paling tepat menggunakan BJT pasir silika ber-LOI rendah. Latihan: sebutkan material komposit logam-keramik tahan aus berat pada BJT. (Kunci: WC-Co). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Formulasi kimia keramik lanjutan berada pada rumpun Polimer, Keramik, dan Komposit.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menutup bahasan material menuju kualifikasi dan keselamatan Bab 15.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memakai binder organik tinggi pada pasir cetak tanpa memperhatikan emisi asap tuang.</p>
+  <p>Membiarkan gambar teknik tanpa keterangan apakah inspeksi dilakukan sebelum atau sesudah vapor smoothing.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Kualifikasi Proses, Ketertelusuran, dan Keselamatan</h2></summary>
+<summary><h2>Bab 8: Perbandingan Kebutuhan Fungsional: PolyJet vs MJF</h2></summary>
 
-<p><strong>Catatan:</strong> Menerapkan protokol IQ/OQ/PQ ISO/ASTM 52920, jejak digital, serta keselamatan debu Kelas D, laser Kelas 4, dan H2.</p>
+<p><strong>Catatan:</strong> Menyajikan analisis teknis langsung kapan menggunakan PolyJet, kapan MJF, dan kapan menggabungkan keduanya.</p>
 
   <details>
-  <summary><h3>A. Protokol Kualifikasi IQ, OQ, dan PQ</h3></summary>
+  <summary><h3>A. Permukaan Halus dan Estetika Warna vs Ketahanan Lingkungan</h3></summary>
 
-  <p><strong>Catatan:</strong> Membangun tahapan kualifikasi formal sebelum rilis produksi komponen kritis.</p>
+  <p><strong>Catatan:</strong> Memetakan trade-off tampilan visual tinggi terhadap ketangguhan mekanik jangka panjang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan tujuan verifikasi IQ, OQ, dan PQ serta pemicu kualifikasi ulang.</p>
+  <p>Memilih platform yang tepat untuk uji konsumen versus uji ketahanan lapangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>IQ memverifikasi instalasi utilitas listrik, gas, dan kalibrasi sensor</li>
-    <li>OQ membuktikan jendela parameter proses yang stabil</li>
-    <li>PQ membuktikan konsistensi 3 batch komponen aktual plus kupon saksi</li>
-    <li>Ganti pemasok serbuk, kepala cetak, atau profil tungku memicu re-qualification</li>
+    <li>PolyJet menawarkan permukaan sangat halus dan warna penuh Pantone siap pamer</li>
+    <li>MJF menghasilkan warna abu-abu arang/hitam matte seragam (dapat diwarnai/dicelup hitam atau dicat)</li>
+    <li>MJF tahan benturan, abrasi, kelembapan, dan oli jauh lebih baik dibanding resin Vero</li>
+    <li>Gunakan kombinasi: cangkang tampilan PolyJet dan rangka dalam fungsional MJF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>AM-BPS (spesifikasi prosedur); PQR (laporan kualifikasi); ambang lulus PQ (Cpk &gt;= 1,33).</p>
+  <p>Kriteria visual (warna/transparansi/gloss) vs kriteria layanan (suhu/impak/kimia).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tahan rilis produksi jika satu saja dari 3 batch PQ gagal memenuhi densitas atau dimensi.</p>
+  <p>Jika komponen menerima beban gerak berulang atau kontak fluida panas, arahkan langsung ke MJF.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: batch 3 PQ menghasilkan kupon berdensitas 93,8% (target &gt;= 96%), sehingga PQ ditolak dan diulang setelah perbaikan tungku. Latihan: perubahan apa yang memicu kualifikasi ulang? (Kunci: pemasok serbuk, printhead, atau profil suhu tungku). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
+  <p>Contoh: prototipe alat bedah elektronik memakai bodi pegangan MJF untuk uji jatuh dan tombol indikator transparan PolyJet. Latihan: platform mana yang lebih tahan terhadap percikan oli mesin dan suhu 70 °C? (Kunci: MJF PA12). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Sertifikasi hukum FAA/EASA penuh berada di luar lingkup buku.</p>
+  <p>Pelapisan cat otomotif profesional di luar lingkup bab.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti peta standar Bab 1.</p>
+  <p>Menyiapkan dasar matriks keputusan Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Langsung memproduksi barang komersial pasca-IQ tanpa menyelesaikan OQ dan PQ.</p>
+  <p>Memilih PolyJet untuk komponen braket motor getaran tinggi hanya demi permukaan mengilap.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Ketertelusuran Digital (Digital Thread)</h3></summary>
+  <summary><h3>B. Kecepatan Prototipe Tunggal vs Throughput Produksi Seri</h3></summary>
 
-  <p><strong>Catatan:</strong> Menautkan log mesin, lot bahan baku, dan data NDT menjadi arsip audit utuh.</p>
+  <p><strong>Catatan:</strong> Membandingkan waktu pengiriman untuk 1 unit mendesak versus 500 unit produksi seri.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung kelengkapan rekam digital batch produksi.</p>
+  <p>Menghitung perbedaan biaya waktu tunggu antara tray PolyJet cepat dan build unit MJF penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rekam otomatis daya, aliran gas, suhu tungku, dan saturasi pengikat</li>
-    <li>Tautkan nomor lot serbuk/kawat dan riwayat siklus pakai</li>
-    <li>Indeks laporan CMM/CT berdasarkan nomor seri komponen fisik</li>
-    <li>Simpan arsip 7–10 tahun untuk kesiapan investigasi lapangan</li>
+    <li>Untuk 1 unit kecil mendesak: PolyJet langsung dicetak dan lepas support dalam beberapa jam tanpa pendinginan panjang</li>
+    <li>Untuk 100–500 unit: MJF memproses seluruh batch dalam 1–2 build unit paralel (~24–36 jam total)</li>
+    <li>PolyJet tidak berskala baik secara ekonomi untuk ratusan unit sama</li>
+    <li>Biaya setup tetap per build MJF membuat batch tunggal sangat mahal bila ruang kosong</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>D_trace = (jumlah parameter wajib terekam / total parameter wajib) × 100%.</p>
+  <p>Throughput efektif batch T_eff = N_b / T_tot (unit/jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat pelepasan industri ketat: D_trace = 100%.</p>
+  <p>Bila N_b = 1 dan mendesak &lt;12 jam → PolyJet; bila N_b &gt;= 20–50 → MJF hampir selalu menang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 9 dari 10 parameter terekam (T_ip kosong) memberi D_trace = 90%; batch ditahan untuk verifikasi QA. Latihan: sebutkan pengikat utama antara berkas CAD dan barang fisik. (Kunci: nomor seri dan nomor revisi berkas). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
+  <p>Contoh: pesanan 1 unit kenop kecil selesai di PolyJet dalam 6 jam. Pesanan 200 braket selesai di MJF dalam 28 jam total (7,1 unit/jam). Latihan: hitung T_eff bila 150 braket MJF tuntas dalam 25 jam. (Kunci: 6,0 unit/jam). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Keamanan siber cloud dan basis data ERP mengacu ke bidang 08 Ilmu Komputer.</p>
+  <p>Tidak memasukkan waktu antrean pengiriman kurir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi catatan lot serbuk Bab 7.</p>
+  <p>Mendukung strategi pemesanan biro jasa Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menghapus log mesin otomatis setiap minggu karena keterbatasan kapasitas penyimpanan.</p>
+  <p>Memesan 1 buah klip kecil di MJF dengan membayar seluruh ruang kotak bangun.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Keselamatan Debu Logam Ledak Kelas D (NFPA 484)</h3></summary>
+  <summary><h3>C. Kemampuan Multi-Material vs Konsolidasi Geometri Fungsional</h3></summary>
 
-  <p><strong>Catatan:</strong> Mencegah kebakaran piroporik dan ledakan suspensi serbuk logam halus.</p>
+  <p><strong>Catatan:</strong> Membedakan dua makna efisiensi perakitan: menggabungkan sifat material vs menggabungkan bagian kaku.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan pengendalian bahaya dan tindakan darurat kebakaran debu logam Kelas D.</p>
+  <p>Menentukan apakah kebutuhan penggabungan paling cocok memakai PolyJet atau MJF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Dilarang keras memakai air atau CO2 biasa pada kebakaran logam reaktif</li>
-    <li>Wajib gunakan penyedot explosion-proof terhubung pembumian (grounded)</li>
-    <li>Jaga konsentrasi debu tersuspensi di bawah 25% MEC lewat ventilasi</li>
-    <li>Sediakan bubuk pemadam Kelas D di dekat tiap stasiun serbuk</li>
+    <li>PolyJet menggabungkan sifat material berbeda (kaku + karet + bening) dalam satu cetak</li>
+    <li>MJF menggabungkan banyak bagian nilon kaku kompleks (engsel, klip, saluran) tanpa sekrup</li>
+    <li>Konsolidasi MJF menurunkan jumlah suku cadang fungsional siap pakai</li>
+    <li>Overmold karet tetap memerlukan perakitan terpisah pada produksi seri MJF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Minimum Ignition Energy (MIE, mJ); Minimum Explosible Concentration (MEC, g/m^3).</p>
+  <p>Konsolidasi material (PolyJet) vs konsolidasi struktural (MJF).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tiga pilar kontrol: hilangkan percikan statis, tekan debu &lt;25% MEC, siapkan agen Kelas D.</p>
+  <p>Cek kebutuhan fungsi: jika mutlak satu kesatuan beda kekerasan → PolyJet; jika beban tinggi satu bahan nilon → MJF.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bara kecil pada limbah Ti ditutup dengan selimut/bubuk Kelas D, bukan disiram air. Latihan: mengapa vacuum cleaner rumah tangga dilarang untuk serbuk BJT? (Kunci: motor berpercikan dan tabung plastik memicu listrik statis serta ledakan). (Sumber: ISO/ASTM 52907:2019 / 52928, Powder characterization &amp; lifecycle control; NFPA 484).</p>
+  <p>Contoh: manifold udara dengan 4 saluran internal digabung menjadi 1 bagian MJF PA12 kedap tekan, sedangkan grip stetoskop dua kekerasan dicetak di PolyJet. Latihan: sebutkan jenis konsolidasi yang paling diuntungkan oleh kebebasan bebas support MJF. (Kunci: konsolidasi struktural komponen nilon berongga). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Desain konstruksi sipil ruang tahan ledak mengacu ke bidang 10 Teknik Sipil.</p>
+  <p>Overmolding injeksi dua-shot (2K) dibahas terpisah sebagai pembanding ekonomi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Wajib dipatuhi saat depowdering Bab 7.</p>
+  <p>Memperjelas strategi konsolidasi komponen Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menyimpan filter debu titanium kering dalam kantong plastik di ruang panas.</p>
+  <p>Mengharuskan satu cetak MJF menggabungkan zona kaca bening dan elastomer lunak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Bahaya Laser Kelas 4, Busur Listrik, dan Ekstraksi Fume</h3></summary>
+  <summary><h3>D. Ketahanan Jangka Panjang dan Sertifikasi Keamanan</h3></summary>
 
-  <p><strong>Catatan:</strong> Melindungi penglihatan dan pernapasan operator di sekitar sel DED.</p>
+  <p><strong>Catatan:</strong> Menilai kestabilan sifat setelah 6–24 bulan penyimpanan atau pemakaian di lapangan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyebutkan kendali utama laser Kelas 4 dan ambang aman oksigen ruang gas inert.</p>
+  <p>Mengidentifikasi risiko penuaan UV dan perubahan kelembapan pada produk akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Enklosur laser wajib ber-interlock pintu penuh plus kacamata OD sesuai panjang gelombang</li>
-    <li>Tirai UV dan helm auto-darkening wajib untuk busur WAAM</li>
-    <li>Ekstraksi asap lokal (LEV) berfilter HEPA menangkap uap logam Cr/Ni</li>
-    <li>Pasang sensor oksigen dengan alarm batas bawah 19,5%</li>
+    <li>PA12 MJF stabil secara mekanik bertahun-tahun dalam kondisi ruang/industri normal</li>
+    <li>Fotopolimer PolyJet dapat mengalami pengerasan lanjut dan kerapuhan akibat UV sekitar</li>
+    <li>Penggunaan bahan tahan api (UL 94 V-0) dan kontak kulit perlu verifikasi sertifikat khusus</li>
+    <li>Catat syarat lingkungan di dalam dokumen spesifikasi produk</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Optical Density (OD) lensa laser; batas kadar oksigen kerja aman 19,5–23,5%.</p>
+  <p>Retensi kekuatan tarik R_ret = (UTS_aged / UTS_awal) × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evakuasi segera bila sensor mendeteksi O2 &lt; 19,5% akibat kebocoran argon/nitrogen.</p>
+  <p>Untuk produk bernilai jual akhir (&gt;1 tahun pakai), uji retensi penuaan wajib dijalankan sebelum rilis massal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kebocoran N2 menurunkan O2 ruang 120 m^3 ke 18,2%; alarm berbunyi dan personel wajib evakuasi. Latihan: berapa batas bawah kadar oksigen aman tanpa alat bantu napas? (Kunci: 19,5%). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
+  <p>Contoh: housing elektronik lapangan wajib mempertahankan kekuatan setelah paparan panas dan cahaya; PA12 MJF yang diwarnai hitam karbon lebih unggul terhadap UV dibanding resin bening PolyJet. Latihan: faktor lingkungan apa yang paling cepat menurunkan keuletan fotopolimer PolyJet tak terlapis? (Kunci: paparan sinar UV terus-menerus). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a); RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Protokol medis inhalasi uap logam mengacu ke bidang 05 Kedokteran.</p>
+  <p>Sertifikasi UL dan FDA penuh merujuk ke lembaga pengujian resmi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjang desain fasilitas pabrik Bab 1.</p>
+  <p>Menyiapkan syarat validasi kualitas Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mem-bypass interlock pintu laser saat memeriksa fokus kolam leleh.</p>
+  <p>Menjual prototipe tampilan PolyJet sebagai suku cadang luar ruang berumur panjang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Keselamatan Pengikat Kimia dan Tungku Hidrogen (H2)</h3></summary>
+  <summary><h3>E. Studi Kasus Hibrida: Menggabungkan PolyJet dan MJF dalam Satu Rakitan</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengamankan pengisian resin serta siklus purging gas mudah terbakar di tungku sinter.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung volume dan durasi purging nitrogen minimum sebelum siklus hidrogen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Gunakan sarung tangan nitril, kacamata kimia, dan ventilasi lokal untuk resin</li>
-    <li>Rentang nyala hidrogen sangat lebar (4–75% volume di udara)</li>
-    <li>Bilas ruang tungku dengan nitrogen sebelum dan sesudah memasukkan H2</li>
-    <li>Periksa sensor kebocoran gas H2 di titik tertinggi plafon</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Batas ledak bawah hidrogen LEL_H2 = 4%; volume tungku V_furnace (m^3).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan aman purging: V_purge &gt;= 5 × V_furnace.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: tungku V_furnace = 0,8 m^3 butuh V_purge = 4,0 m^3 N2. Latihan: pada laju alir 0,2 m^3/menit, berapa menit durasi bilas minimum? (Kunci: 20 menit). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Prosedur pembuangan limbah B3 mengikuti regulasi lingkungan nasional.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan langsung pada curing dan sintering Bab 8.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan H2 sebelum siklus pembilasan nitrogen tuntas.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Perbandingan Strategis: DED vs BJT vs PBF</h2></summary>
-
-<p><strong>Catatan:</strong> Menyajikan perbandingan kuantitatif dan matriks keputusan terbobot terhadap PBF (Buku 14).</p>
-
-  <details>
-  <summary><h3>A. Perbandingan Resolusi, Toleransi, dan Kekasaran</h3></summary>
-
-  <p><strong>Catatan:</strong> Menilai kebutuhan pemesinan akhir berdasarkan kemampuan alami masing-masing proses.</p>
+  <p><strong>Catatan:</strong> Merancang produk nyata yang memaksimalkan keunggulan masing-masing proses tanpa kompromi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memilih proses logam aditif paling sesuai untuk fitur internal halus atau toleransi ketat.</p>
+  <p>Membagi subkomponen sebuah perangkat elektronik ke rute PolyJet atau MJF berdasarkan fungsi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>PBF (Buku 14): toleransi ±0,05–0,2 mm, Ra 5–12 µm, saluran mikro terbaik</li>
-    <li>BJT logam: ±0,2–0,3 mm atau ±1%, Ra 4–10 µm as-sintered</li>
-    <li>L-DED: ±0,2–0,5 mm, Ra 10–30 µm</li>
-    <li>WAAM: ±1–3 mm bergelombang sehingga lazim butuh CNC akhir</li>
+    <li>Rangka utama dan pengunci baterai: MJF PA12 (tahan jatuh dan murahan di jumlah seri)</li>
+    <li>Jendela indikator LED bening dan gasket tombol lunak: PolyJet atau cetakan silikon vakum</li>
+    <li>Desain antarmuka datum bersama agar toleransi ±0,20–0,30 mm tetap selaras</li>
+    <li>Uji kecocokan rakitan pada prototipe pertama sebelum memesan batch</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Indeks kecocokan geometri membandingkan toleransi gambar T_spec terhadap T_proc.</p>
+  <p>Toleransi tumpuk celah rakitan gabungan (RSS): T_tot = sqrt(T_MJF^2 + T_PJ^2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan biaya finishing CNC apabila T_spec &lt; T_proc.</p>
+  <p>Gunakan celah desain &gt;= T_tot untuk menjamin komponen hibrida masuk mulus tanpa gaya berlebih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lubang bearing ±0,02 mm wajib CNC akhir pada ketiga proses. Latihan: proses mana yang paling cocok untuk saluran mikro 0,8 mm tanpa akses CNC? (Kunci: PBF logam pada Buku 14). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
+  <p>Contoh: housing MJF (±0,30 mm) dipasangkan dengan tutup jendela PolyJet (±0,18 mm) → T_tot = sqrt(0,30^2 + 0,18^2) = 0,35 mm. Latihan: hitung T_tot jika toleransi sisi MJF naik ke ±0,40 mm. (Kunci: 0,44 mm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Proses polimer FDM/SLA/MJF dibahas terpisah pada Buku 16.</p>
+  <p>Analisis tumpuk toleransi 3D Monte Carlo berada di rumpun GD&amp;T lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani Buku 14 dengan pohon keputusan di subbab E.</p>
+  <p>Menjadi pengantar langsung ke desain DfAM MJF Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memilih WAAM untuk komponen kecil presisi hanya karena kawat las murah.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Perbandingan Ukuran Bangun dan Laju Deposisi</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan domain ukuran fisik dan kecepatan produksi lintas tiga proses.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung perbandingan waktu cetak kasar per kilogram logam antara WAAM dan PBF.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>WAAM: skala &gt;2–5 m, laju 2–15 kg/jam</li>
-    <li>BJT: produktivitas tinggi melalui batch ranjang dan sintering</li>
-    <li>L-DED: skala sedang-besar, laju 0,3–2,0 kg/jam</li>
-    <li>PBF: ruang terbatas 250–400 mm, laju 0,1–0,5 kg/jam</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Waktu bangun kasar per kilogram: t_kg = 1 / m_dot (jam/kg).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan t_kg dengan massa akhir dan bagi arc-on factor untuk perkiraan awal.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: komponen 150 kg membutuhkan ~30 jam pada WAAM (5 kg/jam) vs ~750 jam pada PBF (0,2 kg/jam). Latihan: hitung selisih waktunya. (Kunci: 720 jam). (Sumber: MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memperhitungkan waktu kirim logistik antar-fasilitas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memakai tolok ukur MX3D dari Bab 2.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Merencanakan produksi komponen 1,5 m menggunakan BJT dengan tungku kecil.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Perbandingan Densitas, Mikrostruktur, dan Fatigue</h3></summary>
-
-  <p><strong>Catatan:</strong> Menilai kesiapan beban dinamis komponen DED, BJT, dan PBF.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menjelaskan perbedaan struktur butir kolumnar dan equiaxed pada sifat mekanik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>PBF dan DED menghasilkan logam leleh penuh (&gt;99,5% bila optimal)</li>
-    <li>BJT as-sintered 95–99% dan mampu &gt;99,5% pasca-HIP</li>
-    <li>Butir kolumnar DED/PBF memicu anisotropi lebih jelas</li>
-    <li>Butir equiaxed BJT cenderung lebih seragam</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kepadatan relatif rho_rel (%) dan rasio umur lelah terhadap logam tempa.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk beban siklis tinggi, terapkan uji S-N atau tambahkan siklus HIP dan polishing.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: poros berputar kritis membutuhkan &gt;99,8% densitas (DED/PBF NDT penuh atau BJT+HIP). Latihan: proses mana yang menghasilkan butir equiaxed paling alami? (Kunci: BJT tersinter). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Mekanika perpatahan Paris Law berada di luar cakupan bab.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Memakai hasil kupon uji Bab 13.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan umur lelah BJT as-sintered tanpa HIP dengan baja tempa.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kemampuan Perbaikan dan Transisi Multi-Material</h3></summary>
-
-  <p><strong>Catatan:</strong> Menegaskan dominasi DED pada skenario repair, cladding, dan FGM.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menentukan teknologi yang layak saat harus menambah logam di atas komponen eksisting.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>DED unggul mutlak untuk perbaikan, pelapisan, dan FGM</li>
-    <li>PBF dan BJT memerlukan ranjang serbuk datar sehingga sulit untuk repair 3D</li>
-    <li>Gunakan DED sebagai teknologi pelengkap cetakan konvensional</li>
-    <li>FGM memungkinkan peralihan sifat termal dan korosi bertahap</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria biner kompatibilitas perbaikan (YA/TIDAK).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jika pekerjaan berupa deposisi di atas objek 3D eksisting, langsung pilih DED.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ujung sudu turbin aus 2 mm hanya dapat dipulihkan dengan L-DED presisi. Latihan: sebutkan varian DED terbaik untuk perbaikan tepi die rendah panas. (Kunci: L-DED). (Sumber: ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Multi-material polimer (PolyJet) dibahas pada Buku 16.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 3 tentang perbaikan dan FGM.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memodelkan ulang komponen besar aus untuk dicetak baru penuh di PBF.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Matriks Keputusan Terbobot (Weighted Scoring)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyediakan kerangka pemilihan teknologi yang transparan dan dapat diaudit.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Menghitung skor akhir terbobot untuk menentukan pemenang antara DED, BJT, dan PBF.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Tetapkan kriteria utama dan bobot (total 100%)</li>
-    <li>Saring dulu kandidat berdasarkan hard constraint ukuran dan K3</li>
-    <li>Beri skor 1–5 per kriteria untuk setiap teknologi</li>
-    <li>Lakukan uji sensitivitas perubahan bobot biaya vs kompleksitas</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Skor total S_k = sum(w_i × s_i,k).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih argmax_k(S_k) setelah seluruh kandidat lolos kendala mutlak.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: braket 5.000 unit/tahun dengan bobot Biaya 40%, Throughput 30%, Toleransi 20%, Kompleksitas 10% → BJT (5,5,3,4) = 4,50; PBF (2,2,5,5) = 2,90; DED (3,3,2,2) = 2,70. Latihan: jika Kompleksitas jadi 40% dan Biaya 10%, hitung ulang skor BJT dan PBF. (Kunci: BJT = 3,90; PBF = 4,20). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Keputusan akhir tetap diverifikasi tim teknik dan pengadaan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Mengarahkan pilihan langsung ke perhitungan biaya Bab 17.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan mesin yang tak muat ukuran komponen ke dalam matriks bobot.</p>
+  <p>Menerapkan jumlah aritmetika nol celah untuk komponen dari dua teknologi berbeda.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Struktur Biaya dan Ekonomi Produksi DED serta BJT</h2></summary>
+<summary><h2>Bab 9: Desain untuk HP MJF (DfAM Produksi Seri)</h2></summary>
 
-<p><strong>Catatan:</strong> Membangun model biaya per unit transparan dan analisis sensitivitas untuk investasi DED/BJT.</p>
+<p><strong>Catatan:</strong> Mengoperasionalkan aturan ketebalan dinding, saluran serbuk, rusuk pengaku, dan nesting simetris PA12.</p>
 
   <details>
-  <summary><h3>A. CAPEX, Depresiasi, dan Tarif Jam Mesin</h3></summary>
+  <summary><h3>A. Ketebalan Dinding Minimum dan Rusuk Pengaku (Ribs)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menghitung tarif jam operasi lini DED maupun BJT secara lengkap.</p>
+  <p><strong>Catatan:</strong> Mencegah dinding tipis melengkung saat pendinginan serta menjaga kekuatan di area beban tinggi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung tarif jam mesin R_m dari CAPEX, perawatan, utilisasi, dan listrik.</p>
+  <p>Menentukan ketebalan dinding dan proporsi rusuk pengaku PA12 MJF sesuai panduan industri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>CAPEX mencakup printer, tungku sinter/robot, serta sistem K3 debu</li>
-    <li>Depresiasi garis lurus selama 5–7 tahun</li>
-    <li>Utilisasi tahunan menentukan pembagian biaya tetap</li>
-    <li>Jangan melupakan biaya kontrak servis tahunan</li>
+    <li>Ketebalan dinding minimum PA12 MJF: 0,5 mm (area bebas beban), namun 1,0–1,5 mm untuk area berbeban</li>
+    <li>Shelling dinding tebal ke 2–3 mm menekan thermal bleed dan penyusutan berlebih</li>
+    <li>Rusuk pengaku wajib dipasang pada permukaan datar tipis agar tidak melengkung</li>
+    <li>Sudut kemiringan minimum dinding tertentu &gt;= 10° untuk meminimalkan efek tangga</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tebal dinding dasar t_w (mm); tebal rusuk t_rib (≈ 0,6–0,8 × t_w); tinggi rusuk h_rib.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika panel datar panjang &gt;50 mm dan tebal &lt;2,5 mm, wajib tambahkan jaringan rusuk pengaku diagonal/grid.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tutup housing seluas 120 × 80 mm dirancang tebal seragam 2,2 mm dengan rusuk pengaku tebal 1,5 mm dan tinggi 5 mm agar tetap rata pasca-pendinginan. Latihan: rentang ketebalan shelling ideal untuk bagian tebal PA12 MJF menurut RapidMade adalah? (Kunci: 2–3 mm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan dinding PolyJet dibahas di Bab 4.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan sifat mekanik PA12 Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merancang blok nilon padat setebal 25 mm yang memicu penyusutan dan lengkung berat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Diameter Lubang, Saluran Serbuk, dan Celah Gerak</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan serbuk tak meleleh dapat dikeluarkan dengan bersih saat sandblasting.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan batas diameter lubang, saluran dalam, dan celah komponen bergerak pada MJF PA12.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Diameter minimum lubang dan saluran internal: &gt;= 1,5 mm agar tidak tersumbat saat depowdering</li>
+    <li>Untuk saluran melengkung panjang, perbesar diameter menjadi &gt;= 3–4 mm</li>
+    <li>Celah minimum antar-bagian bergerak (print-in-place): &gt;= 0,3 mm (0,5 mm disarankan untuk engsel panjang)</li>
+    <li>Tambahkan lubang bantu keluar serbuk pada rongga besar</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diameter saluran d_ch (mm); panjang saluran L_ch (mm); celah gerak c_mov (mm).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pertahankan d_ch &gt;= 1,5 mm dan c_mov &gt;= 0,3 mm sesuai panduan desain PA12 MJF.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebuah rantai fleksibel cetak-di-tempat memakai pin berdiameter 4 mm dengan celah antar-tautan c_mov = 0,4 mm agar serbuk mudah disemprot bersih. Latihan: berapa diameter saluran minimum PA12 MJF agar tidak mampat? (Kunci: 1,5 mm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Lubang buang serbuk logam BJT dibahas pada Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tabel offset lubang Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merancang lubang semprotan air 0,8 mm panjang 30 mm lalu mengira serbuk bisa keluar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Desain Snap-Fit dan Living Hinge PA12</h3></summary>
+
+  <p><strong>Catatan:</strong> Memanfaatkan kelenturan PA12/PA11 untuk mengganti sekrup logam pada housing seri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung regangan pangkal kait snap-fit kantilever agar tidak patah saat perakitan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Snap-fit kantilever mengurangi jumlah sekrup dan mempercepat perakitan</li>
+    <li>Tambahkan fillet besar di pangkal lengan untuk mencegah konsentrasi tegangan</li>
+    <li>Celah minimum snap-fit: 0,3 mm agar bebas gangguan penyusutan</li>
+    <li>Pilih PA11 untuk siklus tekuk berulang lebih panjang</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Regangan maksimum pangkal balok kantilever epsilon = (3 × y × t) / (2 × L^2), dengan y defleksi (mm), t tebal pangkal (mm), L panjang lengan (mm).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jaga regangan operasi epsilon tetap jauh di bawah batas elongasi aman PA12 (~3–4% untuk siklus berulang).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lengan snap-fit panjang L = 20 mm, tebal t = 1,6 mm, dan defleksi kait y = 1,5 mm memberi epsilon = (3 × 1,5 × 1,6) / (2 × 400) = 0,009 (0,9%, sangat aman). Latihan: hitung epsilon bila panjang lengan dipendekkan menjadi L = 12 mm. (Kunci: 0,025 atau 2,5%). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis fatigue jutaan siklus snap-fit membutuhkan uji eksperimen nyata.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Diaplikasikan langsung pada desain housing elektronik Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat pangkal snap-fit menyiku tajam 90 derajat tanpa fillet.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Susunan Simetris dalam Build Chamber (Thermal Balancing)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencegah distorsi dan perbedaan warna akibat ketidakseimbangan distribusi panas ranjang.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun tata letak batch komponen agar kepadatan panas merata di seluruh penampang Z.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hindari lonjakan mendadak luas penampang leleh (area layer) dari satu lapisan ke lapisan berikutnya</li>
+    <li>Sebar komponen besar secara simetris dari tengah ke tepi dengan jarak aman</li>
+    <li>Putar komponen bergeometri identik pada orientasi berbeda bila diperlukan uji rata-rata</li>
+    <li>Gunakan rangka pengaman tipis (cage) untuk mencegah komponen mikro hilang saat blasting</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gradien luas penampang antar-lapisan delta_A = |A_k+1 - A_k| / A_bed.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Orientasikan bagian miring sedikit (10–20°) atau sebar ketinggian Z agar profil energi IR tetap mulus.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 40 housing persegi disusun bertingkat selang-seling seperti papan catur sehingga profil panas tiap lapisan Z relatif konstan. Latihan: mengapa meletakkan komponen kecil (&lt;10 mm) di dalam sangkar (cage) tipis dianjurkan? (Kunci: mencegah komponen hilang tersedot sistem unpacking/blasting). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengaturan algoritma packing tertutup vendor tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>(Sumber: RapidMade / HP MJF (2025–2026)). Berpengaruh langsung pada keseragaman dimensi Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk 50 komponen identik sejajar tepat di tinggi Z yang sama tanpa variasi jarak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Konsolidasi Rakitan pada Produksi Seri MJF</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendesain ulang beberapa komponen pelat/baut konvensional menjadi satu kesatuan siap pakai.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai kelayakan penggabungan komponen sebelum membekukan desain produksi MJF.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hilangkan sambungan baut, gasket terpisah, dan waktu perakitan manual</li>
+    <li>Pertahankan modularitas pada bagian elektronik atau komponen yang sering diservis</li>
+    <li>Pastikan desain hasil konsolidasi tetap muat dan hemat ruang di dalam build box</li>
+    <li>Hitung penghematan biaya total per rakitan, bukan hanya harga cetak</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio konsolidasi R_k = (n_lama - n_baru) / n_lama × 100%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan biaya rakitan lama (cetak + baut + tenaga kerja) vs satu komponen MJF baru.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saluran udara kabin awalnya 5 bagian (baut + klip + las ultrasonik, biaya USD 22) dikonsolidasi menjadi 1 bagian MJF PA12 (USD 14,50) → R_k = 80%, hemat USD 7,50/unit. Latihan: hitung penghematan tahunan untuk volume 2.000 unit. (Kunci: USD 15.000/tahun). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sertifikasi kelayakan tabrak otomotif penuh berada di luar lingkup buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok DfAM MJF sebelum masuk ke produksi seri Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan komponen elektronik tak tahan panas bersama rangka dalam satu desain permanen.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Produksi Seri dan Manajemen Kapasitas HP MJF</h2></summary>
+
+<p><strong>Catatan:</strong> Mengelola kapasitas cetak, troli pendinginan, rasio daur ulang, dan leher botol lini produksi seri MJF.</p>
+
+  <details>
+  <summary><h3>A. Perhitungan Throughput Harian dan Kebutuhan Build Unit</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung kapasitas harian berdasarkan waktu cetak, pendinginan, dan jumlah unit pendingin.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan jumlah komponen per hari yang dapat diproduksi oleh satu lini MJF.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Waktu siklus penuh mencakup cetak, pendinginan alami/cepat, dan unpacking</li>
+    <li>Menggunakan minimal 2 build unit menjaga printer terus beroperasi</li>
+    <li>Kapasitas seri dipengaruhi kuat oleh kepadatan kemas ranjang (8–12%)</li>
+    <li>Target OEE industri realistis berada pada kisaran 70–85%</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah komponen per ranjang N_b; waktu cetak T_build (jam); jumlah build unit n_bu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Throughput efektif harian T_day = (24 / T_build) × N_b × eta_u.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu ranjang memuat N_b = 120 housing dengan T_build = 12 jam dan utilisasi eta_u = 0,85 → T_day = 2 × 120 × 0,85 = 204 unit/hari. Latihan: hitung T_day bila N_b naik menjadi 150 unit pada T_build dan eta_u yang sama. (Kunci: 255 unit/hari). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis antrean multi-mesin stokastik tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan konsep processing station Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung output bulanan dengan asumsi 100% utilisasi tanpa jeda pendinginan dan perawatan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Manajemen Campuran Serbuk Segar dan Daur Ulang (80/20)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjaga konsistensi sifat mekanik dan warna dengan menjaga rasio penyegaran tetap stabil.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung kebutuhan pembelian serbuk segar PA12 per bulan berdasarkan konsumsi bersih dan rasio refresh.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rasio standar MJF PA12: 20% serbuk segar / 80% daur ulang</li>
+    <li>Pemakaian serbuk daur ulang &gt;85–90% menurunkan kekuatan dan membuat permukaan kasar</li>
+    <li>Saring serbuk sisa setiap siklus untuk membuang serpihan kerak</li>
+    <li>Catat nomor lot pemasok pada setiap tangki pencampur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio penyegaran r_fresh (0,20); massa ranjang total m_bed (kg); massa bagian bersih m_part (kg).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konsumsi serbuk segar minimal per siklus m_fresh = max(m_part, r_fresh × m_bed).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu ranjang MJF memuat m_bed = 20 kg dan mencetak bagian bersih m_part = 2,5 kg pada r_fresh = 0,20. Minimal serbuk segar adalah max(2,5; 4,0) = 4,0 kg. Latihan: jika volume produksi mencapai 20 siklus/bulan, berapa kg serbuk segar minimum per bulan? (Kunci: 80 kg). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian kimia DSC ulang laboratorium merujuk pada rumpun Polimer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi masukan langsung pada biaya bahan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghemat biaya dengan terus memakai serbuk sisa lama tanpa menambahkan porsi segar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Konsistensi Antar-Batch dan Pengendalian Variasi Warna</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan komponen dari batch Senin dan batch Jumat seragam secara dimensi dan visual.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi faktor pemicu variasi warna abu-abu dan kekasaran antar-job MJF.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Stabilitas suhu ruang cetak (20–25 °C) dan kelembapan menekan variasi</li>
+    <li>Perawatan filter udara dan pembersihan kaca lampu IR rutin mencegah titik panas</li>
+    <li>Proses pencelupan hitam (dyeing) menyamarkan beda nuansa abu-abu antar-batch</li>
+    <li>Sertakan kupon uji saksi kecil pada tiap sudut build box</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Indeks kerataan warna Delta E (dE) dan sebaran kekuatan tarik antar-batch.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target produksi konsumen: Delta E &lt;= 2,0–3,0 setelah proses dyeing hitam.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dua batch PA12 as-printed berbeda warna sedikit akibat beda rasio daur ulang; setelah pencelupan hitam standar, perbedaan visual hilang dengan Delta E &lt; 1,5. Latihan: mengapa kaca lampu IR wajib dibersihkan berkala? (Kunci: sisa debu menempel menghalangi energi IR sehingga peleburan tidak merata). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kalibrasi spektrofotometer optik industri tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>(Sumber: RapidMade / HP MJF (2025–2026)). Berhubungan dengan finishing dyeing pada Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan jadwal pembersihan lampu IR dan printhead hingga muncul garis tipis cacat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Strategi Batching Pesanan Campuran (Mixed-Build Nesting)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggabungkan berbagai nomor suku cadang berbeda ke satu ranjang MJF agar utilisasi ruang maksimal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung penghematan biaya tetap siklus dengan menggabungkan beberapa produk kecil.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gabungkan komponen sejenis yang memakai bahan dan mode cetak sama</li>
+    <li>Kelompokkan berdasarkan tenggat kirim agar batch tidak menunggu terlalu lama</li>
+    <li>Gunakan tanda emboss nomor ID kecil agar mudah dipilah saat unpacking</li>
+    <li>Hindari mencampur satu komponen tebal kritis bersama puluhan klip super tipis</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor pemanfaatan ruang U_box = V_total_pesanan / V_target_box.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Biaya cetak per cm^3 turun proporsional saat U_box meningkat mendekati kepadatan optimal 10–12%.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu pesanan tunggal hanya mengisi 3% kotak bangun (biaya per unit USD 28). Ketika digabung dengan 3 pesanan lain hingga total 10%, biaya turun menjadi sekitar USD 11/unit. Latihan: bagaimana cara mencegah komponen kecil tertukar saat pembongkaran mixed-build? (Kunci: beri tanda ID emboss atau tempatkan di sangkar berlabel). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sistem penjadwalan ERP multi-pelanggan berada di cabang teknik industri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan margin biaya produksi seri Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur komponen PA12 mode Mechanical dengan mode Fast pada satu pekerjaan yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Rencana Pemeliharaan Preventif Printhead dan Stasiun Serbuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencegah downtime tak terencana yang menghambat komitmen pengiriman seri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun frekuensi pemeriksaan harian, mingguan, dan bulanan untuk lini HP MJF.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Harian: cek nosel, bersihkan kaca lampu IR, kosongkan limbah agen</li>
+    <li>Mingguan: periksa filter udara, uji aliran serbuk hopper, bersihkan kamera termal</li>
+    <li>Bulanan: ganti printhead sesuai batas siklus tembak dan kalibrasi sensor termal</li>
+    <li>Simpan stok cadangan printhead dan agen fusing/detailing agar tidak berhenti produksi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mean Time Between Failures (MTBF, jam) dan waktu pemulihan MTTR (jam).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ketersediaan mesin Availability = MTBF / (MTBF + MTTR).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: printer MJF mencatat MTBF = 190 jam dan MTTR = 10 jam → Availability = 190 / 200 = 95%. Latihan: hitung Availability bila waktu henti rata-rata naik ke 20 jam. (Kunci: 90,5%). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Panduan servis teknis tingkat pabrik mengacu pada buku manual HP resmi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menopang target OEE produksi Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengoperasikan printer tanpa cadangan printhead hingga lini berhenti berminggu-minggu.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Post-Processing dan Finishing untuk PolyJet serta MJF</h2></summary>
+
+<p><strong>Catatan:</strong> Merangkum operasi pasca-cetak: pembersihan support, bead blasting, vapor smoothing, pewarnaan, dan pemasangan sisipan ulir.</p>
+
+  <details>
+  <summary><h3>A. Pembersihan Support dan UV Post-Cure PolyJet</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan residu gel/larutan support bersih tanpa meninggalkan cacat gores atau lengkungan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih parameter waterjet atau perendaman basa ringan sesuai ketebalan dinding PolyJet.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Semprotan waterjet cepat untuk komponen tebal kaku (&gt;1,5 mm)</li>
+    <li>Perendaman larutan larut air direkomendasikan untuk elastomer tipis dan rongga dalam</li>
+    <li>Bilas air bersih lalu keringkan suhu ruang sebelum inspeksi</li>
+    <li>Lakukan UV post-cure opsional hanya bila diminta oleh spesifikasi material tertentu</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsentrasi larutan pembersih, waktu rendam t_soak (jam), dan tekanan semprot p_jet (bar).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jangan merendam elastomer terlalu lama melewati batas lembar data agar tidak membengkak.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: komponen elastomer silikon-like berdinding 0,5 mm direndam pada bak beragitasi lembut hingga support larut penuh tanpa robek. Latihan: mengapa pembilasan akhir dengan air bersih penting setelah perendaman larutan basa? (Kunci: menetralkan sisa basa agar tidak mengiritasi kulit atau merusak permukaan). (Sumber: PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Regulasi pembuangan limbah air kimia mengikuti ketentuan lingkungan lokal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti jenis support Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merendam komponen PolyJet berjam-jam melebihi batas hingga menyerap air dan melengkung.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bead Blasting dan Pembersihan Serbuk Sisa MJF</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghasilkan permukaan PA12 matte bersih yang siap pakai atau siap dilapisi warna.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan dampak bead blasting terhadap kebersihan lubang dan pengurangan mikro permukaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Media blasting (manik kaca halus) mengangkat sisa serbuk terikat ringan di permukaan</li>
+    <li>Mengikis sekitar 10–20 µm lapisan puncak kekasaran</li>
+    <li>Gunakan tekanan udara terkendali pada fitur klip snap-fit tipis agar tidak patah</li>
+    <li>Tiup seluruh rongga dalam hingga tidak ada serbuk lepas</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tekanan blasting p_b (bar); pengurangan permukaan delta_s (10–20 µm).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi ketebalan akhir komponen kritis jika dikombinasikan dengan vapor smoothing.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lubang kecil berdiameter 2 mm dibersihkan secara bergantian dari kedua ujung untuk memastikan serbuk bebas keluar tanpa mengikis sudut tajam. Latihan: berapa kisaran pengikisan permukaan tipikal dari bead blasting MJF? (Kunci: 10–20 µm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sistem ekstraksi debu ledak NFPA 652 dirujuk pada Bab 14.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan komponen sebelum dyeing atau vapor smoothing.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengarahkan nosel blasting terlalu dekat pada dinding 0,6 mm hingga jebol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Vapor Smoothing: Penyegelan Pori dan Kehalusan Mirip Injeksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengubah permukaan matte PA12 (Ra ~10 µm) menjadi halus mengilap (Ra ~2 µm) dan kedap air.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai keuntungan fungsional dan dampak dimensi dari proses vapor smoothing.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uap pelarut terkendali melelehkan puncak kekasaran permukaan tanpa merusak inti padat</li>
+    <li>Menurunkan kekasaran dari ~10 µm Ra menjadi sekitar 2 µm Ra</li>
+    <li>Menyegel porositas permukaan sehingga meningkatkan kedap air dan ketahanan noda</li>
+    <li>Mengurangi tebal dinding sekitar 0,01–0,03 mm dan membulatkan tepi tajam</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kekasaran awal Ra_0 (~10 µm) dan akhir Ra_f (~2 µm); pengurangan tebal delta_v (0,01–0,03 mm).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cantumkan jelas apakah toleransi pada gambar teknik berlaku sebelum atau sesudah vapor smoothing.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: housing perangkat medis yang sering diseka disinfektan diberi vapor smoothing agar permukaan tertutup rapat (Ra ≈ 2 µm) dan mudah dibersihkan. Latihan: apa efek vapor smoothing pada sudut tajam eksternal? (Kunci: tepi tajam sedikit membulat). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rincian sistem pemulihan uap pelarut tertutup mengikuti paten vendor mesin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperbaiki kedap air katup dan housing Bab 6 dan Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan vapor smoothing pada komponen press-fit tanpa memperhitungkan pengurangan 0,01–0,03 mm.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pewarnaan Celup (Dyeing), Pengecatan, dan Pelapisan</h3></summary>
+
+  <p><strong>Catatan:</strong> Meningkatkan daya tahan estetika dan ketahanan UV permukaan MJF serta PolyJet.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih metode pewarnaan terbaik antara dyeing celup MJF dan clear coat anti-UV PolyJet.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>MJF paling umum diwarnai hitam lewat bak celup suhu tinggi (deep dyeing) agar tahan gores</li>
+    <li>Pengecatan semprot memberi kebebasan warna merek namun dapat mengelupas jika tergores dalam</li>
+    <li>Komponen PolyJet transparan membutuhkan amplas bertahap dan semprotan clear coat agar bening optik</li>
+    <li>Clear coat anti-UV memperpanjang umur estetika komponen PolyJet di ruang terang</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketebalan lapisan cat t_coat (µm); kedalaman penetrasi warna dye (sekitar puluhan hingga ratusan µm).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kesesuaian lubang rakit sebelum dan sesudah pengecatan karena cat menambah tebal 20–50 µm per sisi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tutup housing MJF dicelup hitam sehingga goresan ringan pemakaian harian tidak menampilkan warna abu-abu dalam yang mencolok. Latihan: mengapa dyeing MJF lebih tahan gores dibanding cat semprot tipis? (Kunci: zat warna meresap ke pori mikro permukaan, bukan sekadar menempel di atas). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Standar pencampuran pigmen otomotif kelas-A berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi finishing visual Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengecat komponen transparan PolyJet tanpa tahap pemolesan dasar yang halus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pemasangan Heat-Set Brass Insert dan Finishing Lubang Presisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menciptakan ulir logam tahan bongkar-pasang dan lubang pasak presisi pada PA12 MJF.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan diameter lubang awal dan teknik reaming untuk fitur mekanik presisi MJF.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sisipan kuningan panas (heat-set insert) dipasang ke lubang bos PA12 menggunakan solder terkontrol</li>
+    <li>Beri dinding bos luar minimal 1,5–2,0 mm di sekeliling insert agar tidak retak</li>
+    <li>Untuk toleransi lubang lebih ketat dari ±0,20 mm, cetak lebih kecil lalu bor/reaming akhir</li>
+    <li>Pengujian torsi tarik lepas (pull-out) dilakukan pada sampel pilot run</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diameter lubang bos d_boss (mm) mengikuti tabel produsen insert; torsi kencang maks T_max (N·m).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cetak lubang pilot reaming lebih kecil 0,4–0,8 mm dari diameter akhir lalu ream pada jig sederhana.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: housing elektronik MJF memakai 4 buah insert kuningan M3 agar tutup dapat dibuka-tutup ratusan kali tanpa aus. Latihan: apa tindakan terbaik jika lubang dudukan bearing membutuhkan toleransi ±0,02 mm pada PA12 MJF? (Kunci: sisakan stok lalu lakukan boring/reaming akhir CNC). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Spesifikasi kekuatan ulir baut baja mengikuti standar ISO 898.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Diaplikasikan pada jig, fixture, dan housing Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasang heat-set insert terlalu cepat pada suhu berlebih hingga nilon meleleh tidak rata dan insert miring.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Jaminan Mutu, Metrologi, dan Uji Fungsional</h2></summary>
+
+<p><strong>Catatan:</strong> Mengatur inspeksi dimensi, pengujian tarik kupon saksi, uji kebocoran, dan standar dokumentasi mutu untuk PolyJet dan MJF.</p>
+
+  <details>
+  <summary><h3>A. Pengukuran Dimensi: Kaliper, CMM, dan Optical Scanner</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyesuaikan metode metrologi dengan sifat permukaan matte PA12 dan detail halus PolyJet.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan perbedaan pembacaan kaliper versus CMM pada lereng tangga Z MJF.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kaliper cenderung bertumpu pada puncak kekasaran permukaan (Ra 10 µm MJF)</li>
+    <li>CMM sentuh merata-ratakan permukaan sehingga lebih akurat untuk posisi datum</li>
+    <li>Optical 3D scanner memetakan penyimpangan bentuk (warpage) secara global</li>
+    <li>Jaga suhu ruang inspeksi pada 20 ± 1 °C</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas ketidakpastian alat ukur U_m &lt;= T / 10 (aturan satu banding sepuluh).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan metode ukur resmi di dalam dokumen inspeksi agar vendor dan pembeli mendapat angka konsisten.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: toleransi umum MJF ±0,30 mm (lebar pita T = 0,60 mm) membutuhkan alat ukur berketidakpastian U_m &lt;= 0,06 mm. Latihan: mengapa hasil ukur kaliper pada dinding miring MJF sering sedikit lebih besar daripada CMM? (Kunci: rahang kaliper menumpang di puncak efek tangga lapisan 80 µm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur kalibrasi internal mesin CMM berada di luar cakupan bab.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>(Sumber: RapidMade / HP MJF (2025–2026)). Menyambung spesifikasi toleransi Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kaliper kasar untuk mengaudit permukaan elastomer lunak PolyJet yang mudah tertekan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Evaluasi Kemampuan Proses (Cpk) pada Produksi Seri MJF</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan stabilitas lini MJF untuk pesanan berulang menggunakan indeks Cp dan Cpk.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung Cp dan Cpk dari sampel batch MJF yang telah dibekukan parameternya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Riset industri menunjukkan MJF mampu mencapai Cpk &gt; 1,33 pada dimensi kritis bila proses dibekukan</li>
+    <li>Kumpulkan minimal 25–30 sampel lintas beberapa batch dan posisi ranjang</li>
+    <li>Jika Cp tinggi tetapi Cpk rendah, cukup koreksi faktor skala/offset CAD</li>
+    <li>Pantau pergeseran saat mengganti lot serbuk atau printhead baru</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cp = (USL - LSL) / (6 × sigma_s); Cpk = min[(USL - x_bar)/(3 × sigma_s), (x_bar - LSL)/(3 × sigma_s)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target lulus seri industri: Cpk &gt;= 1,33.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fitur lebar 20,00 ± 0,30 mm memiliki x_bar = 20,02 mm dan sigma_s = 0,06 mm → Cp = 1,67; Cpk = 1,56 (stabil dan siap seri). Latihan: hitung Cp bila sigma_s memburuk menjadi 0,10 mm. (Kunci: 1,00). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bagan kendali multivariat SPC lanjut dirujuk ke cabang teknik industri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjamin kualitas batch produksi Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur data mode Balanced dan mode Fast ke dalam satu perhitungan Cpk.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji Mekanik Kupon Saksi (ASTM D638 / ISO 527)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memvalidasi kekuatan tarik, elongasi, dan kekerasan pada tiap lot produksi MJF maupun PolyJet.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai kelulusan batch berdasarkan pembandingan hasil kupon tarik terhadap ambang batas.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cetak kupon uji tarik orientasi XY dan Z bersama komponen utama</li>
+    <li>Uji sesuai ISO 527-1 / ASTM D638 pada suhu 23 °C dan 50% RH</li>
+    <li>Cek kekerasan Shore D (PA12 ≈ 80, Vero ≈ 85–88) atau Shore A untuk elastomer</li>
+    <li>Simpan spesimen referensi untuk penelusuran audit</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kekuatan tarik UTS (MPa), modulus elastis E (MPa), dan elongasi patah A (%).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tahan batch bila UTS turun &gt;10–15% di bawah batas spesifikasi acuan material.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kupon saksi PA12 MJF mencatat UTS_XY = 47 MPa dan UTS_Z = 44 MPa (sejalan dengan batas katalog ~48 MPa). Latihan: sebutkan standar uji kekerasan Shore dan standar uji tarik untuk PA12 MJF. (Kunci: ASTM D2240 untuk Shore; ISO 527-1 / ASTM D638 untuk tarik). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perancangan mesin uji tarik universal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memverifikasi sifat material Bab 3 dan Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghiraukan kelembapan ruang saat menguji kupon nilon sehingga modulus terbaca tidak konsisten.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Uji Kedap Air, Tekanan, dan Perlindungan IP (Enclosure)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memvalidasi housing elektronik dan katup fluida terhadap kebocoran air serta debu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun prosedur uji tekanan hidrostatik dan inspeksi segel gasket pada housing cetak.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji katup fluida PA12 mengacu pada ISO 9393 (tekanan bertahap &gt;= 30 s lalu tahan)</li>
+    <li>Uji kedap housing elektronik memakai standar tingkat perlindungan IP (misal IP65/IP67)</li>
+    <li>Periksa kerataan alur O-ring dan kompresi gasket</li>
+    <li>Vapor smoothing membantu menutup pori mikro permukaan dinding tipis</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tekanan uji P_test (MPa); laju penurunan tekanan delta_P/t.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lulus bila tidak ada rembesan air atau penurunan tekanan melewati ambang toleransi selama penahanan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: katup bola PA12 MJF lulus uji PN10 (1 MPa) dengan pengondisian suhu ±2 °C selama &gt;= 1 jam sebelum pengujian. Latihan: komponen pelindung apa yang umum dipadukan pada alur tutup housing MJF agar mencapai IP67? (Kunci: gasket atau O-ring elastomer). (Sumber: ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian sertifikasi laboratorium IP resmi dirujuk ke lembaga uji terakreditasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mendukung studi kasus housing elektronik Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan uji semprot tekanan air pada komponen sebelum menyegel sambungan baut.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar Periksa Penerimaan Mutu (Incoming QC Checklist)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun prosedur pemeriksaan masuk ketika memesan komponen dari biro jasa maupun produksi internal.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa kelengkapan fisik dan dokumen laporan kualitas untuk setiap pengiriman batch.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Visual: bebas retak, lengkung parah, bekas support tajam, atau noda warna</li>
+    <li>Dimensi: uji sampel fitur kritis sesuai gambar teknik as-printed atau as-finished</li>
+    <li>Dokumen: sertifikat material, nomor lot serbuk/resin, dan laporan kupon saksi</li>
+    <li>Pemisahan tegas barang lulus, ditahan (quarantine), dan ditolak</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Acceptable Quality Limit (AQL) untuk inspeksi sampel seri.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan inspeksi 100% pada batch percontohan (pilot run) sebelum beralih ke sampling AQL seri.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari pengiriman 200 braket MJF, ditemukan 3 unit melengkung di luar toleransi ±0,30 mm; lakukan penahanan batch untuk penyortiran penuh. Latihan: sebutkan minimal 3 item wajib pada lembar laporan penerimaan vendor AM. (Kunci: nomor lot bahan, kondisi finishing as-printed/as-finished, dan hasil ukur fitur kritis). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan statistik tabel ANSI/ASQ Z1.4 penuh berada di rumpun pengendalian mutu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pintu masuk menuju studi kasus terapan Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima batch pengiriman hanya berdasarkan jumlah kotak tanpa memeriksa sampel dimensi.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Keselamatan Kerja, K3, dan Pengelolaan Limbah</h2></summary>
+
+<p><strong>Catatan:</strong> Menguraikan mitigasi bahaya resin UV fotopolimer, debu polimer tersuspensi, pelarut vapor smoothing, dan limbah B3.</p>
+
+  <details>
+  <summary><h3>A. Bahaya Resin Fotopolimer PolyJet dan Perlindungan Kulit</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencegah dermatitis kontak dan iritasi mata akibat resin cair yang belum mengeras.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan alat pelindung diri (APD) yang tepat saat menangani kartrid dan komponen basah PolyJet.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Resin cair fotopolimer bersifat iritan/sensitizer kulit kuat</li>
+    <li>Wajib pakai sarung tangan nitril (bukan lateks tipis) dan kacamata pelindung</li>
+    <li>Gunakan ventilasi lokal saat membersihkan printer atau bak pelarut</li>
+    <li>Simpan kartrid jauh dari cahaya matahari dan suhu tinggi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Safety Data Sheet (SDS) sebagai acuan utama batas paparan kimia tiap resin.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cuci bersih tangan dengan sabun dan air mengalir segera jika terjadi kontak kulit; hindari memakai pelarut keras pada kulit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: operator selalu memakai sarung tangan nitril ganda saat melepas gel support basah dan menggantinya setiap kali robek. Latihan: mengapa sarung tangan lateks tipis tidak disarankan untuk resin fotopolimer? (Kunci: monomer akrilat mudah menembus lateks dibanding nitril). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penanganan medis alergi akut mengacu ke bidang 05 Kedokteran.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Wajib dijalankan pada stasiun post-processing Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyentuh kartrid bocor atau model basah dengan tangan telanjang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bahaya Debu Polimer MJF dan Ventilasi Ruang</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengendalikan debu halus nilon PA12 dan risiko ledakan debu organik di ruang unpacking.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan prosedur pembersihan debu aman tanpa memicu suspensi awan debu di udara.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Debu PA12 ukuran 50–60 µm berisiko iritasi saluran napas dan dapat terbakar bila tersuspensi padat</li>
+    <li>Wajib gunakan penyedot debu industri terhubung pembumian (grounded) dan berfilter HEPA</li>
+    <li>Kenakan masker respirator P100/N95 selama unpacking terbuka atau bead blasting</li>
+    <li>Jaga lantai bebas tumpukan serbuk dan jauhkan dari sumber panas/percikan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Personal Protective Equipment (PPE) pernapasan serta standar kebersihan debu ruang kerja.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan stasiun pemrosesan tertutup otomatis semaksimal mungkin untuk menekan paparan debu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tumpahan serbuk PA12 dibersihkan memakai vacuum explosion-proof, bukan disapu kering atau ditiup udara tekan ke udara ruang. Latihan: sebutkan ukuran tipikal partikel serbuk PA12 MJF. (Kunci: sekitar 50–60 µm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rancangan bangunan tahan ledak debu industri berada pada bidang 10 Teknik Sipil.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mendukung desain processing station Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meniup debu pakaian kerja menggunakan selang udara tekan di tengah ruang produksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Keselamatan Agen Fusing/Detailing dan Uap Vapor Smoothing</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjaga kualitas udara di sekitar kartrid agen kimia dan mesin penghalus uap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan sirkulasi ventilasi dan sistem penguncian mesin vapor smoothing berfungsi aman.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Gunakan sarung tangan nitril dan pelindung mata saat mengganti kartrid agen fusing/detailing</li>
+    <li>Mesin vapor smoothing mengoperasikan uap pelarut pada ruang tertutup bertekanan/vakum terkendali</li>
+    <li>Jangan pernah membuka pintu ruang vapor sebelum siklus pengeringan dan ventilasi selesai</li>
+    <li>Pasang sensor deteksi kebocoran uap sesuai panduan pemasok mesin</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Threshold Limit Value (TLV) uap pelarut di area pernapasan operator.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi interlock pintu dan laju aliran exhaust lokal sebelum memulai setiap siklus.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ruang vapor smoothing berada di zona dengan exhaust luar dan pemantauan suhu/tekanan otomatis sebelum pintu dapat dibuka. Latihan: mengapa pintu vapor smoothing tidak boleh dibuka paksa saat siklus belum tuntas? (Kunci: mencegah paparan uap pelarut berbahaya dan risiko kebakaran). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kimia pelarut tertutup spesifik merek.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi prosedur finishing Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan mesin vapor smoothing di ruang tertutup tanpa saluran pembuangan udara luar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pengelolaan Limbah Cair, Padat, dan Kartrid Bekas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menangani limbah resin sisa, air cucian support, dan debu PA12 sesuai kaidah lingkungan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilah limbah padat tersolidifikasi versus limbah cair kimia berbahaya sebelum dibuang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Resin cair sisa dan kain lap basah dikategorikan limbah B3; wajib dikumpulkan terpisah</li>
+    <li>Padatkan sisa resin kecil di bawah lampu UV sebelum dibuang sebagai plastik biasa bila diizinkan regulasi setempat</li>
+    <li>Air bekas perendaman support larut air dinetralkan dan diolah sesuai izin IPAL</li>
+    <li>Kembalikan kartrid kosong ke program daur ulang pemasok jika tersedia</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilahan limbah B3 (padat/cair terkontaminasi) dan limbah non-B3 (polimer terpolimerisasi penuh).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Berikan label jelas berisi jenis bahan, tanggal pengisian, dan simbol bahaya pada setiap drum limbah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kain pembersih printhead PolyJet yang basah resin disimpan dalam wadah logam tertutup berlabel limbah B3 dan diambil pengolah resmi. Latihan: mengapa air limbah support tidak boleh langsung dibuang ke saluran air umum tanpa pemeriksaan? (Kunci: mengandung bahan kimia basa/terlarut yang dapat mencemari perairan). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kepatuhan hukum lingkungan nasional mengikuti peraturan setempat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tanggung jawab operasional lini Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuang resin cair belum keras langsung ke tempat sampah domestik atau saluran air.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ergonomi Stasiun Kerja dan Checklist K3 Harian</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencegah cedera otot rangka saat memindahkan build unit MJF berat dan membersihkan komponen.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun daftar periksa K3 singkat sebelum shift produksi dimulai.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Build unit MJF penuh serbuk sangat berat sehingga wajib dipindahkan memakai roda/troli yang mulus</li>
+    <li>Atur tinggi meja depowdering dan blasting agar posisi bahu operator netral</li>
+    <li>Pastikan pencahayaan cukup untuk inspeksi warna dan cacat permukaan</li>
+    <li>Uji tombol darurat (E-stop), interlock pintu, dan ketersediaan eyewash station</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist K3 pra-shift mencakup APD, ventilasi, interlock, dan kebersihan jalur evakuasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hentikan operasi apabila ditemukan sensor keselamatan atau exhaust yang tidak berfungsi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: troli beroda macet pada build unit MJF segera diperbaiki agar operator tidak mendorong paksa hingga cedera punggung. Latihan: sebutkan 3 item pemeriksaan K3 harian wajib di ruang PolyJet/MJF. (Kunci: ketersediaan APD nitril/respirator, fungsi ventilasi/exhaust, dan status interlock/E-stop). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan ergonomi NIOSH lifting equation lengkap dirujuk ke rumpun K3 dan Ergonomi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok K3 sebelum memasuki studi kasus terapan Bab 14–15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk kartrid resin berat di rak terlalu tinggi tanpa penyangga.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Studi Kasus Terapan: Jig, Fixture, dan Housing Elektronik</h2></summary>
+
+<p><strong>Catatan:</strong> Mendemonstrasikan penerapan nyata PolyJet dan MJF pada alat bantu perakitan pabrik serta cangkang perangkat elektronik.</p>
+
+  <details>
+  <summary><h3>A. Desain Jig Pengukuran dan Penandaan Presisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengganti jig logam CNC mahal dengan alat bantu cetak ringan yang sesuai bentuk produk.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai penghematan waktu dan biaya pembuatan jig perakitan menggunakan MJF PA12 dan PolyJet.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jig MJF PA12/PA12 GB sangat ringan untuk operator dan cepat dibuat (1–3 hari)</li>
+    <li>Tambahkan bushing logam tekan pada lubang pemandu bor agar tidak aus</li>
+    <li>PolyJet multi-material cocok untuk jig yang butuh bantalan lunak anti-gores di titik kontak</li>
+    <li>Cetak nomor revisi produk dan instruksi panah langsung pada badan jig</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengurangan bobot jig Delta_W (%); penghematan waktu buat Delta_T (%).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kombinasikan bodi kaku MJF dengan bantalan lunak PolyJet/TPU atau insert logam hanya pada titik aus.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jig perakitan panel bodi kendaraan beralih dari aluminium CNC (USD 950, 2 minggu) menjadi MJF PA12 GB berbushing baja (USD 210, 3 hari). Latihan: mengapa lubang pemandu mata bor pada jig PA12 wajib diberi bushing baja? (Kunci: mencegah gesekan mata bor melelehkan atau memperbesar lubang nilon). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Desain klem hidrolik beban berat tetap menggunakan baja struktural.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan insert logam dari Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencetak seluruh jig berat menjadi blok padat tanpa shelling sehingga boros biaya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Fixture Penjepit Lembut (Soft-Jaw) Multi-Material</h3></summary>
+
+  <p><strong>Catatan:</strong> Memanfaatkan elastomer PolyJet untuk menjepit komponen halus berlapis cat tanpa meninggalkan bekas.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih tingkat kekerasan Shore A yang tepat untuk rahang penjepit lembut komponen optik/elektronik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rahang penjepit logam sering menggores permukaan aluminium anodisasi atau kaca</li>
+    <li>PolyJet mencetak dudukan kaku berpadu lapisan elastomer Shore A 50–70 dalam satu kesatuan</li>
+    <li>Bentuk kontur 3D mengikuti lekuk komponen sehingga tekanan jepit merata</li>
+    <li>Uji umur pakai bila terpapar cairan pendingin (coolant) CNC</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kekerasan permukaan kontak (Shore A) dan gaya jepit total F_clamp (N).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tambahkan fitur pengunci mekanik (interlock) antara lapisan elastomer dan basis kaku agar tidak geser.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: fixture perakitan lensa kamera memakai bantalan Shore A 60 berpola rusuk guna meredam getaran dan mencegah baret. Latihan: rentang Shore A berapa yang ideal untuk soft-jaw pelindung komponen anodisasi? (Kunci: Shore A 50–70). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan gesekan elastomer non-linier berada di luar lingkup bab.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan ikatan multi-material Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai elastomer sangat lunak Shore A 30 pada gaya jepit tinggi hingga terdeformasi dan komponen meleset.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Housing Elektronik Seri dengan Boss Sekrup dan Snap-Fit</h3></summary>
+
+  <p><strong>Catatan:</strong> Merancang casing pelindung PCB siap produksi seri 100–5.000 unit menggunakan MJF PA12.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan aturan dinding, ventilasi, boss insert M3, dan snap-fit dalam satu desain housing utuh.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tebal dinding seragam 2,0–2,5 mm dengan sudut fillet dalam mencegah konsentrasi tegangan</li>
+    <li>Pasang boss dengan heat-set brass insert M3 untuk ketahanan bongkar-pasang</li>
+    <li>Beri celah 0,3–0,4 mm pada sambungan bibir tutup-bawah (lip and groove)</li>
+    <li>Tambahkan saluran ventilasi &gt;= 1,5 mm atau alur O-ring bila butuh kedap air</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Celah bibir penutup c_lip (mm); tebal dinding t_w (mm); diameter boss d_boss (mm).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi bahwa toleransi as-printed ±0,30 mm pada sisi &lt;152 mm tetap menjamin posisi lubang PCB akurat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: housing pengontrol IoT (110 × 70 × 35 mm) dicetak 500 unit dalam MJF PA12 dengan offset lubang konektor +0,25 mm dan 4 insert kuningan M3. Latihan: mengapa alur gasket O-ring harus dirancang bersama vapor smoothing pada housing kedap air? (Kunci: vapor smoothing menyegel pori permukaan agar air tidak merembes melewati dinding). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jalur sirkuit tercetak dan perlindungan EMC elektronika mengacu ke bidang 04 Kelistrikan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan offset CAD Bab 7 dan snap-fit Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencetak ulir sekrup PCB langsung pada nilon tanpa sisipan logam atau boss tebal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Housing Hibrida Multi-Warna dan Jendela Transparan</h3></summary>
+
+  <p><strong>Catatan:</strong> Membangun unit demo investor atau uji klinis dengan memadukan kejelasan visual PolyJet dan kekuatan MJF.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membagi komponen casing demo menjadi bagian fungsional MJF dan bagian indikator/tampilan PolyJet.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rangka belakang dan dudukan baterai memakai MJF PA12 tahan jatuh</li>
+    <li>Panel depan transparan VeroClear dan tombol karet berwarna memakai PolyJet</li>
+    <li>Tautkan antarmuka rakitan memakai toleransi gabungan RSS</li>
+    <li>Gunakan pelapisan clear coat agar panel depan jernih seperti akrilik</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Toleransi tumpuk sambungan hibrida T_tot = sqrt(T_MJF^2 + T_PJ^2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan jarak bebas tombol karet ke lubang casing minimal &gt;= 0,4 mm agar tidak seret.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: alat ukur portabel demo memakai 12 unit rangka MJF plus panel depan jendela LED PolyJet berlogo teks tertanam. Latihan: sebutkan alasan utama menggabungkan kedua proses alih-alih mencetak seluruh housing di PolyJet. (Kunci: menekan biaya dan menambah ketahanan jatuh pada bagian rangka struktural). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a); RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perakitan optik presisi lensa kaca mengacu pada teknik optik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam kasus hibrida Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai resin transparan tipis PolyJet untuk rangka utama pemikul baterai berat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Validasi Lapangan dan Transisi ke Cetak Injeksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memanfaatkan produksi jembatan (bridge manufacturing) MJF untuk mengumpulkan umpan balik sebelum investasi cetakan baja.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung risiko finansial yang dihindari dengan memvalidasi 300 unit seri MJF sebelum bikin mold injeksi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kirim 100–500 unit MJF ke pengguna nyata untuk menemukan cacat ergonomi/rakit</li>
+    <li>Revisi desain CAD tanpa biaya ubah cetakan baja (zero tooling rework)</li>
+    <li>Siapkan sudut tarik (draft angle) saat desain mulai dikunci untuk injeksi massal</li>
+    <li>Transisi mulus ke injeksi ketika volume tahunan menembus titik impas</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya revisi cetakan injeksi C_rework (USD) versus biaya revisi file CAD (≈ USD 0).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Nilai mitigasi risiko = probabilitas revisi desain × C_rework.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari 250 unit pilot MJF di lapangan, ditemukan posisi klip baterai terlalu sempit; diperbaiki dalam 1 hari tanpa membuang USD 12.000 biaya rombak cetakan baja. Latihan: berapa banyak unit MJF biasanya cukup untuk menjembatani validasi sebelum cetak injeksi? (Kunci: 50–500 unit tergantung pasar). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Desain sistem runner/gate cetakan injeksi berada pada rumpun desain mold.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan studi kasus ke titik impas TCO Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memesan cetakan baja injeksi mahal sebelum menguji fungsi rakitan dengan unit MJF/PolyJet.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Konsolidasi Komponen dan Inovasi Desain Seri</h2></summary>
+
+<p><strong>Catatan:</strong> Mengevaluasi strategi desain ulang untuk mengurangi jumlah suku cadang, bobot, dan waktu perakitan pada produksi seri.</p>
+
+  <details>
+  <summary><h3>A. Prinsip Identifikasi Kandidat Konsolidasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memilah rakitan mana yang menguntungkan bila disatukan dan mana yang tetap harus modular.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan tiga pertanyaan saring klasik untuk menentukan kandidat penggabungan komponen.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Apakah dua bagian bergerak relatif satu sama lain selama operasi normal?</li>
+    <li>Apakah keduanya wajib memakai material yang berbeda secara fungsional?</li>
+    <li>Apakah salah satu bagian harus dibuka rutin untuk perawatan atau daur ulang?</li>
+    <li>Jika ketiga jawaban TIDAK, rakitan menjadi kandidat kuat konsolidasi MJF</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan saring tiga pertanyaan Boothroyd-Dewhurst yang disesuaikan untuk AM.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prioritaskan konsolidasi pada rakitan berisi banyak sekrup kecil, selang, dan braket kaku.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: rumah kipas pendingin terdiri dari 4 dinding pengarah udara yang direkatkan dengan 8 baut; ketiga jawaban TIDAK sehingga disatukan menjadi 1 bagian MJF PA12. Latihan: bila dua bagian harus bergerak relatif satu sama lain, apakah tetap bisa disatukan permanen? (Kunci: tidak, kecuali didesain sebagai engsel print-in-place bercelah &gt;= 0,3 mm). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Desain produk modular besar skala kendaraan di luar lingkup bab.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan konsep konsolidasi Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatukan filter udara sekali pakai bersama bodi utama sehingga seluruh unit harus dibuang saat filter kotor.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pengurangan Bobot dengan Kisi Internal (Lattice &amp; Shelling)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memangkas massa komponen seri tanpa mengurangi kekakuan struktural utama.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung penghematan massa dan volume bahan dari teknik shelling pada dinding tebal.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Volume bahan sebanding langsung dengan harga komponen pada PolyJet dan MJF</li>
+    <li>Shelling bagian tebal ke 2–3 mm menekan biaya sekaligus mencegah warpage termal</li>
+    <li>Pastikan ada lubang pembuang serbuk pada struktur kisi internal MJF</li>
+    <li>Jangan gunakan kisi super rapat yang memerangkap support atau serbuk</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fraksi pengurangan volume R_V = (V_padat - V_shell) / V_padat × 100%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Estimasi penghematan bahan per unit ≈ (V_padat - V_shell) × c_vol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: balok fixture padat bervolume 400 cm^3 di-shell menjadi 160 cm^3 → R_V = 60% penghematan bahan dan bobot. Latihan: jika biaya bahan MJF efektif USD 0,12/cm^3, berapa penghematan per unit? (Kunci: USD 28,80/unit). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Simulasi struktur kisi FEA topologi lengkap merujuk pada rumpun simulasi rekayasa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berpengaruh langsung pada biaya unit Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencetak struktur berongga tertutup rapat sehingga serbuk terperangkap dan bobot justru tidak berkurang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Desain Saluran Fluida Internal Tanpa Sambungan Pipa</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggantikan manifold blok bor dan sumbat las dengan saluran lengkung mulus dalam MJF PA12.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa kelayakan diameter saluran melengkung untuk pembersihan serbuk dan tekanan aliran.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saluran melengkung mulus mengurangi rugi tekan (pressure drop) dibanding siku bor 90°</li>
+    <li>Menghilangkan sumbat ulir dan potensi kebocoran sambungan</li>
+    <li>Gunakan diameter minimum &gt;= 1,5 mm (lurus pendek) atau &gt;= 3–4 mm (melengkung panjang)</li>
+    <li>Tambahkan uji kedap tekan untuk validasi saluran tipis</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diameter saluran d_ch (mm) dan rasio kelengkungan terhadap diameter.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri lubang akses lurus atau tikungan landai agar media bead blasting menjangkau seluruh jalur.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pengarah aliran udara dan pendingin elektronik diringkas dari 6 pipa sambung menjadi satu manifold MJF tunggal tanpa kebocoran. Latihan: mengapa saluran lengkung lebih disukai daripada siku 90° tajam? (Kunci: menurunkan kehilangan tekanan aliran dan mempermudah pengeluaran serbuk). (Sumber: ResearchGate (2026), Multi Jet Fusion PA12 Manufacturing Parameters for Watertightness, Strength, and Tolerances; RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan CFD penuh aliran turbulen berada di rumpun mekanika fluida komputasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mendukung uji watertightness Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat saluran internal diameter 1 mm sepanjang 80 mm lalu buntu tersumbat serbuk.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Desain Anti-Salah-Pasang (Poka-Yoke) pada Komponen Seri</h3></summary>
+
+  <p><strong>Catatan:</strong> Memanfaatkan kebebasan geometri AM untuk menanamkan fitur pemandu asimetris tanpa biaya cetakan tambahan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menambahkan fitur poka-yoke fisik untuk menekan kesalahan perakitan operator.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pin atau alur asimetris mencegah tutup dipasang terbalik</li>
+    <li>Label teks timbul/tenggelam membantu identifikasi nomor seri dan polaritas</li>
+    <li>Warna pembeda cepat pada prototipe PolyJet memperjelas urutan perakitan</li>
+    <li>Nol biaya tambahan perkakas pada cetak 3D</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ukuran huruf emboss minimum yang terbaca jelas (tinggi &gt;= 4–5 mm untuk MJF).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan fitur asimetris memiliki offset &gt;= 1,5–2,0 mm agar mustahil dipaksa masuk terbalik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: konektor tutup sensor diberi satu rusuk pengunci lebih lebar 2 mm sehingga operator tidak mungkin memasangnya terbalik saat perakitan cepat. Latihan: berapa keunggulan utama penambahan fitur poka-yoke pada produksi MJF dibanding cetak injeksi? (Kunci: tidak memerlukan revisi atau pembuatan ulang cetakan baja). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Metodologi Lean Manufacturing pabrik penuh berada di cabang teknik industri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan efisiensi perakitan akhir studi kasus Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat tanda emboss terlalu dangkal (0,1 mm) sehingga hilang tertutup kekasaran permukaan/blasting.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi Risiko Kegagalan Rakitan Terkonsolidasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyeimbangkan keuntungan penyatuan komponen terhadap biaya penggantian saat terjadi kerusakan lapangan.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai apakah sebuah komponen aus cepat sebaiknya tetap terpisah dari rangka utama.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konsolidasi berlebihan menaikkan biaya servis jika satu bagian kecil patah</li>
+    <li>Pisahkan fitur aus tinggi (gigi, seal, konektor gesek) sebagai modul murah terpisah</li>
+    <li>Hitung ekspektasi biaya perawatan tahunan sebelum mengunci desain tunggal</li>
+    <li>Gunakan kombinasi bodi konsolidasi plus insert logam tahan aus</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya perawatan ekspektasi E_serv = P_fail × C_replace.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika E_serv komponen tunggal &gt;&gt; E_serv desain modular, pertahankan antarmuka baut sederhana.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gagang alat genggam disatukan dalam satu bodi MJF, tetapi engsel pengait yang sering aus dibuat modular terpisah seharga USD 3 agar tidak perlu mengganti bodi USD 25. Latihan: kapan konsolidasi justru merugikan secara biaya siklus hidup? (Kunci: saat fitur kecil yang sering rusak menyatu permanen dengan komponen utama yang mahal). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis keandalan Weibull lanjut berada di rumpun teknik keandalan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup kajian konsolidasi menuju perbandingan lintas proses Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatukan klip baterai rapuh secara permanen pada casing sensor bernilai tinggi.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Perbandingan Strategis: PolyJet vs MJF vs SLS vs Binder Jetting vs PBF</h2></summary>
+
+<p><strong>Catatan:</strong> Menyajikan peta keputusan komprehensif lintas proses polimer dan logam yang menghubungkan Buku 14, 15, dan 16.</p>
+
+  <details>
+  <summary><h3>A. Matriks Perbandingan Teknis Polimer dan Logam</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan akurasi, kekasaran, kekuatan, multi-material, dan volume ideal dalam satu peta terpadu.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan posisi unik tiap teknologi untuk mencegah salah pilih proses di awal proyek.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>PolyJet: multi-material/warna penuh, akurasi ±0,1–0,2 mm, permukaan sangat halus, volume kecil</li>
+    <li>MJF: PA12/PA11/TPU fungsional bebas support, ±0,3 mm/±0,2%, volume seri 50–10.000</li>
+    <li>SLS: PA12 bebas support serupa MJF namun kecepatan batch umumnya lebih lambat</li>
+    <li>PBF Logam (Buku 14) &amp; BJT/DED (Buku 15): khusus aplikasi logam struktural</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta perbandingan lima sumbu: Material, Resolusi, Sifat Mekanik, Kecepatan Seri, dan Biaya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saring dulu berdasarkan jenis material (polimer vs logam), baru evaluasi volume dan multi-material.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pesanan 1.000 klip nilon PA12 tahan jatuh jatuh ke MJF; pesanan 2 unit tombol transparan-karet jatuh ke PolyJet; pesanan 50 braket titanium dirgantara kembali ke Buku 14 (PBF). Latihan: teknologi mana yang menjadi pasangan terdekat MJF untuk produksi PA12 bebas support? (Kunci: SLS). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya merangkum lintas buku tanpa mengulang rumus fisika Buku 14–15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan benang merah Buku 14, 15, dan 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih PBF logam atau PolyJet untuk ratusan braket polimer nilon biasa.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Perbandingan Biaya per Bagian: MJF vs SLS vs Binder Jetting</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami pendorong biaya utama pada tiga teknologi produksi seri berbasis ranjang serbuk.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan struktur biaya antara ranjang polimer (MJF/SLS) dan ranjang sinter (BJT).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>MJF umumnya lebih murah per bagian dari SLS di volume sedang karena kecepatan cetak lampu IR</li>
+    <li>Binder Jetting logam unggul volume tinggi lewat batch sintering, tetapi butuh tahap tungku mahal</li>
+    <li>PolyJet paling mahal per volume karena harga kartrid resin tinggi dan limbah support/purge</li>
+    <li>Packing density 3D adalah kunci menekan biaya di seluruh teknologi ranjang serbuk</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya per unit efektif C_unit sebagai fungsi volume N dan kepadatan ranjang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu bandingkan biaya total komponen siap pakai (termasuk post-processing dan finishing).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada komponen nilon kecil 500 unit, MJF PA12 sering 15–30% lebih hemat dibanding SLS karena waktu siklus IR lebih singkat. Latihan: faktor tata letak apa yang paling kuat menurunkan biaya unit pada ketiga proses ranjang serbuk? (Kunci: packing density / efisiensi pengisian kotak bangun). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Angka pasti harga jasa berubah mengikuti pasar energi dan lokasi pabrik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengarahkan langsung ke perhitungan biaya detail Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan harga bahan mentah per kg tanpa memasukkan biaya pendinginan, tungku, dan finishing.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kapan Memilih Cetak Injeksi vs MJF (Titik Impas Produksi)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung volume produksi di mana cetakan baja/aluminium mulai lebih murah dibanding MJF.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung volume impas N_BE antara MJF PA12 dan cetak injeksi plastik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>MJF memiliki biaya perkakas nol (NRE rendah) tetapi biaya variabel per unit lebih tinggi</li>
+    <li>Cetak injeksi memiliki biaya cetakan awal besar (USD 10.000–50.000+) namun biaya per unit sangat murah</li>
+    <li>Titik impas lazim berada di kisaran 1.000–10.000 unit tergantung ukuran dan kerumitan geometri</li>
+    <li>Pertimbangkan juga biaya penyimpanan gudang stok minimum (MOQ)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>N_BE = C_mold / (c_var,MJF - c_var,IM).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika N_tahunan &lt; N_BE atau desain masih mungkin berubah, tetap gunakan MJF.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: housing MJF USD 12/unit vs injeksi USD 2,50/unit dengan biaya cetakan C_mold = USD 28.500 → N_BE = 28.500 / (12 - 2,50) = 3.000 unit. Latihan: hitung N_BE bila memakai cetakan aluminium murah seharga USD 14.250. (Kunci: 1.500 unit). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan biaya bunga modal atas investasi cetakan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi analisis bridge manufacturing Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih cetak injeksi hanya demi harga per unit rendah padahal kebutuhan total hanya 400 unit.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kapan Memilih Pengecoran Vakum (Vacuum Casting) vs PolyJet</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan pembuatan 10–50 unit prototipe elastomer/kaku menggunakan cetakan silikon vs cetak langsung PolyJet.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan titik peralihan biaya antara cetak langsung PolyJet dan vacuum casting.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>PolyJet ideal untuk 1–5 unit multi-warna/multi-material sangat kompleks</li>
+    <li>Vacuum casting lebih ekonomis untuk 10–50 unit satu warna berbahan poliuretan/silikon cor</li>
+    <li>Vacuum casting memakai 1 master model (sering dicetak di PolyJet/SLA) lalu digandakan ke cetakan silikon</li>
+    <li>Sifat mekanik poliuretan cor lebih mendekati plastik injeksi dibanding resin UV standar</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Biaya tetap master+silikon C_master; biaya tuang per unit c_cast.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Titik impas N_vc = C_master / (c_PJ - c_cast).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: biaya cetak langsung PolyJet c_PJ = USD 90/unit; master+silikon C_master = USD 600 dan c_cast = USD 30/unit → N_vc = 600 / (90 - 30) = 10 unit. Latihan: pada pesanan 25 unit warna tunggal, rute mana yang lebih murah? (Kunci: vacuum casting). (Sumber: PROTIQ (2026), PolyJet / MultiJet Modeling Process &amp; Silicone-Like Material Guide; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Umur cetakan silikon umumnya terbatas 20–30 tuangan per mold.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memberi alternatif objektif selain PolyJet untuk batch kecil.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencetak 40 unit identik warna tunggal langsung di PolyJet tanpa mempertimbangkan vacuum casting.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pohon Keputusan Terpadu Pemilihan Teknologi Manufaktur</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun panduan visual berbasis aturan logika untuk memilih teknologi dari kebutuhan produk.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengikuti alur keputusan berjenjang dari pilihan bahan hingga verifikasi volume dan multi-material.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cabang 1: Logam → alihkan ke Buku 14 (PBF) atau Buku 15 (DED/BJT)</li>
+    <li>Cabang 2: Polimer butuh multi-warna/gradasi Shore dalam 1 cetak → PolyJet</li>
+    <li>Cabang 3: Polimer fungsional seri 50–10.000 unit → MJF PA12/PA11/TPU</li>
+    <li>Cabang 4: Polimer volume &gt;N_BE desain beku → cetak injeksi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon keputusan biner dengan saringan kendala mutlak di tiap simpul.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji sensitivitas kembali keputusan bila volume pesanan atau target suhu kerja berubah &gt;30%.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kebutuhan 800 unit braket polimer hitam tahan oli suhu 60 °C → Cabang Polimer → bukan multi-material → volume 800 (&lt;N_BE) → Pemenang: MJF PA12. Latihan: tentukan rute untuk 2 unit prototipe tombol lunak di atas lensa bening. (Kunci: PolyJet). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menjadi rangkuman pemilihan proses lintas Buku 14–16.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>(Sumber: ISO/ASTM 52900:2021). Mengantar masuk ke perhitungan biaya ekonomi detail Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menebak teknologi favorit tanpa melalui saringan material, suhu, dan volume.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Struktur Biaya dan Ekonomi Produksi PolyJet serta MJF</h2></summary>
+
+<p><strong>Catatan:</strong> Membangun rumus biaya per unit transparan termasuk resin limbah purge, refresh serbuk, depresiasi, dan post-processing.</p>
+
+  <details>
+  <summary><h3>A. Tarif Jam Mesin dan Biaya Depresiasi Lini</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghitung tarif jam operasi printer PolyJet maupun lini lengkap HP MJF beserta processing station.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung hourly machine rate R_m dari CAPEX, perawatan tahunan, utilisasi, dan energi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>CAPEX MJF wajib mencakup printer, processing station, dan minimal 2 build unit</li>
+    <li>CAPEX PolyJet mencakup printer dan unit pembersih support</li>
+    <li>Kontrak perawatan tahunan dan penggantian printhead adalah komponen besar</li>
+    <li>Utilisasi shift sangat menentukan beban tetap per jam</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>R_m = (C_cap / N_yr + C_maint) / H_yr + c_el (USD/jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi ulang R_m pada skenario shift tunggal (2.000 jam) vs dua shift (4.000 jam).</p>
+  <p>Bandingkan R_m pada utilisasi rendah (1.500 jam/tahun) versus tinggi (4.000 jam/tahun).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: C_cap = USD 300.000, N_yr = 5, C_maint = USD 20.000, H_yr = 4.000, c_el = USD 5 memberi R_m = USD 25/jam. Latihan: hitung R_m jika H_yr turun ke 2.000 jam. (Kunci: USD 45/jam). (Sumber: MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
+  <p>Contoh: lini MJF dengan C_cap = USD 280.000, N_yr = 5, C_maint = USD 24.000, H_yr = 4.000 jam, c_el = USD 4 memberi R_m = (56.000 + 24.000)/4.000 + 4 = USD 24/jam. Latihan: hitung R_m jika H_yr turun ke 2.000 jam/tahun. (Kunci: USD 44/jam). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan skema pajak dan insentif fiskal lokal.</p>
+  <p>Tidak memasukkan skema pajak, bunga, dan asuransi pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi basis tarif untuk subbab B dan C.</p>
+  <p>Menjadi basis tarif jam pada subbab B dan C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menghitung tarif jam BJT hanya dari harga printer tanpa tungku sinter.</p>
+  <p>Menghitung tarif jam MJF hanya dari harga bodi printer tanpa processing station dan build unit.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Model Biaya per Unit untuk DED (Kawat vs Serbuk)</h3></summary>
+  <summary><h3>B. Model Biaya per Unit PolyJet (Model, Support, dan Purge)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menguraikan seluruh pos biaya dari bahan hingga NDT akhir.</p>
+  <p><strong>Catatan:</strong> Menghitung dampak nyata volume support dan limbah purge pergantian resin terhadap harga akhir.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung total biaya satu komponen WAAM/L-DED.</p>
+  <p>Menghitung total biaya cetak satu komponen PolyJet beserta alokasi support dan purge.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Harga kawat WAAM (EUR 5–15/kg) jauh lebih murah dari serbuk (EUR 50–200/kg)</li>
-    <li>Masukkan faktor efisiensi tangkapan eta_p untuk L-DED</li>
-    <li>Sertakan biaya CNC akhir karena sering mencapai 30–50% total biaya WAAM</li>
-    <li>Tambahkan biaya gas pelindung, stress relief, dan NDT</li>
+    <li>Biaya bahan PolyJet terdiri dari model resin + support resin + purge pergantian kepala</li>
+    <li>Volume support dapat mencapai 30–100% dari volume model tergantung orientasi</li>
+    <li>Menggabungkan banyak bagian dalam satu tray membagi rata biaya purge dan jam cetak</li>
+    <li>Sertakan waktu tenaga kerja pembersihan support dan polishing opsional</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>C_DED = (M_p × BTF × c_m / eta_p) + C_dep + C_gas + C_cnc + C_ndt.</p>
+  <p>C_PJ = V_m × c_m + V_sup × c_sup + (C_purge + t_build × R_m) / N_b + c_post.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rancang geometri near-net-shape lebih rapat agar C_cnc turun signifikan.</p>
+  <p>Turunkan V_sup dan t_build dengan meletakkan model datar (meminimalkan Z_max).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: WAAM 10 kg (BTF 1,10; c_m 12; eta 0,98) + dep 100 + gas 30 + CNC 160 + NDT 60 = USD 484,70. Latihan: hitung C_DED bila biaya CNC turun menjadi USD 100. (Kunci: USD 424,70). (Sumber: MX3D / Literatur WAAM, Wire Arc Additive Manufacturing Deposition &amp; Cost Benchmarks).</p>
+  <p>Contoh: komponen V_m = 60 cm^3 (USD 0,40/cm^3), V_sup = 30 cm^3 (USD 0,20/cm^3), C_purge = 30, t_build = 4 jam × USD 25, N_b = 5 unit, c_post = USD 8 → C_PJ = 24 + 6 + (30+100)/5 + 8 = USD 64/unit. Latihan: jika N_b = 1 unit sendirian di tray, hitung C_PJ. (Kunci: USD 168/unit). (Sumber: Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Margin penjualan dan ongkos kirim di luar model biaya produksi.</p>
+  <p>Tarif resin aktual berbeda tergantung perjanjian volume vendor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas hitung bahan mentah dari Bab 1.</p>
+  <p>Menjelaskan secara matematis mengapa batching PolyJet sangat hemat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Membandingkan WAAM hanya memakai harga kawat tanpa biaya CNC akhir.</p>
+  <p>Menghitung biaya PolyJet hanya dari volume model CAD tanpa support dan purge.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Model Biaya per Unit untuk BJT (Efek Batch Sintering)</h3></summary>
+  <summary><h3>C. Model Biaya per Unit HP MJF (Refresh Serbuk &amp; Packing Density)</h3></summary>
 
-  <p><strong>Catatan:</strong> Menunjukkan peran krusial pengisian rak tungku dan yield sintering terhadap harga unit.</p>
+  <p><strong>Catatan:</strong> Menghitung sensitivitas harga komponen MJF terhadap kepadatan ranjang dan rasio penyegaran serbuk.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung biaya per unit lolos inspeksi pada siklus batch BJT.</p>
+  <p>Menghitung biaya per unit lolos inspeksi dari satu siklus build unit MJF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Biaya siklus tungku bersifat tetap per batch terlepas dari isi rak</li>
-    <li>Nesting 3D padat di kotak bangun memangkas biaya cetak per unit</li>
-    <li>Yield Y_p rendah melipatgandakan biaya akhir tiap unit lolos</li>
-    <li>Tambahkan pos finishing opsional dan HIP bila diperlukan</li>
+    <li>Biaya serbuk efektif dipengaruhi rasio refresh 20% segar</li>
+    <li>Biaya agen fusing/detailing sebanding dengan luas penampang yang dicetak</li>
+    <li>Biaya jam printer, unpacking, dan blasting dibagi rata oleh jumlah komponen N_b</li>
+    <li>Tambahkan opsi biaya vapor smoothing atau dyeing bila diminta</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>C_BJT = [(C_print + C_furn) / N_b + c_mat_unit + c_post] / Y_p.</p>
+  <p>C_MJF = [((m_fresh × c_pow) + C_agent + t_build × R_m + C_unpack) / N_b + c_finish] / Y_p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Upayakan utilisasi rak tungku &gt;= 80% untuk mencapai biaya seri kompetitif.</p>
+  <p>Optimalkan N_b mendekati packing density 10–12% tanpa melanggar jarak thermal balancing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: N_b = 100, C_print = 400, C_furn = 600, c_mat = 5, c_post = 3, Y_p = 0,95 → USD 18,95/unit. Latihan: hitung C_BJT bila N_b hanya terisi 40 unit. (Kunci: USD 34,74/unit). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: satu ranjang N_b = 100 unit menghabiskan m_fresh = 4 kg (USD 60/kg = 240), C_agent = 60, t_build × R_m = 280, C_unpack = 120, c_finish = USD 2, Y_p = 0,96 → C_MJF = [(700)/100 + 2] / 0,96 = USD 9,38/unit. Latihan: hitung C_MJF jika ranjang hanya terisi N_b = 40 unit. (Kunci: USD 20,31/unit). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Biaya iterasi kupon awal dicatat terpisah sebagai NRE.</p>
+  <p>Biaya logistik pengiriman ke pelanggan di luar cakupan rumus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuktikan dampak leher botol tungku Bab 1.</p>
+  <p>Menunjukkan peran kunci utilisasi build box dari Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menaksir harga seri massal dari satu buah cetakan prototipe di tungku kosong.</p>
+  <p>Mengutip biaya per unit seri penuh untuk pesanan kecil 5 unit pada ranjang kosong.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Analisis Sensitivitas Harga Bahan dan Yield</h3></summary>
+  <summary><h3>D. Analisis Sensitivitas: Packing Density vs Harga Bahan</h3></summary>
 
-  <p><strong>Catatan:</strong> Memfokuskan perbaikan rekayasa pada pemicu biaya paling dominan.</p>
+  <p><strong>Catatan:</strong> Memfokuskan efisiensi rekayasa pada tuas penurunan biaya paling kuat.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan elastisitas perubahan yield versus perubahan harga bahan pada BJT.</p>
+  <p>Membandingkan dampak perubahan packing density terhadap perubahan harga serbuk PA12.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>BJT paling peka terhadap yield sintering dan tingkat isi batch</li>
-    <li>WAAM paling peka terhadap jam CNC akhir</li>
-    <li>L-DED paling peka terhadap eta_p dan harga serbuk</li>
-    <li>Gunakan uji satu-variabel-pada-satu-waktu (OAT)</li>
+    <li>Pada MJF, lonjakan packing density dari 4% ke 10% dapat memangkas biaya unit hampir separuh</li>
+    <li>Pada PolyJet, reduksi tinggi Z dan pemangkasan support adalah tuas terbesar</li>
+    <li>Uji elastisitas biaya satu-variabel-pada-satu-waktu (OAT)</li>
+    <li>Jadikan hasil analisis sebagai target KPI tim nesting</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Persentase perubahan biaya unit dibandingkan persentase perubahan faktor masukan.</p>
+  <p>Persentase perubahan biaya unit dibagi persentase perubahan faktor masukan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan dampak delta biaya dari -15% yield terhadap +20% harga bahan.</p>
+  <p>Prioritaskan peningkatan nesting/yield sebelum melakukan negosiasi harga bahan kecil-kecilan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada Bab 17.C, yield turun 0,95→0,80 menaikkan biaya +18,7% (USD 22,50), sedangkan bahan +20% hanya +5,5% (USD 20,00). Latihan: mana prioritas utama perbaikan? (Kunci: meningkatkan yield sintering). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: berdasarkan Bab 17.C, pengisian turun 60% (100→40 unit) melonjakkan biaya unit dari USD 9,38 ke USD 20,31 (+116%). Latihan: sebutkan dua tuas biaya terbesar pada PolyJet. (Kunci: tinggi Z_max tray dan volume support/purge). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Simulasi Monte Carlo multi-variabel di luar cakupan bab.</p>
+  <p>Simulasi ekonomi Monte Carlo berada di luar lingkup buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menentukan KPI harian Bab 18.</p>
+  <p>Menjadi dasar KPI Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Sibuk menawar diskon serbuk 5% saat yield tungku masih 75%.</p>
+  <p>Sibuk mencari diskon resin 3% namun membiarkan packing density ranjang MJF tetap di bawah 4%.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Total Cost of Ownership (TCO) vs CNC dan Titik Impas</h3></summary>
+  <summary><h3>E. Anggaran NRE, Desain Ulang, dan ROI Investasi</h3></summary>
 
-  <p><strong>Catatan:</strong> Membandingkan kurva biaya total terhadap volume produksi tahunan.</p>
+  <p><strong>Catatan:</strong> Menyusun kasus bisnis adopsi mesin internal dengan menghitung periode balik modal (payback period).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung volume impas N_BE antara rute BJT dan pemesinan CNC.</p>
+  <p>Menghitung payback period investasi lini MJF berdasarkan penghematan terhadap biro jasa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>PBF untuk volume rendah sangat kompleks; WAAM untuk komponen besar</li>
-    <li>BJT unggul di volume kecil-menengah sebelum skala MIM</li>
-    <li>Sertakan biaya NRE kupon kalibrasi dan setter pada BJT</li>
-    <li>Evaluasi nilai percepatan waktu kirim (time-to-market)</li>
+    <li>Hitung total penghematan tahunan (selisih harga vendor vs biaya variabel internal) dikurangi biaya tetap</li>
+    <li>Sertakan biaya pelatihan tim, ventilasi ruang, dan instalasi listrik</li>
+    <li>Perhitungkan manfaat tambahan: percepatan waktu ke pasar dan perlindungan IP</li>
+    <li>Target payback industri manufaktur aditif lazim 2–3,5 tahun</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>TCO(N) = C_NRE + N × c_var; titik impas N_BE = (C_NRE,1 - C_NRE,2) / (c_var,2 - c_var,1).</p>
+  <p>Payback Period PB = CAPEX_total / Arus_Kas_Bersih_Tahunan (tahun).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung penghematan tahunan pada volume rencana N_target &gt; N_BE.</p>
+  <p>Investasi layak dipertimbangkan jika PB &lt;= 3 tahun pada proyeksi permintaan konservatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: BJT (NRE 8.000; c_var 19) vs CNC (NRE 1.500; c_var 45) memberi N_BE = 250 unit. Latihan: hitung penghematan TCO pada N = 1.000 unit. (Kunci: USD 19.500). (Sumber: Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: total CAPEX USD 300.000 dengan arus kas penghematan bersih tahunan USD 120.000 memberi PB = 2,5 tahun. Latihan: hitung PB jika arus kas bersih turun menjadi USD 80.000/tahun. (Kunci: 3,75 tahun). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan risiko geopolitik rantai pasok secara kuantitatif.</p>
+  <p>Perhitungan NPV dan IRR multi-tahun mengikuti mata kuliah ekonomi teknik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi penutup kajian ekonomi menuju Bab 18.</p>
+  <p>Menutup kajian ekonomi sebelum peta jalan adopsi Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Melupakan biaya NRE kalibrasi awal saat membandingkan BJT terhadap CNC.</p>
+  <p>Menghitung ROI hanya dari biaya bahan tanpa memasukkan depresiasi, perawatan, dan gaji operator.</p>
 
   </details>
 
@@ -3404,195 +3404,195 @@
 <details>
 <summary><h2>Bab 18: Peta Jalan Adopsi dan Daftar Uji Kesiapan Akhir</h2></summary>
 
-<p><strong>Catatan:</strong> Menyusun transisi dari biro jasa ke lini internal, PFMEA, KPI, pelatihan tim, dan Go-Live Checklist Buku 15.</p>
+<p><strong>Catatan:</strong> Menyusun panduan transisi bertahap dari biro jasa ke fasilitas internal, KPI seri, PFMEA, dan Go-Live Checklist Buku 16.</p>
 
   <details>
-  <summary><h3>A. Model Adopsi: Biro Jasa vs Investasi Internal</h3></summary>
+  <summary><h3>A. Tahapan Adopsi: Dari Biro Jasa ke Lini Internal</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengukur kapan utilisasi internal melampaui biaya pengadaan vendor.</p>
+  <p><strong>Catatan:</strong> Mengurangi risiko belanja modal dengan membuktikan kebutuhan produk lewat vendor terlebih dahulu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung titik impas volume tahunan N_make untuk membeli sel WAAM internal.</p>
+  <p>Menentukan ambang utilisasi mesin yang membenarkan pembelian printer PolyJet atau MJF sendiri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pakai biro jasa bila utilisasi masih &lt;30–40%</li>
-    <li>Investasi internal masuk akal saat volume stabil atau IP sensitif</li>
-    <li>Pertimbangkan kesiapan SDM laser Kelas 4 dan tungku H2</li>
-    <li>Adopsi bertahap menurunkan risiko modal awal</li>
+    <li>Fase 1: uji desain dan pasar memakai biro jasa tepercaya</li>
+    <li>Fase 2: latih tim desain DfAM dan bangun perpustakaan offset CAD tervalidasi</li>
+    <li>Fase 3: beli mesin internal ketika utilisasi proyeksi &gt;50–60% dan beban kerja stabil</li>
+    <li>Fase 4: skalakan dengan menambah build unit atau stasiun finishing otomatis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>N_make = C_tetap_tahunan / (c_vendor - c_var_internal).</p>
+  <p>Rasio utilisasi proyeksi U = jam kerja dibutuhkan / kapasitas jam tahunan mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih biro jasa bila permintaan aktual &lt; 0,8 × N_make.</p>
+  <p>Tunda pembelian aset bila U &lt; 0,40 kecuali perlindungan IP atau waktu kirim &lt;24 jam bersifat mutlak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: C_tetap = USD 80.000, vendor = USD 600, internal = USD 280 memberi N_make = 250 unit/tahun. Latihan: jika permintaan 120 unit/tahun, strategi mana yang dipilih? (Kunci: biro jasa). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
+  <p>Contoh: sebuah perusahaan memesan 40 build MJF/tahun (~480 jam cetak dari 4.000 jam kapasitas → U = 12%); keputusan tepat adalah tetap memakai biro jasa. Latihan: berapa minimum build/tahun bila ingin menembus utilisasi 50% pada rata-rata 12 jam/build dan 4.000 jam/tahun? (Kunci: 167 build/tahun). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Analisis leasing keuangan perbankan tidak dibahas.</p>
+  <p>Tidak membahas opsi sewa operasi (operating lease).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggunakan tarif jam mesin Bab 17.</p>
+  <p>Memanfaatkan model biaya Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Membeli lini BJT penuh sebelum memiliki personel metalurgi sintering.</p>
+  <p>Membeli lini MJF sendiri padahal permintaan tahunan baru cukup untuk mengisi 10% kapasitas.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pilot Run dan Analisis Risiko PFMEA</h3></summary>
+  <summary><h3>B. Analisis Risiko Produksi (PFMEA) PolyJet dan MJF</h3></summary>
 
-  <p><strong>Catatan:</strong> Mengidentifikasi modus kegagalan utama sebelum produksi seri penuh.</p>
+  <p><strong>Catatan:</strong> Memetakan kegagalan khas proses polimer cetak dan tindakan pencegahannya sebelum produksi massal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung skor RPN pada PFMEA dan memprioritaskan tindakan mitigasi.</p>
+  <p>Menghitung RPN dan merancang mitigasi untuk cacat utama PolyJet dan MJF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Petakan kegagalan: delaminasi DED, nosel mampat/slumping BJT</li>
-    <li>Nilai Severity (S), Occurrence (O), dan Detection (D) skala 1–10</li>
-    <li>Prioritaskan RPN &gt;= 120 atau Severity S &gt;= 9</li>
-    <li>Tinjau ulang PFMEA setelah setiap temuan NDT pilot run</li>
+    <li>Kegagalan khas MJF: lubang sempit oval/mampat, warpage panel datar, kulit jeruk akibat serbuk tua</li>
+    <li>Kegagalan khas PolyJet: dinding tipis patah oleh waterjet, delaminasi elastomer, nozzle tersumbat</li>
+    <li>Nilai S, O, D skala 1–10; prioritaskan RPN &gt;= 120 atau S &gt;= 9</li>
+    <li>Perbarui PFMEA setelah setiap temuan pilot run</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Risk Priority Number: RPN = S × O × D.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Turunkan D lewat deteksi dini atau O lewat perbaikan proses; jangan memanipulasi S.</p>
+  <p>Fokuskan mitigasi pada penurunan Occurrence lewat perbaikan desain/parameter dan Detection lewat pemeriksaan dini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: nosel mampat BJT (S=7, O=4, D=5) → RPN 140; setelah uji semprot rutin (D=2) → RPN 56. Latihan: hitung RPN delaminasi DED (S=9, O=3, D=4). (Kunci: 108, tetap wajib ditangani karena S &gt;= 9). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
+  <p>Contoh: kegagalan 'lubang baut MJF menyempit' (S=6, O=5, D=4 → RPN 120) diturunkan dengan offset CAD +0,25 mm dan go/no-go gauge (O=2, D=2 → RPN 24). Latihan: hitung RPN untuk 'delaminasi elastomer PolyJet' dengan S=7, O=4, D=4. (Kunci: 112). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Format AIAG-VDA AP lanjutan merujuk ke standar otomotif.</p>
+  <p>Standar format AIAG-VDA AP lanjutan dirujuk ke panduan otomotif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat kontrol mutu Bab 13 dan Bab 15.</p>
+  <p>Menghubungkan kontrol kualitas Bab 12 dan K3 Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap RPN rendah berarti risiko keselamatan fatal boleh diabaikan.</p>
+  <p>Membiarkan skor risiko tinggi tanpa pemilik tindakan atau tanggal target penyelesaian.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. KPI Operasional dan Perbaikan Berkelanjutan</h3></summary>
+  <summary><h3>C. KPI Operasional Produksi Seri</h3></summary>
 
-  <p><strong>Catatan:</strong> Memantau kinerja harian lini melalui OEE, FPY, dan efisiensi bahan.</p>
+  <p><strong>Catatan:</strong> Menetapkan indikator terukur untuk memantau kesehatan harian lini PolyJet dan MJF.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung OEE sel produksi dari Availability, Performance, dan Quality.</p>
+  <p>Menghitung First-Pass Yield (FPY) dan memantau tren kepadatan kemas ranjang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pantau First-Pass Yield (FPY) pasca-cetak dan pasca-NDT</li>
-    <li>Ukur OEE printer dan tungku sintering secara terpisah</li>
-    <li>Lacak BTF aktual dan tingkat pemulihan serbuk</li>
-    <li>Tetapkan ambang pemicu audit bila FPY &lt; 92%</li>
+    <li>FPY pasca-finishing dan inspeksi dimensi (target &gt;= 95%)</li>
+    <li>Packing density rata-rata MJF (target 8–12%)</li>
+    <li>Persentase limbah support dan purge PolyJet</li>
+    <li>Ketepatan waktu pengiriman (On-Time Delivery / OTD)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>OEE = Availability × Performance × Quality.</p>
+  <p>FPY = (unit lulus inspeksi pertama / total unit dicetak) × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lakukan tinjauan tren mingguan agar pergeseran dimensi cepat tertangkap.</p>
+  <p>Lakukan evaluasi akar masalah mingguan apabila FPY turun di bawah 92%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: A=0,85, P=0,90, Q=0,96 memberi OEE = 73,4%. Latihan: hitung OEE bila Quality naik menjadi 0,99. (Kunci: 75,7%). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
+  <p>Contoh: dari 200 housing MJF satu minggu, 192 lolos inspeksi pertama tanpa perbaikan → FPY = 96%. Latihan: jika 16 unit gagal karena lubang terlalu sempit, berapa FPY baru? (Kunci: 92%). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Perancangan visualisasi ERP di luar ruang lingkup buku.</p>
+  <p>Desain dashboard BI perangkat lunak tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup umpan balik sensitivitas biaya Bab 17.</p>
+  <p>Menutup lingkaran umpan balik ekonomi Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menaikkan Performance dengan memangkas jeda pendinginan hingga merusak Quality.</p>
+  <p>Hanya mengejar jumlah build penuh per minggu tanpa memantau tingkat cacat FPY.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Kompetensi Tim Rekayasa, Operator, dan Inspektor</h3></summary>
+  <summary><h3>D. Pelatihan Kompetensi Tim Desain, Operator, dan QA</h3></summary>
 
-  <p><strong>Catatan:</strong> Memastikan seluruh shift memiliki personel tersertifikasi sebelum operasi mandiri.</p>
+  <p><strong>Catatan:</strong> Membangun keahlian internal agar kesalahan CAD dasar tidak berulang di lantai produksi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung rasio sertifikasi tim R_cert untuk otorisasi shift kedua.</p>
+  <p>Menyusun materi inti pelatihan per peran dalam tim manufaktur aditif polimer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kurikulum desainer: ASTM F3413, aturan dinding/lubang BJT, GD&amp;T</li>
-    <li>Kurikulum operator: serbuk/kawat, kalibrasi nosel, K3 Kelas D/laser</li>
-    <li>Kurikulum inspektor: Archimedes, interpretasi CT/PT/UT, log digital</li>
-    <li>Sediakan minimal satu cadangan per peran kritis</li>
+    <li>Desainer: aturan offset lubang MJF, shell 2–3 mm, snap-fit, dan ekspor 3MF multi-material</li>
+    <li>Operator: manajemen rasio 80/20 serbuk, pembersihan lampu IR, pembersihan support aman, K3 nitril/respirator</li>
+    <li>Inspektor QA: beda ukur CMM vs kaliper pada MJF, uji shore/tarik, dan uji IP</li>
+    <li>Sertifikasi internal wajib sebelum akses penuh mesin produksi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>R_cert = (jumlah personel lulus / total personel bertugas) × 100%.</p>
+  <p>Rasio kesiapan personel R_cert = (personel lulus / total personel) × 100%.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat rilis shift mandiri: R_cert = 100%.</p>
+  <p>Pertahankan R_cert = 100% dan minimal satu personel cadangan terlatih di tiap shift.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 3 operator + 1 teknisi lulus dari kebutuhan 6 personel memberi R_cert = 66,7%. Latihan: berapa personel tambahan harus dilatih? (Kunci: 2 personel: 1 operator dan 1 teknisi tungku). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites).</p>
+  <p>Contoh: 1 shift membutuhkan 2 operator dan 1 inspektor; bila seluruhnya lulus uji K3 dan SOP, R_cert = 100% dan lini siap jalan. Latihan: sebutkan dua topik wajib untuk pelatihan desainer MJF pemula. (Kunci: offset kompensasi lubang CAD dan aturan shelling/rusuk pengaku). (Sumber: RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Sertifikasi akademik universitas merujuk ke lembaga pendidikan.</p>
+  <p>Kurikulum akademik formal mengacu pada institusi pendidikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengamankan kepatuhan K3 Bab 15.</p>
+  <p>Menjamin kepatuhan K3 Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Melatih operator menekan tombol cetak tanpa memahami risiko debu ledak atau H2.</p>
+  <p>Mengizinkan operator baru mengoperasikan bak pelarut atau vapor smoothing tanpa pelatihan K3.</p>
 
   </details>
 
   <details>
   <summary><h3>E. Daftar Uji Kesiapan Akhir Produksi (Go-Live Checklist)</h3></summary>
 
-  <p><strong>Catatan:</strong> Gerbang akhir penutup Buku 15 sebelum rilis produksi seri penuh.</p>
+  <p><strong>Catatan:</strong> Gerbang verifikasi akhir penutup Buku 16 sebelum rilis produksi seri penuh PolyJet dan MJF.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengambil keputusan Go-Live berdasarkan kelulusan lima kelompok checklist.</p>
+  <p>Mengambil keputusan Go-Live berdasarkan kelulusan lima kelompok kesiapan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Bebas tumpang tindih dengan PBF (Buku 14) dan pengecoran (Buku 32)</li>
-    <li>Lulus IQ/OQ/PQ, Cpk &gt;= 1,33, dan kelengkapan D_trace = 100%</li>
-    <li>K3 tuntas: pemadam Kelas D, interlock laser, sensor O2/H2 terkalibrasi</li>
-    <li>Ekonomi tervalidasi: biaya per unit dan jadwal tungku/CNC aman</li>
+    <li>Batas cakupan terjaga bersih dari PBF logam (Buku 14), DED/BJT (Buku 15), kimia resin, dan elektronika cetak</li>
+    <li>File CAD beku dengan offset lubang, toleransi realistis (bukan ISO 2768), dan status finishing jelas</li>
+    <li>Mutu terbukti: Cpk &gt;= 1,33, uji kupon saksi/watertightness lulus, dan AQL disepakati</li>
+    <li>K3 dan ekonomi tuntas: APD/ventilasi/limbah B3 aktif serta model biaya unit tervalidasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Lima kelompok gerbang: Desain, Proses, Mutu/NDT, K3, dan Ekonomi.</p>
+  <p>Lima kelompok gerbang: Desain, Proses, Mutu, K3, dan Ekonomi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunda Go-Live bila ada satu pun butir K3 atau NDT kritis yang belum terverifikasi.</p>
+  <p>Tahan rilis produksi seri bila ada satu butir K3 kritis atau dokumen mutu utama yang belum tuntas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: meski Cpk = 1,45 dan rho_rel = 97,8%, kalibrasi sensor O2 tungku H2 yang tertunda membuat Go-Live ditahan sementara. Latihan: sebutkan 3 bukti kunci penentu kelulusan mutu. (Kunci: laporan Archimedes/NDT, Cp/Cpk dimensi kritis, dan paket D_trace lengkap). (Sumber: ISO/ASTM 52920, Qualification principles — Industrial additive manufacturing sites; ASTM F3187-16(2023), Standard Guide for Directed Energy Deposition of Metals; Literatur Metal Binder Jetting (ER-147 / ResearchGate 2025), Green Strength, Debinding &amp; Sintering).</p>
+  <p>Contoh: housing IoT MJF telah lulus Cpk = 1,42 dan uji IP67, namun gambar teknik belum mencantumkan keterangan apakah toleransi berlaku sebelum atau sesudah vapor smoothing. Status: tunda rilis hingga gambar direvisi. Latihan: sebutkan satu alasan utama mengapa ISO 2768-m tidak boleh ditempel polos di gambar MJF PA12. (Kunci: memicu ekspektasi kerataan/toleransi logam yang mustahil dicapai as-printed serbuk PA12). (Sumber: ISO/ASTM 52900:2021 (dikonfirmasi 2025), Additive manufacturing — Fundamentals and vocabulary; RapidMade / HP MJF PA12 As-Printed Tolerance Analysis (2025–2026) &amp; Makerly PA12 Material Analysis; Stratasys (2025), PolyJet Systems and Materials Overview (br_pj_systems-materials-overview_0625a)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Menutup Buku 15 dan merujuk produksi multi-material/MJF ke Buku 16.</p>
+  <p>Menutup Buku 16 untuk seri Manufaktur Aditif dan Pencetakan 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyerahkan tongkat estafet pembahasan ke Buku 16.</p>
+  <p>Melengkapi rangkaian Buku 14 (PBF logam) dan Buku 15 (DED &amp; BJT).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Melewatkan kalibrasi K3 demi mengejar tenggat pengiriman batch pertama.</p>
+  <p>Merilis kontrak produksi ribuan unit sebelum memvalidasi sampel seri pertama dari vendor atau lini internal.</p>
 
   </details>
 
