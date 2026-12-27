@@ -21,7 +21,7 @@
   <p>Pembaca mampu memahami mekanisme billet didorong melewati lubang cetakan (die).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Prinsip ekstrusi sebagai pembentukan profil berpenampang konstan: memastikan pembaca mampu memahami mekanisme billet didorong melewati lubang cetakan (die).</li><li>Fokus prosedur (3 langkah): Evaluasi rasio ekstrusi $r_x = A_0 / A_f$.</li><li>Batasan pembahasan: Tidak membahas proses tempa diskrit (Buku 35) maupun ekstrusi plastik (Buku 81).</li></ul>
+  <ul><li>Mekanisme inti prinsip ekstrusi sebagai pembentukan profil berpenampang konstan: Ekstrusi mendorong billet logam padat melalui lubang die bergeometri tertentu sehingga menghasilkan produk panjang berpenampang seragam seperti profil kusen aluminium, pipa, atau batang.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas prinsip ekstrusi sebagai pembentukan profil berpenampang konstan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mendesain profil dengan rasio ekstrusi terlalu besar hingga melampaui kapasitas tonase press.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ekstrusi mendorong billet logam padat melalui lubang die bergeometri tertentu sehingga menghasilkan produk panjang berpenampang seragam seperti profil kusen aluminium, pipa, atau batang.</p>
@@ -36,7 +36,7 @@
   <p>Tidak membahas proses tempa diskrit (Buku 35) maupun ekstrusi plastik (Buku 81).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab pembuka ini menyiapkan pijakan teknis langsung menuju <em>Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Subbab pembuka ini menyiapkan landasan teknis langsung menuju <em>Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mendesain profil dengan rasio ekstrusi terlalu besar hingga melampaui kapasitas tonase press.</p>
@@ -53,7 +53,7 @@
   <p>Pembaca mampu memahami reduksi tebal kontinu di antara dua rol berputar berlawanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang: memastikan pembaca mampu memahami reduksi tebal kontinu di antara dua rol berputar berlawanan.</li><li>Fokus prosedur (3 langkah): Hitung draft $d = h_0 - h_f$.</li><li>Batasan pembahasan: Tidak membahas pemrosesan lembaran lanjutan deep drawing (Buku 37).</li></ul>
+  <ul><li>Mekanisme inti prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang: Pengerolan menjepit logam di celah rol (roll gap) hingga tebal berkurang dari $h_0$ ke $h_f$ melalui gaya tekan dan gesekan tarik yang menarik benda kerja maju.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menetapkan reduksi tebal melebihi batas $d_{\text{maks}}$ sehingga benda kerja hanya selip di mulut rol.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pengerolan menjepit logam di celah rol (roll gap) hingga tebal berkurang dari $h_0$ ke $h_f$ melalui gaya tekan dan gesekan tarik yang menarik benda kerja maju.</p>
@@ -68,7 +68,7 @@
   <p>Tidak membahas pemrosesan lembaran lanjutan deep drawing (Buku 37).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Prinsip ekstrusi sebagai pembentukan profil berpenampang konstan</em>, subbab ini menjadi fondasi langsung untuk <em>Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip ekstrusi sebagai pembentukan profil berpenampang konstan</em> dengan penerapan di <em>Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menetapkan reduksi tebal melebihi batas $d_{\text{maks}}$ sehingga benda kerja hanya selip di mulut rol.</p>
@@ -85,7 +85,7 @@
   <p>Pembaca mampu memilih jenis ekstrusi berdasarkan rugi gesekan kontainer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect): memastikan pembaca mampu memilih jenis ekstrusi berdasarkan rugi gesekan kontainer.</li><li>Fokus prosedur (3 langkah): Pertimbangkan keterbatasan geometri penampang berongga pada die bergerak.</li><li>Batasan pembahasan: Tidak mencakup ekstrusi hidrostatik cairan bertekanan.</li></ul>
+  <ul><li>Mekanisme inti perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect): Pada ekstrusi langsung, billet bergeser sepanjang dinding kontainer sehingga gaya awal tinggi.</li><li>Variabel dan hubungan kendali: pada ekstrusi tidak langsung, die bergerak masuk ke billet diam sehingga gesekan dinding kontainer nol.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menggunakan perhitungan gaya indirect untuk press direct panjang sehingga mesin berhenti di awal langkah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada ekstrusi langsung, billet bergeser sepanjang dinding kontainer sehingga gaya awal tinggi; pada ekstrusi tidak langsung, die bergerak masuk ke billet diam sehingga gesekan dinding kontainer nol.</p>
@@ -100,7 +100,7 @@
   <p>Tidak mencakup ekstrusi hidrostatik cairan bertekanan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang</em>, subbab ini menjadi fondasi langsung untuk <em>Peran suhu kerja: panas vs hangat vs dingin</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Prinsip pengerolan (rolling) untuk pelat, lembaran, dan batang</em> agar siap dipakai pada analisis <em>Peran suhu kerja: panas vs hangat vs dingin</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan perhitungan gaya indirect untuk press direct panjang sehingga mesin berhenti di awal langkah.</p>
@@ -117,7 +117,7 @@
   <p>Pembaca mampu menyeimbangkan kebutuhan gaya tekan terhadap akurasi dimensi dan permukaan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Peran suhu kerja: panas vs hangat vs dingin: memastikan pembaca mampu menyeimbangkan kebutuhan gaya tekan terhadap akurasi dimensi dan permukaan.</li><li>Fokus prosedur (3 langkah): Pilih proses panas untuk billet besar dan reduksi ekstrem.</li><li>Batasan pembahasan: Tidak mengulas diagram fasa aluminium-silikon.</li></ul>
+  <ul><li>Mekanisme inti peran suhu kerja: panas vs hangat vs dingin: Ekstrusi dan pengerolan panas memakai billet di atas suhu rekristalisasi agar gaya tekan rendah.</li><li>Variabel dan hubungan kendali: proses dingin menghasilkan toleransi ketat, permukaan mengilap, serta penguatan regangan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mencoba mengerol dingin pelat tebal baja karbon rendah dalam satu lintasan tanpa tahap panas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ekstrusi dan pengerolan panas memakai billet di atas suhu rekristalisasi agar gaya tekan rendah; proses dingin menghasilkan toleransi ketat, permukaan mengilap, serta penguatan regangan.</p>
@@ -132,7 +132,7 @@
   <p>Tidak mengulas diagram fasa aluminium-silikon.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect)</em>, subbab ini menjadi fondasi langsung untuk <em>Produk utama industri dan posisi dalam rantai manufaktur</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Perbedaan ekstrusi langsung (direct) vs tidak langsung (indirect)</em> utuh, parameter di sini diteruskan ke <em>Produk utama industri dan posisi dalam rantai manufaktur</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba mengerol dingin pelat tebal baja karbon rendah dalam satu lintasan tanpa tahap panas.</p>
@@ -149,7 +149,7 @@
   <p>Pembaca mampu memetakan hasil ekstrusi, rolling, cold heading, dan ring rolling.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Produk utama industri dan posisi dalam rantai manufaktur: memastikan pembaca mampu memetakan hasil ekstrusi, rolling, cold heading, dan ring rolling.</li><li>Fokus prosedur (3 langkah): Pertimbangkan volume produksi tahunan.</li><li>Batasan pembahasan: Bab ini memetakan aplikasi industri proses deformasi bulk tanpa membahas detail desain cetakan penarikan lembaran dalam (Buku 37).</li></ul>
+  <ul><li>Mekanisme inti produk utama industri dan posisi dalam rantai manufaktur: Ekstrusi menghasilkan kusen, heatsink, dan pipa mulus.</li><li>Variabel dan hubungan kendali: rolling menghasilkan pelat, koil, baja kanal I/H.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memilih pembubutan batang padat untuk jutaan baut sehingga biaya dan limbah serpih melonjak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ekstrusi menghasilkan kusen, heatsink, dan pipa mulus; rolling menghasilkan pelat, koil, baja kanal I/H; cold heading membuat baut/paku; ring rolling menghasilkan cincin bantalan dan flensa besar.</p>
@@ -158,13 +158,13 @@
   <p>1. Cocokkan bentuk produk (penampang konstan, pelat tipis, kepala baut, cincin) dengan proses yang paling tepat; 2. Pertimbangkan volume produksi tahunan; 3. Evaluasi kebutuhan finishing lanjutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu pabrik memproduksi $10.000$ baut M10 per jam. Proses mana yang paling ekonomis? <em>Kunci singkat:</em> Cold heading kecepatan tinggi, bukan pembubutan CNC satu per satu.</p>
+  <p>Sebuah flensa turbin baja berdiameter luar $800\text{ mm}$ dan diameter dalam $600\text{ mm}$ dibuat dengan <em>ring rolling</em> (penghematan bahan sekitar $35\%$ dibanding pemotongan pelat padat). Jika massa cincin jadi $120\text{ kg}$, berapa massa pelat padat awal yang dibutuhkan bila $35\%$ terbuang sebagai skrap tengah? <em>Kunci singkat:</em> $120 / (1 - 0{,}35) \approx 184{,}6\text{ kg}$ (hemat $64{,}6\text{ kg}$ baja per unit). <em>Latihan:</em> Hitung penghematan total untuk batch $200$ cincin.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bab ini memetakan aplikasi industri proses deformasi bulk tanpa membahas detail desain cetakan penarikan lembaran dalam (Buku 37).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Peran suhu kerja: panas vs hangat vs dingin</em>, subbab ini menjadi fondasi langsung untuk <em>Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Peran suhu kerja: panas vs hangat vs dingin</em> dan mendasari keputusan pada <em>Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih pembubutan batang padat untuk jutaan baut sehingga biaya dan limbah serpih melonjak.</p>
@@ -188,7 +188,7 @@
   <p>Pembaca mampu menghitung tingkat deformasi untuk profil sederhana maupun rumit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$): memastikan pembaca mampu menghitung tingkat deformasi untuk profil sederhana maupun rumit.</li><li>Fokus prosedur (3 langkah): Bandingkan dengan keliling lingkaran berluas sama ($C_c = 2\sqrt{\pi A_f}$).</li><li>Batasan pembahasan: Tidak membahas optimasi CAD aliran die.</li></ul>
+  <ul><li>Mekanisme inti rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($k_x$): Rasio ekstrusi $r_x = A_0 / A_f$ menghasilkan regangan ideal $\varepsilon = \ln(r_x)$, yang kemudian dikoreksi faktor bentuk profil $K_x = 0{,}98 + 0{,}02 (C_x / C_c)^{2{,}25}$ berdasarkan rasio keliling.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($k_x$).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menganggap profil bersirip tipis heatsink membutuhkan gaya sama persis dengan batang bulat berluas sama.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio ekstrusi $r_x = A_0 / A_f$ menghasilkan regangan ideal $\varepsilon = \ln(r_x)$, yang kemudian dikoreksi faktor bentuk profil $K_x = 0{,}98 + 0{,}02 (C_x / C_c)^{2{,}25}$ berdasarkan rasio keliling.</p>
@@ -203,7 +203,7 @@
   <p>Tidak membahas optimasi CAD aliran die.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Produk utama industri dan posisi dalam rantai manufaktur</em>, subbab ini menjadi fondasi langsung untuk <em>Persamaan gaya ekstrusi langsung (Johnson formula)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Produk utama industri dan posisi dalam rantai manufaktur</em>, uraian ini membuka jalan menuju <em>Persamaan gaya ekstrusi langsung (Johnson formula)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap profil bersirip tipis heatsink membutuhkan gaya sama persis dengan batang bulat berluas sama.</p>
@@ -220,7 +220,7 @@
   <p>Pembaca mampu memperkirakan kapasitas press termasuk gesekan dinding kontainer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Persamaan gaya ekstrusi langsung (Johnson formula): memastikan pembaca mampu memperkirakan kapasitas press termasuk gesekan dinding kontainer.</li><li>Fokus prosedur (3 langkah): Tambahkan suku gesek $2L/D_0$.</li><li>Batasan pembahasan: Tidak mencakup pemodelan FEM tiga dimensi.</li></ul>
+  <ul><li>Mekanisme inti persamaan gaya ekstrusi langsung (johnson formula): Gaya ekstrusi langsung didekati oleh $F = K_x A_0 \bar{Y}_f (\varepsilon_x + \frac{2L}{D_0})$, di mana suku $2L/D_0$ merepresentasikan beban gesekan panjang billet $L$ di dalam kontainer diameter $D_0$.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas persamaan gaya ekstrusi langsung (johnson formula).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menghitung gaya press memakai panjang billet akhir alih-alih panjang billet awal saat gaya puncak terjadi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gaya ekstrusi langsung didekati oleh $F = K_x A_0 \bar{Y}_f (\varepsilon_x + \frac{2L}{D_0})$, di mana suku $2L/D_0$ merepresentasikan beban gesekan panjang billet $L$ di dalam kontainer diameter $D_0$.</p>
@@ -235,7 +235,7 @@
   <p>Tidak mencakup pemodelan FEM tiga dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$)</em>, subbab ini menjadi fondasi langsung untuk <em>Kecepatan ram vs kecepatan keluar profil (kekekalan volume)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Rasio ekstrusi ($r_x$), regangan sejati, dan faktor bentuk ($K_x$)</em> dengan penerapan di <em>Kecepatan ram vs kecepatan keluar profil (kekekalan volume)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghitung gaya press memakai panjang billet akhir alih-alih panjang billet awal saat gaya puncak terjadi.</p>
@@ -252,7 +252,7 @@
   <p>Pembaca mampu mencegah overheating permukaan profil akibat kecepatan keluar terlalu tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Kecepatan ram vs kecepatan keluar profil (kekekalan volume): memastikan pembaca mampu mencegah overheating permukaan profil akibat kecepatan keluar terlalu tinggi.</li><li>Fokus prosedur (3 langkah): Bagi dengan $r_x$ untuk mendapatkan kecepatan ram $v_0$.</li><li>Batasan pembahasan: Tidak membahas kontrol PID kecepatan press.</li></ul>
+  <ul><li>Mekanisme inti kecepatan ram vs kecepatan keluar profil (kekekalan volume): Berdasarkan kekekalan laju volume ($A_0 v_0 = A_f v_f$), kecepatan profil keluar dari die berbanding lurus dengan rasio ekstrusi: $v_f = r_x \cdot v_0$.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas kecepatan ram vs kecepatan keluar profil (kekekalan volume).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menyetel kecepatan ram tinggi pada profil tipis hingga profil keluar melampaui batas suhu dan retak (hot shortness).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Berdasarkan kekekalan laju volume ($A_0 v_0 = A_f v_f$), kecepatan profil keluar dari die berbanding lurus dengan rasio ekstrusi: $v_f = r_x \cdot v_0$.</p>
@@ -267,7 +267,7 @@
   <p>Tidak membahas kontrol PID kecepatan press.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Persamaan gaya ekstrusi langsung (Johnson formula)</em>, subbab ini menjadi fondasi langsung untuk <em>Aliran logam, zona mati (dead metal zone), dan butt discard</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Persamaan gaya ekstrusi langsung (Johnson formula)</em> agar siap dipakai pada analisis <em>Aliran logam, zona mati (dead metal zone), dan butt discard</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyetel kecepatan ram tinggi pada profil tipis hingga profil keluar melampaui batas suhu dan retak (hot shortness).</p>
@@ -284,7 +284,7 @@
   <p>Pembaca mampu memahami mengapa ujung belakang billet selalu disisakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Aliran logam, zona mati (dead metal zone), dan butt discard: memastikan pembaca mampu memahami mengapa ujung belakang billet selalu disisakan.</li><li>Fokus prosedur (3 langkah): Potong butt bersih setelah tiap siklus sebelum memuat billet baru.</li><li>Batasan pembahasan: Tidak membahas die sudut kerucut ekstrusi tembaga.</li></ul>
+  <ul><li>Mekanisme inti aliran logam, zona mati (dead metal zone), dan butt discard: Di sudut antara kontainer dan cetakan datar terbentuk zona mati logam tak bergerak.</li><li>Variabel dan hubungan kendali: bagian akhir billet (butt discard) harus disisakan agar oksida kulit tidak tersedot masuk ke produk jadi.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mendorong ram hingga terlalu tipis mendekati die demi menghemat bahan sehingga kerak oksida merusak profil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Di sudut antara kontainer dan cetakan datar terbentuk zona mati logam tak bergerak; bagian akhir billet (butt discard) harus disisakan agar oksida kulit tidak tersedot masuk ke produk jadi.</p>
@@ -299,7 +299,7 @@
   <p>Tidak membahas die sudut kerucut ekstrusi tembaga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Kecepatan ram vs kecepatan keluar profil (kekekalan volume)</em>, subbab ini menjadi fondasi langsung untuk <em>Ekstrusi profil berongga memakai porthole / bridge die</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Kecepatan ram vs kecepatan keluar profil (kekekalan volume)</em> utuh, parameter di sini diteruskan ke <em>Ekstrusi profil berongga memakai porthole / bridge die</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mendorong ram hingga terlalu tipis mendekati die demi menghemat bahan sehingga kerak oksida merusak profil.</p>
@@ -316,7 +316,7 @@
   <p>Pembaca mampu membentuk pipa dan rangka persegi berongga aluminium tanpa mandrel panjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Ekstrusi profil berongga memakai porthole / bridge die: memastikan pembaca mampu membentuk pipa dan rangka persegi berongga aluminium tanpa mandrel panjang.</li><li>Fokus prosedur (3 langkah): Hindari kontaminasi pelumas di dalam porthole.</li><li>Batasan pembahasan: Tidak membahas desain aliran ruang las berbasis CFD.</li></ul>
+  <ul><li>Mekanisme inti ekstrusi profil berongga memakai porthole / bridge die: Pada porthole die, aliran logam panas terbelah melewati beberapa saluran penyangga lalu menyatu kembali (solid-state weld) di dalam ruang las (welding chamber) bertekanan tinggi sebelum keluar membentuk rongga.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas ekstrusi profil berongga memakai porthole / bridge die.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memberikan pelumas grafit di dalam saluran porthole die sehingga sambungan las internal gagal menyatu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada porthole die, aliran logam panas terbelah melewati beberapa saluran penyangga lalu menyatu kembali (solid-state weld) di dalam ruang las (welding chamber) bertekanan tinggi sebelum keluar membentuk rongga.</p>
@@ -331,7 +331,7 @@
   <p>Tidak membahas desain aliran ruang las berbasis CFD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Aliran logam, zona mati (dead metal zone), dan butt discard</em>, subbab ini menjadi fondasi langsung untuk <em>Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Aliran logam, zona mati (dead metal zone), dan butt discard</em> dan mendasari keputusan pada <em>Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memberikan pelumas grafit di dalam saluran porthole die sehingga sambungan las internal gagal menyatu.</p>
@@ -355,7 +355,7 @@
   <p>Pembaca mampu mengoptimalkan sifat mekanik langsung di run-out table.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar: memastikan pembaca mampu mengoptimalkan sifat mekanik langsung di run-out table.</li><li>Fokus prosedur (3 langkah): Dinginkan cepat melewati zona kritis agar presipitat tidak mengendap kasar.</li><li>Batasan pembahasan: Tidak membahas proses anodisasi warna kusen aluminium.</li></ul>
+  <ul><li>Mekanisme inti ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar: Paduan Al 6061/6063 mudah diekstrusi pada $450$–$500^\circ\text{C}$ memakai die baja H13.</li><li>Variabel dan hubungan kendali: pendinginan udara paksa atau kabut air tepat di luar die berfungsi sebagai quench awal menuju penuaan T5/T6.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membiarkan profil Al 6063 mendingin lambat di udara diam lalu berharap kekerasan T5 tercapai penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Paduan Al 6061/6063 mudah diekstrusi pada $450$–$500^\circ\text{C}$ memakai die baja H13; pendinginan udara paksa atau kabut air tepat di luar die berfungsi sebagai quench awal menuju penuaan T5/T6.</p>
@@ -370,7 +370,7 @@
   <p>Tidak membahas proses anodisasi warna kusen aluminium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Ekstrusi profil berongga memakai porthole / bridge die</em>, subbab ini menjadi fondasi langsung untuk <em>Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Ekstrusi profil berongga memakai porthole / bridge die</em>, uraian ini membuka jalan menuju <em>Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan profil Al 6063 mendingin lambat di udara diam lalu berharap kekerasan T5 tercapai penuh.</p>
@@ -387,7 +387,7 @@
   <p>Pembaca mampu mengatasi suhu tinggi $1150$–$1250^\circ\text{C}$ yang cepat merusak die.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet): memastikan pembaca mampu mengatasi suhu tinggi $1150$–$1250^\circ\text{C}$ yang cepat merusak die.</li><li>Fokus prosedur (3 langkah): Lapisi permukaan luar dengan bubuk kaca sebelum masuk kontainer.</li><li>Batasan pembahasan: Tidak mencakup spesifikasi kimia serbuk kaca industri.</li></ul>
+  <ul><li>Mekanisme inti ekstrusi panas baja menggunakan pelumas kaca cair (sejournet): Karena baja jauh lebih keras dan panas daripada aluminium, proses Sejournet menempatkan bantalan kaca tipis di depan die yang meleleh membentuk lapisan pelumas dan isolator termal kontinu.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas ekstrusi panas baja menggunakan pelumas kaca cair (sejournet).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengekstrusi baja karbon panas menggunakan pelumas oli biasa yang langsung terbakar dan membuat die macet.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena baja jauh lebih keras dan panas daripada aluminium, proses Sejournet menempatkan bantalan kaca tipis di depan die yang meleleh membentuk lapisan pelumas dan isolator termal kontinu.</p>
@@ -402,7 +402,7 @@
   <p>Tidak mencakup spesifikasi kimia serbuk kaca industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar</em>, subbab ini menjadi fondasi langsung untuk <em>Perancangan bearing length die untuk menyeimbangkan aliran profil</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Ekstrusi aluminium (seri 6xxx) dan pendinginan kuench di garis keluar</em> dengan penerapan di <em>Perancangan bearing length die untuk menyeimbangkan aliran profil</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengekstrusi baja karbon panas menggunakan pelumas oli biasa yang langsung terbakar dan membuat die macet.</p>
@@ -419,7 +419,7 @@
   <p>Pembaca mampu membuat dinding tipis dan tebal keluar dengan kecepatan sama lurus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Perancangan bearing length die untuk menyeimbangkan aliran profil: memastikan pembaca mampu membuat dinding tipis dan tebal keluar dengan kecepatan sama lurus.</li><li>Fokus prosedur (3 langkah): Beri bearing length lebih panjang pada zona tebal.</li><li>Batasan pembahasan: Tidak mencakup koreksi die memakai mesin EDM kawat.</li></ul>
+  <ul><li>Mekanisme inti perancangan bearing length die untuk menyeimbangkan aliran profil: Logam selalu mengalir lebih cepat melalui celah tebal daripada celah tipis.</li><li>Variabel dan hubungan kendali: desainer die memperpanjang permukaan gesek (bearing length) di bagian tebal untuk memperlambatnya agar profil tidak melengkung.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membuat bearing length seragam di seluruh keliling profil tak simetris sehingga profil melenting keluar die.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Logam selalu mengalir lebih cepat melalui celah tebal daripada celah tipis; desainer die memperpanjang permukaan gesek (bearing length) di bagian tebal untuk memperlambatnya agar profil tidak melengkung.</p>
@@ -434,7 +434,7 @@
   <p>Tidak mencakup koreksi die memakai mesin EDM kawat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet)</em>, subbab ini menjadi fondasi langsung untuk <em>Stretching (peregangan pelurusan) pasca-ekstrusi</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Ekstrusi panas baja menggunakan pelumas kaca cair (Sejournet)</em> agar siap dipakai pada analisis <em>Stretching (peregangan pelurusan) pasca-ekstrusi</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat bearing length seragam di seluruh keliling profil tak simetris sehingga profil melenting keluar die.</p>
@@ -451,7 +451,7 @@
   <p>Pembaca mampu meluruskan profil panjang sekaligus menghilangkan tegangan sisa termal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Stretching (peregangan pelurusan) pasca-ekstrusi: memastikan pembaca mampu meluruskan profil panjang sekaligus menghilangkan tegangan sisa termal.</li><li>Fokus prosedur (3 langkah): Tarik hingga regangan permanen $1$–$2\%$.</li><li>Batasan pembahasan: Tidak membahas penuaan oven otomatis.</li></ul>
+  <ul><li>Mekanisme inti stretching (peregangan pelurusan) pasca-ekstrusi: Setelah mendingin di run-out table, profil aluminium ditarik sedikit melewati batas luluhnya ($0{,}5$–$2\%$ regangan) untuk meluruskan puntiran dan menstabilkan bentuk sebelum dipotong sesuai panjang jual.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas stretching (peregangan pelurusan) pasca-ekstrusi.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melakukan stretching melebihi $3\%$ hingga ukuran penampang profil mengecil keluar batas toleransi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah mendingin di run-out table, profil aluminium ditarik sedikit melewati batas luluhnya ($0{,}5$–$2\%$ regangan) untuk meluruskan puntiran dan menstabilkan bentuk sebelum dipotong sesuai panjang jual.</p>
@@ -466,7 +466,7 @@
   <p>Tidak membahas penuaan oven otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perancangan bearing length die untuk menyeimbangkan aliran profil</em>, subbab ini menjadi fondasi langsung untuk <em>Penanganan cacat ekstrusi: surface cracking, piping, dan center burst</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Perancangan bearing length die untuk menyeimbangkan aliran profil</em> utuh, parameter di sini diteruskan ke <em>Penanganan cacat ekstrusi: surface cracking, piping, dan center burst</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melakukan stretching melebihi $3\%$ hingga ukuran penampang profil mengecil keluar batas toleransi.</p>
@@ -483,7 +483,7 @@
   <p>Pembaca mampu mendiagnosis penyebab retak permukaan dan rongga tengah profil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Penanganan cacat ekstrusi: surface cracking, piping, dan center burst: memastikan pembaca mampu mendiagnosis penyebab retak permukaan dan rongga tengah profil.</li><li>Fokus prosedur (3 langkah): Tingkatkan panjang butt discard bila ditemukan piping.</li><li>Batasan pembahasan: Tidak mencakup inspeksi arus pusar (eddy current) otomatis.</li></ul>
+  <ul><li>Mekanisme inti penanganan cacat ekstrusi: surface cracking, piping, dan center burst: Surface cracking (fir-tree) muncul akibat suhu dan kecepatan berlebih.</li><li>Variabel dan hubungan kendali: piping (lubang tengah ekor) muncul saat oksida tertarik masuk karena ram didorong terlalu dekat die.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menaikkan suhu tungku saat melihat retak panas di permukaan sehingga masalah justru makin parah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Surface cracking (fir-tree) muncul akibat suhu dan kecepatan berlebih; piping (lubang tengah ekor) muncul saat oksida tertarik masuk karena ram didorong terlalu dekat die; internal cracking muncul akibat regangan tarik pusat.</p>
@@ -498,7 +498,7 @@
   <p>Tidak mencakup inspeksi arus pusar (eddy current) otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Stretching (peregangan pelurusan) pasca-ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Stretching (peregangan pelurusan) pasca-ekstrusi</em> dan mendasari keputusan pada <em>Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menaikkan suhu tungku saat melihat retak panas di permukaan sehingga masalah justru makin parah.</p>
@@ -522,7 +522,7 @@
   <p>Pembaca mampu membentuk kepala baut tanpa pemotongan dan tanpa limbah serpih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup: memastikan pembaca mampu membentuk kepala baut tanpa pemotongan dan tanpa limbah serpih.</li><li>Fokus prosedur (3 langkah): Gunakan 2 atau 3 pukulan bertahap untuk kepala baut lebar.</li><li>Batasan pembahasan: Tidak membahas proses penggulungan ulir (thread rolling) rinci.</li></ul>
+  <ul><li>Mekanisme inti prinsip cold heading berkecepatan tinggi untuk baut dan sekrup: Cold heading mengumpankan kawat logam dingin, memotong slug pendek, lalu memukulnya dalam beberapa tahap cetakan tertutup (upsetting) hingga kepala baut terbentuk dengan aliran butir kontinu.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas prinsip cold heading berkecepatan tinggi untuk baut dan sekrup.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memaksa kepala baut besar dibentuk satu pukulan sehingga kawat tertekuk miring membentuk cacat lipatan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Cold heading mengumpankan kawat logam dingin, memotong slug pendek, lalu memukulnya dalam beberapa tahap cetakan tertutup (upsetting) hingga kepala baut terbentuk dengan aliran butir kontinu.</p>
@@ -537,7 +537,7 @@
   <p>Tidak membahas proses penggulungan ulir (thread rolling) rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penanganan cacat ekstrusi: surface cracking, piping, dan center burst</em>, subbab ini menjadi fondasi langsung untuk <em>Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Penanganan cacat ekstrusi: surface cracking, piping, dan center burst</em>, uraian ini membuka jalan menuju <em>Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memaksa kepala baut besar dibentuk satu pukulan sehingga kawat tertekuk miring membentuk cacat lipatan.</p>
@@ -554,7 +554,7 @@
   <p>Pembaca mampu menghasilkan dinding tipis berkecepatan sangat tinggi dalam satu pukulan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng: memastikan pembaca mampu menghasilkan dinding tipis berkecepatan sangat tinggi dalam satu pukulan.</li><li>Fokus prosedur (3 langkah): Pastikan keselarasan konsentris punch-die sangat ketat agar dinding seragam.</li><li>Batasan pembahasan: Tidak mencakup pelapisan lak interior kaleng minuman.</li></ul>
+  <ul><li>Mekanisme inti mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng: Impact extrusion memukul slug logam lunak (aluminium, timah, seng) secara cepat menggunakan punch sehingga logam mengalir tajam ke belakang (backward) menyusuri celah punch dan die membentuk tabung.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menggunakan slug yang tidak terpusat sehingga satu sisi dinding tabung sangat tipis dan sisi lain tebal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Impact extrusion memukul slug logam lunak (aluminium, timah, seng) secara cepat menggunakan punch sehingga logam mengalir tajam ke belakang (backward) menyusuri celah punch dan die membentuk tabung.</p>
@@ -569,7 +569,7 @@
   <p>Tidak mencakup pelapisan lak interior kaleng minuman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup</em>, subbab ini menjadi fondasi langsung untuk <em>Cold extrusion maju (forward) untuk poros bertingkat</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip cold heading berkecepatan tinggi untuk baut dan sekrup</em> dengan penerapan di <em>Cold extrusion maju (forward) untuk poros bertingkat</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan slug yang tidak terpusat sehingga satu sisi dinding tabung sangat tipis dan sisi lain tebal.</p>
@@ -586,7 +586,7 @@
   <p>Pembaca mampu mengecilkan diameter batang sambil menguatkan permukaan melalui pengerasan regangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Cold extrusion maju (forward) untuk poros bertingkat: memastikan pembaca mampu mengecilkan diameter batang sambil menguatkan permukaan melalui pengerasan regangan.</li><li>Fokus prosedur (3 langkah): Lakukan pelapisan fosfat-sabun (zinc phosphate) untuk menahan tekanan ekstrem.</li><li>Batasan pembahasan: Tidak membahas desain cincin penguat die (shrink ring).</li></ul>
+  <ul><li>Mekanisme inti cold extrusion maju (forward) untuk poros bertingkat: Forward cold extrusion mendorong slug padat melewati die meruncing untuk membuat poros transmisi atau as roda berdimensi akurat dan halus tanpa perlu bubut berat.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas cold extrusion maju (forward) untuk poros bertingkat.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengekstrusi dingin baja paduan tanpa lapisan fosfat sehingga logam langsung menempel (galling) pada die.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Forward cold extrusion mendorong slug padat melewati die meruncing untuk membuat poros transmisi atau as roda berdimensi akurat dan halus tanpa perlu bubut berat.</p>
@@ -601,7 +601,7 @@
   <p>Tidak membahas desain cincin penguat die (shrink ring).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng</em>, subbab ini menjadi fondasi langsung untuk <em>Peran penggulungan ulir (thread rolling) pasca-cold heading</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Mengapa ekstrusi impak ideal untuk tabung aluminium dan kaleng</em> agar siap dipakai pada analisis <em>Peran penggulungan ulir (thread rolling) pasca-cold heading</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengekstrusi dingin baja paduan tanpa lapisan fosfat sehingga logam langsung menempel (galling) pada die.</p>
@@ -618,7 +618,7 @@
   <p>Pembaca mampu membentuk ulir lebih kuat tahan lelah dibanding ulir hasil bubut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Peran penggulungan ulir (thread rolling) pasca-cold heading: memastikan pembaca mampu membentuk ulir lebih kuat tahan lelah dibanding ulir hasil bubut.</li><li>Fokus prosedur (3 langkah): Sinkronkan posisi awal rol penggulung.</li><li>Batasan pembahasan: Tidak membahas detail geometri standar ulir ISO metrik.</li></ul>
+  <ul><li>Mekanisme inti peran penggulungan ulir (thread rolling) pasca-cold heading: Thread rolling menekan benda kerja di antara dua pelat atau rol berulir sehingga alur ulir terbentuk lewat deformasi plastis dingin dengan aliran butir mengikuti profil puncak ulir.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas peran penggulungan ulir (thread rolling) pasca-cold heading.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menggunakan diameter blank sama dengan diameter mayor ulir sehingga die ulir kelebihan bahan dan pecah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Thread rolling menekan benda kerja di antara dua pelat atau rol berulir sehingga alur ulir terbentuk lewat deformasi plastis dingin dengan aliran butir mengikuti profil puncak ulir.</p>
@@ -633,7 +633,7 @@
   <p>Tidak membahas detail geometri standar ulir ISO metrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Cold extrusion maju (forward) untuk poros bertingkat</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi keekonomian cold heading vs pembubutan CNC</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Cold extrusion maju (forward) untuk poros bertingkat</em> utuh, parameter di sini diteruskan ke <em>Evaluasi keekonomian cold heading vs pembubutan CNC</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan diameter blank sama dengan diameter mayor ulir sehingga die ulir kelebihan bahan dan pecah.</p>
@@ -650,7 +650,7 @@
   <p>Pembaca mampu menghitung penghematan bahan baku dan waktu siklus pada volume masif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Evaluasi keekonomian cold heading vs pembubutan CNC: memastikan pembaca mampu menghitung penghematan bahan baku dan waktu siklus pada volume masif.</li><li>Fokus prosedur (3 langkah): Bandingkan waktu siklus ($0{,}2\text{ s}$ vs $15\text{ s}$).</li><li>Batasan pembahasan: Tidak mencakup pembiayaan kredit mesin industri.</li></ul>
+  <ul><li>Mekanisme inti evaluasi keekonomian cold heading vs pembubutan cnc: Pada baut dan poros kecil volume jutaan unit, pemborosan serpih bubut ($30$–$70\%$) menjadikan cold heading jauh lebih murah meski investasi mesin multi-stage sangat tinggi.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas evaluasi keekonomian cold heading vs pembubutan cnc.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menggunakan cold heading untuk pesanan kecil 500 unit di mana waktu setel mesin lebih lama dari waktu produksi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada baut dan poros kecil volume jutaan unit, pemborosan serpih bubut ($30$–$70\%$) menjadikan cold heading jauh lebih murah meski investasi mesin multi-stage sangat tinggi.</p>
@@ -665,7 +665,7 @@
   <p>Tidak mencakup pembiayaan kredit mesin industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Peran penggulungan ulir (thread rolling) pasca-cold heading</em>, subbab ini menjadi fondasi langsung untuk <em>Geometri celah rol, panjang kontak ($L_p$), dan reduksi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Peran penggulungan ulir (thread rolling) pasca-cold heading</em> dan mendasari keputusan pada <em>Geometri celah rol, panjang kontak ($L_p$), dan reduksi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan cold heading untuk pesanan kecil 500 unit di mana waktu setel mesin lebih lama dari waktu produksi.</p>
@@ -689,7 +689,7 @@
   <p>Pembaca mampu menghitung panjang busur kontak benda kerja dengan rol silinder.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Geometri celah rol, panjang kontak ($L_p$), dan reduksi: memastikan pembaca mampu menghitung panjang busur kontak benda kerja dengan rol silinder.</li><li>Fokus prosedur (3 langkah): Hitung $L_p = \sqrt{R \cdot d}$.</li><li>Batasan pembahasan: Tidak membahas kelenturan elastis rol (flattening Hitchcock).</li></ul>
+  <ul><li>Mekanisme inti geometri celah rol, panjang kontak ($l_p$), dan reduksi: Panjang kontak proyeksi didekati oleh $L_p = \sqrt{R(h_0 - h_f)}$, di mana $R$ adalah jari-jari rol dan $h_0 - h_f$ adalah draft tebal per lintasan.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas geometri celah rol, panjang kontak ($l_p$), dan reduksi.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menggunakan diameter rol $D$ alih-alih jari-jari $R$ dalam rumus $L_p = \sqrt{R d}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Panjang kontak proyeksi didekati oleh $L_p = \sqrt{R(h_0 - h_f)}$, di mana $R$ adalah jari-jari rol dan $h_0 - h_f$ adalah draft tebal per lintasan.</p>
@@ -704,7 +704,7 @@
   <p>Tidak membahas kelenturan elastis rol (flattening Hitchcock).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Evaluasi keekonomian cold heading vs pembubutan CNC</em>, subbab ini menjadi fondasi langsung untuk <em>Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Evaluasi keekonomian cold heading vs pembubutan CNC</em>, uraian ini membuka jalan menuju <em>Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan diameter rol $D$ alih-alih jari-jari $R$ dalam rumus $L_p = \sqrt{R d}$.</p>
@@ -721,7 +721,7 @@
   <p>Pembaca mampu menentukan kapasitas rangka mill dan motor penggerak rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor: memastikan pembaca mampu menentukan kapasitas rangka mill dan motor penggerak rol.</li><li>Fokus prosedur (3 langkah): Kalikan $F = \bar{Y}_f w L_p$.</li><li>Batasan pembahasan: Tidak mencakup tegangan tarik masuk-keluar (front/back tension).</li></ul>
+  <ul><li>Mekanisme inti gaya pengerolan ($f$) dan kebutuhan torsi/daya motor: Gaya pengerolan diperkirakan oleh $F = \bar{Y}_f w L_p$ (dengan $w$ lebar pelat), torsi per rol $T = F \cdot (0{,}5 L_p)$, dan daya total dua rol $P = 2 \pi N F L_p$ (dengan $N$ putaran/detik).</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas gaya pengerolan ($f$) dan kebutuhan torsi/daya motor.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika lupa faktor dua rol saat menghitung daya total penggerak rolling mill.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gaya pengerolan diperkirakan oleh $F = \bar{Y}_f w L_p$ (dengan $w$ lebar pelat), torsi per rol $T = F \cdot (0{,}5 L_p)$, dan daya total dua rol $P = 2 \pi N F L_p$ (dengan $N$ putaran/detik).</p>
@@ -736,7 +736,7 @@
   <p>Tidak mencakup tegangan tarik masuk-keluar (front/back tension).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Geometri celah rol, panjang kontak ($L_p$), dan reduksi</em>, subbab ini menjadi fondasi langsung untuk <em>Slip maju (forward slip) dan titik netral di celah rol</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Geometri celah rol, panjang kontak ($L_p$), dan reduksi</em> dengan penerapan di <em>Slip maju (forward slip) dan titik netral di celah rol</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa faktor dua rol saat menghitung daya total penggerak rolling mill.</p>
@@ -753,7 +753,7 @@
   <p>Pembaca mampu memahami mengapa pelat keluar lebih cepat dari kecepatan keliling rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Slip maju (forward slip) dan titik netral di celah rol: memastikan pembaca mampu memahami mengapa pelat keluar lebih cepat dari kecepatan keliling rol.</li><li>Fokus prosedur (3 langkah): Hitung rasio forward slip $s$.</li><li>Batasan pembahasan: Tidak membahas model analitik distribusi tekanan friction hill.</li></ul>
+  <ul><li>Mekanisme inti slip maju (forward slip) dan titik netral di celah rol: Di titik masuk kecepatan pelat lebih lambat dari rol ($v_0 < v_r$).</li><li>Variabel dan hubungan kendali: di titik netral keduanya sama.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menyetel kecepatan rol pada dua stand tandem identik tanpa memperhitungkan elongasi dan forward slip.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Di titik masuk kecepatan pelat lebih lambat dari rol ($v_0 < v_r$); di titik netral keduanya sama; di titik keluar pelat bergerak lebih cepat ($v_f > v_r$), didefinisikan sebagai forward slip $s = \frac{v_f - v_r}{v_r}$.</p>
@@ -768,7 +768,7 @@
   <p>Tidak membahas model analitik distribusi tekanan friction hill.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor</em>, subbab ini menjadi fondasi langsung untuk <em>Pengaturan mahkota rol (roll camber/crowning) untuk kerataan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Gaya pengerolan ($F$) dan kebutuhan torsi/daya motor</em> agar siap dipakai pada analisis <em>Pengaturan mahkota rol (roll camber/crowning) untuk kerataan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyetel kecepatan rol pada dua stand tandem identik tanpa memperhitungkan elongasi dan forward slip.</p>
@@ -785,7 +785,7 @@
   <p>Pembaca mampu mengatasi pelengkungan rol agar tepi pelat tidak lebih tipis dari tengah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pengaturan mahkota rol (roll camber/crowning) untuk kerataan: memastikan pembaca mampu mengatasi pelengkungan rol agar tepi pelat tidak lebih tipis dari tengah.</li><li>Fokus prosedur (3 langkah): Gunakan konfigurasi four-high atau cluster mill (Sendzimir) untuk kekakuan tinggi.</li><li>Batasan pembahasan: Tidak membahas kendali hidrolik roll bending otomatis.</li></ul>
+  <ul><li>Mekanisme inti pengaturan mahkota rol (roll camber/crowning) untuk kerataan: Gaya tekan jutaan newton melenturkan rol di bagian tengah sehingga membuat pelat keluar lebih tebal di tengah (crown).</li><li>Variabel dan hubungan kendali: solusinya adalah membuat permukaan rol sedikit cembung (camber) atau memakai backing roll raksasa.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengerol pelat lebar tipis memakai rolling mill two-high ramping tanpa roll crowning.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gaya tekan jutaan newton melenturkan rol di bagian tengah sehingga membuat pelat keluar lebih tebal di tengah (crown); solusinya adalah membuat permukaan rol sedikit cembung (camber) atau memakai backing roll raksasa.</p>
@@ -800,7 +800,7 @@
   <p>Tidak membahas kendali hidrolik roll bending otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Slip maju (forward slip) dan titik netral di celah rol</em>, subbab ini menjadi fondasi langsung untuk <em>Pengerolan multi-stand (tandem mill) dan skin pass</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Slip maju (forward slip) dan titik netral di celah rol</em> utuh, parameter di sini diteruskan ke <em>Pengerolan multi-stand (tandem mill) dan skin pass</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengerol pelat lebar tipis memakai rolling mill two-high ramping tanpa roll crowning.</p>
@@ -817,7 +817,7 @@
   <p>Pembaca mampu mencapai ketebalan presisi tinggi dengan kelajuan produksi kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pengerolan multi-stand (tandem mill) dan skin pass: memastikan pembaca mampu mencapai ketebalan presisi tinggi dengan kelajuan produksi kontinu.</li><li>Fokus prosedur (3 langkah): Jaga tegangan tarik stabil agar pelat tak putus atau berkerut.</li><li>Batasan pembahasan: Tidak membahas sistem pemantauan ketebalan sinar-X online.</li></ul>
+  <ul><li>Mekanisme inti pengerolan multi-stand (tandem mill) dan skin pass: Tandem mill menyusun beberapa pasang rol berurutan yang mereduksi tebal bertahap sembari memberi tarikan antar-stand.</li><li>Variabel dan hubungan kendali: pengerolan akhir ringan (skin pass $0{,}5$–$2\%$) meratakan lembaran dan menghilangkan yield point elongation.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melewatkan tahap skin pass pada baja karbon rendah untuk panel otomotif sehingga muncul garis Stretcher strain (Lüders bands).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tandem mill menyusun beberapa pasang rol berurutan yang mereduksi tebal bertahap sembari memberi tarikan antar-stand; pengerolan akhir ringan (skin pass $0{,}5$–$2\%$) meratakan lembaran dan menghilangkan yield point elongation.</p>
@@ -832,7 +832,7 @@
   <p>Tidak membahas sistem pemantauan ketebalan sinar-X online.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengaturan mahkota rol (roll camber/crowning) untuk kerataan</em>, subbab ini menjadi fondasi langsung untuk <em>Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Pengaturan mahkota rol (roll camber/crowning) untuk kerataan</em> dan mendasari keputusan pada <em>Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melewatkan tahap skin pass pada baja karbon rendah untuk panel otomotif sehingga muncul garis Stretcher strain (Lüders bands).</p>
@@ -856,7 +856,7 @@
   <p>Pembaca mampu membentuk penampang struktural berat dari bloom panas bertahap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel: memastikan pembaca mampu membentuk penampang struktural berat dari bloom panas bertahap.</li><li>Fokus prosedur (3 langkah): Hindari kelebihan regangan di sayap tipis dibanding badan tebal.</li><li>Batasan pembahasan: Tidak membahas perhitungan standar profil konstruksi baja WF.</li></ul>
+  <ul><li>Mekanisme inti pengerolan profil (shape rolling) untuk balok i, h, kanal, dan rel: Shape rolling memakai serangkaian rol beralur (pass design) untuk mengubah bloom persegi menjadi profil rumit seperti balok H atau rel kereta api secara bertahap.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas pengerolan profil (shape rolling) untuk balok i, h, kanal, dan rel.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika merancang reduksi drastis pada satu pasang alur rol sehingga sayap balok robek atau bergelombang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Shape rolling memakai serangkaian rol beralur (pass design) untuk mengubah bloom persegi menjadi profil rumit seperti balok H atau rel kereta api secara bertahap.</p>
@@ -871,7 +871,7 @@
   <p>Tidak membahas perhitungan standar profil konstruksi baja WF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengerolan multi-stand (tandem mill) dan skin pass</em>, subbab ini menjadi fondasi langsung untuk <em>Roll forming dingin untuk lembaran profil panjang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Pengerolan multi-stand (tandem mill) dan skin pass</em>, uraian ini membuka jalan menuju <em>Roll forming dingin untuk lembaran profil panjang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Merancang reduksi drastis pada satu pasang alur rol sehingga sayap balok robek atau bergelombang.</p>
@@ -888,7 +888,7 @@
   <p>Pembaca mampu menekuk pita lembaran secara kontinu melalui banyak stasiun rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Roll forming dingin untuk lembaran profil panjang: memastikan pembaca mampu menekuk pita lembaran secara kontinu melalui banyak stasiun rol.</li><li>Fokus prosedur (3 langkah): Buat bagan flower pattern penampang.</li><li>Batasan pembahasan: Tidak membahas mesin pemotong flying cutoff.</li></ul>
+  <ul><li>Mekanisme inti roll forming dingin untuk lembaran profil panjang: Roll forming membengkokkan pita logam tipis (sheet) bertahap melewati 10–30 pasang rol tanpa mengurangi ketebalan secara berarti, ideal untuk atap baja ringan, talang, dan rangka C.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas roll forming dingin untuk lembaran profil panjang.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menekuk sudut tajam $90^\circ$ dalam satu stasiun roll forming sehingga pita lembaran mengalami gelombang tepi (edge wave).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Roll forming membengkokkan pita logam tipis (sheet) bertahap melewati 10–30 pasang rol tanpa mengurangi ketebalan secara berarti, ideal untuk atap baja ringan, talang, dan rangka C.</p>
@@ -903,7 +903,7 @@
   <p>Tidak membahas mesin pemotong flying cutoff.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel</em>, subbab ini menjadi fondasi langsung untuk <em>Ring rolling untuk cincin bantalan dan flensa berdiameter besar</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Pengerolan profil (shape rolling) untuk balok I, H, kanal, dan rel</em> dengan penerapan di <em>Ring rolling untuk cincin bantalan dan flensa berdiameter besar</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menekuk sudut tajam $90^\circ$ dalam satu stasiun roll forming sehingga pita lembaran mengalami gelombang tepi (edge wave).</p>
@@ -920,7 +920,7 @@
   <p>Pembaca mampu mengembangkan cincin tebal menjadi cincin tipis berdiameter lebar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Ring rolling untuk cincin bantalan dan flensa berdiameter besar: memastikan pembaca mampu mengembangkan cincin tebal menjadi cincin tipis berdiameter lebar.</li><li>Fokus prosedur (3 langkah): Kendalikan rol aksial atas-bawah untuk menjaga tinggi cincin konstan.</li><li>Batasan pembahasan: Tidak membahas sistem pengukur diameter laser online.</li></ul>
+  <ul><li>Mekanisme inti ring rolling untuk cincin bantalan dan flensa berdiameter besar: Ring rolling menjepit cincin preform di antara rol utama luar dan mandrel dalam sehingga ketebalan dinding menipis sementara diameter cincin terus membesar dengan aliran butir melingkar kontinu.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas ring rolling untuk cincin bantalan dan flensa berdiameter besar.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengabaikan peran rol aksial sehingga tepi cincin melebar membentuk bentuk tong (fish-tail).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ring rolling menjepit cincin preform di antara rol utama luar dan mandrel dalam sehingga ketebalan dinding menipis sementara diameter cincin terus membesar dengan aliran butir melingkar kontinu.</p>
@@ -935,7 +935,7 @@
   <p>Tidak membahas sistem pengukur diameter laser online.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Roll forming dingin untuk lembaran profil panjang</em>, subbab ini menjadi fondasi langsung untuk <em>Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Roll forming dingin untuk lembaran profil panjang</em> agar siap dipakai pada analisis <em>Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan peran rol aksial sehingga tepi cincin melebar membentuk bentuk tong (fish-tail).</p>
@@ -952,7 +952,7 @@
   <p>Pembaca mampu mendiagnosis penyebab cacat bentuk akibat lendutan rol dan gesekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring: memastikan pembaca mampu mendiagnosis penyebab cacat bentuk akibat lendutan rol dan gesekan.</li><li>Fokus prosedur (3 langkah): Setel pendinginan rol dan tekanan rol bending.</li><li>Batasan pembahasan: Tidak mencakup pemodelan ketidakstabilan pelat tipis.</li></ul>
+  <ul><li>Mekanisme inti cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring: Wavy edges muncul saat tepi pelat memanjang lebih cepat dari tengah akibat lendutan rol.</li><li>Variabel dan hubungan kendali: center buckling terjadi sebaliknya.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengencangkan tekanan rol lebih kuat saat melihat gelombang tepi yang justru memperburuk lendutan rol.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Wavy edges muncul saat tepi pelat memanjang lebih cepat dari tengah akibat lendutan rol; center buckling terjadi sebaliknya; alligatoring terjadi saat lapisan atas dan bawah terbelah akibat gesekan tak merata.</p>
@@ -967,7 +967,7 @@
   <p>Tidak mencakup pemodelan ketidakstabilan pelat tipis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Ring rolling untuk cincin bantalan dan flensa berdiameter besar</em>, subbab ini menjadi fondasi langsung untuk <em>Perbandingan roll forming vs press brake untuk profil panjang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Agar alur perancangan dari <em>Ring rolling untuk cincin bantalan dan flensa berdiameter besar</em> utuh, parameter di sini diteruskan ke <em>Perbandingan roll forming vs press brake untuk profil panjang</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengencangkan tekanan rol lebih kuat saat melihat gelombang tepi yang justru memperburuk lendutan rol.</p>
@@ -984,7 +984,7 @@
   <p>Pembaca mampu menentukan titik impas volume produksi untuk masing-masing metode.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Perbandingan roll forming vs press brake untuk profil panjang: memastikan pembaca mampu menentukan titik impas volume produksi untuk masing-masing metode.</li><li>Fokus prosedur (3 langkah): Hitung biaya set rol terhadap penghematan jam tenaga kerja.</li><li>Batasan pembahasan: Tidak mencakup analisis penyusutan mesin pabrik.</li></ul>
+  <ul><li>Mekanisme inti perbandingan roll forming vs press brake untuk profil panjang: Press brake murah untuk investasi awal dan fleksibel untuk berbagai ukuran pendek.</li><li>Variabel dan hubungan kendali: roll forming menuntut set rol mahal namun menghasilkan kecepatan puluhan meter/menit untuk panjang tak terbatas.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membeli lini roll forming mahal untuk produk kustom berpanjang pendek yang sering ganti dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Press brake murah untuk investasi awal dan fleksibel untuk berbagai ukuran pendek; roll forming menuntut set rol mahal namun menghasilkan kecepatan puluhan meter/menit untuk panjang tak terbatas.</p>
@@ -999,7 +999,7 @@
   <p>Tidak mencakup analisis penyusutan mesin pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring</em>, subbab ini menjadi fondasi langsung untuk <em>Prinsip tarik (drawing) vs dorong (extrusion)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Cacat pengerolan datar: wavy edges, zipper cracks, dan alligatoring</em> dan mendasari keputusan pada <em>Prinsip tarik (drawing) vs dorong (extrusion)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membeli lini roll forming mahal untuk produk kustom berpanjang pendek yang sering ganti dimensi.</p>
@@ -1023,7 +1023,7 @@
   <p>Pembaca mampu memahami batas reduksi agar kawat tidak putus di sisi keluar die.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Prinsip tarik (drawing) vs dorong (extrusion): memastikan pembaca mampu memahami batas reduksi agar kawat tidak putus di sisi keluar die.</li><li>Fokus prosedur (3 langkah): Pastikan tegangan tarik keluar tidak melampaui tegangan luluh akhir material.</li><li>Batasan pembahasan: Tidak membahas penarikan pipa dengan floating plug.</li></ul>
+  <ul><li>Mekanisme inti prinsip tarik (drawing) vs dorong (extrusion): Drawing menarik kawat/batang melalui lubang die konis menggunakan tegangan tarik keluar.</li><li>Variabel dan hubungan kendali: batas reduksi teoretis per lintasan tunggal tanpa gesek adalah $1 - e^{-1} \approx 63{,}2\%$, namun praktik aman $20$–$40\%$.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mencoba menarik kawat baja reduksi $60\%$ dalam satu lintasan sehingga kawat langsung putus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Drawing menarik kawat/batang melalui lubang die konis menggunakan tegangan tarik keluar; batas reduksi teoretis per lintasan tunggal tanpa gesek adalah $1 - e^{-1} \approx 63{,}2\%$, namun praktik aman $20$–$40\%$.</p>
@@ -1038,7 +1038,7 @@
   <p>Tidak membahas penarikan pipa dengan floating plug.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perbandingan roll forming vs press brake untuk profil panjang</em>, subbab ini menjadi fondasi langsung untuk <em>Sudut die optimal dan pengendalian gesekan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Perbandingan roll forming vs press brake untuk profil panjang</em>, uraian ini membuka jalan menuju <em>Sudut die optimal dan pengendalian gesekan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba menarik kawat baja reduksi $60\%$ dalam satu lintasan sehingga kawat langsung putus.</p>
@@ -1055,7 +1055,7 @@
   <p>Pembaca mampu meminimalkan gaya tarik agar umur die karbida panjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Sudut die optimal dan pengendalian gesekan: memastikan pembaca mampu meminimalkan gaya tarik agar umur die karbida panjang.</li><li>Fokus prosedur (3 langkah): Gunakan pelumas sabun kering (baja) atau emulsi oli (tembaga/Al).</li><li>Batasan pembahasan: Tidak membahas pembuatan die intan PCD.</li></ul>
+  <ul><li>Mekanisme inti sudut die optimal dan pengendalian gesekan: Sudut setengah die ($\alpha$) terlalu kecil memperbesar panjang kontak dan gesekan, sedangkan sudut terlalu besar menaikkan kerja deformasi berlebih (redundant work).</li><li>Variabel dan hubungan kendali: sudut optimum tipikal $6^\circ$–$15^\circ$.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menjalankan wire drawing kecepatan tinggi tanpa pelumasan pendingin sehingga die langsung macet dan panas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sudut setengah die ($\alpha$) terlalu kecil memperbesar panjang kontak dan gesekan, sedangkan sudut terlalu besar menaikkan kerja deformasi berlebih (redundant work); sudut optimum tipikal $6^\circ$–$15^\circ$.</p>
@@ -1070,7 +1070,7 @@
   <p>Tidak membahas pembuatan die intan PCD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Prinsip tarik (drawing) vs dorong (extrusion)</em>, subbab ini menjadi fondasi langsung untuk <em>Multi-die tandem drawing dan anil antara</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Prinsip tarik (drawing) vs dorong (extrusion)</em> dengan penerapan di <em>Multi-die tandem drawing dan anil antara</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menjalankan wire drawing kecepatan tinggi tanpa pelumasan pendingin sehingga die langsung macet dan panas.</p>
@@ -1087,7 +1087,7 @@
   <p>Pembaca mampu memproduksi kawat halus kilometer panjang secara kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Multi-die tandem drawing dan anil antara: memastikan pembaca mampu memproduksi kawat halus kilometer panjang secara kontinu.</li><li>Fokus prosedur (3 langkah): Pantau peningkatan kekuatan tarik akibat pengerasan regangan.</li><li>Batasan pembahasan: Tidak mencakup sistem gulungan spul otomatis.</li></ul>
+  <ul><li>Mekanisme inti multi-die tandem drawing dan anil antara: Kawat ditarik melewati belasan die berurutan dengan capstan penarik yang kecepatannya meningkat mengikuti pengurangan luas penampang.</li><li>Variabel dan hubungan kendali: bila terlalu keras, dilakukan anil antara.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengabaikan pengerasan regangan kumulatif sehingga kawat patah di die terakhir.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kawat ditarik melewati belasan die berurutan dengan capstan penarik yang kecepatannya meningkat mengikuti pengurangan luas penampang; bila terlalu keras, dilakukan anil antara.</p>
@@ -1102,7 +1102,7 @@
   <p>Tidak mencakup sistem gulungan spul otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Sudut die optimal dan pengendalian gesekan</em>, subbab ini menjadi fondasi langsung untuk <em>Cacat chevron cracking (central burst) pada wire/bar drawing</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Sudut die optimal dan pengendalian gesekan</em> agar siap dipakai pada analisis <em>Cacat chevron cracking (central burst) pada wire/bar drawing</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan pengerasan regangan kumulatif sehingga kawat patah di die terakhir.</p>
@@ -1119,7 +1119,7 @@
   <p>Pembaca mampu mengenali retak berbentuk panah di inti batang akibat sudut die terlalu besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Cacat chevron cracking (central burst) pada wire/bar drawing: memastikan pembaca mampu mengenali retak berbentuk panah di inti batang akibat sudut die terlalu besar.</li><li>Fokus prosedur (3 langkah): Lakukan uji ultrasonik berkala pada batang kritis.</li><li>Batasan pembahasan: Tidak membahas pemodelan kriteria batas retak Avitzur.</li></ul>
+  <ul><li>Mekanisme inti cacat chevron cracking (central burst) pada wire/bar drawing: Kombinasi sudut die terlalu lebar dan reduksi terlalu kecil menghasilkan tegangan tarik hidrostatis di pusat sumbu hingga membentuk retak internal beruntun berbentuk huruf V (chevron).</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas cacat chevron cracking (central burst) pada wire/bar drawing.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memotong sampel ujung luar saja tanpa mengecek kondisi retak di pusat sumbu batang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kombinasi sudut die terlalu lebar dan reduksi terlalu kecil menghasilkan tegangan tarik hidrostatis di pusat sumbu hingga membentuk retak internal beruntun berbentuk huruf V (chevron).</p>
@@ -1128,13 +1128,13 @@
   <p>1. Kecilkan sudut setengah die atau perbesar reduksi per lintasan; 2. Lakukan uji ultrasonik berkala pada batang kritis; 3. Hindari reduksi ringan berulang dengan die bersudut besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penarikan memakai $\alpha = 20^\circ$ dengan reduksi hanya $8\%$ memicu retak inti. Apa koreksi tercepat? <em>Kunci singkat:</em> Ganti die ke sudut $8^\circ$–$12^\circ$ atau naikkan reduksi ke $20\%$.</p>
+  <p>Celah rol mengalami pelebaran akibat lentur sebesar $\Delta h = 0{,}08\text{ mm}$ pada pelat target $1{,}20\text{ mm}$ yang awalnya tebal $1{,}50\text{ mm}$. Hitung penyimpangan persentase reduksi akibat rol tidak kaku tersebut. <em>Kunci singkat:</em> Reduksi ideal $(1{,}50-1{,}20)/1{,}50 = 20{,}0\%$; reduksi aktual $(1{,}50-1{,}28)/1{,}50 = 14{,}7\%$ (turun $5{,}3$ poin persen). <em>Latihan:</em> Berapa setelan celah awal jika diinginkan tebal keluar tepat $1{,}20\text{ mm}$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan kriteria batas retak Avitzur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Multi-die tandem drawing dan anil antara</em>, subbab ini menjadi fondasi langsung untuk <em>Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Multi-die tandem drawing dan anil antara</em> utuh, parameter di sini diteruskan ke <em>Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memotong sampel ujung luar saja tanpa mengecek kondisi retak di pusat sumbu batang.</p>
@@ -1151,7 +1151,7 @@
   <p>Pembaca mampu memilih kombinasi pengerolan panas dan drawing dingin untuk mutu tertinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi: memastikan pembaca mampu memilih kombinasi pengerolan panas dan drawing dingin untuk mutu tertinggi.</li><li>Fokus prosedur (3 langkah): Pilih proses finishing tarik dingin untuk batang bebas kerak.</li><li>Batasan pembahasan: Tidak membahas proses insulasi PVC kabel listrik.</li></ul>
+  <ul><li>Mekanisme inti aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi: Batang baja hasil hot rolling selanjutnya diberi cold drawing ringan untuk mengoreksi kebulatan, menghaluskan permukaan, serta meningkatkan kekuatan luluh sebelum masuk mesin bubut otomatis.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membeli batang baja hot-rolled kasar langsung untuk umpan collet mesin bubut Swiss presisi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Batang baja hasil hot rolling selanjutnya diberi cold drawing ringan untuk mengoreksi kebulatan, menghaluskan permukaan, serta meningkatkan kekuatan luluh sebelum masuk mesin bubut otomatis.</p>
@@ -1166,7 +1166,7 @@
   <p>Tidak membahas proses insulasi PVC kabel listrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Cacat chevron cracking (central burst) pada wire/bar drawing</em>, subbab ini menjadi fondasi langsung untuk <em>Rezim pelumasan batas (boundary) vs hidrodinamik</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Cacat chevron cracking (central burst) pada wire/bar drawing</em> dan mendasari keputusan pada <em>Rezim pelumasan batas (boundary) vs hidrodinamik</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membeli batang baja hot-rolled kasar langsung untuk umpan collet mesin bubut Swiss presisi.</p>
@@ -1190,7 +1190,7 @@
   <p>Pembaca mampu memahami ketebalan lapisan oli di antara logam kerja dan cetakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Rezim pelumasan batas (boundary) vs hidrodinamik: memastikan pembaca mampu memahami ketebalan lapisan oli di antara logam kerja dan cetakan.</li><li>Fokus prosedur (3 langkah): Jaga kebersihan filtrasi oli dari partikel gram logam.</li><li>Batasan pembahasan: Tidak mencakup kimia aditif sulfur-fosfor penuh.</li></ul>
+  <ul><li>Mekanisme inti rezim pelumasan batas (boundary) vs hidrodinamik: Pada tekanan kontak ratusan MPa selama ekstrusi dan rolling, lapisan oli mudah terperas tipis hingga terjadi pelumasan batas.</li><li>Variabel dan hubungan kendali: aditif tekanan ekstrem (EP) mencegah kontak logam-ke-logam langsung.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menggunakan oli pelumas mesin biasa untuk operasi cold forging bertekanan tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada tekanan kontak ratusan MPa selama ekstrusi dan rolling, lapisan oli mudah terperas tipis hingga terjadi pelumasan batas; aditif tekanan ekstrem (EP) mencegah kontak logam-ke-logam langsung.</p>
@@ -1205,7 +1205,7 @@
   <p>Tidak mencakup kimia aditif sulfur-fosfor penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi</em>, subbab ini menjadi fondasi langsung untuk <em>Pelapisan konversi fosfat-sabun pada baja dingin</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Aplikasi industri kawat baja pegas, kabel listrik, dan batang presisi</em>, uraian ini membuka jalan menuju <em>Pelapisan konversi fosfat-sabun pada baja dingin</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan oli pelumas mesin biasa untuk operasi cold forging bertekanan tinggi.</p>
@@ -1222,7 +1222,7 @@
   <p>Pembaca mampu menciptakan lapisan pembawa pelumas yang tidak terkelupas saat logam memanjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pelapisan konversi fosfat-sabun pada baja dingin: memastikan pembaca mampu menciptakan lapisan pembawa pelumas yang tidak terkelupas saat logam memanjang.</li><li>Fokus prosedur (3 langkah): Kendalikan bobot lapisan fosfat per $\text{m}^2$.</li><li>Batasan pembahasan: Tidak membahas sistem pengolahan limbah cair tangki fosfat.</li></ul>
+  <ul><li>Mekanisme inti pelapisan konversi fosfat-sabun pada baja dingin: Pada cold extrusion dan cold heading, permukaan baja direaksikan membentuk kristal seng fosfat berpori yang mengikat erat sabun pelumas sehingga tidak sobek saat luas permukaan naik berlipat.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas pelapisan konversi fosfat-sabun pada baja dingin.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melompati tahap pickling sehingga lapisan fosfat gagal menempel dan die cepat tergores.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada cold extrusion dan cold heading, permukaan baja direaksikan membentuk kristal seng fosfat berpori yang mengikat erat sabun pelumas sehingga tidak sobek saat luas permukaan naik berlipat.</p>
@@ -1237,7 +1237,7 @@
   <p>Tidak membahas sistem pengolahan limbah cair tangki fosfat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Rezim pelumasan batas (boundary) vs hidrodinamik</em>, subbab ini menjadi fondasi langsung untuk <em>Peran pendinginan emulsi pada cold rolling berkecepatan tinggi</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Rezim pelumasan batas (boundary) vs hidrodinamik</em> dengan penerapan di <em>Peran pendinginan emulsi pada cold rolling berkecepatan tinggi</em>. <em>Sumber:</em> Altan, T., Ngaile, G., &amp; Shen, G. (Eds.). (2005). <em>Cold and Hot Forging: Fundamentals and Applications</em>. ASM International.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melompati tahap pickling sehingga lapisan fosfat gagal menempel dan die cepat tergores.</p>
@@ -1254,7 +1254,7 @@
   <p>Pembaca mampu membuang panas gesek dan menjaga stabilitas termal profil rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Peran pendinginan emulsi pada cold rolling berkecepatan tinggi: memastikan pembaca mampu membuang panas gesek dan menjaga stabilitas termal profil rol.</li><li>Fokus prosedur (3 langkah): Jaga suhu semprotan dan arah nosel pendingin melintang lebar rol.</li><li>Batasan pembahasan: Tidak membahas kontrol bakteri emulsi air pabrik.</li></ul>
+  <ul><li>Mekanisme inti peran pendinginan emulsi pada cold rolling berkecepatan tinggi: Pada cold rolling, sebagian besar kerja deformasi berubah menjadi panas.</li><li>Variabel dan hubungan kendali: emulsi minyak-air berfungsi ganda sebagai pelumas sekaligus pendingin cepat agar suhu rol tak merusak kerataan pelat.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membiarkan kadar emulsi turun hingga $0{,}5\%$ sehingga permukaan pelat tergores (heat streaks).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada cold rolling, sebagian besar kerja deformasi berubah menjadi panas; emulsi minyak-air berfungsi ganda sebagai pelumas sekaligus pendingin cepat agar suhu rol tak merusak kerataan pelat.</p>
@@ -1269,7 +1269,7 @@
   <p>Tidak membahas kontrol bakteri emulsi air pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pelapisan konversi fosfat-sabun pada baja dingin</em>, subbab ini menjadi fondasi langsung untuk <em>Dampak gesekan berlebih terhadap keausan die dan cacat permukaan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Pelapisan konversi fosfat-sabun pada baja dingin</em> agar siap dipakai pada analisis <em>Dampak gesekan berlebih terhadap keausan die dan cacat permukaan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan kadar emulsi turun hingga $0{,}5\%$ sehingga permukaan pelat tergores (heat streaks).</p>
@@ -1286,7 +1286,7 @@
   <p>Pembaca mampu mengenali gejala galling, gores memanjang, dan naiknya tonase.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Dampak gesekan berlebih terhadap keausan die dan cacat permukaan: memastikan pembaca mampu mengenali gejala galling, gores memanjang, dan naiknya tonase.</li><li>Fokus prosedur (3 langkah): Hentikan lini segera saat muncul garis gores tipis.</li><li>Batasan pembahasan: Tidak mencakup analisis kekasaran permukaan 3D profilometer.</li></ul>
+  <ul><li>Mekanisme inti dampak gesekan berlebih terhadap keausan die dan cacat permukaan: Begitu lapisan pelumas gagal, partikel logam kerja menempel keras pada permukaan die (galling) dan langsung menggores seluruh profil atau lembaran berikutnya.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas dampak gesekan berlebih terhadap keausan die dan cacat permukaan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika terus memproduksi ratusan meter pelat saat sudah muncul satu garis gores akibat galling die.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Begitu lapisan pelumas gagal, partikel logam kerja menempel keras pada permukaan die (galling) dan langsung menggores seluruh profil atau lembaran berikutnya.</p>
@@ -1301,7 +1301,7 @@
   <p>Tidak mencakup analisis kekasaran permukaan 3D profilometer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Peran pendinginan emulsi pada cold rolling berkecepatan tinggi</em>, subbab ini menjadi fondasi langsung untuk <em>Pembersihan permukaan (degreasing) pasca-pembentukan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Peran pendinginan emulsi pada cold rolling berkecepatan tinggi</em> utuh, parameter di sini diteruskan ke <em>Pembersihan permukaan (degreasing) pasca-pembentukan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Terus memproduksi ratusan meter pelat saat sudah muncul satu garis gores akibat galling die.</p>
@@ -1318,7 +1318,7 @@
   <p>Pembaca mampu menyiapkan profil bersih siap cat, anodisasi, atau pengelasan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pembersihan permukaan (degreasing) pasca-pembentukan: memastikan pembaca mampu menyiapkan profil bersih siap cat, anodisasi, atau pengelasan.</li><li>Fokus prosedur (3 langkah): Gunakan bilas air bebas mineral sebelum pengeringan.</li><li>Batasan pembahasan: Tidak membahas desain tangki pencucian ultrasonik industri.</li></ul>
+  <ul><li>Mekanisme inti pembersihan permukaan (degreasing) pasca-pembentukan: Sisa pelumas oli atau sabun pasca-pengerolan dingin harus dibersihkan bersih sebelum proses pelapisan cat atau perlakuan panas agar tidak meninggalkan noda karbon atau gelembung.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas pembersihan permukaan (degreasing) pasca-pembentukan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika langsung mengelas atau mengecat profil cold-rolled tanpa membersihkan lapisan pelumas anti-karat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sisa pelumas oli atau sabun pasca-pengerolan dingin harus dibersihkan bersih sebelum proses pelapisan cat atau perlakuan panas agar tidak meninggalkan noda karbon atau gelembung.</p>
@@ -1333,7 +1333,7 @@
   <p>Tidak membahas desain tangki pencucian ultrasonik industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Dampak gesekan berlebih terhadap keausan die dan cacat permukaan</em>, subbab ini menjadi fondasi langsung untuk <em>Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Dampak gesekan berlebih terhadap keausan die dan cacat permukaan</em> dan mendasari keputusan pada <em>Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung mengelas atau mengecat profil cold-rolled tanpa membersihkan lapisan pelumas anti-karat.</p>
@@ -1357,7 +1357,7 @@
   <p>Pembaca mampu memperkirakan kenaikan kekuatan dan penurunan keuletan akibat proses dingin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh: memastikan pembaca mampu memperkirakan kenaikan kekuatan dan penurunan keuletan akibat proses dingin.</li><li>Fokus prosedur (3 langkah): Baca kurva sifat mekanik paduan terhadap $\%CW$.</li><li>Batasan pembahasan: Tidak membahas mekanisme dislokasi tingkat atomik.</li></ul>
+  <ul><li>Mekanisme inti hubungan pengerasan regangan (cold work %) dengan kekuatan luluh: Semakin besar persen pekerjaan dingin ($\%CW = \frac{A_0 - A_f}{A_0}\times 100\%$), semakin tinggi kerapatan dislokasi yang menaikkan kekuatan luluh dan tarik namun memangkas keuletan.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas hubungan pengerasan regangan (cold work %) dengan kekuatan luluh.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengekstrusi dingin terlalu berat tanpa anil sehingga komponen patah getas saat dibengkokkan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Semakin besar persen pekerjaan dingin ($\%CW = \frac{A_0 - A_f}{A_0}\times 100\%$), semakin tinggi kerapatan dislokasi yang menaikkan kekuatan luluh dan tarik namun memangkas keuletan.</p>
@@ -1372,7 +1372,7 @@
   <p>Tidak membahas mekanisme dislokasi tingkat atomik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pembersihan permukaan (degreasing) pasca-pembentukan</em>, subbab ini menjadi fondasi langsung untuk <em>Proses anil rekristalisasi untuk memulihkan keuletan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Pembersihan permukaan (degreasing) pasca-pembentukan</em>, uraian ini membuka jalan menuju <em>Proses anil rekristalisasi untuk memulihkan keuletan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengekstrusi dingin terlalu berat tanpa anil sehingga komponen patah getas saat dibengkokkan.</p>
@@ -1389,7 +1389,7 @@
   <p>Pembaca mampu menghitung suhu dan waktu anil agar butir baru terbentuk halus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Proses anil rekristalisasi untuk memulihkan keuletan: memastikan pembaca mampu menghitung suhu dan waktu anil agar butir baru terbentuk halus.</li><li>Fokus prosedur (3 langkah): Tahan cukup lama untuk rekristalisasi penuh tanpa pertumbuhan butir kasar.</li><li>Batasan pembahasan: Tidak mencakup detail konstruksi tungku bright annealing.</li></ul>
+  <ul><li>Mekanisme inti proses anil rekristalisasi untuk memulihkan keuletan: Anil dilakukan di atas suhu rekristalisasi (sekitar $0{,}4$–$0{,}5 T_m$ pada logam dingin yang terdeformasi berat) guna menghapus pengerasan regangan dan mengembalikan keuletan penuh.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas proses anil rekristalisasi untuk memulihkan keuletan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melakukan anil pada baja terdeformasi sangat ringan ($<5\%$) sehingga butir justru tumbuh sangat kasar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Anil dilakukan di atas suhu rekristalisasi (sekitar $0{,}4$–$0{,}5 T_m$ pada logam dingin yang terdeformasi berat) guna menghapus pengerasan regangan dan mengembalikan keuletan penuh.</p>
@@ -1404,7 +1404,7 @@
   <p>Tidak mencakup detail konstruksi tungku bright annealing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh</em>, subbab ini menjadi fondasi langsung untuk <em>Anisotropi dan arah butir memanjang pada pelat rol</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Hubungan pengerasan regangan (cold work %) dengan kekuatan luluh</em> dengan penerapan di <em>Anisotropi dan arah butir memanjang pada pelat rol</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melakukan anil pada baja terdeformasi sangat ringan ($<5\%$) sehingga butir justru tumbuh sangat kasar.</p>
@@ -1421,7 +1421,7 @@
   <p>Pembaca mampu memahami perbedaan sifat tarik dan tekuk searah vs melintang arah rol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Anisotropi dan arah butir memanjang pada pelat rol: memastikan pembaca mampu memahami perbedaan sifat tarik dan tekuk searah vs melintang arah rol.</li><li>Fokus prosedur (3 langkah): Orientasikan garis tekuk utama tegak lurus terhadap RD bila radius tekuk sangat tajam.</li><li>Batasan pembahasan: Pembahasan nilai $r$-value mendalam dilanjutkan di Buku 37.</li></ul>
+  <ul><li>Mekanisme inti anisotropi dan arah butir memanjang pada pelat rol: Pengerolan memanjangkan butir dan tekstur kristal searah arah giling (rolling direction).</li><li>Variabel dan hubungan kendali: akibatnya, pelat lebih tahan ditekuk melintang arah giling dibanding sejajar arah giling.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memotong komponen tekuk tajam secara acak tanpa memperhatikan arah serat pengerolan koil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pengerolan memanjangkan butir dan tekstur kristal searah arah giling (rolling direction); akibatnya, pelat lebih tahan ditekuk melintang arah giling dibanding sejajar arah giling.</p>
@@ -1430,13 +1430,13 @@
   <p>1. Tandai arah pengerolan (RD) pada lembar gambar potong; 2. Orientasikan garis tekuk utama tegak lurus terhadap RD bila radius tekuk sangat tajam; 3. Uji nilai $r$-value (Lankford) untuk deep drawing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelat gagal retak saat ditekuk sejajar arah rol pada radius $1t$, namun mulus saat ditekuk tegak lurus arah rol. Mengapa? <em>Kunci singkat:</em> Karena keuletan melintang lebih rendah akibat inklusi dan butir memanjang sejajar RD.</p>
+  <p>Batang baja lunak dikerjakan dingin dari luas $A_0 = 100\text{ mm}^2$ ke $A_1 = 55\text{ mm}^2$, lalu dianil penuh pada $650^\circ\text{C}$ selama $1\text{ jam}$ sebelum ditarik ke $A_2 = 33\text{ mm}^2$. Hitung $\%CW$ tahap 1 dan tahap 2. <em>Kunci singkat:</em> Tahap 1: $(100-55)/100 = 45\%$; tahap 2 pasca-anil: $(55-33)/55 = 40\%$ (kembali aman tanpa melampaui batas retak). <em>Latihan:</em> Berapa $\%CW$ kumulatif bila tanpa anil?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan nilai $r$-value mendalam dilanjutkan di Buku 37.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Proses anil rekristalisasi untuk memulihkan keuletan</em>, subbab ini menjadi fondasi langsung untuk <em>Tegangan sisa (residual stress) pada profil dan batang dingin</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Proses anil rekristalisasi untuk memulihkan keuletan</em> agar siap dipakai pada analisis <em>Tegangan sisa (residual stress) pada profil dan batang dingin</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memotong komponen tekuk tajam secara acak tanpa memperhatikan arah serat pengerolan koil.</p>
@@ -1453,7 +1453,7 @@
   <p>Pembaca mampu mencegah pelengkungan mendadak saat profil dingin dibubut atau dibelah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Tegangan sisa (residual stress) pada profil dan batang dingin: memastikan pembaca mampu mencegah pelengkungan mendadak saat profil dingin dibubut atau dibelah.</li><li>Fokus prosedur (3 langkah): Gunakan pelurus rol (roller leveler) untuk menyeimbangkan tegangan.</li><li>Batasan pembahasan: Tidak membahas pengukuran tegangan sisa neutron diffraction.</li></ul>
+  <ul><li>Mekanisme inti tegangan sisa (residual stress) pada profil dan batang dingin: Deformasi tak merata antara permukaan dan inti pada drawing atau rolling dingin meninggalkan tegangan sisa internal yang membuat benda kerja melenting saat salah satu sisi dipotong.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas tegangan sisa (residual stress) pada profil dan batang dingin.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika langsung membubut satu sisi batang cold-drawn panjang tanpa mengantisipasi kelengkungan akibat tegangan sisa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Deformasi tak merata antara permukaan dan inti pada drawing atau rolling dingin meninggalkan tegangan sisa internal yang membuat benda kerja melenting saat salah satu sisi dipotong.</p>
@@ -1468,7 +1468,7 @@
   <p>Tidak membahas pengukuran tegangan sisa neutron diffraction.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Anisotropi dan arah butir memanjang pada pelat rol</em>, subbab ini menjadi fondasi langsung untuk <em>Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Anisotropi dan arah butir memanjang pada pelat rol</em> utuh, parameter di sini diteruskan ke <em>Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung membubut satu sisi batang cold-drawn panjang tanpa mengantisipasi kelengkungan akibat tegangan sisa.</p>
@@ -1485,7 +1485,7 @@
   <p>Pembaca mampu meningkatkan kekuatan profil struktural aluminium secara drastis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi: memastikan pembaca mampu meningkatkan kekuatan profil struktural aluminium secara drastis.</li><li>Fokus prosedur (3 langkah): Masukkan profil ke oven aging dengan suhu merata.</li><li>Batasan pembahasan: Tidak membahas kurva presipitasi mikroskop elektron TEM.</li></ul>
+  <ul><li>Mekanisme inti penuaan buatan t5 dan t6 pada profil aluminium ekstrusi: Profil Al 6061/6063 mencapai kekuatan puncak melalui pemanasan penuaan buatan di oven ($175$–$200^\circ\text{C}$ selama beberapa jam) untuk mengendapkan presipitat $\text{Mg}_2\text{Si}$ halus.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas penuaan buatan t5 dan t6 pada profil aluminium ekstrusi.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melebihi waktu tahan oven aging (over-aging) sehingga kekerasan profil justru turun.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Profil Al 6061/6063 mencapai kekuatan puncak melalui pemanasan penuaan buatan di oven ($175$–$200^\circ\text{C}$ selama beberapa jam) untuk mengendapkan presipitat $\text{Mg}_2\text{Si}$ halus.</p>
@@ -1500,7 +1500,7 @@
   <p>Tidak membahas kurva presipitasi mikroskop elektron TEM.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Tegangan sisa (residual stress) pada profil dan batang dingin</em>, subbab ini menjadi fondasi langsung untuk <em>Standar toleransi profil ekstrusi (EN 755 / ASTM B221)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Tegangan sisa (residual stress) pada profil dan batang dingin</em> dan mendasari keputusan pada <em>Standar toleransi profil ekstrusi (EN 755 / ASTM B221)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melebihi waktu tahan oven aging (over-aging) sehingga kekerasan profil justru turun.</p>
@@ -1524,7 +1524,7 @@
   <p>Pembaca mampu membaca batas ketebalan dinding, kelurusan, dan puntiran profil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Standar toleransi profil ekstrusi (EN 755 / ASTM B221): memastikan pembaca mampu membaca batas ketebalan dinding, kelurusan, dan puntiran profil.</li><li>Fokus prosedur (3 langkah): Ukur celah twist di meja datar kalibrasi.</li><li>Batasan pembahasan: Tidak menyalin penuh tabel standar EN 755.</li></ul>
+  <ul><li>Mekanisme inti standar toleransi profil ekstrusi (en 755 / astm b221): Profil ekstrusi aluminium diatur oleh standar ketat menyangkut toleransi tebal dinding, sudut, kelengkungan (bow), dan puntiran (twist) per meter panjang.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas standar toleransi profil ekstrusi (en 755 / astm b221).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengukur puntiran profil tipis di udara tanpa meletakkannya di atas meja referensi datar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Profil ekstrusi aluminium diatur oleh standar ketat menyangkut toleransi tebal dinding, sudut, kelengkungan (bow), dan puntiran (twist) per meter panjang.</p>
@@ -1539,7 +1539,7 @@
   <p>Tidak menyalin penuh tabel standar EN 755.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Pengukuran ketebalan kontinu dan profil koil hasil rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Penuaan buatan T5 dan T6 pada profil aluminium ekstrusi</em>, uraian ini membuka jalan menuju <em>Pengukuran ketebalan kontinu dan profil koil hasil rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengukur puntiran profil tipis di udara tanpa meletakkannya di atas meja referensi datar.</p>
@@ -1556,7 +1556,7 @@
   <p>Pembaca mampu menggunakan sensor laser atau sinar-X untuk mengendalikan tebal real-time.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pengukuran ketebalan kontinu dan profil koil hasil rolling: memastikan pembaca mampu menggunakan sensor laser atau sinar-X untuk mengendalikan tebal real-time.</li><li>Fokus prosedur (3 langkah): Pantau grafik variasi ketebalan sepanjang koil.</li><li>Batasan pembahasan: Tidak membahas arsitektur loop kontrol PID AGC.</li></ul>
+  <ul><li>Mekanisme inti pengukuran ketebalan kontinu dan profil koil hasil rolling: Pada rolling mill berkecepatan tinggi, pengukuran manual tidak mungkin dilakukan.</li><li>Variabel dan hubungan kendali: sensor ketebalan online langsung memberi umpan balik ke sistem pengatur celah rol otomatis (AGC).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika hanya mengukur tebal di bagian tepi koil yang mudah dijangkau tanpa memantau bagian tengah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada rolling mill berkecepatan tinggi, pengukuran manual tidak mungkin dilakukan; sensor ketebalan online langsung memberi umpan balik ke sistem pengatur celah rol otomatis (AGC).</p>
@@ -1571,7 +1571,7 @@
   <p>Tidak membahas arsitektur loop kontrol PID AGC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Standar toleransi profil ekstrusi (EN 755 / ASTM B221)</em>, subbab ini menjadi fondasi langsung untuk <em>Inspeksi permukaan otomatis (kamera optik & eddy current)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Standar toleransi profil ekstrusi (EN 755 / ASTM B221)</em> dengan penerapan di <em>Inspeksi permukaan otomatis (kamera optik & eddy current)</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya mengukur tebal di bagian tepi koil yang mudah dijangkau tanpa memantau bagian tengah.</p>
@@ -1588,7 +1588,7 @@
   <p>Pembaca mampu mendeteksi cacat gores, lepuh, atau retak halus pada kecepatan tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Inspeksi permukaan otomatis (kamera optik & eddy current): memastikan pembaca mampu mendeteksi cacat gores, lepuh, atau retak halus pada kecepatan tinggi.</li><li>Fokus prosedur (3 langkah): Hubungkan alarm ke penanda cat otomatis agar bagian cacat mudah dipotong.</li><li>Batasan pembahasan: Tidak membahas pelatihan algoritma visi komputer.</li></ul>
+  <ul><li>Mekanisme inti inspeksi permukaan otomatis (kamera optik & eddy current): Sensor arus pusar (eddy current) mampu mendeteksi retak permukaan halus pada kawat/batang berkecepatan tinggi, sedangkan sistem kamera optik memantau noda dan gores pada lembaran.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas inspeksi permukaan otomatis (kamera optik & eddy current).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menjalankan inspeksi hanya di akhir shift setelah puluhan kilometer kawat sudah tergulung rapi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sensor arus pusar (eddy current) mampu mendeteksi retak permukaan halus pada kawat/batang berkecepatan tinggi, sedangkan sistem kamera optik memantau noda dan gores pada lembaran.</p>
@@ -1603,7 +1603,7 @@
   <p>Tidak membahas pelatihan algoritma visi komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengukuran ketebalan kontinu dan profil koil hasil rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Pengujian mekanik dan uji kembang pipa (flaring/flattening)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Pengukuran ketebalan kontinu dan profil koil hasil rolling</em> agar siap dipakai pada analisis <em>Pengujian mekanik dan uji kembang pipa (flaring/flattening)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menjalankan inspeksi hanya di akhir shift setelah puluhan kilometer kawat sudah tergulung rapi.</p>
@@ -1620,7 +1620,7 @@
   <p>Pembaca mampu memverifikasi kekuatan sambungan las internal pada profil berongga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pengujian mekanik dan uji kembang pipa (flaring/flattening): memastikan pembaca mampu memverifikasi kekuatan sambungan las internal pada profil berongga.</li><li>Fokus prosedur (3 langkah): Tekan ujung pipa dengan kerucut standar sesuai diameter.</li><li>Batasan pembahasan: Tidak menggantikan spesifikasi penuh ASTM B241.</li></ul>
+  <ul><li>Mekanisme inti pengujian mekanik dan uji kembang pipa (flaring/flattening): Pipa hasil porthole die wajib menjalani uji tekan atau uji pemipihan/pengembangan (flaring) guna membuktikan bahwa garis las internal menyatu sempurna dan tidak sobek.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas pengujian mekanik dan uji kembang pipa (flaring/flattening).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melewatkan uji flaring pada profil berongga struktural yang memikul beban tekan dan getaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pipa hasil porthole die wajib menjalani uji tekan atau uji pemipihan/pengembangan (flaring) guna membuktikan bahwa garis las internal menyatu sempurna dan tidak sobek.</p>
@@ -1635,7 +1635,7 @@
   <p>Tidak menggantikan spesifikasi penuh ASTM B241.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Inspeksi permukaan otomatis (kamera optik & eddy current)</em>, subbab ini menjadi fondasi langsung untuk <em>Penanganan komplain dimensi dan keterlacakan batch koil/billet</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Inspeksi permukaan otomatis (kamera optik & eddy current)</em> utuh, parameter di sini diteruskan ke <em>Penanganan komplain dimensi dan keterlacakan batch koil/billet</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melewatkan uji flaring pada profil berongga struktural yang memikul beban tekan dan getaran.</p>
@@ -1652,7 +1652,7 @@
   <p>Pembaca mampu melacak akar masalah dari nomor koil hingga nomor cetakan die.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Penanganan komplain dimensi dan keterlacakan batch koil/billet: memastikan pembaca mampu melacak akar masalah dari nomor koil hingga nomor cetakan die.</li><li>Fokus prosedur (3 langkah): Simpan arsip parameter suhu dan kecepatan per batch.</li><li>Batasan pembahasan: Tidak mencakup detail manajemen ERP gudang.</li></ul>
+  <ul><li>Mekanisme inti penanganan komplain dimensi dan keterlacakan batch koil/billet: Penandaan nomor lot billet/koil, nomor seri die, dan tanggal produksi memudahkan isolasi cepat bila pelanggan menemukan penyimpangan ketebalan atau sifat mekanik.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas penanganan komplain dimensi dan keterlacakan batch koil/billet.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mencampur profil dari beberapa nomor die berbeda tanpa label identifikasi jelas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Penandaan nomor lot billet/koil, nomor seri die, dan tanggal produksi memudahkan isolasi cepat bila pelanggan menemukan penyimpangan ketebalan atau sifat mekanik.</p>
@@ -1661,13 +1661,13 @@
   <p>1. Cetak kode lot secara inkjet pada tepi profil atau label koil; 2. Simpan arsip parameter suhu dan kecepatan per batch; 3. Audit kesesuaian data sebelum pengiriman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu billet besar menghasilkan $40$ batang profil sepanjang $6\text{ m}$. Jika ditemukan cacat oksida pada batang terakhir, berapa batang yang diperiksa ulang? <em>Kunci singkat:</em> Seluruh batang terakhir dari lot terkait (minimal 40 batang dari billet tersebut).</p>
+  <p>Sebuah die ekstrusi aluminium berpenampang rumit memerlukan rasio $R = 36$, sedangkan laju tekan $v_{ram} = 10\text{ mm/s}$. Hitung kecepatan keluar profil di lubang die dan panjang profil per $10\text{ s}$. <em>Kunci singkat:</em> $v_{exit} = 36 \times 10 = 360\text{ mm/s}$; panjang keluar $3{,}6\text{ m}$ dalam $10\text{ s}$. <em>Latihan:</em> Hitung laju keluar bila $v_{ram}$ dinaikkan ke $14\text{ mm/s}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup detail manajemen ERP gudang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengujian mekanik dan uji kembang pipa (flaring/flattening)</em>, subbab ini menjadi fondasi langsung untuk <em>Komponen utama press ekstrusi hidrolik horizontal</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Pengujian mekanik dan uji kembang pipa (flaring/flattening)</em> dan mendasari keputusan pada <em>Komponen utama press ekstrusi hidrolik horizontal</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur profil dari beberapa nomor die berbeda tanpa label identifikasi jelas.</p>
@@ -1691,7 +1691,7 @@
   <p>Pembaca mampu mengenal fungsi kontainer, ram, dummy block, die slide, dan run-out table.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Komponen utama press ekstrusi hidrolik horizontal: memastikan pembaca mampu mengenal fungsi kontainer, ram, dummy block, die slide, dan run-out table.</li><li>Fokus prosedur (3 langkah): Audit keausan cincin dummy block untuk mencegah aluminium menyelinap balik.</li><li>Batasan pembahasan: Tidak membahas perawatan katup hidrolik proporsional.</li></ul>
+  <ul><li>Mekanisme inti komponen utama press ekstrusi hidrolik horizontal: Press ekstrusi modern terdiri atas silinder hidrolik utama, kontainer pemanas billet, blok tekan (dummy block) yang mengembang menahan bocor balik, dudukan die cepat ganti, serta meja pendingin panjang.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas komponen utama press ekstrusi hidrolik horizontal.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menggunakan dummy block aus hingga logam panas membeku menempel di belakang kontainer.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Press ekstrusi modern terdiri atas silinder hidrolik utama, kontainer pemanas billet, blok tekan (dummy block) yang mengembang menahan bocor balik, dudukan die cepat ganti, serta meja pendingin panjang.</p>
@@ -1706,7 +1706,7 @@
   <p>Tidak membahas perawatan katup hidrolik proporsional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Penanganan komplain dimensi dan keterlacakan batch koil/billet</em>, subbab ini menjadi fondasi langsung untuk <em>Konfigurasi mill: two-high, three-high, four-high, dan cluster</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Penanganan komplain dimensi dan keterlacakan batch koil/billet</em>, uraian ini membuka jalan menuju <em>Konfigurasi mill: two-high, three-high, four-high, dan cluster</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan dummy block aus hingga logam panas membeku menempel di belakang kontainer.</p>
@@ -1723,7 +1723,7 @@
   <p>Pembaca mampu memilih susunan rol sesuai ketebalan dan kekuatan lembaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Konfigurasi mill: two-high, three-high, four-high, dan cluster: memastikan pembaca mampu memilih susunan rol sesuai ketebalan dan kekuatan lembaran.</li><li>Fokus prosedur (3 langkah): Dukung dengan backing roll masif untuk mencegah lendutan.</li><li>Batasan pembahasan: Tidak membahas konstruksi bantalan oli morgoil.</li></ul>
+  <ul><li>Mekanisme inti konfigurasi mill: two-high, three-high, four-high, dan cluster: Two-high cocok untuk reduksi awal panas.</li><li>Variabel dan hubungan kendali: four-high memakai backing roll besar agar work roll kecil tak melengkung (gaya turun).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mencoba mengerol lembaran baja tahan karat super tipis memakai two-high mill berdiameter rol besar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Two-high cocok untuk reduksi awal panas; four-high memakai backing roll besar agar work roll kecil tak melengkung (gaya turun); cluster/Sendzimir memakai puluhan rol pendukung untuk foil ultra-tipis keras.</p>
@@ -1738,7 +1738,7 @@
   <p>Tidak membahas konstruksi bantalan oli morgoil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Komponen utama press ekstrusi hidrolik horizontal</em>, subbab ini menjadi fondasi langsung untuk <em>Sistem pergantian cetakan/rol cepat (quick die/roll change)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Komponen utama press ekstrusi hidrolik horizontal</em> dengan penerapan di <em>Sistem pergantian cetakan/rol cepat (quick die/roll change)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba mengerol lembaran baja tahan karat super tipis memakai two-high mill berdiameter rol besar.</p>
@@ -1755,7 +1755,7 @@
   <p>Pembaca mampu memangkas waktu henti (downtime) saat berpindah ukuran produk.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Sistem pergantian cetakan/rol cepat (quick die/roll change): memastikan pembaca mampu memangkas waktu henti (downtime) saat berpindah ukuran produk.</li><li>Fokus prosedur (3 langkah): Gunakan rel geser kaset cepat.</li><li>Batasan pembahasan: Tidak membahas metodologi lean SMED secara penuh.</li></ul>
+  <ul><li>Mekanisme inti sistem pergantian cetakan/rol cepat (quick die/roll change): Dengan kaset die prapanas dan sistem pengunci hidrolik otomatis, pergantian profil ekstrusi maupun rol giling hanya memakan hitungan menit alih-alih berjam-jam.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas sistem pergantian cetakan/rol cepat (quick die/roll change).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memasukkan die dingin langsung ke press sehingga produksi awal terbuang akibat suhu tak stabil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan kaset die prapanas dan sistem pengunci hidrolik otomatis, pergantian profil ekstrusi maupun rol giling hanya memakan hitungan menit alih-alih berjam-jam.</p>
@@ -1770,7 +1770,7 @@
   <p>Tidak membahas metodologi lean SMED secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Konfigurasi mill: two-high, three-high, four-high, dan cluster</em>, subbab ini menjadi fondasi langsung untuk <em>Pemeliharaan permukaan rol (roll grinding) dan kalibrasi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Konfigurasi mill: two-high, three-high, four-high, dan cluster</em> agar siap dipakai pada analisis <em>Pemeliharaan permukaan rol (roll grinding) dan kalibrasi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasukkan die dingin langsung ke press sehingga produksi awal terbuang akibat suhu tak stabil.</p>
@@ -1787,7 +1787,7 @@
   <p>Pembaca mampu menjaga kekasaran permukaan lembaran dan mencegah cacat cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pemeliharaan permukaan rol (roll grinding) dan kalibrasi: memastikan pembaca mampu menjaga kekasaran permukaan lembaran dan mencegah cacat cetak.</li><li>Fokus prosedur (3 langkah): Lepas dan gerinda ulang rol tepat sebelum cacat visual muncul.</li><li>Batasan pembahasan: Subbab ini membatasi pada inspeksi dan penggerindaan ulang permukaan work roll tanpa membahas mekanika kelelahan bantalan spindel (Buku Elemen Mesin).</li></ul>
+  <ul><li>Mekanisme inti pemeliharaan permukaan rol (roll grinding) dan kalibrasi: Seiring waktu, rol mengalami keausan dan cacat mikro (roll mark) yang langsung tercetak berulang di setiap putaran pada permukaan pelat.</li><li>Variabel dan hubungan kendali: penggerindaan ulang berkala mengembalikan profil crown dan kehalusan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membiarkan rol yang memiliki bekas gores terus beroperasi sehingga ribuan meter koil ikut rusak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Seiring waktu, rol mengalami keausan dan cacat mikro (roll mark) yang langsung tercetak berulang di setiap putaran pada permukaan pelat; penggerindaan ulang berkala mengembalikan profil crown dan kehalusan.</p>
@@ -1796,13 +1796,13 @@
   <p>1. Catat panjang tonase giling tiap pasang rol; 2. Lepas dan gerinda ulang rol tepat sebelum cacat visual muncul; 3. Ukur kembali diameter dan profil camber rol hasil gerinda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rol diameter $500\text{ mm}$ memiliki keliling $\pi D \approx 1{,}57\text{ m}$. Jika cacat muncul berulang tepat tiap $1{,}57\text{ m}$ di lembaran, apa penyebabnya? <em>Kunci singkat:</em> Cacat noda/penyok pada permukaan work roll.</p>
+  <p>Rol kerja diameter $D = 500\text{ mm}$ mengalami cacat penyok mikro pada satu titik. Hitung jarak pengulangan cacat cetak pada permukaan pelat ($\pi D$) dan jumlah cacat dalam satu koil sepanjang $157\text{ m}$. <em>Kunci singkat:</em> Jarak $\pi(0{,}50) \approx 1{,}57\text{ m}$; total $157 / 1{,}57 = 100$ cacat berulang pada satu koil. <em>Latihan:</em> Berapa kali cacat muncul bila rol diganti berdiameter $400\text{ mm}$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membatasi pada inspeksi dan penggerindaan ulang permukaan work roll tanpa membahas mekanika kelelahan bantalan spindel (Buku Elemen Mesin).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Sistem pergantian cetakan/rol cepat (quick die/roll change)</em>, subbab ini menjadi fondasi langsung untuk <em>Keselamatan pengoperasian press dan gulungan koil bertegangan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Agar alur perancangan dari <em>Sistem pergantian cetakan/rol cepat (quick die/roll change)</em> utuh, parameter di sini diteruskan ke <em>Keselamatan pengoperasian press dan gulungan koil bertegangan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan rol yang memiliki bekas gores terus beroperasi sehingga ribuan meter koil ikut rusak.</p>
@@ -1819,7 +1819,7 @@
   <p>Pembaca mampu mencegah bahaya jepit rol, peledakan koil, dan panas ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Keselamatan pengoperasian press dan gulungan koil bertegangan: memastikan pembaca mampu mencegah bahaya jepit rol, peledakan koil, dan panas ekstrem.</li><li>Fokus prosedur (3 langkah): Jangan pernah mendekatkan tangan ke celah gigit rol (in-running nip).</li><li>Batasan pembahasan: Tidak membahas prosedur audit K3 pabrik baja.</li></ul>
+  <ul><li>Mekanisme inti keselamatan pengoperasian press dan gulungan koil bertegangan: Koil lembaran menyimpan energi pegas sangat besar.</li><li>Variabel dan hubungan kendali: bila tali pengikat putus, lembaran baja dapat melenting tajam.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membersihkan permukaan rol yang sedang berputar menggunakan kain lap yang dipegang langsung tangan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Koil lembaran menyimpan energi pegas sangat besar; bila tali pengikat putus, lembaran baja dapat melenting tajam. Zona nip point rol wajib dilengkapi pagar interlock dan penghenti darurat.</p>
@@ -1834,7 +1834,7 @@
   <p>Tidak membahas prosedur audit K3 pabrik baja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemeliharaan permukaan rol (roll grinding) dan kalibrasi</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus heatsink aluminium ekstrusi sirip rapat</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Pemeliharaan permukaan rol (roll grinding) dan kalibrasi</em> dan mendasari keputusan pada <em>Studi kasus heatsink aluminium ekstrusi sirip rapat</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membersihkan permukaan rol yang sedang berputar menggunakan kain lap yang dipegang langsung tangan.</p>
@@ -1858,7 +1858,7 @@
   <p>Pembaca mampu menyeimbangkan rasio ekstrusi, tinggi sirip (tongue ratio), dan biaya die.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Studi kasus heatsink aluminium ekstrusi sirip rapat: memastikan pembaca mampu menyeimbangkan rasio ekstrusi, tinggi sirip (tongue ratio), dan biaya die.</li><li>Fokus prosedur (3 langkah): Jaga tongue ratio umumnya di bawah $3$–$4$ untuk ekstrusi standar.</li><li>Batasan pembahasan: Tidak membahas simulasi perpindahan panas CFD sirip.</li></ul>
+  <ul><li>Mekanisme inti studi kasus heatsink aluminium ekstrusi sirip rapat: Sirip tinggi dan sempit meningkatkan luas pendinginan tetapi memperbesar rasio lidah (tongue ratio) yang berisiko mematahkan gigi baja cetakan die saat ditekan.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas studi kasus heatsink aluminium ekstrusi sirip rapat.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika meminta celah sirip $1\text{ mm}$ setinggi $30\text{ mm}$ pada ekstrusi padat (pasti mematahkan lidah die).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sirip tinggi dan sempit meningkatkan luas pendinginan tetapi memperbesar rasio lidah (tongue ratio) yang berisiko mematahkan gigi baja cetakan die saat ditekan.</p>
@@ -1873,7 +1873,7 @@
   <p>Tidak membahas simulasi perpindahan panas CFD sirip.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Keselamatan pengoperasian press dan gulungan koil bertegangan</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus pemilihan tebal koil baja untuk bodi kendaraan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Keselamatan pengoperasian press dan gulungan koil bertegangan</em>, uraian ini membuka jalan menuju <em>Studi kasus pemilihan tebal koil baja untuk bodi kendaraan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Meminta celah sirip $1\text{ mm}$ setinggi $30\text{ mm}$ pada ekstrusi padat (pasti mematahkan lidah die).</p>
@@ -1890,7 +1890,7 @@
   <p>Pembaca mampu menggunakan pengerolan dingin terarah untuk memangkas berat tanpa kehilangan kekakuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Studi kasus pemilihan tebal koil baja untuk bodi kendaraan: memastikan pembaca mampu menggunakan pengerolan dingin terarah untuk memangkas berat tanpa kehilangan kekakuan.</li><li>Fokus prosedur (3 langkah): Evaluasi apakah reduksi ketebalan tetap mudah dibentuk di press deep drawing (Buku 37).</li><li>Batasan pembahasan: Pembahasan deep drawing panel dilanjutkan di Buku 37.</li></ul>
+  <ul><li>Mekanisme inti studi kasus pemilihan tebal koil baja untuk bodi kendaraan: Dengan mengoptimalkan reduksi dingin dan paduan baja berkekuatan tinggi (HSS), tebal lembaran panel dapat diturunkan sementara kekuatan luluh tetap tinggi.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas studi kasus pemilihan tebal koil baja untuk bodi kendaraan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menurunkan ketebalan panel terlalu ekstrem tanpa mengecek kekakuan lentur dan bunyi getar kabin.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan mengoptimalkan reduksi dingin dan paduan baja berkekuatan tinggi (HSS), tebal lembaran panel dapat diturunkan sementara kekuatan luluh tetap tinggi.</p>
@@ -1905,7 +1905,7 @@
   <p>Pembahasan deep drawing panel dilanjutkan di Buku 37.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Studi kasus heatsink aluminium ekstrusi sirip rapat</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus baut otomotif M10 via cold heading + thread rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Studi kasus heatsink aluminium ekstrusi sirip rapat</em> dengan penerapan di <em>Studi kasus baut otomotif M10 via cold heading + thread rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menurunkan ketebalan panel terlalu ekstrem tanpa mengecek kekakuan lentur dan bunyi getar kabin.</p>
@@ -1922,7 +1922,7 @@
   <p>Pembaca mampu menggabungkan dua proses dingin berurutan untuk kekuatan lelah puncak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Studi kasus baut otomotif M10 via cold heading + thread rolling: memastikan pembaca mampu menggabungkan dua proses dingin berurutan untuk kekuatan lelah puncak.</li><li>Fokus prosedur (3 langkah): Verifikasi rasio upset di tiap stasiun head.</li><li>Batasan pembahasan: Tidak mencakup pelapisan seng anti-karat baut.</li></ul>
+  <ul><li>Mekanisme inti studi kasus baut otomotif m10 via cold heading + thread rolling: Alur produksi terdiri dari penarikan kawat presisi, pemotongan slug, 3 pukulan cold heading kepala, penggulungan ulir, lalu perlakuan panas quench-temper kelas 10.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas studi kasus baut otomotif m10 via cold heading + thread rolling.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melompati uji penggetasan hidrogen setelah pelapisan listrik pada baut kelas kekuatan tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Alur produksi terdiri dari penarikan kawat presisi, pemotongan slug, 3 pukulan cold heading kepala, penggulungan ulir, lalu perlakuan panas quench-temper kelas 10.9.</p>
@@ -1937,7 +1937,7 @@
   <p>Tidak mencakup pelapisan seng anti-karat baut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Studi kasus pemilihan tebal koil baja untuk bodi kendaraan</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus efisiensi energi dan daur ulang skrap ekstrusi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Studi kasus pemilihan tebal koil baja untuk bodi kendaraan</em> agar siap dipakai pada analisis <em>Studi kasus efisiensi energi dan daur ulang skrap ekstrusi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melompati uji penggetasan hidrogen setelah pelapisan listrik pada baut kelas kekuatan tinggi.</p>
@@ -1954,7 +1954,7 @@
   <p>Pembaca mampu mengkuantifikasi nilai jual kembali potongan ujung dan butt discard.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Studi kasus efisiensi energi dan daur ulang skrap ekstrusi: memastikan pembaca mampu mengkuantifikasi nilai jual kembali potongan ujung dan butt discard.</li><li>Fokus prosedur (3 langkah): Padatkan skrap ringan (baling) untuk memudahkan pengangkutan.</li><li>Batasan pembahasan: Tidak mencakup ekonomi makro perdagangan bauksit.</li></ul>
+  <ul><li>Mekanisme inti studi kasus efisiensi energi dan daur ulang skrap ekstrusi: Limbah aluminium murni hasil ekstrusi (butt discard dan ujung stretcher) hanya membutuhkan sekitar $5\%$ energi peleburan bijih baru sehingga wajib dikelola sebagai aset bernilai tinggi.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas studi kasus efisiensi energi dan daur ulang skrap ekstrusi.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mencampur skrap aluminium 6063 dan 7075 sehingga nilai jual lebur ulang turun drastis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Limbah aluminium murni hasil ekstrusi (butt discard dan ujung stretcher) hanya membutuhkan sekitar $5\%$ energi peleburan bijih baru sehingga wajib dikelola sebagai aset bernilai tinggi.</p>
@@ -1969,7 +1969,7 @@
   <p>Tidak mencakup ekonomi makro perdagangan bauksit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Studi kasus baut otomotif M10 via cold heading + thread rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Analisis biaya profil ekstrusi vs pengelasan pelat baja</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Studi kasus baut otomotif M10 via cold heading + thread rolling</em> utuh, parameter di sini diteruskan ke <em>Analisis biaya profil ekstrusi vs pengelasan pelat baja</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur skrap aluminium 6063 dan 7075 sehingga nilai jual lebur ulang turun drastis.</p>
@@ -1986,7 +1986,7 @@
   <p>Pembaca mampu membandingkan biaya investasi die terhadap penghematan jam kerja las.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Analisis biaya profil ekstrusi vs pengelasan pelat baja: memastikan pembaca mampu membandingkan biaya investasi die terhadap penghematan jam kerja las.</li><li>Fokus prosedur (3 langkah): Bandingkan dengan harga profil ekstrusi + amortisasi die.</li><li>Batasan pembahasan: Tidak membahas perbandingan kekuatan las aluminium.</li></ul>
+  <ul><li>Mekanisme inti analisis biaya profil ekstrusi vs pengelasan pelat baja: Satu profil ekstrusi kompleks mampu menggantikan 3–4 batang baja yang harus dipotong dan dilas bersama, memangkas biaya perakitan sekaligus menghilangkan distorsi panas las.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas analisis biaya profil ekstrusi vs pengelasan pelat baja.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika tetap melas 4 pelat terpisah untuk proyek panjang $10.000\text{ m}$ tanpa mengevaluasi opsi profil ekstrusi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Satu profil ekstrusi kompleks mampu menggantikan 3–4 batang baja yang harus dipotong dan dilas bersama, memangkas biaya perakitan sekaligus menghilangkan distorsi panas las.</p>
@@ -2001,7 +2001,7 @@
   <p>Tidak membahas perbandingan kekuatan las aluminium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Studi kasus efisiensi energi dan daur ulang skrap ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Studi kasus efisiensi energi dan daur ulang skrap ekstrusi</em> dan mendasari keputusan pada <em>Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Tetap melas 4 pelat terpisah untuk proyek panjang $10.000\text{ m}$ tanpa mengevaluasi opsi profil ekstrusi.</p>
@@ -2025,7 +2025,7 @@
   <p>Pembaca mampu menyeimbangkan pendinginan kiri-kanan serta koreksi bearing length.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi: memastikan pembaca mampu menyeimbangkan pendinginan kiri-kanan serta koreksi bearing length.</li><li>Fokus prosedur (3 langkah): Koreksi bearing length pada sisi yang melaju terlalu cepat.</li><li>Batasan pembahasan: Tidak mencakup pemodelan distorsi termal CFD.</li></ul>
+  <ul><li>Mekanisme inti mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi: Pendinginan tak seragam pada run-out table membuat satu sisi menyusut lebih cepat sehingga profil melengkung seperti pisang.</li><li>Variabel dan hubungan kendali: menyeimbangkan kecepatan angin dan bearing length mengatasi akar masalahnya.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menghabiskan waktu meluruskan manual di stretcher tanpa memperbaiki pendinginan atau die.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pendinginan tak seragam pada run-out table membuat satu sisi menyusut lebih cepat sehingga profil melengkung seperti pisang; menyeimbangkan kecepatan angin dan bearing length mengatasi akar masalahnya.</p>
@@ -2040,7 +2040,7 @@
   <p>Tidak mencakup pemodelan distorsi termal CFD.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Analisis biaya profil ekstrusi vs pengelasan pelat baja</em>, subbab ini menjadi fondasi langsung untuk <em>Mengatasi masalah chatter (getaran rol) pada cold rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Analisis biaya profil ekstrusi vs pengelasan pelat baja</em>, uraian ini membuka jalan menuju <em>Mengatasi masalah chatter (getaran rol) pada cold rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghabiskan waktu meluruskan manual di stretcher tanpa memperbaiki pendinginan atau die.</p>
@@ -2057,7 +2057,7 @@
   <p>Pembaca mampu mengenali pola garis melintang periodik di permukaan lembaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Mengatasi masalah chatter (getaran rol) pada cold rolling: memastikan pembaca mampu mengenali pola garis melintang periodik di permukaan lembaran.</li><li>Fokus prosedur (3 langkah): Turunkan kecepatan kerja di luar zona frekuensi resonansi.</li><li>Batasan pembahasan: Tidak membahas analisis modal rangka mill penuh.</li></ul>
+  <ul><li>Mekanisme inti mengatasi masalah chatter (getaran rol) pada cold rolling: Getaran resonansi antara rol dan rangka mill pada kecepatan tinggi mencetak garis gelap-terang melintang (chatter marks) yang menurunkan mutu visual bodi mobil.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas mengatasi masalah chatter (getaran rol) pada cold rolling.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menaikkan tegangan tarik secara asal saat chatter muncul sehingga berisiko memutus lembaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Getaran resonansi antara rol dan rangka mill pada kecepatan tinggi mencetak garis gelap-terang melintang (chatter marks) yang menurunkan mutu visual bodi mobil.</p>
@@ -2072,7 +2072,7 @@
   <p>Tidak membahas analisis modal rangka mill penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Optimalisasi ukuran billet untuk meminimalkan limbah potong</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Mengurangi cacat lengkung (bow) dan puntir (twist) di ekstrusi</em> dengan penerapan di <em>Optimalisasi ukuran billet untuk meminimalkan limbah potong</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menaikkan tegangan tarik secara asal saat chatter muncul sehingga berisiko memutus lembaran.</p>
@@ -2089,7 +2089,7 @@
   <p>Pembaca mampu menyelaraskan panjang potong pesanan dengan panjang profil hasil tekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Optimalisasi ukuran billet untuk meminimalkan limbah potong: memastikan pembaca mampu menyelaraskan panjang potong pesanan dengan panjang profil hasil tekan.</li><li>Fokus prosedur (3 langkah): Bagi dengan panjang potong jual pelanggan.</li><li>Batasan pembahasan: Tidak mencakup algoritma nesting 1D pemrograman linier.</li></ul>
+  <ul><li>Mekanisme inti optimalisasi ukuran billet untuk meminimalkan limbah potong: Dengan menghitung kelipatan tepat panjang profil jual ditambah sisa ujung stretcher dan butt, kerugian potong (scrap loss) dapat dipangkas beberapa persen.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas optimalisasi ukuran billet untuk meminimalkan limbah potong.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memotong billet dengan satu panjang seragam untuk semua pesanan sehingga sisa ujung menumpuk.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan menghitung kelipatan tepat panjang profil jual ditambah sisa ujung stretcher dan butt, kerugian potong (scrap loss) dapat dipangkas beberapa persen.</p>
@@ -2104,7 +2104,7 @@
   <p>Tidak mencakup algoritma nesting 1D pemrograman linier.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Mengatasi masalah chatter (getaran rol) pada cold rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Peran kontrol suhu induksi taper heating pada billet ekstrusi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Mengatasi masalah chatter (getaran rol) pada cold rolling</em> agar siap dipakai pada analisis <em>Peran kontrol suhu induksi taper heating pada billet ekstrusi</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memotong billet dengan satu panjang seragam untuk semua pesanan sehingga sisa ujung menumpuk.</p>
@@ -2121,7 +2121,7 @@
   <p>Pembaca mampu menjaga suhu profil keluar tetap konstan dari awal hingga akhir tekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Peran kontrol suhu induksi taper heating pada billet ekstrusi: memastikan pembaca mampu menjaga suhu profil keluar tetap konstan dari awal hingga akhir tekan.</li><li>Fokus prosedur (3 langkah): Pantau kestabilan suhu keluar dengan pirometer.</li><li>Batasan pembahasan: Tidak membahas kontrol daya multi-zona koil induksi.</li></ul>
+  <ul><li>Mekanisme inti peran kontrol suhu induksi taper heating pada billet ekstrusi: Selama ekstrusi langsung, gesekan terus memanaskan billet sehingga ujung belakang menjadi lebih panas dari ujung depan.</li><li>Variabel dan hubungan kendali: taper heating memanaskan ujung depan lebih panas daripada belakang agar suhu keluar datar.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memakai suhu seragam lalu terpaksa memperlambat kecepatan ram di akhir tekan karena ujung belakang terlalu panas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Selama ekstrusi langsung, gesekan terus memanaskan billet sehingga ujung belakang menjadi lebih panas dari ujung depan; taper heating memanaskan ujung depan lebih panas daripada belakang agar suhu keluar datar.</p>
@@ -2136,7 +2136,7 @@
   <p>Tidak membahas kontrol daya multi-zona koil induksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Optimalisasi ukuran billet untuk meminimalkan limbah potong</em>, subbab ini menjadi fondasi langsung untuk <em>Meningkatkan pemulihan material (yield) dari tahun ke tahun</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Optimalisasi ukuran billet untuk meminimalkan limbah potong</em> utuh, parameter di sini diteruskan ke <em>Meningkatkan pemulihan material (yield) dari tahun ke tahun</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai suhu seragam lalu terpaksa memperlambat kecepatan ram di akhir tekan karena ujung belakang terlalu panas.</p>
@@ -2153,7 +2153,7 @@
   <p>Pembaca mampu menjadikan yield sebagai KPI utama profitabilitas pabrik profil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Meningkatkan pemulihan material (yield) dari tahun ke tahun: memastikan pembaca mampu menjadikan yield sebagai KPI utama profitabilitas pabrik profil.</li><li>Fokus prosedur (3 langkah): Pisahkan kategori skrap (butt, ujung stretcher, reject visual).</li><li>Batasan pembahasan: Tidak mencakup pelaporan laba-rugi korporasi.</li></ul>
+  <ul><li>Mekanisme inti meningkatkan pemulihan material (yield) dari tahun ke tahun: Setiap kenaikan $1\%$ recovery rate di pabrik ekstrusi atau rolling berkapasitas puluhan ribu ton setara dengan penghematan ratusan ton logam berharga setiap tahun.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas meningkatkan pemulihan material (yield) dari tahun ke tahun.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika hanya memantau total tonase output per hari sambil mengabaikan membengkaknya tumpukan skrap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap kenaikan $1\%$ recovery rate di pabrik ekstrusi atau rolling berkapasitas puluhan ribu ton setara dengan penghematan ratusan ton logam berharga setiap tahun.</p>
@@ -2168,7 +2168,7 @@
   <p>Tidak mencakup pelaporan laba-rugi korporasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Peran kontrol suhu induksi taper heating pada billet ekstrusi</em>, subbab ini menjadi fondasi langsung untuk <em>Pemotongan profil dengan gergaji piringan intan/karbida</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Peran kontrol suhu induksi taper heating pada billet ekstrusi</em> dan mendasari keputusan pada <em>Pemotongan profil dengan gergaji piringan intan/karbida</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya memantau total tonase output per hari sambil mengabaikan membengkaknya tumpukan skrap.</p>
@@ -2192,7 +2192,7 @@
   <p>Pembaca mampu menghasilkan ujung potong siku bersih bebas geram tajam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pemotongan profil dengan gergaji piringan intan/karbida: memastikan pembaca mampu menghasilkan ujung potong siku bersih bebas geram tajam.</li><li>Fokus prosedur (3 langkah): Gunakan kecepatan potong dan pemakanan stabil.</li><li>Batasan pembahasan: Tidak membahas pemotongan laser pipa CNC.</li></ul>
+  <ul><li>Mekanisme inti pemotongan profil dengan gergaji piringan intan/karbida: Profil aluminium hasil ekstrusi dipotong sesuai panjang pakai menggunakan gergaji circular kecepatan tinggi yang diberi pelumasan kabut tipis agar permukaan potong mengilap dan tegak lurus.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas pemotongan profil dengan gergaji piringan intan/karbida.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memotong profil aluminium tipis tanpa pengapit sehingga gigi gergaji merobek dinding profil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Profil aluminium hasil ekstrusi dipotong sesuai panjang pakai menggunakan gergaji circular kecepatan tinggi yang diberi pelumasan kabut tipis agar permukaan potong mengilap dan tegak lurus.</p>
@@ -2207,7 +2207,7 @@
   <p>Tidak membahas pemotongan laser pipa CNC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Meningkatkan pemulihan material (yield) dari tahun ke tahun</em>, subbab ini menjadi fondasi langsung untuk <em>Slitting dan blanking koil hasil rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Meningkatkan pemulihan material (yield) dari tahun ke tahun</em>, uraian ini membuka jalan menuju <em>Slitting dan blanking koil hasil rolling</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memotong profil aluminium tipis tanpa pengapit sehingga gigi gergaji merobek dinding profil.</p>
@@ -2224,7 +2224,7 @@
   <p>Pembaca mampu membelah koil lebar menjadi pita sempit atau lembaran siap tekan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Slitting dan blanking koil hasil rolling: memastikan pembaca mampu membelah koil lebar menjadi pita sempit atau lembaran siap tekan.</li><li>Fokus prosedur (3 langkah): Pantau tinggi geram (burr) pada tepi potong.</li><li>Batasan pembahasan: Pembahasan blanking dies untuk deep drawing ada di Buku 37.</li></ul>
+  <ul><li>Mekanisme inti slitting dan blanking koil hasil rolling: Slitting memakai pasangan pisau putar untuk membelah koil lebar menjadi beberapa gulungan sempit sesuai kebutuhan lini roll forming atau press stamping (Buku 37).</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas slitting dan blanking koil hasil rolling.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membiarkan celah pisau slitting tumpul sehingga geram tajam memicu retak tepi saat ditekuk.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Slitting memakai pasangan pisau putar untuk membelah koil lebar menjadi beberapa gulungan sempit sesuai kebutuhan lini roll forming atau press stamping (Buku 37).</p>
@@ -2239,7 +2239,7 @@
   <p>Pembahasan blanking dies untuk deep drawing ada di Buku 37.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pemotongan profil dengan gergaji piringan intan/karbida</em>, subbab ini menjadi fondasi langsung untuk <em>Pengepakan dan pencegahan gores serta korosi selama kirim</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Pemotongan profil dengan gergaji piringan intan/karbida</em> dengan penerapan di <em>Pengepakan dan pencegahan gores serta korosi selama kirim</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan celah pisau slitting tumpul sehingga geram tajam memicu retak tepi saat ditekuk.</p>
@@ -2256,7 +2256,7 @@
   <p>Pembaca mampu menjaga kualitas permukaan mengilap sampai ke lantai pelanggan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Pengepakan dan pencegahan gores serta korosi selama kirim: memastikan pembaca mampu menjaga kualitas permukaan mengilap sampai ke lantai pelanggan.</li><li>Fokus prosedur (3 langkah): Bungkus koil baja rapat bebas embun air.</li><li>Batasan pembahasan: Tidak membahas logistik ekspor kontainer laut.</li></ul>
+  <ul><li>Mekanisme inti pengepakan dan pencegahan gores serta korosi selama kirim: Profil aluminium mudah tergores bila saling bergesekan saat pengiriman, sedangkan koil baja dingin wajib dilapisi oli tipis dan kertas anti-karat (VCI) untuk mencegah bintik karat.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas pengepakan dan pencegahan gores serta korosi selama kirim.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menumpuk profil aluminium anodisasi langsung bersentuhan tanpa lapisan pemisah pelindung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Profil aluminium mudah tergores bila saling bergesekan saat pengiriman, sedangkan koil baja dingin wajib dilapisi oli tipis dan kertas anti-karat (VCI) untuk mencegah bintik karat.</p>
@@ -2271,7 +2271,7 @@
   <p>Tidak membahas logistik ekspor kontainer laut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Slitting dan blanking koil hasil rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Perbedaan finishing anodisasi vs powder coating pada profil</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Slitting dan blanking koil hasil rolling</em> agar siap dipakai pada analisis <em>Perbedaan finishing anodisasi vs powder coating pada profil</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menumpuk profil aluminium anodisasi langsung bersentuhan tanpa lapisan pemisah pelindung.</p>
@@ -2288,7 +2288,7 @@
   <p>Pembaca mampu memilih pelindung permukaan sesuai estetika dan ketahanan cuaca.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Perbedaan finishing anodisasi vs powder coating pada profil: memastikan pembaca mampu memilih pelindung permukaan sesuai estetika dan ketahanan cuaca.</li><li>Fokus prosedur (3 langkah): Tentukan ketebalan lapisan sesuai paparan luar ruang.</li><li>Batasan pembahasan: Tidak mencakup kimia bak elektrolisis anodisasi.</li></ul>
+  <ul><li>Mekanisme inti perbedaan finishing anodisasi vs powder coating pada profil: Anodisasi membentuk lapisan oksida keras menyatu dengan aluminium (tahan gores, tampilan metalik).</li><li>Variabel dan hubungan kendali: powder coating memberi warna tebal seragam yang mampu menutupi goresan ekstrusi ringan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memilih anodisasi bening tipis untuk menyamarkan cacat garis gores dalam dari die aus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Anodisasi membentuk lapisan oksida keras menyatu dengan aluminium (tahan gores, tampilan metalik); powder coating memberi warna tebal seragam yang mampu menutupi goresan ekstrusi ringan.</p>
@@ -2303,7 +2303,7 @@
   <p>Tidak mencakup kimia bak elektrolisis anodisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Pengepakan dan pencegahan gores serta korosi selama kirim</em>, subbab ini menjadi fondasi langsung untuk <em>Menyiapkan lembaran untuk tahap deep drawing (Buku 37)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Pengepakan dan pencegahan gores serta korosi selama kirim</em> utuh, parameter di sini diteruskan ke <em>Menyiapkan lembaran untuk tahap deep drawing (Buku 37)</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih anodisasi bening tipis untuk menyamarkan cacat garis gores dalam dari die aus.</p>
@@ -2320,7 +2320,7 @@
   <p>Pembaca mampu memastikan sifat tarik, kehalusan, dan ketebalan koil ideal sebelum ditarik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Menyiapkan lembaran untuk tahap deep drawing (Buku 37): memastikan pembaca mampu memastikan sifat tarik, kehalusan, dan ketebalan koil ideal sebelum ditarik.</li><li>Fokus prosedur (3 langkah): Periksa bebas cacat gelombang tepi.</li><li>Batasan pembahasan: Proses deep drawing dibahas penuh pada Buku 37.</li></ul>
+  <ul><li>Mekanisme inti menyiapkan lembaran untuk tahap deep drawing (buku 37): Kualitas lembaran hasil rolling menentukan sukses atau gagalnya proses deep drawing di Buku 37.</li><li>Variabel dan hubungan kendali: kerataan tinggi, arah serat teratur, dan bebas geram tepi mutlak disyaratkan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengirim koil bergelombang tepi ke lini stamped otomotif hingga memicu kerutan parah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kualitas lembaran hasil rolling menentukan sukses atau gagalnya proses deep drawing di Buku 37; kerataan tinggi, arah serat teratur, dan bebas geram tepi mutlak disyaratkan.</p>
@@ -2335,7 +2335,7 @@
   <p>Proses deep drawing dibahas penuh pada Buku 37.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perbedaan finishing anodisasi vs powder coating pada profil</em>, subbab ini menjadi fondasi langsung untuk <em>Friction stir extrusion untuk mendaur ulang serpih logam padat</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Perbedaan finishing anodisasi vs powder coating pada profil</em> dan mendasari keputusan pada <em>Friction stir extrusion untuk mendaur ulang serpih logam padat</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengirim koil bergelombang tepi ke lini stamped otomotif hingga memicu kerutan parah.</p>
@@ -2359,7 +2359,7 @@
   <p>Pembaca mampu mengubah serpih bubut langsung menjadi kawat/batang tanpa peleburan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Friction stir extrusion untuk mendaur ulang serpih logam padat: memastikan pembaca mampu mengubah serpih bubut langsung menjadi kawat/batang tanpa peleburan.</li><li>Fokus prosedur (3 langkah): Padatkan ke dalam kontainer die putar.</li><li>Batasan pembahasan: Tidak membahas desain pahat friction stir welding.</li></ul>
+  <ul><li>Mekanisme inti friction stir extrusion untuk mendaur ulang serpih logam padat: Friction stir extrusion menggunakan putaran alat bertekanan tinggi untuk memanaskan serpih aluminium atau magnesium lewat gesekan lalu mengekstrusinya menjadi batang padat dengan energi jauh lebih kecil.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas friction stir extrusion untuk mendaur ulang serpih logam padat.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memasukkan serpih bercampur oli kotor dan baja ke kontainer friction stir extrusion.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Friction stir extrusion menggunakan putaran alat bertekanan tinggi untuk memanaskan serpih aluminium atau magnesium lewat gesekan lalu mengekstrusinya menjadi batang padat dengan energi jauh lebih kecil.</p>
@@ -2374,7 +2374,7 @@
   <p>Tidak membahas desain pahat friction stir welding.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Menyiapkan lembaran untuk tahap deep drawing (Buku 37)</em>, subbab ini menjadi fondasi langsung untuk <em>Tailor-rolled blanks (TRB) untuk rangka otomotif ringan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Menyiapkan lembaran untuk tahap deep drawing (Buku 37)</em>, uraian ini membuka jalan menuju <em>Tailor-rolled blanks (TRB) untuk rangka otomotif ringan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasukkan serpih bercampur oli kotor dan baja ke kontainer friction stir extrusion.</p>
@@ -2391,7 +2391,7 @@
   <p>Pembaca mampu mengubah ketebalan koil secara terprogram sepanjang panjang lembaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Tailor-rolled blanks (TRB) untuk rangka otomotif ringan: memastikan pembaca mampu mengubah ketebalan koil secara terprogram sepanjang panjang lembaran.</li><li>Fokus prosedur (3 langkah): Kendalikan transisi miring ketebalan secara mulus.</li><li>Batasan pembahasan: Tidak membahas proses tailor-welded blanks laser.</li></ul>
+  <ul><li>Mekanisme inti tailor-rolled blanks (trb) untuk rangka otomotif ringan: Dengan menggerakkan celah rol secara dinamis berbasis komputer saat pengerolan dingin, satu pelat memiliki zona tebal di area beban tinggi dan zona tipis di area beban ringan tanpa sambungan las.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas tailor-rolled blanks (trb) untuk rangka otomotif ringan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membuat transisi ketebalan terlalu curam hingga memicu robekan saat pembentukan lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan menggerakkan celah rol secara dinamis berbasis komputer saat pengerolan dingin, satu pelat memiliki zona tebal di area beban tinggi dan zona tipis di area beban ringan tanpa sambungan las.</p>
@@ -2406,7 +2406,7 @@
   <p>Tidak membahas proses tailor-welded blanks laser.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Friction stir extrusion untuk mendaur ulang serpih logam padat</em>, subbab ini menjadi fondasi langsung untuk <em>Micro-extrusion untuk komponen elektronik dan medis</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Friction stir extrusion untuk mendaur ulang serpih logam padat</em> dengan penerapan di <em>Micro-extrusion untuk komponen elektronik dan medis</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat transisi ketebalan terlalu curam hingga memicu robekan saat pembentukan lanjutan.</p>
@@ -2423,7 +2423,7 @@
   <p>Pembaca mampu membentuk profil mini berdimensi sub-milimeter dengan toleransi ketat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Micro-extrusion untuk komponen elektronik dan medis: memastikan pembaca mampu membentuk profil mini berdimensi sub-milimeter dengan toleransi ketat.</li><li>Fokus prosedur (3 langkah): Gunakan die berlapis intan/karbida presisi tinggi.</li><li>Batasan pembahasan: Tidak mencakup teknologi LIGA MEMS.</li></ul>
+  <ul><li>Mekanisme inti micro-extrusion untuk komponen elektronik dan medis: Micro-extrusion mengolah kawat atau tabung ultra-halus untuk konektor elektronik, heatsink mini, dan komponen implan dengan kendali ukuran butir sangat halus.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas micro-extrusion untuk komponen elektronik dan medis.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memakai batang logam berbutir kasar untuk ekstrusi mikro sehingga permukaan menjadi kulit jeruk dan robek.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Micro-extrusion mengolah kawat atau tabung ultra-halus untuk konektor elektronik, heatsink mini, dan komponen implan dengan kendali ukuran butir sangat halus.</p>
@@ -2438,7 +2438,7 @@
   <p>Tidak mencakup teknologi LIGA MEMS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Tailor-rolled blanks (TRB) untuk rangka otomotif ringan</em>, subbab ini menjadi fondasi langsung untuk <em>Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Tailor-rolled blanks (TRB) untuk rangka otomotif ringan</em> agar siap dipakai pada analisis <em>Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai batang logam berbutir kasar untuk ekstrusi mikro sehingga permukaan menjadi kulit jeruk dan robek.</p>
@@ -2455,7 +2455,7 @@
   <p>Pembaca mampu memanfaatkan billet daur ulang untuk menurunkan emisi karbon produk.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah: memastikan pembaca mampu memanfaatkan billet daur ulang untuk menurunkan emisi karbon produk.</li><li>Fokus prosedur (3 langkah): Pisahkan skrap internal secara ketat di pabrik.</li><li>Batasan pembahasan: Tidak membahas standar pelaporan LCA ISO 14040.</li></ul>
+  <ul><li>Mekanisme inti daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah: Pemasok ekstrusi modern menawarkan billet rendah karbon dengan kandungan skrap tinggi yang sifat mekaniknya tetap setara billet primer bila komposisi dikendalikan ketat.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mencampur skrap berlapis cat tebal tanpa pra-pembersihan ke dalam tungku peleburan billet.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemasok ekstrusi modern menawarkan billet rendah karbon dengan kandungan skrap tinggi yang sifat mekaniknya tetap setara billet primer bila komposisi dikendalikan ketat.</p>
@@ -2470,7 +2470,7 @@
   <p>Tidak membahas standar pelaporan LCA ISO 14040.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Micro-extrusion untuk komponen elektronik dan medis</em>, subbab ini menjadi fondasi langsung untuk <em>Digitalisasi AGC dan optimasi energi berbasis data</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Micro-extrusion untuk komponen elektronik dan medis</em> utuh, parameter di sini diteruskan ke <em>Digitalisasi AGC dan optimasi energi berbasis data</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur skrap berlapis cat tebal tanpa pra-pembersihan ke dalam tungku peleburan billet.</p>
@@ -2487,7 +2487,7 @@
   <p>Pembaca mampu menekan konsumsi listrik roll/press melalui penjadwalan cerdas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Digitalisasi AGC dan optimasi energi berbasis data: memastikan pembaca mampu menekan konsumsi listrik roll/press melalui penjadwalan cerdas.</li><li>Fokus prosedur (3 langkah): Bandingkan kWh/ton antar shift dan antar produk.</li><li>Batasan pembahasan: Tidak membahas arsitektur cloud SCADA.</li></ul>
+  <ul><li>Mekanisme inti digitalisasi agc dan optimasi energi berbasis data: Pemantauan arus motor dan suhu billet waktu nyata membantu pabrik mendeteksi gesekan abnormal sejak dini serta mengoptimalkan urutan produksi panas guna menekan energi idle.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas digitalisasi agc dan optimasi energi berbasis data.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membiarkan press dan pompa hidrolik berjalan beban penuh selama waktu jeda panjang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemantauan arus motor dan suhu billet waktu nyata membantu pabrik mendeteksi gesekan abnormal sejak dini serta mengoptimalkan urutan produksi panas guna menekan energi idle.</p>
@@ -2502,7 +2502,7 @@
   <p>Tidak membahas arsitektur cloud SCADA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah</em>, subbab ini menjadi fondasi langsung untuk <em>Matriks bentuk produk, panjang, dan ketebalan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Daur ulang tertutup aluminium ekstrusi dan jejak karbon rendah</em> dan mendasari keputusan pada <em>Matriks bentuk produk, panjang, dan ketebalan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan press dan pompa hidrolik berjalan beban penuh selama waktu jeda panjang.</p>
@@ -2526,7 +2526,7 @@
   <p>Pembaca mampu memilih proses paling sesuai untuk geometri target dalam satu menit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Matriks bentuk produk, panjang, dan ketebalan: memastikan pembaca mampu memilih proses paling sesuai untuk geometri target dalam satu menit.</li><li>Fokus prosedur (3 langkah): Cek apakah berupa lembaran lebar (rolling).</li><li>Batasan pembahasan: Tidak mencakup proses pengecoran logam cair.</li></ul>
+  <ul><li>Mekanisme inti matriks bentuk produk, panjang, dan ketebalan: Ekstrusi unggul untuk profil 2D rumit berongga.</li><li>Variabel dan hubungan kendali: flat rolling unggul untuk lembaran/pelat lebar.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mencoba mengerol profil aluminium berongga multi-kamar yang mustahil dibuat dengan rol datar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ekstrusi unggul untuk profil 2D rumit berongga; flat rolling unggul untuk lembaran/pelat lebar; shape rolling unggul untuk baja struktural panjang; drawing unggul untuk kawat/batang halus presisi.</p>
@@ -2535,13 +2535,13 @@
   <p>1. Cek apakah penampang berongga rumit (ekstrusi); 2. Cek apakah berupa lembaran lebar (rolling); 3. Cek apakah berdiameter kecil sangat panjang (drawing).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Produk berupa bingkai pintu berongga multi-kamar aluminium panjang $6\text{ m}$. Proses mana yang paling tepat? <em>Kunci singkat:</em> Ekstrusi panas menggunakan porthole die.</p>
+  <p>Profil kusen aluminium berongga dengan tebal dinding $1{,}8\text{ mm}$ dan luas penampang $A_f = 450\text{ mm}^2$ diekstrusi dari billet diameter $178\text{ mm}$ ($A_0 \approx 24.885\text{ mm}^2$). Hitung rasio ekstrusi $R$ dan regangan benar ideal. <em>Kunci singkat:</em> $R = 24.885 / 450 \approx 55{,}3$; $\varepsilon = \ln(55{,}3) \approx 4{,}01$. <em>Latihan:</em> Berapa rasio ekstrusi jika memakai dua rongga die identik (2-hole die)?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup proses pengecoran logam cair.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Digitalisasi AGC dan optimasi energi berbasis data</em>, subbab ini menjadi fondasi langsung untuk <em>Trade-off investasi alat (die/rol) vs volume produksi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Digitalisasi AGC dan optimasi energi berbasis data</em>, uraian ini membuka jalan menuju <em>Trade-off investasi alat (die/rol) vs volume produksi</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba mengerol profil aluminium berongga multi-kamar yang mustahil dibuat dengan rol datar.</p>
@@ -2558,7 +2558,7 @@
   <p>Pembaca mampu memahami kapan ekstrusi aluminium sangat ekonomis dibanding baja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Trade-off investasi alat (die/rol) vs volume produksi: memastikan pembaca mampu memahami kapan ekstrusi aluminium sangat ekonomis dibanding baja.</li><li>Fokus prosedur (3 langkah): Perkirakan volume pesanan tahunan dan umur produk.</li><li>Batasan pembahasan: Tidak mencakup pembiayaan investasi pabrik baru.</li></ul>
+  <ul><li>Mekanisme inti trade-off investasi alat (die/rol) vs volume produksi: Biaya pembuatan satu die ekstrusi aluminium relatif murah (USD 1.</li><li>Variabel dan hubungan kendali: 000) dibanding satu set rol shape rolling baja yang menelan ratusan ribu dolar.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menghindari desain profil kustom aluminium karena mengira biaya cetakannya semahal cetakan tempa raksasa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya pembuatan satu die ekstrusi aluminium relatif murah (USD 1.000–5.000) dibanding satu set rol shape rolling baja yang menelan ratusan ribu dolar.</p>
@@ -2573,7 +2573,7 @@
   <p>Tidak mencakup pembiayaan investasi pabrik baru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Matriks bentuk produk, panjang, dan ketebalan</em>, subbab ini menjadi fondasi langsung untuk <em>Perbandingan ketelitian dimensi dan kekasaran permukaan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Matriks bentuk produk, panjang, dan ketebalan</em> dengan penerapan di <em>Perbandingan ketelitian dimensi dan kekasaran permukaan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghindari desain profil kustom aluminium karena mengira biaya cetakannya semahal cetakan tempa raksasa.</p>
@@ -2590,7 +2590,7 @@
   <p>Pembaca mampu menentukan apakah produk perlu proses finishing sekunder.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Perbandingan ketelitian dimensi dan kekasaran permukaan: memastikan pembaca mampu menentukan apakah produk perlu proses finishing sekunder.</li><li>Fokus prosedur (3 langkah): Pilih proses dingin untuk permukaan siap pakai tanpa bubut.</li><li>Batasan pembahasan: Tidak membahas proses penggerindaan centerless.</li></ul>
+  <ul><li>Mekanisme inti perbandingan ketelitian dimensi dan kekasaran permukaan: Pengerolan panas dan shape rolling menghasilkan permukaan kasar berkerak.</li><li>Variabel dan hubungan kendali: ekstrusi aluminium cukup halus dan akurat.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memilih hot-rolled bar untuk poros presisi bantalan tanpa menambahkan kelonggaran bubut.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pengerolan panas dan shape rolling menghasilkan permukaan kasar berkerak; ekstrusi aluminium cukup halus dan akurat; cold rolling dan cold drawing memberikan toleransi paling ketat dan permukaan paling halus.</p>
@@ -2599,13 +2599,13 @@
   <p>1. Periksa toleransi gambar teknik komponen; 2. Pilih proses dingin untuk permukaan siap pakai tanpa bubut; 3. Rencanakan pickling/shot blast bila memakai proses panas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Toleransi batang yang dibutuhkan adalah $\pm 0{,}02\text{ mm}$. Mana yang cocok: hot rolling atau cold drawing? <em>Kunci singkat:</em> Cold drawing karena bebas kerak dan berpresisi tinggi.</p>
+  <p>Pipa baja karbon tanpa sambungan (seamless) ditarik dingin dari diameter luar $50\text{ mm}$, tebal $4{,}0\text{ mm}$ ($A_0 = 578\text{ mm}^2$) menjadi diameter luar $44\text{ mm}$, tebal $3{,}2\text{ mm}$ ($A_f = 410\text{ mm}^2$). Hitung reduksi penampang dan regangan benar. <em>Kunci singkat:</em> $r = (578-410)/578 \approx 29{,}1\%$; $\varepsilon = \ln(578/410) \approx 0{,}343$. <em>Latihan:</em> Berapa panjang akhir pipa jika panjang awal $6{,}0\text{ m}$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proses penggerindaan centerless.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Trade-off investasi alat (die/rol) vs volume produksi</em>, subbab ini menjadi fondasi langsung untuk <em>Perbandingan kebutuhan energi dan efisiensi bahan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Trade-off investasi alat (die/rol) vs volume produksi</em> agar siap dipakai pada analisis <em>Perbandingan kebutuhan energi dan efisiensi bahan</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih hot-rolled bar untuk poros presisi bantalan tanpa menambahkan kelonggaran bubut.</p>
@@ -2622,7 +2622,7 @@
   <p>Pembaca mampu menilai limbah bawaan tiap proses pembentukan kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Perbandingan kebutuhan energi dan efisiensi bahan: memastikan pembaca mampu menilai limbah bawaan tiap proses pembentukan kontinu.</li><li>Fokus prosedur (3 langkah): Pastikan skrap bersih dipisahkan untuk daur ulang.</li><li>Batasan pembahasan: Tidak mencakup analisis dampak lingkungan global.</li></ul>
+  <ul><li>Mekanisme inti perbandingan kebutuhan energi dan efisiensi bahan: Wire drawing dan rolling kontinu hampir tidak menghasilkan limbah berarti (recovery $>95\%$).</li><li>Variabel dan hubungan kendali: ekstrusi menyisakan butt discard dan ujung stretcher sehingga recovery berada di rentang $75$–$85\%$.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menghitung harga produk ekstrusi hanya dari massa profil jadi tanpa memasukkan $20\%$ biaya butt/skrap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Wire drawing dan rolling kontinu hampir tidak menghasilkan limbah berarti (recovery $>95\%$); ekstrusi menyisakan butt discard dan ujung stretcher sehingga recovery berada di rentang $75$–$85\%$.</p>
@@ -2637,7 +2637,7 @@
   <p>Tidak mencakup analisis dampak lingkungan global.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perbandingan ketelitian dimensi dan kekasaran permukaan</em>, subbab ini menjadi fondasi langsung untuk <em>Studi pemilihan cepat lima skenario industri nyata</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Perbandingan ketelitian dimensi dan kekasaran permukaan</em> utuh, parameter di sini diteruskan ke <em>Studi pemilihan cepat lima skenario industri nyata</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghitung harga produk ekstrusi hanya dari massa profil jadi tanpa memasukkan $20\%$ biaya butt/skrap.</p>
@@ -2654,7 +2654,7 @@
   <p>Pembaca mampu menguji kemampuan memilih proses secara tepat dan beralasan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Studi pemilihan cepat lima skenario industri nyata: memastikan pembaca mampu menguji kemampuan memilih proses secara tepat dan beralasan.</li><li>Fokus prosedur (3 langkah): Tetapkan proses utama dan finishingnya.</li><li>Batasan pembahasan: Tidak mencakup proses perancangan ulang komponen.</li></ul>
+  <ul><li>Mekanisme inti studi pemilihan cepat lima skenario industri nyata: Latihan memilih proses untuk: rel kereta, kaleng minuman, kabel tembaga, bodi mobil, dan cincin bantalan turbin menegaskan batas penerapan tiap teknologi.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas studi pemilihan cepat lima skenario industri nyata.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menyebut semua pembentukan panjang sebagai ekstrusi tanpa membedakan rolling dan drawing.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Latihan memilih proses untuk: rel kereta, kaleng minuman, kabel tembaga, bodi mobil, dan cincin bantalan turbin menegaskan batas penerapan tiap teknologi.</p>
@@ -2663,13 +2663,13 @@
   <p>1. Baca geometri, bahan, toleransi, dan volume tiap skenario; 2. Tetapkan proses utama dan finishingnya; 3. Jelaskan alasan menolak alternatif lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan proses utama untuk cincin bantalan diameter $800\text{ mm}$ dan kabel listrik $2\text{ mm}$. <em>Kunci singkat:</em> Cincin = ring rolling; kabel = wire drawing.</p>
+  <p>Rel kereta baja diproduksi melalui pengerolan profil panas dari bloom $A_0 = 60.000\text{ mm}^2$ menjadi penampang rel $A_f = 7.500\text{ mm}^2$. Hitung rasio elongasi total dan panjang rel dari bloom awal $2{,}5\text{ m}$. <em>Kunci singkat:</em> Elongasi $60.000 / 7.500 = 8{,}0$; panjang akhir $2{,}5 \times 8{,}0 = 20{,}0\text{ m}$. <em>Latihan:</em> Jika $3$ lintasan terakhir masing-masing memberi elongasi $1{,}25$, berapa panjang sebelum $3$ lintasan akhir?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup proses perancangan ulang komponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perbandingan kebutuhan energi dan efisiensi bahan</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa pra-ekstrusi aluminium</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Perbandingan kebutuhan energi dan efisiensi bahan</em> dan mendasari keputusan pada <em>Daftar periksa pra-ekstrusi aluminium</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyebut semua pembentukan panjang sebagai ekstrusi tanpa membedakan rolling dan drawing.</p>
@@ -2693,7 +2693,7 @@
   <p>Pembaca mampu memverifikasi suhu billet, kontainer, die, dummy block, dan kecepatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Daftar periksa pra-ekstrusi aluminium: memastikan pembaca mampu memverifikasi suhu billet, kontainer, die, dummy block, dan kecepatan.</li><li>Fokus prosedur (3 langkah): Cek suhu preheat die dan kontainer.</li><li>Batasan pembahasan: Tidak menggantikan SOP internal pabrik.</li></ul>
+  <ul><li>Mekanisme inti daftar periksa pra-ekstrusi aluminium: Pemeriksaan awal shift mencegah cacat mahal: pastikan suhu billet tepat, die sudah dipanaskan merata, dummy block tak bocor, dan meja pendingin bersih bebas benda tajam.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas daftar periksa pra-ekstrusi aluminium.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memaksa menjalankan lini meski pemanas kontainer belum mencapai suhu kerja.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan awal shift mencegah cacat mahal: pastikan suhu billet tepat, die sudah dipanaskan merata, dummy block tak bocor, dan meja pendingin bersih bebas benda tajam.</p>
@@ -2702,13 +2702,13 @@
   <p>1. Konfirmasi kode seri billet sesuai pesanan; 2. Cek suhu preheat die dan kontainer; 3. Periksa lurus-tidaknya profil pertama sebelum menaikkan kecepatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $8$ item cek awal, $1$ item (pirometer keluar die) rusak. Apakah produksi boleh lanjut? <em>Kunci singkat:</em> Tidak, karena tanpa pemantauan suhu keluar risiko surface cracking dan gagal quench tinggi.</p>
+  <p>Stand pengerolan menghasilkan tingkat bising $91\text{ dBA}$ di pos operator. Berdasarkan aturan NIOSH (waktu aman turun separuh tiap kenaikan $3\text{ dBA}$ dari $85\text{ dBA}$ selama $8\text{ jam}$), berapa batas paparan harian tanpa alat pelindung? <em>Kunci singkat:</em> Kenaikan $6\text{ dBA}$ ($2$ langkah) menurunkan batas menjadi $8 / 2^2 = 2{,}0\text{ jam/hari}$. <em>Latihan:</em> Berapa batas aman pada $88\text{ dBA}$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan SOP internal pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Studi pemilihan cepat lima skenario industri nyata</em>, subbab ini menjadi fondasi langsung untuk <em>Daftar periksa pra-rolling dan pengaturan draft aman</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Bertolak dari <em>Studi pemilihan cepat lima skenario industri nyata</em>, uraian ini membuka jalan menuju <em>Daftar periksa pra-rolling dan pengaturan draft aman</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memaksa menjalankan lini meski pemanas kontainer belum mencapai suhu kerja.</p>
@@ -2725,7 +2725,7 @@
   <p>Pembaca mampu memastikan draft, pelumas emulsi, crown rol, dan pengaman aktif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Daftar periksa pra-rolling dan pengaturan draft aman: memastikan pembaca mampu memastikan draft, pelumas emulsi, crown rol, dan pengaman aktif.</li><li>Fokus prosedur (3 langkah): Cek kadar emulsi dan tekanan semprot nosel.</li><li>Batasan pembahasan: Tidak mencakup daftar periksa perawatan tahunan.</li></ul>
+  <ul><li>Mekanisme inti daftar periksa pra-rolling dan pengaturan draft aman: Sebelum memasukkan pelat pertama, periksa batas sudut gigit rol, konsentrasi emulsi, kondisi visual rol, serta tombol darurat dan pagar pengaman nip point.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas daftar periksa pra-rolling dan pengaturan draft aman.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika langsung mengerol paduan lebih keras memakai pengaturan celah rol sisa pesanan baja lunak sebelumnya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum memasukkan pelat pertama, periksa batas sudut gigit rol, konsentrasi emulsi, kondisi visual rol, serta tombol darurat dan pagar pengaman nip point.</p>
@@ -2734,13 +2734,13 @@
   <p>1. Hitung ulang $d_{\text{maks}} = \mu^2 R$ untuk bahan baru; 2. Cek kadar emulsi dan tekanan semprot nosel; 3. Verifikasi keselarasan celah rol kiri-kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika celah kiri $1{,}00\text{ mm}$ dan kanan $1{,}06\text{ mm}$, apa dampaknya pada pelat? <em>Kunci singkat:</em> Pelat akan keluar melengkung (camber) ke arah sisi yang lebih tebal (kanan).</p>
+  <p>Ketidaksejajaran celah rol menyebabkan sisi kiri pelat keluar $1{,}00\text{ mm}$ dan sisi kanan keluar $1{,}06\text{ mm}$ dari bahan awal $1{,}50\text{ mm}$. Hitung perbedaan persentase reduksi kedua sisi yang memicu pelengkungan (camber). <em>Kunci singkat:</em> Kiri $33{,}3\%$, kanan $29{,}3\%$, selisih $4{,}0$ poin persen memicu pelat melengkung ke sisi reduksi lebih kecil. <em>Latihan:</em> Sisi mana yang menjadi lebih panjang?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup daftar periksa perawatan tahunan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Daftar periksa pra-ekstrusi aluminium</em>, subbab ini menjadi fondasi langsung untuk <em>Diagnosa cepat tiga cacat teratas ekstrusi dan rolling</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Daftar periksa pra-ekstrusi aluminium</em> dengan penerapan di <em>Diagnosa cepat tiga cacat teratas ekstrusi dan rolling</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung mengerol paduan lebih keras memakai pengaturan celah rol sisa pesanan baja lunak sebelumnya.</p>
@@ -2757,7 +2757,7 @@
   <p>Pembaca mampu membuat bagan alur pemecahan masalah siap tempel di lantai produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Diagnosa cepat tiga cacat teratas ekstrusi dan rolling: memastikan pembaca mampu membuat bagan alur pemecahan masalah siap tempel di lantai produksi.</li><li>Fokus prosedur (3 langkah): Periksa parameter suhu, kecepatan, dan pelumasan.</li><li>Batasan pembahasan: Tidak membahas teknik statistik 8D/Six Sigma penuh.</li></ul>
+  <ul><li>Mekanisme inti diagnosa cepat tiga cacat teratas ekstrusi dan rolling: Retak tepi ekstrusi $\to$ turunkan kecepatan/suhu.</li><li>Variabel dan hubungan kendali: gelombang tepi rolling $\to$ perbaiki crown/bend rol.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengubah suhu, kecepatan, dan pelumas sekaligus sehingga tak diketahui perbaikan mana yang berhasil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Retak tepi ekstrusi $\to$ turunkan kecepatan/suhu; gelombang tepi rolling $\to$ perbaiki crown/bend rol; gores memanjang $\to$ bersihkan galling die dan cek pelumas.</p>
@@ -2766,13 +2766,13 @@
   <p>1. Identifikasi lokasi dan pola pengulangan cacat; 2. Periksa parameter suhu, kecepatan, dan pelumasan; 3. Terapkan satu koreksi dalam satu waktu untuk membuktikan akar masalah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cacat gores muncul lurus terus-menerus di lokasi sama pada profil ekstrusi. Apa penyebab paling mungkin? <em>Kunci singkat:</em> Pick-up/galling logam yang menempel di permukaan bearing die.</p>
+  <p>Billet kuningan $15\text{ kg}$ diekstrusi menjadi batang, sementara sisa puntung (butt) sebesar $1{,}8\text{ kg}$ tersisa di dalam kontainer. Hitung efisiensi pemanfaatan massa billet dan persentase skrap butt. <em>Kunci singkat:</em> Skrap butt $1{,}8/15 = 12{,}0\%$; massa batang bersih $13{,}2\text{ kg}$ ($88{,}0\%$). <em>Latihan:</em> Berapa penghematan massa skrap per $100$ billet jika butt ditekan menjadi $1{,}2\text{ kg}$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik statistik 8D/Six Sigma penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Daftar periksa pra-rolling dan pengaturan draft aman</em>, subbab ini menjadi fondasi langsung untuk <em>Perhitungan cepat kebutuhan bahan baku bulanan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Daftar periksa pra-rolling dan pengaturan draft aman</em> agar siap dipakai pada analisis <em>Perhitungan cepat kebutuhan bahan baku bulanan</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengubah suhu, kecepatan, dan pelumas sekaligus sehingga tak diketahui perbaikan mana yang berhasil.</p>
@@ -2789,7 +2789,7 @@
   <p>Pembaca mampu merencanakan pesanan billet/koil dengan memasukkan faktor recovery.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Perhitungan cepat kebutuhan bahan baku bulanan: memastikan pembaca mampu merencanakan pesanan billet/koil dengan memasukkan faktor recovery.</li><li>Fokus prosedur (3 langkah): Bagi target berat produk bersih pelanggan dengan recovery rate.</li><li>Batasan pembahasan: Tidak mencakup manajemen arus kas pembelian logam.</li></ul>
+  <ul><li>Mekanisme inti perhitungan cepat kebutuhan bahan baku bulanan: Rumus dasar perencanaan bahan baku adalah $\text{Kebutuhan Masuk} = \frac{\text{Target Jadi}}{\text{Recovery Rate}}$, memastikan pabrik tidak kehabisan bahan sebelum pesanan terpenuhi.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas perhitungan cepat kebutuhan bahan baku bulanan.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika memesan billet tepat $36\text{ ton}$ sehingga pesanan pelanggan kurang $7{,}2\text{ ton}$ di akhir produksi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus dasar perencanaan bahan baku adalah $\text{Kebutuhan Masuk} = \frac{\text{Target Jadi}}{\text{Recovery Rate}}$, memastikan pabrik tidak kehabisan bahan sebelum pesanan terpenuhi.</p>
@@ -2804,7 +2804,7 @@
   <p>Tidak mencakup manajemen arus kas pembelian logam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Diagnosa cepat tiga cacat teratas ekstrusi dan rolling</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi keselamatan berkala operator lini kontinu</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Diagnosa cepat tiga cacat teratas ekstrusi dan rolling</em> utuh, parameter di sini diteruskan ke <em>Evaluasi keselamatan berkala operator lini kontinu</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memesan billet tepat $36\text{ ton}$ sehingga pesanan pelanggan kurang $7{,}2\text{ ton}$ di akhir produksi.</p>
@@ -2821,7 +2821,7 @@
   <p>Pembaca mampu menjaga budaya disiplin tinggi terhadap nip point, panas, dan energi koil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Evaluasi keselamatan berkala operator lini kontinu: memastikan pembaca mampu menjaga budaya disiplin tinggi terhadap nip point, panas, dan energi koil.</li><li>Fokus prosedur (3 langkah): Audit kepatuhan penggunaan sarung tangan dan pelindung wajah.</li><li>Batasan pembahasan: Tidak membahas standar hukum ketenagakerjaan.</li></ul>
+  <ul><li>Mekanisme inti evaluasi keselamatan berkala operator lini kontinu: Pelatihan ulang rutin tentang titik jepit rol, pelepasan ikatan koil aman, dan LOTO saat mengganti die menurunkan risiko kecelakaan berat mendekati nol.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas evaluasi keselamatan berkala operator lini kontinu.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menurunkan disiplin pengawasan keselamatan karena merasa lama tidak terjadi kecelakaan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pelatihan ulang rutin tentang titik jepit rol, pelepasan ikatan koil aman, dan LOTO saat mengganti die menurunkan risiko kecelakaan berat mendekati nol.</p>
@@ -2830,13 +2830,13 @@
   <p>1. Lakukan inspeksi fisik pagar pelindung dan interlock mingguan; 2. Audit kepatuhan penggunaan sarung tangan dan pelindung wajah; 3. Evaluasi setiap kejadian hampir celaka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik mencatat $0$ kecelakaan hilang jam kerja selama $365$ hari pada $200.000$ jam kerja. Berapa frekuensi kecelakaannya? <em>Kunci singkat:</em> $0$ (wajib dijaga lewat audit proaktif).</p>
+  <p>Lini pengerolan dingin memakai emulsi pelumas $200\text{ L/minggu}$ yang diperpanjang masa pakainya melalui filtrasi kontinu menjadi $80\text{ L/minggu}$. Hitung persentase penghematan limbah cair dan volume limbah terhindar per tahun ($50\text{ minggu}$). <em>Kunci singkat:</em> Penghematan $(200-80)/200 = 60\%$; limbah terhindar $120 \times 50 = 6.000\text{ L/tahun}$. <em>Latihan:</em> Hitung penghematan biaya bila biaya olah limbah Rp 5.000/L.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar hukum ketenagakerjaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Perhitungan cepat kebutuhan bahan baku bulanan</em>, subbab ini menjadi fondasi langsung untuk <em>Ringkasan rumus inti ekstrusi, rolling, dan drawing</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Perhitungan cepat kebutuhan bahan baku bulanan</em> dan mendasari keputusan pada <em>Ringkasan rumus inti ekstrusi, rolling, dan drawing</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menurunkan disiplin pengawasan keselamatan karena merasa lama tidak terjadi kecelakaan.</p>
@@ -2860,7 +2860,7 @@
   <p>Pembaca mampu menyatukan seluruh persamaan kunci dalam satu halaman referensi cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Ringkasan rumus inti ekstrusi, rolling, dan drawing: memastikan pembaca mampu menyatukan seluruh persamaan kunci dalam satu halaman referensi cepat.</li><li>Fokus prosedur (3 langkah): Gunakan tegangan alir rata-rata untuk gaya.</li><li>Batasan pembahasan: Tidak mencakup derivasi plastisitas medan garis slip.</li></ul>
+  <ul><li>Mekanisme inti ringkasan rumus inti ekstrusi, rolling, dan drawing: Empat kelompok rumus utama adalah rasio ekstrusi $r_x = A_0/A_f$, kecepatan $v_f = r_x v_0$, panjang kontak rolling $L_p = \sqrt{R d}$ (dengan $d_{\text{maks}} = \mu^2 R$), dan $\%CW = (A_0 - A_f)/A_0 \times 100\%$.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas ringkasan rumus inti ekstrusi, rolling, dan drawing.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menghitung panjang kontak rolling $L_p$ memakai nilai draft negatif atau tanpa akar kuadrat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Empat kelompok rumus utama adalah rasio ekstrusi $r_x = A_0/A_f$, kecepatan $v_f = r_x v_0$, panjang kontak rolling $L_p = \sqrt{R d}$ (dengan $d_{\text{maks}} = \mu^2 R$), dan $\%CW = (A_0 - A_f)/A_0 \times 100\%$.</p>
@@ -2875,7 +2875,7 @@
   <p>Tidak mencakup derivasi plastisitas medan garis slip.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Evaluasi keselamatan berkala operator lini kontinu</em>, subbab ini menjadi fondasi langsung untuk <em>Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Bertolak dari <em>Evaluasi keselamatan berkala operator lini kontinu</em>, uraian ini membuka jalan menuju <em>Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghitung panjang kontak rolling $L_p$ memakai nilai draft negatif atau tanpa akar kuadrat.</p>
@@ -2892,7 +2892,7 @@
   <p>Pembaca mampu memahami keterkaitan seluruh buku pada rumpun pembentukan logam.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil: memastikan pembaca mampu memahami keterkaitan seluruh buku pada rumpun pembentukan logam.</li><li>Fokus prosedur (3 langkah): Identifikasi di mana nilai tambah terbesar tercipta.</li><li>Batasan pembahasan: Tidak mencakup proses pengelasan struktural.</li></ul>
+  <ul><li>Mekanisme inti memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil: Ingot hasil pengecoran diolah melalui hot rolling/extrusion (Buku 36) menjadi pelat, koil, dan profil.</li><li>Variabel dan hubungan kendali: komponen diskrit diolah via tempa (Buku 35).</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika mengira lembaran baja bodi mobil langsung keluar dari tungku peleburan tanpa tahap rolling bertingkat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ingot hasil pengecoran diolah melalui hot rolling/extrusion (Buku 36) menjadi pelat, koil, dan profil; komponen diskrit diolah via tempa (Buku 35); lembaran tipis diolah via deep drawing/hydroforming (Buku 37).</p>
@@ -2907,7 +2907,7 @@
   <p>Tidak mencakup proses pengelasan struktural.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Ringkasan rumus inti ekstrusi, rolling, dan drawing</em>, subbab ini menjadi fondasi langsung untuk <em>Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Konsep pada bagian ini menjembatani hasil <em>Ringkasan rumus inti ekstrusi, rolling, dan drawing</em> dengan penerapan di <em>Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira lembaran baja bodi mobil langsung keluar dari tungku peleburan tanpa tahap rolling bertingkat.</p>
@@ -2924,7 +2924,7 @@
   <p>Pembaca mampu menggabungkan kapasitas teknis, yield, dan titik impas finansial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru: memastikan pembaca mampu menggabungkan kapasitas teknis, yield, dan titik impas finansial.</li><li>Fokus prosedur (3 langkah): Evaluasi margin kotor per ton dikurangi biaya energi dan skrap.</li><li>Batasan pembahasan: Tidak membahas analisis keuangan diskon IRR.</li></ul>
+  <ul><li>Mekanisme inti menilai kelayakan proyek investasi mesin ekstrusi/rolling baru: Sebelum membeli lini bernilai tinggi, pastikan volume pasar cukup mengisi kapasitas minimal $60$–$70\%$, ketersediaan pemasok billet stabil, dan biaya listrik lokal kompetitif.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas menilai kelayakan proyek investasi mesin ekstrusi/rolling baru.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika membeli lini berkapasitas besar hanya untuk proyek tunggal jangka pendek 1 tahun.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sebelum membeli lini bernilai tinggi, pastikan volume pasar cukup mengisi kapasitas minimal $60$–$70\%$, ketersediaan pemasok billet stabil, dan biaya listrik lokal kompetitif.</p>
@@ -2939,7 +2939,7 @@
   <p>Tidak membahas analisis keuangan diskon IRR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil</em>, subbab ini menjadi fondasi langsung untuk <em>Studi kasus penutup: rancang ulang rangka panel surya aluminium</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Pembahasan ini memperluas cakupan <em>Memetakan rantai pasok: ingot $\to$ rolling/ekstrusi $\to$ lembaran/profil</em> agar siap dipakai pada analisis <em>Studi kasus penutup: rancang ulang rangka panel surya aluminium</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membeli lini berkapasitas besar hanya untuk proyek tunggal jangka pendek 1 tahun.</p>
@@ -2956,7 +2956,7 @@
   <p>Pembaca mampu menggabungkan desain profil ekstrusi, pelapisan anodisasi, dan pemotongan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Studi kasus penutup: rancang ulang rangka panel surya aluminium: memastikan pembaca mampu menggabungkan desain profil ekstrusi, pelapisan anodisasi, dan pemotongan.</li><li>Fokus prosedur (3 langkah): Pastikan ketebalan dinding memenuhi syarat ekstrusi ($\ge 1{,}2\text{ mm}$).</li><li>Batasan pembahasan: Tidak membahas instalasi listrik modul fotovoltaik.</li></ul>
+  <ul><li>Mekanisme inti studi kasus penutup: rancang ulang rangka panel surya aluminium: Rangka panel surya modern memadukan profil ekstrusi berongga berdinding tipis Al 6063-T6, anodisasi tahan cuaca luar ruang, serta pemotongan miter presisi dengan limbah minimal.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas studi kasus penutup: rancang ulang rangka panel surya aluminium.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menurunkan tebal dinding profil di bawah batas praktis ekstrusi sehingga melengkung saat proses anodisasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Rangka panel surya modern memadukan profil ekstrusi berongga berdinding tipis Al 6063-T6, anodisasi tahan cuaca luar ruang, serta pemotongan miter presisi dengan limbah minimal.</p>
@@ -2971,7 +2971,7 @@
   <p>Tidak membahas instalasi listrik modul fotovoltaik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru</em>, subbab ini menjadi fondasi langsung untuk <em>Evaluasi mandiri pemahaman Buku 36</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
+  <p>Agar alur perancangan dari <em>Menilai kelayakan proyek investasi mesin ekstrusi/rolling baru</em> utuh, parameter di sini diteruskan ke <em>Evaluasi mandiri pemahaman Buku 36</em>. <em>Sumber:</em> Kalpakjian, S., &amp; Schmid, S. R. (2023). <em>Manufacturing Engineering and Technology</em> (8th ed., SI Units). Pearson.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menurunkan tebal dinding profil di bawah batas praktis ekstrusi sehingga melengkung saat proses anodisasi.</p>
@@ -2988,7 +2988,7 @@
   <p>Pembaca mampu menguji kemampuan memilih proses, menghitung gaya, dan mendiagnosis cacat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Evaluasi mandiri pemahaman Buku 36: memastikan pembaca mampu menguji kemampuan memilih proses, menghitung gaya, dan mendiagnosis cacat.</li><li>Fokus prosedur (3 langkah): Identifikasi tiga cacat lapangan beserta solusi langsungnya.</li><li>Batasan pembahasan: Tidak membahas ujian sertifikasi profesi manufaktur.</li></ul>
+  <ul><li>Mekanisme inti evaluasi mandiri pemahaman buku 36: Pembaca siap melangkah lanjut bila mampu menghitung rasio ekstrusi, draft maksimum rolling, $\%CW$, serta membedakan penyebab gelombang tepi, piping, dan chevron cracking.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas evaluasi mandiri pemahaman buku 36.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika menghafal rumus tanpa mengecek apakah syarat domain gesek dan suhu terpenuhi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pembaca siap melangkah lanjut bila mampu menghitung rasio ekstrusi, draft maksimum rolling, $\%CW$, serta membedakan penyebab gelombang tepi, piping, dan chevron cracking.</p>
@@ -2997,13 +2997,13 @@
   <p>1. Kerjakan ulang contoh terhitung tanpa melihat kunci; 2. Identifikasi tiga cacat lapangan beserta solusi langsungnya; 3. Catat rumus utama ke buku saku kerja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika koil $2{,}0\text{ mm}$ digiling ke $1{,}5\text{ mm}$ (lebar tetap) dengan $R=200\text{ mm}$ dan $\mu=0{,}08$, apakah lolos batas gigit? <em>Kunci singkat:</em> $d=0{,}5\text{ mm}$; $d_{\text{maks}} = 0{,}08^2 \times 200 = 1{,}28\text{ mm}$ (lolos aman).</p>
+  <p>Evaluasi integrasi koil: pelat lebar $w = 1.000\text{ mm}$ digiling dari $t_0 = 2{,}0\text{ mm}$ menjadi $t_f = 1{,}5\text{ mm}$ memakai rol $R = 250\text{ mm}$ dengan tegangan alir rata-rata $Y_f = 350\text{ MPa}$. Hitung $\%CW$, panjang kontak $L_p = \sqrt{R\Delta t}$, dan gaya rol perkiraan $F = Y_f w L_p$. <em>Kunci singkat:</em> $\%CW = 25\%$; $L_p = \sqrt{250 \times 0{,}5} \approx 11{,}18\text{ mm}$; $F = 350 \times 1000 \times 11{,}18 \approx 3{,}91\text{ MN}$. <em>Latihan:</em> Berapa gaya bila lebar pelat dikurangi menjadi $800\text{ mm}$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ujian sertifikasi profesi manufaktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan pembahasan <em>Studi kasus penutup: rancang ulang rangka panel surya aluminium</em>, subbab ini menjadi fondasi langsung untuk <em>Peta jalan menuju Buku 37: Deep Drawing dan Hydroforming</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Analisis teknis di subbab ini melengkapi <em>Studi kasus penutup: rancang ulang rangka panel surya aluminium</em> dan mendasari keputusan pada <em>Peta jalan menuju Buku 37: Deep Drawing dan Hydroforming</em>. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghafal rumus tanpa mengecek apakah syarat domain gesek dan suhu terpenuhi.</p>
@@ -3020,7 +3020,7 @@
   <p>Pembaca mampu menjembatani koil lembaran hasil rolling menuju pembentukan cangkang 3D.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sasaran teknis Peta jalan menuju Buku 37: Deep Drawing dan Hydroforming: memastikan pembaca mampu menjembatani koil lembaran hasil rolling menuju pembentukan cangkang 3D.</li><li>Fokus prosedur (3 langkah): Siapkan pemahaman dasar nilai $n$ dan $r$-value.</li><li>Batasan pembahasan: Tidak membahas pengelasan laser bodi mobil.</li></ul>
+  <ul><li>Mekanisme inti peta jalan menuju buku 37: deep drawing dan hydroforming: Koil tipis berpermukaan halus hasil Buku 36 menjadi bahan baku langsung bagi proses deep drawing, stretch forming, dan hydroforming yang dibahas lengkap pada Buku 37.</li><li>Parameter proses dan standar uji kuantitatif untuk menjaga kualitas peta jalan menuju buku 37: deep drawing dan hydroforming.</li><li>Mitigasi risiko operasi: mengenali dan mencegah dampak ketika melompat ke deep drawing tanpa memahami pengaruh arah serat koil dan skin pass.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Koil tipis berpermukaan halus hasil Buku 36 menjadi bahan baku langsung bagi proses deep drawing, stretch forming, dan hydroforming yang dibahas lengkap pada Buku 37.</p>
@@ -3029,13 +3029,13 @@
   <p>1. Pastikan konsep pengerasan regangan dan anisotropi pengerolan sudah dikuasai; 2. Siapkan pemahaman dasar nilai $n$ dan $r$-value; 3. Lanjutkan ke pembentukan lembaran di Buku 37.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan tuntasnya Buku 35 (tempa) dan Buku 36 (ekstrusi & rolling), total bab yang telah dibangun dalam kedua buku ini adalah? <em>Kunci singkat:</em> $36$ bab dan $182$ subbab terstruktur.</p>
+  <p>Sebagai jembatan menuju pembentukan lembaran (Buku 37), koil baja lunak hasil pengerolan dingin memiliki $\bar{r} = 1{,}75$ dan eksponen pengerasan $n = 0{,}22$. Dengan taksiran $LDR \approx 1{,}50 + 0{,}30 \bar{r}$, periksa apakah cangkir berdiameter $D_p = 80\text{ mm}$ dari blank $D_b = 156\text{ mm}$ layak ditarik satu tahap. <em>Kunci singkat:</em> $LDR \approx 1{,}50 + 0{,}525 = 2{,}025$; $DR = 156/80 = 1{,}95 \le 2{,}025$ (layak satu tahap dengan margin $0{,}075$). <em>Latihan:</em> Bagaimana jika $D_b$ dinaikkan ke $172\text{ mm}$?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengelasan laser bodi mobil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab penutup ini merangkum alur sejak <em>Evaluasi mandiri pemahaman Buku 36</em> sebagai panduan aplikasi rekayasa. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
+  <p>Subbab penutup ini mengintegrasikan alur sejak <em>Evaluasi mandiri pemahaman Buku 36</em> ke tahap perancangan akhir. <em>Sumber:</em> Groover, M. P. (2010). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (4th ed.). John Wiley &amp; Sons.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melompat ke deep drawing tanpa memahami pengaruh arah serat koil dan skin pass.</p>
