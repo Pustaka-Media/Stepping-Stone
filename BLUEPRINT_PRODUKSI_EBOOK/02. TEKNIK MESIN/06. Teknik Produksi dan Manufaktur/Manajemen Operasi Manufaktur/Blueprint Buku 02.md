@@ -1669,7 +1669,7 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Fokuskan lembur <strong>hanya pada stasiun</strong> <strong><em>bottleneck</strong></em> (bukan seluruh pabrik).</li>
+  <li>Fokuskan lembur <strong>hanya pada stasiun</strong> <em>bottleneck</em> (bukan seluruh pabrik).</li>
   <li>Batasi jam lembur sesuai regulasi ketenagakerjaan dan batas aman kelelahan.</li>
   <li>Pantau tren <em>scrap</em> dan absensi: bila naik drastis, lembur sudah melewati titik efektif.</li>
 </ul>
