@@ -12,15 +12,23 @@
 <ul>
   <li>IEEE Std C37.113-2015, <em>IEEE Guide for Protective Relay Applications to Transmission Lines</em>.</li>
   <li>IEC 60255-121:2014, <em>Measuring relays and protection equipment — Part 121: Functional requirements for distance protection</em>.</li>
+  <li>IEEE Std C37.2-2022, <em>IEEE Standard for Electrical Power System Device Function Numbers, Acronyms, and Contact Designations</em>.</li>
   <li>IEEE Std C37.114-2014, <em>IEEE Guide for Determining Fault Location on AC Transmission and Distribution Lines</em>.</li>
   <li>IEEE Std C37.111-2013 / IEC 60255-24:2013, <em>Common Format for Transient Data Exchange (COMTRADE) for Power Systems</em>.</li>
   <li>IEEE Std C37.110-2007, <em>IEEE Guide for the Application of Current Transformers Used for Protective Relaying Purposes</em>.</li>
+  <li>IEEE Std C57.13-2016, <em>IEEE Standard Requirements for Instrument Transformers</em>.</li>
   <li>IEC 61869-2:2012 &amp; IEC 61869-3:2011, <em>Instrument transformers — Additional requirements for current and inductive voltage transformers</em>.</li>
+  <li>IEC 62271-100:2021, <em>High-voltage switchgear and controlgear — Alternating-current circuit-breakers</em>.</li>
+  <li>IEC 60255-26:2013 &amp; IEC 60255-27:2013, <em>Electromagnetic compatibility and product safety requirements for measuring relays</em>.</li>
+  <li>NERC PRC-023-4, PRC-004, &amp; PRC-005, <em>Transmission Relay Loadability, Misoperation Reporting, and Protection System Maintenance</em>.</li>
+  <li>SPLN T5.002-1 &amp; Praktik Standar Proteksi Transmisi PLN; PUIL 2020 (Persyaratan Umum Instalasi Listrik).</li>
   <li>Ziegler, G. (2011), <em>Numerical Distance Protection: Principles and Applications</em>, Edisi ke-4, Publicis Publishing.</li>
   <li>Blackburn, J. L. &amp; Domin, T. J. (2014), <em>Protective Relaying: Principles and Applications</em>, Edisi ke-4, CRC Press.</li>
   <li>Horowitz, S. H. &amp; Phadke, A. G. (2014), <em>Power System Relaying</em>, Edisi ke-4, Wiley.</li>
   <li>Anderson, P. M. (1999), <em>Power System Protection</em>, IEEE Press / McGraw-Hill.</li>
   <li>Kundur, P. (1994), <em>Power System Stability and Control</em>, McGraw-Hill.</li>
+  <li>Goldsworthy, D. L. (1987), <em>A Linearized Model for MOV-Protected Series Capacitors</em>, IEEE Trans. Power Delivery.</li>
+  <li>Takagi, T. dkk. (1982), <em>Development of a New Type Fault Locator Using the One-Terminal Voltage and Current Data</em>, IEEE Trans. PAS.</li>
   <li>CIGRE Technical Brochure 463 (2011) &amp; Technical Brochure 288 (2006).</li>
   <li>Keentel Engineering, <em>Ground Distance Protection Settings Guide</em> (https://keentelengineering.com/ground-distance-protection-settings-guide).</li>
   <li>Jurnal JITET Universitas Lampung, analisis setting rele jarak saluran transmisi (https://journal.eng.unila.ac.id/index.php/jitet/article/download/8003/3700/18416).</li>
@@ -38,9 +46,9 @@
   <p>Menjelaskan ketergantungan arus gangguan terhadap konfigurasi pembangkit yang menyebabkan jangkauan rele arus lebih berubah-ubah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada jaringan SUTT 150 kV dan SUTET 500 kV yang bermata jala, arus hubung singkat bervariasi tajam antara kondisi beban puncak dan beban rendah (Sumber: IEEE C37.113).</li>
-    <li>Rele arus lebih tidak mampu membedakan lokasi gangguan secara tepat ketika dua gardu induk beroperasi paralel dengan sumber lemah dan kuat (Sumber: IEEE C37.113).</li>
-    <li>Pengukuran impedansi Z = V/I tetap sebanding dengan jarak fisik gangguan terhadap lokasi rele meskipun impedansi sumber berubah (Sumber: IEC 60255-121).</li>
+    <li>Pada jaringan SUTT 150 kV dan SUTET 500 kV yang bermata jala, arus hubung singkat bervariasi tajam antara kondisi beban puncak dan beban rendah (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Rele arus lebih tidak mampu membedakan lokasi gangguan secara tepat ketika dua gardu induk beroperasi paralel dengan sumber lemah dan kuat (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Pengukuran impedansi Z = V/I tetap sebanding dengan jarak fisik gangguan terhadap lokasi rele meskipun impedansi sumber berubah (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>I_f adalah arus gangguan (A); Z_s adalah impedansi sumber (Ω); Z_L adalah impedansi saluran (Ω); k_line adalah rasio jarak gangguan (0–1).</p>
@@ -62,9 +70,9 @@
   <p>Menurunkan hubungan linear antara rasio fasor tegangan-arus pada rel gardu dengan jarak titik gangguan sepanjang penghantar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk gangguan tiga fasa solid tanpa resistansi busur, tegangan lokal V_r = I_r · m · Z_L1 dengan m adalah fraksi jarak gangguan (Sumber: IEC 60255-121).</li>
-    <li>Dengan mengukur sudut fasa φ antara V_r dan I_r, rele memetakan titik impedansi (R, X) ke bidang kompleks R-X (Sumber: IEEE C37.113).</li>
-    <li>Rele jarak memiliki nomor fungsi ANSI 21 (21P untuk fasa dan 21G/21N untuk gangguan tanah) (Sumber: IEEE C37.2).</li>
+    <li>Untuk gangguan tiga fasa solid tanpa resistansi busur, tegangan lokal V_r = I_r · m · Z_L1 dengan m adalah fraksi jarak gangguan (Sumber: IEC 60255-121:2014).</li>
+    <li>Dengan mengukur sudut fasa φ antara V_r dan I_r, rele memetakan titik impedansi (R, X) ke bidang kompleks R-X (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Rele jarak memiliki nomor fungsi ANSI 21 (21P untuk fasa dan 21G/21N untuk gangguan tanah) (Sumber: IEEE Std C37.2-2022).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_app = V_r / I_r = R + jX (Ω); m = Z_app / Z_L1 menyatakan posisi gangguan dalam fraksi panjang saluran.</p>
@@ -86,9 +94,9 @@
   <p>Mengonversi parameter impedansi saluran dari satuan primer (OHM primer) menjadi nilai sekunder yang dimasukkan ke dalam setting rele.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rele jarak menerima sinyal sekunder melalui Current Transformer (CT) dan Voltage Transformer (VT/CVT) sehingga setelan harus diskalakan terhadap rasio CT/VT (Sumber: IEEE C37.113).</li>
-    <li>Rasio konversi impedansi ditentukan oleh perbandingan rasio CT terhadap rasio VT: K_z = CTR / VTR (Sumber: IEC 60255-121).</li>
-    <li>Kesalahan penentuan rasio CTR atau VTR berpotensi menggandakan atau memangkas jangkauan proteksi secara fatal (Sumber: IEEE C37.113).</li>
+    <li>Rele jarak menerima sinyal sekunder melalui Current Transformer (CT) dan Voltage Transformer (VT/CVT) sehingga setelan harus diskalakan terhadap rasio CT/VT (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Rasio konversi impedansi ditentukan oleh perbandingan rasio CT terhadap rasio VT: K_z = CTR / VTR (Sumber: IEC 60255-121:2014).</li>
+    <li>Kesalahan penentuan rasio CTR atau VTR berpotensi menggandakan atau memangkas jangkauan proteksi secara fatal (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_sek = Z_pri × (CTR / VTR), dengan CTR = I_pri / I_sek dan VTR = V_pri / V_sek.</p>
@@ -110,9 +118,9 @@
   <p>Memetakan enam loop pengukuran impedansi standar (3 fasa-ke-fasa dan 3 fasa-ke-tanah) yang dipantau secara serentak oleh rele jarak modern.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rele jarak numerik modern mengevaluasi 6 loop secara paralel: AG, BG, CG (tanah) dan AB, BC, CA (antar-fasa) (Sumber: IEC 60255-121).</li>
-    <li>Loop antar-fasa menggunakan selisih tegangan dan selisih arus (misalnya V_AB / (I_A − I_B)) sehingga selalu membaca tepat impedansi urutan positif Z_1 (Sumber: IEEE C37.113).</li>
-    <li>Loop fasa-ke-tanah memerlukan kompensasi arus urutan nol dengan faktor k_0 agar pembacaan impedansi kembali sama dengan Z_1 (Sumber: IEEE C37.113).</li>
+    <li>Rele jarak numerik modern mengevaluasi 6 loop secara paralel: AG, BG, CG (tanah) dan AB, BC, CA (antar-fasa) (Sumber: IEC 60255-121:2014).</li>
+    <li>Loop antar-fasa menggunakan selisih tegangan dan selisih arus (misalnya V_AB / (I_A − I_B)) sehingga selalu membaca tepat impedansi urutan positif Z_1 (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Loop fasa-ke-tanah memerlukan kompensasi arus urutan nol dengan faktor k_0 agar pembacaan impedansi kembali sama dengan Z_1 (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>V_loop dan I_loop adalah tegangan serta arus terukur per loop gangguan; Z_1 adalah impedansi urutan positif dan Z_0 adalah impedansi urutan nol.</p>
@@ -135,8 +143,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Di Indonesia (PLN), saluran SUTT 150 kV dan SUTET 500 kV menggunakan rele jarak sebagai proteksi utama maupun cadangan berlapis (Sumber: SPLN).</li>
-    <li>Rele jarak memiliki sifat self-contained sehingga tetap bekerja cepat pada 80–85% panjang saluran tanpa bergantung pada saluran komunikasi antar-gardu (Sumber: IEEE C37.113).</li>
-    <li>Keandalan tinggi dicapai melalui dua rele terpisah (Main 1 dan Main 2) pada saluran tegangan ekstra tinggi (Sumber: IEC 60255-121).</li>
+    <li>Rele jarak memiliki sifat self-contained sehingga tetap bekerja cepat pada 80–85% panjang saluran tanpa bergantung pada saluran komunikasi antar-gardu (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Keandalan tinggi dicapai melalui dua rele terpisah (Main 1 dan Main 2) pada saluran tegangan ekstra tinggi (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SUTT = Saluran Udara Tegangan Tinggi (70/150 kV); SUTET = Saluran Udara Tegangan Ekstra Tinggi (275/500 kV).</p>
@@ -163,9 +171,9 @@
   <p>Menghitung nilai R_1 dan X_1 penghantar saluran udara berdasarkan ukuran kawat ACSR/AAAC dan jarak geometris antar-fasa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada saluran udara 150 kV dan 500 kV, reaktansi induktif X_1 jauh lebih besar daripada resistansi R_1 sehingga sudut impedansi saluran (line angle) berkisar 75°–85° (Sumber: IEEE C37.113).</li>
-    <li>Penggunaan konduktor berkas (bundle conductor, misalnya 2× atau 4× kawat per fasa) menurunkan reaktansi X_1 dan menaikkan kapasitas hantar arus pada SUTET (Sumber: IEC 60255-121).</li>
-    <li>Nilai R_1 meningkat mengikuti suhu penghantar saat beban puncak sesuai koefisien suhu aluminium (Sumber: IEEE C37.113).</li>
+    <li>Pada saluran udara 150 kV dan 500 kV, reaktansi induktif X_1 jauh lebih besar daripada resistansi R_1 sehingga sudut impedansi saluran (line angle) berkisar 75°–85° (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Penggunaan konduktor berkas (bundle conductor, misalnya 2× atau 4× kawat per fasa) menurunkan reaktansi X_1 dan menaikkan kapasitas hantar arus pada SUTET (Sumber: IEC 60255-121:2014).</li>
+    <li>Nilai R_1 meningkat mengikuti suhu penghantar saat beban puncak sesuai koefisien suhu aluminium (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>z_1 = r_1 + jx_1 (Ω/km); θ_L = arctan(x_1 / r_1) adalah sudut impedansi saluran.</p>
@@ -187,9 +195,9 @@
   <p>Menjelaskan mengapa impedansi urutan nol jauh lebih besar daripada urutan positif dan sensitif terhadap resistivitas tanah serta keberadaan kawat tanah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Arus urutan nol kembali melalui bumi dan kawat tanah (shield wire) sehingga menghasilkan induktansi bersama yang tinggi (Sumber: IEEE C37.113).</li>
-    <li>Rasio |Z_0|/|Z_1| pada saluran udara berkisar antara 2,0 hingga 4,0 tergantung jenis tanah dan jumlah kawat tanah (GSW/OPGW) (Sumber: IEEE C37.113).</li>
-    <li>Sudut impedansi Z_0 umumnya sedikit lebih kecil daripada sudut Z_1 karena adanya resistansi jalur balik tanah (Sumber: IEC 60255-121).</li>
+    <li>Arus urutan nol kembali melalui bumi dan kawat tanah (shield wire) sehingga menghasilkan induktansi bersama yang tinggi (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Rasio |Z_0|/|Z_1| pada saluran udara berkisar antara 2,0 hingga 4,0 tergantung jenis tanah dan jumlah kawat tanah (GSW/OPGW) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Sudut impedansi Z_0 umumnya sedikit lebih kecil daripada sudut Z_1 karena adanya resistansi jalur balik tanah (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>z_0 = r_0 + jx_0 (Ω/km) ditentukan menggunakan persamaan Carson untuk jalur balik bumi.</p>
@@ -211,9 +219,9 @@
   <p>Menganalisis efek magnetik saluran paralel terhadap akurasi pengukuran jarak gangguan fasa-ke-tanah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada SUTT sirkuit ganda yang berbagi menara, arus urutan nol di sirkit 1 menginduksikan tegangan pada sirkit 2 melalui impedansi mutual Z_0m (Sumber: IEEE C37.113).</li>
-    <li>Saat kedua sirkit beroperasi paralel, kopling mutual membuat saluran terlihat lebih panjang (underreach) bagi rele (Sumber: IEEE C37.113).</li>
-    <li>Saat satu sirkit padam dan dibumikan di kedua ujung untuk pemeliharaan, arus induksi berlawanan justru membuat saluran terlihat lebih pendek hingga ~20% sehingga berisiko overreach Zona 1 (Sumber: IEEE C37.113).</li>
+    <li>Pada SUTT sirkuit ganda yang berbagi menara, arus urutan nol di sirkit 1 menginduksikan tegangan pada sirkit 2 melalui impedansi mutual Z_0m (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Saat kedua sirkit beroperasi paralel, kopling mutual membuat saluran terlihat lebih panjang (underreach) bagi rele (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Saat satu sirkit padam dan dibumikan di kedua ujung untuk pemeliharaan, arus induksi berlawanan justru membuat saluran terlihat lebih pendek hingga ~20% sehingga berisiko overreach Zona 1 (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_0m adalah impedansi mutual urutan nol antara dua saluran paralel (Ω).</p>
@@ -222,7 +230,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: jika saluran sepanjang 20 km memiliki Z_1 = 8,0 Ω dan kondisi sirkit paralel padam-dibumikan menyebabkan impedansi tampak turun 15% menjadi 6,8 Ω di ujung saluran, maka Zona 1 yang disetel 85% (6,8 Ω) akan tepat mencapai gardu lawan dan berisiko overreach! Setelan Zona 1 harus diturunkan ke 80% × 6,8 = 5,44 Ω (68% dari Z_1 normal). Latihan 2.3: jelaskan perbedaan arah kesalahan pengukuran (underreach vs overreach) antara kondisi sirkit paralel berbeban vs padam-dibumikan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas skema kompensasi arus residual mutual dengan relay terintegrasi khusus komunikasi.</p>
+  <p>Hanya mengenalkan definisi parameter Z_0m pada pemodelan saluran; penurunan rumus kompensasi mutual k_0m dan dampak underreach/overreach dibahas penuh di Bab 13C–13D. Tidak membahas skema kompensasi arus residual mutual dengan relay terintegrasi khusus komunikasi.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan geometri menara ke keamanan setelan Zona 1 pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
@@ -235,9 +243,9 @@
   <p>Menghitung Source-to-Line Impedance Ratio (SIR) guna mengklasifikasikan saluran pendek, menengah, atau panjang serta pengaruhnya terhadap akurasi VT.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>SIR didefinisikan sebagai perbandingan impedansi sumber di belakang rele terhadap impedansi saluran terlindungi: SIR = Z_s / Z_L (Sumber: IEEE C37.113).</li>
-    <li>Pada saluran pendek (SIR > 4), tegangan gangguan di bus gardu menjadi sangat kecil sehingga derau pengukuran dan transien CVT sangat memengaruhi akurasi rele (Sumber: IEC 60255-121).</li>
-    <li>Rele jarak modern mengelompokkan kelas kinerja transiennya berdasarkan nilai SIR (saluran panjang SIR di bawah 0,5; sedang 0,5–4; pendek di atas 4) (Sumber: IEEE C37.113).</li>
+    <li>SIR didefinisikan sebagai perbandingan impedansi sumber di belakang rele terhadap impedansi saluran terlindungi: SIR = Z_s / Z_L (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Pada saluran pendek (SIR > 4), tegangan gangguan di bus gardu menjadi sangat kecil sehingga derau pengukuran dan transien CVT sangat memengaruhi akurasi rele (Sumber: IEC 60255-121:2014).</li>
+    <li>Rele jarak modern mengelompokkan kelas kinerja transiennya berdasarkan nilai SIR (saluran panjang SIR di bawah 0,5; sedang 0,5–4; pendek di atas 4) (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SIR = |Z_s| / |Z_L| (tanpa satuan). Tegangan terukur di rel saat gangguan ujung saluran adalah V_r = E / (1 + SIR).</p>
@@ -259,9 +267,9 @@
   <p>Menjelaskan arus pengisian kapasitif saluran panjang (SUTET 500 kV) dan mengapa hal itu menggeser impedansi tampak saat beban ringan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada SUTET 500 kV di atas 150 km, arus pengisian kapasitif shunt (line charging current) dapat mencapai ratusan ampere saat tanpa beban (Sumber: IEEE C37.113).</li>
-    <li>Arus kapasitif mengurangi arus fasa terukur di ujung pengirim sehingga dapat membuat impedansi tampak sedikit bergeser (Sumber: IEC 60255-121).</li>
-    <li>Beban tinggi kapasitif juga memengaruhi kalkulasi resistansi gangguan jarak jauh apabila tidak dikompensasi (Sumber: IEEE C37.113).</li>
+    <li>Pada SUTET 500 kV di atas 150 km, arus pengisian kapasitif shunt (line charging current) dapat mencapai ratusan ampere saat tanpa beban (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Arus kapasitif mengurangi arus fasa terukur di ujung pengirim sehingga dapat membuat impedansi tampak sedikit bergeser (Sumber: IEC 60255-121:2014).</li>
+    <li>Beban tinggi kapasitif juga memengaruhi kalkulasi resistansi gangguan jarak jauh apabila tidak dikompensasi (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>I_chg = 2π · f · C_1 · L · (V_LL / √3) adalah arus pengisian per fasa saluran panjang.</p>
@@ -288,9 +296,9 @@
   <p>Menurunkan rumus standar k_0 = (Z_0 − Z_1) / (3 · Z_1) beserta varian format pabrikan (k_N, k_E, R_E/R_L & X_E/X_L).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada gangguan satu fasa ke tanah (mis. AG), tegangan fasa A di gardu memenuhi V_A = m · Z_1 · (I_A + k_0 · I_res) dengan I_res = 3·I_0 (Sumber: IEEE C37.113).</li>
-    <li>Faktor kompensasi k_0 adalah besaran kompleks yang bernilai (Z_0 − Z_1) / (3 · Z_1) (Sumber: IEC 60255-121).</li>
-    <li>Beberapa pabrikan rele menggunakan notasi terpisah R_E/R_L = (R_0 − R_1)/(3·R_1) dan X_E/X_L = (X_0 − X_1)/(3·X_1) (Sumber: IEC 60255-121).</li>
+    <li>Pada gangguan satu fasa ke tanah (mis. AG), tegangan fasa A di gardu memenuhi V_A = m · Z_1 · (I_A + k_0 · I_res) dengan I_res = 3·I_0 (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Faktor kompensasi k_0 adalah besaran kompleks yang bernilai (Z_0 − Z_1) / (3 · Z_1) (Sumber: IEC 60255-121:2014).</li>
+    <li>Beberapa pabrikan rele menggunakan notasi terpisah R_E/R_L = (R_0 − R_1)/(3·R_1) dan X_E/X_L = (X_0 − X_1)/(3·X_1) (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>k_0 = (Z_0 − Z_1) / (3 · Z_1) = |k_0| ∠ φ_k0; I_res = I_A + I_B + I_C = 3·I_0.</p>
@@ -312,9 +320,9 @@
   <p>Menghindari kesalahan fatal akibat perbedaan definisi formula k_0 di antara perangkat lunak pabrikan rele jarak terkemuka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Sebagian pabrikan memakai rumus k_0 = (Z_0 − Z_1) / (3 · Z_1) dengan magnitudo dan sudut, sementara lainnya memakai Z_0/Z_1 − 1 (tanpa pembagian 3) (Sumber: IEEE C37.113).</li>
-    <li>Pabrikan Eropa klasik sering memisahkan parameter riil R_E/R_L dan imajiner X_E/X_L (Sumber: IEC 60255-121).</li>
-    <li>Kesalahan memasukkan faktor 3 menyebabkan gangguan tanah terbaca meleset jauh (underreach atau overreach parah) (Sumber: IEEE C37.113).</li>
+    <li>Sebagian pabrikan memakai rumus k_0 = (Z_0 − Z_1) / (3 · Z_1) dengan magnitudo dan sudut, sementara lainnya memakai Z_0/Z_1 − 1 (tanpa pembagian 3) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Pabrikan Eropa klasik sering memisahkan parameter riil R_E/R_L dan imajiner X_E/X_L (Sumber: IEC 60255-121:2014).</li>
+    <li>Kesalahan memasukkan faktor 3 menyebabkan gangguan tanah terbaca meleset jauh (underreach atau overreach parah) (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>k_N = (Z_0 / Z_1) − 1 = 3 · k_0.</p>
@@ -336,9 +344,9 @@
   <p>Menghitung persentase galat jarak bila nilai k_0 yang dimasukkan ke rele meleset akibat ketidakpastian resistivitas tanah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada gangguan satu fasa ke tanah solid di mana I_res = I_A, kesalahan pengaturan k_0 langsung menggeser impedansi terukur sebesar m · Z_1 · Δk_0 / (1 + k_0) (Sumber: IEEE C37.113).</li>
-    <li>Jika k_0 disetel terlalu kecil, rele mengalami underreach; jika disetel terlalu besar, rele berisiko overreach melewati bus lawan (Sumber: IEEE C37.113).</li>
-    <li>Oleh sebab itu, ketidakpastian Z_0 tanah menjadi salah satu alasan penetapan batas Zona 1 di 80–85% (Sumber: IEC 60255-121).</li>
+    <li>Pada gangguan satu fasa ke tanah solid di mana I_res = I_A, kesalahan pengaturan k_0 langsung menggeser impedansi terukur sebesar m · Z_1 · Δk_0 / (1 + k_0) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Jika k_0 disetel terlalu kecil, rele mengalami underreach; jika disetel terlalu besar, rele berisiko overreach melewati bus lawan (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Oleh sebab itu, ketidakpastian Z_0 tanah menjadi salah satu alasan penetapan batas Zona 1 di 80–85% (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>m_ukur / m_aktual = (1 + k_0_aktual) / (1 + k_0_set) untuk kasus polaritas sederhana I_res = I_A.</p>
@@ -360,9 +368,9 @@
   <p>Menganalisis bagaimana resistansi busur dan pohon (R_f) bergabung dengan arus dari gardu lawan sehingga menggeser titik impedansi ke arah sumbu R.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada gangguan tanah beresistansi tinggi, tegangan di titik gangguan menjadi V_f = I_f · R_f dengan I_f adalah jumlah arus dari lokal (I_L) dan lawan (I_R) (Sumber: IEEE C37.113).</li>
-    <li>Dari sisi rele lokal, impedansi tampak menjadi Z_app = m·Z_1 + R_f · (I_f / I_loop) (Sumber: IEC 60255-121).</li>
-    <li>Apabila sudut arus gardu lawan berbeda dari gardu lokal akibat aliran beban, rasio (I_f / I_loop) menjadi bilangan kompleks yang memiringkan komponen R_f ke atas atau ke bawah (tilting effect) (Sumber: IEEE C37.113).</li>
+    <li>Pada gangguan tanah beresistansi tinggi, tegangan di titik gangguan menjadi V_f = I_f · R_f dengan I_f adalah jumlah arus dari lokal (I_L) dan lawan (I_R) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Dari sisi rele lokal, impedansi tampak menjadi Z_app = m·Z_1 + R_f · (I_f / I_loop) (Sumber: IEC 60255-121:2014).</li>
+    <li>Apabila sudut arus gardu lawan berbeda dari gardu lokal akibat aliran beban, rasio (I_f / I_loop) menjadi bilangan kompleks yang memiringkan komponen R_f ke atas atau ke bawah (tilting effect) (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ΔZ_Rf = R_f · (I_f / I_loop) adalah tambahan impedansi tampak akibat resistansi gangguan (Ω).</p>
@@ -384,9 +392,9 @@
   <p>Menjelaskan peran tegangan polarisasi sehat/memori agar rele tetap dapat membedakan gangguan arah depan vs belakang saat tegangan fasa gangguan jatuh mendekati nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada gangguan tiga fasa tepat di depan bus gardu (close-in three-phase fault), tegangan lokal V_A, V_B, V_C jatuh ke nol sehingga rele kehilangan referensi arah (Sumber: IEEE C37.113).</li>
-    <li>Rele jarak menggunakan tegangan memori pra-gangguan (memory voltage) yang disimpan dalam filter digital selama beberapa siklus untuk menjaga polarisasi arah (Sumber: IEC 60255-121).</li>
-    <li>Untuk gangguan tidak simetris (AG, AB), tegangan fasa sehat (cross-polarization) memberikan referensi arah yang stabil dan memperluas cakupan resistif (Sumber: IEEE C37.113).</li>
+    <li>Pada gangguan tiga fasa tepat di depan bus gardu (close-in three-phase fault), tegangan lokal V_A, V_B, V_C jatuh ke nol sehingga rele kehilangan referensi arah (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Rele jarak menggunakan tegangan memori pra-gangguan (memory voltage) yang disimpan dalam filter digital selama beberapa siklus untuk menjaga polarisasi arah (Sumber: IEC 60255-121:2014).</li>
+    <li>Untuk gangguan tidak simetris (AG, AB), tegangan fasa sehat (cross-polarization) memberikan referensi arah yang stabil dan memperluas cakupan resistif (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>V_pol adalah tegangan polarisasi referensi; cross-polarized menggunakan tegangan kuadratur dari fasa sehat (mis. V_BC untuk gangguan AG).</p>
@@ -413,9 +421,9 @@
   <p>Menurunkan persamaan lingkaran Mho pada bidang R-X yang melewati titik asal (0,0) dan titik reach Z_set.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karakteristik Mho adalah sebuah lingkaran pada bidang R-X yang kelilingnya melewati titik asal (0,0) dengan diameter sama dengan vektor impedansi setelan Z_set (Sumber: IEEE C37.113).</li>
-    <li>Karena lingkaran tidak melingkupi daerah kuadran ketiga (arah belakang), Mho bersifat direksional secara alami (inherently directional) (Sumber: IEC 60255-121).</li>
-    <li>Syarat operasi Mho self-polarized berbasis perbandingan fasa adalah sudut antara vektor (Z_set − Z_app) dan Z_app tidak melampaui 90° (Sumber: IEEE C37.113).</li>
+    <li>Karakteristik Mho adalah sebuah lingkaran pada bidang R-X yang kelilingnya melewati titik asal (0,0) dengan diameter sama dengan vektor impedansi setelan Z_set (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Karena lingkaran tidak melingkupi daerah kuadran ketiga (arah belakang), Mho bersifat direksional secara alami (inherently directional) (Sumber: IEC 60255-121:2014).</li>
+    <li>Syarat operasi Mho self-polarized berbasis perbandingan fasa adalah sudut antara vektor (Z_set − Z_app) dan Z_app tidak melampaui 90° (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_c = Z_set / 2 (pusat lingkaran); r_mho = |Z_set| / 2 (jari-jari lingkaran); θ_char = sudut karakteristik rele (RCA).</p>
@@ -437,9 +445,9 @@
   <p>Menjelaskan bagaimana penggunaan tegangan fasa sehat memperluas keliling lingkaran Mho ke belakang melewati titik asal untuk memperlebar cakupan resistif.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketika gangguan asimetris terjadi ke arah depan, polarisasi fasa sehat membesarkan diameter lingkaran Mho secara dinamis ke belakang menuju titik −k · Z_s (Sumber: IEEE C37.113).</li>
-    <li>Ekspansi ini memperlebar jangkauan resistif (sumbu R) sehingga rele lebih andal menangkap gangguan pohon atau busur api (Sumber: IEC 60255-121).</li>
-    <li>Makin tinggi nilai SIR (sumber relatif lemah), makin besar ekspansi dinamis yang dihasilkan lingkaran Mho terpolarisasi (Sumber: IEEE C37.113).</li>
+    <li>Ketika gangguan asimetris terjadi ke arah depan, polarisasi fasa sehat membesarkan diameter lingkaran Mho secara dinamis ke belakang menuju titik −k · Z_s (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Ekspansi ini memperlebar jangkauan resistif (sumbu R) sehingga rele lebih andal menangkap gangguan pohon atau busur api (Sumber: IEC 60255-121:2014).</li>
+    <li>Makin tinggi nilai SIR (sumber relatif lemah), makin besar ekspansi dinamis yang dihasilkan lingkaran Mho terpolarisasi (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_back = −Z_s adalah titik batas ekspansi belakang teoritis untuk cross-polarization penuh.</p>
@@ -461,9 +469,9 @@
   <p>Menjelaskan penggeseran pusat lingkaran Mho sehingga melingkupi titik asal (0,0) untuk menjamin keamanan trip gangguan dekat bus dan cadangan mundur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Offset Mho menggeser keliling lingkaran melewati belakang titik asal dengan parameter Z_offset di kuadran ketiga (Sumber: IEEE C37.113).</li>
-    <li>Karakteristik ini tidak lagi direksional penuh sehingga cocok dipakai sebagai starter, Zona 3 cadangan bus lokal, atau pemblokir power swing (Sumber: IEC 60255-121).</li>
-    <li>Penambahan offset belakang sebesar 10–25% membantu mendeteksi gangguan tiga fasa tepat di bus tanpa bergantung pada tegangan memori (Sumber: IEEE C37.113).</li>
+    <li>Offset Mho menggeser keliling lingkaran melewati belakang titik asal dengan parameter Z_offset di kuadran ketiga (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Karakteristik ini tidak lagi direksional penuh sehingga cocok dipakai sebagai starter, Zona 3 cadangan bus lokal, atau pemblokir power swing (Sumber: IEC 60255-121:2014).</li>
+    <li>Penambahan offset belakang sebesar 10–25% membantu mendeteksi gangguan tiga fasa tepat di bus tanpa bergantung pada tegangan memori (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Diameter = Z_fwd + Z_rev; pusat lingkaran = (Z_fwd − Z_rev) / 2.</p>
@@ -485,9 +493,9 @@
   <p>Menganalisis risiko titik impedansi beban puncak masuk ke dalam lingkaran Mho yang lebar terutama pada Zona 3 saluran panjang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada kondisi beban berat dan tegangan rendah, impedansi beban tampak Z_load = V_min² / S_max mendekati titik asal sepanjang sudut faktor daya (Sumber: IEEE C37.113).</li>
-    <li>Lingkaran Mho Zona 3 yang berdiameter sangat besar dapat menelan titik Z_load dan memicu salah kerja massal (blackout kaskade) (Sumber: IEEE C37.113).</li>
-    <li>Penambahan pemotong beban (load blinder / lens characteristic) mencegah trip akibat beban tinggi tanpa mengurangi jangkauan gangguan di sepanjang sudut saluran (Sumber: IEC 60255-121).</li>
+    <li>Pada kondisi beban berat dan tegangan rendah, impedansi beban tampak Z_load = V_min² / S_max mendekati titik asal sepanjang sudut faktor daya (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Lingkaran Mho Zona 3 yang berdiameter sangat besar dapat menelan titik Z_load dan memicu salah kerja massal (blackout kaskade) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Penambahan pemotong beban (load blinder / lens characteristic) mencegah trip akibat beban tinggi tanpa mengurangi jangkauan gangguan di sepanjang sudut saluran (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_load_min = (0,85 · V_nom)² / (1,2 · S_max) adalah estimasi konservatif impedansi beban minimum.</p>
@@ -509,9 +517,9 @@
   <p>Menjelaskan pemilihan Relay Characteristic Angle (RCA) agar sesuai dengan sudut impedansi saluran θ_L.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Untuk memaksimalkan akurasi jangkauan dan cakupan resistif pada ujung saluran, RCA disetel sama atau mendekati sudut impedansi saluran θ_L (Sumber: IEEE C37.113).</li>
-    <li>Ketidaksesuaian RCA yang besar dapat membuat ujung saluran berada pada sisi melengkung lingkaran Mho sehingga jarak efektif berkurang sebesar faktor cos(RCA − θ_L) (Sumber: IEC 60255-121).</li>
-    <li>Rele numerik mengizinkan penyetelan RCA kontinu dalam rentang 30° hingga 90° dengan resolusi 1° (Sumber: IEC 60255-121).</li>
+    <li>Untuk memaksimalkan akurasi jangkauan dan cakupan resistif pada ujung saluran, RCA disetel sama atau mendekati sudut impedansi saluran θ_L (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Ketidaksesuaian RCA yang besar dapat membuat ujung saluran berada pada sisi melengkung lingkaran Mho sehingga jarak efektif berkurang sebesar faktor cos(RCA − θ_L) (Sumber: IEC 60255-121:2014).</li>
+    <li>Rele numerik mengizinkan penyetelan RCA kontinu dalam rentang 30° hingga 90° dengan resolusi 1° (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_eff(θ_L) = Z_set · cos(RCA − θ_L) adalah jarak potong efektif lingkaran Mho di sepanjang garis saluran.</p>
@@ -530,12 +538,12 @@
   <summary><h3>F. Uji verifikasi kurva Mho pada bidang R-X di laboratorium</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menyusun metode pengujian tembakan titik (shot test) menggunakan alat uji injeksi sekunder (seperti Omicron CMC) sesuai IEC 60255-121.</p>
+  <p>Menyusun metode pengujian tembakan titik (shot test) menggunakan alat uji injeksi sekunder (seperti Omicron CMC) sesuai IEC 60255-121:2014.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pengujian karakteristik Mho dilakukan dengan menyuntikkan vektor arus-tegangan pada beberapa sudut (0°, 30°, 60°, RCA, 90°, dll.) melintasi garis batas lingkaran (Sumber: IEC 60255-121).</li>
-    <li>Standar IEC 60255-121 memverifikasi toleransi akurasi jangkauan statis (umumnya ±5% pada titik dasar) (Sumber: IEC 60255-121).</li>
-    <li>Titik uji wajib mencakup area di dalam batas (95% reach — harus trip) dan di luar batas (105% reach — tidak boleh trip) (Sumber: IEC 60255-121).</li>
+    <li>Pengujian karakteristik Mho dilakukan dengan menyuntikkan vektor arus-tegangan pada beberapa sudut (0°, 30°, 60°, RCA, 90°, dll.) melintasi garis batas lingkaran (Sumber: IEC 60255-121:2014).</li>
+    <li>Standar IEC 60255-121:2014 memverifikasi toleransi akurasi jangkauan statis (umumnya ±5% pada titik dasar) (Sumber: IEC 60255-121:2014).</li>
+    <li>Titik uji wajib mencakup area di dalam batas (95% reach — harus trip) dan di luar batas (105% reach — tidak boleh trip) (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_test_in = 0,95 × Z_batas; Z_test_out = 1,05 × Z_batas (untuk uji toleransi ±5%).</p>
@@ -544,7 +552,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: pada uji Zona 1 dengan batas Z_1 = 10,0 Ω ∠ 78°, titik uji dalam (95%) pada sudut saluran adalah 9,5 Ω ∠ 78° (wajib trip ≤30 ms) dan titik uji luar (105%) adalah 10,5 Ω ∠ 78° (wajib tidak trip Zona 1). Latihan 4.6: hitung impedansi uji 95% dan 105% untuk verifikasi reach Zona 2 sebesar 18,4 Ω ∠ 80°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail konfigurasi makro perangkat lunak uji tertentu.</p>
+  <p>Hanya memetakan geometri titik uji teoretis pada kurva mho bidang R-X; prosedur pengujian shot test/ramp test praktis sesuai IEC 60255-121:2014 dibahas penuh di Bab 17B–17C. Tidak membahas detail konfigurasi makro perangkat lunak uji tertentu.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan teori geometri Mho dengan pengujian lapangan pada Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -562,9 +570,9 @@
   <p>Menjelaskan mengapa garis batas horizontal X = X_set bebas dari pengaruh resistansi gangguan R_f murni.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karakteristik reaktansi murni berupa garis horizontal pada bidang R-X dengan persamaan X ≤ X_set (Sumber: IEEE C37.113).</li>
-    <li>Secara teoritis, penambahan resistansi gangguan murni R_f hanya menggeser titik ke kanan secara horizontal sehingga tidak mengubah nilai X (Sumber: IEEE C37.113).</li>
-    <li>Karena karakteristik reaktansi tidak memiliki batas arah alami, elemen ini wajib diawasi (supervised) oleh unit direksional atau starting Mho (Sumber: IEC 60255-121).</li>
+    <li>Karakteristik reaktansi murni berupa garis horizontal pada bidang R-X dengan persamaan X ≤ X_set (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Secara teoritis, penambahan resistansi gangguan murni R_f hanya menggeser titik ke kanan secara horizontal sehingga tidak mengubah nilai X (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Karena karakteristik reaktansi tidak memiliki batas arah alami, elemen ini wajib diawasi (supervised) oleh unit direksional atau starting Mho (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>X_app = |Z_app| · sin(φ) ≤ X_set.</p>
@@ -586,9 +594,9 @@
   <p>Menguraikan empat garis pembatas pada karakteristik Quadrilateral: batas reaktansi atas, blinder resistif kanan, garis direksional bawah, dan blinder kiri.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Karakteristik Quadrilateral memungkinkan penyetelan independen antara jangkauan reaktif (X_set) dan jangkauan resistif (R_set) (Sumber: IEC 60255-121).</li>
-    <li>Bentuk ini sangat unggul pada saluran pendek di mana perbandingan panjang terhadap resistansi gangguan R_f sangat kecil (Sumber: IEEE C37.113).</li>
-    <li>Pengaturan batas resistif R_set dilakukan terpisah untuk loop fasa (R_ph) dan loop tanah (R_g) agar mampu menangkap gangguan pohon tanpa melanggar batas beban (Sumber: IEEE C37.113).</li>
+    <li>Karakteristik Quadrilateral memungkinkan penyetelan independen antara jangkauan reaktif (X_set) dan jangkauan resistif (R_set) (Sumber: IEC 60255-121:2014).</li>
+    <li>Bentuk ini sangat unggul pada saluran pendek di mana perbandingan panjang terhadap resistansi gangguan R_f sangat kecil (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Pengaturan batas resistif R_set dilakukan terpisah untuk loop fasa (R_ph) dan loop tanah (R_g) agar mampu menangkap gangguan pohon tanpa melanggar batas beban (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>X_set = jangkauan reaktif (Ω); R_ph = batas resistif fasa (Ω); R_g = batas resistif tanah (Ω); θ_dir = sudut kemiringan garis direksional.</p>
@@ -610,9 +618,9 @@
   <p>Menjelaskan bagaimana perbedaan fasa arus gardu lokal dan lawan memiringkan impedansi tampak dan mengapa batas atas Quadrilateral perlu dimiringkan (tilt).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketika gardu pengirim mengekspor daya aktif ke gardu lawan, sudut arus gangguan lawan tertinggal sehingga ΔZ_Rf memiliki komponen reaktif negatif (terlihat lebih pendek → overreach) (Sumber: IEEE C37.113).</li>
-    <li>Sebaliknya, saat menerima daya (impor), ΔZ_Rf memiliki komponen reaktif positif (terlihat lebih panjang → underreach) (Sumber: IEC 60255-121).</li>
-    <li>Untuk mencegah overreach pada gangguan resistif ujung saluran, garis reaktansi atas dimiringkan ke bawah (tilt angle θ_tilt, umumnya −3° hingga −7°) (Sumber: IEEE C37.113).</li>
+    <li>Ketika gardu pengirim mengekspor daya aktif ke gardu lawan, sudut arus gangguan lawan tertinggal sehingga ΔZ_Rf memiliki komponen reaktif negatif (terlihat lebih pendek → overreach) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Sebaliknya, saat menerima daya (impor), ΔZ_Rf memiliki komponen reaktif positif (terlihat lebih panjang → underreach) (Sumber: IEC 60255-121:2014).</li>
+    <li>Untuk mencegah overreach pada gangguan resistif ujung saluran, garis reaktansi atas dimiringkan ke bawah (tilt angle θ_tilt, umumnya −3° hingga −7°) (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>X_tilt(R) = X_set − R · tan(|θ_tilt|).</p>
@@ -634,9 +642,9 @@
   <p>Menghitung batas keamanan rasio R_g/X_set agar ketidakakuratan sudut CT/VT (3°–5°) tidak menyebabkan gangguan di luar zona masuk ke poligon.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Galat sudut pengukuran sebesar ε (gabungan CT, VT, dan rele) memutar titik impedansi gangguan luar sebesar sudut ε ke bawah masuk ke Zona 1 (Sumber: IEEE C37.113).</li>
-    <li>Untuk Zona 1 = 80% dengan galat sudut 3°, rasio maksimum R/X aman berkisar ~3,4 hingga 5,0 (Sumber: IEEE C37.113).</li>
-    <li>Makin besar jangkauan Zona 1 (mis. 85%) atau makin besar galat sudut (mis. 5°), batas aman R/X makin sempit (Sumber: IEC 60255-121).</li>
+    <li>Galat sudut pengukuran sebesar ε (gabungan CT, VT, dan rele) memutar titik impedansi gangguan luar sebesar sudut ε ke bawah masuk ke Zona 1 (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Untuk Zona 1 = 80% dengan galat sudut 3°, rasio maksimum R/X aman berkisar ~3,4 hingga 5,0 (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Makin besar jangkauan Zona 1 (mis. 85%) atau makin besar galat sudut (mis. 5°), batas aman R/X makin sempit (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ΔX_error = R · tan(ε); batas aman agar tidak overreach: X_set + R · tan(ε) ≤ X_L1.</p>
@@ -658,9 +666,9 @@
   <p>Menyusun kriteria rekayasa yang jelas kapan karakteristik Mho lebih tepat dibandingkan Quadrilateral atau kombinasi paralel keduanya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mho sangat stabil, sederhana, dan ideal pada saluran menengah-panjang di mana impedansi saluran dominan terhadap resistansi gangguan (Sumber: IEEE C37.113).</li>
-    <li>Quadrilateral jauh lebih unggul pada saluran pendek (SIR tinggi) atau jaringan dengan resistansi gangguan tanah tinggi (hutan/tanah berbatu) (Sumber: IEEE C37.113).</li>
-    <li>Banyak rele modern memungkinkan penggunaan Mho untuk gangguan fasa (21P) dan Quadrilateral untuk gangguan tanah (21G) secara bersamaan (Sumber: IEC 60255-121).</li>
+    <li>Mho sangat stabil, sederhana, dan ideal pada saluran menengah-panjang di mana impedansi saluran dominan terhadap resistansi gangguan (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Quadrilateral jauh lebih unggul pada saluran pendek (SIR tinggi) atau jaringan dengan resistansi gangguan tanah tinggi (hutan/tanah berbatu) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Banyak rele modern memungkinkan penggunaan Mho untuk gangguan fasa (21P) dan Quadrilateral untuk gangguan tanah (21G) secara bersamaan (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>21P = Phase distance element; 21G = Ground distance element.</p>
@@ -687,9 +695,9 @@
   <p>Menetapkan nilai jangkauan primer dan sekunder Zona 1 agar tidak pernah melewati bus gardu lawan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Zona 1 beroperasi seketika (tanpa tunda waktu sengaja, 0 ms) sehingga hanya boleh menjangkau 80–85% dari impedansi urutan positif saluran (Sumber: IEEE C37.113).</li>
-    <li>Margin 15–20% disediakan untuk menyerap akumulasi toleransi CT, VT, perhitungan impedansi saluran, dan kopling mutual (Sumber: IEC 60255-121).</li>
-    <li>Pada SUTT pendek atau saluran ber-CVT transien tinggi, batas konservatif 75–80% lebih disarankan (Sumber: IEEE C37.113).</li>
+    <li>Zona 1 beroperasi seketika (tanpa tunda waktu sengaja, 0 ms) sehingga hanya boleh menjangkau 80–85% dari impedansi urutan positif saluran (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Margin 15–20% disediakan untuk menyerap akumulasi toleransi CT, VT, perhitungan impedansi saluran, dan kopling mutual (Sumber: IEC 60255-121:2014).</li>
+    <li>Pada SUTT pendek atau saluran ber-CVT transien tinggi, batas konservatif 75–80% lebih disarankan (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_1_set = k_Z1 × Z_L1, dengan k_Z1 = 0,80 hingga 0,85.</p>
@@ -711,9 +719,9 @@
   <p>Menghitung secara kuantitatif margin keselamatan yang diperlukan agar probabilitas overreach mendekati nol.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Galat kumulatif terdiri atas akurasi inti CT (mis. ±3% pada 5P20), akurasi VT/CVT (±3%), toleransi perhitungan impedansi saluran (±5%), dan akurasi rele (±5%) (Sumber: IEC 60255-121).</li>
-    <li>Pendekatan akar jumlah kuadrat (RSS) memberikan estimasi realistis sekitar 8–10%, sedangkan penjumlahan aljabar terburuk mencapai 16% (Sumber: IEEE C37.113).</li>
-    <li>Data verifikasi aktual impedansi saluran (line impedance test) secara signifikan memperkecil ketidakpastian Z_L1 (Sumber: IEEE C37.113).</li>
+    <li>Galat kumulatif terdiri atas akurasi inti CT (mis. ±3% pada 5P20), akurasi VT/CVT (±3%), toleransi perhitungan impedansi saluran (±5%), dan akurasi rele (±5%) (Sumber: IEC 60255-121:2014).</li>
+    <li>Pendekatan akar jumlah kuadrat (RSS) memberikan estimasi realistis sekitar 8–10%, sedangkan penjumlahan aljabar terburuk mencapai 16% (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Data verifikasi aktual impedansi saluran (line impedance test) secara signifikan memperkecil ketidakpastian Z_L1 (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ε_RSS = √(ε_CT² + ε_VT² + ε_line² + ε_relay²).</p>
@@ -735,8 +743,8 @@
   <p>Menguraikan komponen waktu mulai dari terjadinya gangguan hingga busur api di pemutus tenaga (PMT/CB) padam sempurna.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Waktu kerja internal rele numerik Zona 1 umumnya 15–30 ms (0,75–1,5 siklus pada 50 Hz) tergantung filter DFT dan transien (Sumber: IEC 60255-121).</li>
-    <li>Total Fault Clearing Time (FCT) adalah penjumlahan waktu kerja rele, waktu relai bantu/trip coil (5–10 ms), dan waktu buka PMT (40–60 ms pada 150 kV) (Sumber: IEEE C37.113).</li>
+    <li>Waktu kerja internal rele numerik Zona 1 umumnya 15–30 ms (0,75–1,5 siklus pada 50 Hz) tergantung filter DFT dan transien (Sumber: IEC 60255-121:2014).</li>
+    <li>Total Fault Clearing Time (FCT) adalah penjumlahan waktu kerja rele, waktu relai bantu/trip coil (5–10 ms), dan waktu buka PMT (40–60 ms pada 150 kV) (Sumber: IEEE Std C37.113-2015).</li>
     <li>Pada SUTET 500 kV, standar kestabilan sistem umumnya menuntut total FCT di bawah 90–100 ms (Sumber: SPLN).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -759,9 +767,9 @@
   <p>Menjelaskan bagaimana lonjakan transien pada trafo tegangan kapasitif (CVT) menyebabkan tegangan terukur jatuh sesaat dan membuat Zona 1 salah jangkau.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada saluran bertegangan tinggi, CVT mengalami osilasi peredaman saat tegangan primer jatuh mendadak akibat gangguan di dekat ujung saluran (Sumber: IEEE C37.113).</li>
-    <li>Turunnya tegangan fundamental sesaat ini membuat rasio V/I tampak lebih kecil sehingga Zona 1 seolah menjangkau lebih jauh (transient overreach) (Sumber: IEC 60255-121).</li>
-    <li>Rele numerik modern menggunakan filter deteksi CVT atau penurunan reach otomatis sementara selama beberapa milidetik pertama (Sumber: IEEE C37.113).</li>
+    <li>Pada saluran bertegangan tinggi, CVT mengalami osilasi peredaman saat tegangan primer jatuh mendadak akibat gangguan di dekat ujung saluran (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Turunnya tegangan fundamental sesaat ini membuat rasio V/I tampak lebih kecil sehingga Zona 1 seolah menjangkau lebih jauh (transient overreach) (Sumber: IEC 60255-121:2014).</li>
+    <li>Rele numerik modern menggunakan filter deteksi CVT atau penurunan reach otomatis sementara selama beberapa milidetik pertama (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>SIR > 4 memperburuk rasio tegangan osilasi CVT terhadap sinyal fundamental gangguan.</p>
@@ -770,7 +778,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: saluran 150 kV pendek (SIR = 6) menggunakan CVT lama. Pada gangguan di 95% saluran (10% di luar batas Zona 1 = 85%), transien CVT menjatuhkan tegangan tampak 15% selama 12 ms pertama. Rele tanpa filter CVT dapat salah membaca impedansi sebagai 0,95 × 0,85 = 0,8075 (80,8%) sehingga Zona 1 salah trip! Dengan fitur filter CVT dan k_Z1 = 0,80, kondisi tersebut teratasi. Latihan 6.4: sebutkan dua faktor yang memperbesar risiko transient overreach CVT.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail respons frekuensi CVT dibahas terpisah pada Bab 14.</p>
+  <p>Hanya merangkum penyesuaian faktor keamanan jangkauan Zona 1 pada SIR tinggi; mekanisme transien CVT dan simulasi dinamis dibahas penuh di Bab 14C dan 17D. Detail respons frekuensi CVT dibahas terpisah pada Bab 14.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi pertimbangan keamanan Zona 1 pada saluran pendek.</p>
   <h4>Kesalahan umum</h4>
@@ -783,9 +791,9 @@
   <p>Menganalisis penyesuaian jangkauan Zona 1 saat saluran terdiri atas kombinasi SUTT dan kabel bawah tanah (SKTT).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada saluran hibrida SUTT–SKTT, sudut impedansi kabel tanah jauh lebih kecil (~30°–50°) dibanding saluran udara (~78°–85°) sehingga impedansi total dihitung sebagai penjumlahan vektor (Sumber: IEEE C37.113).</li>
-    <li>Pada saluran bercabang (teed line), arus masuk dari cabang ketiga (infeed) membuat jarak ke gardu setelah percabangan terlihat lebih panjang (underreach) (Sumber: IEEE C37.113).</li>
-    <li>Untuk mencegah overreach pada skenario cabang mati (outfeed/no-infeed), Zona 1 disetel 80% dari impedansi terkecil menuju gardu terdekat (Sumber: IEC 60255-121).</li>
+    <li>Pada saluran hibrida SUTT–SKTT, sudut impedansi kabel tanah jauh lebih kecil (~30°–50°) dibanding saluran udara (~78°–85°) sehingga impedansi total dihitung sebagai penjumlahan vektor (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Pada saluran bercabang (teed line), arus masuk dari cabang ketiga (infeed) membuat jarak ke gardu setelah percabangan terlihat lebih panjang (underreach) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Untuk mencegah overreach pada skenario cabang mati (outfeed/no-infeed), Zona 1 disetel 80% dari impedansi terkecil menuju gardu terdekat (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_total = Z_SUTT + Z_SKTT (penjumlahan vektor kompleks, bukan penjumlahan magnitudo skalar).</p>
@@ -794,7 +802,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: saluran 150 kV terdiri dari segmen SUTT 10 km (Z = 0,8 + j4,0 Ω) dan segmen SKTT 5 km (Z = 0,5 + j0,6 Ω). Penjumlahan vektor menghasilkan Z_total = 1,3 + j4,6 Ω (|Z| = 4,78 Ω ∠ 74,2°). Setelan Zona 1 (80%) adalah 3,82 Ω ∠ 74,2°. Latihan 6.5: hitung Z_total dan sudut efektif bila SUTT memiliki Z = 1,0 + j5,0 Ω dan SKTT memiliki Z = 0,6 + j0,8 Ω.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kalkulasi arus pengisian kabel panjang XLPE di atas 20 km.</p>
+  <p>Fokus pada aturan pembatasan Zona 1 untuk saluran non-homogen umum; analisis detail perbedaan sudut dan arus charging saluran campuran SUTT–SKTT dibahas penuh di Bab 13E. Tidak membahas kalkulasi arus pengisian kabel panjang XLPE di atas 20 km.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup analisis Zona 1 dan melangkah ke proteksi ujung saluran Zona 2 di Bab 7.</p>
   <h4>Kesalahan umum</h4>
@@ -812,9 +820,9 @@
   <p>Menghitung batas bawah dan batas atas reach Zona 2 agar mencakup seluruh saluran plus bus lawan tanpa melanggar Zona 1 saluran terpendek berikutnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Zona 2 wajib menjangkau minimal 120% dari impedansi saluran terlindungi (atau 100% Z_L1 + 50% Z_L2 terpendek) untuk menjamin cakupan 100% saluran meski terjadi ketidakpastian (Sumber: IEEE C37.113).</li>
-    <li>Batas atas Zona 2 umumnya dibatasi tidak melewati 100% Z_L1 + 80% Z_L2_pendek (batas Zona 1 saluran tetangga terpendek) agar tidak bertabrakan dengan Zona 1 gardu lawan (Sumber: IEC 60255-121).</li>
-    <li>Pada kondisi infeed di bus lawan, jangkauan efektif Zona 2 harus diperiksa agar tetap mencapai minimal 120% ujung saluran (Sumber: IEEE C37.113).</li>
+    <li>Zona 2 wajib menjangkau minimal 120% dari impedansi saluran terlindungi (atau 100% Z_L1 + 50% Z_L2 terpendek) untuk menjamin cakupan 100% saluran meski terjadi ketidakpastian (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Batas atas Zona 2 umumnya dibatasi tidak melewati 100% Z_L1 + 80% Z_L2_pendek (batas Zona 1 saluran tetangga terpendek) agar tidak bertabrakan dengan Zona 1 gardu lawan (Sumber: IEC 60255-121:2014).</li>
+    <li>Pada kondisi infeed di bus lawan, jangkauan efektif Zona 2 harus diperiksa agar tetap mencapai minimal 120% ujung saluran (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_2_min = max(1,20 × Z_L1, Z_L1 + 0,50 × Z_L2_min); Z_2_max = Z_L1 + 0,80 × Z_L2_min.</p>
@@ -836,9 +844,9 @@
   <p>Menentukan waktu tunda t_Z2 agar rele Zona 1 gardu lawan sempat memutus gangguan pada salurannya sebelum Zona 2 gardu lokal bereaksi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Waktu tunda Zona 2 merupakan penjumlahan waktu FCT Zona 1 saluran lawan ditambah margin keamanan selektivitas (grading margin) (Sumber: IEEE C37.113).</li>
+    <li>Waktu tunda Zona 2 merupakan penjumlahan waktu FCT Zona 1 saluran lawan ditambah margin keamanan selektivitas (grading margin) (Sumber: IEEE Std C37.113-2015).</li>
     <li>Pada jaringan transmisi modern SUTT/SUTET, waktu tunda Zona 2 umumnya berada di rentang 300 ms hingga 500 ms (0,3–0,5 s, standar umum 0,4 s di PLN) (Sumber: SPLN).</li>
-    <li>Untuk saluran yang sangat pendek di mana Zona 2 melompati bus lawan ke beberapa seksi pendek, waktu tunda mungkin perlu dinaikkan agar tetap selektif (Sumber: IEC 60255-121).</li>
+    <li>Untuk saluran yang sangat pendek di mana Zona 2 melompati bus lawan ke beberapa seksi pendek, waktu tunda mungkin perlu dinaikkan agar tetap selektif (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>t_Z2 = t_Z1_relay + t_CB_lawan + t_reset_relay + t_margin.</p>
@@ -860,9 +868,9 @@
   <p>Menghitung efek pembesaran impedansi tampak akibat tambahan arus gangguan dari gardu ketiga yang masuk ke bus lawan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ketika gangguan terjadi pada saluran berikutnya (Z_L2), arus total gangguan adalah jumlah arus dari gardu lokal (I_L1) dan arus infeed lain (I_infeed) (Sumber: IEEE C37.113).</li>
-    <li>Akibatnya tegangan jatuh di Z_L2 menjadi lebih besar sehingga rele lokal melihat saluran Z_L2 seolah lebih panjang sebesar faktor k_infeed = 1 + (I_infeed / I_L1) (Sumber: IEC 60255-121).</li>
-    <li>Saat memeriksa batas maksimum overreach Zona 2, selalu gunakan kondisi infeed minimum; saat memeriksa cakupan ujung saluran, gunakan kondisi infeed maksimum (Sumber: IEEE C37.113).</li>
+    <li>Ketika gangguan terjadi pada saluran berikutnya (Z_L2), arus total gangguan adalah jumlah arus dari gardu lokal (I_L1) dan arus infeed lain (I_infeed) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Akibatnya tegangan jatuh di Z_L2 menjadi lebih besar sehingga rele lokal melihat saluran Z_L2 seolah lebih panjang sebesar faktor k_infeed = 1 + (I_infeed / I_L1) (Sumber: IEC 60255-121:2014).</li>
+    <li>Saat memeriksa batas maksimum overreach Zona 2, selalu gunakan kondisi infeed minimum; saat memeriksa cakupan ujung saluran, gunakan kondisi infeed maksimum (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_app = Z_L1 + k_infeed · m · Z_L2, dengan k_infeed = (I_L1 + I_infeed) / I_L1.</p>
@@ -871,7 +879,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: Z_L1 = 10 Ω, Z_L2 = 8 Ω. Pada gangguan di 50% Z_L2 (m = 0,5), arus dari lokal I_L1 = 1.500 A dan arus infeed dari pembangkit lokal lawan I_infeed = 1.500 A (k_infeed = 2,0). Impedansi tampak bagi rele lokal menjadi Z_app = 10 + 2,0 × (0,5 × 8) = 10 + 8 = 18 Ω (bukan 14 Ω!). Latihan 7.3: hitung impedansi tampak Z_app bila Z_L1 = 12 Ω, Z_L2 = 10 Ω, m = 0,4, I_L1 = 1.000 A, dan I_infeed = 2.000 A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas detail kalkulasi faktor outfeed pada saluran berkapasitas besar.</p>
+  <p>Membatasi pembahasan pada konsep dasar infeed bus lawan untuk Zona 2; perhitungan k_in/k_out pada saluran tiga terminal dan gardu tap dibahas penuh di Bab 11A–11D. Tidak membahas detail kalkulasi faktor outfeed pada saluran berkapasitas besar.</p>
   <h4>Keterkaitan</h4>
   <p>Memperjelas pengaruh jaringan bermata jala pada perhitungan Zona 2 dan Zona 3.</p>
   <h4>Kesalahan umum</h4>
@@ -884,9 +892,9 @@
   <p>Memastikan Zona 2 rele jarak tidak salah jangkau menembus sisi tegangan menengah/rendah transformator tenaga gardu lawan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada ujung saluran yang langsung terhubung ke trafo tenaga (bukan bus dengan banyak saluran), Zona 2 disetel agar tidak melampaui 70–80% impedansi transformator (Sumber: IEEE C37.113).</li>
-    <li>Jika impedansi trafo sangat kecil, jangkauan Zona 2 yang melompat ke sisi sekunder trafo akan menabrak rele arus lebih (OCR) penyulang distribusi (Sumber: IEC 60255-121).</li>
-    <li>Koordinasi waktu t_Z2 (400 ms) harus diperiksa terhadap waktu kerja rele diferensial trafo (instan) maupun cadangan OCR trafo (Sumber: IEEE C37.113).</li>
+    <li>Pada ujung saluran yang langsung terhubung ke trafo tenaga (bukan bus dengan banyak saluran), Zona 2 disetel agar tidak melampaui 70–80% impedansi transformator (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Jika impedansi trafo sangat kecil, jangkauan Zona 2 yang melompat ke sisi sekunder trafo akan menabrak rele arus lebih (OCR) penyulang distribusi (Sumber: IEC 60255-121:2014).</li>
+    <li>Koordinasi waktu t_Z2 (400 ms) harus diperiksa terhadap waktu kerja rele diferensial trafo (instan) maupun cadangan OCR trafo (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_trafo_pri = (Z_% / 100) × (V_LL² / S_trafo).</p>
@@ -908,9 +916,9 @@
   <p>Menjelaskan bagaimana batas resistif Zona 2 umumnya disetel lebih lebar dari Zona 1 untuk melindungi gangguan resistif lambat di seluruh saluran.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada karakteristik Quadrilateral, jangkauan resistif Zona 2 disetel minimal sama atau sedikit lebih besar daripada Zona 1 untuk menutupi gangguan pohon beresistansi tinggi di 20% ujung saluran (Sumber: IEC 60255-121).</li>
-    <li>Batas maksimum R_set Zona 2 tetap wajib dibatasi agar tidak menyentuh daerah beban normal (load encroachment) pada kondisi darurat (Sumber: IEEE C37.113).</li>
-    <li>Evaluasi koordinasi beban harus selalu memakai sudut faktor daya terburuk (mis. cos φ = 0,85 → 31,8°) (Sumber: IEEE C37.113).</li>
+    <li>Pada karakteristik Quadrilateral, jangkauan resistif Zona 2 disetel minimal sama atau sedikit lebih besar daripada Zona 1 untuk menutupi gangguan pohon beresistansi tinggi di 20% ujung saluran (Sumber: IEC 60255-121:2014).</li>
+    <li>Batas maksimum R_set Zona 2 tetap wajib dibatasi agar tidak menyentuh daerah beban normal (load encroachment) pada kondisi darurat (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Evaluasi koordinasi beban harus selalu memakai sudut faktor daya terburuk (mis. cos φ = 0,85 → 31,8°) (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_load_min = V_min² / S_max; batas aman R_Z2_max ≤ 0,8 × Z_load_min · cos(φ_load).</p>
@@ -937,9 +945,9 @@
   <p>Menetapkan nilai jangkauan cadangan jauh agar seluruh gangguan di gardu tetangga terlindungi apabila proteksi lokal di sana gagal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Zona 3 secara klasik disetel untuk mencakup 100% saluran terlindungi ditambah 100% hingga 120% dari saluran tetangga terpanjang di bus lawan (Sumber: IEEE C37.113).</li>
-    <li>Apabila terdapat arus infeed besar di bus lawan, angka teoritis tanpa batas sering kali menjadi sangat besar sehingga harus dibatasi oleh impedansi beban minimum (loadability) (Sumber: IEEE C37.113).</li>
-    <li>Banyak utilitas modern menonaktifkan atau mempersempit Zona 3 arah depan demi mencegah kegagalan kaskade (blackout) seperti kasus historis blackout 2003 (Sumber: IEC 60255-121).</li>
+    <li>Zona 3 secara klasik disetel untuk mencakup 100% saluran terlindungi ditambah 100% hingga 120% dari saluran tetangga terpanjang di bus lawan (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Apabila terdapat arus infeed besar di bus lawan, angka teoritis tanpa batas sering kali menjadi sangat besar sehingga harus dibatasi oleh impedansi beban minimum (loadability) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Banyak utilitas modern menonaktifkan atau mempersempit Zona 3 arah depan demi mencegah kegagalan kaskade (blackout) seperti kasus historis blackout 2003 (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_3_set = Z_L1 + 1,2 × Z_L2_max (tanpa infeed) atau dibatasi Z_3_max ≤ Z_load_aman.</p>
@@ -961,9 +969,9 @@
   <p>Menghitung waktu tunda Zona 3 agar selalu berada di atas waktu kerja Zona 2 saluran berikutnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Waktu tunda Zona 3 disetel lebih lambat dari waktu kerja Zona 2 ditambah waktu buka PMT dan margin selektivitas (Sumber: IEEE C37.113).</li>
+    <li>Waktu tunda Zona 3 disetel lebih lambat dari waktu kerja Zona 2 ditambah waktu buka PMT dan margin selektivitas (Sumber: IEEE Std C37.113-2015).</li>
     <li>Rentang standar waktu tunda Zona 3 di jaringan SUTT/SUTET adalah 0,8 s hingga 1,5 s (umumnya 1,0 s atau 1,2 s) (Sumber: SPLN).</li>
-    <li>Margin waktu antar-zona yang cukup besar (minimal 0,4–0,5 s) melindungi dari variasi reset rele dan waktu buka PMT cadangan (Sumber: IEC 60255-121).</li>
+    <li>Margin waktu antar-zona yang cukup besar (minimal 0,4–0,5 s) melindungi dari variasi reset rele dan waktu buka PMT cadangan (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>t_Z3 = t_Z2_lawan + t_CB_lawan + t_margin.</p>
@@ -985,9 +993,9 @@
   <p>Menjelaskan keuntungan membalikkan arah Zona 3 (Offset atau Reverse Zone) untuk melindungi busbar gardu lokal saat proteksi busbar gagal.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Zona 3 arah belakang (Zone 3R / Zone 4) memantau gangguan pada busbar gardu induk lokal dan transformator terdekat (Sumber: IEEE C37.113).</li>
-    <li>Jangkauan mundur umumnya disetel 15–25% dari impedansi saluran terlindungi dengan waktu tunda 0,8–1,2 s (Sumber: IEC 60255-121).</li>
-    <li>Konfigurasi ini bebas risiko load encroachment arah depan dan tidak membahayakan kestabilan jaringan saat beban ekspor berat (Sumber: IEEE C37.113).</li>
+    <li>Zona 3 arah belakang (Zone 3R / Zone 4) memantau gangguan pada busbar gardu induk lokal dan transformator terdekat (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Jangkauan mundur umumnya disetel 15–25% dari impedansi saluran terlindungi dengan waktu tunda 0,8–1,2 s (Sumber: IEC 60255-121:2014).</li>
+    <li>Konfigurasi ini bebas risiko load encroachment arah depan dan tidak membahayakan kestabilan jaringan saat beban ekspor berat (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_3R = 0,20 × Z_L1 ∠ (θ_L + 180°) untuk zona mundur.</p>
@@ -1009,9 +1017,9 @@
   <p>Menghitung batas daya beban maksimum agar Zona 3 tidak salah kerja pada skenario beban puncak darurat N-1 (150% rating beban).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pasca-blackout besar Amerika Utara 2003, standar industri seperti NERC PRC-023 membatasi Zona 3 agar tidak trip pada beban 150% arus termal kontinu saluran pada tegangan 0,85 p.u. (Sumber: IEEE C37.113).</li>
-    <li>Evaluasi loadability dilakukan pada sudut daya 30° (faktor daya 0,866 lagging) sebagai skenario darurat realistis (Sumber: IEEE C37.113).</li>
-    <li>Jika lingkaran Zona 3 memotong titik beban tersebut, wajib dipasang load blinder atau karakteristik lenticular (Sumber: IEC 60255-121).</li>
+    <li>Pasca-blackout besar Amerika Utara 2003, standar industri seperti NERC PRC-023 membatasi Zona 3 agar tidak trip pada beban 150% arus termal kontinu saluran pada tegangan 0,85 p.u. (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Evaluasi loadability dilakukan pada sudut daya 30° (faktor daya 0,866 lagging) sebagai skenario darurat realistis (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Jika lingkaran Zona 3 memotong titik beban tersebut, wajib dipasang load blinder atau karakteristik lenticular (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>I_load_darurat = 1,5 × I_rating_termal; Z_NERC = (0,85 · V_LL) / (√3 · I_load_darurat).</p>
@@ -1033,9 +1041,9 @@
   <p>Menjelaskan fleksibilitas rele jarak numerik yang menyediakan 4 hingga 5 zona independen untuk kebutuhan cadangan lokal dan deteksi gangguan arah mundur.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rele numerik modern menurut IEC 60255-121 umumnya memiliki minimal 4 zona jarak (Z1, Z2, Z3 maju, dan Z4 mundur) ditambah satu zona starting/overreach (Sumber: IEC 60255-121).</li>
-    <li>Zona 4 arah mundur sering dimanfaatkan sebagai detektor gangguan busbar atau elemen pengawas arus balik pada saluran paralel (Sumber: IEEE C37.113).</li>
-    <li>Waktu tunda yang tersedia memungkinkan pemisahan jelas antara fungsi cadangan lokal dan cadangan jauh (Sumber: IEC 60255-121).</li>
+    <li>Rele numerik modern menurut IEC 60255-121:2014 umumnya memiliki minimal 4 zona jarak (Z1, Z2, Z3 maju, dan Z4 mundur) ditambah satu zona starting/overreach (Sumber: IEC 60255-121:2014).</li>
+    <li>Zona 4 arah mundur sering dimanfaatkan sebagai detektor gangguan busbar atau elemen pengawas arus balik pada saluran paralel (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Waktu tunda yang tersedia memungkinkan pemisahan jelas antara fungsi cadangan lokal dan cadangan jauh (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z1 = instan depan; Z2 = 0,4 s depan; Z3 = 1,0 s depan; Z4 = 0,8–1,2 s mundur.</p>
@@ -1062,9 +1070,9 @@
   <p>Menjelaskan mengapa seluruh loop fasa dan tanah bekerja serempak membaca tepat impedansi urutan positif Z_1 pada gangguan tiga fasa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Saat gangguan tiga fasa seimbang terjadi pada jarak m, seluruh arus simetris tanpa komponen urutan nol (I_0 = 0) sehingga loop AB, BC, CA maupun AG, BG, CG semuanya mengukur m·Z_1 (Sumber: IEEE C37.113).</li>
-    <li>Tegangan fasa di titik gangguan jatuh ke nol sehingga untuk gangguan dekat gardu (close-in) diwajibkan adanya tegangan memori (Sumber: IEC 60255-121).</li>
-    <li>Rele biasanya memastikan tripping 3-kutub (three-pole trip) karena seluruh fasa mengalami gangguan (Sumber: IEEE C37.113).</li>
+    <li>Saat gangguan tiga fasa seimbang terjadi pada jarak m, seluruh arus simetris tanpa komponen urutan nol (I_0 = 0) sehingga loop AB, BC, CA maupun AG, BG, CG semuanya mengukur m·Z_1 (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Tegangan fasa di titik gangguan jatuh ke nol sehingga untuk gangguan dekat gardu (close-in) diwajibkan adanya tegangan memori (Sumber: IEC 60255-121:2014).</li>
+    <li>Rele biasanya memastikan tripping 3-kutub (three-pole trip) karena seluruh fasa mengalami gangguan (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>I_A + I_B + I_C = 0; Z_AB = Z_BC = Z_CA = m · Z_1.</p>
@@ -1086,9 +1094,9 @@
   <p>Menganalisis mengapa loop antar-fasa terganggu membaca tepat m·Z_1 sedangkan loop fasa-tanah dan loop sehat membaca jauh lebih besar.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada gangguan AB solid, tegangan V_A − V_B = m · Z_1 · (I_A − I_B) sehingga loop AB langsung membaca jarak akurat tanpa membutuhkan k_0 (Sumber: IEEE C37.113).</li>
-    <li>Busur api antar-fasa menambahkan resistansi busur R_arc yang dibagi dua ke dalam impedansi tampak fasa-fasa (m·Z_1 + R_arc/2) (Sumber: IEC 60255-121).</li>
-    <li>Loop fasa sehat (CA, BC) membaca nilai impedansi jauh lebih besar di luar batas Zona 1 sehingga selektivitas fasa terjaga (Sumber: IEEE C37.113).</li>
+    <li>Pada gangguan AB solid, tegangan V_A − V_B = m · Z_1 · (I_A − I_B) sehingga loop AB langsung membaca jarak akurat tanpa membutuhkan k_0 (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Busur api antar-fasa menambahkan resistansi busur R_arc yang dibagi dua ke dalam impedansi tampak fasa-fasa (m·Z_1 + R_arc/2) (Sumber: IEC 60255-121:2014).</li>
+    <li>Loop fasa sehat (CA, BC) membaca nilai impedansi jauh lebih besar di luar batas Zona 1 sehingga selektivitas fasa terjaga (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_AB = (V_A − V_B) / (I_A − I_B) = m · Z_1 + (R_f / 2) untuk gangguan AB dengan resistansi busur R_f.</p>
@@ -1110,9 +1118,9 @@
   <p>Menguraikan akurasi loop fasa-ke-tanah berkompensasi k_0 dan potensi pengaruh arus beban terhadap fasa sehat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada gangguan AG, loop AG mengukur V_A / (I_A + k_0 · I_res) yang secara teoritis tepat sama dengan m · Z_1 (Sumber: IEEE C37.113).</li>
+    <li>Pada gangguan AG, loop AG mengukur V_A / (I_A + k_0 · I_res) yang secara teoritis tepat sama dengan m · Z_1 (Sumber: IEEE Std C37.113-2015).</li>
     <li>Di saluran udara SUTT/SUTET, sekitar 70–85% dari seluruh gangguan merupakan gangguan satu fasa ke tanah akibat sambaran petir atau pohon (Sumber: SPLN).</li>
-    <li>Kelebihan rele jarak modern adalah mendukung single-pole tripping pada gangguan AG sehingga dua fasa sehat tetap mengalirkan daya sementara busur tanah padam (Sumber: IEC 60255-121).</li>
+    <li>Kelebihan rele jarak modern adalah mendukung single-pole tripping pada gangguan AG sehingga dua fasa sehat tetap mengalirkan daya sementara busur tanah padam (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_AG = V_A / (I_A + k_0 · 3·I_0).</p>
@@ -1134,9 +1142,9 @@
   <p>Menjelaskan interaksi antara loop antar-fasa (AB) dan kedua loop tanah (AG, BG) saat terjadi gangguan ganda dua fasa menyentuh tanah.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pada gangguan ABG, loop AB tetap membaca tepat m · Z_1 karena perbedaan tegangan dan arus kedua fasa meniadakan komponen urutan nol (Sumber: IEEE C37.113).</li>
-    <li>Resistansi tanah di titik gangguan membuat pembacaan loop AG dan BG sedikit bergeser akibat faktor arus urutan nol (Sumber: IEC 60255-121).</li>
-    <li>Rele jarak yang baik memastikan tidak terjadi overreach pada fasa sehat maupun salah identifikasi fasa saat gangguan ABG (Sumber: IEEE C37.113).</li>
+    <li>Pada gangguan ABG, loop AB tetap membaca tepat m · Z_1 karena perbedaan tegangan dan arus kedua fasa meniadakan komponen urutan nol (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Resistansi tanah di titik gangguan membuat pembacaan loop AG dan BG sedikit bergeser akibat faktor arus urutan nol (Sumber: IEC 60255-121:2014).</li>
+    <li>Rele jarak yang baik memastikan tidak terjadi overreach pada fasa sehat maupun salah identifikasi fasa saat gangguan ABG (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Z_AB = (V_A − V_B) / (I_A − I_B) tetap independen terhadap resistansi tanah R_g pada gangguan ABG.</p>
@@ -1158,9 +1166,9 @@
   <p>Menjelaskan bagaimana algoritma rele mencegah loop fasa sehat ikut mengalami overreach selama gangguan asimetris.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Saat gangguan AG terjadi, loop antar-fasa AB dan CA serta loop BG/CG tetap terpapar arus beban dan pergeseran tegangan fasa sehat (Sumber: IEEE C37.113).</li>
-    <li>Tanpa fasa selektor yang handal, loop BG/CG dapat salah membaca jarak terlalu pendek (under-impedance) dan memicu trip 3-fasa pada gangguan yang seharusnya hanya 1-fasa (Sumber: IEC 60255-121).</li>
-    <li>Algoritma modern menggunakan perbandingan sudut antara komponen urutan negatif (I_2) dan urutan nol (I_0) untuk mengunci fasa terganggu secara presisi (Sumber: IEEE C37.113).</li>
+    <li>Saat gangguan AG terjadi, loop antar-fasa AB dan CA serta loop BG/CG tetap terpapar arus beban dan pergeseran tegangan fasa sehat (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Tanpa fasa selektor yang handal, loop BG/CG dapat salah membaca jarak terlalu pendek (under-impedance) dan memicu trip 3-fasa pada gangguan yang seharusnya hanya 1-fasa (Sumber: IEC 60255-121:2014).</li>
+    <li>Algoritma modern menggunakan perbandingan sudut antara komponen urutan negatif (I_2) dan urutan nol (I_0) untuk mengunci fasa terganggu secara presisi (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ΔI_2 = arus urutan negatif; ΔI_0 = arus urutan nol. Pada gangguan AG, I_2 dan I_0 berada dalam satu fasa (beda sudut ~0°).</p>
@@ -1187,9 +1195,9 @@
   <p>Meninjau prinsip torsi magnetik pada rele Mho elektromekanis klasik beserta keterbatasan beban VA CT/VT yang tinggi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rele elektromekanis klasik menggunakan mekanisme cangkir induksi (induction cup) untuk menghasilkan torsi operasi dan torsi penahan yang sebanding dengan fasa tegangan-arus (Sumber: IEEE C37.113).</li>
-    <li>Konsumsi daya beban (burden) pada sekunder CT dan VT relatif besar (puluhan VA) sehingga menuntut ukuran inti CT/VT yang besar (Sumber: IEEE C37.113).</li>
-    <li>Keterbatasan mekanis mencakup keausan bantalan, tidak adanya pencatat gangguan internal (disturbance recorder), dan kebutuhan pemeliharaan kalibrasi berkala (Sumber: IEC 60255-121).</li>
+    <li>Rele elektromekanis klasik menggunakan mekanisme cangkir induksi (induction cup) untuk menghasilkan torsi operasi dan torsi penahan yang sebanding dengan fasa tegangan-arus (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Konsumsi daya beban (burden) pada sekunder CT dan VT relatif besar (puluhan VA) sehingga menuntut ukuran inti CT/VT yang besar (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Keterbatasan mekanis mencakup keausan bantalan, tidak adanya pencatat gangguan internal (disturbance recorder), dan kebutuhan pemeliharaan kalibrasi berkala (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>T_net = K_1 · V · I · cos(φ − θ) − K_2 · V² − K_s adalah persamaan torsi dasar rele Mho elektromekanis.</p>
@@ -1211,9 +1219,9 @@
   <p>Menjelaskan keuntungan kecepatan operasi dan fleksibilitas karakteristik pada rele statis generasi 1970–1990-an.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rele statis menggantikan mekanisme torsi mekanis dengan rangkaian pembanding fasa (phase comparator) dan amplitudo elektronik berbasis transistor/op-amp (Sumber: IEEE C37.113).</li>
-    <li>Waktu kerja membaik drastis dan burden CT/VT turun signifikan dibanding tipe elektromekanis (Sumber: IEC 60255-121).</li>
-    <li>Kelemahannya meliputi pergeseran nilai komponen analog (drift) akibat suhu serta kerentanan terhadap interferensi elektromagnetik gardu bila tanpa perisai memadai (Sumber: IEEE C37.113).</li>
+    <li>Rele statis menggantikan mekanisme torsi mekanis dengan rangkaian pembanding fasa (phase comparator) dan amplitudo elektronik berbasis transistor/op-amp (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Waktu kerja membaik drastis dan burden CT/VT turun signifikan dibanding tipe elektromekanis (Sumber: IEC 60255-121:2014).</li>
+    <li>Kelemahannya meliputi pergeseran nilai komponen analog (drift) akibat suhu serta kerentanan terhadap interferensi elektromagnetik gardu bila tanpa perisai memadai (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Phase comparator membandingkan durasi koinsidensi dua sinyal masukan; sudut koinsidensi ≥90° menghasilkan perintah trip.</p>
@@ -1235,9 +1243,9 @@
   <p>Membedah proses akuisisi data, filter anti-aliasing, konversi ADC, dan ekstraksi fasor fundamental melalui Discrete Fourier Transform (DFT).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Rele numerik modern menyampel sinyal VT/CT pada laju tinggi (umumnya 16–64 sampel per siklus 50 Hz) lalu mengekstraksi fasor fundamental menggunakan DFT 1 siklus atau setengah siklus (Sumber: IEC 60255-121).</li>
-    <li>Burden sekunder pada CT/VT sangat kecil (di bawah 0,2 VA per fasa) sehingga memperbesar margin anti-saturasi CT (Sumber: IEEE C37.113).</li>
-    <li>Keunggulan utama mencakup pemantauan diri sendiri (self-supervision), perekam gangguan (COMTRADE), pengukur lokasi gangguan (fault locator), serta dukungan IEC 61850 (Sumber: IEC 60255-121).</li>
+    <li>Rele numerik modern menyampel sinyal VT/CT pada laju tinggi (umumnya 16–64 sampel per siklus 50 Hz) lalu mengekstraksi fasor fundamental menggunakan DFT 1 siklus atau setengah siklus (Sumber: IEC 60255-121:2014).</li>
+    <li>Burden sekunder pada CT/VT sangat kecil (di bawah 0,2 VA per fasa) sehingga memperbesar margin anti-saturasi CT (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Keunggulan utama mencakup pemantauan diri sendiri (self-supervision), perekam gangguan (COMTRADE), pengukur lokasi gangguan (fault locator), serta dukungan IEC 61850 (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>f_s = N_s × f_0 adalah laju pencuplikan (Hz), dengan N_s jumlah sampel per siklus.</p>
@@ -1259,9 +1267,9 @@
   <p>Meninjau fungsi proteksi dan otomasi tambahan yang umumnya ditanamkan bersama fungsi 21 dalam satu perangkat IED rele jarak modern.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>IED (Intelligent Electronic Device) rele jarak menyatukan fungsi 21 bersama cadangan arus lebih (50/51), pengawasan putus VT (VTFF/60), Switch-Onto-Fault (SOTF), auto-reclose (79), dan synchrocheck (25) (Sumber: IEEE C37.2).</li>
-    <li>Integrasi multi-fungsi menghemat ruang panel dan pengkabelan tetapi menuntut kehati-hatian agar satu kegagalan perangkat tidak melumpuhkan proteksi (diatasi dengan skema Main 1 + Main 2) (Sumber: IEC 60255-121).</li>
-    <li>Fungsi fault locator (FL) memanfaatkan algoritma impedansi dua ujung atau satu ujung untuk mempermudah tim pemeliharaan menemukan titik gangguan SUTT (Sumber: IEEE C37.113).</li>
+    <li>IED (Intelligent Electronic Device) rele jarak menyatukan fungsi 21 bersama cadangan arus lebih (50/51), pengawasan putus VT (VTFF/60), Switch-Onto-Fault (SOTF), auto-reclose (79), dan synchrocheck (25) (Sumber: IEEE Std C37.2-2022).</li>
+    <li>Integrasi multi-fungsi menghemat ruang panel dan pengkabelan tetapi menuntut kehati-hatian agar satu kegagalan perangkat tidak melumpuhkan proteksi (diatasi dengan skema Main 1 + Main 2) (Sumber: IEC 60255-121:2014).</li>
+    <li>Fungsi fault locator (FL) memanfaatkan algoritma impedansi dua ujung atau satu ujung untuk mempermudah tim pemeliharaan menemukan titik gangguan SUTT (Sumber: IEEE Std C37.113-2015).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ANSI 60 = Voltage balance / VT fuse failure; ANSI 25 = Synchrocheck; ANSI 79 = Auto-reclose; ANSI 50BF = Breaker failure.</p>
@@ -1270,7 +1278,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh terhitung: ketika sekring sekunder VT fasa A putus mendadak saat beban penuh 600 A, tegangan V_A jatuh ke 0 V sehingga rele jarak membaca Z = 0 Ω (seolah gangguan 3-fasa tepat di bus!). Fungsi VTFF (60) mendeteksi penurunan tegangan tanpa adanya lonjakan arus gangguan (ΔI ≈ 0) lalu langsung memblokir fungsi 21 dalam waktu beberapa milidetik. Latihan 10.4: jelaskan bagaimana fungsi VTFF membedakan antara putus sekring VT dengan gangguan hubung singkat nyata di saluran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail logika 79 (auto-reclose) dan 50BF (breaker failure) tidak menggantikan buku khusus relai arus lebih/sistem proteksi.</p>
+  <p>Hanya mendata fungsi 60/VTFF sebagai blok internal arsitektur IED; logika deteksi V_2/I_2 dan contoh kasus sekering putus dibahas penuh di Bab 14D. Detail logika 79 (auto-reclose) dan 50BF (breaker failure) tidak menggantikan buku khusus relai arus lebih/sistem proteksi.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup bab perbandingan teknologi rele jarak sebelum masuk ke pengujian dan fenomena lapangan.</p>
   <h4>Kesalahan umum</h4>
@@ -1284,8 +1292,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Untuk menghindari kegagalan mode bersama (common-mode failure) akibat cacat firmware, utilitas sering memilih dua pabrikan berbeda untuk Main 1 dan Main 2 (Sumber: SPLN).</li>
-    <li>Masing-masing sistem proteksi (Main 1 dan Main 2) idealnya disuplai oleh inti CT terpisah, jalur kabel sekunder terpisah, catu daya DC baterai terpisah, dan koil trip PMT terpisah (TC1 dan TC2) (Sumber: IEEE C37.113).</li>
-    <li>Setelan dasar Zona 1, 2, dan 3 antara Main 1 dan Main 2 harus diselaraskan agar tidak menimbulkan ambiguitas analisis pasca-gangguan (Sumber: IEC 60255-121).</li>
+    <li>Masing-masing sistem proteksi (Main 1 dan Main 2) idealnya disuplai oleh inti CT terpisah, jalur kabel sekunder terpisah, catu daya DC baterai terpisah, dan koil trip PMT terpisah (TC1 dan TC2) (Sumber: IEEE Std C37.113-2015).</li>
+    <li>Setelan dasar Zona 1, 2, dan 3 antara Main 1 dan Main 2 harus diselaraskan agar tidak menimbulkan ambiguitas analisis pasca-gangguan (Sumber: IEC 60255-121:2014).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>TC1 dan TC2 adalah Trip Coil 1 dan Trip Coil 2 pada pemutus tenaga (PMT) tegangan tinggi.</p>
@@ -1816,9 +1824,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Estimasi magnitudo fundamental DFT 1 siklus: X_1 = (2 / N) · Σ x[k] · e^(−j · 2πk / N) untuk k = 0 sampai N−1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rele jarak numerik pada sistem 50 Hz mencuplik dengan f_s = 1.600 Hz sehingga N = 32 sampel/siklus dan frekuensi Nyquist f_N = 800 Hz. Filter anti-aliasing analog disetel pada frekuensi potong sekitar 400–600 Hz agar harmonik ke-17 ke atas tidak terlipat (aliasing) ke frekuensi dasar 50 Hz. Latihan: Tentukan N dan f_N bila frekuensi sampling dinaikkan menjadi 3.200 Hz.</p>
+  <p>Contoh: Rele jarak numerik pada sistem 50 Hz mencuplik dengan f_s = 3.200 Hz sehingga N = 64 sampel/siklus dan frekuensi Nyquist f_N = 1.600 Hz. Filter anti-aliasing analog disetel pada frekuensi potong sekitar 600–800 Hz agar harmonik orde tinggi tidak terlipat (aliasing) ke frekuensi dasar 50 Hz saat terjadi transien CT/CVT. Latihan: Tentukan N dan f_N apabila sistem 60 Hz menggunakan f_s = 3.840 Hz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas desain papan sirkuit tercetak (PCB) maupun pemrograman DSP tingkat rendah.</p>
+  <p>Fokus pada peredaman transien CT/CVT oleh filter anti-aliasing dan DFT; perbandingan arsitektur perangkat keras/burden VA antar-generasi rele sudah dibahas di Bab 10C.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup evaluasi mutu sinyal Bab 14 sebelum masuk ke stabilitas sistem dan ayunan daya pada Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -1845,7 +1853,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk k = 1: Z_app = (Z_total / 2) · [1 − j · cot(δ / 2)] − Z_SA. Saat δ = 180°, impedansi melintasi pusat elektris (electrical center) pada Z_total / 2 − Z_SA.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sistem dua mesin memiliki Z_SA = 10∠85° Ω, Z_L = 30∠85° Ω, dan Z_SB = 10∠85° Ω sehingga Z_total = 50∠85° Ω. Pada sudut δ = 90°, cot(45°) = 1 sehingga Z_app = 25∠85° · (1 − j1) − 10∠85° = 15∠85° − j25∠85° (sekitar 26,3 Ω dari titik asal). Saat δ = 180°, Z_app jatuh tepat di 15∠85° Ω (di tengah saluran Zona 1). Latihan: Hitung Z_app pada δ = 120°.</p>
+  <p>Contoh: Sistem dua mesin memiliki Z_SA = 10∠85° Ω, Z_L = 30∠85° Ω, dan Z_SB = 10∠85° Ω sehingga Z_total = 50∠85° Ω. Pada sudut δ = 90°, cot(45°) = 1 sehingga Z_app = 25∠85° · (1 − j1) − 10∠85° = 15∠85° − j25∠85° (magnitudo √(15² + 25²) = 29,15 Ω dengan sudut 85° − arctan(25/15) = 25,96° dari titik asal). Saat δ = 180°, Z_app jatuh tepat di 15∠85° Ω (di tengah saluran Zona 1). Latihan: Hitung Z_app pada δ = 120°.</p>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan model dua mesin setara; analisis ayunan multi-mesin penuh memerlukan simulasi stabilitas transien RMS.</p>
   <h4>Keterkaitan</h4>
@@ -2485,7 +2493,7 @@
   <p>Menyusun basis perhitungan impedansi saluran, rasio CT/VT, dan faktor konversi untuk studi kasus SUTT 150 kV sirkuit ganda.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Studi kasus SUTT 150 kV ini memodelkan saluran penghubung Gardu A ke Gardu B sepanjang 32 km dengan saluran lanjutan terpendek B–C sepanjang 18 km dan terpanjang B–D sepanjang 45 km. (Sumber: SPLN / Praktik Standar Transmisi 150 kV Indonesia; IEEE Std C37.113-2015)</li>
+    <li>Studi kasus SUTT 150 kV ini memodelkan saluran penghubung Gardu A ke Gardu B sepanjang 32 km dengan saluran lanjutan terpendek B–C sepanjang 18 km dan terpanjang B–D sepanjang 45 km. (Sumber: SPLN T5.002-1 / Praktik Standar Transmisi 150 kV Indonesia; Jurnal JITET Universitas Lampung; IEEE Std C37.113-2015)</li>
     <li>Data konduktor ACSR Hawk/Zebra memberikan parameter tipikal Z_1' = 0,08 + j0,40 Ω/km dan Z_0' = 0,24 + j1,20 Ω/km pada suhu operasi nominal. (Sumber: Blackburn, J. L. & Domin, T. J., 2014, Protective Relaying, Ed. 4)</li>
     <li>Rasio CT ditetapkan 1.200/1 A dan rasio VT 150.000/110 V sehingga seluruh setting rele dihitung secara konsisten dalam ohm sekunder. (Sumber: IEC 60255-121:2014)</li>
   </ul>
@@ -2509,7 +2517,7 @@
   <p>Menghitung lengkap seluruh jangkauan reaktif, waktu tunda, batas resistif quadrilateral, serta load blinder untuk Gardu A.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Zona 1 disetel 80% dari Z_1,AB untuk menjamin selektivitas aman terhadap galat CT/VT serta efek transien CVT. (Sumber: IEEE Std C37.113-2015, Klausul 4.2)</li>
+    <li>Zona 1 disetel 80% dari Z_1,AB untuk menjamin selektivitas aman terhadap galat CT/VT serta efek transien CVT. (Sumber: IEEE Std C37.113-2015, Klausul 4.2; Keentel Engineering Ground Distance Protection Settings Guide)</li>
     <li>Zona 2 disetel menggunakan nilai maksimum yang aman antara 120% Z_1,AB dan 100% Z_1,AB + 50% Z_1,BC tanpa melampaui ujung Zona 1 saluran B–C. (Sumber: Ziegler, G., 2011, Numerical Distance Protection, Ed. 4)</li>
     <li>Zona 3 disetel mencakup 100% Z_1,AB + 120% Z_1,BD (saluran terpanjang berikutnya) sambil diverifikasi terhadap batas impedansi beban darurat saluran. (Sumber: NERC PRC-023-4 / IEEE Std C37.113-2015)</li>
   </ul>
