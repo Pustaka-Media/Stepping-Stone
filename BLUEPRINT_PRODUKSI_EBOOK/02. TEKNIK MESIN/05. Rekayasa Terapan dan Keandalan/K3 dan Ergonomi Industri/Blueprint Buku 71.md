@@ -1,5547 +1,3129 @@
 <h1>Belajar dari Kecelakaan: Investigasi Insiden</h1>
 
+<h2>Identitas Buku</h2>
+<ul>
+<li><strong>Nomor &amp; Posisi:</strong> Buku 71 — Bidang 02 (Teknik Mesin) / Rumpun 05 (Rekayasa Terapan dan Keandalan) / Cabang K3 dan Ergonomi Industri</li>
+<li><strong>Judul:</strong> Belajar dari Kecelakaan: Investigasi Insiden</li>
+<li><strong>Sasaran Pembaca:</strong> Insinyur K3, supervisor operasi, teknisi pemeliharaan, anggota komite P2K3, dan manajer pabrik yang menjalankan investigasi insiden kerja berfokus manusia dan sistem.</li>
+<li><strong>Struktur:</strong> 18 bab, 92 subbab (variasi 5–6 subbab per bab), setiap subbab dilengkapi blok Brief terstruktur 8 bagian beserta latihan terhitung dan rujukan primer.</li>
+</ul>
+
+<h2>Batas Cakupan</h2>
+<p>Buku ini membahas investigasi insiden dan <em>near-miss</em> di tempat kerja industri: metodologi pengantar <strong>ICAM</strong> (<em>Incident Cause Analysis Method</em>; alat RCA seperti 5 Why dan diagram tulang ikan dibahas tersendiri pada <strong>Buku 12</strong>), perbedaan fokus antara investigasi cedera/peristiwa K3 dan investigasi kegagalan mesin, penyusunan pohon sebab (<em>causal tree</em>), perumusan tindakan korektif dan pencegahan (CAPA), pelaporan insiden wajib berdasarkan regulasi Indonesia dan acuan internasional, pembelajaran organisasi, serta mekanisme umpan balik ke tinjauan manajemen. <strong>Di luar cakupan:</strong> investigasi kegagalan mesin berorientasi teknis-metalurgis (<strong>Buku 13</strong>), alat RCA 5 Why/fishbone (<strong>Buku 12</strong>), aspek hukum dan persidangan pidana/perdata, serta prosedur forensik kepolisian.</p>
+
 <h2>Daftar Bab Buku 71</h2>
+<ol>
+<li>Fondasi Filosofis Investigasi Insiden dan Budaya Pembelajaran</li>
+<li>Klasifikasi Peristiwa, Near-Miss, dan Penentuan Tingkat Investigasi</li>
+<li>Perbedaan Investigasi Cedera K3 versus Investigasi Kegagalan Mesin</li>
+<li>Tanggap Awal, Pengamanan Lokasi, dan Stabilisasi Bukti</li>
+<li>Pengumpulan Data Terstruktur Melalui Kerangka PEEPO</li>
+<li>Wawancara Saksi yang Objektif dan Bebas Bias Menyalahkan</li>
+<li>Rekonstruksi Kronologi dan Peta Urutan Peristiwa</li>
+<li>Pengantar Metode ICAM: Empat Kategori Faktor Penyebab</li>
+<li>Identifikasi Pertahanan yang Gagal atau Absen dalam Model Keju Swiss</li>
+<li>Tindakan Individu dan Tim: Kekeliruan versus Pelanggaran</li>
+<li>Faktor Lingkungan dan Tugas Kerja yang Memicu Kesalahan</li>
+<li>Faktor Organisasi dan Akar Keputusan Sistemik</li>
+<li>Penyusunan Pohon Sebab (Causal Tree) untuk Peristiwa Kompleks</li>
+<li>Perumusan Tindakan Korektif dan Pencegahan (CAPA) yang Terukur</li>
+<li>Pelaporan Insiden Wajib: Regulasi Indonesia dan Acuan Internasional</li>
+<li>Indikator Kinerja K3 dan Analisis Tren Insiden</li>
+<li>Pembelajaran Organisasi, Distribusi Pelajaran, dan Pencegahan Pengulangan</li>
+<li>Tata Kelola Investigasi dan Umpan Balik ke Tinjauan Manajemen</li>
+</ol>
 
-<p><strong>Batas Cakupan:</strong> Investigasi insiden dan near-miss: metodologi pengantar (ICAM; alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan Keandalan)); perbedaan investigasi cedera vs kegagalan mesin (fokus manusia/proses vs teknis — teknis milik rumpun Analisis Kegagalan Mesin dan FMEA); pohon sebab; tindakan korektif dan pencegahan; pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]); pembelajaran organisasi; umpan balik ke manajemen. TIDAK membahas investigasi kegagalan mesin berorientasi teknis (milik Buku 13 (Rekayasa Terapan dan Keandalan); alat analisisnya di Buku 12 (Rekayasa Terapan dan Keandalan)), tidak membahas aspek hukum dan persidangan (di luar 12 bidang: hukum), dan tidak membahas forensik polisi (di luar 12 bidang: kepolisian dan forensik hukum)</p>
+<h2>Panduan Penggunaan</h2>
+<p>Setiap bab disajikan dalam blok <em>toggle</em> yang memuat ringkasan bab dan subbab berhuruf (A–F). Gunakan blok <strong>Brief</strong> di setiap subbab sebagai kontrak penulisan produksi: penuhi <em>Tujuan</em>, cakup seluruh <em>Poin bahasan</em>, patuhi <em>Definisi &amp; notasi</em>, jalankan <em>Rumus &amp; prosedur</em>, verifikasi perhitungan pada <em>Contoh &amp; latihan</em>, jaga <em>Batas Cakupan</em>, sambungkan alur lewat <em>Keterkaitan</em>, dan hindari jebakan pada <em>Kesalahan umum</em>. Gunakan hanya rujukan primer terverifikasi yang dicantumkan pada tiap subbab.</p>
 
+<h2>Rujukan Utama</h2>
+<ul>
+<li>Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7 (hbk) / 978-1-84014-105-4 (pbk).</li>
+<li>UK Health and Safety Executive (HSE). (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</li>
+<li>ISO 45001:2018. <em>Occupational health and safety management systems — Requirements with guidance for use</em> (Klausul 6.1.2, 8.1.2, 8.1.3, 10.2).</li>
+<li>ICAM Australia / Cause-X &amp; Spire Safety. <em>ICAM Incident Investigation Framework</em>. https://www.cause-x.com/icam ; https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</li>
+<li>OSHA. <em>29 CFR 1904.39 — Reporting fatalities, hospitalizations, amputations, and losses of an eye</em>. https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39</li>
+<li>Republik Indonesia. <em>UU No. 1 Tahun 1970 Pasal 11</em> dan <em>Permenaker No. 03/MEN/1998 tentang Tata Cara Pelaporan dan Pemeriksaan Kecelakaan</em>. https://jdih.kemnaker.go.id/asset/data_puu/1998Permenaker003.pdf</li>
+<li>Safetylitics. <em>TRIR vs LTIFR vs DART</em>. https://safetylitics.com/blog/trir-vs-ltifr-vs-dart</li>
+</ul>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</h2></summary>
+<summary><h2>Bab 1: Fondasi Filosofis Investigasi Insiden dan Budaya Pembelajaran</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membangun paradigma investigasi K3 yang mencari perbaikan sistem alih-alih mencari kambing hitam.</p>
 
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Pergeseran dari pendekatan menyalahkan ke pendekatan sistem</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan reaksi reaktif berbasis individu dengan investigasi sistemik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan mengapa pola menyalahkan pekerja menghambat pengungkapan fakta lapangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Perbandingan model orang versus model sistem pada kecelakaan industri</li><li>Dampak ketakutan sanksi terhadap akurasi pelaporan awal</li><li>Peran kepemimpinan K3 dalam menjaga fokus belajar</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Model sistem memandang kecelakaan sebagai hasil kegagalan berantai pertahanan teknis, prosedural, dan organisasional, bukan semata kesalahan akhir operator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji paradigma: (1) Apa yang terjadi; (2) Mengapa tindakan tersebut tampak masuk akal saat kejadian; (3) Pertahanan organisasi mana yang gagal menahan risiko.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari $120$ laporan insiden tahun lalu, $84$ kasus ditutup hanya dengan catatan peringatan lisan operator. Hitung proporsi penutupan berfokus individu: $(84/120)\times 100\% = 70{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sanksi pidana, gugatan perdata, atau prosedur disipliner HR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membuka kerangka pikir menuju pembahasan budaya adil pada subbab berikut. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup laporan dengan label kelalaian manusia tanpa menelusuri kondisi kerja yang memicunya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Prinsip budaya adil dalam lingkungan kerja industri</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyeimbangkan keterbukaan belajar dengan akuntabilitas yang transparan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan perilaku yang perlu pembelajaran sistem dari perilaku sembrono yang disengaja.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Tiga kategori perilaku kerja: kekeliruan jujur, perilaku berisiko, dan pelanggaran ceroboh</li><li>Kriteria uji substitusi untuk mengevaluasi konsistensi keputusan</li><li>Transparansi komunikasi batas perilaku kepada seluruh kru</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Budaya adil (<em>just culture</em>) ialah suasana kepercayaan di mana pekerja didorong melaporkan bahaya atau kekeliruan, sementara garis batas tindakan yang tak dapat diterima tetap jelas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji substitusi: tanyakan apakah dua atau tiga rekan kompeten dengan pelatihan setara berpeluang melakukan tindakan serupa pada situasi tekanan yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Teknisi melewati penguncian panel karena sakelar cadangan rusak $3$ minggu. Jika $2$ dari $3$ teknisi shift lain mengaku pernah melakukannya akibat tekanan jadwal, fokus diarahkan ke perbaikan pemeliharaan dan jadwal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batasnya berada pada evaluasi manajemen K3 internal, bukan putusan pengadilan ketenagakerjaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Melengkapi paradigma sistem dan menyiapkan landasan pelaporan sukarela. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan budaya adil dengan kebebasan penuh tanpa akuntabilitas atau sebaliknya langsung menjatuhkan sanksi berat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Peran investigasi dalam siklus manajemen K3 ISO 45001</h3></summary>
 
+  <p><strong>Catatan:</strong> Menempatkan investigasi sebagai input terstruktur bagi perbaikan berkelanjutan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden.</p>
+  <p>Menghubungkan klausul investigasi dengan identifikasi bahaya dan evaluasi risiko.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Alur input-output Klausul 10.2 pada ISO 45001:2018</li><li>Sinkronisasi temuan insiden dengan daftar risiko kerja (HIRADC)</li><li>Dokumentasi bukti tindakan korektif dan tinjauan efektivitas</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Klausul 10.2 mewajibkan organisasi menetapkan proses pelaporan, investigasi, penentuan ketidaksesuaian, dan tindakan korektif yang tepat waktu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Siklus 4 tahap: Tanggap cepat $\rightarrow$ Investigasi akar penyebab $\rightarrow$ Tindakan korektif sesuai hierarki pengendalian $\rightarrow$ Verifikasi efektivitas dan pembaruan risiko.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika dari $25$ temuan investigasi hanya $15$ yang memperbarui register risiko area, tingkat sinkronisasi baru $(15/25)\times 100\% = 60{,}0\%$ dan berpotensi memicu ketidaksesuaian audit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan audit sertifikasi ISO 45001 lintas departemen non-K3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi jembatan antara filosofi investigasi dan kewajiban dokumentasi sistem. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyimpan berkas investigasi terpisah sehingga register bahaya tidak pernah diperbarui.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Nilai strategis investigasi terhadap pencegahan biaya kerugian</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan dampak finansial langsung dan tidak langsung kecelakaan kerja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung rasio kerugian tersembunyi akibat insiden operasional.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Komponen biaya langsung: medis, santunan, perbaikan fisik ringan</li><li>Komponen biaya tidak langsung: waktu henti lini, penggantian tenaga, moral tim</li><li>Prioritasi anggaran pencegahan berbasis profil kerugian historis</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Biaya tidak langsung mencakup gangguan produksi, waktu supervisor mengurus laporan, pelatihan pengganti, dan penurunan kepercayaan pelanggan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Total biaya insiden $C_{tot} = C_{langsung} + C_{tidak\,langsung}$; rasio pengganda $R = C_{tidak\,langsung} / C_{langsung}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Cedera jari menelan biaya langsung Rp12.000.000 dan biaya tersembunyi Rp42.000.000. Total kerugian Rp54.000.000 dengan rasio pengganda $42/12 = 3{,}5$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menyajikan estimasi kerugian operasional K3, bukan akuntansi aktuaria asuransi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat alasan bisnis agar manajemen mengalokasikan sumber daya investigasi. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menilai urgensi pencegahan hanya dari nilai klaim medis yang tampak di laporan keuangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Etika penyelidik dan netralitas dalam menarik kesimpulan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga kredibilitas hasil investigasi terhadap tekanan jadwal maupun kepentingan internal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan kode perilaku objektif selama pengumpulan bukti dan penulisan kesimpulan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Kewajiban menghindari konflik kepentingan pada pemilihan ketua tim</li><li>Pemisahan tegas antara fakta terverifikasi, inferensi, dan opini saksi</li><li>Kerahasiaan data medis dan perlindungan identitas pelapor</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Netralitas penyelidik menuntut kesimpulan diturunkan langsung dari bukti tervalidasi, bukan asumsi awal atau arahan atasan unit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji kalimat fakta: setiap klaim kunci harus menunjuk minimal satu sumber bukti fisik, catatan sistem, atau keterangan saksi yang saling menguatkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pernyataan operator terburu-buru dikoreksi menjadi log SCADA menunjukkan siklus dimulai $18$ detik lebih cepat dari interval standar $45$ detik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup etika hukum advokat atau pemeriksaan forensik aparat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: belajar dari Kecelakaan: Investigasi Insiden untuk dipakai pada bab berikutnya, "Model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi penutup fondasi sebelum memasuki klasifikasi peristiwa pada Bab 2. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menunjuk supervisor langsung korban sebagai ketua tunggal investigasi.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 2: Model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM</h2></summary>
+<summary><h2>Bab 2: Klasifikasi Peristiwa, Near-Miss, dan Penentuan Tingkat Investigasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM; Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM; Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM; Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menetapkan kategori peristiwa dan matriks sumber daya investigasi secara proporsional.</p>
 
   <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>A. Taksonomi insiden kerja: cedera, kerusakan properti, dan near-miss</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan jenis kejadian agar pencatatan tidak tercampur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengelompokkan peristiwa lapangan secara konsisten berdasarkan dampak aktual.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok kegagalan model investigasi insiden pada subbab ini</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pembedaan cedera P3K, medis, hari kerja hilang, dan fatalitas</li><li>Pencatatan kerusakan aset fisik dan gangguan proses</li><li>Definisi operasional near-miss sebagai kejadian hampir celaka</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: investigasi insiden dan near-miss: metodologi pengantar (ICAM dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>Near-miss</em> ialah peristiwa tak terencana yang tidak menimbulkan cedera atau kerusakan saat itu, tetapi memiliki potensi menghasilkan kerugian apabila kondisi sedikit bergeser.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada investigasi insiden dan near-miss: metodologi pengantar (ICAM bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Klasifikasi awal mencatat pasangan $(D_{aktual}, D_{potensial})$ untuk memisahkan konsekuensi nyata dari skenario terburuk yang masuk akal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM diambil kasus yang memuat investigasi insiden, lalu investigasi insiden dan near-miss: metodologi pengantar (ICAM dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data investigasi insiden dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga investigasi insiden dan near-miss: metodologi pengantar (ICAM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Baut penyangga lampu seberat $2{,}5\text{ kg}$ jatuh $1\text{ m}$ dari jalur pejalan kaki kosong. Dampak aktual nol (near-miss), namun dampak potensial cedera kepala berat sehingga wajib dicatat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada klasifikasi K3 industri, bukan pencatatan insiden lalu lintas jalan raya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, investigasi insiden dan near-miss: metodologi pengantar (ICAM meletakkan bekal bagi seluruh rangkaian model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok investigasi insiden tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai investigasi insiden dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: investigasi insiden dan near-miss: metodologi pengantar (ICAM dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada investigasi insiden dan near-miss: metodologi pengantar (ICAM bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM diambil kasus yang memuat investigasi insiden, lalu investigasi insiden dan near-miss: metodologi pengantar (ICAM dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data investigasi insiden dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga investigasi insiden dan near-miss: metodologi pengantar (ICAM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendasari penyusunan matriks skala investigasi di subbab berikutnya. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, kekeliruan khas pembaca adalah tertukar antara investigasi insiden dan near-miss: metodologi pengantar (ICAM, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan near-miss hanya karena tidak ada pekerja yang mengalami luka.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>B. Konsep rasio segitiga insiden dan batas penerapannya</h3></summary>
 
+  <p><strong>Catatan:</strong> Menilai kegunaan historis piramida keselamatan tanpa terjebak asumsi kaku.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan data near-miss sebagai peringatan dini tanpa menyamakan semua bahaya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait investigasi insiden dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Hubungan statistik antara kondisi tak aman, near-miss, dan cedera</li><li>Mengapa penurunan luka ringan tidak otomatis menurunkan risiko fatalitas</li><li>Fokus tambahan pada peristiwa berpotensi tinggi (<em>high-potential</em>)</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: investigasi insiden dan near-miss: metodologi pengantar (ICAM dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Peristiwa berpotensi tinggi (HiPo) adalah insiden atau near-miss yang, jika terulang dengan perbedaan waktu atau posisi kecil, dapat memicu cedera fatal atau kerusakan berat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada investigasi insiden dan near-miss: metodologi pengantar (ICAM bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rasio pelaporan $r_{NM} = N_{near\text{-}miss} / N_{cedera\,tercatat}$ dipakai memantau keaktifan budaya lapor, bukan memprediksi jumlah fatalitas secara linear.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM diambil kasus yang memuat investigasi insiden, lalu investigasi insiden dan near-miss: metodologi pengantar (ICAM dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data investigasi insiden dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga investigasi insiden dan near-miss: metodologi pengantar (ICAM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pabrik mencatat $180$ near-miss dan $6$ cedera tercatat dalam setahun sehingga $r_{NM} = 30{,}0$. Peningkatan pelaporan near-miss umumnya menandakan keterbukaan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan risiko kuantitatif (QRA) atau simulasi Monte Carlo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil investigasi insiden dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan investigasi insiden dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Sintesis sementara mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Menguatkan alasan penyaringan potensi keparahan sebelum alokasi tim. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada investigasi insiden dan near-miss: metodologi pengantar (ICAM rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menurunkan target jumlah laporan near-miss seolah-olah sedikit laporan berarti tempat kerja aman.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>C. Matriks empat tingkat investigasi berdasarkan potensi risiko</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan kedalaman penyelidikan mengikuti HSG245.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok investigasi insiden tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan siapa yang memimpin investigasi dan berapa lama batas waktu penyelesaian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai investigasi insiden dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Investigasi minimal oleh supervisor untuk kejadian risiko rendah</li><li>Investigasi rendah, sedang, dan tinggi sesuai kombinasi probabilitas dan keparahan</li><li>Keterlibatan manajemen senior dan ahli K3 pada kasus tingkat tinggi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pendekatan HSG245 menetapkan empat tingkat investigasi (minimal, rendah, sedang, tinggi) berdasarkan potensi dampak terburuk yang masuk akal dan peluang pengulangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Skor prioritas $S = P \times K$ (skala $1\text{--}5$). Ambang internal: $S \le 4$ minimal, $5\text{--}9$ rendah, $10\text{--}15$ sedang, $S \ge 16$ tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kejadian kabel panel terkelupas di area basah diberi $P=4$ dan $K=4$, sehingga $S=16$ (tingkat tinggi) dan wajib dipimpin manajer departemen bersama ahli K3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ambang numerik internal pabrik tidak menggantikan batas pelaporan wajib regulator.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk investigasi insiden dan near-miss: metodologi pengantar (ICAM untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada pohon sebab". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Menentukan ukuran tim yang dibahas pada subbab berikut. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tingkat investigasi rendah hanya karena korban kebetulan mengalami memar ringan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Komposisi tim investigasi multidisiplin sesuai tingkat risiko</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghindari bias satu sudut pandang dalam menafsirkan peristiwa.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun tim dengan kombinasi keahlian proses, K3, dan pengalaman kerja langsung.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Peran ketua tim, fasilitator metode, wakil pekerja, dan spesialis teknis</li><li>Ukuran ideal tim agar diskusi tetap tajam dan efisien</li><li>Kriteria penunjukan anggota independen dari unit terdampak</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tim multidisiplin memadukan pengetahuan prosedural harian dari pekerja lapangan dengan pemahaman sistem manajemen dari personel K3.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan komposisi tingkat sedang-tinggi: $3\text{--}5$ anggota meliputi $1$ ketua independen, $1$ perwakilan pekerja lini, $1$ spesialis K3, dan $1\text{--}2$ narasumber teknis.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Investigasi near-miss forklift di gudang melibatkan manajer produksi lain sebagai ketua, pengemudi forklift senior, petugas K3, serta teknisi pemeliharaan armada.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas komite investigasi eksternal pemerintah atau kepolisian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi syarat kesiapan sebelum memasuki penentuan ruang lingkup waktu. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan seluruh investigasi kasus berat hanya kepada satu staf K3 junior.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penyaringan insiden berulang dan pengelompokan temuan serupa</h3></summary>
+
+  <p><strong>Catatan:</strong> Menangkap pola sistemik dari kumpulan insiden kecil yang sering terlewat.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan insiden berulang menjadi satu investigasi tematik yang tajam.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Identifikasi kesamaan lokasi, jenis tugas, shift, atau alat bantu</li><li>Batas jumlah pengulangan yang memicu eskalasi tingkat investigasi</li><li>Pencatatan klaster pada dasbor bulanan K3</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Klaster insiden berulang ialah tiga atau lebih kejadian ringan dengan mekanisme bahaya serupa dalam periode pengamatan tertentu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan eskalasi: bila frekuensi kejadian serupa $f \ge 3$ dalam $90$ hari terakhir, tingkat investigasi otomatis naik $1$ jenjang dari skor tunggalnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Terjadi $4$ kejadian terpeleset ringan di jalur pengemasan dalam $60$ hari akibat kondensasi pipa. Meski tiap kejadian berskor rendah, klaster naik menjadi investigasi tingkat sedang.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis tren statistik jangka panjang dibahas lebih mendalam pada Bab 16.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan klasifikasi insiden harian dengan alur kerja manajemen. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan setiap slip kecil sebagai insiden terpisah sehingga akar kondensasi tak pernah ditangani.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Penetapan batas waktu dan dokumen penugasan investigasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjamin investigasi berjalan tepat waktu tanpa mengorbankan ketelitian.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun surat mandat singkat berisi tujuan, tenggat, dan kewenangan akses bukti.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Batas waktu awal untuk tanggapan lapangan, draf laporan, dan laporan akhir</li><li>Kewenangan tim untuk mengakses catatan pemeliharaan, CCTV, dan jadwal shift</li><li>Mekanisme perpanjangan tenggat bila bukti laboratorium belum selesai</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mandat investigasi menetapkan cakupan peristiwa, nama anggota tim, kewenangan akses dokumen, serta tanggal target serah laporan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Target standar industri: ringkasan awal $\le 24$ jam, draf analisis tingkat sedang $\le 7$ hari kerja, laporan akhir lengkap $\le 14\text{--}30$ hari kerja sesuai kompleksitas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk insiden tingkat sedang yang terjadi Senin $10{,}00$, ringkasan awal terbit Selasa $10{,}00$ dan draf analisis dijadwalkan selesai Rabu pekan berikutnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tenggat internal tidak menggeser kewajiban pelaporan cepat kepada regulator (Bab 15).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup tahap klasifikasi dan mengantar pembaca ke perbandingan K3 vs kegagalan mesin. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan laporan investigasi menggantung berbulan-bulan hingga detail kesaksian memudar.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 3: Parameter penentu dan sensitivitasnya pada pohon sebab</h2></summary>
+<summary><h2>Bab 3: Perbedaan Investigasi Cedera K3 versus Investigasi Kegagalan Mesin</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pohon sebab dan kedudukannya dalam bab ini; Mekanisme pohon sebab langkah demi langkah; Penerapan pohon sebab pada kasus nyata; Pertanyaan terbuka terkait pohon sebab. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada pohon sebab sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memperjelas batas metodologis antara penyelidikan berbasis manusia/proses dan penyelidikan teknis-material.</p>
 
   <details>
-  <summary><h3>A. Pengertian pohon sebab dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fokus pertanyaan inti: keselamatan manusia versus keandalan komponen</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga ketajaman sudut pandang agar tidak terjadi salah kaprah tujuan analisis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Pada akhir subbab, pembaca sanggup membedakan pohon sebab dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pohon sebab.</p>
+  <p>Membedakan sasaran utama investigasi K3 dengan analisis kegagalan peralatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pohon sebab dalam parameter penentu dan sensitivitasnya pada pohon sebab</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Pertanyaan kunci pada investigasi cedera dan near-miss</li><li>Pertanyaan kunci pada investigasi kerusakan teknis mesin</li><li>Titik temu ketika kerusakan komponen ikut mengancam keselamatan pekerja</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (pohon sebab) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pohon sebab umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Investigasi cedera K3 menelusuri mengapa paparan bahaya bertemu pekerja tanpa pertahanan memadai, sedangkan investigasi kegagalan mesin menelusuri mekanisme fisik kerusakan komponen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Matriks fokus: K3 = paparan, pertahanan, keputusan kerja, organisasi; Kegagalan mesin = beban, material, cacat, degradasi fisik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pecahnya selang hidrolik bertekanan saat teknisi melintas memicu dua jalur: tim K3 menyelidiki absennya pelindung semburan dan prosedur isolasi, tim keandalan menganalisis kelelahan selang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pohon sebab. Ruang subbab berikutnya ("Mekanisme pohon sebab langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mekanisme metalurgis retak, korosi, dan fatik berada di ranah <strong>Buku 13</strong>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pohon sebab meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Ke depan, hasilnya diteruskan ke "Mekanisme pohon sebab langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pohon sebab dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pohon sebab langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Pada akhir subbab, pembaca sanggup membedakan pohon sebab dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pohon sebab.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pohon sebab langkah demi langkah dalam parameter penentu dan sensitivitasnya pada pohon sebab</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pohon sebab sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pohon sebab — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pohon sebab. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pohon sebab diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pohon sebab pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pohon sebab dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pohon sebab, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pohon sebab yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pohon sebab dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pohon sebab. Ruang subbab sebelumnya ("Pengertian pohon sebab dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pohon sebab pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pohon sebab dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pohon sebab pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pohon sebab sebagai bahan mentahnya.</p>
+  <p>Mengarah langsung ke pembandingan bukti lapangan di subbab berikutnya. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pohon sebab rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada pohon sebab. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menutup kasus cedera dengan kalimat baut patah tanpa menjawab mengapa pekerja berada di zona bahaya.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan pohon sebab pada kasus nyata</h3></summary>
+  <summary><h3>B. Perbedaan jenis bukti yang dikumpulkan di tempat kejadian</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyesuaikan daftar bukti agar aspek manusia dan ergonomi tidak terpinggirkan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pohon sebab dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memisahkan bukti kondisi kerja manusia dari sampel fisik untuk uji laboratorium.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pohon sebab pada kasus nyata dalam parameter penentu dan sensitivitasnya pada pohon sebab</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Bukti khas K3: pencahayaan, tata letak, SOP, shift, catatan pelatihan, APD</li><li>Bukti khas kegagalan mesin: pecahan logam, sampel oli, data getaran dan suhu</li><li>Koordinasi agar pengangkatan komponen rusak tidak menghapus jejak posisi korban</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (pohon sebab) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pohon sebab umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bukti kondisi manusia mencakup faktor lingkungan fisik, beban kognitif, kejelasan rambu, dan aksesibilitas alat pelindung saat peristiwa terjadi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Aturan urutan pengamanan: dokumentasi posisi relatif manusia–bahaya–pelindung wajib tuntas sebelum komponen mesin dilepas untuk pemeriksaan bengkel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada insiden terjepit konveyor, foto jarak tombol darurat dari posisi berdiri korban diambil lebih dahulu sebelum motor dan sabuk dibongkar tim pemeliharaan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pohon sebab. Ruang subbab sebelumnya ("Mekanisme pohon sebab langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik pemotongan spesimen fraktografi dan pengujian lab material dibahas di <strong>Buku 13</strong>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pohon sebab langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pohon sebab dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar pemilihan metode analisis yang tepat pada kedua jalur. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pohon sebab, kekeliruan khas pembaca adalah tertukar antara pohon sebab dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung membersihkan area untuk memperbaiki mesin sebelum mencatat posisi rambu dan posisi pekerja.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pohon sebab</h3></summary>
+  <summary><h3>C. Batas antara metode ICAM, alat RCA dasar, dan analisis teknis</h3></summary>
 
+  <p><strong>Catatan:</strong> Menempatkan masing-masing alat pada tingkat masalah yang sesuai.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pohon sebab — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih metode analisis sesuai ruang lingkup tanpa mencampuradukkan kerangka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pohon sebab dalam parameter penentu dan sensitivitasnya pada pohon sebab</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Posisi ICAM sebagai kerangka sistemik investigasi insiden K3</li><li>Posisi 5 Why dan fishbone sebagai alat bantu dasar (Buku 12)</li><li>Kapan merujuk sub-investigasi ke spesialis kegagalan mesin (Buku 13)</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pohon sebab sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (pohon sebab) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pohon sebab umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ICAM mengelompokkan kontributor pada empat lapisan terstruktur dari pertahanan gagal hingga faktor organisasi, sementara alat RCA dasar mengurai sebab linear sederhana.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pohon sebab diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pohon sebab pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kriteria eskalasi: gunakan ICAM penuh bila insiden melibatkan $\ge 2$ unit kerja, potensi cedera berat, atau kegagalan berulang di sistem manajemen K3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pohon sebab dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pohon sebab, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pohon sebab yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pohon sebab dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Cedera punggung berulang akibat desain meja bongkar-muat dianalisis dengan ICAM, sedangkan analisis sebab retaknya poros penggerak dirujuk ke laporan teknis Buku 13.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pohon sebab. Ruang subbab sebelumnya ("Penerapan pohon sebab pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan langkah kerja detail 5 Why/fishbone (Buku 12) atau uji NDT (Buku 13).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pohon sebab pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pohon sebab sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pohon sebab</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pohon sebab — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pohon sebab dalam parameter penentu dan sensitivitasnya pada pohon sebab</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pohon sebab. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pohon sebab") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pohon sebab dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan batas antar buku dalam rumpun Rekayasa Terapan dan Keandalan. <em>Sumber:</em> Cause-X. <em>ICAM Incident Investigation</em>. https://www.cause-x.com/icam</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pohon sebab, kekeliruan khas pembaca adalah tertukar antara pohon sebab dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memaksa penyelidik K3 mendiagnosis mode retak logam tanpa keahlian teknik material.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pohon sebab</h3></summary>
+  <summary><h3>D. Mengelola antarmuka antara tim K3 dan tim pemeliharaan mesin</h3></summary>
 
+  <p><strong>Catatan:</strong> Membangun protokol komunikasi agar kedua investigasi saling memperkaya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Pada akhir subbab, pembaca sanggup membedakan pohon sebab dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pohon sebab.</p>
+  <p>Menyinkronkan temuan teknis peralatan ke dalam pohon sebab insiden K3.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pohon sebab dalam parameter penentu dan sensitivitasnya pada pohon sebab</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Penetapan satu titik kontak untuk pertukaran jadwal uji komponen</li><li>Penggunaan istilah teknis yang disepakati bersama</li><li>Integrasi hasil laporan teknis sebagai kotak masukan di pohon sebab K3</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pohon sebab, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Laporan antarmuka ialah ringkasan satu halaman dari tim keandalan mesin yang menyatakan mode gagal, probabilitas ulang, dan rekomendasi teknis bagi tim K3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pohon sebab.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pohon sebab, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Protokol serah-terima: kotak akar teknis dimasukkan ke pohon sebab K3 disertai tanda rujukan nomor laporan teknis, tanpa menduplikasi uraian metalurgi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pohon sebab yang memuat pohon sebab: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pohon sebab baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pohon sebab diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pohon sebab, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tim K3 menerima ringkasan bahwa katup pengaman bocor akibat segel karet mengeras karena melewati batas suhu $110\,^\circ\text{C}$, lalu menelusuri mengapa batas suhu operasi dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pohon sebab dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pohon sebab") dan subbab berikutnya ("Sintesis sementara mengenai pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan keandalan Weibull atau perawatan prediktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah duplikasi kerja lintas departemen dan menyiapkan pembaca masuk ke tanggap awal. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kedua tim bekerja terpisah hingga menghasilkan rekomendasi kontrol yang saling bertentangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai pohon sebab</h3></summary>
+  <summary><h3>E. Studi pembanding ringkas: insiden katup bocor dari dua kacamata</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengilustrasikan perbedaan output akhir antara jalur K3 dan jalur teknis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pohon sebab. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pohon sebab dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan pemisahan fokus pada satu skenario industri nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pohon sebab dalam parameter penentu dan sensitivitasnya pada pohon sebab</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Uraian temuan utama dari sudut pandang keselamatan pekerja</li><li>Uraian singkat pertanyaan yang diserahkan ke tim keandalan mesin</li><li>Penggabungan rekomendasi akhir tanpa menumpuk cakupan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pohon sebab sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Satu peristiwa operasional dapat menghasilkan dua paket rekomendasi terpisah: paket pengendalian paparan pekerja dan paket perbaikan integritas peralatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pohon sebab diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pohon sebab pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pemisahan output: rekomendasi K3 mencakup isolasi, pelindung, dan prosedur kerja aman; rekomendasi teknis mencakup spesifikasi material dan interval ganti komponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pohon sebab dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pohon sebab, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pohon sebab yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pohon sebab dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada kebocoran uap katup $8$ bar, tim K3 menambah pelindung flensa dan mengubah jalur inspeksi berjarak $1{,}5\text{ m}$ lebih jauh, tim teknis mengevaluasi mutu paking.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pohon sebab. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung ketebalan pipa atau kurva tegangan-regangan material flensa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada pohon sebab untuk dipakai pada bab berikutnya, "Model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pohon sebab sebagai bahan mentahnya.</p>
+  <p>Menutup pembahasan konseptual sebelum melangkah ke tindakan darurat di lokasi kejadian. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu uji laboratorium material selesai berbulan-bulan sebelum memasang pelindung sementara untuk pekerja.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 4: Model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h2></summary>
+<summary><h2>Bab 4: Tanggap Awal, Pengamanan Lokasi, dan Stabilisasi Bukti</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini; Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah; Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata; Salah tafsir yang lazim mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memastikan keselamatan penyelamat serta keutuhan fakta fisik sejak menit pertama insiden.</p>
 
   <details>
-  <summary><h3>A. Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prioritas keselamatan jiwa dan penghentian bahaya aktif</h3></summary>
 
+  <p><strong>Catatan:</strong> Menegaskan urutan tindakan pertama sebelum pemotretan atau pengumpulan data.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjalankan urutan tanggap darurat yang aman bagi korban dan penolong.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Penilaian bahaya sekunder seperti listrik, gas, tekanan, atau struktur labil</li><li>Pengamanan korban dan aktivasi layanan medis darurat</li><li>Isolasi sumber energi berbahaya sebelum tim masuk area</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bahaya sekunder adalah ancaman lanjutan yang muncul setelah insiden awal dan berpotensi melukai penolong atau pekerja lain yang mendekat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Urutan wajib 4 langkah: Berhenti dan amati $\rightarrow$ Isolasi energi/evakuasi $\rightarrow$ Pertolongan medis $\rightarrow$ Pengamanan lokasi untuk bukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat pekerja pingsan di ruang terbatas, penyelidik dilarang masuk tanpa pengukuran oksigen (ambang aman $19{,}5\text{--}23{,}5\%$) dan prosedur penyelamatan berventilasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan buku panduan pertolongan pertama medis atau taktik pemadam kebakaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) meletakkan bekal bagi seluruh rangkaian model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ke depan, hasilnya diteruskan ke "Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diambil kasus yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi syarat mutlak sebelum pembekuan area kejadian. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), kekeliruan khas pembaca adalah tertukar antara pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Masuk tergesa-gesa untuk mengambil foto ketika kebocoran gas atau energi listrik masih aktif.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata</h3></summary>
+  <summary><h3>B. Penetapan perimeter dan pencegahan gangguan bukti fisik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga agar posisi benda, tumpahan, dan rambu tidak bergeser sebelum dicatat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Pada akhir subbab, pembaca sanggup membedakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
+  <p>Memasang batas fisik area insiden dan mencatat akses keluar-masuk.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Penggunaan pita pengaman dan papan peringatan jelas</li><li>Daftar kontrol siapa saja yang masuk area setelah insiden</li><li>Koordinasi dengan manajemen agar produksi tidak memaksa pembersihan dini</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pembekuan lokasi (<em>scene preservation</em>) ialah penahanan kondisi fisik area kejadian untuk jangka waktu terukur sampai seluruh bukti awal terekam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Radius perimeter minimum ditetapkan mencakup titik kontak utama, lintasan lontaran serpihan, serta jarak pandang operator terakhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada insiden jatuhnya material dari rak setinggi $4\text{ m}$, perimeter dibuat selebar minimal $4\text{ m}$ ke setiap arah dan dijaga hingga foto serta pengukuran selesai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemasangan garis polisi atau prosedur penyitaan barang bukti pidana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai bahan mentahnya.</p>
+  <p>Melindungi nilai bukti untuk pengambilan foto dan sketsa. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyakit akibat kerja dari pajanan berulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengizinkan tim kebersihan menyapu serpihan lantai sebelum sketsa jarak dan foto diambil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
+  <summary><h3>C. Protokol fotografi sistematis dan pencatatan skala lokasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghasilkan rangkaian foto yang mampu menceritakan kondisi ruang secara akurat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Pada akhir subbab, pembaca sanggup membedakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
+  <p>Mengambil foto sudut lebar, menengah, dan dekat dengan acuan skala dan arah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Urutan foto: orientasi umum, titik kontak, dan detail komponen/pelindung</li><li>Penggunaan penggaris atau pembanding ukuran pada foto jarak dekat</li><li>Pencatatan waktu, posisi kamera, dan pencahayaan asli tanpa filter</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Foto orientasi menangkap hubungan ruang antar objek utama, sedangkan foto detail merekam kondisi permukaan, posisi sakelar, atau label peringatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Daftar minimal fotografi: $4$ sudut lebar dari arah mata angin berbeda, $2$ sudut pandang operator, dan foto dekat seluruh tombol kontrol serta tanda bahaya terkait.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diambil kasus yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengambilan foto sakelar darurat disertai pita ukur menunjukkan tombol terhalang palet setinggi $1{,}2\text{ m}$ dan berada $6{,}5\text{ m}$ dari posisi kerja normal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada dokumentasi K3 internal, bukan fotografi forensik laboratorium kriminal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pendamping visual bagi sketsa tata letak area. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), kekeliruan khas pembaca adalah tertukar antara pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya memotret luka atau satu pecahan kecil sehingga konteks lingkungan kerja hilang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
+  <summary><h3>D. Pembuatan sketsa lokasi dan penandaan koordinat relatif</h3></summary>
 
+  <p><strong>Catatan:</strong> Merekam dimensi dan sudut pandang yang tidak terlihat utuh dari satu foto.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun sketsa berskala sederhana dengan titik acuan tetap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pemilihan dua titik acuan permanen seperti kolom baja atau dinding</li><li>Pengukuran jarak korban, peralatan, rambu, dan penghalang pandang</li><li>Penambahan arah utara, legenda simbol, nama pembuat, dan tanggal</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sketsa lokasi K3 ialah gambar denah ringkas yang mencatat jarak relatif antar objek kritis terhadap titik referensi tetap di ruang kerja.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Metode triangulasi sederhana: catat jarak $(d_1, d_2)$ tiap objek utama dari dua kolom referensi untuk menghindari kesalahan taksiran sudut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Posisi palet penghalang tercatat $2{,}4\text{ m}$ dari Kolom B3 dan $3{,}1\text{ m}$ dari Kolom B4, sehingga rekonstruksi posisi tidak bergantung pada ingatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memerlukan gambar CAD presisi tinggi atau survei geodesi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai bahan mentahnya.</p>
+  <p>Melengkapi dokumentasi visual sebelum mengamankan bukti digital. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar denah tanpa angka jarak atau tanpa penanda posisi arah hadap operator.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
+  <summary><h3>E. Pengamanan data elektronik dan catatan operasional sementara</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencegah penimpaan otomatis rekaman CCTV, log PLC, dan kartu akses.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengekspor dan mencadangkan data waktu nyata sebelum periode retensi habis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Identifikasi rekaman CCTV, alarm SCADA/PLC, kartu akses, dan log radio</li><li>Penyelarasan perbedaan jam antar sistem elektronik</li><li>Pencatatan rantai serah-terima berkas cadangan internal</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Selisih jam (<em>clock drift</em>) ialah perbedaan waktu internal antara jam server CCTV, kontroler mesin, dan jam laporan saksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Koreksi waktu peristiwa: $t_{asli} = t_{sistem} - \Delta t_{drift}$, di mana $\Delta t_{drift}$ diukur langsung terhadap referensi jam standar saat ekspor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Server CCTV terlambat $3$ menit $20$ detik dari jam dinding standar. Klip bertuliskan $14{:}10{:}00$ sebenarnya merekam kejadian pukul $14{:}13{:}20$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembobolan sistem terenkripsi atau forensik siber.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) untuk dipakai pada bab berikutnya, "Studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi jembatan menuju pengumpulan data terstruktur PEEPO pada Bab 5. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menunda permintaan rekaman CCTV melebihi masa simpan $7\text{--}14$ hari hingga video tertimpa.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 5: Studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata</h2></summary>
+<summary><h2>Bab 5: Pengumpulan Data Terstruktur Melalui Kerangka PEEPO</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme investigasi insiden dan near-miss: metodologi pengantar (ICAM langkah demi langkah; Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM; Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM; Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengorganisasi seluruh bukti lapangan dalam lima kategori agar tidak ada aspek kunci yang terlewat.</p>
 
   <details>
-  <summary><h3>A. Mekanisme investigasi insiden dan near-miss: metodologi pengantar (ICAM langkah demi langkah</h3></summary>
+  <summary><h3>A. Elemen People: pengalaman, pelatihan, dan kesiapan saksi</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengumpulkan data terkait personel secara faktual tanpa menyimpulkan kesalahan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendokumentasikan latar peran, pelatihan, jam kerja, dan kondisi fisik terkait.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme investigasi insiden dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Riwayat tugas, sertifikasi, dan kesegaran pelatihan keselamatan</li><li>Pola shift, jam lembur, dan durasi kerja sejak istirahat terakhir</li><li>Daftar seluruh saksi langsung, saksi tidak langsung, dan personel pemeliharaan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah investigasi insiden dan near-miss: metodologi pengantar (ICAM, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kategori <em>People</em> mencakup semua individu yang terlibat langsung, mengawasi, merawat peralatan, atau merancang prosedur di area insiden.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks investigasi insiden dan near-miss: metodologi pengantar (ICAM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Indeks beban jam kerja 7 hari: $U = \sum H_{aktual} / H_{normal}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata yang memuat investigasi insiden: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada investigasi insiden diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Seorang operator bekerja $60$ jam dalam $7$ hari terakhir dibanding standar $40$ jam, menghasilkan $U = 1{,}50$ sebagai fakta konteks kelelahan potensial.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Data rekam medis pribadi disimpan terbatas dan tidak disebarkan ke laporan umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, investigasi insiden dan near-miss: metodologi pengantar (ICAM meletakkan bekal bagi seluruh rangkaian studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membuka pengumpulan empat kategori PEEPO lainnya. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada investigasi insiden dan near-miss: metodologi pengantar (ICAM ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya mewawancarai korban dan melewatkan teknisi shift sebelumnya atau supervisor.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>B. Elemen Environment: kondisi fisik dan sosial area kerja</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencatat faktor lingkungan yang dapat memengaruhi persepsi dan tindakan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok investigasi insiden tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengukur variabel lingkungan relevan pada kondisi mendekati waktu insiden.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung investigasi insiden pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pencahayaan, kebisingan, suhu, kelembapan, getaran, dan kondisi permukaan lantai</li><li>Tata letak jalur akses, rambu, dan penghalang garis pandang</li><li>Dinamika lingkungan kerja seperti tekanan tenggat atau gangguan komunikasi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (investigasi insiden; near-miss: metodologi pengantar (ICAM) diurai lebih dulu, sebab kekeliruan pada studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kategori <em>Environment</em> meliputi kondisi fisik terukur sekaligus konteks operasional sesaat seperti kepadatan area dan suara bising latar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan nilai ukur lapangan $X_{ukur}$ dengan nilai ambang standar tugas $X_{standar}$; catat selisih $\Delta X = X_{ukur} - X_{standar}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pengukuran pencahayaan area bongkar-muat malam hari menunjukkan $85$ lux dibanding acuan $200$ lux, sehingga terdapat kekurangan $115$ lux di zona penandaan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme investigasi insiden dan near-miss: metodologi pengantar (ICAM langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemodelan dampak lingkungan eksternal atau analisis AMDAL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme investigasi insiden dan near-miss: metodologi pengantar (ICAM langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil investigasi insiden dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata</li>
-    <li>Pokok kegagalan model investigasi insiden pada subbab ini</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan investigasi insiden dari near-miss: metodologi pengantar (ICAM dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan investigasi insiden dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Menghubungkan data ruang kerja dengan interaksi peralatan. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada investigasi insiden dan near-miss: metodologi pengantar (ICAM rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAB kebisingan 85 dBA untuk 8 jam kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengukur cahaya pada siang hari cerah padahal insiden terjadi pada shift malam.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>C. Elemen Equipment: status operasi, pelindung, dan alat bantu</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan kelayakan desain dan keberadaan pengaman peralatan saat kejadian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok investigasi insiden tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencatat kondisi fisik, label, alarm, serta kesesuaian alat dengan tugas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam investigasi insiden dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Keberadaan dan fungsi pelindung mekanis, interlock, serta tombol darurat</li><li>Riwayat inspeksi terakhir dan daftar kerusakan tertunda (<em>backlog</em>)</li><li>Kesesuaian ukuran dan kapasitas alat bantu kerja manual</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah investigasi insiden dan near-miss: metodologi pengantar (ICAM, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (investigasi insiden; near-miss: metodologi pengantar (ICAM) diurai lebih dulu, sebab kekeliruan pada studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kategori <em>Equipment</em> memfokuskan perhatian pada interaksi pengguna dengan mesin, alat kerja, dan perangkat pelindung yang terpasang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks investigasi insiden dan near-miss: metodologi pengantar (ICAM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rasio pengaman aktif $R_{guard} = N_{aktif} / N_{wajib}$ untuk setiap mesin yang terlibat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata yang memuat investigasi insiden: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada investigasi insiden diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mesin kemas dirancang memiliki $4$ sensor pintu pengaman, namun $1$ sensor ditemukan terganjal pita perekat, sehingga $R_{guard} = 3/4 = 75\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnosis fisika material komponen yang patah berada di cakupan <strong>Buku 13</strong>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: investigasi insiden dan near-miss: metodologi pengantar (ICAM pada sistem nyata untuk dipakai pada bab berikutnya, "Model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bekerja berdampingan dengan pemeriksaan dokumen prosedur pada subbab berikut. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa mesin utama dan lupa memeriksa alat bantu sederhana seperti tangga atau troli.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Elemen Procedures: kesenjangan antara aturan tertulis dan praktik</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami apakah prosedur yang ada memang tersedia, akurat, dan dapat dijalankan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan <em>work-as-imagined</em> dengan <em>work-as-done</em> secara objektif.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Ketersediaan SOP mutakhir, izin kerja (PTW), dan instruksi visual di titik kerja</li><li>Uji kejelasan langkah, kontradiksi antar aturan, serta keterbacaan bahasa</li><li>Alasan praktis mengapa pekerja terkadang menyesuaikan urutan kerja</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Work-as-imagined</em> adalah langkah ideal dalam dokumen kantor, sedangkan <em>work-as-done</em> ialah cara nyata pekerjaan diselesaikan di lapangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji keterpakaian SOP menilai $4$ dimensi: Akurat, Terkini, Dapat Diakses, dan Realistis Dijalankan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>SOP mewajibkan pengukuran gas di $3$ titik berjarak $2\text{ m}$ memakai selang panjang, tetapi unit hanya menyediakan selang $1\text{ m}$—menunjukkan prosedur tak realistis.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teknik penulisan hukum kontrak vendor.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengarah ke pemetaan struktur organisasi pada elemen kelima. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan pekerja melanggar SOP sebelum memeriksa apakah SOP tersebut mutakhir dan tersedia.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Elemen Organisation dan daftar periksa kelengkapan PEEPO</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengikat bukti kepemimpinan, pengawasan, serta alokasi sumber daya.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi apakah seluruh lima dimensi PEEPO sudah terisi sebelum analisis.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Cakupan data organisasi: komunikasi shift, audit, rasio pengawas, pengadaan</li><li>Matriks pelacakan status setiap dokumen bukti (Diminta/Diterima/Terverifikasi)</li><li>Kriteria penutupan fase pengumpulan data untuk lanjut ke analisis</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks PEEPO bertindak sebagai daftar kendali kualitas agar tim tidak berhenti di gejala permukaan manusia dan peralatan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelengkapan kategori dihitung sebagai jumlah kategori yang memiliki minimal satu bukti terverifikasi dibagi $5$; target sebelum lokakarya analisis adalah $5/5 = 100\%$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika <em>People</em>, <em>Environment</em>, <em>Equipment</em>, dan <em>Procedures</em> terisi tetapi <em>Organisation</em> kosong, skor baru $80\%$ dan tim wajib meminta log serah-terima shift.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan audit finansial atau struktur hukum korporasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan bahan mentah untuk teknik wawancara yang dibahas di Bab 6. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyimpulkan penyebab akar saat dua kategori PEEPO belum dikumpulkan sama sekali.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 6: Model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus</h2></summary>
+<summary><h2>Bab 6: Wawancara Saksi yang Objektif dan Bebas Bias Menyalahkan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar perbedaan investigasi cedera vs kegagalan mesin (fokus; Penerapan perbedaan investigasi cedera vs kegagalan mesin (fokus pada kasus nyata; Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menggali ingatan saksi secara tenang, akurat, dan bebas pertanyaan mengarahkan.</p>
 
   <details>
-  <summary><h3>A. Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Persiapan ruang wawancara dan pembentukan suasana aman</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan kecemasan saksi agar detail kejadian dapat diingat utuh.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menata lokasi, waktu, dan pembukaan wawancara yang membangun kepercayaan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pemilihan ruang tenang, privat, dan tidak mengintimidasi</li><li>Penjelasan tujuan belajar sistemik serta hak pendampingan bila diminta</li><li>Pelaksanaan wawancara terpisah agar ingatan saksi tidak saling memengaruhi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — perbedaan investigasi cedera vs kegagalan mesin (fokus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kontaminasi ingatan terjadi ketika dua saksi berdiskusi lebih dahulu sebelum diwawancarai sehingga cerita mereka bergeser mengikuti versi yang paling dominan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Aturan penjadwalan: wawancarai saksi secara individu sedini mungkin, mulai dari saksi dengan risiko paparan atau cedera ringan yang sudah stabil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua saksi yang menyaksikan kejatuhan palet dijadwalkan di ruang berbeda pada slot $09{,}00$ dan $09{,}45$ tanpa menunggu di ruangan yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup tata cara interogasi penegak hukum atau pembacaan hak pidana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan investigasi cedera vs kegagalan mesin (fokus meletakkan bekal bagi seluruh rangkaian model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok hubungan dasar perbedaan investigasi cedera vs kegagalan mesin (fokus pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (perbedaan investigasi cedera vs kegagalan mesin (fokus) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan perbedaan investigasi cedera vs kegagalan mesin (fokus pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan perbedaan investigasi cedera vs kegagalan mesin (fokus pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membuka jalan ke teknik pertanyaan terbuka di subbab selanjutnya. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada perbedaan investigasi cedera vs kegagalan mesin (fokus, kekeliruan khas pembaca adalah tertukar antara perbedaan investigasi cedera vs kegagalan mesin (fokus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengadakan sesi dengar pendapat kelompok tepat setelah insiden sehingga bawahan enggan berbeda pendapat.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan perbedaan investigasi cedera vs kegagalan mesin (fokus pada kasus nyata</h3></summary>
+  <summary><h3>B. Struktur wawancara kognitif empat tahap</h3></summary>
 
+  <p><strong>Catatan:</strong> Membantu saksi mengembalikan konteks memori tanpa menebak-nebak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan alur narasi bebas sebelum masuk ke pertanyaan penjelas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan perbedaan investigasi cedera vs kegagalan mesin (fokus pada kasus nyata dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Tahap pembukaan dan penenangan</li><li>Cerita bebas dari awal hingga akhir tanpa interupsi</li><li>Pertanyaan klarifikasi terarah dan penutupan untuk masukan tambahan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (perbedaan investigasi cedera vs kegagalan mesin (fokus) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Narasi bebas memberi ruang saksi menyusun kembali urutan peristiwa menurut sudut pandang alaminya sebelum pewawancara mengajukan pertanyaan rincian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Proporsi waktu ideal: $15\%$ pembukaan, $45\%$ narasi bebas, $30\%$ klarifikasi, $10\%$ penutupan dan rangkuman bersama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dalam wawancara $40$ menit, sekitar $18$ menit diberikan penuh kepada saksi untuk bercerita tanpa disela oleh penyelidik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perbedaan investigasi cedera vs kegagalan mesin (fokus") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan asesmen psikologis klinis pascatrauma.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah kesalahan redaksi pertanyaan mengarahkan. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada perbedaan investigasi cedera vs kegagalan mesin (fokus, kekeliruan khas pembaca adalah tertukar antara perbedaan investigasi cedera vs kegagalan mesin (fokus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memotong cerita saksi setiap beberapa detik dengan daftar pertanyaan kaku.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
+  <summary><h3>C. Menghindari pertanyaan mengarahkan dan bias konfirmasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenali pola kalimat yang tanpa sadar memaksa jawaban tertentu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengubah pertanyaan tertutup yang menghakimi menjadi pertanyaan terbuka netral.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Identifikasi bias konfirmasi saat pewawancara sudah punya dugaan awal</li><li>Perbaikan pertanyaan mengapa yang bernada menuduh menjadi bagaimana</li><li>Teknik diam sejenak agar saksi berpikir tanpa tekanan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan investigasi cedera vs kegagalan mesin (fokus sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pertanyaan mengarahkan (<em>leading question</em>) menyelipkan asumsi pewawancara ke dalam struktur kalimat sehingga menyimpangkan jawaban saksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan investigasi cedera vs kegagalan mesin (fokus diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan investigasi cedera vs kegagalan mesin (fokus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji kalimat netral: hapus kata sifat evaluatif (ceroboh, terburu-buru, lupa) dan ganti pertanyaan ya/tidak dengan kalimat terbuka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan investigasi cedera vs kegagalan mesin (fokus dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada perbedaan investigasi cedera vs kegagalan mesin (fokus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan investigasi cedera vs kegagalan mesin (fokus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan investigasi cedera vs kegagalan mesin (fokus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Alih-alih bertanya apakah alarm tidak terdengar, tanyakan suara apa saja yang terdengar di area saat mendekati konveyor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Penerapan perbedaan investigasi cedera vs kegagalan mesin (fokus pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk wawancara internal keselamatan kerja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perbedaan investigasi cedera vs kegagalan mesin (fokus pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan investigasi cedera vs kegagalan mesin (fokus sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — perbedaan investigasi cedera vs kegagalan mesin (fokus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan investigasi cedera vs kegagalan mesin (fokus diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan investigasi cedera vs kegagalan mesin (fokus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan investigasi cedera vs kegagalan mesin (fokus dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada perbedaan investigasi cedera vs kegagalan mesin (fokus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan investigasi cedera vs kegagalan mesin (fokus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan investigasi cedera vs kegagalan mesin (fokus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai bahan mentahnya.</p>
+  <p>Menguatkan keakuratan pencatatan pernyataan saksi. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan investigasi cedera vs kegagalan mesin (fokus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan pertanyaan yang langsung memicu sikap defensif pada saksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
+  <summary><h3>D. Teknik pencatatan, verifikasi ulang, dan penanganan inkonsistensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan berita catatan mencerminkan ucapan asli saksi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan beberapa keterangan tanpa langsung menuduh ada kebohongan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Mencatat kata kunci, urutan waktu, dan kepastian pernyataan (melihat vs mendengar)</li><li>Membaca ulang poin utama di akhir wawancara untuk konfirmasi saksi</li><li>Cross-check perbedaan keterangan terhadap bukti fisik dan log sistem</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perbedaan keterangan wajar muncul karena keterbatasan sudut pandang, stres sesaat, atau fokus perhatian yang berbeda di detik kejadian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Klasifikasi sumber informasi saksi: $(L)$ dilihat langsung, $(D)$ didengar langsung, $(I)$ informasi sekunder dari orang lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saksi A melihat percikan dari sisi kanan, sedangkan Saksi B hanya mendengar bunyi letupan dari balik rak. Keduanya akurat menurut posisi masing-masing.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji kebohongan atau metode pemeriksaan saksi di persidangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus untuk dipakai pada bab berikutnya, "Mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bahan baku langsung bagi penyusunan garis waktu di Bab 7. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada perbedaan investigasi cedera vs kegagalan mesin (fokus, kekeliruan khas pembaca adalah tertukar antara perbedaan investigasi cedera vs kegagalan mesin (fokus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membuang seluruh keterangan saksi hanya karena terdapat selisih $2$ menit pada perkiraan waktunya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menangani saksi yang tertekan secara emosional pasca insiden</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjaga empati dan kesehatan mental personel selama proses investigasi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengetahui kapan menunda wawancara dan mengarahkan dukungan profesional.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Tanda tekanan berat saat wawancara berlangsung</li><li>Opsi jeda singkat, penjadwalan ulang, atau kehadiran pendamping terpercaya</li><li>Rujukan ke fasilitas dukungan psikologis perusahaan bila tersedia</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Wawancara yang memaksakan saksi saat mengalami guncangan emosional akut menurunkan akurasi ingatan dan berisiko memperburuk dampak psikologis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan henti sementara: bila saksi terlihat terguncang atau kesulitan merangkai fakta dasar, hentikan wawancara dan jadwalkan ulang minimal $24$ jam setelah evaluasi kesiapan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setelah insiden jatuhnya muatan berat di dekat rekan kerja, wawancara lanjutan ditunda keesokan pagi setelah petugas medis memastikan kondisi saksi stabil.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memberikan diagnosis atau terapi psikologis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup tahap wawancara dengan data manusia yang bersih untuk kronologi Bab 7. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mendesak korban memberi pernyataan lengkap saat masih menjalani perawatan darurat.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 7: Mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</h2></summary>
+<summary><h2>Bab 7: Rekonstruksi Kronologi dan Peta Urutan Peristiwa</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini; Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah; Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus; Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyusun urutan waktu yang utuh, terverifikasi, dan bebas lompatan logika.</p>
 
   <details>
-  <summary><h3>A. Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Membangun garis waktu dasar dari bukti objektif dan kesaksian</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggabungkan jam sistem, foto, dan keterangan ke satu tabel kronologi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menempatkan setiap peristiwa dalam urutan waktu yang runtut dan bertanda sumber.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Kolom wajib tabel garis waktu: waktu, peristiwa, sumber bukti, tingkat kepastian</li><li>Pemisahan antara fakta pasti dan perkiraan waktu saksi</li><li>Menentukan titik nol kejadian utama dan jendela waktu pra-insiden</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan investigasi cedera vs kegagalan mesin (fokus, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (perbedaan investigasi cedera vs kegagalan mesin (fokus) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Garis waktu terintegrasi ialah daftar berurutan yang merekonsiliasi waktu absolut dari log mesin dengan urutan relatif dari kesaksian manusia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan investigasi cedera vs kegagalan mesin (fokus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan selang waktu relatif $t - \Delta t$ untuk kejadian sebelum kontak utama ($t = 0$) ketika jam absolut belum seragam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada perbedaan investigasi cedera vs kegagalan mesin (fokus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan investigasi cedera vs kegagalan mesin (fokus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada $t = -12$ menit izin kerja ditutup sementara; $t = -4$ menit alarm tekanan berbunyi; $t = 0$ kebocoran uap terjadi; $t = +2$ menit katup utama ditutup.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada kronologi operasional K3, bukan simulasi dinamika fluida transien.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan investigasi cedera vs kegagalan mesin (fokus meletakkan bekal bagi seluruh rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Ke depan, hasilnya diteruskan ke "Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar identifikasi celah informasi pada subbab berikut. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada perbedaan investigasi cedera vs kegagalan mesin (fokus, kekeliruan khas pembaca adalah tertukar antara perbedaan investigasi cedera vs kegagalan mesin (fokus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencampurkan dugaan penyebab ke dalam kolom urutan peristiwa.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
+  <summary><h3>B. Menentukan jendela waktu awal dan akhir investigasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencegah garis waktu terlalu sempit atau terlalu melebar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan batas awal konteks relevan serta batas akhir respons darurat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Awal garis waktu mencakup perubahan shift, perbaikan terakhir, atau modifikasi tugas</li><li>Akhir garis waktu mencakup stabilisasi korban dan pengamanan area</li><li>Kapan mundur lebih jauh untuk memasukkan keputusan pengadaan atau desain</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (perbedaan investigasi cedera vs kegagalan mesin (fokus) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jendela kronologi adalah rentang waktu tempat peristiwa-peristiwa berkontribusi langsung terhadap terbentuknya kondisi insiden.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji batas awal: berhenti mundur ketika kondisi sebelum titik tersebut tidak mengubah peluang terjadinya rangkaian kejadian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika katup yang bocor baru dipasang $3$ hari sebelumnya oleh kontraktor, garis waktu dimulai sejak rapat serah-terima pekerjaan pemasangan katup tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Riwayat metalurgi tahunan pipa berada di ranah teknis Buku 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan investigasi cedera vs kegagalan mesin (fokus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan investigasi cedera vs kegagalan mesin (fokus sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (perbedaan investigasi cedera vs kegagalan mesin (fokus) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan investigasi cedera vs kegagalan mesin (fokus diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan investigasi cedera vs kegagalan mesin (fokus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan investigasi cedera vs kegagalan mesin (fokus dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada perbedaan investigasi cedera vs kegagalan mesin (fokus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan investigasi cedera vs kegagalan mesin (fokus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan investigasi cedera vs kegagalan mesin (fokus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus") dan subbab berikutnya ("Pertanyaan terbuka terkait perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai bahan mentahnya.</p>
+  <p>Membantu tim memisahkan alur kejadian utama dari konteks latar belakang. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan investigasi cedera vs kegagalan mesin (fokus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memulai garis waktu hanya $1$ menit sebelum kecelakaan sehingga gagal melihat faktor perubahan shift.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
+  <summary><h3>C. Visualisasi peta urutan peristiwa dan kondisi (timeline chart)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan diagram horizontal untuk memudahkan tinjauan bersama tim.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan kotak peristiwa aktif dari kotak kondisi latar pada satu papan visual.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perbedaan investigasi cedera vs kegagalan mesin (fokus dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Standar notasi kotak peristiwa (subjek + kata kerja aktif + objek)</li><li>Penempatan kondisi lingkungan dan organisasi tepat di atas atau bawah peristiwa terkait</li><li>Penggunaan penanda celah bukti untuk bagian yang masih tanda tanya</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan investigasi cedera vs kegagalan mesin (fokus, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Peta urutan peristiwa memvisualisasikan aliran aksi dari kiri ke kanan serta kondisi pendukung yang hadir saat aksi itu berlangsung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan investigasi cedera vs kegagalan mesin (fokus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Format kalimat setiap kartu peristiwa: <em>[Aktor/Alat] + [Aksi Spesifik] + [Objek]</em> pada waktu $t_i$, hindari kata sifat penilai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada perbedaan investigasi cedera vs kegagalan mesin (fokus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan investigasi cedera vs kegagalan mesin (fokus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tulis Teknisi membuka keran bypass B2 sebagai peristiwa dan Label identifikasi keran B2 pudar sebagai kondisi pendukung di atasnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak sama dengan pohon sebab akhir yang memiliki logika uji kausalitas (Bab 13).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan investigasi cedera vs kegagalan mesin (fokus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan investigasi cedera vs kegagalan mesin (fokus, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan investigasi cedera vs kegagalan mesin (fokus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada perbedaan investigasi cedera vs kegagalan mesin (fokus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan investigasi cedera vs kegagalan mesin (fokus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perbedaan investigasi cedera vs kegagalan mesin (fokus") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi alat kerja utama lokakarya pemetaan celah informasi. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbedaan investigasi cedera vs kegagalan mesin (fokus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyakit akibat kerja dari pajanan berulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menuliskan kalimat panjang bercampur opini dalam satu kotak sehingga alur waktu sulit diikuti.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
+  <summary><h3>D. Mengidentifikasi celah informasi dan kontradiksi urutan</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah ketidaksesuaian bukti menjadi daftar tugas verifikasi singkat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyaring bagian kronologi yang masih memiliki pertanyaan terbuka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perbedaan investigasi cedera vs kegagalan mesin (fokus dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Penandaan segmen dengan bukti tunggal atau saling bertentangan</li><li>Pengujian konsistensi fisik seperti jarak tempuh dibanding waktu tempuh</li><li>Penugasan ulang pengecekan lapangan atau wawancara lanjutan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Celah informasi adalah bagian garis waktu di mana bukti yang tersedia belum cukup memastikan bagaimana satu peristiwa berlanjut ke peristiwa berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji kewajaran waktu-jarak: periksa apakah $v = d / \Delta t$ realistis untuk pergerakan manusia atau peralatan di area tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saksi menyebut ia berjalan $90\text{ m}$ dalam $15$ detik ($v = 6\text{ m/dtk}$). Kecepatan itu tidak wajar untuk jalan kaki normal ($1{,}2\text{--}1{,}5\text{ m/dtk}$), sehingga jam diverifikasi ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menguji konsistensi dasar kinematika untuk verifikasi fakta K3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus untuk dipakai pada bab berikutnya, "Mekanisme di balik pohon sebab". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjamin keandalan garis waktu sebelum memasuki analisis ICAM. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup celah informasi dengan asumsi pribadi supaya diagram tampak penuh.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Validasi kronologi bersama tim multidisiplin sebelum analisis</h3></summary>
+
+  <p><strong>Catatan:</strong> Mencapai kesepakatan fakta sebelum membahas faktor penyebab.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperoleh persetujuan bersama atas urutan kejadian sebelum masuk ke ICAM.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Rapat tinjauan kronologi berdurasi terfokus</li><li>Pengujian setiap titik dari tiga sudut: pekerja, supervisor, dan K3</li><li>Penguncian versi garis waktu rujukan untuk analisis Bab 8–13</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesepakatan fakta menghindarkan tim dari perdebatan solusi prematur di tengah sesi analisis penyebab.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ambang kesiapan analisis: seluruh kartu utama memiliki minimal $1$ rujukan bukti terverifikasi dan $0$ kontradiksi waktu besar yang belum ditandai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tim memeriksa $18$ kartu kronologi; $17$ kartu sudah berbukti ganda dan $1$ kartu minor diberi catatan keterbatasan data sebelum lanjut ke lokakarya ICAM.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengesahan laporan akhir manajemen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Membuka langsung tahap pengantar metode ICAM pada Bab 8. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompat ke penentuan tindakan korektif ketika urutan waktu kejadian masih diperdebatkan.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 8: Mekanisme di balik pohon sebab</h2></summary>
+<summary><h2>Bab 8: Pengantar Metode ICAM: Empat Kategori Faktor Penyebab</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pohon sebab dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pohon sebab; Penerapan pohon sebab pada kasus nyata; Batas keabsahan dan kegagalan model pohon sebab. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik pohon sebab sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memahami arsitektur analisis sistemik ICAM sebagai kerangka pengantar investigasi insiden K3.</p>
 
   <details>
-  <summary><h3>A. Pengertian pohon sebab dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Asal-usul dan tujuan ICAM dalam investigasi keselamatan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menempatkan ICAM sebagai turunan praktis model Reason.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian mekanisme di balik pohon sebab. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pohon sebab tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa ICAM efektif membimbing tim lintas disiplin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pohon sebab dalam mekanisme di balik pohon sebab</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Akar konseptual ICAM pada model kecelakaan organisasi James Reason</li><li>Empat prinsip inti: mencari sistem, berbasis fakta, fokus perbaikan, kolaboratif</li><li>Kesesuaian ICAM untuk industri manufaktur, energi, tambang, dan konstruksi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pohon sebab — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pohon sebab. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ICAM (<em>Incident Cause Analysis Method</em>) ialah metode analisis insiden terstruktur yang memetakan kegagalan dari pertahanan gagal hingga faktor organisasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Alur ICAM 5 fase: Data PEEPO $\rightarrow$ Kronologi $\rightarrow$ Klasifikasi 4 kategori faktor $\rightarrow$ Bagan ICAM $\rightarrow$ Rekomendasi tindakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Di sebuah pabrik perakitan, penggunaan ICAM membantu tim menemukan bahwa $4$ insiden serupa berakar pada perubahan prosedur lembur tanpa tinjauan risiko.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik pohon sebab dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan ICAM sebagai metodologi pengantar; tidak menggantikan alat 5 Why/fishbone (Buku 12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pohon sebab meletakkan bekal bagi seluruh rangkaian mekanisme di balik pohon sebab. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pohon sebab dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pohon sebab</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian mekanisme di balik pohon sebab. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pohon sebab dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik pohon sebab</li>
-    <li>Pokok hubungan dasar pohon sebab pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pohon sebab, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — pohon sebab — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pohon sebab. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pohon sebab.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pohon sebab, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pohon sebab yang memuat pohon sebab: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pohon sebab baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pohon sebab diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pohon sebab, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pohon sebab. Ruang subbab sebelumnya ("Pengertian pohon sebab dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pohon sebab pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pohon sebab dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pohon sebab pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem antropometri memakai persentil 5-95 populasi pekerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi peta jalan untuk Bab 9 sampai Bab 12. <em>Sumber:</em> Cause-X. <em>ICAM Incident Investigation</em>. https://www.cause-x.com/icam</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pohon sebab ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hierarki pengendalian: eliminasi sampai APD terakhir); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap ICAM sekadar formulir isian administratif tanpa lokakarya diskusi tim.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan pohon sebab pada kasus nyata</h3></summary>
+  <summary><h3>B. Gambaran umum empat kategori kontributor dalam ICAM</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan pertahanan absen/gagal, tindakan individu/tim, kondisi tugas/lingkungan, dan faktor organisasi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian mekanisme di balik pohon sebab. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pohon sebab — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengklasifikasikan temuan bukti ke empat lapisan ICAM secara tepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pohon sebab pada kasus nyata dalam mekanisme di balik pohon sebab</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Absent/Failed Defences sebagai penghalang terakhir yang ditembus bahaya</li><li>Individual/Team Actions sebagai kekeliruan atau pelanggaran di titik kerja</li><li>Task/Environmental Conditions dan Organisational Factors sebagai pendorong tersembunyi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pohon sebab, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (pohon sebab) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik pohon sebab umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ICAM memisahkan kegagalan langsung (pertahanan dan tindakan) dari kondisi laten yang mendorong munculnya kegagalan tersebut (kondisi tugas dan organisasi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pohon sebab.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pohon sebab, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Urutan klasifikasi: bergerak dari kanan (dampak &amp; pertahanan yang gagal) ke kiri (tindakan $\rightarrow$ kondisi tugas/lingkungan $\rightarrow$ faktor organisasi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pohon sebab yang memuat pohon sebab: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pohon sebab baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pohon sebab diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pohon sebab, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ketiadaan penutup mata pisau (Pertahanan gagal), tangan masuk saat mesin berjalan (Tindakan individu), alat pendorong rusak (Kondisi tugas), anggaran suku cadang ditunda (Organisasi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pohon sebab. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pohon sebab") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian tiap lapisan akan diuraikan penuh di Bab 9 hingga Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memberi gambaran besar sebelum pendalaman setiap kategori. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pohon sebab ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Meletakkan seluruh temuan di kotak tindakan individu sehingga kotak organisasi kosong.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pohon sebab</h3></summary>
+  <summary><h3>C. Membedakan kondisi lokal dengan faktor sistemik organisasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih ketajaman tim dalam melihat keputusan jauh dari lokasi kejadian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian mekanisme di balik pohon sebab. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pohon sebab — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguji apakah suatu temuan merupakan gejala sesaat atau hasil desain organisasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik pohon sebab</li>
-    <li>Pokok kegagalan model pohon sebab pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ciri kondisi lokal: terkait langsung dengan tugas dan ruang pada saat itu</li><li>Ciri faktor organisasi: kebijakan, penganggaran, pelatihan, manajemen perubahan</li><li>Teknik penelusuran satu tingkat di atas gejala lapangan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pohon sebab, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Faktor organisasi merupakan keputusan manajemen, alokasi sumber daya, atau struktur tata kelola yang menciptakan kondisi tidak aman di berbagai area kerja sekaligus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pohon sebab.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pohon sebab, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji sistemik: tanyakan apakah kondisi serupa juga dapat ditemukan pada lini kerja lain di bawah kebijakan manajemen yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pohon sebab yang memuat pohon sebab: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pohon sebab baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pohon sebab diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pohon sebab, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ketiadaan pelatihan operator untuk $1$ pekerja baru bersifat lokal; ketiadaan modul pelatihan bagi seluruh pekerja kontrak merupakan faktor organisasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pohon sebab. Ruang subbab sebelumnya ("Penerapan pohon sebab pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menilai struktur kepemilikan perusahaan atau strategi bisnis makro.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pohon sebab pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai pohon sebab</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian mekanisme di balik pohon sebab. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pohon sebab dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pohon sebab dalam mekanisme di balik pohon sebab</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pohon sebab. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pohon sebab") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pohon sebab dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat analisis mendalam di Bab 11 dan Bab 12. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pohon sebab, kekeliruan khas pembaca adalah tertukar antara pohon sebab dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berhenti di kondisi ruang kerja sempit tanpa memeriksa mengapa tata letak disetujui demikian.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pohon sebab</h3></summary>
+  <summary><h3>D. Menyusun kartu temuan kunci dari data PEEPO</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah tumpukan data mentah menjadi pernyataan kontributor yang ringkas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian mekanisme di balik pohon sebab. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pohon sebab — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menulis kartu faktor penyebab yang jelas, spesifik, dan berbasis bukti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pohon sebab dalam mekanisme di balik pohon sebab</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Kriteria kalimat kartu: satu fakta per kartu, bebas label menyalahkan</li><li>Menghubungkan setiap kartu kembali ke nomor bukti PEEPO</li><li>Mengelompokkan kartu duplikat tanpa menghilangkan nuansa penting</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pohon sebab, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — pohon sebab — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pohon sebab. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pernyataan kontributor yang baik menjelaskan secara konkret apa yang absen, gagal, atau tidak memadai dibanding standar acuan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pohon sebab.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pohon sebab, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pola tulis: <em>[Objek/Sistem] + [Kondisi/Kekurangan Terukur]</em> + rujukan kode bukti <code>[PEEPO-XX]</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pohon sebab yang memuat pohon sebab: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pohon sebab baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pohon sebab diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pohon sebab, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tulis Serah-terima shift malam tidak mencatat status katup B2 yang masih setengah terbuka [P-04], alih-alih kalimat samar komunikasi buruk.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pohon sebab. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pohon sebab") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyertakan rumor atau opini tanpa sumber bukti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi unit pembangun bagan ICAM pada subbab berikutnya. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan tiga masalah berbeda dalam satu kalimat panjang sehingga sulit diberi tindakan korektif.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam pohon sebab</h3></summary>
+  <summary><h3>E. Menghubungkan bagan ICAM dengan rekomendasi spesifik</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan setiap faktor penting memperoleh jawaban kontrol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian mekanisme di balik pohon sebab. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pohon sebab dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjamin keterlacakan langsung antara temuan dan tindakan perbaikan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pohon sebab dalam mekanisme di balik pohon sebab</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Kewajiban setiap pertahanan gagal dan faktor organisasi memiliki minimal satu tindakan</li><li>Menghindari rekomendasi generik seperti peringatan agar lebih berhati-hati</li><li>Prioritas rekomendasi yang menahan risiko pada lapis paling hulu</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pohon sebab) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik pohon sebab umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keterlacakan (<em>traceability</em>) berarti setiap tindakan korektif dapat ditunjuk balik ke kode faktor ICAM yang ingin diperbaiki.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rasio cakupan temuan: $K_{cakupan} = (N_{faktor\,tertangan} / N_{faktor\,kritis}) \times 100\%$; target wajib adalah $100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari $8$ faktor kritis pada bagan ICAM ($3$ pertahanan, $2$ kondisi tugas, $3$ organisasi), minimal $8$ paket kontrol terikat harus dirancang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pohon sebab. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rincian penyusunan CAPA dibahas tuntas pada Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik pohon sebab untuk dipakai pada bab berikutnya, "Model teoretis untuk pohon sebab". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pohon sebab dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghindari jurang antara hasil investigasi dan rencana aksi. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghasilkan bagan ICAM yang bagus tetapi rekomendasi akhirnya tetap hanya sosialisasi ulang SOP.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Batasan pengantar ICAM dan kapan memadukan alat lain</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjaga agar tim memilih perangkat seimbang sesuai skala peristiwa.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai kelebihan dan keterbatasan ICAM pada berbagai ukuran insiden.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Risiko beban berlebih bila memakai ICAM penuh untuk insiden sangat kecil</li><li>Pentingnya kompetensi fasilitator agar kategori tidak salah tempat</li><li>Integrasi ringkas dengan pohon sebab (Bab 13) untuk peristiwa bercabang</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode investigasi harus sebanding dengan potensi risiko: alat ringan untuk kasus sederhana dan ICAM terstruktur untuk kasus kompleks atau berpotensi tinggi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan efisiensi: insiden tingkat minimal–rendah cukup memakai analisis terstruktur singkat; tingkat sedang–tinggi memakai lokakarya ICAM penuh.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Luka gores kertas di kantor tidak membutuhkan lokakarya ICAM $6$ orang, sedangkan insiden hampir tertimpa beban crane $3$ ton wajib memakai ICAM penuh.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan detail 5 Why dan diagram tulang ikan ada di <strong>Buku 12</strong>.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup pengantar ICAM sebelum membedah lapisan pertahanan di Bab 9. <em>Sumber:</em> Cause-X. <em>ICAM Incident Investigation</em>. https://www.cause-x.com/icam</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ICAM secara mekanis tanpa memeriksa logika hubungan sebab-akibat antar kategori.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 9: Model teoretis untuk pohon sebab</h2></summary>
+<summary><h2>Bab 9: Identifikasi Pertahanan yang Gagal atau Absen dalam Model Keju Swiss</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme pohon sebab langkah demi langkah; Penerapan pohon sebab pada kasus nyata; Salah tafsir yang lazim mengenai pohon sebab; Pertanyaan terbuka terkait pohon sebab. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk pohon sebab sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memetakan seluruh penghalang risiko yang gagal mencegah bahaya mencapai pekerja atau aset.</p>
 
   <details>
-  <summary><h3>A. Mekanisme pohon sebab langkah demi langkah</h3></summary>
+  <summary><h3>A. Klasifikasi lima jenis pertahanan keselamatan industri</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengetahui ragam penghalang agar pencarian tim tidak berhenti pada APD.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian model teoretis untuk pohon sebab. Pada akhir subbab, pembaca sanggup membedakan pohon sebab dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pohon sebab.</p>
+  <p>Mengelompokkan pertahanan menjadi kesadaran, deteksi, kontrol, perlindungan, dan pelolosan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pohon sebab langkah demi langkah dalam model teoretis untuk pohon sebab</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pertahanan kesadaran (rambu, induksi, peta bahaya)</li><li>Pertahanan deteksi (sensor gas, alarm suhu, inspeksi visual)</li><li>Pertahanan kontrol, perlindungan fisik, dan pemulihan/evakuasi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dalam kerangka pertahanan berlapis, tidak ada satu pengaman yang sempurna; keselamatan dicapai melalui tumpang-tindih beberapa lapisan independen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Peluang lolos sederhana (ilustrasi independen): bila tiga pertahanan masing-masing berpeluang gagal $p_1, p_2, p_3$, maka $P_g = p_1 \cdot p_2 \cdot p_3$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dengan tiga lapisan independen berpeluang gagal $0{,}10$ tiap lapis, $P_g = 0{,}10^3 = 0{,}001$ ($0{,}1\%$). Jika satu lapisan dilepas, peluang gagal naik menjadi $1{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pohon sebab. Ruang subbab berikutnya ("Penerapan pohon sebab pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model perkalian independen hanya ilustrasi konseptual dan tidak menghitung kegagalan sebab bersama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pohon sebab meletakkan bekal bagi seluruh rangkaian model teoretis untuk pohon sebab. Ke depan, hasilnya diteruskan ke "Penerapan pohon sebab pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk pohon sebab dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar pembedaan pertahanan absen vs pertahanan gagal. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pohon sebab, kekeliruan khas pembaca adalah tertukar antara pohon sebab dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengandalkan APD sebagai satu-satunya pertahanan sambil membiarkan pelindung mesin dilepas.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan pohon sebab pada kasus nyata</h3></summary>
+  <summary><h3>B. Membedakan pertahanan yang gagal berfungsi dari yang absen</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperjelas pilihan tindakan korektif: memperbaiki atau membangun baru.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian model teoretis untuk pohon sebab. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pohon sebab tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memisahkan kerusakan kontrol eksisting dari ketiadaan kontrol sejak awal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pohon sebab pada kasus nyata dalam model teoretis untuk pohon sebab</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Ciri pertahanan gagal: tersedia di desain tetapi rusak, mati, atau tidak dipakai</li><li>Ciri pertahanan absen: seharusnya ada untuk bahaya tersebut tetapi belum pernah dipasang</li><li>Implikasi langsung terhadap anggaran CAPA dan tinjauan desain</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pohon sebab dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (pohon sebab) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pohon sebab umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pertahanan gagal menunjukkan kelemahan pemeliharaan atau kepatuhan, sedangkan pertahanan absen menunjukkan celah dalam identifikasi bahaya dan perancangan awal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pohon sebab bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pohon sebab dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Catat tiap baris audit pertahanan dengan status biner <code>[GAGAL]</code> atau <code>[ABSEN]</code> serta tingkat keterandalannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pohon sebab diambil kasus yang memuat pohon sebab, lalu pohon sebab dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pohon sebab dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pohon sebab harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Alarm mundur forklift yang kabelnya putus berstatus <em>gagal</em>; jalur pejalan kaki terpisah yang memang tidak pernah dibuat di gudang berstatus <em>absen</em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pohon sebab. Ruang subbab sebelumnya ("Mekanisme pohon sebab langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis fisika kerusakan sensor berada di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pohon sebab langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk pohon sebab dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan kegagalan lapisan akhir dengan tindakan kerja di Bab 10. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pohon sebab, kekeliruan khas pembaca adalah tertukar antara pohon sebab dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menuliskan tidak ada alarm padahal alarm sebenarnya terpasang tetapi dimatikan operator.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai pohon sebab</h3></summary>
+  <summary><h3>C. Mengenali lubang aktif dan kondisi laten pada tiap lapisan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana kesalahan kecil bertemu kelemahan lama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian model teoretis untuk pohon sebab. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pohon sebab dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan kombinasi kegagalan aktif dan laten pada irisan Model Keju Swiss.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pohon sebab dalam model teoretis untuk pohon sebab</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Definisi kegagalan aktif oleh pelaksana lini depan</li><li>Definisi kondisi laten yang tertidur lama dalam sistem</li><li>Mengapa perbaikan kondisi laten memberi perlindungan jangka panjang terbesar</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pohon sebab sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kondisi laten ialah cacat sistemik seperti prosedur usang, pelatihan minim, atau suku cadang standar rendah yang tetap tersembunyi hingga dipicu peristiwa tertentu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pohon sebab diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pohon sebab pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Model lintasan risiko: bahaya menembus seluruh lapisan ketika lubang aktif dan kondisi laten sejajar pada waktu yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pohon sebab dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pohon sebab, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pohon sebab yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pohon sebab dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pelindung motor dilepas untuk pembersihan (kegagalan aktif) bertemu kebijakan tanpa izin pelepasan pengaman dan jadwal inspeksi kosong (kondisi laten).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pohon sebab. Ruang subbab sebelumnya ("Penerapan pohon sebab pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan mendalam tentang kategori tindakan dibahas di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pohon sebab pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pohon sebab sebagai bahan mentahnya.</p>
+  <p>Menghubungkan metafora keju Swiss langsung ke bahasa investigasi harian. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pohon sebab rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk pohon sebab. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hierarki pengendalian: eliminasi sampai APD terakhir, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya menambal lubang aktif terbaru sambil membiarkan tiga kondisi laten di belakangnya tetap terbuka.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pohon sebab</h3></summary>
+  <summary><h3>D. Audit integritas pertahanan sebelum dan sesudah insiden</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengevaluasi pertahanan mana yang berhasil meredam dampak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian model teoretis untuk pohon sebab. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pohon sebab — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencatat pertahanan yang berfungsi baik agar tetap dipertahankan dan diapresiasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pohon sebab dalam model teoretis untuk pohon sebab</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Inventarisasi kontrol yang mencegah dampak lebih parah</li><li>Verifikasi apakah kontrol alternatif bekerja sesuai harapan</li><li>Pencatatan kekuatan sistem dalam laporan pembelajaran</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pohon sebab sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mencatat pertahanan yang berhasil membantu manajemen memahami investasi K3 mana yang terbukti efektif menyelamatkan pekerja di kondisi nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pohon sebab diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pohon sebab pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio keefektifan lapisan $E_{lap} = N_{berhasil\,menahan} / N_{total\,terpicu}$ selama pemeriksaan rangkaian insiden.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pohon sebab dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pohon sebab, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pohon sebab yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pohon sebab dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada kebocoran bahan kimia, dari $4$ lapisan perlindungan, sensor darurat dan pancuran mata bekerja baik ($2$ berhasil), sedangkan ventilasi dan prosedur isolasi gagal ($2$ gagal).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pohon sebab. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pohon sebab") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada evaluasi kualitatif dan penghitungan sederhana, bukan uji keandalan SIL.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pohon sebab", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pohon sebab sebagai bahan mentahnya.</p>
+  <p>Menutup lapisan pertahanan fisik/sistem sebelum beralih ke faktor manusia Bab 10. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hanya daftar kegagalan tanpa mendokumentasikan kontrol yang sukses menahan cedera lebih berat.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pohon sebab</h3></summary>
+  <summary><h3>E. Keterkaitan hierarki pengendalian dengan pemilihan pertahanan baru</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengutamakan rekayasa dibanding pengingat administratif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pohon sebab secara tepat dalam rangkaian model teoretis untuk pohon sebab. Pada akhir subbab, pembaca sanggup membedakan pohon sebab dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk pohon sebab.</p>
+  <p>Menguji setiap usulan pertahanan terhadap urutan hierarki pengendalian ISO 45001.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pohon sebab dalam model teoretis untuk pohon sebab</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Urutan eliminasi, substitusi, rekayasa, administratif, dan APD</li><li>Alasan pengamanan pasif lebih andal daripada ketergantungan pada kewaspadaan</li><li>Menghitung penurunan paparan setelah penggantian lapisan kontrol</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pohon sebab sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pohon sebab — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pohon sebab, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hierarki pengendalian mengurutkan strategi pengurangan risiko dari yang paling andal menghilangkan bahaya hingga yang paling bergantung pada perilaku manusia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pohon sebab diringkas oleh pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pohon sebab pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Skor kekuatan kontrol internal ($1\text{--}5$): Eliminasi $=5$, Substitusi $=4$, Rekayasa $=3$, Administratif $=2$, APD $=1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pohon sebab dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pohon sebab, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pohon sebab yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pohon sebab dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengganti pembersihan manual silinder berputar dengan alat pengikis berpegangan panjang bernilai $3$ (rekayasa), lebih kuat dibanding stiker peringatan bernilai $2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pohon sebab. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pohon sebab") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjadi pengantar bagi prioritas CAPA yang dirinci di Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pohon sebab" sebagai bekal masuk; tanpa bekal itu, pohon sebab kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk pohon sebab untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada pembelajaran organisasi". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pohon sebab sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 9 dan mengarahkan fokus ke tindakan individu/tim pada Bab 10. <em>Sumber:</em> ISO 45001:2018, Klausul 8.1.2 (Hierarki Pengendalian) dan 8.1.3 (Manajemen Perubahan).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengusulkan pemakaian helm lebih rapat untuk bahaya beban jatuh yang sebenarnya dapat dihilangkan.</p>
+
+  </details>
+
+</details>
+<details>
+<summary><h2>Bab 10: Tindakan Individu dan Tim: Kekeliruan versus Pelanggaran</h2></summary>
+
+<p><strong>Catatan:</strong> Membedakan slip, lapse, mistake, dan pelanggaran menurut klasifikasi kesalahan manusia Reason.</p>
+
+  <details>
+  <summary><h3>A. Pembedaan slip dan lapse sebagai kegagalan eksekusi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami kesalahan tak sengaja akibat perhatian teralih atau lupa langkah.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi slip dan lapse tanpa menyalahkan niat pekerja.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Slip terjadi ketika tindakan fisik melenceng dari niat yang benar</li><li>Lapse terjadi ketika urutan langkah atau pemeriksaan terlewat karena lupa</li><li>Faktor pemicu umum: interupsi, kelelahan, dan kemiripan tombol kontrol</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Slip adalah kekeliruan pelaksanaan aksi otomatis, sedangkan lapse adalah kegagalan mengingat langkah yang sudah diketahui dalam rencana kerja yang benar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji awal niat: jika rencana kerja pekerja sudah benar tetapi eksekusinya meleset $\rightarrow$ slip atau lapse.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Operator bermaksud menekan sakelar hijau Pompa A tetapi menekan sakelar hijau Pompa B yang bersebelahan dan tak diberi pemisah warna (slip).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas neuropsikologi klinis gangguan memori.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Membuka pemetaan mistake berbasis aturan dan pengetahuan. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memberi pelatihan ulang teori SOP untuk kesalahan desain tombol yang mudah tertukar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mistake berbasis aturan dan berbasis pengetahuan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menelaah situasi ketika pekerja merencanakan langkah keliru karena menilai kondisi salah.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan kesalahan penerapan aturan rutin dari kesalahan di situasi baru.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Rule-based mistake saat aturan baik dipakai di situasi yang keliru</li><li>Knowledge-based mistake saat operator menghadapi kondisi darurat tanpa SOP</li><li>Pengaruh alarm menyesatkan dan informasi panel yang kurang jelas</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Mistake</em> terjadi ketika rencana tindakan memang keliru sejak awal meskipun eksekusi fisiknya berjalan sesuai niat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pohon klasifikasi singkat: Niat tepat? (Tidak $\rightarrow$ cek aturan tersedia? Ya = rule-based mistake; Tidak = knowledge-based mistake).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Teknisi mengira bunyi alarm tekanan tinggi disebabkan sensor rusak seperti minggu lalu, lalu menutup alarm tanpa membuang tekanan aktual.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengkaji desain antarmuka SCADA tingkat lanjut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan perbandingan dengan pelanggaran prosedur di subbab berikut. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan kesalahan diagnosis dalam situasi darurat dengan ketidakpatuhan disengaja.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pelanggaran rutin, situasional, dan pengecualian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis mengapa aturan sering dilewati tanpa niat mencelakakan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali pendorong sistem di balik pelanggaran prosedur sehari-hari.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pelanggaran rutin akibat jalan pintas yang dinormalisasi kelompok</li><li>Pelanggaran situasional karena alat tak memadai atau tenggat tak masuk akal</li><li>Pelanggaran luar biasa saat menghadapi kejadian langka yang memaksa improvisasi</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelanggaran berbeda dari kekeliruan karena adanya deviasi sadar dari aturan tertulis, namun mayoritas pelanggaran industri bukan sabotase melainkan upaya menyelesaikan kerja.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung rasio deviasi teramati $r_{dev} = N_{langkah\,dilewati} / N_{langkah\,total}$ pada observasi tugas sejenis.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari $12$ pengamatan pembersihan mesin, $9$ kali pekerja melewatkan penguncian katup karena gembok hanya tersedia $2$ unit ($r_{dev} = 75\%$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sabotase kriminal berada di luar cakupan buku dan diserahkan ke penegak hukum.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menekankan pentingnya meninjau kondisi tugas pada Bab 11. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghukum pekerja terakhir yang ketahuan memakai jalan pintas padahal praktik itu sudah berlangsung tahunan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Dinamika komunikasi tim dan serah-terima shift</h3></summary>
+
+  <p><strong>Catatan:</strong> Menangkap celah informasi saat pekerjaan berpindah tangan antar regu.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendiagnosis kegagalan koordinasi antar pekerja, pengawas, dan kontraktor.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Kehilangan konteks status isolasi peralatan saat pergantian shift</li><li>Asumsi diam-diam antar peran dalam pekerjaan simultan (SIMOPS)</li><li>Pentingnya konfirmasi balik verbal (<em>read-back</em>) pada perintah kritis</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kegagalan komunikasi tim terjadi ketika informasi keselamatan kritis tidak tersampaikan, salah ditafsirkan, atau tidak dikonfirmasi sebelum tindakan dijalankan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Protokol komunikasi 3 arah: Pengirim menyatakan pesan $\rightarrow$ Penerima mengulang angka/lokasi $\rightarrow$ Pengirim mengonfirmasi tepat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pesan matikan jalur tiga terdengar sebagai jalur lima di area bising $88\text{ dB}$; tanpa konfirmasi balik, jalur aktif terhenti mendadak.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas protokol radio penerbangan atau maritim.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan perilaku individu dalam tim ke faktor ergonomi di Bab 11. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan pesan suara singkat atau catatan lepas tanpa verifikasi penerima.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Uji keputusan adil untuk tindakan individu dan tim</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan konsistensi penanganan hasil investigasi di manajemen.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan pohon keputusan sederhana setelah jenis tindakan teridentifikasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pemisahan respons: perbaiki sistem, pembinaan, atau tindakan disipliner proporsional</li><li>Uji apakah pekerja memiliki pilihan aman yang benar-benar tersedia</li><li>Menghindari penulisan rekomendasi bernada hukuman dalam laporan teknis</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Alat bantu uji keputusan menuntun manajemen memilih respons yang selaras dengan jenis kesalahan sehingga budaya pelaporan tetap terjaga.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur 3 pertanyaan: (1) Niat merusak? (2) Sengaja abaikan risiko tanpa tekanan sistem? (3) Rekan setara mungkin bertindak sama?</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila jawaban pertanyaan 1 dan 2 adalah tidak dan pertanyaan 3 adalah ya, respons diarahkan ke perbaikan sistem kerja, bukan sanksi individu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Keputusan ketenagakerjaan akhir berada di kewenangan HR dan manajemen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 sebelum mendalami pemicu lingkungan dan tugas pada Bab 11. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur rekomendasi sanksi HR langsung di dalam dokumen teknis investigasi ICAM.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 10: Parameter penentu dan sensitivitasnya pada pembelajaran organisasi</h2></summary>
+<summary><h2>Bab 11: Faktor Lingkungan dan Tugas Kerja yang Memicu Kesalahan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui mekanisme pembelajaran organisasi langkah demi langkah; Bukti, data, dan contoh pendukung pembelajaran organisasi; Batas keabsahan dan kegagalan model pembelajaran organisasi; Salah tafsir yang lazim mengenai pembelajaran organisasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada pembelajaran organisasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menganalisis kondisi lokal tempat kerja yang memperbesar peluang kekeliruan maupun jalan pintas.</p>
 
   <details>
-  <summary><h3>A. Mekanisme pembelajaran organisasi langkah demi langkah</h3></summary>
+  <summary><h3>A. Beban kerja kognitif, gangguan, dan multitasking</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan bagaimana perhatian manusia mudah terpecah saat tugas menumpuk.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Pada akhir subbab, pembaca sanggup membedakan pembelajaran organisasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi.</p>
+  <p>Mengidentifikasi kondisi beban mental berlebih di lokasi insiden.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pembelajaran organisasi langkah demi langkah dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Dampak interupsi radio, alarm simultan, dan pergantian prioritas mendadak</li><li>Batas fokus saat mengawasi beberapa panel kerja secara bersamaan</li><li>Strategi zona bebas gangguan untuk tugas berisiko tinggi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembelajaran organisasi dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (pembelajaran organisasi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada pembelajaran organisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Beban kognitif berlebih terjadi ketika tuntutan pemrosesan informasi dari tugas dan lingkungan melampaui kapasitas perhatian operator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembelajaran organisasi bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembelajaran organisasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Frekuensi interupsi $I_f = N_{interupsi} / T_{tugas}$ (kejadian per jam) selama rekonstruksi kondisi sebelum insiden.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pembelajaran organisasi diambil kasus yang memuat pembelajaran organisasi, lalu pembelajaran organisasi dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembelajaran organisasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembelajaran organisasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat mengunci isolasi listrik selama $30$ menit, teknisi menerima $6$ panggilan radio ($I_f = 12$ interupsi/jam), meningkatkan risiko langkah terlewat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengukuran EEG atau ergonomi kognitif laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembelajaran organisasi meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pembelajaran organisasi dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Beriringan dengan faktor kelelahan fisik pada subbab berikutnya. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pembelajaran organisasi, kekeliruan khas pembaca adalah tertukar antara pembelajaran organisasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap pekerja tetap fokus sempurna meski dibanjiri interupsi terus-menerus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pembelajaran organisasi</h3></summary>
+  <summary><h3>B. Kelelahan kerja, jadwal shift malam, dan waktu pemulihan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menilai peran ritme sirkadian dan akumulasi kurang tidur dalam insiden.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembelajaran organisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengumpulkan indikator objektif potensi kelelahan tanpa berspekulasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pembelajaran organisasi pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Jendela kerentanan kantuk pada shift dini hari (sekitar $02{,}00\text{--}05{,}00$)</li><li>Akumulasi jam lembur dan jeda istirahat antar shift kurang dari $11$ jam</li><li>Pembedaan tugas monoton versus tugas berbeban fisik berat</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembelajaran organisasi dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kelelahan (<em>fatigue</em>) menurunkan kecepatan reaksi, kewaspadaan situasional, dan ketelitian pengambilan keputusan pada pekerjaan berisiko.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembelajaran organisasi bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembelajaran organisasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selisih jam istirahat antar shift $\Delta t_{rest} = t_{mulai\,baru} - t_{selesai\,lama}$ dibanding batas minimum kebijakan pabrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada pembelajaran organisasi diambil kasus yang memuat pembelajaran organisasi, lalu pembelajaran organisasi dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembelajaran organisasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembelajaran organisasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pekerja pulang pukul $23{,}00$ lalu masuk kembali pukul $07{,}00$ sehingga $\Delta t_{rest} = 8$ jam, di bawah standar pemulihan $11$ jam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pembelajaran organisasi langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendiagnosis gangguan tidur medis seperti sleep apnea.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pembelajaran organisasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada pembelajaran organisasi dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembelajaran organisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi</li>
-    <li>Pokok kegagalan model pembelajaran organisasi pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pembelajaran organisasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembelajaran organisasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pembelajaran organisasi dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pembelajaran organisasi") dan subbab berikutnya ("Pertanyaan terbuka terkait pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
+  <p>Menyambung ke aspek kondisi fisik ruang kerja di subbab berikutnya. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembelajaran organisasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis kelelahan sebagai penyebab utama hanya karena insiden terjadi malam hari tanpa cek jam kerja.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait pembelajaran organisasi</h3></summary>
+  <summary><h3>C. Pencahayaan, kebisingan, suhu, dan ergonomi stasiun kerja</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengaitkan besaran fisik lingkungan dengan kinerja aman pekerja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembelajaran organisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi kesesuaian lingkungan kerja aktual terhadap tuntutan visual dan fisik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pembelajaran organisasi dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Silau, bayangan, atau gelap lokal pada titik inspeksi dan label kontrol</li><li>Kebisingan yang menutupi suara peringatan atau alarm mundur</li><li>Posisi jangkauan tuas, postur membungkuk, dan beban angkat manual</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembelajaran organisasi, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kondisi ergonomi yang buruk memaksa pekerja mengambil postur kompensasi atau bekerja tanpa pandangan jelas terhadap zona bahaya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembelajaran organisasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembelajaran organisasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selisih keterdengaran $\Delta L = L_{alarm} - L_{latar}$, idealnya bernilai positif jelas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada pembelajaran organisasi yang memuat pembelajaran organisasi: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada pembelajaran organisasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembelajaran organisasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembelajaran organisasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Area kompresor memiliki $L_{latar} = 89\text{ dBA}$ sementara alarm lokal $86\text{ dBA}$ ($\Delta L = -3\text{ dBA}$), sehingga peringatan tenggelam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pembelajaran organisasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rancangan pencahayaan dan ergonomi detail mengacu pada buku ergonomi terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembelajaran organisasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pembelajaran organisasi dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pembelajaran organisasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pembelajaran organisasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Pada akhir subbab, pembaca sanggup membedakan pembelajaran organisasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pembelajaran organisasi dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — pembelajaran organisasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada pembelajaran organisasi untuk dipakai pada bab berikutnya, "Pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
+  <p>Menjadi pelengkap penilaian kesesuaian peralatan dan label. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembelajaran organisasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada pembelajaran organisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyakit akibat kerja dari pajanan berulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan keluhan silau atau suara bising karena dianggap bagian biasa dari pabrik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kualitas prosedur, rambu, dan desain alat di titik kerja</h3></summary>
+
+  <p><strong>Catatan:</strong> Menguji apakah alat dan instruksi membantu atau justru menjebak pekerja.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menemukan ambiguitas label, SOP terlalu panjang, atau alat yang tak cocok.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Label katup dan tombol yang mirip, pudar, atau tanpa kode warna</li><li>Langkah SOP yang sulit dibaca saat memakai APD atau dalam ruangan remang</li><li>Penggunaan alat darurat improvisasi akibat alat baku rusak</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kondisi pemicu kesalahan muncul ketika desain kontrol, simbol, atau dokumen melanggar ekspektasi pengguna sehingga mudah salah baca.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist keterpakaian titik kerja: (1) Terlihat jelas; (2) Tak ambigu; (3) Sesuai urutan gerak; (4) Memakai satuan seragam.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua tuas hidrolik berjarak $10\text{ cm}$ berwarna sama tanpa label arah buka/tutup menyebabkan kesalahan gerak saat ruang berdebu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pemrograman HMI atau standar desain grafis komersial.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengarah ke tekanan produksi dan pengawasan sebagai pendorong di subbab akhir. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menempel lebih banyak stiker peringatan pada panel yang sudah terlalu padat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Tekanan produksi, normalisasi deviasi, dan ketersediaan suku cadang</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana target waktu mendorong pekerja memilih jalan pintas.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali sinyal konflik nyata antara kecepatan produksi dan keselamatan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Target harian yang memaksa penundaan inspeksi atau perbaikan kecil</li><li>Normalisasi deviasi ketika jalan pintas lama tidak langsung berakibat cedera</li><li>Dampak keterlambatan suku cadang terhadap penggunaan alat sementara</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Normalisasi deviasi ialah proses bertahap di mana pelanggaran kecil terhadap standar diterima sebagai cara kerja biasa karena belum pernah memicu kecelakaan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lama kondisi tak standar berlangsung $T_{laten}$ (hari/pekan) sejak penyimpangan pertama hingga insiden terjadi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penutup samping mesin hilang selama $45$ hari ($T_{laten} = 45$ hari) tanpa henti operasi sementara hingga akhirnya terjadi kontak lengan pekerja.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menganalisis kebijakan rantai pasok global di luar pemeliharaan lokal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan transisi langsung menuju akar sistemik organisasi pada Bab 12. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangkal adanya tekanan jadwal karena manajemen tidak pernah memerintahkan melanggar K3 secara tertulis.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 11: Pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</h2></summary>
+<summary><h2>Bab 12: Faktor Organisasi dan Akar Keputusan Sistemik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan kedudukannya dalam bab ini; Mekanisme alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan langkah demi langkah; Bukti, data, dan contoh pendukung alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan; Penerapan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengangkat temuan lapangan ke level kebijakan, pengawasan, manajemen perubahan, dan sumber daya.</p>
 
   <details>
-  <summary><h3>A. Pengertian alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Peran kepemimpinan, prioritas anggaran, dan alokasi sumber daya</h3></summary>
 
+  <p><strong>Catatan:</strong> Menelusuri bagaimana keputusan tingkat atas membentuk kondisi kerja harian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghubungkan kekurangan peralatan atau personel di lapangan dengan kebijakan organisasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</li>
-    <li>Pokok dan kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Penundaan perawatan preventif dan suku cadang kritis akibat efisiensi biaya</li><li>Ketidakseimbangan beban kerja terhadap jumlah personel terlatih</li><li>Keteladanan pimpinan dalam menghentikan pekerjaan tidak aman</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Faktor sumber daya mencakup ketersediaan waktu, tenaga kompeten, peralatan layak, dan anggaran pemeliharaan agar pekerjaan berjalan aman.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rasio pemenuhan perintah kerja keselamatan: $R_{WO} = WO_{selesai\,tepat\,waktu} / WO_{K3\,jatuh\,tempo} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan diambil kasus yang memuat alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lalu alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dikerjakan mengikuti pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari $20$ perintah kerja perbaikan pengaman bulan lalu, hanya $9$ yang selesai tepat waktu ($R_{WO} = 45\%$), menunjukkan penumpukan risiko laten.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas laporan laba rugi atau tata kelola keuangan korporasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan meletakkan bekal bagi seluruh rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Ke depan, hasilnya diteruskan ke "Mekanisme alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</li>
-    <li>Pokok langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan diambil kasus yang memuat alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lalu alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Pengertian alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyambung ke kelemahan sistem pelatihan dan manajemen perubahan. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, kekeliruan khas pembaca adalah tertukar antara alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghindari penulisan faktor organisasi karena khawatir menyinggung manajemen senior.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>B. Sistem pelatihan, verifikasi kompetensi, dan pengelolaan kontraktor</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan sekadar hadir di kelas dengan kemampuan bekerja aman di lapangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Pada akhir subbab, pembaca sanggup membedakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan.</p>
+  <p>Menilai kecukupan program induksi, pelatihan ulang, dan pengawasan pihak ketiga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Perbedaan daftar hadir pelatihan dan uji kompetensi praktik</li><li>Kesenjangan pengawasan antara karyawan tetap dan pekerja kontraktor</li><li>Ketiadaan pendampingan bagi operator baru di bulan pertama</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Verifikasi kompetensi membuktikan pekerja memahami bahaya tugasnya dan mampu mengoperasikan pengaman, bukan hanya menandatangani absensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rasio pekerja terverifikasi di area berisiko: $K_{area} = N_{lulus\,praktik} / N_{total\,bertugas} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan diambil kasus yang memuat alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lalu alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari $8$ teknisi kontraktor di area panas, $5$ memiliki sertifikat praktik sah sedangkan $3$ hanya ikut induksi slide ($K_{area} = 62{,}5\%$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Mekanisme alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan langkah demi langkah") dan subbab berikutnya ("Penerapan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak merancang silabus pelatihan teknis spesifik mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan pakem penyakit akibat kerja dari pajanan berulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</li>
-    <li>Pokok pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan sebagai bahan mentahnya.</p>
+  <p>Melengkapi evaluasi prosedur perubahan operasional di subbab berikut. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antropometri memakai persentil 5-95 populasi pekerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap tanda tangan daftar hadir induksi otomatis membuktikan kompetensi keselamatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>C. Celah manajemen perubahan (Management of Change)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendeteksi risiko baru yang muncul saat mesin, bahan, atau jadwal diubah tanpa kajian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa apakah perubahan teknis maupun non-teknis melalui tinjauan K3.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Perubahan alat, resep bahan, kecepatan lini, dan struktur shift</li><li>Tinjauan dampak bahaya sementara sebelum perubahan dijalankan</li><li>Pembaruan dokumen SOP dan pelatihan setelah perubahan disahkan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Manajemen perubahan (MOC) sesuai ISO 45001 Klausul 8.1.3 memastikan perubahan terencana atau sementara tidak menciptakan bahaya baru tak terkendali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Audit perubahan: hitung persentase perubahan aktif yang memiliki catatan penilaian risiko tertulis sebelum implementasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan yang memuat alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kecepatan konveyor dinaikkan dari $18\text{ m/mnt}$ menjadi $24\text{ m/mnt}$ ($+33{,}3\%$) tanpa kajian jarak henti darurat dan tanpa MOC.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas manajemen perubahan perangkat lunak TI.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berdampingan dengan efektivitas audit dan pemantauan internal. <em>Sumber:</em> ISO 45001:2018, Klausul 8.1.2 (Hierarki Pengendalian) dan 8.1.3 (Manajemen Perubahan).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAB kebisingan 85 dBA untuk 8 jam kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menerapkan MOC hanya untuk proyek besar dan melewatkan modifikasi kecil harian di bengkel.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>D. Kegagalan komunikasi lintas unit dan sistem pemantauan risiko</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan mengapa sinyal peringatan awal sering berhenti di tengah struktur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi mengapa audit rutin atau laporan near-miss gagal memicu aksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Pola pelaporan berjenjang yang menyaring kabar buruk sebelum sampai ke puncak</li><li>Inspeksi rutin yang berubah menjadi centang daftar tanpa verifikasi fisik</li><li>Keterputusan antara temuan pemeliharaan, K3, dan jadwal produksi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan) diurai lebih dulu, sebab kekeliruan pada pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kebutaan organisasi terjadi ketika indikator yang dilaporkan hanya menonjolkan keberhasilan sementara tren bahaya operasional tidak ditindaklanjuti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rata-rata usia temuan audit terbuka: $A_{avg} = (\sum \text{hari terbuka}) / N_{temuan\,terbuka}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan diambil kasus yang memuat alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lalu alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebanyak $10$ temuan inspeksi pengaman lantai memiliki rata-rata usia terbuka $74$ hari tanpa penanggung jawab eksekusi jelas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan") dan subbab berikutnya ("Sintesis sementara mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada alur komunikasi keselamatan internal pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan peralihan dari kategori ICAM ke pohon sebab pada Bab 13. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, kekeliruan khas pembaca adalah tertukar antara alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menambah formulir audit baru ketika masalah sebenarnya terletak pada tindak lanjut temuan lama.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</h3></summary>
+  <summary><h3>E. Menyusun ringkasan faktor organisasi yang dapat ditindaklanjuti</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari pernyataan organisasi yang terlalu abstrak atau tak bisa diukur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan secara tepat dalam rangkaian pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merumuskan kalimat faktor organisasi yang spesifik, adil, dan terkait langsung ke bukti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Menghindari kata kabur seperti budaya keselamatan lemah</li><li>Menunjuk proses manajemen spesifik yang perlu diperbaiki</li><li>Menautkan setiap faktor organisasi ke indikator pemantauan pasca perbaikan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Faktor organisasi yang baik menamakan proses tata kelola yang bolong (misal MOC, pemeliharaan pengaman, verifikasi kontraktor) sehingga jelas perbaikannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Format kalimat: <em>[Proses Manajemen] + [Celah Spesifik Terbukti] + [Dampak ke Kondisi Kerja]</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan yang memuat alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan: diketahui dan ditanyakan ditulis lebih dulu, pakem hierarki pengendalian: eliminasi sampai APD terakhir diterapkan pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tulis Proses MOC tidak mencakup perubahan kecepatan konveyor sehingga penyesuaian $+33{,}3\%$ berjalan tanpa uji jarak henti.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup seluruh 4 kategori ICAM sebelum masuk ke pemodelan kausalitas Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan" sebagai bekal masuk; tanpa bekal itu, alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: alat RCA 5 Why/fishbone ada di Buku 12 (Rekayasa Terapan dan untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi masukan hulu bagi penyusunan pohon sebab (causal tree) pada Bab 13. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kritik umum tanpa menunjuk mekanisme sistem manajemen mana yang harus diubah.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 12: Besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</h2></summary>
+<summary><h2>Bab 13: Penyusunan Pohon Sebab (Causal Tree) untuk Peristiwa Kompleks</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar investigasi insiden dan near-miss: metodologi pengantar (ICAM; Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM; Penerapan investigasi insiden dan near-miss: metodologi pengantar (ICAM pada kasus nyata; Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merangkai sebab dan kondisi yang terbukti ke dalam diagram bercabang dengan uji logika ketat.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>A. Struktur dasar pohon sebab dan arah pembacaan</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan kejadian akhir di puncak menuju sebab-sebab di bawah atau kiri.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok investigasi insiden tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membangun diagram sebab bercabang yang membedakan syarat cukup dan syarat perlu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok hubungan dasar investigasi insiden pada subbab ini</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Penempatan kejadian puncak (cedera atau near-miss utama)</li><li>Cabang fakta langsung yang bekerja bersama memicu kejadian</li><li>Perbedaan struktur pohon sebab bercabang dari rantai tunggal sederhana</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pohon sebab (<em>causal tree</em>) memetakan hubungan kausal bercabang antar fakta yang harus hadir bersama atau bergantian untuk menghasilkan insiden.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Notasi gerbang logika sederhana: <code>DAN</code> bila seluruh sebab wajib hadir bersama, <code>ATAU</code> bila salah satu saja cukup memicu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Cedera semburan uap terjadi akibat gerbang <code>DAN</code>: katup bocor, pekerja berada di lintasan semburan, dan pelindung flensa absen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan perhitungan probabilitas kuantitatif Fault Tree Analysis (FTA) lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, investigasi insiden dan near-miss: metodologi pengantar (ICAM meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem penyakit akibat kerja dari pajanan berulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Mengintegrasikan kartu temuan dari kronologi Bab 7 dan ICAM Bab 8–12. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada investigasi insiden dan near-miss: metodologi pengantar (ICAM rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antropometri memakai persentil 5-95 populasi pekerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuat daftar linier tunggal sehingga kontribusi sistem yang paralel terhapus.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>B. Aturan penulisan simpul fakta dan larangan lompatan logika</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga setiap kotak tetap konkret, tunggal, dan berlandaskan bukti.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghindari pernyataan berbau opini atau penghilangan mata rantai penting.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung investigasi insiden pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Satu simpul memuat satu kondisi atau kejadian terukur</li><li>Kewajiban memeriksa bukti sebelum menggambar panah penghubung</li><li>Merangkai alur penghubung tanpa melompati tahapan fisik penting</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lompatan logika terjadi ketika diagram langsung menarik panah dari keputusan anggaran ke cedera jari tanpa menjelaskan kondisi tugas dan pertahanan di antaranya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji panah kausalitas: baca setiap sambungan sebagai kalimat Karena $X$ terjadi, maka $Y$ terjadi tanpa kata hilang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jangan hubungkan langsung jadwal padat $\rightarrow$ terjepit; sisipkan simpul perantara penguncian mesin dilewati dan sakelar interlock nonaktif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Penerapan investigasi insiden dan near-miss: metodologi pengantar (ICAM pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan diagram tulang ikan dasar (Buku 12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan investigasi insiden dan near-miss: metodologi pengantar (ICAM pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan investigasi insiden dan near-miss: metodologi pengantar (ICAM pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil investigasi insiden dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan investigasi insiden dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah investigasi insiden dan near-miss: metodologi pengantar (ICAM, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Unsur istilah yang menyusunnya (investigasi insiden; near-miss: metodologi pengantar (ICAM) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks investigasi insiden dan near-miss: metodologi pengantar (ICAM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM yang memuat investigasi insiden: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada investigasi insiden diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan penerapan uji ketercukupan dan keperluan pada subbab berikutnya. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada investigasi insiden dan near-miss: metodologi pengantar (ICAM ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMK3 menurut PP 50/2012 untuk perusahaan berisiko); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memasukkan penyebab spekulatif bertanda mungkin tanpa bukti pendukung lapangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>C. Uji logika perlu (necessary) dan cukup (sufficient)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan pohon sebab benar-benar menangkap seluruh penyebab yang relevan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguji setiap cabang pohon menggunakan pertanyaan balik sistematis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai investigasi insiden dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Uji perlu: jika sebab $X$ dihilangkan, apakah akibat $Y$ tetap terjadi?</li><li>Uji cukup: jika semua sebab di bawah $Y$ hadir, apakah $Y$ pasti terjadi?</li><li>Menambah cabang yang terlewat ketika uji cukup belum terpenuhi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: investigasi insiden dan near-miss: metodologi pengantar (ICAM dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji perlu-cukup mencegah tim berhenti terlalu dini maupun memasukkan fakta yang sebenarnya tidak memengaruhi terjadinya insiden.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada investigasi insiden dan near-miss: metodologi pengantar (ICAM bertumpu pada pakem kelompok ini: hierarki pengendalian: eliminasi sampai APD terakhir. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika $X$ tidak ada dan $Y$ tetap terjadi, maka $X$ bukan sebab perlu tunggal. Bila $\{X_1, X_2\}$ hadir namun $Y$ belum tentu terjadi, tambahkan syarat $X_3$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM diambil kasus yang memuat investigasi insiden, lalu investigasi insiden dan near-miss: metodologi pengantar (ICAM dikerjakan mengikuti pakem NAB kebisingan 85 dBA untuk 8 jam kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data investigasi insiden dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga investigasi insiden dan near-miss: metodologi pengantar (ICAM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Oli di lantai tidak otomatis menjatuhkan orang; dibutuhkan syarat tambahan yaitu jalur dilalui pekerja dan daya cengkeram sepatu rendah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Penerapan investigasi insiden dan near-miss: metodologi pengantar (ICAM pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Digunakan sebagai uji logika kualitatif dalam investigasi K3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan investigasi insiden dan near-miss: metodologi pengantar (ICAM pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan pakem antropometri memakai persentil 5-95 populasi pekerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menentukan batas kapan penelusuran cabang ke hulu layak dihentikan. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, kekeliruan khas pembaca adalah tertukar antara investigasi insiden dan near-miss: metodologi pengantar (ICAM, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berhenti pada satu sebab favorit tim meski uji cukup jelas menunjukkan ada syarat lain yang hilang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>D. Menentukan titik henti yang tepat pada setiap cabang pohon</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyeimbangkan kedalaman analisis agar praktis dan tetap menyentuh kendali organisasi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengidentifikasi simpul akar yang masih berada di dalam kendali perusahaan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait investigasi insiden dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Berhenti ketika sebab sudah di luar kendali organisasi atau tidak relevan lagi</li><li>Pastikan setiap cabang kunci mencapai simpul yang bisa diberi CAPA spesifik</li><li>Mencatat batas informasi jika ada bukti teknis yang belum tersedia</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah investigasi insiden dan near-miss: metodologi pengantar (ICAM, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Titik henti analisis tercapai saat sebuah simpul merepresentasikan kegagalan proses manajemen atau desain kerja yang dapat diubah secara konkret.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks investigasi insiden dan near-miss: metodologi pengantar (ICAM.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek 3 kriteria titik henti: (1) Dalam kendali organisasi; (2) Dapat diberi tindakan terukur; (3) Perbaikannya menekan risiko di area lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM yang memuat investigasi insiden: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada investigasi insiden diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Berhenti pada tidak ada jadwal inspeksi berkala penutup sabuk di CMMS sudah tepat karena dapat diperbaiki langsung oleh manajemen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Simpul teknis metalurgi dirujuk ke laporan <strong>Buku 13</strong>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem penyakit akibat kerja dari pajanan berulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pemetaan simpul akar langsung ke daftar CAPA Bab 14. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti di tingkat gejala lapangan karena enggan memeriksa proses pengawasan atau anggaran.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>E. Menyederhanakan pohon sebab untuk paparan manajemen</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah papan kerja besar menjadi ringkasan satu halaman yang mudah dibaca.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok investigasi insiden tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyajikan pohon sebab akhir yang jernih, terlabel kode, dan siap ditindaklanjuti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang investigasi insiden dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pengkodean setiap simpul akar ($R1, R2, \dots$) agar terhubung ke tabel CAPA</li><li>Penandaan visual simpul faktor organisasi vs pertahanan gagal</li><li>Lampiran bukti rujukan singkat untuk tiap cabang utama</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: investigasi insiden dan near-miss: metodologi pengantar (ICAM dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ringkasan eksekutif pohon sebab menyaring kerumitan catatan kerja menjadi jalur logika utama tanpa menghilangkan keterlacakan bukti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada investigasi insiden dan near-miss: metodologi pengantar (ICAM bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Batas keterbacaan visual: tampilkan $12\text{--}18$ simpul utama per halaman ringkasan; pindahkan sub-detail minor ke lampiran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM diambil kasus yang memuat investigasi insiden, lalu investigasi insiden dan near-miss: metodologi pengantar (ICAM dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data investigasi insiden dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga investigasi insiden dan near-miss: metodologi pengantar (ICAM harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari $34$ simpul hasil diskusi, tim merangkum $15$ simpul kritis dengan $5$ akar berkode <code>R1</code>–<code>R5</code> untuk direktur pabrik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perangkat lunak CAD berbayar untuk penggambaran diagram.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup tahap analisis penyebab dan membuka perumusan CAPA pada Bab 14. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil investigasi insiden dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam investigasi insiden dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada investigasi insiden dan near-miss: metodologi pengantar (ICAM untuk dipakai pada bab berikutnya, "Pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempel foto papan tulis buram penuh coretan sebagai laporan resmi investigasi.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 13: Pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h2></summary>
+<summary><h2>Bab 14: Perumusan Tindakan Korektif dan Pencegahan (CAPA) yang Terukur</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]); Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]); Perbandingan dengan pendekatan lain dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menerjemahkan seluruh temuan akar menjadi rencana aksi spesifik, berpemilik, bertenggat, dan terverifikasi.</p>
 
   <details>
-  <summary><h3>A. Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Perbedaan koreksi segera, tindakan korektif, dan tindakan pencegahan</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan organisasi tidak berhenti pada perbaikan sementara di satu titik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memisahkan penambalan cepat dari perubahan sistem yang mencegah terulangnya kejadian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Koreksi segera (<em>containment</em>) untuk menahan bahaya aktif saat ini</li><li>Tindakan korektif menghapus akar penyebab peristiwa yang sudah terjadi</li><li>Tindakan pencegahan melindungi lini serupa sebelum kejadian muncul</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tindakan korektif menyasar penyebab ketidaksesuaian sesuai ISO 45001 Klausul 10.2, sedangkan perbaikan lintas area mencegah pengulangan sistemik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setiap akar $R_i$ dipasangkan dengan: (1) Koreksi cepat $\le 48$ jam; (2) Tindakan sistemik permanen berdasar hierarki pengendalian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pelindung sabuk hilang: hentikan mesin sementara (koreksi), pasang interlock pintu (korektif), dan audit $12$ konveyor lain (pencegahan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup manajemen proyek konstruksi besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) meletakkan bekal bagi seluruh rangkaian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Pokok hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diambil kasus yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar penyusunan kriteria kualitas CAPA pada subbab berikut. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), kekeliruan khas pembaca adalah tertukar antara pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup laporan CAPA hanya dengan koreksi segera tanpa menyentuh penyebab sistemik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
+  <summary><h3>B. Menerapkan prinsip SMART dan penentuan pemilik tunggal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghilangkan kalimat aksi yang menggantung tanpa ukuran keberhasilan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Pada akhir subbab, pembaca sanggup membedakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
+  <p>Menulis tiap butir CAPA dengan target, penanggung jawab, dan bukti penyelesaian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Kriteria spesifik, terukur, dapat dicapai, relevan, dan bertenggat waktu</li><li>Satu nama penanggung jawab tunggal (bukan nama departemen umum)</li><li>Definisi bukti penutupan seperti foto terpasang, berita uji, atau SOP terbit</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penanggung jawab tunggal memastikan kejelasan akuntabilitas eksekusi sehingga tindak lanjut tidak saling lempar antar unit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Format baris CAPA: <code>[Kode Akar]</code> | <code>[Tindakan Konkret]</code> | <code>[Hierarki]</code> | <code>[PIC]</code> | <code>[Tenggat]</code> | <code>[Bukti]</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pasang $6$ lampu LED tahan debu di Lorong C hingga tingkat ukur $\ge 200$ lux oleh penanggung jawab Facility paling lambat 15 Januari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengatur remunerasi atau sistem penilaian KPI individu HR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem NAB kebisingan 85 dBA untuk 8 jam kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga mutu rencana sebelum masuk ke evaluasi hierarki dan biaya. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis PIC sebagai seluruh supervisor yang praktis berarti tidak ada yang bertanggung jawab.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
+  <summary><h3>C. Uji kelayakan, biaya, dan prioritas berdasarkan hierarki pengendalian</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan tindakan terkuat diprioritaskan tanpa membebani sistem secara tidak realistis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Pada akhir subbab, pembaca sanggup membedakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
+  <p>Memilih kombinasi kontrol berdaya lindung tinggi yang dapat dieksekusi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Preferensi rekayasa dibanding pengingat administratif dan APD</li><li>Pemeriksaan apakah kontrol baru menciptakan bahaya sekunder baru</li><li>Pembagian tindakan bertahap: jangka pendek, menengah, dan panjang</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengendalian baru wajib melalui tinjauan dampak agar upaya menghilangkan satu bahaya tidak memunculkan hambatan ergonomi atau bahaya mekanis baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Utamakan level hierarki tinggi (Eliminasi/Substitusi/Rekayasa) untuk setiap risiko berpotensi tinggi sebelum mengandalkan APD.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diambil kasus yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pasang saluran drainase dan kisi anti-selip (Rekayasa) di jalur keluar kompresor alih-alih sekadar menambah rambu peringatan lantai licin.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") dan subbab berikutnya ("Sintesis sementara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis penganggaran modal (CapEx) rinci dibahas di disiplin manajemen proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi penentuan tenggat realistis dan verifikasi efektivitas. <em>Sumber:</em> ISO 45001:2018, Klausul 8.1.2 (Hierarki Pengendalian) dan 8.1.3 (Manajemen Perubahan).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mendesain pengaman yang sangat merepotkan sehingga memicu pekerja melepasnya kembali.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
+  <summary><h3>D. Pelacakan kemajuan dan aturan eskalasi CAPA terlambat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga disiplin penyelesaian agar temuan tidak mengendap di spreadsheet.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Pada akhir subbab, pembaca sanggup membedakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
+  <p>Menetapkan irama tinjauan status dan mekanisme peringatan keterlambatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Status standar: Terbuka, Berjalan, Menunggu Verifikasi, Ditutup Efektif</li><li>Persentase ketepatan waktu penutupan (<em>on-time closure</em>)</li><li>Eskalasi otomatis ke manajer bila melewati tenggat tanpa izin perubahan</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CAPA dianggap selesai hanya setelah bukti fisik terverifikasi di lapangan, bukan ketika penanggung jawab menyatakan sudah selesai lewat surel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tingkat penutupan tepat waktu: $OTC = (N_{selesai\,\le\,tenggat} / N_{jatuh\,tempo}) \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dari $16$ tindakan CAPA jatuh tempo bulan ini, $12$ diverifikasi tepat waktu ($OTC = 75{,}0\%$) dan $4$ masuk eskalasi mingguan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mewajibkan perangkat lunak tertentu; spreadsheet terkontrol pun memadai.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai bahan mentahnya.</p>
+  <p>Menjadi syarat menuju audit efektivitas pasca implementasi. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup otomatis butir CAPA hanya berdasarkan klaim lisan tanpa pengecekan lapangan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Verifikasi efektivitas pasca implementasi (30–90 hari)</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan apakah kontrol yang dipasang benar-benar bekerja dalam operasi harian.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merancang inspeksi ulang beberapa minggu setelah penutupan CAPA.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Uji pengamatan apakah kontrol tetap dipakai dan tidak dilewati pekerja</li><li>Pemeriksaan apakah insiden atau near-miss serupa benar-benar berhenti</li><li>Pencatatan penyesuaian jika efektivitas di bawah harapan</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi efektivitas menilai hasil nyata perubahan pada risiko lapangan dalam rentang $30\text{--}90$ hari setelah tindakan dijalankan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist efektivitas: kontrol utuh dan aktif, tiada bahaya baru, operator paham cara pakai, dan nol pengulangan kejadian.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Enam puluh hari setelah pemasangan interlock pintu, auditor memeriksa $5$ mesin pada shift malam untuk memastikan tidak ada sensor diganjal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup audit sertifikasi eksternal berkala.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan keberhasilan CAPA dengan laporan wajib dan pembelajaran Bab 15–17. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap proyek selesai begitu alat baru dipasang tanpa mengecek apakah benar-benar dipakai.</p>
+
+  </details>
+
+</details>
+<details>
+<summary><h2>Bab 15: Pelaporan Insiden Wajib: Regulasi Indonesia dan Acuan Internasional</h2></summary>
+
+<p><strong>Catatan:</strong> Menjamin kepatuhan tenggat waktu dan isi laporan resmi kecelakaan kerja kepada otoritas.</p>
+
+  <details>
+  <summary><h3>A. Kewajiban lapor kecelakaan kerja di Indonesia (UU 1/1970 dan Permenaker 03/1998)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami tenggat waktu hukum nasional untuk pelaporan tertulis kepada pengawas ketenagakerjaan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengetahui siapa yang wajib melapor, kepada siapa, dan dalam batas waktu berapa jam.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Mandat Pasal 11 UU No. 1 Tahun 1970 bagi pengurus tempat kerja</li><li>Batas waktu pelaporan $2 \times 24$ jam sejak kecelakaan terjadi sesuai Permenaker 03/MEN/1998</li><li>Isi pokok laporan awal: identitas, kronologi singkat, sifat cedera, dan tindakan awal</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelaporan wajib ialah kewajiban administratif pengurus perusahaan menyampaikan peristiwa kecelakaan kerja kepada instansi ketenagakerjaan setempat sesuai formulir resmi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batas akhir pelaporan Indonesia: $t_{batas} = t_{kejadian} + 48\text{ jam}$ ($2 \times 24$ jam).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kecelakaan terjadi Senin pukul $14{,}30$ WIB. Laporan tertulis wajib sudah disampaikan paling lambat Rabu pukul $14{,}30$ WIB.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembelaan hukum atau proses persidangan bila terjadi sengketa pidana.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi perbandingan dengan standar pelaporan cepat internasional di subbab berikut. <em>Sumber:</em> UU No. 1 Tahun 1970 Pasal 11 &amp; Permenaker No. 03/MEN/1998. https://jdih.kemnaker.go.id/asset/data_puu/1998Permenaker003.pdf</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu seluruh investigasi ICAM selesai dua minggu sebelum mengirim laporan awal wajib.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Acuan internasional pelaporan cepat OSHA 29 CFR 1904.39</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengenal batas waktu pelaporan ketat untuk kasus fatalitas dan cedera berat.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan ambang 8 jam dan 24 jam pada standar OSHA sebagai acuan pabrik multinasional.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Batas $8$ jam untuk kematian akibat kerja (<em>fatality</em>)</li><li>Batas $24$ jam untuk rawat inap, amputasi, atau kehilangan mata</li><li>Perbedaan kewajiban pelaporan cepat dengan pencatatan log tahunan cedera</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>OSHA 29 CFR 1904.39 menetapkan pelaporan langsung kepada otoritas keselamatan AS untuk peristiwa cedera ekstrem agar pemeriksaan dapat segera dimulai.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ambang waktu OSHA: fatalitas $\le 8\text{ jam}$; rawat inap/amputasi/kehilangan mata $\le 24\text{ jam}$ sejak kejadian diketahui.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika amputasi jari akibat mesin pres diketahui pukul $08{,}00$, pemberitahuan wajib dilakukan paling lambat pukul $08{,}00$ keesokan harinya ($24$ jam).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku sebagai yurisdiksi AS atau acuan korporasi multinasional; tidak menggantikan regulasi Indonesia.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengarah pada kejelasan definisi pelaporan internal versus eksternal. <em>Sumber:</em> OSHA 29 CFR 1904.39. https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tenggat $24$ jam hanya dihitung hari kerja sehingga melewatkan akhir pekan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Daftar periksa data wajib dalam formulir laporan insiden awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjaga konsistensi fakta sejak laporan menit pertama sampai laporan akhir.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun ringkasan awal yang faktual, bebas spekulasi, dan siap dikirim.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Tanggal, jam, lokasi tepat, departemen, dan aktivitas yang sedang dilakukan</li><li>Uraian singkat urutan kejadian tanpa menuduh atau menyimpulkan penyebab akar</li><li>Status penanganan medis, isolasi area, serta nama kontak perusahaan</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan awal insiden bertujuan memberi informasi dasar terverifikasi kepada manajemen dan regulator, bukan menggantikan analisis akar penyebab.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji mutu 4 unsur: Apa yang terjadi, Di mana, Kapan, dan Apa tindakan pengamanan segera yang sudah diambil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Laporan awal mencantumkan luka sayat tangan kanan saat mengganti pisau pemotong pada Lini 2 pukul $09{,}15$, area telah diisolasi dan korban dirawat di klinik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memuat data diagnosis medis rahasia untuk distribusi luas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga konsistensi saat berlanjut ke mekanisme koordinasi pemeriksaan eksternal. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan dugaan penyebab mentah sebagai fakta resmi dalam laporan regulator.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Koordinasi dengan pengawas eksternal dan kesiapan dokumen</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan keterbukaan dan kerapian berkas saat inspeksi berlangsung.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyiapkan paket dokumen investigasi yang rapi dan mudah ditelusuri.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Penunjukan satu juru bicara teknis perusahaan untuk koordinasi kunjungan</li><li>Penyusunan indeks berkas: kronologi, foto, pelatihan, izin kerja, dan CAPA</li><li>Pencatatan tindak lanjut resmi atas arahan atau rekomendasi pengawas</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesiapan dokumen mencerminkan integritas tata kelola K3 perusahaan serta mempercepat penutupan temuan pemeriksaan eksternal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Indeks kelengkapan paket audit: $D_{siap} = N_{dokumen\,tersedia} / N_{dokumen\,wajib} \times 100\%$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari $10$ dokumen inti yang diminta pengawas, $10$ tersusun dalam satu map bernomor ($D_{siap} = 100\%$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pendampingan litigasi oleh penasihat hukum.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Beriringan dengan perlindungan privasi dan retensi arsip pada subbab penutup. <em>Sumber:</em> UU No. 1 Tahun 1970 Pasal 11 &amp; Permenaker No. 03/MEN/1998. https://jdih.kemnaker.go.id/asset/data_puu/1998Permenaker003.pdf</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan dokumen terpisah-pisah dengan versi berbeda antar unit kerja.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kerahasiaan data pekerja, retensi arsip, dan etika publikasi internal</h3></summary>
+
+  <p><strong>Catatan:</strong> Melindungi martabat korban sambil tetap membuka pelajaran bagi seluruh tim.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memisahkan arsip lengkap terbatas dari buletin pembelajaran anonim.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Anonimisasi nama, foto wajah, dan identitas pribadi pada buletin pabrik</li><li>Pengaturan akses terbatas untuk catatan medis dan berita wawancara asli</li><li>Penetapan masa simpan arsip sesuai ketentuan hukum dan kebijakan ISO</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Anonimisasi menjaga keamanan psikologis korban dan saksi sehingga pembelajaran keselamatan dapat disebarluaskan tanpa mempermalukan individu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dua tingkat dokumen: (1) Berkas master lengkap (akses terbatas K3/manajemen); (2) Lembar pelajaran 1 halaman (terbuka, tanpa nama).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Buletin bulanan menulis operator Lini 2 dan menampilkan foto posisi pengaman mesin tanpa memperlihatkan wajah atau nomor pegawai korban.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguraikan ketentuan hukum perlindungan data pribadi lintas negara secara mendalam.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 dan menjadi pijakan menuju pengolahan indikator K3 pada Bab 16. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membagikan foto luka korban di grup pesan karyawan untuk efek kejut.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 14: Batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</h2></summary>
+<summary><h2>Bab 16: Indikator Kinerja K3 dan Analisis Tren Insiden</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM; Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM; Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM; Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengubah catatan insiden dan near-miss menjadi informasi statistik yang bermakna bagi pencegahan.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>A. Indikator reaktif standar: TRIR, DART, dan LTIFR</h3></summary>
 
+  <p><strong>Catatan:</strong> Memahami perbedaan penyebut jam kerja agar tidak salah membandingkan antar pabrik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Pada akhir subbab, pembaca sanggup membedakan investigasi insiden dari near-miss: metodologi pengantar (ICAM dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM.</p>
+  <p>Menghitung TRIR, DART, dan LTIFR dengan basis jam kerja eksposur yang benar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung investigasi insiden pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>TRIR dan DART memakai pengali standar $200.000$ jam kerja (OSHA)</li><li>LTIFR memakai pengali standar $1.000.000$ jam kerja</li><li>Bahaya mencampur angka berbasis $200.000$ dan $1.000.000$ dalam satu grafik</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Laju frekuensi menormalisasi jumlah insiden terhadap total jam kerja orang agar perbandingan antar periode dan ukuran pabrik menjadi adil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>$\text{TRIR} = \frac{N_{tercatat} \times 200.000}{H_{kerja}}$; $\text{DART} = \frac{N_{DART} \times 200.000}{H_{kerja}}$; $\text{LTIFR} = \frac{N_{LTI} \times 1.000.000}{H_{kerja}}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pabrik mencatat $500.000$ jam kerja setahun, $6$ kasus tercatat, $3$ kasus DART, dan $2$ kasus LTI: $\text{TRIR} = (6 \times 200.000)/500.000 = 2{,}40$; $\text{DART} = 1{,}20$; $\text{LTIFR} = (2 \times 1.000.000)/500.000 = 4{,}00$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi rinci jenis cedera yang masuk log mengacu pada regulasi setempat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, investigasi insiden dan near-miss: metodologi pengantar (ICAM meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Menjadi tolok ukur kuantitatif sebelum memperkenalkan indikator proaktif. <em>Sumber:</em> Safetylitics. <em>TRIR vs LTIFR vs DART</em>. https://safetylitics.com/blog/trir-vs-ltifr-vs-dart</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan TRIR pabrik lokal dengan LTIFR korporat tanpa menyamakan basis pengali.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>B. Indikator proaktif: partisipasi near-miss dan kesehatan CAPA</h3></summary>
 
+  <p><strong>Catatan:</strong> Memantau kekuatan pencegahan sebelum cedera benar-benar terjadi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyeimbangkan metrik masa lalu dengan indikator tindakan nyata saat ini.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok kegagalan model investigasi insiden pada subbab ini</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Laju pelaporan dan kecepatan tindak lanjut near-miss</li><li>Persentase penutupan CAPA tepat waktu dan lulus uji efektivitas</li><li>Kepatuhan verifikasi lapangan terhadap kontrol kritis risiko tinggi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Unsur istilah yang menyusunnya (investigasi insiden; near-miss: metodologi pengantar (ICAM) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Indikator proaktif (<em>leading indicator</em>) mengukur kualitas aktivitas pencegahan harian yang dapat dikendalikan manajemen sebelum kecelakaan muncul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rasio tindak lanjut near-miss: $R_{NM} = N_{ditindak} / N_{dilaporkan} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika $45$ dari $50$ laporan near-miss telah ditindaklanjuti bulan ini, $R_{NM} = 90{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak merancang sistem insentif bonus finansial berbasis angka cedera nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Melengkapi pembacaan grafik tren kuartalan di subbab berikutnya. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memberi hadiah bagi tim yang melaporkan nol near-miss karena justru mematikan peringatan dini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>C. Analisis tren Pareto berdasarkan lokasi, tugas, dan kategori ICAM</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan fokus perbaikan terbesar dari pola kumulatif insiden.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengelompokkan faktor penyebab paling sering muncul menggunakan prinsip Pareto.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang investigasi insiden dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pengkodean konsisten seluruh laporan ke kategori ICAM utama</li><li>Identifikasi tiga jenis bahaya atau unit penyumbang terbesar</li><li>Pemisahan tren musiman seperti puncak produksi akhir tahun</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — investigasi insiden; near-miss: metodologi pengantar (ICAM — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Analisis Pareto mengurutkan kategori masalah dari frekuensi atau potensi tertinggi agar sumber daya perbaikan tertuju ke area berdampak besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Persentase kontribusi kategori: $P_i = (n_i / \sum n_k) \times 100\%$, diurutkan menurun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dari $40$ temuan ICAM setahun, celah pengaman fisik $16$ kasus ($40\%$), prosedur tak mutakhir $12$ kasus ($30\%$), sisanya $12$ kasus ($30\%$); dua kategori teratas menyumbang $70\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji hipotesis statistik lanjutan atau regresi multivariat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Menjadi bahan baku rapat tinjauan tren kuartalan bersama manajemen. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah definisi kategori setiap kuartal sehingga tren antar tahun tidak dapat dibandingkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>D. Waspada bias pelaporan dan jebakan angka cedera nol</h3></summary>
 
+  <p><strong>Catatan:</strong> Memahami mengapa penurunan angka tidak selalu berarti penurunan risiko.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai investigasi insiden — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendeteksi gejala penyembunyian insiden ringan di laporan statistik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam investigasi insiden dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Tanda <em>under-reporting</em>: cedera medis nihil tapi kerusakan alat meningkat</li><li>Mengapa variasi kecil pada pabrik kecil sering berupa fluktuasi acak</li><li>Menyandingkan angka cedera dengan jumlah temuan berpotensi tinggi (HiPo)</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — investigasi insiden; near-miss: metodologi pengantar (ICAM — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bias pelaporan muncul ketika tekanan target membuat pekerja ragu melapor atau membuat cedera ringan diklasifikasi ulang secara tak tepat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji konsistensi sederhana: bandingkan rasio laporan P3K terhadap klaim medis dan kerusakan properti dari waktu ke waktu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila TRIR turun ke $0{,}0$ tetapi jumlah klaim P3K melonjak dari $10$ menjadi $28$ dalam kuartal yang sama, tim perlu memeriksa ketepatan klasifikasi dan iklim lapor.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM") dan subbab berikutnya ("Sintesis sementara mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi praktis pengelola K3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Menyambung ke komunikasi pelajaran lintas lini pada Bab 17. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merayakan turunnya angka TRIR sebagai bukti tuntasnya bahaya fatal di area kerja.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai investigasi insiden dan near-miss: metodologi pengantar (ICAM</h3></summary>
+  <summary><h3>E. Menyusun ringkasan visual tren K3 untuk tinjauan bulanan</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengemas metrik secara jujur, padat, dan memicu keputusan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan investigasi insiden dan near-miss: metodologi pengantar (ICAM secara tepat dalam rangkaian batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok investigasi insiden tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merancang satu halaman dasbor investigasi yang memadukan angka dan konteks.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai investigasi insiden dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM</li>
-    <li>Pokok near-miss: metodologi pengantar (ICAM pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Tiga grafik utama: tren laju insiden, status CAPA terbuka, dan sebaran kategori</li><li>Menambahkan satu kotak pelajaran utama dari insiden berpotensi tinggi terbaru</li><li>Menghindari penumpukan warna mencolok tanpa arti ambang jelas</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (investigasi insiden; near-miss: metodologi pengantar (ICAM) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dasbor K3 yang efektif menjawab tiga hal: di mana tren membaik, di mana risiko masih terbuka, dan keputusan apa yang dibutuhkan bulan ini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur investigasi insiden dan near-miss: metodologi pengantar (ICAM diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi investigasi insiden dan near-miss: metodologi pengantar (ICAM pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Batasi tampilan puncak ke $3\text{--}5$ indikator inti agar pimpinan tidak kehilangan fokus pada item berisiko tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus investigasi insiden dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada investigasi insiden dan near-miss: metodologi pengantar (ICAM, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data investigasi insiden yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu slide bulanan memadukan nilai TRIR ($2{,}40$), laju penutupan CAPA ($88\%$), dan daftar $2$ temuan HiPo yang butuh keputusan anggaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemrograman alat visualisasi BI eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam investigasi insiden dan near-miss: metodologi pengantar (ICAM" sebagai bekal masuk; tanpa bekal itu, investigasi insiden dan near-miss: metodologi pengantar (ICAM kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang investigasi insiden dan near-miss: metodologi pengantar (ICAM untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan umpan balik ke manajemen". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil investigasi insiden dan near-miss: metodologi pengantar (ICAM sebagai bahan mentahnya.</p>
+  <p>Menutup analisis statistik dan membuka mekanisme pembelajaran organisasi pada Bab 17. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menampilkan puluhan tabel angka mentah tanpa satu pun sorotan tindakan prioritas.</p>
 
   </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 15: Contoh penerapan gagasan umpan balik ke manajemen</h2></summary>
+<summary><h2>Bab 17: Pembelajaran Organisasi, Distribusi Pelajaran, dan Pencegahan Pengulangan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar umpan balik ke manajemen; Penerapan umpan balik ke manajemen pada kasus nyata; Batas keabsahan dan kegagalan model umpan balik ke manajemen; Salah tafsir yang lazim mengenai umpan balik ke manajemen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan umpan balik ke manajemen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memastikan hasil investigasi benar-benar mengubah cara kerja di seluruh lini, bukan berakhir di arsip.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar umpan balik ke manajemen</h3></summary>
+  <summary><h3>A. Merancang lembar Safety Alert satu halaman yang efektif</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan pelajaran inti agar mudah dibaca dalam dua menit oleh pekerja lapangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan balik ke manajemen secara tepat dalam rangkaian contoh penerapan gagasan umpan balik ke manajemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok umpan balik ke manajemen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun buletin pelajaran insiden yang jelas, visual, dan tak menyalahkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan umpan balik ke manajemen</li>
-    <li>Pokok hubungan dasar umpan balik ke manajemen pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Lima blok wajib: apa yang terjadi, mengapa penting, gambar skema, kontrol kunci, pertanyaan diskusi</li><li>Bahasa lugas bebas istilah birokratis dan tanpa identitas pribadi korban</li><li>Distribusi merata ke seluruh shift termasuk kontraktor baru</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah umpan balik ke manajemen, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — umpan balik ke manajemen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan umpan balik ke manajemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>Safety Alert</em> ialah ringkasan operasional satu halaman yang menerjemahkan hasil investigasi teknis menjadi kewaspadaan praktis bagi regu kerja.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks umpan balik ke manajemen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada umpan balik ke manajemen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Target keterbacaan: maksimal $250\text{--}300$ kata disertai $1$ ilustrasi bersih yang menunjukkan kondisi bahaya dan posisi pengaman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan umpan balik ke manajemen yang memuat umpan balik ke manajemen: diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada umpan balik ke manajemen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada umpan balik ke manajemen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada umpan balik ke manajemen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Lembar alert tentang bahaya terjepit konveyor menampilkan panah jarak aman, status interlock, dan $3$ pertanyaan cek mandiri untuk briefing shift pagi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan umpan balik ke manajemen. Ruang subbab berikutnya ("Penerapan umpan balik ke manajemen pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memuat berita acara lengkap atau rincian medis korban.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, umpan balik ke manajemen meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan umpan balik ke manajemen. Ke depan, hasilnya diteruskan ke "Penerapan umpan balik ke manajemen pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi bahan bakar utama sesi briefing tim di subbab berikut. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada umpan balik ke manajemen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyakit akibat kerja dari pajanan berulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membagikan laporan investigasi setebal $30$ halaman lalu berharap seluruh operator membacanya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan umpan balik ke manajemen pada kasus nyata</h3></summary>
+  <summary><h3>B. Menghidupkan diskusi pelajaran di Toolbox Talk lintas shift</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah pembacaan satu arah menjadi percakapan dua arah tentang risiko nyata.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan balik ke manajemen secara tepat dalam rangkaian contoh penerapan gagasan umpan balik ke manajemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok umpan balik ke manajemen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memfasilitasi diskusi $10$ menit yang menggali apakah bahaya serupa ada di area sendiri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan umpan balik ke manajemen pada kasus nyata dalam contoh penerapan gagasan umpan balik ke manajemen</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Mengajak pekerja menjawab apakah situasi serupa mungkin terjadi di lini mereka</li><li>Mencatat masukan praktis pekerja untuk perbaikan alat atau SOP</li><li>Menghindari ceramah menyalahkan yang membuat peserta diam</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: umpan balik ke manajemen dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Istilah penyusunnya — umpan balik ke manajemen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan umpan balik ke manajemen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pembelajaran aktif terjadi saat pekerja menghubungkan cerita insiden dari unit lain dengan rutinitas kerja mereka sendiri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada umpan balik ke manajemen bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal umpan balik ke manajemen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Alur $10$ menit: $2$ menit cerita fakta, $5$ menit tanya-jawab kondisi area sendiri, $3$ menit kesepakatan satu tindakan jaga hari ini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan umpan balik ke manajemen diambil kasus yang memuat umpan balik ke manajemen, lalu umpan balik ke manajemen dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data umpan balik ke manajemen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga umpan balik ke manajemen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Setelah membaca alert jatuh dari tangga lipat di Gudang A, regu Gudang B menemukan $1$ tangga mereka memiliki kaki karet aus dan langsung mengkarantinanya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan umpan balik ke manajemen. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar umpan balik ke manajemen") dan subbab berikutnya ("Batas keabsahan dan kegagalan model umpan balik ke manajemen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan pelatihan keterampilan teknis bersertifikat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar umpan balik ke manajemen" sebagai bekal masuk; tanpa bekal itu, umpan balik ke manajemen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model umpan balik ke manajemen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan umpan balik ke manajemen dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat replikasi perbaikan lintas unit (horizontal deployment). <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada umpan balik ke manajemen, kekeliruan khas pembaca adalah tertukar antara umpan balik ke manajemen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyuruh peserta sekadar menandatangani lembar sosialisasi tanpa diskusi sedikit pun.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model umpan balik ke manajemen</h3></summary>
+  <summary><h3>C. Penyebaran perbaikan horizontal (horizontal deployment) antar unit</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencegah kecelakaan identik muncul di mesin kembar pada gedung sebelah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan balik ke manajemen secara tepat dalam rangkaian contoh penerapan gagasan umpan balik ke manajemen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok umpan balik ke manajemen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan area atau proses serupa yang berpotensi memiliki celah yang sama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan umpan balik ke manajemen</li>
-    <li>Pokok kegagalan model umpan balik ke manajemen pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Daftar aset atau lini produksi sejenis di seluruh fasilitas</li><li>Inspeksi cepat lintas unit berdasarkan temuan pertahanan gagal</li><li>Pembaruan serentak pada standar desain dan SOP induk</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah umpan balik ke manajemen, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — umpan balik ke manajemen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan umpan balik ke manajemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Penyebaran horizontal (<em>look-across</em>) memverifikasi apakah kondisi laten yang ditemukan di satu lokasi juga hadir di unit lain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hierarki pengendalian: eliminasi sampai APD terakhir. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks umpan balik ke manajemen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada umpan balik ke manajemen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Persentase cakupan replikasi: $H_{dep} = N_{unit\,terverifikasi} / N_{unit\,sejenis} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan umpan balik ke manajemen yang memuat umpan balik ke manajemen: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada umpan balik ke manajemen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada umpan balik ke manajemen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada umpan balik ke manajemen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Setelah katup bypass tanpa label memicu insiden di Line 1, inspeksi label dilakukan pada $8$ lini serupa dan mencapai $H_{dep} = 100\%$ dalam $14$ hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan umpan balik ke manajemen. Ruang subbab sebelumnya ("Penerapan umpan balik ke manajemen pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai umpan balik ke manajemen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup audit vendor eksternal di luar fasilitas perusahaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan umpan balik ke manajemen pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, umpan balik ke manajemen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai umpan balik ke manajemen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai umpan balik ke manajemen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan balik ke manajemen secara tepat dalam rangkaian contoh penerapan gagasan umpan balik ke manajemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai umpan balik ke manajemen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai umpan balik ke manajemen dalam contoh penerapan gagasan umpan balik ke manajemen</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: umpan balik ke manajemen dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Unsur istilah yang menyusunnya (umpan balik ke manajemen) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan umpan balik ke manajemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada umpan balik ke manajemen bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal umpan balik ke manajemen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan umpan balik ke manajemen diambil kasus yang memuat umpan balik ke manajemen, lalu umpan balik ke manajemen dikerjakan mengikuti pakem NAB kebisingan 85 dBA untuk 8 jam kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data umpan balik ke manajemen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga umpan balik ke manajemen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan umpan balik ke manajemen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model umpan balik ke manajemen") dan subbab berikutnya ("Pertanyaan terbuka terkait umpan balik ke manajemen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model umpan balik ke manajemen" sebagai bekal masuk; tanpa bekal itu, umpan balik ke manajemen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait umpan balik ke manajemen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan umpan balik ke manajemen dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar penyimpanan memori organisasi jangka panjang. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada umpan balik ke manajemen, kekeliruan khas pembaca adalah tertukar antara umpan balik ke manajemen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya memperbaiki mesin yang sudah menelan korban sambil membiarkan lima mesin kembar tetap berisiko.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait umpan balik ke manajemen</h3></summary>
+  <summary><h3>D. Membangun basis data pelajaran dan indeks pencarian insiden</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga pengetahuan tetap hidup meski pergantian karyawan terus terjadi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan balik ke manajemen secara tepat dalam rangkaian contoh penerapan gagasan umpan balik ke manajemen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai umpan balik ke manajemen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengorganisasi riwayat insiden dan CAPA agar mudah dicari berdasarkan jenis bahaya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait umpan balik ke manajemen dalam contoh penerapan gagasan umpan balik ke manajemen</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Tag kata kunci: jenis energi, tugas, alat, kategori ICAM, dan lokasi</li><li>Kewajiban meninjau arsip sebelum memulai pekerjaan non-rutin serupa</li><li>Ringkasan tahunan lima pelajaran terpenting untuk induksi karyawan baru</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: umpan balik ke manajemen dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — umpan balik ke manajemen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan umpan balik ke manajemen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Memori organisasi mencegah perusahaan membayar dua kali untuk pelajaran keselamatan yang sama akibat kehilangan catatan lama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada umpan balik ke manajemen bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal umpan balik ke manajemen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Struktur indeks minimal: <code>[Tahun]</code> | <code>[Jenis Energi]</code> | <code>[Tugas]</code> | <code>[Akar Sistem]</code> | <code>[Kontrol Kunci]</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan umpan balik ke manajemen diambil kasus yang memuat umpan balik ke manajemen, lalu umpan balik ke manajemen dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data umpan balik ke manajemen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga umpan balik ke manajemen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebelum merawat pompa uap, teknisi mencari tag <em>uap bertekanan</em> dan menemukan $2$ insiden serupa $3$ tahun lalu beserta daftar titik isolasi kritisnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan umpan balik ke manajemen. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai umpan balik ke manajemen") dan subbab berikutnya ("Sejarah singkat pemahaman tentang umpan balik ke manajemen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas arsitektur basis data TI skala enterprise.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai umpan balik ke manajemen" sebagai bekal masuk; tanpa bekal itu, umpan balik ke manajemen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang umpan balik ke manajemen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan umpan balik ke manajemen dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi peran pimpinan dalam peninjauan tata kelola pada Bab 18. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan seluruh PDF laporan dalam satu folder acak dengan nama file tanpa konteks.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang umpan balik ke manajemen</h3></summary>
+  <summary><h3>E. Mengukur apakah pembelajaran benar-benar mengubah perilaku dan sistem</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan penyebaran informasi dengan perubahan nyata di lapangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan umpan balik ke manajemen secara tepat dalam rangkaian contoh penerapan gagasan umpan balik ke manajemen. Pada akhir subbab, pembaca sanggup membedakan umpan balik ke manajemen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan umpan balik ke manajemen.</p>
+  <p>Memantau keberlanjutan penerapan pelajaran tiga hingga enam bulan kemudian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang umpan balik ke manajemen dalam contoh penerapan gagasan umpan balik ke manajemen</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Pemeriksaan acak di lapangan mengenai pemahaman kontrol kritis</li><li>Pengecekan apakah pengulangan pola insiden yang sama berhasil ditekan</li><li>Tindak lanjut jika pesan keselamatan mulai pudar setelah pergantian personel</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah umpan balik ke manajemen, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (umpan balik ke manajemen) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan umpan balik ke manajemen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Indikator keberhasilan pembelajaran bukanlah jumlah buletin yang terkirim, melainkan bertahannya kontrol dan berkurangnya celah laten di lapangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks umpan balik ke manajemen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada umpan balik ke manajemen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Skor retensi observasi: $S_{ret} = N_{pekerja\,paham\_kontrol} / N_{sampel\,uji} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan umpan balik ke manajemen yang memuat umpan balik ke manajemen: diketahui dan ditanyakan ditulis lebih dulu, pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi diterapkan pada umpan balik ke manajemen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada umpan balik ke manajemen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada umpan balik ke manajemen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tiga bulan setelah alert isolasi listrik, wawancara singkat pada $10$ teknisi menunjukkan $9$ mampu menunjuk titik kunci benar ($S_{ret} = 90\%$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan umpan balik ke manajemen. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait umpan balik ke manajemen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup siklus pembelajaran pekerja sebelum masuk ke tata kelola manajemen Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait umpan balik ke manajemen" sebagai bekal masuk; tanpa bekal itu, umpan balik ke manajemen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan umpan balik ke manajemen untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar pembelajaran organisasi". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan hasil lapangan kembali ke tinjauan manajemen pada Bab 18. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menilai kampanye sukses semata dari $100\%$ tanda tangan kehadiran briefing.</p>
 
   </details>
 
 </details>
 
-<details>
-<summary><h2>Bab 16: Pertanyaan terbuka seputar pembelajaran organisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar pembelajaran organisasi; Mekanisme pembelajaran organisasi langkah demi langkah; Batas keabsahan dan kegagalan model pembelajaran organisasi; Salah tafsir yang lazim mengenai pembelajaran organisasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar pembelajaran organisasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian pertanyaan terbuka seputar pembelajaran organisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembelajaran organisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar pembelajaran organisasi</li>
-    <li>Pokok hubungan dasar pembelajaran organisasi pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pembelajaran organisasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar pembelajaran organisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pembelajaran organisasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembelajaran organisasi meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar pembelajaran organisasi. Ke depan, hasilnya diteruskan ke "Mekanisme pembelajaran organisasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembelajaran organisasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar pembelajaran organisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme pembelajaran organisasi langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian pertanyaan terbuka seputar pembelajaran organisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembelajaran organisasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pembelajaran organisasi langkah demi langkah dalam pertanyaan terbuka seputar pembelajaran organisasi</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembelajaran organisasi dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pembelajaran organisasi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar pembelajaran organisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembelajaran organisasi bertumpu pada pakem kelompok ini: antropometri memakai persentil 5-95 populasi pekerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembelajaran organisasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar pembelajaran organisasi diambil kasus yang memuat pembelajaran organisasi, lalu pembelajaran organisasi dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembelajaran organisasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembelajaran organisasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pembelajaran organisasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar pembelajaran organisasi dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pembelajaran organisasi, kekeliruan khas pembaca adalah tertukar antara pembelajaran organisasi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian pertanyaan terbuka seputar pembelajaran organisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembelajaran organisasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar pembelajaran organisasi</li>
-    <li>Pokok kegagalan model pembelajaran organisasi pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pembelajaran organisasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pembelajaran organisasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian pertanyaan terbuka seputar pembelajaran organisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembelajaran organisasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pembelajaran organisasi dalam pertanyaan terbuka seputar pembelajaran organisasi</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pembelajaran organisasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembelajaran organisasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar pembelajaran organisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian pertanyaan terbuka seputar pembelajaran organisasi. Pada akhir subbab, pembaca sanggup membedakan pembelajaran organisasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar pembelajaran organisasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pembelajaran organisasi dalam pertanyaan terbuka seputar pembelajaran organisasi</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar pembelajaran organisasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pembelajaran organisasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian pertanyaan terbuka seputar pembelajaran organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembelajaran organisasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pembelajaran organisasi dalam pertanyaan terbuka seputar pembelajaran organisasi</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembelajaran organisasi, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembelajaran organisasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembelajaran organisasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar pembelajaran organisasi yang memuat pembelajaran organisasi: diketahui dan ditanyakan ditulis lebih dulu, pakem antropometri memakai persentil 5-95 populasi pekerja diterapkan pada pembelajaran organisasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembelajaran organisasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembelajaran organisasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar pembelajaran organisasi untuk dipakai pada bab berikutnya, "Mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
 
 <details>
-<summary><h2>Bab 17: Mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h2></summary>
+<summary><h2>Bab 18: Tata Kelola Investigasi dan Umpan Balik ke Tinjauan Manajemen</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]); Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah; Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengokohkan standar mutu investigasi dan menutup lingkaran umpan balik ke pengambil keputusan tertinggi.</p>
 
   <details>
-  <summary><h3>A. Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Standar peninjauan mutu laporan investigasi sebelum disahkan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga agar setiap laporan memenuhi kedalaman analisis dan ketepatan bukti.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjalankan daftar uji mutu independen sebelum laporan dikirim ke manajemen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <ul><li>Pengecekan kelengkapan bukti PEEPO, netralitas bahasa, dan konsistensi waktu</li><li>Uji apakah setiap pertahanan gagal dan faktor organisasi sudah tertaut ke CAPA</li><li>Pengecekan kembali kesesuaian dengan batas cakupan K3 internal</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tinjauan mutu (<em>quality assurance</em>) adalah saringan akhir oleh penelaah berpengalaman untuk menangkap lompatan logika atau kesimpulan bernada menyalahkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Checklist 6 kriteria lulus: Bebas menyalahkan, Berbukti, Kronologi valid, Akar sistemik jelas, CAPA SMART, dan Terlacak 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diambil kasus yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dikerjakan mengikuti pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penelaah menolak draf yang menyimpulkan operator lalai tanpa data beban kerja, lalu mengembalikan ke tim untuk melengkapi kategori <em>Organisation</em>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup audit hukum eksternal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) meletakkan bekal bagi seluruh rangkaian mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Pokok hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada subbab ini</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]): diketahui dan ditanyakan ditulis lebih dulu, pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian diterapkan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengarah langsung ke pemaparan hasil kepada tinjauan manajemen. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menandatangani laporan investigasi secara formalitas tanpa membaca kecocokan bukti dan rekomendasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah</h3></summary>
+  <summary><h3>B. Integrasi temuan investigasi ke agenda Tinjauan Manajemen</h3></summary>
 
+  <p><strong>Catatan:</strong> Memastikan isu strategis seperti anggaran dan tenaga mendapat keputusan di level puncak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun agenda tinjauan manajemen yang terhubung ke pola temuan insiden.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Penyajian pola akar organisasi berulang selama enam sampai dua belas bulan</li><li>Daftar kebutuhan sumber daya yang melampaui kewenangan kepala unit</li><li>Keputusan resmi pimpinan mengenai prioritas anggaran dan jadwal eksekusi</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Unsur istilah yang menyusunnya (pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tinjauan manajemen (ISO 45001) menutup lingkaran umpan balik dengan memastikan hasil investigasi memengaruhi kebijakan, alokasi dana, dan target tahunan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Format ringkasan pimpinan: (1) Risiko berulang teratas; (2) Dampak potensial; (3) Keputusan dana/kebijakan yang diminta; (4) Tenggat tinjauan ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari awal sampai akhir: rumusan soal, penerapan pakem NAB kebisingan 85 dBA untuk 8 jam kerja pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Menampilkan $4$ insiden serupa terkait ketiadaan interlock membuahkan persetujuan anggaran perbaikan serentak untuk seluruh lini pada kuartal berikutnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") dan subbab berikutnya ("Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas strategi bisnis korporat di luar manajemen risiko K3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) sebagai bahan mentahnya.</p>
+  <p>Menyambung ke pengembangan kompetensi tim penyelidik internal. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem penyakit akibat kerja dari pajanan berulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membawa daftar masalah operasional kecil ke direktur tanpa mengangkat isu sistemik.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata</h3></summary>
+  <summary><h3>C. Pengembangan kompetensi dan kalibrasi penyelidik internal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjaga konsistensi kualitas investigasi di berbagai unit kerja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merancang pelatihan praktik dan sesi penyelarasan berkala bagi tim K3.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Pelatihan dasar wawancara netral, PEEPO, pengantar ICAM, dan pohon sebab</li><li>Sesi studi kasus kalibrasi antar penyelidik setiap semester</li><li>Pendampingan (<em>shadowing</em>) bagi ketua tim baru sebelum memimpin mandiri</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kalibrasi penyelidik memastikan standar analisis dan kedalaman pencarian faktor organisasi seragam di seluruh lokasi pabrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Program kesiapan: minimal $1$ sesi praktik studi kasus per tahun bagi tiap penyelidik terdaftar agar keterampilan wawancara tetap tajam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diambil kasus yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua tim menganalisis ulang satu skenario near-miss yang sama lalu membandingkan pohon sebab untuk menyamakan standar titik henti.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan sertifikasi nasional ahli K3 dari regulator.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat ketahanan sistem dalam menghadapi insiden masa depan. <em>Sumber:</em> UK HSE (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), kekeliruan khas pembaca adalah tertukar antara pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menunjuk petugas baru memimpin investigasi berat tanpa pelatihan wawancara atau analisis.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</h3></summary>
+  <summary><h3>D. Meninjau ulang dan menyempurnakan prosedur investigasi perusahaan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjadikan sistem investigasi itu sendiri objek perbaikan berkelanjutan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) secara tepat dalam rangkaian mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengevaluasi apakah SOP investigasi internal masih efektif dan relevan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI])</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Tinjauan tahunan waktu siklus investigasi, rasio CAPA tepat waktu, dan keluhan saksi</li><li>Penyederhanaan formulir yang terlalu rumit agar tidak menghambat kecepatan</li><li>Penyesuaian terhadap pembaruan regulasi K3 dan ISO terbaru</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — identifikasi bahaya dan penilaian risiko mendahului pengendalian. Pembaca dikenalkan pada kosakata pokoknya — pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Prosedur investigasi perlu disempurnakan secara berkala berdasarkan pengalaman nyata pengguna di lapangan agar tetap tajam dan mudah dijalankan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) bertumpu pada pakem kelompok ini: NAB kebisingan 85 dBA untuk 8 jam kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi waktu siklus rata-rata: $\bar{T}_{siklus} = (\sum T_{tutup,i}) / N_{kasus}$; bandingkan dengan target internal $14\text{--}30$ hari kerja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) diambil kasus yang memuat pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]), lalu pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dikerjakan mengikuti pakem antropometri memakai persentil 5-95 populasi pekerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Rata-rata penyelesaian laporan turun dari $42$ hari menjadi $19$ hari setelah tim memangkas dua lapisan persetujuan yang tumpang tindih.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]). Ruang subbab sebelumnya ("Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perubahan perundang-undangan nasional di luar penyesuaian internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) untuk dipakai pada bab berikutnya, "Model teoretis untuk pembelajaran organisasi". Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan mekanisme di balik pelaporan insiden wajib (peraturan sekilas [PERLU VERIFIKASI]) dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Model teoretis untuk pembelajaran organisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar pembelajaran organisasi; Batas keabsahan dan kegagalan model pembelajaran organisasi; Sejarah singkat pemahaman tentang pembelajaran organisasi; Teknik pengukuran yang terkait dengan pembelajaran organisasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk pembelajaran organisasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian model teoretis untuk pembelajaran organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembelajaran organisasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk pembelajaran organisasi</li>
-    <li>Pokok hubungan dasar pembelajaran organisasi pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembelajaran organisasi, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembelajaran organisasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembelajaran organisasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pembelajaran organisasi yang memuat pembelajaran organisasi: diketahui dan ditanyakan ditulis lebih dulu, pakem penyakit akibat kerja dari pajanan berulang diterapkan pada pembelajaran organisasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembelajaran organisasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembelajaran organisasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk pembelajaran organisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembelajaran organisasi meletakkan bekal bagi seluruh rangkaian model teoretis untuk pembelajaran organisasi. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengikat kembali seluruh materi Bab 1 sampai Bab 18. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembelajaran organisasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SMK3 menurut PP 50/2012 untuk perusahaan berisiko); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan SOP investigasi tidak pernah ditinjau ulang selama bertahun-tahun.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model pembelajaran organisasi</h3></summary>
+  <summary><h3>E. Studi kasus terpadu penutup: dari near-miss crane hingga pembaruan sistem</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyatukan seluruh alur kerja buku dalam satu rangkaian utuh.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian model teoretis untuk pembelajaran organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembelajaran organisasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menelusuri langkah lengkap mulai klasifikasi, PEEPO, ICAM, pohon sebab, CAPA, hingga umpan balik manajemen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk pembelajaran organisasi</li>
-    <li>Pokok kegagalan model pembelajaran organisasi pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ringkasan kronologi near-miss putusnya tali bantu di area bongkar-muat</li><li>Pemetaan 4 kategori ICAM dan pengkodean akar sistemik</li><li>Daftar CAPA terukur, Safety Alert, dan keputusan anggaran tinjauan manajemen</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembelajaran organisasi dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Pembaca dikenalkan pada kosakata pokoknya — pembelajaran organisasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk pembelajaran organisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Studi kasus terpadu memperlihatkan bagaimana setiap alat dalam buku ini bekerja saling terhubung mengubah nyaris kecelakaan menjadi peningkatan keselamatan nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembelajaran organisasi bertumpu pada pakem kelompok ini: penyakit akibat kerja dari pajanan berulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembelajaran organisasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rantai utuh: Klasifikasi HiPo $\rightarrow$ Amankan bukti $\rightarrow$ PEEPO $5/5$ $\rightarrow$ Kronologi valid $\rightarrow$ Bagan ICAM $\rightarrow$ Pohon sebab $\rightarrow$ CAPA SMART $\rightarrow$ Verifikasi 60 hari.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk pembelajaran organisasi diambil kasus yang memuat pembelajaran organisasi, lalu pembelajaran organisasi dikerjakan mengikuti pakem NAB kebisingan 85 dBA untuk 8 jam kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembelajaran organisasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembelajaran organisasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tali bantu aus yang nyaris menjatuhkan beban $2$ ton berujung pada sistem kode warna inspeksi bulanan, penggantian stok terpusat, dan audit $6$ area angkat lain.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pembelajaran organisasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pembelajaran organisasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis metalurgi kawat baja berada di ranah <strong>Buku 13</strong>; fokus studi ini pada sistem manusia dan proses.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan model teoretis untuk pembelajaran organisasi dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian model teoretis untuk pembelajaran organisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembelajaran organisasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pembelajaran organisasi dalam model teoretis untuk pembelajaran organisasi</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Unsur istilah yang menyusunnya (pembelajaran organisasi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pembelajaran organisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pembelajaran organisasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pembelajaran organisasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian model teoretis untuk pembelajaran organisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembelajaran organisasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pembelajaran organisasi dalam model teoretis untuk pembelajaran organisasi</li>
-    <li>Kerangka: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembelajaran organisasi sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: penyakit akibat kerja dari pajanan berulang. Istilah penyusunnya — pembelajaran organisasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk pembelajaran organisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembelajaran organisasi diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembelajaran organisasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembelajaran organisasi dari awal sampai akhir: rumusan soal, penerapan pakem hierarki pengendalian: eliminasi sampai APD terakhir pada pembelajaran organisasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembelajaran organisasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembelajaran organisasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk pembelajaran organisasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pembelajaran organisasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pembelajaran organisasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembelajaran organisasi sebagai bahan mentahnya.</p>
+  <p>Menutup seluruh rangkaian Blueprint Buku 71 dengan alur kerja utuh siap produksi. <em>Sumber:</em> ICAM Framework Summary, Spire Safety. https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembelajaran organisasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk pembelajaran organisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pembelajaran organisasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembelajaran organisasi secara tepat dalam rangkaian model teoretis untuk pembelajaran organisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembelajaran organisasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pembelajaran organisasi dalam model teoretis untuk pembelajaran organisasi</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; kerangka kerja terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembelajaran organisasi, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Unsur istilah yang menyusunnya (pembelajaran organisasi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk pembelajaran organisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembelajaran organisasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembelajaran organisasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk pembelajaran organisasi yang memuat pembelajaran organisasi: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada pembelajaran organisasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembelajaran organisasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembelajaran organisasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk pembelajaran organisasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pembelajaran organisasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pembelajaran organisasi" sebagai bekal masuk; tanpa bekal itu, pembelajaran organisasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk pembelajaran organisasi untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus". Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem hierarki pengendalian: eliminasi sampai APD terakhir dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini; Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah; Bukti, data, dan contoh pendukung perbedaan investigasi cedera vs kegagalan mesin (fokus; Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan investigasi cedera vs kegagalan mesin (fokus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; kerangka kerja terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Unsur istilah yang menyusunnya (perbedaan investigasi cedera vs kegagalan mesin (fokus) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan investigasi cedera vs kegagalan mesin (fokus meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Ke depan, hasilnya diteruskan ke "Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem hierarki pengendalian: eliminasi sampai APD terakhir; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Pada akhir subbab, pembaca sanggup membedakan perbedaan investigasi cedera vs kegagalan mesin (fokus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan investigasi cedera vs kegagalan mesin (fokus sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — perbedaan investigasi cedera vs kegagalan mesin (fokus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan investigasi cedera vs kegagalan mesin (fokus diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan investigasi cedera vs kegagalan mesin (fokus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan investigasi cedera vs kegagalan mesin (fokus dari awal sampai akhir: rumusan soal, penerapan pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko pada perbedaan investigasi cedera vs kegagalan mesin (fokus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan investigasi cedera vs kegagalan mesin (fokus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan investigasi cedera vs kegagalan mesin (fokus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perbedaan investigasi cedera vs kegagalan mesin (fokus dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan investigasi cedera vs kegagalan mesin (fokus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antropometri memakai persentil 5-95 populasi pekerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Pada akhir subbab, pembaca sanggup membedakan perbedaan investigasi cedera vs kegagalan mesin (fokus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perbedaan investigasi cedera vs kegagalan mesin (fokus pada subbab ini</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; kerangka kerja terkait: hierarki pengendalian: eliminasi sampai APD terakhir</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — NAB kebisingan 85 dBA untuk 8 jam kerja. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem penyakit akibat kerja dari pajanan berulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perbedaan investigasi cedera vs kegagalan mesin (fokus langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan investigasi cedera vs kegagalan mesin (fokus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Pokok kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan investigasi cedera vs kegagalan mesin (fokus dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — antropometri memakai persentil 5-95 populasi pekerja. Istilah penyusunnya — perbedaan investigasi cedera vs kegagalan mesin (fokus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan investigasi cedera vs kegagalan mesin (fokus bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan investigasi cedera vs kegagalan mesin (fokus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus diambil kasus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu perbedaan investigasi cedera vs kegagalan mesin (fokus dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan investigasi cedera vs kegagalan mesin (fokus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan investigasi cedera vs kegagalan mesin (fokus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perbedaan investigasi cedera vs kegagalan mesin (fokus") dan subbab berikutnya ("Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus dengan pakem NAB kebisingan 85 dBA untuk 8 jam kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan investigasi cedera vs kegagalan mesin (fokus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan investigasi cedera vs kegagalan mesin (fokus, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: NAB kebisingan 85 dBA untuk 8 jam kerja. Istilah penyusunnya — perbedaan investigasi cedera vs kegagalan mesin (fokus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan investigasi cedera vs kegagalan mesin (fokus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus yang memuat perbedaan investigasi cedera vs kegagalan mesin (fokus: diketahui dan ditanyakan ditulis lebih dulu, pakem SMK3 menurut PP 50/2012 untuk perusahaan berisiko diterapkan pada perbedaan investigasi cedera vs kegagalan mesin (fokus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan investigasi cedera vs kegagalan mesin (fokus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan investigasi cedera vs kegagalan mesin (fokus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbedaan investigasi cedera vs kegagalan mesin (fokus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antropometri memakai persentil 5-95 populasi pekerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan investigasi cedera vs kegagalan mesin (fokus secara tepat dalam rangkaian contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Pada akhir subbab, pembaca sanggup membedakan perbedaan investigasi cedera vs kegagalan mesin (fokus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbedaan investigasi cedera vs kegagalan mesin (fokus dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus</li>
-    <li>Kerangka: penyakit akibat kerja dari pajanan berulang; dimensi hitung terkait: NAB kebisingan 85 dBA untuk 8 jam kerja</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan investigasi cedera vs kegagalan mesin (fokus sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Pembaca dikenalkan pada kosakata pokoknya — perbedaan investigasi cedera vs kegagalan mesin (fokus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan investigasi cedera vs kegagalan mesin (fokus diringkas oleh pakem kelompok berikut: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan investigasi cedera vs kegagalan mesin (fokus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan investigasi cedera vs kegagalan mesin (fokus dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada perbedaan investigasi cedera vs kegagalan mesin (fokus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan investigasi cedera vs kegagalan mesin (fokus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan investigasi cedera vs kegagalan mesin (fokus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai perbedaan investigasi cedera vs kegagalan mesin (fokus" sebagai bekal masuk; tanpa bekal itu, perbedaan investigasi cedera vs kegagalan mesin (fokus kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden". Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem antropometri memakai persentil 5-95 populasi pekerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan investigasi cedera vs kegagalan mesin (fokus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan investigasi cedera vs kegagalan mesin (fokus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan perbedaan investigasi cedera vs kegagalan mesin (fokus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Belajar dari Kecelakaan: Investigasi Insiden" (Bidang Teknik Mesin, cabang Rekayasa Terapan dan Keandalan, kelompok K3 dan Ergonomi Industri). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NAB kebisingan 85 dBA untuk 8 jam kerja; dimensi hitung terkait: SMK3 menurut PP 50/2012 untuk perusahaan berisiko</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: penyakit akibat kerja dari pajanan berulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem NAB kebisingan 85 dBA untuk 8 jam kerja diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Rekayasa Terapan dan Keandalan, pokok ini bertumpu pada pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penyakit akibat kerja dari pajanan berulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: penyakit akibat kerja dari pajanan berulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok K3 dan Ergonomi Industri — penyakit akibat kerja dari pajanan berulang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: SMK3 menurut PP 50/2012 untuk perusahaan berisiko. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem hierarki pengendalian: eliminasi sampai APD terakhir sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Rekayasa Terapan dan Keandalan, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden dengan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: SMK3 menurut PP 50/2012 untuk perusahaan berisiko; kerangka kerja terkait: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: identifikasi bahaya dan penilaian risiko mendahului pengendalian. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem NAB kebisingan 85 dBA untuk 8 jam kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: hierarki pengendalian: eliminasi sampai APD terakhir; dimensi hitung terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: NAB kebisingan 85 dBA untuk 8 jam kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem antropometri memakai persentil 5-95 populasi pekerja pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem hierarki pengendalian: eliminasi sampai APD terakhir; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: antropometri memakai persentil 5-95 populasi pekerja; kerangka kerja terkait: identifikasi bahaya dan penilaian risiko mendahului pengendalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: hierarki pengendalian: eliminasi sampai APD terakhir. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: antropometri memakai persentil 5-95 populasi pekerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: identifikasi bahaya dan penilaian risiko mendahului pengendalian; dimensi hitung terkait: antropometri memakai persentil 5-95 populasi pekerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok K3 dan Ergonomi Industri: antropometri memakai persentil 5-95 populasi pekerja. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem penyakit akibat kerja dari pajanan berulang pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok K3 dan Ergonomi Industri. Kedudukan subbab ini pada cabang Rekayasa Terapan dan Keandalan ditopang oleh pakem identifikasi bahaya dan penilaian risiko mendahului pengendalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: belajar dari Kecelakaan: Investigasi Insiden. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem lima faktor bahaya: fisik, kimia, biologi, ergonomi, psikologi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memisahkan tiap alat investigasi sebagai latihan terisolasi tanpa menyatukannya dalam perbaikan nyata.</p>
 
   </details>
 
