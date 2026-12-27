@@ -7,9 +7,9 @@
 
 <p><strong>Pustaka Acuan Utama:</strong></p>
 <ul>
-  <li><strong>[S1]</strong> Groover, M. P. (2019). <em>Automation, Production Systems, and Computer-Integrated Manufacturing</em> (5th ed.). Pearson Education (klasifikasi tata letak, <em>line balancing</em>, RPW, kapasitas, dan metrik manufaktur).</li>
+  <li><strong>[S1]</strong> Groover, M. P. (2019). <em>Automation, Production Systems, and Computer-Integrated Manufacturing</em> (5th ed.). Pearson Education, ISBN <code>978-0-13-460546-3</code> (klasifikasi tata letak, <em>line balancing</em>, RPW, kapasitas, dan metrik manufaktur).</li>
   <li><strong>[S2]</strong> Hopp, W. J., &amp; Spearman, M. L. (2011). <em>Factory Physics</em> (3rd ed.). Waveland Press, ISBN <code>978-1-57766-739-1</code> (Hukum Little, WIP, CONWIP, EOQ/EPQ, dan aturan penjadwalan EDD).</li>
-  <li><strong>[S3]</strong> Liker, J. K. (2004/2021). <em>The Toyota Way</em>. McGraw-Hill (prinsip TPS: <em>takt time</em>, <em>heijunka</em>, <em>kanban</em>, <em>water spider</em>, <em>Andon</em>, <em>Yamazumi</em>, dan <em>poka-yoke</em>).</li>
+  <li><strong>[S3]</strong> Liker, J. K. (2021). <em>The Toyota Way: 14 Management Principles from the World's Greatest Manufacturer</em> (2nd ed.). McGraw-Hill, ISBN <code>978-1-260-46851-9</code> (prinsip TPS: <em>takt time</em>, <em>heijunka</em>, <em>kanban</em>, <em>water spider</em>, <em>Andon</em>, <em>Yamazumi</em>, dan <em>poka-yoke</em>).</li>
 </ul>
 
 <details>
@@ -32,7 +32,7 @@
   <h4>Batas Cakupan</h4>
   <p>Studi perbandingan lintas industri, bukan pembahasan detail satu pabrik otomotif hulu-hilir (Buku 72).</p>
   <h4>Keterkaitan</h4>
-  <p>Pondasi perbandingan seluruh Bab 2–16.</p>
+  <p>Pondasi perbandingan seluruh Bab 2–18.</p>
   <h4>Kesalahan umum</h4>
   <p>Menerapkan sistem <em>moving conveyor</em> otomotif pada bengkel mebel pesanan khusus.</p>
   </details>
@@ -53,7 +53,7 @@
   <h4>Batas Cakupan</h4>
   <p>Desain arsitektur produk masing-masing industri berada di rumpun Perancangan Produk.</p>
   <h4>Keterkaitan</h4>
-  <p>Menopang analisis WIP Bab 12.</p>
+  <p>Menopang analisis WIP Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Meniru tata letak lurus tanpa mempertimbangkan arah arus keluar-masuk material.</p>
   </details>
@@ -74,7 +74,7 @@
   <h4>Batas Cakupan</h4>
   <p>Angka kasus bersifat simulasi rekayasa lintas industri yang representatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan hitungan Bab 2–15.</p>
+  <p>Menjadi acuan hitungan Bab 2–17.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai jam kotor 8 jam (480 menit) tanpa mengeluarkan istirahat 30 menit.</p>
   </details>
@@ -95,7 +95,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas strategi pemasaran atau penetapan harga jual.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Bab 8 tentang <em>customization</em> mebel.</p>
+  <p>Terhubung dengan Bab 7 tentang <em>customization</em> mebel.</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa strategi <em>Make-to-Stock</em> penuh pada produk mebel berwarna kustom.</p>
   </details>
@@ -116,7 +116,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bukan buku akuntansi biaya perusahaan penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pijakan Bab 13 tentang perbandingan biaya.</p>
+  <p>Menjadi pijakan Bab 11 tentang perbandingan biaya.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai efisiensi pabrik padat karya hanya dari jam mesin otomatis.</p>
   </details>
@@ -519,7 +519,7 @@
   <p>Menjadwalkan pergantian tipe kecil-kecil setiap jam tanpa memangkas durasi <em>setup</em>.</p>
   </details>
   <details>
-  <summary><h3>C. Menentukan Ukuran Lot Ekonomis (EPQ Sederhana)</h3></summary>
+  <summary><h3>C. Menentukan Ukuran Lot Ekonomis (EOQ/EPQ Dasar)</h3></summary>
   <p><strong>Catatan:</strong> Menyeimbangkan biaya <em>setup</em> berulang terhadap biaya simpan barang setengah jadi (WIP).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -531,7 +531,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tentukan permintaan tahunan ($D$), biaya <em>setup</em> ($S$), dan biaya simpan per unit/tahun ($H$). 2. Hitung akar kuadratnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika $D=10.000$ unit/thn, $S=$ Rp 200.000, $H=$ Rp 4.000/unit/thn $\to Q^<em> = \sqrt{2(10.000)(200.000)/4.000} = \sqrt{1.000.000} = 1.000$ unit [S2]. Latihan: hitung $Q^</em>$ bila $D=8.000$, $S=$ Rp 100.000, $H=$ Rp 1.000 (jawaban: $\approx 1.265$ unit).</p>
+  <p>Jika $D=10.000$ unit/thn, $S=$ Rp 200.000, $H=$ Rp 4.000/unit/thn $\to Q^* = \sqrt{2(10.000)(200.000)/4.000} = \sqrt{1.000.000} = 1.000$ unit dengan asumsi laju produksi jauh melampaui laju permintaan ($p \gg d$) sehingga pendekatan EOQ berlaku [S2]. Latihan: hitung $Q^*$ bila $D=8.000$, $S=$ Rp 100.000, $H=$ Rp 1.000 (jawaban: $\approx 1.265$ unit).</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus mengasumsikan laju permintaan konstan.</p>
   <h4>Keterkaitan</h4>
@@ -577,7 +577,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain <em>test jig</em> elektronik.</p>
   <h4>Keterkaitan</h4>
-  <p>Terhubung dengan Hukum Little Bab 12.</p>
+  <p>Terhubung dengan Hukum Little Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengejar kecepatan perakitan setinggi mungkin tanpa melihat kapasitas pos pengujian.</p>
   </details>
@@ -666,7 +666,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi jadwal NP-hard.</p>
   <h4>Keterkaitan</h4>
-  <p>Relevan juga untuk Bab 8 (mebel).</p>
+  <p>Relevan juga untuk Bab 7 (mebel).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan <em>batch</em> besar mudah dulu dan menunda pesanan kecil mendesak.</p>
   </details>
@@ -687,7 +687,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas logistik truk pihak ketiga.</p>
   <h4>Keterkaitan</h4>
-  <p>KPI pembanding lintas industri Bab 14.</p>
+  <p>KPI pembanding lintas industri Bab 12.</p>
   <h4>Kesalahan umum</h4>
   <p>Menghitung pesanan kurang jumlah sebagai 'tepat waktu' di laporan manajemen.</p>
   </details>
@@ -1589,7 +1589,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Cetak label QR di setiap perintah kerja. 2. Sediakan pemindai murah di titik masuk/keluar stasiun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Input manual 30 detik vs <em>scan</em> 3 detik (hemat 27 detik/transaksi); untuk 400 transaksi/hari hemat $180$ menit/hari ($3$ jam) [S1]. Latihan: hitung jam dihemat untuk 200 transaksi/hari dengan selisih 24 detik (jawaban: $80$ menit/hari).</p>
+  <p>Input manual 30 detik vs <em>scan</em> 3 detik (hemat 27 detik/transaksi); untuk 400 transaksi/hari hemat $180$ menit/hari ($3$ jam) [S1]. Latihan: hitung jam dihemat untuk 200 transaksi/hari dengan selisih 24 detik (jawaban: $80$ menit/hari = $1{,}33$ jam/hari).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas <em>coding</em> perangkat lunak ERP.</p>
   <h4>Keterkaitan</h4>
@@ -1997,7 +1997,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memverifikasi edisi, tahun, dan fungsi tiap rujukan utama [S1–S3].</p>
   <h4>Poin bahasan</h4>
-  <p>Tiga rujukan utama: `[S1]` <strong>Groover, M. P. (2019)</strong> (<em>Automation, Production Systems, and Computer-Integrated Manufacturing</em>, ed. 5, Pearson Education), `[S2]` <strong>Hopp, W. J., &amp; Spearman, M. L. (2011)</strong> (<em>Factory Physics</em>, ed. 3, Waveland Press, ISBN `978-1-57766-739-1`), dan `[S3]` <strong>Liker, J. K. (2004/2021)</strong> (<em>The Toyota Way</em>, McGraw-Hill — prinsip <em>TPS, takt, kanban, Andon</em>).</p>
+  <p>Tiga rujukan utama: `[S1]` <strong>Groover, M. P. (2019)</strong> (<em>Automation, Production Systems, and Computer-Integrated Manufacturing</em>, ed. 5, Pearson Education), `[S2]` <strong>Hopp, W. J., &amp; Spearman, M. L. (2011)</strong> (<em>Factory Physics</em>, ed. 3, Waveland Press, ISBN `978-1-57766-739-1`), dan `[S3]` <strong>Liker, J. K. (2021)</strong> (<em>The Toyota Way</em>, 2nd ed., McGraw-Hill, ISBN <code>978-1-260-46851-9</code> — prinsip <em>TPS, takt, kanban, Andon</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Validitas pustaka primer $= 3/3 = 100\%$ terverifikasi relevan dan baku.</p>
   <h4>Rumus &amp; prosedur</h4>
