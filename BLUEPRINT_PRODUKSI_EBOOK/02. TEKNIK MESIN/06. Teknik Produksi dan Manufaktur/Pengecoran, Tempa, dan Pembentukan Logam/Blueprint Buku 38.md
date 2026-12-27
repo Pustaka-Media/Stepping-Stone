@@ -431,7 +431,7 @@
   <h4>Poin bahasan</h4><p>Metode momen statika untuk mencari titik berat seluruh garis keliling potong L_i terhadap sumbu X dan Y guna mensejajarkan tangkai/pusat die dengan sumbu ram press.</p>
   <h4>Definisi &amp; notasi</h4><p>Center of Pressure (CoP); x_c = Σ(L_i·x_i) / ΣL_i; y_c = Σ(L_i·y_i) / ΣL_i.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika seluruh operasi memiliki ketebalan dan material sama, pembobotan gaya cukup menggunakan panjang garis potong L_i masing-masing fitur.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika satu lubang besar di kiri memiliki keliling 200 mm dan dua lubang kecil di kanan total 100 mm, CoP bergeser dua kali lebih dekat ke sisi kiri dan wajib ditempatkan tepat di tengah ram. [S-1] [S-2] <strong>Latihan:</strong> Tentukan koordinat x_c pusat tekanan untuk tiga lubang pada satu baris: x=0 (L=100 mm), x=50 mm (L=150 mm), dan x=120 mm (L=50 mm). [S-1]</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika satu lubang besar di kiri memiliki keliling 200 mm dan dua lubang kecil di kanan total 100 mm, CoP bergeser dua kali lebih dekat ke sisi kiri dan wajib ditempatkan tepat di tengah ram. (misal L1 = 100 mm di x = 0 mm dan L2 = 300 mm di x = 40 mm menghasilkan x_c = 30 mm) [S-1] [S-2] <strong>Latihan:</strong> Tentukan koordinat x_c pusat tekanan untuk tiga lubang pada satu baris: x=0 (L=100 mm), x=50 mm (L=150 mm), dan x=120 mm (L=50 mm). [S-1]</p>
   <h4>Batas Cakupan</h4><p>Perhitungan statika bidang 2D sederhana.</p>
   <h4>Keterkaitan</h4><p>Melindungi guide post die dan ram mesin press dari beban eksentris.</p>
   <h4>Kesalahan umum</h4><p>Menempatkan sumbu geometric die di tengah pelat sepatu tanpa memeriksa apakah distribusi keliling potongnya simetris atau timpang.</p>
@@ -659,7 +659,7 @@
   <h4>Poin bahasan</h4><p>Susunan single-row lurus, single-row miring (rotated), double-row berlawanan arah (opposed/staggered), serta cut-off tanpa scrap samping (scrapless layout).</p>
   <h4>Definisi &amp; notasi</h4><p>Pitch atau feed advance (F_p atau A); lebar strip (W); jembatan tepi (edge scrap, B); jembatan antar-blank (bridge, C).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung rendemen material dengan rumus eta_m = (n * A_blank) / (W * A) * 100%, dengan n adalah jumlah blank per langkah (stroke) dan A_blank luas satu blank. Periksa juga lebar strip minimum W = L_proj + 2B.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk blank lingkaran diameter 40 mm pada tebal 1,5 mm, susunan dua baris staggered dengan B = 2,5 mm dan C = 2,0 mm menaikkan efisiensi material dari 64% menjadi sekitar 72% dibanding single-row lurus. [S-1] [S-2] <strong>Latihan:</strong> Hitung lebar strip W, pitch A, dan efisiensi material eta_m untuk washer diameter luar 50 mm, diameter dalam 25 mm, tebal 2,0 mm pada susunan single-row lurus dan double-row 60 derajat. [S-1]</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk blank lingkaran diameter 40 mm pada tebal 1,5 mm, susunan dua baris staggered dengan B = 2,5 mm dan C = 2,0 mm menaikkan efisiensi material dari 66,5% (pi*20^2 / (45*42)) menjadi sekitar 73,5% pada susunan double-row staggered 60 derajat dibanding single-row lurus. [S-1] [S-2] <strong>Latihan:</strong> Hitung lebar strip W, pitch A, dan efisiensi material eta_m untuk washer diameter luar 50 mm, diameter dalam 25 mm, tebal 2,0 mm pada susunan single-row lurus dan double-row 60 derajat. [S-1]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada geometri 2D datar sebelum penambahan stasiun tekuk 3D pada progressive die.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan pemilihan arsitektur die di Bab 9 menuju perhitungan biaya material dan pilot di Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Merapatkan jarak bridge C di bawah tebal lembaran sehingga pita scrap putus dan menarik blank ke dalam rongga die.</p>
@@ -682,11 +682,11 @@
   <p><strong>Catatan:</strong> Fokus pada menyelaraskan sudut rotasi blank pada strip terhadap arah penggulungan koil bila komponen kelak mengalami penekukan atau pembebanan lelah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelaraskan sudut rotasi blank pada strip terhadap arah penggulungan koil bila komponen kelak mengalami penekukan atau pembebanan lelah.</p>
-  <h4>Poin bahasan</h4><p>Anisotropi planar, perbedaan kekuatan tarik dan keuletan sejajar versus tegak lurus serat, serta kompromi antara kualitas tekuk dan rendemen material.</p>
+  <h4>Poin bahasan</h4><p>Kompromi ekonomi antara kenaikan pemakaian bahan akibat rotasi blank terhadap penurunan tingkat retak tekuk (scrap rate) dan stabilitas arah gulungan.</p>
   <h4>Definisi &amp; notasi</h4><p>Arah rolling direction (RD, 0 derajat), transverse direction (TD, 90 derajat), sudut orientasi optimum 45 derajat untuk komponen tekuk dua sumbu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Atur sudut sumbu tekuk kritis tegak lurus (90 derajat) atau minimal 45 derajat terhadap RD; uji apakah kenaikan pemakaian material akibat rotasi masih menguntungkan dibanding penurunan tingkat retak (scrap rate).</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Braket L dari baja berkekuatan tinggi (HSS) yang ditekuk sejajar arah serat retak pada radius 1,5 t, tetapi lolos tanpa retak ketika blank diputar 45 derajat pada strip layout. [S-2] [S-6] <strong>Latihan:</strong> Analisis dua skenario layout (0 derajat efisiensi 76%, scrap tekuk 8% vs 45 derajat efisiensi 69%, scrap tekuk 0,5%) untuk menentukan biaya bersih per buah. [S-6]</p>
-  <h4>Batas Cakupan</h4><p>Membatasi aspek metalurgi pada orientasi serat terhadap pemotongan dan persiapan tekuk; analisis springback rinci dibahas di buku berikutnya.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada optimasi sudut rotasi nesting dan biaya scrap; fisika anisotropi lembaran dirujuk ke Bab 2.C dan analisis springback dibahas di Buku 39.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sifat mekanik lembaran (Bab 2) dengan urutan stasiun progressive die (Bab 11).</p>
   <h4>Kesalahan umum</h4><p>Menyusun layout semata-mata mengejar efisiensi 80% tanpa memeriksa apakah garis tekuk utama menjadi sejajar serat.</p>
   </details>
@@ -709,10 +709,10 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang notch pemotong batas langkah (side cutter / pitch punch) serta lubang pilot pada strip sebelum stasiun blanking utama.</p>
   <h4>Poin bahasan</h4><p>Fungsi side cutter untuk membatasi dorongan strip pada press manual/semi-otomatis, prinsip lubang pilot berbentuk bulat dan oblong (diamond/bullet nose), serta urutan pemotongan bertahap.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pitch stop (french cut); pilot pin (bullet-nosed); carrier strip (single-side, dual-side, center carrier).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tempatkan lubang pilot di area scrap atau lubang fungsional yang stabil pada stasiun 1; buat clearance lubang pilot sebesar 0,02–0,05 mm terhadap diameter pin, dan hindari gaya potong asimetris di dekat stasiun pilot.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pitch stop (french cut/side cutter); carrier strip (single-side, dual-side, center carrier); lokasi lubang pilot.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tempatkan lubang pilot di area scrap atau lubang fungsional stabil pada stasiun 1 dan hindari gaya potong asimetris di dekat stasiun pilot; rujuk dimensi dan clearance mekanis pin pilot ke Bab 6.D.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada pemotongan braket multi-lubang dengan toleransi antar-lubang ±0,05 mm, penggunaan dua pilot pin bertahap pada carrier strip ganda menjaga akurasi posisi tetap stabil pada 150 spm. [S-1] [S-2] <strong>Latihan:</strong> Rancang urutan 4 stasiun awal untuk strip washer bertahap: tentukan lokasi lubang pilot, french cut, piercing, dan blanking akhir beserta alasan teknisnya. [S-2]</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada prinsip strip layout; detail konstruksi cam, lifter, dan sensor in-die dibahas pada Bab 11.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada tata letak keratan langkah dan penempatan lubang pilot pada strip; konstruksi mekanis pin pilot dibahas di Bab 6.D dan sensor in-die di Bab 11.</p>
   <h4>Keterkaitan</h4><p>Menjadi prasyarat langsung untuk desain progressive die pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Membuat ujung pilot terlalu tajam atau clearance terlalu sempit sehingga pilot menjepit strip dan meninggalkan goresan tarik.</p>
   </details>
@@ -727,11 +727,11 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengatur urutan stasiun pemotongan dan menghitung titik pusat gaya geser agar ram press tidak mengalami beban miring (off-center loading).</p>
   <h4>Poin bahasan</h4><p>Urutan logis: piercing lubang pilot dan lubang kecil lebih dulu, diikuti trimming/notching, kemudian blanking atau cut-off akhir; penyeimbangan gaya antar-sisi die.</p>
-  <h4>Definisi &amp; notasi</h4><p>Center of Pressure (CoP) dengan koordinat X_cp = sum(F_i * x_i) / sum(F_i) dan Y_cp = sum(F_i * y_i) / sum(F_i).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung gaya potong F_i tiap stasiun memakai F_i = S * t * L_i, lalu tentukan posisi shank atau titik tengah ram tepat di (X_cp, Y_cp) dengan deviasi seminimal mungkin.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Jika stasiun blanking akhir menyumbang 60% gaya total dan diletakkan jauh di ujung kanan die, guide post sisi kanan cepat aus dan terjadi burr tidak merata; pergeseran posisi stasiun atau penambahan shear angle menyeimbangkan CoP. [S-1] [S-2] <strong>Latihan:</strong> Hitung koordinat (X_cp, Y_cp) untuk 3 stasiun potong berurutan dengan panjang kontur 40 mm, 75 mm, dan 180 mm pada jarak pitch 80 mm. [S-1]</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyeimbangan gaya antar-stasiun (station force balancing); pembobotan beban potong vs forming/coining; deviasi CoP terhadap sumbu ram.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rujuk penurunan rumus dasar titik berat keliling ke Bab 6.F; pada progressive die, bobot tiap stasiun memakai gaya puncak F_i aktual (termasuk bila ada stepped punch atau stasiun forming) untuk menyeimbangkan urutan stasiun di sekitar sumbu ram.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk 3 stasiun pada x = 0, 80, dan 160 mm dengan gaya berturut-turut F1 = 40 kN, F2 = 60 kN, dan F3 = 100 kN, titik pusat gaya berada di X_cp = (40*0 + 60*80 + 100*160) / 200 = 104 mm; menggeser shank/pusat ram ke x = 104 mm atau menambah shear angle pada stasiun 3 menekan momen miring guide post. [S-1] [S-2] <strong>Latihan:</strong> Hitung koordinat (X_cp, Y_cp) untuk 3 stasiun potong berurutan dengan panjang kontur 40 mm, 75 mm, dan 180 mm pada jarak pitch 80 mm. [S-1]</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk penataan gaya potong 2D dalam satu stroke; gaya tekuk dan forming dihitung terpisah bila ada.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan nilai gaya potong dari Bab 3 dan tata letak strip dari Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan nilai gaya potong dari Bab 4 dan tata letak strip dari Bab 10, serta melanjutkan konsep titik berat keliling dari Bab 6.F.</p>
   <h4>Kesalahan umum</h4><p>Meletakkan seluruh kontur potong berat pada satu sisi die sehingga ram miring dan clearance efektif berubah selama langkah tekan.</p>
   </details>
   <details>
@@ -740,8 +740,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjamin pita koil terangkat mulus di atas permukaan die setelah pemotongan dan rata kembali sebelum punch menyentuh material.</p>
   <h4>Poin bahasan</h4><p>Tipe lifter (bullet lifter, bar lifter, spool lifter), strip guide rail, perhitungan gaya stripper pegas atau urethane/gas spring, serta clearance strip di dalam kanal pemandu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tinggi angkat lifter (lift height); stripping force F_st ≈ k_st * F_tot (umumnya 5%–10% dari gaya potong total, naik hingga 15% pada material tipis/tebal lunak).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan tinggi angkat lifter melebihi proyeksi bagian yang keluar ke bawah atau ke atas strip ditambah ruang aman 1–2 mm; pilih pegas nitrogen/die spring dengan kapasitas ≥ 120% F_st pada kompresi kerja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinggi angkat lifter (lift height); tipe bullet/bar/spool lifter; lebar kanal strip guide rail; kapasitas cadangan pegas ≥ 120% F_st.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rujuk rumus dasar gaya stripping F_st ke Bab 4.B; fokuskan desain pada tinggi angkat lifter yang melebihi proyeksi fitur keluar strip ditambah ruang aman 1–2 mm serta keseimbangan jarak guide rail agar pita tidak miring.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penambahan bar lifter kontinu sepanjang stasiun blanking pada strip 0,8 mm mencegah pita melengkung dan tersangkut di ujung punch saat kecepatan dinaikkan dari 80 ke 160 spm. [S-2] [S-6] <strong>Latihan:</strong> Tentukan gaya stripper minimum dan jumlah pegas die berkekuatan 2.500 N per buah jika gaya potong total sebesar 280 kN dengan faktor stripping 8%. [S-1]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada penanganan pita lembaran; mekanisme eject slug ke bawah dibahas pada subbab pembuangan scrap.</p>
   <h4>Keterkaitan</h4><p>Mendukung keandalan sistem pengumpanan otomatis pada Bab 16.</p>
@@ -752,12 +752,12 @@
   <p><strong>Catatan:</strong> Fokus pada menghilangkan risiko slug terhisap kembali ke permukaan die yang menyebabkan penyok pada produk maupun patahnya punch.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghilangkan risiko slug terhisap kembali ke permukaan die yang menyebabkan penyok pada produk maupun patahnya punch.</p>
-  <h4>Poin bahasan</h4><p>Mekanisme slug pulling (vakum sesaat, film oli, magnetisasi, pantulan pegas), desain relief/taper pada lubang die (land + angular clearance), serta penggunaan punch ber-ejector pin atau kontur miring (shear/dome).</p>
-  <h4>Definisi &amp; notasi</h4><p>Die land (straight wall, umumnya 2–4 mm); angular clearance (taper 0,25–1,5 derajat per sisi); slug jamming (penumpukan slug).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rancang land lurus pendek sesuai keausan yang diizinkan lalu perbesar bukaan taper segera setelah land; bila slug pulling masih muncul, tambahkan ejector pin pegas di dalam punch, roughening/groove kecil, atau lubang udara anti-vakum.</p>
+  <h4>Poin bahasan</h4><p>Sinkronisasi pembuangan slug kecepatan tinggi (di atas 150 spm), koordinasi saluran buang multi-stasiun terhadap lubang pelat bolster, penggunaan hembusan udara (air blow) tersinkron, dan anti-penumpukan di bawah die.</p>
+  <h4>Definisi &amp; notasi</h4><p>Multi-station drop-through synchronization; air-blow purge window; clearance lubang bolster; slug jamming kecepatan tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rujuk geometri dasar die land dan angular clearance ke Bab 3.E serta mekanisme fisik slug pulling dan ejector pin ke Bab 8.B; di stasiun progressive die cepat, pastikan tiap lubang jatuh memiliki profil tanpa tonjolan baut serta waktu tiup udara sinkron sebelum strip maju.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada pelubangan baja tahan karat tebal 1,0 mm berpelumas viskositas tinggi, pemakaian ejector pin dan pengurangan kekentalan oli menurunkan insiden slug mark dari 4% menjadi di bawah 0,1%. [S-2] [S-6] <strong>Latihan:</strong> Analisis akar masalah bila slug selalu terangkat pada jam kedua produksi setelah pelumas diganti ke viskositas lebih tinggi, lalu susun tiga tindakan korektif berurutan. [S-2]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada mekanisme pembuangan ke bawah bolster; desain scrap chute dan konveyor dibahas di Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Menjaga integritas permukaan potong (Bab 5) dan mencegah kerusakan perkakas dini (Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menjaga integritas permukaan potong (Bab 1.C dan Bab 7) serta mencegah kerusakan perkakas dini (Bab 8.B dan Bab 14).</p>
   <h4>Kesalahan umum</h4><p>Membuat sudut taper die terlalu besar sejak permukaan atas sehingga ukuran lubang cepat membesar setiap kali dilakukan penggerindaan ulang (regrinding).</p>
   </details>
   <details>
@@ -783,7 +783,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Ukur jarak lubang pilot pertama hingga terakhir pada strip sepanjang 1 meter yang telah melewati seluruh stasiun; jika Delta P melebihi separuh toleransi pilot, tambahkan slot pelepas tegangan atau kalibrasi pitch die secara iteratif.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada pemotongan stator laminasi tipis 0,5 mm dengan 8 stasiun berturut-turut, akumulasi elongasi strip 0,18 mm diatasi dengan pemisahan stasiun potong simetris dan pembatasan beban stripper. [S-2] [S-3] <strong>Latihan:</strong> Susun lembar inspeksi 5 titik pengukuran pada strip percobaan (first-off strip) untuk memverifikasi kelurusan camber dan stabilitas pitch. [S-3]</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada strip tanpa pemanasan lokal atau pengelasan in-die.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kualitas geometris progressive die dengan toleransi DIN 6930-2 (Bab 5) dan kontrol kualitas otomotif (Bab 17).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kualitas geometris progressive die dengan toleransi DIN 6930-2 (Bab 7) dan kontrol kualitas otomotif (Bab 17).</p>
   <h4>Kesalahan umum</h4><p>Hanya mengecek panjang pitch antar dua stasiun berdekatan tanpa mengukur akumulasi total dari stasiun pertama sampai akhir.</p>
   </details>
 </details>
@@ -814,7 +814,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pilih clearance nominal sekitar 0,005 * t per sisi untuk baja karbon rendah; tempatkan puncak V-ring pada jarak sekitar 0,5–0,8 kali tinggi atau sesuai tebal lembaran di luar garis potong tanpa memotong area kontur kritis.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada komponen mekanisme kursi otomotif tebal 5,0 mm, pemakaian clearance ~0,5% t (0,025 mm) menghasilkan bidang geser mulus dan kerataan (flatness) sekitar 0,001 in/in (≈0,025 mm per 25 mm). [S-5] <strong>Latihan:</strong> Bandingkan nilai clearance, die roll, dan kebutuhan kekakuan die set antara blanking konvensional (c = 8% t) dan fineblanking (c = 0,5% t) untuk baja 3,0 mm. [S-2] [S-5]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada parameter geometris perkakas fineblanking; pemilihan baja perkakas PM (powder metallurgy) dibahas pada Bab 13.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan dasar karakteristik zona potong dari Bab 5 dan VDI 2906 Blatt 2 [S-3].</p>
+  <h4>Keterkaitan</h4><p>Menggunakan dasar karakteristik zona potong dari Bab 1.C dan Bab 7.E sesuai VDI 2906 Blatt 2 [S-3].</p>
   <h4>Kesalahan umum</h4><p>Memakai radius tepi die terlalu tajam (tanpa micro-rounding) yang mempercepat chipping tepi die pada clearance ultra-sempit.</p>
   </details>
   <details>
@@ -882,7 +882,7 @@
   <h4>Poin bahasan</h4><p>Tahapan pemanasan awal (preheating), austenitisasi, quenching (vakum/gas/oli), tempering ganda atau rangkap tiga (double/triple tempering), serta perlakuan dingin dalam (cryogenic treatment) opsional.</p>
   <h4>Definisi &amp; notasi</h4><p>Retained austenite (austenit sisa); hardness profile (HRC); secondary hardening peak; stabilitas dimensi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan prosedur tempering ganda pada suhu kerja optimal untuk D2/HSS agar austenit sisa berubah menjadi martensit ter-temper; hindari rentang temper embrittlement dan cek kekerasan di minimal 3 titik pasca-heat treatment.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penerapan triple tempering ditambah cryogenic treatment (-196 derajat C) sebelum tempering akhir pada die D2 meningkatkan kestabilan dimensi dan mengurangi risiko retak mikro pasca-EDM. [S-2] [S-6] <strong>Latihan:</strong> Tulis spesifikasi singkat heat treatment untuk pemesanan punch D2 (target HRC, jumlah tempering, pemeriksaan kekerasan, dan batas distorsi).</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penerapan triple tempering ditambah cryogenic treatment (-196 derajat C) sebelum tempering akhir pada die D2 meningkatkan kestabilan dimensi dan mengurangi risiko retak mikro pasca-EDM. [S-2] [S-6] <strong>Latihan:</strong> Tulis spesifikasi singkat heat treatment untuk pemesanan punch D2 (target HRC, jumlah tempering, pemeriksaan kekerasan, dan batas distorsi). [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan rekayasa tungku perlakuan panas secara detail; fokus pada spesifikasi kendali mutu untuk insinyur perkakas.</p>
   <h4>Keterkaitan</h4><p>Mencegah cacat awal sebelum proses pelapisan permukaan dan pemeliharaan di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Melakukan grinding kasar atau pemanasan lokal pasca-hardening yang menyebabkan temper burn (penurunan kekerasan lokal di tepi potong).</p>
@@ -895,7 +895,7 @@
   <h4>Poin bahasan</h4><p>Pembentukan white/recast layer dan zona terpengaruh panas (HAZ) akibat lelehan lokal di Wire-EDM, timbulnya retak mikro, dan teknik skim cut multi-pass atau lapping.</p>
   <h4>Definisi &amp; notasi</h4><p>Recast layer thickness (mikrometer); skim pass; pelepasan tegangan (stress relieving) pasca-EDM.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan minimal 2–3 skim cut pada pemotongan profil die/punch kritis agar tebal recast layer turun di bawah 5 mikrometer, lalu lakukan polishing/lapping halus atau stress-relief temper ringan sebelum coating.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pengecekan metalografi pada insert die yang sering mengalami chipping di awal pemakaian kerap menemukan recast layer lebih dari 15 mikrometer akibat hanya menggunakan satu pass pemotongan cepat. [S-2] [S-6] <strong>Latihan:</strong> Susun daftar periksa penerimaan komponen insert hasil Wire-EDM (jumlah pass, kekasaran Ra, penghilangan recast layer, verifikasi sudut radius).</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pengecekan metalografi pada insert die yang sering mengalami chipping di awal pemakaian kerap menemukan recast layer lebih dari 15 mikrometer akibat hanya menggunakan satu pass pemotongan cepat. [S-2] [S-6] <strong>Latihan:</strong> Susun daftar periksa penerimaan komponen insert hasil Wire-EDM (jumlah pass, kekasaran Ra, penghilangan recast layer, verifikasi sudut radius). [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada proses pemesinan listrik perkakas; bukan pemesinan produk akhir.</p>
   <h4>Keterkaitan</h4><p>Mendasari kesiapan permukaan sebelum proses pelapisan PVD/CVD.</p>
   <h4>Kesalahan umum</h4><p>Melapisi permukaan hasil EDM langsung dengan PVD tanpa membuang recast layer sehingga lapisan ikut terkelupas bersama logam rapuh di bawahnya.</p>
@@ -908,7 +908,7 @@
   <h4>Poin bahasan</h4><p>Perbandingan PVD (TiN, TiCN, AlCrN, DLC) bersuhu rendah (kurang dari 500 derajat C) dengan CVD bersuhu tinggi (~1000 derajat C) serta plasma nitriding sebagai penguat sub-permukaan.</p>
   <h4>Definisi &amp; notasi</h4><p>Hardness HV (2.000–3.500 HV untuk lapisan keramik); koefisien gesek mu terhadap baja/aluminium; adhesion test (Rockwell indentation).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih PVD bila distorsi dimensi tidak dapat ditoleransi (misal punch fineblanking/presisi); gunakan lapisan TiCN atau AlCrN untuk baja karbon/AHSS dan DLC/CrN rendah gesek untuk lembaran aluminium lengket.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelapisan TiCN pada punch piercing baja HSS tebal 1,5 mm mengurangi penempelan logam (pick-up) di sisi punch dan memperpanjang siklus produksi antar-perawatan dari 30.000 menjadi 90.000 pukulan. [S-2] [S-6] <strong>Latihan:</strong> Buat matriks keputusan pemilihan coating untuk 4 material lembaran (SPCC, SS304, Al-5052, dan DP780) beserta alasan teknis suhu deposisi.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pelapisan TiCN pada punch piercing baja HSS tebal 1,5 mm mengurangi penempelan logam (pick-up) di sisi punch dan memperpanjang siklus produksi antar-perawatan dari 30.000 menjadi 90.000 pukulan. [S-2] [S-6] <strong>Latihan:</strong> Buat matriks keputusan pemilihan coating untuk 4 material lembaran (SPCC, SS304, Al-5052, dan DP780) beserta alasan teknis suhu deposisi. [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Membutuhkan permukaan awal bebas oksida dan kekasaran halus (umumnya Ra di bawah 0,2 mikrometer).</p>
   <h4>Keterkaitan</h4><p>Berkaitan langsung dengan pelumasan fineblanking (Bab 12) dan siklus regrinding (Bab 14).</p>
   <h4>Kesalahan umum</h4><p>Mengaplikasikan CVD pada insert sudah keras tanpa merencanakan heat treatment ulang dan koreksi distorsi dimensi.</p>
@@ -939,9 +939,9 @@
   <h4>Poin bahasan</h4><p>Aus abrasif (rounding pada sisi depan), aus adhesif (galling/material transfer pada dinding sisi), micro-chipping akibat impak, dan retak lelah (fatigue cracking).</p>
   <h4>Definisi &amp; notasi</h4><p>Wear land width (VB atau w_a); burr height trigger limit; stroke count interval (PM interval).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan dua pemicu perawatan: pemicu berbasis jumlah pukulan (preventive) dan pemicu berbasis tinggi burr atau kualitas tepi potong (condition-based) sesuai toleransi DIN 6930-2.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Menjalankan die melampaui batas asah ulang hanya menambah tinggi burr dan melipatgandakan kedalaman material yang harus digerinda saat perbaikan sehingga memotong total umur die hingga 30%. [S-2] [S-6] <strong>Latihan:</strong> Susun jadwal inspeksi visual tepi potong dan ambang penghentian (stop-and-pull rule) untuk lini blanking 200.000 pukulan per bulan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Menjalankan die melampaui batas asah ulang hanya menambah tinggi burr dan melipatgandakan kedalaman material yang harus digerinda saat perbaikan sehingga memotong total umur die hingga 30%. [S-2] [S-6] <strong>Latihan:</strong> Susun jadwal inspeksi visual tepi potong dan ambang penghentian (stop-and-pull rule) untuk lini blanking 200.000 pukulan per bulan. [S-2] [S-4]</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada keausan tepi potong; perbaikan komponen press utama dibahas terpisah di buku mesin press.</p>
-  <h4>Keterkaitan</h4><p>Memakai standar batas tinggi burr dari Bab 5 dan Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Memakai standar batas tinggi burr dari Bab 7.E dan analisis cacat dari Bab 8.A.</p>
   <h4>Kesalahan umum</h4><p>Terus memproduksi sampai burr terlihat jelas oleh mata telanjang sebelum menjadwalkan penggerindaan ulang.</p>
   </details>
   <details>
@@ -954,7 +954,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gerinda secara bertahap dengan aliran pendingin bertekanan cukup hingga seluruh tanda keausan/chipping hilang (umumnya 0,1–0,3 mm); lakukan demagnetisasi setelah selesai agar slug baja tidak menempel di permukaan die.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kegagalan melakukan demagnetisasi pada die D2 pasca-surface grinding adalah penyebab umum slug pulling mendadak tepat setelah perkakas selesai diservis. [S-2] [S-6] <strong>Latihan:</strong> Tulis instruksi kerja singkat 6 langkah untuk surface grinding permukaan die baja SKD11 setelah 80.000 pukulan beserta titik periksa demagnetisasi. [S-2]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada penggerindaan datar permukaan potong; perbaikan insert retak dengan las/TIG memerlukan prosedur preheat khusus.</p>
-  <h4>Keterkaitan</h4><p>Mencegah pengulangan cacat slug pulling (Bab 11) dan mempertahankan geometri land (Bab 4).</p>
+  <h4>Keterkaitan</h4><p>Mencegah pengulangan cacat slug pulling (Bab 8.B dan Bab 11.C) serta mempertahankan geometri land (Bab 3.E).</p>
   <h4>Kesalahan umum</h4><p>Mengambil kedalaman potong terlalu besar agar cepat selesai sehingga memicu pembakaran termal dan retak rambut (grinding cracks).</p>
   </details>
   <details>
@@ -991,7 +991,7 @@
   <h4>Poin bahasan</h4><p>Isi kartu riwayat die (die logbook): counter stroke, catatan tinggi burr, kedalaman regrinding kumulatif, penggantian pegas/lifter, serta daftar inventaris punch dan die insert cadangan.</p>
   <h4>Definisi &amp; notasi</h4><p>MTBF (Mean Time Between Failures); MTTR (Mean Time To Repair); total life expectancy (total strokes); minimum-maximum stock level.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kelompokkan komponen die menjadi kritis (waktu tunggu pengadaan lama/geometri khusus) dan standar (pegas, pilot, dowel pin); hitung stok pengaman berdasarkan laju pemakaian dan lead time pemasok.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pabrik stamping otomotif yang mencatat riwayat penggerindaan tiap die dapat memesan ulang insert baru tepat ketika sisa grind allowance tinggal 25%, menghindari penghentian lini darurat. [S-2] [S-6] <strong>Latihan:</strong> Rancang templat logbook 1 halaman berisi 8 kolom wajib untuk melacak riwayat pemeliharaan satu progressive die.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pabrik stamping otomotif yang mencatat riwayat penggerindaan tiap die dapat memesan ulang insert baru tepat ketika sisa grind allowance tinggal 25%, menghindari penghentian lini darurat. [S-2] [S-6] <strong>Latihan:</strong> Rancang templat logbook 1 halaman berisi 8 kolom wajib untuk melacak riwayat pemeliharaan satu progressive die. [S-2]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada manajemen perkakas; strategi pemeliharaan mesin press mengikuti pedoman pabrikan press.</p>
   <h4>Keterkaitan</h4><p>Mendukung keandalan suplai produksi massal pada studi kasus Bab 17 dan tata kelola Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengandalkan ingatan teknisi senior tanpa mencatat berapa kali dan berapa milimeter sebuah die sudah digerinda.</p>
@@ -1022,7 +1022,7 @@
   <h4>Poin bahasan</h4><p>Isolasi energi listrik, pneumatik, hidraulik, dan energi potensial gravitasi ram; pemasangan safety die block berpengunci (interlocked die block) untuk menahan berat ram.</p>
   <h4>Definisi &amp; notasi</h4><p>Zero energy state; interlock die block; LOTO tag &amp; personal padlock.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan 6 langkah LOTO standar: (1) hentikan dan beri tahu operator, (2) isolasi daya listrik dan udara, (3) pasang gembok dan tag pribadi, (4) buang energi tersisa, (5) pasang safety die block fisik di antara bolster dan ram, (6) verifikasi tombol start tidak menggerakkan mesin.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Ketika teknisi membersihkan slug macet di dalam progressive die, safety die block yang dihubungkan dengan kabel interlock listrik ke kontrol press mencegah ram turun secara tidak sengaja akibat kegagalan katup rem. [S-2] [S-6] <strong>Latihan:</strong> Susun daftar periksa LOTO 8 butir khusus untuk penggantian punch di dalam mesin press berkopling pneumatik 160 ton.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Ketika teknisi membersihkan slug macet di dalam progressive die, safety die block yang dihubungkan dengan kabel interlock listrik ke kontrol press mencegah ram turun secara tidak sengaja akibat kegagalan katup rem. [S-2] [S-6] <strong>Latihan:</strong> Susun daftar periksa LOTO 8 butir khusus untuk penggantian punch di dalam mesin press berkopling pneumatik 160 ton. [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk aktivitas penyetelan, pembersihan macet, dan perawatan; operasi normal menggunakan guard/sensor.</p>
   <h4>Keterkaitan</h4><p>Mengamankan prosedur regrinding dan bongkar-pasang die pada Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Hanya menekan tombol Emergency Stop tanpa mematikan isolasi energi utama dan tanpa memasang die block saat berada di zona bahaya.</p>
@@ -1037,7 +1037,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan langkah pengendalian berhierarki: modifikasi die (penambahan shear angle/staggered punch untuk memecah puncak energi), peredam suara (enclosure/muffler), isolasi dudukan anti-getaran pada kaki press, lalu APD pelindung telinga.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penerapan sudut geser (shear angle) 2 derajat pada operasi blanking pelat tebal 3 mm tidak hanya memangkas gaya puncak tetapi juga menurunkan puncak kebisingan hentakan hingga sekitar 6–10 dB. [S-6] [S-2] <strong>Latihan:</strong> Usulkan 3 perbaikan rekayasa (non-APD) untuk lini press 120 spm yang saat ini terukur 96 dB(A) pada posisi operator. [S-6]</p>
   <h4>Batas Cakupan</h4><p>Memfokuskan pada kontrol sumber bising di area stamping; ambang batas pajanan merujuk pada regulasi K3 ketenagakerjaan setempat.</p>
-  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan penggunaan shear angle di Bab 3 dan enclosure otomasi di Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan penggunaan shear angle di Bab 4.C dan enclosure otomasi di Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan earplug sebagai satu-satunya solusi tanpa memperbaiki suara knalpot udara atau benturan keras tanpa sudut geser.</p>
   </details>
   <details>
@@ -1048,7 +1048,7 @@
   <h4>Poin bahasan</h4><p>Pemilihan sarung tangan tahan sayat (cut-resistant Level A3–A5 sesuai risiko), alat bantu pengumpan manual (tong/vacuum cup), tempat scrap tertutup, dan penampungan ceceran oli (spill tray/secondary containment).</p>
   <h4>Definisi &amp; notasi</h4><p>Cut resistance level (ANSI/ISEA 105 atau EN 388); secondary containment; B3/limbah terkontaminasi oli.</p>
   <h4>Rumus &amp; prosedur</h4><p>Larang operator meraih blank di dalam die dengan tangan kosong; sediakan alat pengait/penjepit bermaterial lunak (aluminium/kuningan) bila diperlukan, dan lakukan pemilahan scrap logam bersih dari limbah majun berminyak.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penggunaan alat bantu magnet/penjepit dan sarung tangan tahan sayat saat menangani koil baja galvanis berburr tajam menurunkan insiden luka gores di area loading secara drastis. [S-2] [S-6] <strong>Latihan:</strong> Rancang standar APD dan penanganan material aman untuk tiga posisi: operator koil, inspektur burr, dan petugas pembuangan scrap.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penggunaan alat bantu magnet/penjepit dan sarung tangan tahan sayat saat menangani koil baja galvanis berburr tajam menurunkan insiden luka gores di area loading secara drastis. [S-2] [S-6] <strong>Latihan:</strong> Rancang standar APD dan penanganan material aman untuk tiga posisi: operator koil, inspektur burr, dan petugas pembuangan scrap. [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Prinsip penanganan oli dan limbah disesuaikan dengan sistem manajemen lingkungan ISO 14001 serta regulasi lokal.</p>
   <h4>Keterkaitan</h4><p>Menjaga konsistensi pengumpulan limbah scrap dari layout strip Bab 10 dan pelumasan Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memakai sarung tangan kain tipis biasa saat mengangkat pita scrap tipis yang justru mudah tersayat dan tersangkut.</p>
@@ -1061,7 +1061,7 @@
   <h4>Poin bahasan</h4><p>Berat mati die set, penggunaan overhead crane/die cart dengan roller table dan Quick Die Change (QDC), tinggi meja kerja ergonomis, serta pencegahan gerakan menjangkau berulang.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas angkat manual; die clamping/T-bolt; QDC roller bolster; lift table.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap die memiliki lubang baut mata (eye bolt) atau alur garpu forklift yang diberi label berat total yang jelas; posisikan ketinggian loading/unloading antara pinggang dan siku operator.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penggunaan die cart hidraulik sejajar ketinggian bolster memangkas waktu penggantian die sekaligus menghilangkan gerakan mendorong manual berisiko tinggi saat menyetel die 1,2 ton. [S-2] [S-6] <strong>Latihan:</strong> Identifikasi 3 risiko ergonomi pada stasiun blanking manual 40 ton dan usulkan perbaikan alat bantu yang berbiaya wajar.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Penggunaan die cart hidraulik sejajar ketinggian bolster memangkas waktu penggantian die sekaligus menghilangkan gerakan mendorong manual berisiko tinggi saat menyetel die 1,2 ton. [S-2] [S-6] <strong>Latihan:</strong> Identifikasi 3 risiko ergonomi pada stasiun blanking manual 40 ton dan usulkan perbaikan alat bantu yang berbiaya wajar. [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada interaksi operator dengan perkakas dan benda kerja di sekitar press.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan lingkungan kerja siap otomasi dan SMED/QDC pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mengangkat die menggunakan rantai miring tajam di atas sudut 45 derajat tanpa menghitung penurunan kapasitas angkat sling.</p>
@@ -1092,7 +1092,7 @@
   <h4>Poin bahasan</h4><p>Sudut kemiringan minimum chute (umumnya lebih dari 25–30 derajat untuk baja berminyak), permukaan rendah gesekan, penggunaan shaker/oscillating conveyor, serta diverter magnet atau pintu pemisah otomatis.</p>
   <h4>Definisi &amp; notasi</h4><p>Minimum chute angle; clearance drop-through bolster; stuck-scrap sensor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rancang bukaan lubang buang di sepatu die dan bolster selalu lebih besar minimal 1–2 mm di setiap sisi dibanding bukaan akhir land die; hindari sudut tajam atau kepala baut menonjol di dalam jalur jatuh scrap.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada pemotongan lubang baut berdiameter kecil dengan pelumas kental, penambahan saluran udara tiup (air blow) tersinkron atau shaker conveyor bawah bolster mencegah penumpukan slug yang kerap mematahkan punch. [S-2] [S-6] <strong>Latihan:</strong> Evaluasi desain bolster plate yang memiliki 4 lubang drop-through untuk mengetahui potensi hambatan jatuh slug berbentuk L sepanjang 35 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada pemotongan lubang baut berdiameter kecil dengan pelumas kental, penambahan saluran udara tiup (air blow) tersinkron atau shaker conveyor bawah bolster mencegah penumpukan slug yang kerap mematahkan punch. [S-2] [S-6] <strong>Latihan:</strong> Evaluasi desain bolster plate yang memiliki 4 lubang drop-through untuk mengetahui potensi hambatan jatuh slug berbentuk L sepanjang 35 mm. [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada jalur aliran scrap dari permukaan bawah die sampai bak penampung luar.</p>
   <h4>Keterkaitan</h4><p>Melengkapi strategi pencegahan slug pulling di dalam die pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan sudut chute terlalu landai (di bawah 20 derajat) sehingga slug tipis berminyak menempel dan menumpuk naik kembali ke dalam die.</p>
@@ -1107,7 +1107,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lakukan kalibrasi kurva baseline menggunakan material sesuai spesifikasi dan die baru tajam; tetapkan batas alarm atas sekitar +10%–15% di atas baseline normal dan batas bawah sekitar -10% untuk penghentian otomatis.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Analisis kurva tonnage monitor mendeteksi kenaikan beban potong bertahap 12% selama 60.000 pukulan akibat penumpulan tepi punch jauh sebelum tinggi burr melewati batas toleransi visual. [S-2] [S-6] <strong>Latihan:</strong> Interpretasikan tiga pola anomali kurva tonnage: (a) lonjakan tajam 180% satu kali; (b) puncak turun 20% secara mendadak; (c) kenaikan perlahan 10% selama dua minggu. [S-2]</p>
   <h4>Batas Cakupan</h4><p>Tonnage monitor mendeteksi perubahan beban global press; untuk deteksi punch sangat kecil yang kontribusinya di bawah 2% total beban, tetap dibutuhkan sensor in-die (Bab 11).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan perhitungan gaya geser teoretis (Bab 3) dengan pemeliharaan prediktif (Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan perhitungan gaya geser teoretis (Bab 4.A) dengan pemeliharaan prediktif (Bab 14).</p>
   <h4>Kesalahan umum</h4><p>Menonaktifkan atau melebarkan batas alarm tonnage ke +40% agar mesin tidak sering berhenti sehingga fungsi proteksi hilang.</p>
   </details>
   <details>
@@ -1118,7 +1118,7 @@
   <h4>Poin bahasan</h4><p>Standardisasi tinggi die tertutup (common shut height), klem hidraulik otomatis, pelat dasar sub-plate dengan alur pengarah (locating pin/key), serta pemisahan aktivitas internal vs eksternal setup.</p>
   <h4>Definisi &amp; notasi</h4><p>Common shut height; hydraulic die clamp; external setup vs internal setup.</p>
   <h4>Rumus &amp; prosedur</h4><p>Siapkan koil baru, kartu instruksi, dan die berikut beserta pembersihan di luar mesin saat produksi berjalan (external setup); gunakan mekanisme klem otomatis dan quick-connect untuk sensor/udara agar waktu henti internal minimal.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Standardisasi tinggi shut height dan konektor sensor cepat pada tiga progressive die serumpun memangkas waktu ganti die dari 45 menit menjadi di bawah 12 menit per pergantian. [S-2] [S-6] <strong>Latihan:</strong> Susun daftar aktivitas internal vs eksternal pada pergantian dua progressive die dan hitung estimasi penghematan waktu jika klem manual diganti klem hidraulik.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Standardisasi tinggi shut height dan konektor sensor cepat pada tiga progressive die serumpun memangkas waktu ganti die dari 45 menit menjadi di bawah 12 menit per pergantian. [S-2] [S-6] <strong>Latihan:</strong> Susun daftar aktivitas internal vs eksternal pada pergantian dua progressive die dan hitung estimasi penghematan waktu jika klem manual diganti klem hidraulik. [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada integrasi mekanis die-to-press; tidak membahas optimasi jadwal ERP pabrik secara luas.</p>
   <h4>Keterkaitan</h4><p>Meningkatkan pemanfaatan aset press otomatis dan mendukung ergonomi Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengubah urutan setting shut height secara manual tanpa penandaan kode warna/datum sehingga berisiko menekan die terlalu dalam saat setup buru-buru.</p>
@@ -1131,7 +1131,7 @@
   <h4>Poin bahasan</h4><p>Tiga pilar OEE: Availability (waktu jalan aktual), Performance (kecepatan spm aktual vs desain), dan Quality (jumlah produk bebas cacat burr/dimensi); pengkodean alasan downtime.</p>
   <h4>Definisi &amp; notasi</h4><p>OEE = Availability * Performance * Quality; micro-stoppage; good-part yield.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat secara otomatis stroke total, hitungan alarm sensor in-die, dan penyebab stop terlama setiap shift; fokuskan perbaikan pada 20% penyebab downtime terbesar (diagram Pareto).</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Data pencatatan micro-stoppage mengungkap bahwa 38% waktu henti bulanan ternyata dipicu satu sensor pilot kotor dan bukan karena kerusakan die berat, memungkinkan perbaikan cepat dalam 1 shift. [S-2] <strong>Latihan:</strong> Hitung OEE satu shift (480 menit) bila waktu henti terencana 30 menit, gangguan sensor/feed 45 menit, kecepatan aktual 90 spm (desain 100 spm), dan scrap burr 1,5%. [S-1]</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Data pencatatan micro-stoppage mengungkap 38% waktu henti bulanan dipicu sensor pilot kotor; pada shift 480 menit (terencana 30 menit, gangguan 45 menit, kecepatan 90 dari 100 spm, scrap 1,5%), Availability = 405/450 = 90%, Performance = 90%, Quality = 98,5%, sehingga OEE = 0,90 * 0,90 * 0,985 ≈ 79,8%. [S-1] [S-2] <strong>Latihan:</strong> Hitung OEE satu shift (480 menit) bila waktu henti terencana 30 menit, gangguan sensor/feed 45 menit, kecepatan aktual 90 spm (desain 100 spm), dan scrap burr 1,5%. [S-1]</p>
   <h4>Batas Cakupan</h4><p>Memfokuskan pada parameter teknis lantai stamping; kalkulasi profitabilitas tingkat korporat berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Menjadi indikator operasional bagi tata kelola produksi di Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Mengejar angka Performance (kecepatan spm tinggi) tanpa menghitung penurunan Quality akibat burr dan getaran berlebih.</p>
@@ -1151,7 +1151,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi fitur kritis (CTQ: Critical to Quality), periksa rasio diameter lubang terkecil terhadap tebal (d/t), dan tentukan proses awal (progressive die konvensional vs fineblanking).</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada Braket SPHC tebal 2,5 mm, rasio d/t lubang Ø8,5 mm adalah 3,4 (aman di atas batas minimum 1,0–1,2 untuk baja lunak), sedangkan Precision Washer tebal 4,0 mm mensyaratkan bidang geser penuh sehingga diarahkan ke fineblanking. [S-2] [S-4] [S-5] <strong>Latihan:</strong> Identifikasi tiga fitur CTQ dari sebuah gambar braket datar fiktif (tebal 2,0 mm, 3 lubang baut, 1 slot panjang) dan tentukan standar toleransi DIN 6930-2 yang sesuai. [S-4]</p>
   <h4>Batas Cakupan</h4><p>Membahas komponen datar atau pra-tekuk; proses pengelasan/pengecatan lanjutan tidak dihitung.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan seluruh standar kualitas dari Bab 5 dan material dari Bab 2 serta Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan seluruh standar kualitas dari Bab 7 dan material dari Bab 2 serta Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menerima gambar kerja dengan toleransi sudut dan ukuran umum kelas f (fine) pada stamping konvensional tanpa mengevaluasi biaya proses tambahan.</p>
   </details>
   <details>
@@ -1164,7 +1164,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung gaya per stasiun terlebih dahulu, periksa potensi pengurangan beban puncak memakai shear angle atau pemotongan bertahap (stepped punches), lalu cocokkan dengan kapasitas press yang tersedia.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Untuk Braket SPHC 2,5 mm dengan keliling potong total 340 mm, gaya potong total ≈ 297,5 kN (30,3 ton); ditambah stripping 8% menjadi ~321 kN (32,7 ton) sehingga press 60 ton memberikan margin aman dan kekakuan ram baik. [S-1] [S-2] <strong>Latihan:</strong> Lakukan perhitungan lengkap gaya potong, gaya V-ring (30%), gaya counterforce (15%), dan margin kapasitas press untuk Precision Washer Ø48/Ø24 mm tebal 4,0 mm. [S-5]</p>
   <h4>Batas Cakupan</h4><p>Menggunakan kuat geser nominal material suhu ruang; fluktuasi kekerasan antar-lot wajib diperiksa saat tryout.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan rumus utama Bab 3, clearance Bab 4, dan triple-action Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan rumus utama gaya potong Bab 4, clearance Bab 3, dan triple-action Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Memilih press yang tonase nominalnya pas 100% dengan gaya potong tanpa margin untuk variasi kekerasan koil dan penumpulan punch.</p>
   </details>
   <details>
@@ -1190,7 +1190,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jalankan uji coba bertahap (misal 300 buah awal pada kecepatan kerja normal), ukur minimal 30 sampel acak untuk fitur CTQ, pastikan tidak ada slug pulling atau misfeed, lalu tetapkan frekuensi cek operator per shift.</p>
   <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Pada fitur diameter lubang Ø8,5 mm dengan toleransi ±0,10 mm, pemantauan nilai rata-rata dan standar deviasi membantu memicu jadwal regrinding ketika ukuran lubang mendekati batas bawah sebelum produk ditolak. [S-3] [S-4] <strong>Latihan:</strong> Susun tabel rencana inspeksi (control plan) berisi 5 baris parameter: dimensi kritis, tinggi burr, burnish zone, pitch strip, dan beban tonnage monitor beserta alat ukur dan frekuensinya. [S-4]</p>
   <h4>Batas Cakupan</h4><p>Mencakup verifikasi geometris pasca-pemotongan; uji lelah atau korosi komponen rakitan berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan mutu potong (Bab 5), sensor (Bab 11), dan manajemen riwayat die (Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan mutu potong (Bab 7), sensor (Bab 11), dan manajemen riwayat die (Bab 14).</p>
   <h4>Kesalahan umum</h4><p>Menyetujui produksi massal hanya dari 3 buah sampel potong pada kecepatan manual (inching mode) tanpa uji lari kontinu pada kecepatan penuh.</p>
   </details>
   <details>
@@ -1232,7 +1232,7 @@
   <h4>Poin bahasan</h4><p>Verifikasi silang dokumen: gambar die final, sertifikat material lembaran &amp; perkakas, hasil uji heat treatment/coating, kalibrasi sensor in-die &amp; tonnage monitor, prosedur LOTO, dan rencana inspeksi operator.</p>
   <h4>Definisi &amp; notasi</h4><p>Gate review checklist; sign-off lintas fungsi (engineering, produksi, QA, K3, maintenance).</p>
   <h4>Rumus &amp; prosedur</h4><p>Laksanakan rapat tinjauan gerbang produksi (gate review); tidak boleh ada item merah pada aspek keselamatan (guard/LOTO) maupun proteksi kerusakan die (pilot sensor/die block) saat peluncuran.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kegagalan kecil seperti tidak tersedianya punch cadangan atau belum berfungsinya timer jendela sensor sering menjadi penyebab utama keterlambatan peluncuran (ramp-up delay) minggu pertama. [S-2] <strong>Latihan:</strong> Susun checklist 10 butir (masing-masing 2 butir dari area desain die, QA, K3, otomasi/sensor, dan perawatan) beserta kriteria lulus biner (ya/tidak).</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Kegagalan kecil seperti tidak tersedianya punch cadangan atau belum berfungsinya timer jendela sensor sering menjadi penyebab utama keterlambatan peluncuran (ramp-up delay) minggu pertama. [S-2] <strong>Latihan:</strong> Susun checklist 10 butir (masing-masing 2 butir dari area desain die, QA, K3, otomasi/sensor, dan perawatan) beserta kriteria lulus biner (ya/tidak). [S-2]</p>
   <h4>Batas Cakupan</h4><p>Berlaku untuk serah terima lini stamping baru maupun modifikasi besar pada die eksisting.</p>
   <h4>Keterkaitan</h4><p>Menutup siklus operasional dari studi kasus Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Meloloskan pelepasan produksi dengan syarat 'disusul kemudian' untuk komponen pengaman titik operasi atau sensor proteksi misfeed.</p>
@@ -1245,7 +1245,7 @@
   <h4>Poin bahasan</h4><p>KPI utama: yield material (%), scrap rate akibat burr/dimensi (%), MTBF/MTTR die, konsumsi biaya perkakas per 1.000 pcs, serta catatan keselamatan (insiden/near-miss).</p>
   <h4>Definisi &amp; notasi</h4><p>Cost per thousand strokes; die cost per part; lessons learned database.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan tinjauan bulanan terhadap grafik tren KPI dan kompilasi setiap kasus perbaikan menarik (seperti solusi slug pulling atau modifikasi clearance lokal) ke dalam panduan desain internal perusahaan.</p>
-  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dokumentasi standar clearance dan geometri slug relief berbasis pengalaman historis pabrik mempercepat waktu pengembangan die baru hingga puluhan persen sekaligus mengurangi iterasi tryout. [S-2] [S-6] <strong>Latihan:</strong> Rancang dasbor ringkas berisi 5 KPI utama lini shearing/blanking beserta rumus, sumber data, dan ambang eskalasi perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p><strong>Contoh:</strong> Dokumentasi standar clearance dan geometri slug relief berbasis pengalaman historis pabrik mempercepat waktu pengembangan die baru hingga puluhan persen sekaligus mengurangi iterasi tryout. [S-2] [S-6] <strong>Latihan:</strong> Rancang dasbor ringkas berisi 5 KPI utama lini shearing/blanking beserta rumus, sumber data, dan ambang eskalasi perbaikan. [S-2] [S-6]</p>
   <h4>Batas Cakupan</h4><p>Fokus pada KPI teknis lantai produksi; indikator finansial makro dikelola manajemen atas.</p>
   <h4>Keterkaitan</h4><p>Memperkuat keberlanjutan sistem pemeliharaan (Bab 14) dan OEE (Bab 16).</p>
   <h4>Kesalahan umum</h4><p>Mengumpulkan puluhan laporan PDF riwayat kerusakan tanpa pernah mengekstraknya kembali ke aturan desain perkakas baru.</p>
