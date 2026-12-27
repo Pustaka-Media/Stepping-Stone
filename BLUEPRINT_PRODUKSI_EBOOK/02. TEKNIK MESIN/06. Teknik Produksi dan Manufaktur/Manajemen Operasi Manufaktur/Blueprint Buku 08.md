@@ -28,7 +28,7 @@
   <h4>Rumus &amp; prosedur</h4><p>COGM_unit = DM + DL + FOH; Prime Cost = DM + DL; Conversion Cost = DL + FOH. Langkah: (1) tetapkan objek biaya (batch/unit/mesin), (2) pisahkan biaya yang dapat ditelusuri langsung, (3) kelompokkan sisanya ke FOH.</p>
   <h4>Contoh &amp; latihan</h4><p>Poros baja berbiaya DM Rp120.000, DL Rp45.000, dan FOH alokasi Rp85.000. Prime Cost = Rp165.000; Conversion Cost = Rp130.000; COGM_unit = Rp250.000. Latihan: Hitung Prime, Conversion, dan COGM untuk komponen dengan DM Rp78.000, DL Rp32.000, FOH Rp60.000.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penjurnalan akuntansi keuangan penuh atau penyusunan laporan laba rugi eksternal.</p>
-  <h4>Keterkaitan</h4><p>Fondasi klasifikasi untuk Bab 2–4; mengarah ke perhitungan COGM dan harga jual Bab 15. Sumber: Datar &amp; Rajan (2021), Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Fondasi klasifikasi untuk Bab 2–4; mengarah ke perhitungan COGM dan harga jual Bab 14. Sumber: Datar &amp; Rajan (2021), Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan gaji mandor atau pelumas mesin ke dalam tenaga kerja langsung/bahan langsung.</p>
   </details>
   <details>
@@ -67,7 +67,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Harga Pokok Penuh = COGS + SG&amp;A + R&amp;D teralokasi. Rasio SG&amp;A = (SG&amp;A / Penjualan) × 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Unit katup memiliki COGM Rp180.000, kemasan pengiriman Rp8.000, dan beban SG&amp;A teralokasi Rp22.000. Biaya penuh sebelum laba adalah Rp210.000. Latihan: Klasifikasikan 6 pos biaya bengkel bubut CNC ke produksi atau periode.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas akuntansi pajak penghasilan atau konsolidasi laporan keuangan korporat.</p>
-  <h4>Keterkaitan</h4><p>Terkait langsung dengan penetapan harga jual penuh di Bab 15. Sumber: Groover (2019), Bab 1 &amp; Datar &amp; Rajan (2021), Bab 2.</p>
+  <h4>Keterkaitan</h4><p>Terkait langsung dengan penetapan harga jual penuh di Bab 14. Sumber: Groover (2019), Bab 1 &amp; Datar &amp; Rajan (2021), Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Membebankan sewa kantor pusat langsung ke dalam tarif jam mesin CNC.</p>
   </details>
   <details>
@@ -218,7 +218,7 @@
   <h4>Poin bahasan</h4><p>Pembahasan mencakup Waktu pelayanan operator (loading/unloading + jalan), waktu siklus mesin otomatis, jumlah mesin optimal per operator (n_opt).</p>
   <h4>Definisi &amp; notasi</h4><p>T_m = waktu jalan otomatis mesin; T_s = waktu muat/bongkar; T_r = waktu jalan kaki antar-mesin; n_opt = jumlah mesin dilayani.</p>
   <h4>Rumus &amp; prosedur</h4><p>n_opt = (T_m + T_s) / (T_s + T_r). Chourly = C_L + n × C_M.</p>
-  <h4>Contoh &amp; latihan</h4><p>T_m = 222 s, T_s = 30 s, T_r = 12 s. n_opt = 252 / 42 = 6 mesin. Dengan C_L Rp45.000/jam dan C_M Rp90.000/jam, Chourly = Rp585.000/jam. Pada laju 85,7 unit/jam, biaya konversi = Rp6.826/unit (dibanding 1 operator-1 mesin = Rp9.000/unit). Latihan: Hitung n_opt bila T_m = 180 s.</p>
+  <h4>Contoh &amp; latihan</h4><p>T_m = 222 s, T_s = 30 s, T_r = 12 s. n_opt = 252 / 42 = 6 mesin. Dengan C_L Rp45.000/jam dan C_M Rp90.000/jam, Chourly = Rp585.000/jam. Pada laju 85,7 unit/jam, biaya konversi = Rp6.826/unit (dibanding 1 operator-1 mesin pada laju 14,29 unit/jam dan tarif Rp135.000/jam = Rp9.450/unit). Latihan: Hitung n_opt bila T_m = 180 s.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan mesin identik tanpa gangguan acak selama siklus.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan tenaga kerja Bab 3 dengan tarif jam mesin Bab 5. Sumber: Groover (2019), Bab 4 &amp; 15.</p>
   <h4>Kesalahan umum</h4><p>Membebankan 100% upah operator penuh pada masing-masing mesin dalam klaster.</p>
@@ -233,7 +233,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Y_x = a × x^b. Untuk LR = 80%, b = -0,3219; untuk LR = 85%, b = -0,2345.</p>
   <h4>Contoh &amp; latihan</h4><p>Perakitan kabin pertama memakan 100 jam dengan LR = 85% (b = -0,2345). Unit ke-8 membutuhkan 100 × 8^(-0,2345) = 61,4 jam. Jika C_L = Rp50.000/jam, DL unit ke-8 turun dari Rp5.000.000 ke Rp3.070.000. Latihan: Hitung waktu unit ke-16 pada LR = 80%.</p>
   <h4>Batas Cakupan</h4><p>Tidak relevan untuk waktu siklus mesin CNC yang kaku dan otomatis penuh.</p>
-  <h4>Keterkaitan</h4><p>Dipakai pada estimasi biaya produk baru di Bab 10 dan harga bertahap di Bab 15. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada estimasi biaya produk baru di Bab 10 dan harga bertahap di Bab 14. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan kurva belajar 80% pada operasi pemotongan otomatis yang sudah stabil.</p>
   </details>
 </details>
@@ -373,7 +373,7 @@
   <h4>Rumus &amp; prosedur</h4><p>MHR_tetap(N_shift) = FC_mesin_tahunan / H_eff(N_shift).</p>
   <h4>Contoh &amp; latihan</h4><p>FC mesin Rp222 jt/thn. Pada 1 shift (2.000 jam), MHR_tetap = Rp111.000/jam. Pada 2 shift (3.800 jam), MHR_tetap turun ke Rp58.421/jam (-47%). Latihan: Hitung tarif pada 3 shift (5.400 jam) dengan tambahan premi shift malam Rp10.000/jam.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas regulasi batas jam lembur tenaga kerja secara hukum.</p>
-  <h4>Keterkaitan</h4><p>Digunakan saat meninjau investasi mesin baru di Bab 16. Sumber: Groover (2019), Bab 3 &amp; 4.</p>
+  <h4>Keterkaitan</h4><p>Digunakan saat meninjau investasi mesin baru di Bab 15. Sumber: Groover (2019), Bab 3 &amp; 4.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan 3 shift = 8.760 jam/tahun (lupa libur, perawatan, dan waktu ganti shift).</p>
   </details>
   <details>
@@ -430,7 +430,7 @@
   <h4>Rumus &amp; prosedur</h4><p>C_unit(n_c) = C_mold(n_c) / Q_total + C_molding(n_c).</p>
   <h4>Contoh &amp; latihan</h4><p>Volume 500.000 unit, T_c = 30 detik, MHR Rp360.000/jam (Rp100/detik). Mold 1-rongga Rp150 jt → C_unit = Rp300 + Rp3.000 = Rp3.300. Mold 4-rongga Rp400 jt → C_unit = Rp800 + Rp750 = Rp1.550. Latihan: Bandingkan dengan mold 8-rongga seharga Rp720 jt.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan mesin cetak yang tersedia mampu menampung gaya jepit (clamping force) mold multi-rongga.</p>
-  <h4>Keterkaitan</h4><p>Mendukung keputusan investasi perkakas di Bab 16. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Mendukung keputusan investasi perkakas di Bab 15. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan biaya cetakan 4 rongga tepat 4 kali lebih mahal atau sama dengan 1 rongga.</p>
   </details>
   <details>
@@ -454,7 +454,7 @@
   <h4>Poin bahasan</h4><p>Pembahasan mencakup Kurva biaya berbentuk U (U-shaped cost curve), kecepatan potong produksi maksimum versus kecepatan biaya minimum.</p>
   <h4>Definisi &amp; notasi</h4><p>v_min_cost = kecepatan potong biaya minimum; v_max_prod = kecepatan potong laju produksi maksimum.</p>
   <h4>Rumus &amp; prosedur</h4><p>C_mach_unit = C_o·T_h + C_o·T_m + (T_m/T)·(C_o·T_chg + C_t). Syarat minimum terjadi di bawah v_max_prod.</p>
-  <h4>Contoh &amp; latihan</h4><p>Saat kecepatan dinaikkan dari 120 ke 180 m/mnt, waktu potong turun dari 4,0 ke 2,67 mnt (hemat Rp4.433), tetapi umur pahat anjlok dari 60 ke 12 mnt sehingga biaya pahat naik Rp7.500. Total biaya justru naik Rp3.067/unit. Latihan: Bandingkan pada kecepatan 150 m/mnt.</p>
+  <h4>Contoh &amp; latihan</h4><p>Asumsikan tarif mesin C_o = Rp200.000/jam (Rp3.333/mnt) dan biaya penggantian plus insert C_t = Rp45.000/sisi. Saat kecepatan dinaikkan dari 120 ke 180 m/mnt, waktu potong turun dari 4,0 ke 2,67 mnt sehingga biaya mesin hemat (4,0 − 2,67) × Rp3.333 = Rp4.433/unit, tetapi umur pahat anjlok dari 60 ke 12 mnt sehingga biaya pahat naik (2,67/12 − 4,0/60) × Rp45.000 = Rp7.011/unit. Total biaya bersih justru naik Rp2.578/unit. Latihan: Bandingkan pada kecepatan 150 m/mnt.</p>
   <h4>Batas Cakupan</h4><p>Menggunakan parameter operasi stasioner tanpa mempertimbangkan keterbatasan getaran (chatter).</p>
   <h4>Keterkaitan</h4><p>Melengkapi optimasi MHR Bab 5 dan estimasi pemesinan Bab 10. Sumber: Kalpakjian &amp; Schmid (2023), Bab 21.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan mesin selalu pada kecepatan potong katalog maksimum demi mengejar output.</p>
@@ -469,7 +469,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Harga_dengan_amortisasi = Piece_Price + (NRE / Q_komitmen) × (1 + Biaya_dana).</p>
   <h4>Contoh &amp; latihan</h4><p>NRE mold Rp200 jt, piece price Rp15.000/unit. Jika pelanggan bayar NRE terpisah, harga unit Rp15.000. Jika diamortisasi pada komitmen 100.000 unit, harga unit menjadi Rp17.000 (ditambah klausul pelunasan sisa jika Q &lt; 100.000). Latihan: Buat dua opsi penawaran untuk NRE Rp90 jt dan Q=30.000 unit.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyusunan klausul kontrak hukum kepemilikan mold.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Bab 6 ke penyusunan quotation Bab 10 dan harga jual Bab 15. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 1 &amp; 8.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 6 ke penyusunan quotation Bab 10 dan harga jual Bab 14. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 1 &amp; 8.</p>
   <h4>Kesalahan umum</h4><p>Menyerahkan hak kepemilikan cetakan kepada pelanggan sebelum biaya amortisasi lunas.</p>
   </details>
 </details>
@@ -557,7 +557,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Margin_Kontribusi_Total = Penjualan - Total_Biaya_Variabel; Laba_Operasi = CM_Total - FC_Total.</p>
   <h4>Contoh &amp; latihan</h4><p>Harga jual Rp200.000, v_mfg Rp85.000, komisi penjualan variabel Rp10.000. CM_unit = Rp105.000/unit; CMR = 52,5%. Pada 9.000 unit dan total FC (FOH tetap Rp600 jt + SG&amp;A tetap Rp160 jt = Rp760 jt), Laba Operasi = 9.000×105.000 - 760 jt = Rp185 jt. Latihan: Hitung CMR bila v_mfg turun Rp5.000.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk analisis internal manajemen, bukan laporan pajak eksternal.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi analisis titik impas (BEP) di Bab 14. Sumber: Datar &amp; Rajan (2021), Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat langsung bagi analisis titik impas (BEP) di Bab 13. Sumber: Datar &amp; Rajan (2021), Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan komisi penjualan variabel saat menghitung margin kontribusi akhir.</p>
   </details>
   <details>
@@ -596,7 +596,7 @@
   <h4>Rumus &amp; prosedur</h4><p>ΔLaba = Q_order × (P_order - v_mfg) - Biaya_setup_khusus.</p>
   <h4>Contoh &amp; latihan</h4><p>Pabrik memiliki 2.000 jam kosong. Pelanggan ekspor menawar 500 unit @Rp115.000 (normal Rp200.000). v_mfg = Rp85.000, setup khusus Rp5 jt. ΔLaba = 500×(115.000-85.000) - 5 jt = +Rp10 jt (layak selama pasar tidak bocor). Latihan: Hitung harga impas pesanan khusus tersebut.</p>
   <h4>Batas Cakupan</h4><p>Tidak boleh dilakukan jika menggeser pesanan reguler yang bermargin penuh.</p>
-  <h4>Keterkaitan</h4><p>Berlanjut ke keputusan Make vs Buy di Bab 16. Sumber: Datar &amp; Rajan (2021), Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke keputusan Make vs Buy di Bab 15. Sumber: Datar &amp; Rajan (2021), Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menerima pesanan khusus jangka panjang di bawah biaya penuh hingga seluruh kapasitas terisi rugi.</p>
   </details>
   <details>
@@ -620,9 +620,9 @@
   <h4>Poin bahasan</h4><p>Pembahasan mencakup Pemakaian ganda (dual-purpose): variable costing untuk pengambilan keputusan dan penetapan lantai harga taktis; absorption untuk laporan keuangan dan harga jangka panjang.</p>
   <h4>Definisi &amp; notasi</h4><p>Lantai_Taktis = v_mfg; Target_Strategis = C_abs + Target_Laba.</p>
   <h4>Rumus &amp; prosedur</h4><p>Rentang negosiasi sehat berada di antara Lantai_Taktis dan Harga_Target.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan v_mfg Rp85.000, C_abs Rp145.000, dan target margin 25% di atas biaya penuh (Rp181.250), sales memiliki panduan tegas: harga normal ≥Rp181.250, batas bawah proyek jangka panjang Rp145.000, dan batas darurat pesanan khusus &gt;Rp85.000. Latihan: Buat matriks kebijakan harga untuk satu produk utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan v_mfg Rp85.000, C_abs Rp145.000, dan markup 25% atas biaya penuh (Rp181.250, setara margin 20% dari harga jual), sales memiliki panduan tegas: harga normal ≥Rp181.250, batas bawah proyek jangka panjang Rp145.000, dan batas darurat pesanan khusus &gt;Rp85.000. Latihan: Buat matriks kebijakan harga untuk satu produk utama.</p>
   <h4>Batas Cakupan</h4><p>Hanya sebagai kerangka pengambilan keputusan biaya internal.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8 ke Bab 15 (strategi penetapan harga jual). Sumber: Datar &amp; Rajan (2021), Bab 9 &amp; 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 8 ke Bab 14 (strategi penetapan harga jual). Sumber: Datar &amp; Rajan (2021), Bab 9 &amp; 12.</p>
   <h4>Kesalahan umum</h4><p>Memilih hanya satu metode dan membuang manfaat analitis metode lainnya.</p>
   </details>
 </details>
@@ -718,7 +718,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Payback = Biaya_Investasi_Perbaikan / Penghematan_Bulanan.</p>
   <h4>Contoh &amp; latihan</h4><p>Volume 5.000 unit/bln, C_unit Rp100.000, P_scrap Rp10.000. Turun dari 6% (C_good Rp105.745) ke 2% (C_good Rp101.837) menghemat Rp3.908/unit = Rp19,54 jt/bln. Biaya modifikasi jig Rp78 jt balik modal dalam 4,0 bulan. Latihan: Hitung payback bila volume turun ke 3.000 unit/bln.</p>
   <h4>Batas Cakupan</h4><p>Belum memperhitungkan nilai waktu uang (diskonto NPV).</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9 ke keputusan investasi perbaikan di Bab 16. Sumber: Groover (2019), Bab 20.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 9 ke keputusan investasi perbaikan di Bab 15. Sumber: Groover (2019), Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Menolak proyek perbaikan jig Rp78 jt karena dianggap tidak menambah output nominal mesin.</p>
   </details>
 </details>
@@ -786,9 +786,9 @@
   <h4>Poin bahasan</h4><p>Pembahasan mencakup Persentase cadangan risiko berbasis tingkat kematangan desain, masa berlaku harga (price validity 14–30 hari), dan klausul eskalasi bahan.</p>
   <h4>Definisi &amp; notasi</h4><p>C_risk = COGM × k_risk (biasanya 3–10% untuk desain baru/toleransi ketat).</p>
   <h4>Rumus &amp; prosedur</h4><p>Harga_Quoted = (COGM + C_risk + SG&amp;A) / (1 - Margin_target).</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk pesanan baja tahan karat impor bernilai besar dengan masa kirim 4 bulan, tambahkan contingency 5% dan cantumkan masa berlaku penawaran 14 hari dengan klausul penyesuaian jika kurs naik &gt;3%. Latihan: Tentukan struktur validity dan contingency untuk prototipe titanium.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk pesanan baja tahan karat impor bermasa kirim 4 bulan dengan COGM Rp200.000/unit, tambahkan contingency C_risk = 5% (Rp10.000/unit) dan SG&amp;A Rp20.000/unit pada target margin 20%: Harga_Quoted = (200.000 + 10.000 + 20.000) / (1 − 0,20) = Rp287.500/unit, disertai masa berlaku penawaran 14 hari dan klausul eskalasi bila kurs naik &gt;3%. Latihan: Tentukan struktur validity dan contingency untuk prototipe titanium.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas lindung nilai valas perbankan.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan mempersiapkan pembahasan strategi harga jual di Bab 15. Sumber: Kalpakjian &amp; Schmid (2023), Bab 40.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan mempersiapkan pembahasan strategi harga jual di Bab 14. Sumber: Kalpakjian &amp; Schmid (2023), Bab 40.</p>
   <h4>Kesalahan umum</h4><p>Mengirim penawaran harga tanpa masa berlaku sehingga terikat harga lama saat bahan melonjak.</p>
   </details>
 </details>
@@ -998,7 +998,7 @@
   <h4>Rumus &amp; prosedur</h4><p>%ΔLaba_Operasi = DOL × %ΔPenjualan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Q=7.000 unit, CM Total = 7.000×Rp90.000 = Rp630 jt, Laba Operasi = Rp180 jt. DOL = 630 / 180 = 3,5. Jika penjualan naik 10%, laba melonjak 35% (menjadi Rp243 jt); jika turun 10%, laba jatuh 35%. Latihan: Bandingkan DOL pabrik otomatis (FC tinggi) vs manual (FC rendah).</p>
   <h4>Batas Cakupan</h4><p>DOL berlaku hanya pada titik volume tertentu dan berubah setiap volume bergeser.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan menuju keputusan otomasi di Bab 16. Sumber: Datar &amp; Rajan (2021), Bab 3.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan menuju keputusan otomasi di Bab 15. Sumber: Datar &amp; Rajan (2021), Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menambah biaya tetap otomasi besar-besaran saat permintaan pasar sangat tidak stabil.</p>
   </details>
   <details>
@@ -1067,7 +1067,7 @@
   <h4>Definisi &amp; notasi</h4><p>C_allow = P_pasar - Laba_target; Gap = C_drift - C_allow.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cost_Reduction_Needed = C_drift - (P_pasar × (1 - m_target)).</p>
   <h4>Contoh &amp; latihan</h4><p>Pasar menerima harga mesin pemotong mini Rp2.000.000. Target margin 25% → C_allow = Rp1.500.000. Desain awal berbiaya C_drift = Rp1.720.000. Tim teknik harus memangkas cost gap sebesar Rp220.000 melalui penyederhanaan komponen. Latihan: Hitung C_allow bila target margin 20%.</p>
-  <h4>Batas Cakupan</h4><p>Rincian metode Value Engineering dan DFMA terhubung ke Bab 17.</p>
+  <h4>Batas Cakupan</h4><p>Rincian metode Value Engineering dan DFMA terhubung ke Bab 16.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan biaya manufaktur langsung ke desain produk (DFM). Sumber: Datar &amp; Rajan (2021), Bab 12 &amp; Boothroyd, Dewhurst &amp; Knight (2011), Bab 1.</p>
   <h4>Kesalahan umum</h4><p>Membangun produk dengan biaya tinggi terlebih dahulu lalu memaksa pasar menerima harga mahal.</p>
   </details>
@@ -1247,7 +1247,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Penambahan 1 kali setup ulang menambah waktu T_su/Q + T_load/unload + risiko salah datum.</p>
   <h4>Contoh &amp; latihan</h4><p>Kantong sedalam 40 mm dengan radius sudut 1 mm memaksa penggunaan pahat Ø2 mm (L/D=20) yang sangat lambat atau proses EDM mahal. Mengubah radius sudut menjadi 5 mm memungkinkan pahat Ø10 mm (L/D=4) sehingga waktu frais turun 80%. Latihan: Identifikasi 3 fitur mahal pada desain blok hidrolik.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman CAM 5-sumbu secara teknis.</p>
-  <h4>Keterkaitan</h4><p>Menutup bahasan rekayasa biaya desain sebelum masuk pelaporan Bab 17. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menutup bahasan rekayasa biaya desain sebelum masuk struktur harga pokok, logistik, dan pengemasan manufaktur di Bab 17. Sumber: Boothroyd, Dewhurst &amp; Knight (2011), Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Merancang sudut dalam tajam 90° pada komponen hasil frais CNC.</p>
   </details>
 </details>
