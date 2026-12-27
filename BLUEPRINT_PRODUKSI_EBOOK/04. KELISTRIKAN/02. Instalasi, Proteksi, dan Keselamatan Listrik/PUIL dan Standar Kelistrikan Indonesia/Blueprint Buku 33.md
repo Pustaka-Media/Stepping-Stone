@@ -1204,7 +1204,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh terhitung:</strong> Trafo distribusi 100 kVA, 20 kV memiliki I_n = 100 / (1,732 × 20) ≈ 2,89 A. Dengan faktor pengaman 1,5, arus minimum 4,33 A → pilih fuse link standar 5 A atau 6 A. <strong>Latihan:</strong> Hitung I_n primer (A) trafo 250 kVA pada 20 kV dan estimasikan nilai 1,5 × I_n untuk pemilihan fuse link.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pelebur tegangan rendah NH Fuse dibahas pada Subbab 4.C dan Subbab 12.C.</p>
+  <p>Pelebur tegangan rendah NH Fuse dibahas pada Subbab 12.C.</p>
   <h4>Keterkaitan</h4>
   <p>Terkait langsung dengan proteksi sisi primer trafo di Bab 10 dan Bab 11.</p>
   <h4>Kesalahan umum</h4>
@@ -1678,7 +1678,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p><strong>Contoh terhitung:</strong> Trafo 400 kVA (I_n ≈ 577 A) menyuplai 4 jurusan TR seimbang; arus per jurusan sekitar 577 / 4 ≈ 144,3 A. Dengan margin 1,25× (180,3 A), pilih NH Fuse standar 200 A (jika KHA kabel ≥ 200 A). <strong>Latihan:</strong> Hitung arus nominal rata-rata per jurusan (A) untuk trafo 630 kVA (I_n ≈ 909 A) yang dibagi rata ke 6 jurusan TR.</p>
   <h4>Batas Cakupan</h4>
-  <p>Panel distribusi internal gedung bertingkat (LVMDP kompleks) telah dibahas pada Bab 4.</p>
+  <p>Panel distribusi internal gedung bertingkat (LVMDP kompleks) telah dibahas pada Bab 3.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi titik awal saluran kabel TR pada Bab 5.</p>
   <h4>Kesalahan umum</h4>
@@ -2073,7 +2073,7 @@
   <h4>Batas Cakupan</h4>
   <p>Perhitungan aliran daya non-linear Newton-Raphson penuh berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Berpasangan dengan perhitungan drop tegangan TR pada Subbab 3.D.</p>
+  <p>Berpasangan dengan perhitungan drop tegangan TR pada Subbab 2.C.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan komponen reaktansi X pada konduktor udara 20 kV sehingga hasil perhitungan drop tegangan terlalu optimistis.</p>
   </details>
@@ -2100,7 +2100,7 @@
   <h4>Batas Cakupan</h4>
   <p>Audit susut non-teknis (P2TL) berada di luar pembahasan teknis instalasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan perbaikan faktor daya di Subbab 3.F.</p>
+  <p>Terkait langsung dengan perbaikan faktor daya di Subbab 3.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menaikkan penampang kabel hanya di ujung penyulang padahal segmen pangkal adalah penyumbang arus dan rugi daya terbesar.</p>
   </details>
@@ -2154,7 +2154,7 @@
   <h4>Batas Cakupan</h4>
   <p>Desain filter harmonisa aktif industri mendalam berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Relevan untuk pengamanan kapasitor bank TR pada Subbab 3.F.</p>
+  <p>Relevan untuk pengamanan kapasitor bank TR pada Subbab 3.D.</p>
   <h4>Kesalahan umum</h4>
   <p>Memasang kapasitor bank murni tanpa detuned reactor pada pabrik dominan inverter sehingga memicu resonansi harmonisa.</p>
   </details>
