@@ -522,9 +522,9 @@
   <h4>Tujuan</h4><p>Pembaca mampu menghitung porsi energi terbuang akibat massa jig dan memilih material penahan anti-lengket.</p>
   <h4>Poin bahasan</h4><p>Rasio massa jig terhadap benda kerja (jig-to-part ratio); material tahan panas (stainless 310, Inconel, grafit); stop-off paint untuk mencegah filler membasahi jig.</p>
   <h4>Definisi &amp; notasi</h4><p>Energi pemanasan total Q_tot = (m_part · c_p,part + m_jig · c_p,jig) · ΔT; fraksi energi produktif η_part = Q_part / Q_tot.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Targetkan rasio m_jig / m_part serendah mungkin (&lt; 1,0 bila memungkinkan), beri bukaan agar gas/radiasi menembus bebas, dan sediakan kelonggaran ekspansi termal agar jig tidak menjepit sambungan hingga melengkung (O'Brien, 2004; Groover, 2020). Rujukan: Groover (2020) dan O'Brien (2004) Sumber: O'Brien (2004); Groover (2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Targetkan rasio m_jig / m_part serendah mungkin (&lt; 1,0 bila memungkinkan), beri bukaan agar gas/radiasi menembus bebas, dan sediakan kelonggaran ekspansi termal agar jig tidak menjepit sambungan hingga melengkung (O'Brien, 2004; Groover, 2020).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada siklus BCu 1120 °C (ΔT = 1095 K, c_p ≈ 0,50 kJ/kg·K), rakitan baja bermassa 0,6 kg yang dipegang jig baja tahan karat 1,8 kg (rasio jig/part = 3.0) menyerap energi total Q_tot = 1314.0 kJ. Hanya 0,6 / 2,4 = 25% energi yang benar-benar memanaskan produk! Latihan: Jika jig didesain ulang menjadi 0,6 kg, berapa persen penghematan energi pemanasan total per siklus?</p>
-  <h4>Batas Cakupan</h4><p>Desain pegas kompensasi ekspansi tingkat lanjut untuk turbin dirgantara tidak diuraikan Sumber: Groover (2020).</p>
+  <h4>Batas Cakupan</h4><p>Desain pegas kompensasi ekspansi tingkat lanjut untuk turbin dirgantara tidak diuraikan (Groover, 2020).</p>
   <h4>Keterkaitan</h4><p>Melengkapi perencanaan siklus tungku Bab 7.A–C dan efisiensi biaya Bab 18.C.</p>
   <h4>Kesalahan umum</h4><p>Merancang jig masif kaku tanpa ruang gerak ekspansi sehingga pipa melintir atau terlepas dari dudukannya saat dipanaskan.</p>
   </details>
@@ -930,7 +930,7 @@
   <h4>Poin bahasan</h4><p>Grafik beban patah vs L_o yang melandai pada sambungan panjang; peran deformasi plastis perekat toughened; perbandingan strategi menambah lebar b vs menambah panjang L_o.</p>
   <h4>Definisi &amp; notasi</h4><p>Efisiensi geometri sederhana: menambah lebar b meningkatkan luas dan beban secara linier penuh (F ∝ b), sedangkan menambah L_o mengalami diminishing returns karena shear-lag.</p>
   <h4>Rumus &amp; prosedur</h4><p>Saat memerlukan tambahan kapasitas beban 2× lipat pada sambungan epoksi yang sudah melewati panjang efektifnya, perlebar sambungan b atau gunakan double-lap joint daripada memanjangkan L_o (ASTM D1002-10(2019); Groover, 2020).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pengujian epoksi kaku dengan t_a = 0,2 mm, memperpanjang L_o dari 12,7 mm ke 50 mm menaikkan K_s dari 2,13 ke 7,96 — sebagian besar zona tengah nyaris tidak memikul beban geser. Sebaliknya, menggandakan lebar b dari 25 mm ke 50 mm pada L_o = 12,7 mm menggandakan kapasitas secara penuh. Latihan: Pada komponen rangka kotak sempit di mana lebar b tidak bisa diubah, strategi apa yang dapat menurunkan K_s?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pengujian epoksi kaku dengan t_a = 0,2 mm, memperpanjang L_o dari 12,7 mm ke 50 mm menaikkan K_s dari 1,81 ke 6,64 — sebagian besar zona tengah nyaris tidak memikul beban geser. Sebaliknya, menggandakan lebar b dari 25 mm ke 50 mm pada L_o = 12,7 mm menggandakan kapasitas secara penuh. Latihan: Pada komponen rangka kotak sempit di mana lebar b tidak bisa diubah, strategi apa yang dapat menurunkan K_s?</p>
   <h4>Batas Cakupan</h4><p>Kajian kelelahan retak zona kohesif (CZM) berbasis FEM tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar optimasi geometri sambungan Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Terus menambah panjang overlap hingga 150 mm pada sambungan pelat tipis sambil berharap keamanan naik linier.</p>
