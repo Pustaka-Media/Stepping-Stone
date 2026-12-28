@@ -80,7 +80,7 @@
   <h4>Poin bahasan</h4><p>Sumber energi eksternal vs internal; koherensi fasa; besaran terukur berupa koefisien hamburan balik $\sigma^0$ (aktif) vs suhu kecerahan $T_B$ (pasif); ketersediaan siang-malam dan segala cuaca.</p>
   <h4>Definisi &amp; notasi</h4><p>$\sigma^0$ koefisien hamburan balik ternormalisasi ($\text{m}^2/\text{m}^2$ atau dB); $T_B$ suhu kecerahan radiometrik (K); emisivitas permukaan $\varepsilon$ (tanpa dimensi, $0 \le \varepsilon \le 1$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk sistem aktif gunakan perbandingan daya pantul terhadap daya pancar ($P_r/P_t$); untuk pasif gunakan pendekatan Rayleigh-Jeans $T_B = \varepsilon T_{\text{fis}}$ [S-4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: membandingkan pemetaan banjir siang-malam memakai SAR pita C (aktif) versus radiometer pasif pita K untuk kelembapan tanah global. Latihan: susun tabel perbandingan resolusi spasial, daya, dan ketergantungan cuaca untuk tiga instrumen nyata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membandingkan pemetaan banjir siang-malam memakai SAR pita C (aktif) versus radiometer pasif pita K untuk kelembapan tanah global; secara kuantitatif, tanah kering dengan $\varepsilon = 0{,}90$ pada $T_{\text{fis}} = 300\text{ K}$ menghasilkan suhu kecerahan pasif $T_B = \varepsilon T_{\text{fis}} = 270\text{ K}$, sedangkan pada radar aktif penggandaan jarak sasaran $R \to 2R$ menurunkan daya terima sebesar $(1/2)^4 = 1/16$ ($-12{,}04\text{ dB}$). Latihan: hitung $T_B$ permukaan air dengan $\varepsilon = 0{,}35$ pada $T_{\text{fis}} = 300\text{ K}$, lalu susun tabel perbandingan resolusi spasial, daya, dan ketergantungan cuaca untuk tiga instrumen nyata.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas sensor optik/inframerah termal secara kuantitatif; fokus pada rezim gelombang mikro dan radio.</p>
   <h4>Keterkaitan</h4><p>Menjadi kerangka pembanding bagi Bab 2–10 (aktif) dan Bab 15 (pasif).</p>
   <h4>Kesalahan umum</h4><p>Mengira radiometer pasif mengukur suhu termodinamika permukaan secara langsung tanpa memperhitungkan emisivitas.</p>
@@ -513,7 +513,7 @@
   <h4>Poin bahasan</h4><p>Definisi ko-polarisasi ($HH, VV$) dan polarisasi silang ($HV, VH$); simetri resiprositas monostatik ($S_{HV}=S_{VH}$); kepekaan polarisasi terhadap batang vertikal dan kanopi.</p>
   <h4>Definisi &amp; notasi</h4><p>$\mathbf{S} = \begin{bmatrix} S_{HH} &amp; S_{HV} \\ S_{VH} &amp; S_{VV} \end{bmatrix}$ matriks hamburan kompleks.</p>
   <h4>Rumus &amp; prosedur</h4><p>Daya terhambur pada saluran $pq$ memenuhi $\sigma_{pq} = 4\pi |S_{pq}|^2$ [S-4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: gedung kota menghasilkan pantulan *double-bounce* kuat ($HH$ dan $VV$ berbeda fasa $180^\circ$), sedangkan hutan lebat memicu polarisasi silang $HV$ tinggi akibat hamburan berulang ranting. Latihan: identifikasi mekanisme hamburan dominan pada permukaan danau tenang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gedung kota menghasilkan pantulan *double-bounce* kuat ($HH$ dan $VV$ berbeda fasa $180^\circ$), sedangkan hutan lebat memicu polarisasi silang $HV$ tinggi akibat hamburan berulang ranting; untuk ilustrasi kuantitatif dari matriks hamburan, jika $|S_{VV}| = 0{,}5\text{ m}$ maka penampang hamburan radarnya adalah $\sigma_{VV} = 4\pi|S_{VV}|^2 = 4\pi(0{,}25) = \pi \approx 3{,}14\text{ m}^2$ ($4{,}97\text{ dBsm}$). Latihan: hitung $\sigma_{HV}$ dalam $\text{m}^2$ dan $\text{dBsm}$ jika $|S_{HV}| = 0{,}2\text{ m}$, lalu identifikasi mekanisme hamburan dominan pada permukaan danau tenang.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan dekomposisi polarimetri penuh (Freeman-Durden/Cloude-Pottier); fokus pada fisika dasar $HH/VV/HV$.</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan polarimetri radar cuaca (Bab 8) dan SAR polarimetrik (Bab 16).</p>
   <h4>Kesalahan umum</h4><p>Mengira refleksi bola logam sempurna mengubah polarisasi linear horizontal menjadi vertikal pada hamburan balik monostatik.</p>
@@ -1016,7 +1016,7 @@
   <h4>Poin bahasan</h4><p>Transmisi koreksi vektor via satelit geostasioner; batas proteksi horizontal/vertikal (HPL/VPL); konsep *Receiver Autonomous Integrity Monitoring* (RAIM) memakai minimal 5–6 satelit.</p>
   <h4>Definisi &amp; notasi</h4><p>$HPL$ *Horizontal Protection Level* (m); $HAL$ *Horizontal Alert Limit* (m).</p>
   <h4>Rumus &amp; prosedur</h4><p>Syarat keselamatan pendaratan: $HPL \le HAL$ dan $VPL \le VAL$; deteksi kegagalan satu satelit membutuhkan $N \ge 5$ satelit (identifikasi membutuhkan $N \ge 6$) [S-3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pesawat melakukan pendekatan instrumen tidak boleh memakai solusi GPS jika stasiun monitor mendeteksi satelit dengan galat jam melompat dalam waktu $<6\text{ s}$. Latihan: jelaskan perbedaan antara akurasi tinggi dan integritas tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pesawat melakukan pendekatan instrumen tidak boleh memakai solusi GPS jika stasiun monitor mendeteksi satelit dengan galat jam melompat dalam waktu $&lt;6\text{ s}$. Latihan: jelaskan perbedaan antara akurasi tinggi dan integritas tinggi.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada prinsip fisika pengukuran dan ketersediaan; tidak membahas sertifikasi penerbangan ICAO secara hukum.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan DGPS Subbab 14.C ke aplikasi keselamatan kritis.</p>
   <h4>Kesalahan umum</h4><p>Menganggap posisi GPS selalu akurat jika penerima melaporkan $HDOP$ kecil tanpa memeriksa konsistensi residu antar-satelit.</p>
@@ -1070,7 +1070,7 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa air laut yang hangat dapat tampak jauh lebih dingin daripada tanah kering pada citra radiometer [S-4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menerapkan hukum Kirchhoff ($\varepsilon = 1 - \Gamma$) untuk menghitung $T_B$ berbagai permukaan alam.</p>
-  <h4>Poin bahasan</h4><p>Emisivitas permukaan datar dari koefisien refleksi Fresnel; kontras dielektrik air ($arepsilon_r \approx 80$) vs tanah kering ($arepsilon_r \approx 3\text{--}5$); ketergantungan polarisasi $H$ dan $V$.</p>
+  <h4>Poin bahasan</h4><p>Emisivitas permukaan datar dari koefisien refleksi Fresnel; kontras dielektrik air ($\varepsilon_r \approx 80$) vs tanah kering ($\varepsilon_r \approx 3\text{--}5$); ketergantungan polarisasi $H$ dan $V$.</p>
   <h4>Definisi &amp; notasi</h4><p>$\varepsilon$ emisivitas ($0\text{--}1$); $\Gamma = |R_F|^2$ reflektivitas daya Fresnel; $T_B$ suhu kecerahan (K).</p>
   <h4>Rumus &amp; prosedur</h4><p>$T_B = \varepsilon\,T_{\text{fis}}$ (tanpa memperhitungkan hamburan langit pantul) [S-4].</p>
   <h4>Contoh &amp; latihan</h4><p>Hasil terverifikasi pada $T_{\text{fis}} = 300\text{ K}$: laut tenang ($37\text{ GHz}$, $\varepsilon = 0{,}45$) $\to T_B = 135{,}0\text{ K}$; tanah basah ($\varepsilon = 0{,}60$) $\to 180{,}0\text{ K}$; tanah kering ($\varepsilon = 0{,}90$) $\to 270{,}0\text{ K}$; kanopi vegetasi ($\varepsilon = 0{,}95$) $\to 285{,}0\text{ K}$. Latihan: hitung penurunan $T_B$ jika kelembapan tanah naik sehingga $\varepsilon$ turun dari $0{,}90$ ke $0{,}70$.</p>
