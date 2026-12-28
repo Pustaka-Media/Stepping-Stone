@@ -23,11 +23,11 @@
   <h4>Poin bahasan</h4>
   <p>Kerapatan elektron ≈ kerapatan ion ($n_e \approx n_i$); panjang Debye $\lambda_D \ll L$; frekuensi plasma melebihi frekuensi tumbukan netral [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$\lambda_D = \sqrt{\frac{\varepsilon_0 k_B T_e}{n_e e^2}} \approx 7430 \sqrt{\frac{T_e(\text{eV})}{n_e(\text{cm}^{-3})}}$ cm [S2].</p>
+  <p>$\lambda_D = \sqrt{\frac{\varepsilon_0 k_B T_e}{n_e e^2}} \approx 743 \sqrt{\frac{T_e(\text{eV})}{n_e(\text{cm}^{-3})}}$ cm [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung $\lambda_D$. 2) Bandingkan dengan ukuran ruang tabung $L$. 3) Pastikan $\lambda_D \ll L$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: glow discharge dengan $T_e = 2$ eV dan $n_e = 10^{10}\ \text{cm}^{-3}$ memiliki $\lambda_D \approx 7430 \sqrt{2 \times 10^{-10}} \approx 0{,}105$ mm (jauh lebih kecil dari tabung 10 cm!) [S2]. Latihan: hitung $\lambda_D$ bila $n_e = 10^{12}\ \text{cm}^{-3}$ dan $T_e = 2$ eV (jawaban: $\approx 0{,}0105$ mm = $10{,}5\ \mu$m).</p>
+  <p>Contoh: glow discharge dengan $T_e = 2$ eV dan $n_e = 10^{10}\ \text{cm}^{-3}$ memiliki $\lambda_D \approx 743 \sqrt{2 \times 10^{-10}} \approx 0{,}0105\text{ cm} = 0{,}105$ mm (jauh lebih kecil dari tabung 10 cm!) [S2]. Latihan: hitung $\lambda_D$ bila $n_e = 10^{12}\ \text{cm}^{-3}$ dan $T_e = 2$ eV (jawaban: $\approx 0{,}0105$ mm = $10{,}5\ \mu$m).</p>
   <h4>Batas Cakupan</h4>
   <p>Derivasi lengkap fungsi distribusi Boltzmann dirujuk ke referensi lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -1788,11 +1788,11 @@
   <h4>Poin bahasan</h4>
   <p>Plasma ICP: $n_e = 10^{11}\ \text{cm}^{-3}$, $T_e = 4$ eV, ukuran ruang $L = 20$ cm [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$\lambda_D \approx 7430\sqrt{T_e/n_e}$ cm; $f_{pe} \approx 9000\sqrt{n_e}$ Hz [S2].</p>
+  <p>$\lambda_D \approx 743\sqrt{T_e(\text{eV})/n_e(\text{cm}^{-3})}$ cm; $f_{pe} \approx 9000\sqrt{n_e}$ Hz [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusi nilai numerik lalu bandingkan $\lambda_D$ terhadap $L$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\lambda_D \approx 7430\sqrt{4\times 10^{-11}} \approx 0{,}047$ mm ($\ll 200$ mm, sah plasma!). Latihan: hitung $f_{pe}$ dalam GHz (jawaban: $9000\sqrt{10^{11}} \approx 2{,}85\times 10^9$ Hz $\approx 2{,}85$ GHz).</p>
+  <p>Contoh: $\lambda_D \approx 743\sqrt{4\times 10^{-11}} \approx 0{,}0047\text{ cm} = 0{,}047$ mm ($\ll 200$ mm, sah plasma!). Latihan: hitung $f_{pe}$ dalam GHz (jawaban: $9000\sqrt{10^{11}} \approx 2{,}85\times 10^9$ Hz $\approx 2{,}85$ GHz).</p>
   <h4>Batas Cakupan</h4>
   <p>Uji Bab 1.A dan 5.A.</p>
   <h4>Keterkaitan</h4>
