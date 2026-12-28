@@ -2,5538 +2,1995 @@
 
 <h2>Daftar Bab Buku 30</h2>
 
-<p><strong>Batas Cakupan:</strong> Jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave; plasma processing (semikonduktor, deposition); sistem penyalaan dan diagnosis; keamanan dan teknis; fotografi plasma. TIDAK membahas proses manufaktur industri secara mendetail (di luar 12 bidang: bidang 10 TEKNIK SIPIL)</p>
+<p><strong>Identitas Buku:</strong> Bidang 03. FISIKA — Cabang 02. Elektromagnetisme — Rumpun Fisika Plasma — Buku 30.</p>
+<p><strong>Batas Cakupan:</strong> Jenis plasma laboratorium: busur (arc), glow discharge, RF, dan mikrowave; pemrosesan plasma (semikonduktor, deposisi tipis, etsa); sistem penyalaan dan diagnosis dasar (probe Langmuir, spektroskopi emisi optik); keamanan listrik dan radiasi serta fotografi plasma. TIDAK membahas proses manufaktur sipil/industri skala penuh di luar fisika plasma laboratorium, tidak membahas fusi termonuklir astrofisika (milik Buku 31 dan cabang Astrofisika), dan tidak membahas elektrodinamika relativistik.</p>
+
+<p><strong>Pustaka Acuan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> Lieberman, M. A., &amp; Lichtenberg, A. J. (2005). <em>Principles of Plasma Discharges and Materials Processing</em> (2nd ed.). Wiley-Interscience, ISBN <code>978-0-471-72001-0</code> (lucutan <em>glow</em>, RF CCP/ICP, <em>sheath</em>, etsa/deposisi, dan probe Langmuir).</li>
+  <li><strong>[S2]</strong> Chen, F. F. (2016). <em>Introduction to Plasma Physics and Controlled Fusion</em> (3rd ed.). Springer, ISBN <code>978-3-319-22308-7</code> (panjang Debye, frekuensi plasma, plasma dingin/atmosfer, dan aplikasi laboratorium).</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Pengantar Plasma Laboratorium dan Skala Energinya</h2></summary>
+<p><strong>Catatan:</strong> Memposisikan plasma buatan manusia di antara gas netral dan plasma astrofisika.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Apa yang Membedakan Plasma Lab dari Gas Biasa</h3></summary>
+  <p><strong>Catatan:</strong> Quasi-netralitas dan perilaku kolektif partikel bermuatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri.</p>
-
+  <p>Menyebutkan tiga syarat utama suatu gas terionisasi disebut plasma.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kerapatan elektron ≈ kerapatan ion ($n_e \approx n_i$); panjang Debye $\lambda_D \ll L$; frekuensi plasma melebihi frekuensi tumbukan netral [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\lambda_D = \sqrt{\frac{\varepsilon_0 k_B T_e}{n_e e^2}} \approx 7430 \sqrt{\frac{T_e(\text{eV})}{n_e(\text{cm}^{-3})}}$ cm [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Hitung $\lambda_D$. 2) Bandingkan dengan ukuran ruang tabung $L$. 3) Pastikan $\lambda_D \ll L$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: glow discharge dengan $T_e = 2$ eV dan $n_e = 10^{10}\ \text{cm}^{-3}$ memiliki $\lambda_D \approx 7430 \sqrt{2 \times 10^{-10}} \approx 0{,}105$ mm (jauh lebih kecil dari tabung 10 cm!) [S2]. Latihan: hitung $\lambda_D$ bila $n_e = 10^{12}\ \text{cm}^{-3}$ dan $T_e = 2$ eV (jawaban: $\approx 0{,}0105$ mm = $10{,}5\ \mu$m).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivasi lengkap fungsi distribusi Boltzmann dirujuk ke referensi lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pembuka Bab 2–18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira setiap nyala api kecil otomatis merupakan plasma padat ideal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Plasma Termal (LTE) vs Plasma Non-Termal (Dingin)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa lampu neon tidak melelehkan tabung kaca meski elektronnya panas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan suhu elektron $T_e$ dari suhu ion/gas netral $T_g$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Plasma termal (arc/obor plasma): $T_e \approx T_i \approx T_g$ ribuan K; Plasma non-termal (glow/RF): $T_e \approx 1$–$5$ eV ($10^4$ K) sementara $T_g \approx 300$–$500$ K [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$1\text{ eV} \approx 11.605$ K; derajat ionisasi $\alpha = n_e / (n_e + n_g)$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Bandingkan $T_e$ terhadap $T_g$. 2) Cek tekanan kerja (rendah memicu non-termal) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $T_e = 3$ eV setara suhu kinetik $\approx 34.815$ K, namun karena massa elektron jauh lebih kecil dari atom argon dan tekanan rendah, gas tetap hangat disentuh [S1]. Latihan: konversi $T_e = 2{,}5$ eV ke kelvin (jawaban: $\approx 29.013$ K).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan analisis spektroskopi bintang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pembeda utama Bab 3 (glow) vs Bab 4 (arc).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap suhu elektron 3 eV berarti dinding reaktor bersuhu 35.000 K.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Rentang Tekanan, Kerapatan, dan Daya di Laboratorium</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan rezim operasi dari vakum tinggi hingga atmosfer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung kerapatan gas netral $n_g$ dari tekanan $P$ (mTorr/Pa).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hukum gas ideal $n_g = P / (k_B T_g)$; glow discharge ~0,01–10 Torr, arc ~1 atm, ICP ~1–50 mTorr [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$1\text{ Torr} = 133{,}32$ Pa; pada 300 K, $n_g(\text{cm}^{-3}) \approx 3{,}22 \times 10^{16} P(\text{Torr})$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Ubah tekanan ke Torr atau Pa. 2) Hitung $n_g$. 3) Hitung derajat ionisasi $\alpha = n_e/n_g$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: argon 100 mTorr (0,1 Torr) pada 300 K memiliki $n_g \approx 3{,}22 \times 10^{15}\ \text{cm}^{-3}$; jika $n_e = 10^{10}\ \text{cm}^{-3}$, maka $\alpha \approx 3{,}1 \times 10^{-6}$ [S1]. Latihan: hitung $n_g$ pada tekanan 10 mTorr (0,01 Torr) (jawaban: $\approx 3{,}22 \times 10^{14}\ \text{cm}^{-3}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan satuan SI atau cm⁻³ secara konsisten.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar Bab 2–7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur Torr dan Pa tanpa faktor 133,32.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Peran Elektron Cepat dan Tumbukan Ionisasi</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana medan listrik luar menjaga plasma tetap menyala.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan keseimbangan antara laju ionisasi dan kehilangan partikel ke dinding.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tumbukan elastis vs tak elastis (eksitasi penghasil cahaya dan ionisasi penghasil pasangan elektron–ion baru) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mean free path $\lambda_m = 1 / (n_g \sigma)$ dengan $\sigma$ penampang tumbukan ($\text{m}^2$) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Hitung $\lambda_m$. 2) Bandingkan terhadap jarak antar-elektroda $d$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada $n_g = 3 \times 10^{21}\ \text{m}^{-3}$ dan $\sigma = 10^{-19}\ \text{m}^2$, $\lambda_m = 1 / 300 \approx 3{,}3$ mm [S1]. Latihan: hitung $\lambda_m$ bila tekanan dinaikkan 2× sehingga $n_g = 6 \times 10^{21}\ \text{m}^{-3}$ (jawaban: $\approx 1{,}67$ mm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kurva penampang lintang kuantum tidak diturunkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Dasar hukum Paschen Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ion berat yang paling banyak mengionisasi gas pada lucutan dingin.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Batas Cakupan Buku 30 terhadap Buku 31 dan Cabang Lain</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan eksperimen laboratorium dari matahari (Buku 31).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi topik milik Buku 30 vs Buku 31.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Buku 30 fokus pada lucutan lab (glow, arc, RF, mikrowave), diagnosis, pengolahan permukaan, K3, dan foto; Buku 31 fokus pada keseimbangan bintang/matahari [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Lab vs Astrophysical plasma: skala sentimeter buatan manusia vs skala jutaan kilometer gravitasi [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rujuk Buku 31 untuk kesetimbangan hidrostatik bintang dan Bidang 04 untuk desain catu daya industri [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: menghitung tegangan breakdown argon 1 cm ada di Buku 30; menghitung tekanan inti matahari ada di Buku 31 [S1]. Latihan: di buku mana diagnosis probe Langmuir dibahas (jawaban: Buku 30).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proses manufaktur skala pabrik penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga batas seri Fisika Plasma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membahas fusi gravitasi bintang di dalam bab lucutan vakum.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>F. Peta Jalan 18 Bab Buku 30</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan alur dari penyalaan hingga aplikasi dan keselamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri.</p>
-
+  <p>Memahami urutan topik di sepanjang Buku 30.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Blok 1 (Bab 2–5): penyalaan, glow, arc, RF/mikrowave; Blok 2 (Bab 6–8): sheath, vakum, pemrosesan plasma; Blok 3 (Bab 9–11): diagnosis &amp; fotografi; Blok 4 (Bab 12–18): keselamatan, kasus, latihan, dan sintesis [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Diagnostic loop: nyalakan → ukur → pahami → optimalkan dengan aman [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pelajari teori dasar lucutan sebelum memasuki eksperimen pemrosesan atau fotografi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Bab 10 (probe Langmuir) menggunakan konsep sheath dari Bab 6 dan suhu elektron dari Bab 1 [S1]. Latihan: blok bab mana yang membahas hukum Paschen dan sistem penyalaan (jawaban: Bab 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ringkasan struktur buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Peta navigasi Bab 2–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyalakan sumber RF tanpa membaca bab keselamatan dan matching network.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 2: Pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui mekanisme jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave langkah demi langkah; Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata; Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave; Pertanyaan terbuka terkait jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Penyalaan Plasma (Breakdown) dan Hukum Paschen</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan bagaimana gas isolator berubah mendadak menjadi konduktor bercahaya.</p>
   <details>
-  <summary><h3>A. Mekanisme jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Avalanche Townsend dan Emisi Sekunder Katoda</h3></summary>
+  <p><strong>Catatan:</strong> Mekanisme berantai yang melipatgandakan satu elektron bebas menjadi jutaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pada akhir subbab, pembaca sanggup membedakan jenis plasma laboratorium: arc dari glow discharge dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-
+  <p>Menghitung faktor pengali elektron $e^{\alpha d}$ dalam medan listrik seragam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme jenis plasma laboratorium: arc dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Elektron primer menumbuk atom menghasilkan elektron baru ($\alpha$); ion positif menabrak katoda melepas elektron sekunder ($\gamma$) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Townsend criterion: $\gamma (e^{\alpha d} - 1) = 1$ untuk lucutan mandiri (self-sustaining) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Pastikan elektron memperoleh energi cukup sebelum tumbukan. 2) Cek syarat $\gamma$ material katoda [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jenis plasma laboratorium: arc dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jenis plasma laboratorium: arc yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jika $\alpha d = 5$, faktor pengali $e^5 \approx 148{,}4$; agar mandiri butuh $\gamma \ge 1/147{,}4 \approx 0{,}0068$ [S1]. Latihan: hitung $e^{\alpha d}$ bila $\alpha d = 4$ (jawaban: $\approx 54{,}6$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab berikutnya ("Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model 1D seragam tanpa distorsi muatan ruang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ke depan, hasilnya diteruskan ke "Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave sebagai bahan mentahnya.</p>
-
+  <p>Dasar hukum Paschen Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira satu elektron tanpa emisi sekunder katoda cukup menyalakan glow DC stabil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Hukum Paschen dan Minimum Breakdown Voltage</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa terlalu rendah atau terlalu tinggi tekanan sama-sama sulit dinyalakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan bentuk kurva U Paschen terhadap hasil kali $p \cdot d$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan jenis plasma laboratorium: arc dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rumus empiris: $V_B = \frac{B \cdot p d}{\ln(A \cdot p d) - \ln[\ln(1 + 1/\gamma)]}$ dengan konstanta gas $A, B$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — jenis plasma laboratorium: arc; glow discharge; mikrowave — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$p \cdot d$: produk tekanan (Torr) dan jarak celah elektroda (cm) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Tentukan jenis gas dan jarak $d$. 2) Cari titik minimum $(pd)_{\min}$ untuk penyalaan termudah [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave yang memuat jenis plasma laboratorium: arc: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis plasma laboratorium: arc diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada udara standar, tegangan breakdown minimum $\approx 327$ V terjadi sekitar $pd \approx 0{,}57$ Torr·cm (jauh lebih rendah dari 30 kV/cm pada 1 atm!) [S1]. Latihan: pada $d = 2$ cm, tekanan berapa (Torr) agar udara tepat berada di minimum Paschen (jawaban: $0{,}57 / 2 = 0{,}285$ Torr).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kurva bergeser pada celah sangat mikro (&lt; 10 μm) akibat field emission.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci desain sistem vakum Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mevakumkan ruang serendah mungkin ($10^{-6}$ Torr) lalu heran mengapa plasma DC tidak mau menyala.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>C. Perbedaan Tegangan Breakdown di Berbagai Gas (Ar, He, N2, Udara)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa gas mulia jauh lebih mudah dinyalakan daripada gas diatomik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pada akhir subbab, pembaca sanggup membedakan jenis plasma laboratorium: arc dari glow discharge dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-
+  <p>Membandingkan argon dan helium terhadap nitrogen dan oksigen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai jenis plasma laboratorium: arc dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Gas mulia tidak membuang energi elektron ke getaran/rotasi molekul; argon paling populer untuk plasma lab karena murah dan mudah menyala [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (jenis plasma laboratorium: arc; glow discharge; mikrowave) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Electron-impact energy loss: gas molekul menyerap energi ke eksitasi vibrasional sebelum ionisasi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Gunakan argon untuk mulai menyalakan plasma (gas pembantu). 2) Baru masukkan gas reaktif (O2/N2) secara bertahap [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tegangan breakdown minimum argon $\approx 137$ V (jauh lebih rendah daripada udara $\approx 327$ V dan nitrogen $\approx 251$ V) [S1]. Latihan: hitung selisih tegangan minimum udara terhadap argon (jawaban: 190 V).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai bergantung kebersihan permukaan katoda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait langsung Bab 8 (plasma processing).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, kekeliruan khas pembaca adalah tertukar antara jenis plasma laboratorium: arc dan glow discharge, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan gas oksigen murni pada tegangan DC rendah tanpa gas penyala.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>D. Karakteristik Kurva I–V Lucutan Gas DC</h3></summary>
+  <p><strong>Catatan:</strong> Dari dark discharge → normal glow → abnormal glow → arc.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pada akhir subbab, pembaca sanggup membedakan jenis plasma laboratorium: arc dari glow discharge dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-
+  <p>Menempatkan mode kerja laboratorium pada peta arus–tegangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait jenis plasma laboratorium: arc dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Setelah breakdown, tegangan jatuh tajam ke tegangan nyala stabil; normal glow bertegangan konstan saat area katoda terisi bertahap; abnormal glow menaikkan tegangan &amp; menutupi seluruh katoda [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — jenis plasma laboratorium: arc; glow discharge; mikrowave — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ballast resistor ($R_b$): tahanan seri pembatas arus agar glow tidak meluncur menjadi arc merusak [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Pasang resistor seri. 2) Hitung arus kerja $I = (V_{\text{sumber}} - V_{\text{plasma}})/R_b$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sumber DC 1.000 V, $V_{\text{plasma}} = 300$ V, $R_b = 10\ \text{k}\Omega$ → $I = (1000-300)/10.000 = 70$ mA [S1]. Latihan: hitung $I$ bila $R_b$ dinaikkan menjadi $20\ \text{k}\Omega$ (jawaban: 35 mA).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Resistor wajib berdaya tahan panas cukup ($P = I^2 R$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jenis plasma laboratorium: arc dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan jenis plasma laboratorium: arc dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar rangkaian catu daya Bab 3–4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, kekeliruan khas pembaca adalah tertukar antara jenis plasma laboratorium: arc dan glow discharge, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghubungkan elektroda glow langsung ke sumber DC tegangan tinggi tanpa ballast resistor.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>E. Sumber Daya Penyalaan: DC, Pulsa, dan Igniter Frekuensi Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Tiga cara praktis memulai nyala plasma secara aman dan terkendali.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pada akhir subbab, pembaca sanggup membedakan jenis plasma laboratorium: arc dari glow discharge dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-
+  <p>Memilih metode penyalaan sesuai jenis reaktor dan tekanan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc dalam pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Lonjakan pulsa singkat (overvoltage) untuk glow/arc; igniter RF berdaya rendah untuk memicu elektron awal; lampu UV untuk menurunkan jitter breakdown [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Breakdown delay: jeda waktu antara pemberian tegangan dan munculnya nyala plasma [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Pastikan interlock vakum aktif. 2) Naikkan tegangan perlahan atau beri pulsa terkontrol. 3) Turunkan ke daya operasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: daya hilang pada ballast resistor 70 mA, $10\ \text{k}\Omega$ adalah $P = (0{,}07)^2(10.000) = 49$ W (wajib pakai resistor ≥ 100 W!) [S1]. Latihan: hitung daya resistor jika arus 50 mA dan $R_b = 10\ \text{k}\Omega$ (jawaban: 25 W).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rangkaian elektronika daya detail ada di Bidang 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar sistem penyalaan dan diagnosis". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang resistor karbon kecil 0,5 W sebagai ballast lucutan plasma.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 3: Pertanyaan terbuka seputar sistem penyalaan dan diagnosis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini; Penerapan sistem penyalaan dan diagnosis pada kasus nyata; Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis; Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar sistem penyalaan dan diagnosis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Glow Discharge: Struktur Daerah dan Fisika Dasar</h2></summary>
+<p><strong>Catatan:</strong> Membedah lapisan terang-gelap khas tabung lucutan DC tekanan rendah.</p>
   <details>
-  <summary><h3>A. Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Peta Daerah Katoda: Aston, Cathode Glow, Crookes Dark Space</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa area paling terang tidak selalu menempel tepat di katoda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi lokasi jatuhnya tegangan terbesar di dalam tabung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sistem penyalaan dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Cathode fall (Crookes dark space) menanggung sebagian besar penurunan tegangan DC dan mempercepat ion ke katoda untuk emisi sekunder [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cathode fall voltage ($V_c$): tegangan jatuh antara katoda dan tepi negative glow [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Amati tebal daerah gelap katoda. 2) Ingat bahwa tebalnya berbanding terbalik dengan tekanan gas ($p d_c \approx \text{konstan}$) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jika pada 0,5 Torr tebal cathode fall adalah 8 mm, maka saat tekanan naik ke 1,0 Torr tebalnya menyempit menjadi $\approx 4$ mm [S1]. Latihan: berapa perkiraan tebal pada 0,25 Torr (jawaban: $\approx 16$ mm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Ruang subbab berikutnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan medan ruang analitik Child-Langmuir penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem penyalaan dan diagnosis meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Ke depan, hasilnya diteruskan ke "Penerapan sistem penyalaan dan diagnosis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan sistem penyalaan dan diagnosis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sistem penyalaan dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar sistem penyalaan dan diagnosis dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan langsung ke Bab 6 (sheath).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sistem penyalaan dan diagnosis, kekeliruan khas pembaca adalah tertukar antara sistem penyalaan dan diagnosis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira medan listrik terbagi rata lurus dari katoda ke anoda.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>B. Negative Glow dan Positive Column</h3></summary>
+  <p><strong>Catatan:</strong> Bagian paling bercahaya tempat aplikasi dan demonstrasi berlangsung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan mekanisme eksitasi di negative glow dari positive column.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis</li>
-    <li>Pokok kegagalan model sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Negative glow ditenagai berkas elektron cepat dari katoda; positive column quasi-netral panjang mengisi sisa tabung (seperti pada lampu neon) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Positive column: plasma seragam dengan medan aksial lemah $E$ yang menyeimbangkan ionisasi dan difusi ke dinding [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Perpanjang tabung → positive column bertambah panjang, sementara daerah katoda tetap. 2) Sesuaikan tegangan sumber untuk $E \cdot L_{\text{pc}}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tabung dengan $V_c = 250$ V, medan positive column $E = 5$ V/cm, panjang 30 cm membutuhkan tegangan nyala total $V = 250 + 5(30) = 400$ V [S1]. Latihan: hitung tegangan nyala bila panjang positive column diperpanjang jadi 50 cm (jawaban: 500 V).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas arus rendah menjaga gas tetap non-termal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem penyalaan dan diagnosis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sistem penyalaan dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis") dan subbab berikutnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar fotografi plasma Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sistem penyalaan dan diagnosis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rumus Larmor bagi radiasi muatan yang dipercepat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap seluruh panjang tabung lampu neon mengalami tegangan jatuh katoda.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>C. Warna Emisi Khas Gas dan Eksitasi Atom</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa argon tampak ungu-kebiruan, neon oranye-merah, dan nitrogen merah muda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan panjang gelombang foton $\lambda$ dengan selisih energi tingkat atom $\Delta E$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sistem penyalaan dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Elektron bebas mengeksitasi elektron terikat; saat turun kembali ke tingkat rendah, atom memancarkan foton spesifik [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\Delta E = h c / \lambda \approx 1240 / \lambda(\text{nm})$ eV [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Ukur panjang gelombang puncak emisi. 2) Hitung $\Delta E$ (eV) untuk mengidentifikasi transisi gas [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: garis merah neon di $\lambda = 640$ nm setara selisih energi $\Delta E = 1240/640 \approx 1{,}94$ eV [S1]. Latihan: hitung $\Delta E$ untuk garis biru argon di $\lambda = 450$ nm (jawaban: $\approx 2{,}76$ eV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis spektrum kuantum multi-elektron di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sistem penyalaan dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Dasar spektroskopi OES Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sistem penyalaan dan diagnosis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode bayangan: muatan cermin pada konduktor ter-ground, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira warna cahaya plasma berubah hanya karena suhu tabung seperti filamen pijar.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>D. Normal vs Abnormal Glow dan Aplikasi Sputtering</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa sputtering dan pelapisan memilih mode abnormal glow.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pertanyaan terbuka seputar sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan keuntungan menutupi seluruh permukaan katoda secara seragam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sistem penyalaan dalam pertanyaan terbuka seputar sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pada abnormal glow, menaikkan tegangan menaikkan energi ion bombarding katoda sehingga atom target terlontar keluar (sputtering) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sputter yield ($Y$): jumlah atom target yang terlontar per 1 ion datang [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Operasikan pada mode abnormal glow agar cakupan merata. 2) Jaga tekanan agar atom terlontar mencapai substrat tanpa terlalu banyak hamburan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: energi ion argon 500 eV menumbuk target tembaga menghasilkan $Y \approx 2$ atom/ion; pada arus ion 10 mA ($6{,}24 \times 10^{16}$ ion/s), laju lontar $\approx 1{,}25 \times 10^{17}$ atom/s [S1]. Latihan: hitung laju lontar bila arus ion naik ke 20 mA (jawaban: $\approx 2{,}50 \times 10^{17}$ atom/s).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail magnetron sputtering dibahas di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar sistem penyalaan dan diagnosis untuk dipakai pada bab berikutnya, "Model teoretis untuk sistem penyalaan dan diagnosis". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Jembatan ke pemrosesan material Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berusaha menyemprot lapisan merata pada mode normal glow yang hanya menyentuh sebagian katoda.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Keseimbangan Panas dan Stabilitas Glow Discharge</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah glow berubah mendadak menjadi busur panas (glow-to-arc transition).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengenali pemicu transisi arc: pemanasan berlebih katoda dan hotspot lokal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bila daya listrik per luas katoda terlalu tinggi, emisi termionik mengambil alih dan arus melonjak tajam membentuk busur sempit [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Power density $p_d = V \cdot J$ ($\text{W/cm}^2$) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Batasi arus dengan ballast resistor. 2) Gunakan pendingin air di katoda target bila daya tinggi [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: katoda luas $20\ \text{cm}^2$ dengan $V = 400$ V dan $I = 0{,}2$ A menerima daya 80 W → densitas daya $4\ \text{W/cm}^2$ [S1]. Latihan: hitung densitas daya jika arus naik menjadi $0{,}5$ A pada luas sama (jawaban: $10\ \text{W/cm}^2$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 3.</p>
+  <h4>Keterkaitan</h4>
+  <p>Transisi ke Bab 4 (Arc).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan titik merah pijar kecil di sudut katoda yang menandai awal arc.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 4: Model teoretis untuk sistem penyalaan dan diagnosis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis; Mekanisme sistem penyalaan dan diagnosis langkah demi langkah; Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk sistem penyalaan dan diagnosis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Plasma Busur (Arc Discharge) dan Aplikasi Termal</h2></summary>
+<p><strong>Catatan:</strong> Membahas lucutan arus tinggi bertegangan rendah yang mendekati kesetimbangan termal.</p>
   <details>
-  <summary><h3>A. Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Karakteristik Fisika Busur Listrik (Arc)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa tegangan arc hanya puluhan volt namun arusnya puluhan hingga ratusan ampere.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan mekanisme emisi termionik katoda arc dari emisi sekunder glow.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sistem penyalaan dalam model teoretis untuk sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Katoda sangat panas ($&gt; 2.500$ K) memancarkan elektron termionik; plasma sangat padat ($n_e \sim 10^{16}$–$10^{18}\ \text{cm}^{-3}$) dan mendekati LTE ($T_e \approx T_g \approx 5.000$–$15.000$ K) [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karakteristik I–V menurun (negative differential resistance): makin besar arus, makin rendah tegangan arc [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Wajib memakai sumber arus konstan (CC) atau induktor/resistor pembatas. 2) Lindungi elektroda dari pelelehan cepat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: obor arc 100 A pada tegangan 25 V melepas daya $P = 2.500$ W ($2{,}5$ kW) di ruang hanya beberapa sentimeter kubik [S1]. Latihan: hitung daya busur bila arus 150 A dan tegangan 30 V (jawaban: 4,5 kW).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sistem penyalaan dan diagnosis. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan panduan teknik las industri (lihat bidang 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem penyalaan dan diagnosis meletakkan bekal bagi seluruh rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk sistem penyalaan dan diagnosis</li>
-    <li>Pokok hubungan dasar sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sistem penyalaan dan diagnosis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sistem penyalaan dan diagnosis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Kontras langsung dengan Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sistem penyalaan dan diagnosis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk sistem penyalaan dan diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghubungkan busur langsung ke sumber tegangan konstan tanpa pembatas arus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme sistem penyalaan dan diagnosis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Emisi Termionik dan Pemilihan Material Elektroda</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa tungsten dan grafit menjadi elektroda utama busur lab.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghubungkan titik lebur dan fungsi kerja ($\phi$) terhadap umur elektroda.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sistem penyalaan dalam model teoretis untuk sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tungsten (titik lebur ~3.422 °C) dan karbon/grafit tahan panas ekstrem; penambahan thoria/ceria menurunkan fungsi kerja agar elektron lebih mudah lepas [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hukum Richardson–Dushman secara kualitatif: arus emisi naik eksponensial terhadap suhu dan turun tajam saat $\phi$ kecil [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Pilih elektroda bertitik lebur tinggi. 2) Gunakan aliran gas inert (argon) agar elektroda tidak cepat teroksidasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: menurunkan suhu kerja katoda dengan paduan oksida bertitik kerja rendah mengurangi penguapan elektroda secara drastis [S1]. Latihan: sebutkan alasan utama udara biasa cepat mengikis elektroda grafit panas (jawaban: oksidasi karbon membentuk gas CO/CO₂ pada suhu tinggi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Derivasi mekanika kuantum Richardson di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kaitan ke perangkat pemanas lab.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sistem penyalaan dan diagnosis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai elektroda tembaga tipis tanpa pendingin air pada busur DC kontinu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>C. Obor Plasma (Plasma Torch): Transferred vs Non-Transferred</h3></summary>
+  <p><strong>Catatan:</strong> Dua konfigurasi utama jet plasma atmosfer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan busur langsung ke benda kerja dari busur tertutup di dalam nozzle.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sistem penyalaan dalam model teoretis untuk sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Transferred arc menyambung ke benda kerja konduktif (pemanasan/potong); Non-transferred menyemburkan gas panas dari dua elektroda internal (spray coating/non-konduktif) [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Thermal efficiency = panas terserap gas atau benda / daya listrik total [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Gunakan transferred untuk target logam konduktif. 2) Gunakan non-transferred untuk keramik atau limbah [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: obor 10 kW dengan efisiensi 60% menyalurkan 6 kW panas ke aliran gas [S2]. Latihan: jika kapasitas panas efektif gas mengangkat suhu 1 g/s sebesar 3 kJ/g, berapa aliran gas maksimum yang bisa dipanaskan 6 kW (jawaban: 2 g/s).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Mekanisme sistem penyalaan dan diagnosis langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain pendinginan air nozzle detail ada di bidang 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sistem penyalaan dan diagnosis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi langsung Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sistem penyalaan dan diagnosis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk sistem penyalaan dan diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rumus Larmor bagi radiasi muatan yang dipercepat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengarahkan transferred arc pada sampel keramik isolator.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>D. Bahaya Radiasi UV Intens dan Pendinginan Busur</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa mata dan kulit dapat terbakar hanya dalam hitungan detik melihat busur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyebutkan proteksi optik, perisai panas, dan ventilasi ozon/NOx.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sistem penyalaan dalam model teoretis untuk sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Emisi UV-C kuat memicu photokeratitis; busur di udara membentuk ozon ($\text{O}_3$) dan $\text{NO}_x$ beracun [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Welding shade filter: kaca gelap berperingkat yang meredam UV/IR ekstrem [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Gunakan pelindung mata shade sesuai arus. 2) Tutup seluruh kulit lengan/leher. 3) Aktifkan local exhaust ventilation [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: paparan busur terbuka tanpa kacamata dalam 5 detik pada jarak 1 m sudah berisiko memicu nyeri mata beberapa jam kemudian [S2]. Latihan: sebutkan dua gas berbahaya yang lahir saat busur dinyalakan di udara terbuka (jawaban: ozon dan nitrogen oksida / NOx).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dirinci lebih lanjut pada Bab 12 (Keselamatan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kritis untuk praktikum lab.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kacamata hitam biasa sebagai pengganti kacamata filter UV arc.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>E. Aplikasi Lab: Sintesis Nanopartikel dan Spektroskopi Busur</h3></summary>
+  <p><strong>Catatan:</strong> Pemanfaatan praktis suhu ekstrem arc di riset fisika dan kimia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengenali contoh penggunaan busur selain pemotongan logam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sistem penyalaan dalam model teoretis untuk sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sintesis karbon nanotube (arc discharge), pemurnian sampel spektrometri, dan pengujian ketahanan panas material dirgantara [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>High-enthalpy flow: aliran gas berenergi panas sangat tinggi untuk uji pelindung panas [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Jaga kestabilan celah elektroda. 2) Pantau laju pendinginan produk untuk mengontrol ukuran partikel [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jarak celah dijaga konstan ~2 mm selama 60 detik agar laju penguapan grafit seragam [S2]. Latihan: sebutkan satu dampak bila celah elektroda melebar tanpa kontrol (jawaban: tegangan busur naik hingga melebihi batas catu daya dan busur padam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 4.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Transisi ke Bab 5 (RF &amp; Mikrowave).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira arc hanya dipakai untuk pengelasan bengkel.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian model teoretis untuk sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sistem penyalaan dalam model teoretis untuk sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk sistem penyalaan dan diagnosis untuk dipakai pada bab berikutnya, "Bukti dan data mengenai fotografi plasma". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk sistem penyalaan dan diagnosis dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 5: Bukti dan data mengenai fotografi plasma</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui mekanisme fotografi plasma langkah demi langkah; Penerapan fotografi plasma pada kasus nyata; Batas keabsahan dan kegagalan model fotografi plasma; Sejarah singkat pemahaman tentang fotografi plasma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai fotografi plasma sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Plasma RF (CCP/ICP) dan Plasma Mikrowave</h2></summary>
+<p><strong>Catatan:</strong> Mengenalkan sumber plasma tanpa elektroda dalam yang mendominasi industri semikonduktor modern.</p>
   <details>
-  <summary><h3>A. Mekanisme fotografi plasma langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Mengapa Memakai Frekuensi Radio (13,56 MHz) dan Bukan DC</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari penumpukan muatan pada isolator dan mengurangi keausan elektroda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian bukti dan data mengenai fotografi plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotografi plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan bagaimana medan bolak-balik cepat menyalakan gas walau berdinding kaca/kuarsa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fotografi plasma langkah demi langkah dalam bukti dan data mengenai fotografi plasma</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pada 13,56 MHz (pita ISM standar), elektron ringan mengikuti medan cepat sementara ion berat merespons medan rata-rata; mampu memproses wafer silikon/kaca isolator [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotografi plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — fotografi plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fotografi plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\omega_{pe} = \sqrt{\frac{n_e e^2}{\varepsilon_0 m_e}}$; $f_{pe}(\text{Hz}) \approx 9000 \sqrt{n_e(\text{cm}^{-3})}$ [S1][S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotografi plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotografi plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Bandingkan frekuensi sumber ($13{,}56$ MHz) dengan $f_{pe}$ dan $f_{pi}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fotografi plasma yang memuat fotografi plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada fotografi plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotografi plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotografi plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: plasma dengan $n_e = 10^{10}\ \text{cm}^{-3}$ memiliki $f_{pe} \approx 9000 \times 10^5 = 900$ MHz (jauh di atas 13,56 MHz!) [S2]. Latihan: hitung $f_{pe}$ bila $n_e = 10^{12}\ \text{cm}^{-3}$ (jawaban: $9\times 10^9$ Hz = 9 GHz).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fotografi plasma. Ruang subbab berikutnya ("Penerapan fotografi plasma pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan rangkaian LC penuh ada di Bidang 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fotografi plasma meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai fotografi plasma. Ke depan, hasilnya diteruskan ke "Penerapan fotografi plasma pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Fondasi Bab 5 dan 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotografi plasma ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode bayangan: muatan cermin pada konduktor ter-ground); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira DC dapat menembus pelat kaca tebal tanpa kehilangan nyala.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan fotografi plasma pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Capacitively Coupled Plasma (CCP) vs Inductively Coupled Plasma (ICP)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua arsitektur reaktor semikonduktor paling populer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian bukti dan data mengenai fotografi plasma. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotografi plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan cara kopling daya dan rentang kerapatan plasma keduanya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fotografi plasma pada kasus nyata dalam bukti dan data mengenai fotografi plasma</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>CCP memakai dua pelat sejajar (kerapatan sedang $10^9$–$10^{11}\ \text{cm}^{-3}$, energi ion tinggi); ICP memakai kumparan RF di luar tabung kuarsa (kerapatan tinggi $10^{11}$–$10^{12}\ \text{cm}^{-3}$, kontrol energi ion terpisah!) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotografi plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (fotografi plasma) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fotografi plasma umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Independent control: keunggulan ICP mengatur kerapatan plasma (kumparan) terpisah dari energi tumbukan ion (bias wafer) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotografi plasma bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotografi plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Pilih CCP untuk reaktor sederhana dan etsa dielektrik energi tinggi. 2) Pilih ICP untuk laju tinggi dan kerusakan rendah [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fotografi plasma diambil kasus yang memuat fotografi plasma, lalu fotografi plasma dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotografi plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotografi plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: menaikkan daya koil ICP dari 300 W ke 600 W hampir menggandakan $n_e$ tanpa menaikkan tegangan sheath secara drastis [S1]. Latihan: sebutkan satu keunggulan ICP dibanding CCP untuk permukaan sensitif (jawaban: dapat menghasilkan kerapatan plasma tinggi pada tekanan rendah dengan energi ion lebih lembut dan terkendali).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fotografi plasma. Ruang subbab sebelumnya ("Mekanisme fotografi plasma langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain simulasi elektromagnetik koil 3D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fotografi plasma langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fotografi plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fotografi plasma dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar langsung Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fotografi plasma, kekeliruan khas pembaca adalah tertukar antara fotografi plasma dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyatukan CCP dan ICP sebagai reaktor identik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fotografi plasma</h3></summary>
-
+  <summary><h3>C. Jaringan Penyesuai Impedansi (RF Matching Network)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa daya RF akan memantul dan merusak generator tanpa matching box.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian bukti dan data mengenai fotografi plasma. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotografi plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung rasio pantulan sederhana dan pentingnya SWR rendah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai fotografi plasma</li>
-    <li>Pokok kegagalan model fotografi plasma pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Generator RF baku berimpedansi $50\ \Omega$, sedangkan plasma bersifat kapasitif–resistif; matching network kapasitor variabel menyelaraskan ke $50\ \Omega$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotografi plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — fotografi plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fotografi plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Reflection coefficient $\Gamma = \frac{Z_L - Z_0}{Z_L + Z_0}$; daya pantul $P_r = |\Gamma|^2 P_f$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotografi plasma diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotografi plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Pantau forward power ($P_f$) dan reflected power ($P_r$). 2) Targetkan $P_r &lt; 1$–$5\%\ P_f$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotografi plasma dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada fotografi plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotografi plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotografi plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jika $P_f = 200$ W dan $P_r = 20$ W, maka pantulan 10% sehingga daya bersih masuk plasma hanya $180$ W [S1]. Latihan: hitung daya masuk bersih bila $P_f = 500$ W dan $P_r = 25$ W (jawaban: 475 W, pantulan 5%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fotografi plasma. Ruang subbab sebelumnya ("Penerapan fotografi plasma pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan Smith Chart detail ada di Bidang 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fotografi plasma pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fotografi plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotografi plasma sebagai bahan mentahnya.</p>
-
+  <p>Wajib untuk operasi RF aman.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan generator RF daya tinggi terus-menerus saat daya pantul melebihi 30%.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang fotografi plasma</h3></summary>
-
+  <summary><h3>D. Plasma Mikrowave (2,45 GHz) dan ECR</h3></summary>
+  <p><strong>Catatan:</strong> Sumber plasma berfrekuensi sangat tinggi tanpa elektroda internal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian bukti dan data mengenai fotografi plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotografi plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami prinsip cutoff gelombang dan resonansi siklotron elektron (ECR).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fotografi plasma dalam bukti dan data mengenai fotografi plasma</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Frekuensi 2,45 GHz (sama dengan oven microwave rumah) memicu kerapatan tinggi; bila ditambah medan magnet $B = 875$ Gauss ($0{,}0875$ T), terjadi resonansi ECR yang sangat efisien pada tekanan rendah [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotografi plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — fotografi plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fotografi plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\omega_{ce} = eB/m_e$; $f_{ce}(\text{GHz}) \approx 28\,B(\text{T})$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotografi plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotografi plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Hitung $B$ untuk resonansi pada $f = 2{,}45$ GHz. 2) Jaga jendela kuarsa bersih dari lapisan konduktif [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai fotografi plasma yang memuat fotografi plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada fotografi plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotografi plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotografi plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $B = 2{,}45 / 28 \approx 0{,}0875$ T $= 875$ Gauss tepat menghasilkan resonansi siklotron elektron [S2]. Latihan: hitung medan magnet $B$ (T) bila frekuensi mikrowave adalah 5,6 GHz (jawaban: $5{,}6 / 28 = 0{,}20$ T).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fotografi plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fotografi plasma") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain pandu gelombang WR340 tidak dirinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fotografi plasma" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fotografi plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi peta sumber plasma.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira plasma mikrowave bisa dioperasikan dengan pintu perisai logam terbuka.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fotografi plasma</h3></summary>
-
+  <summary><h3>E. Plasma Tekanan Atmosfer (Dielectric Barrier Discharge / DBD)</h3></summary>
+  <p><strong>Catatan:</strong> Membuat plasma dingin tanpa pompa vakum mahal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian bukti dan data mengenai fotografi plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotografi plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan peran lapisan dielektrik mencegah DBD menjadi busur panas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fotografi plasma dalam bukti dan data mengenai fotografi plasma</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Dua elektroda dilapisi kaca/kuarsa dan diberi tegangan AC/pulsa kV sehingga tercipta mikro-lucutan dingin untuk sterilisasi dan modifikasi plastik [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotografi plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (fotografi plasma) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fotografi plasma umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Microdischarge: filamen kecil berdurasi nanodetik yang padam sendiri saat muatan menumpuk di dielektrik [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotografi plasma bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotografi plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Jaga celah udara kecil (1–3 mm). 2) Gunakan pelapis dielektrik bebas retak agar tak korslet menjadi arc [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fotografi plasma diambil kasus yang memuat fotografi plasma, lalu fotografi plasma dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotografi plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotografi plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: celah udara 2 mm pada tekanan 1 atm sering dioperasikan dengan tegangan AC 6–12 kV puncak pada 1–20 kHz [S2]. Latihan: sebutkan satu keunggulan besar DBD dibanding glow discharge vakum (jawaban: tidak membutuhkan pompa dan ruang vakum mahal sehingga cocok untuk perlakuan kontinu di udara terbuka).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fotografi plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fotografi plasma") dan subbab berikutnya ("Sintesis sementara mengenai fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fotografi plasma" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fotografi plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fotografi plasma dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi modern plasma dingin [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyentuh elektroda DBD dengan tangan karena mengira plasma dingin bebas bahaya kejut listrik.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai fotografi plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian bukti dan data mengenai fotografi plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotografi plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fotografi plasma dalam bukti dan data mengenai fotografi plasma</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotografi plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — fotografi plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fotografi plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotografi plasma diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotografi plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotografi plasma dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada fotografi plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotografi plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotografi plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fotografi plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fotografi plasma" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai fotografi plasma untuk dipakai pada bab berikutnya, "Pendalaman: sistem penyalaan dan diagnosis". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotografi plasma sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 6: Pendalaman: sistem penyalaan dan diagnosis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis; Bukti, data, dan contoh pendukung sistem penyalaan dan diagnosis; Penerapan sistem penyalaan dan diagnosis pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: sistem penyalaan dan diagnosis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Fisika Sheath (Lapisan Antarmuka Plasma–Dinding)</h2></summary>
+<p><strong>Catatan:</strong> Memahami mengapa setiap benda yang menyentuh plasma otomatis membentuk lapisan muatan ruang.</p>
   <details>
-  <summary><h3>A. Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mengapa Sheath Terbentuk dan Kriteria Bohm</h3></summary>
+  <p><strong>Catatan:</strong> Elektron bergerak jauh lebih cepat dari ion sehingga dinding bermuatan negatif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pendalaman: sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung kecepatan masuk minimum ion ke sheath (kecepatan Bohm).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sistem penyalaan dalam pendalaman: sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Agar sheath stabil, ion harus dipercepat di daerah presheath hingga mencapai kecepatan Bohm $u_B$ [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada pendalaman: sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$u_B = \sqrt{k_B T_e / M_i}$ dengan $M_i$ massa ion [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Ubah $T_e$ ke joule (kali $1{,}602 \times 10^{-19}$). 2) Masukkan massa ion $M_i$ (kg). 3) Hitung $u_B$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: argon ($M_i = 40 \times 1{,}66 \times 10^{-27} = 6{,}64 \times 10^{-26}$ kg) pada $T_e = 3$ eV → $u_B = \sqrt{4{,}81 \times 10^{-19} / 6{,}64 \times 10^{-26}} \approx 2.690$ m/s [S1]. Latihan: hitung perkiraan $u_B$ bila $T_e = 12$ eV (naik $4\times$) (jawaban: $\approx 5.380$ m/s, naik $2\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku untuk plasma elektropositif sederhana tanpa medan magnet miring.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem penyalaan dan diagnosis meletakkan bekal bagi seluruh rangkaian pendalaman: sistem penyalaan dan diagnosis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pendalaman: sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: sistem penyalaan dan diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: sistem penyalaan dan diagnosis</li>
-    <li>Pokok hubungan dasar sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: sistem penyalaan dan diagnosis dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Inti interaksi plasma–permukaan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sistem penyalaan dan diagnosis, kekeliruan khas pembaca adalah tertukar antara sistem penyalaan dan diagnosis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira ion dan elektron tiba di dinding dengan kecepatan sama.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>B. Potensial Mengambang (Floating Potential) dan Potensial Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur beda tegangan alami yang dialami isolator di dalam plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pendalaman: sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: sistem penyalaan dan diagnosis.</p>
-
+  <p>Menaksir $V_p - V_f$ untuk gas argon dari suhu elektron.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: sistem penyalaan dan diagnosis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sistem penyalaan pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pada benda terisolasi (floating), arus elektron dan ion harus sama besar sehingga benda berpotensial negatif terhadap plasma [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$V_p - V_f \approx \frac{k_B T_e}{2e} \ln\left(\frac{M_i}{2\pi m_e}\right) \approx 4{,}7\,T_e(\text{eV})$ untuk argon [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Ukur/estimasi $T_e$ dalam eV. 2) Kalikan $\approx 4{,}7$ untuk argon [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada plasma argon dengan $T_e = 2{,}5$ eV, selisih $V_p - V_f \approx 4{,}7 \times 2{,}5 = 11{,}8$ V [S1]. Latihan: hitung perkiraan $V_p - V_f$ untuk $T_e = 4$ eV (jawaban: $\approx 18{,}8$ V).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") dan subbab berikutnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konstanta 4,7 bergantung pada jenis gas (berbeda untuk H₂ atau He).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sistem penyalaan dan diagnosis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sistem penyalaan dan diagnosis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pendalaman: sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: sistem penyalaan dan diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sistem penyalaan dalam pendalaman: sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada pendalaman: sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sistem penyalaan dan diagnosis") dan subbab berikutnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dipakai langsung di probe Langmuir Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sistem penyalaan dan diagnosis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gauge Lorenz memisahkan persamaan gelombang potensial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap benda netral di dalam plasma pasti berpotensial 0 V relatif terhadap plasma.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>C. Hukum Child–Langmuir untuk Tebal Sheath Tegangan Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung seberapa lebar daerah gelap sheath saat tegangan bias besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pendalaman: sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan skala ketebalan sheath terhadap $V_0^{3/4}$ dan $n_e^{-1/2}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sistem penyalaan dalam pendalaman: sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pada sheath non-tumbukan bertegangan $V_0 \gg T_e/e$, tebal sheath bertambah seiring tegangan naik dan menyempit saat plasma makin padat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada pendalaman: sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$s = \frac{\sqrt{2}}{3} \lambda_D \left(\frac{2 e V_0}{k_B T_e}\right)^{3/4}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Hitung $\lambda_D$. 2) Hitung rasio $2 e V_0 / (k_B T_e)$. 3) Evaluasi $s$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bila $\lambda_D = 0{,}1$ mm, $T_e = 2$ eV, dan $V_0 = 200$ V → $(400/2)^{3/4} = 200^{0{,}75} \approx 53{,}2 \to s \approx 0{,}471 \times 0{,}1 \times 53{,}2 \approx 2{,}5$ mm [S1]. Latihan: jika tegangan $V_0$ tetap tetapi $n_e$ naik $4\times$ ($\lambda_D$ setengahnya), bagaimana tebal sheath berubah (jawaban: menjadi setengahnya, $\approx 1{,}25$ mm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi ion masuk tanpa tumbukan di dalam sheath.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem penyalaan dan diagnosis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan daerah gelap Bab 3.A dan etsa Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ketebalan sheath tidak berubah saat daya RF dinaikkan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>D. Energi Ion Tumbuk Permukaan dan Arah Tegak Lurus</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa plasma etsa mampu mengukir parit mikro lurus ke bawah (anisotropik).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pendalaman: sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung energi kinetik ion saat menabrak wafer pada tegangan sheath $V_s$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sistem penyalaan dalam pendalaman: sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Ion dipercepat hampir tegak lurus permukaan oleh medan listrik sheath sehingga memukul dasar parit tanpa mengikis dinding samping [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$E_i \approx e (V_p - V_w) = e V_s$ (tanpa tumbukan di sheath) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Hitung beda potensial $V_s$. 2) Energi ion tunggal dalam eV numeriknya sama dengan $V_s$ (volt) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: wafer diberi bias sehingga $V_s = 150$ V → ion tunggal menghantam dengan energi $150$ eV [S1]. Latihan: jika tekanan dinaikkan tinggi sehingga ion mengalami banyak tumbukan di sheath, bagaimana dampak terhadap arah dan energi ion (jawaban: energi turun dan arah tumbukan menjadi miring/tersebar).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Distribusi energi ion RF dua-frekuensi dirujuk ke [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci langsung etsa semikonduktor Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan tekanan tinggi saat mengharapkan etsa parit vertikal tajam.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>E. Self-Bias Negatif pada Elektroda Asimetris RF</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa elektroda kecil otomatis memiliki tegangan DC negatif lebih besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian pendalaman: sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memahami prinsip pembagian tegangan sheath pada reaktor CCP asimetris.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sistem penyalaan dalam pendalaman: sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rasio luas elektroda ($A_1 &lt; A_2$) memaksa elektroda lebih kecil (tempat wafer) memperoleh sheath voltage jauh lebih besar [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$V_1 / V_2 \approx (A_2 / A_1)^q$ dengan $q$ umumnya 1–4 tergantung model sheath [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Pasang wafer di elektroda berluas kecil bila butuh energi ion tinggi. 2) Gunakan kapasitor pemblokir (blocking capacitor) pada jalur RF [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jika dinding ruang ter-ground seluas $A_2 = 2 A_1$ dan $q = 2$, maka $V_1/V_2 \approx 4$ [S1]. Latihan: untuk tujuan energi ion serendah mungkin pada wafer, mana elektroda yang lebih baik (jawaban: elektroda berluas besar / simetris).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Eksponen $q$ riil di lab biasanya $\approx 1$–$2{,}5$ akibat efek geometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: sistem penyalaan dan diagnosis untuk dipakai pada bab berikutnya, "Mekanisme di balik keamanan dan teknis". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bingung melihat pembacaan multimeter negatif tinggi pada elektroda RF yang memakai kapasitor.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 7: Mekanisme di balik keamanan dan teknis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian keamanan dan teknis dan kedudukannya dalam bab ini; Mekanisme keamanan dan teknis langkah demi langkah; Bukti, data, dan contoh pendukung keamanan dan teknis; Penerapan keamanan dan teknis pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik keamanan dan teknis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Sistem Vakum dan Penanganan Gas Dasar untuk Reaktor Plasma</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan syarat fisik ruang kerja vakum agar plasma stabil, bersih, dan aman.</p>
   <details>
-  <summary><h3>A. Pengertian keamanan dan teknis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Komponen Inti Ruang Vakum Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Ruang reaksi, pompa, katup, pengukur tekanan, dan pengatur aliran gas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian mekanisme di balik keamanan dan teknis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keamanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memetakan jalur aliran gas dari tabung hingga knalpot pembuangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keamanan dalam mekanisme di balik keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pompa kasar (rotary/dry scroll) untuk mTorr–Torr; turbomolecular untuk tekanan dasar rendah; mass flow controller (MFC) untuk dosis gas akurat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — keamanan; teknis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik keamanan dan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Base pressure vs operating pressure: tekanan paling rendah sebelum gas masuk vs tekanan saat plasma menyala [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Pompa ke base pressure rendah dulu agar uap air/oksigen hilang. 2) Baru alirkan gas proses lewat MFC [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ruang dibersihkan hingga base pressure $10^{-4}$ Torr lalu diisi argon 100 mTorr sehingga kontaminasi udara hanya $0{,}1\%$ [S1]. Latihan: hitung persen kontaminasi sisa bila base pressure hanya 1 mTorr dan gas diisi 100 mTorr (jawaban: $1{,}0\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik keamanan dan teknis. Ruang subbab berikutnya ("Mekanisme keamanan dan teknis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhitungan konduktansi pipa vakum penuh di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keamanan dan teknis meletakkan bekal bagi seluruh rangkaian mekanisme di balik keamanan dan teknis. Ke depan, hasilnya diteruskan ke "Mekanisme keamanan dan teknis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik keamanan dan teknis dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme keamanan dan teknis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian mekanisme di balik keamanan dan teknis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keamanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keamanan dalam mekanisme di balik keamanan dan teknis</li>
-    <li>Pokok teknis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keamanan dan teknis sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Unsur istilah yang menyusunnya (keamanan; teknis) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik keamanan dan teknis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keamanan dan teknis diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keamanan dan teknis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keamanan dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada keamanan dan teknis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keamanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keamanan dan teknis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik keamanan dan teknis. Ruang subbab sebelumnya ("Pengertian keamanan dan teknis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keamanan dan teknis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keamanan dan teknis sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat eksperimen Bab 8–11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada keamanan dan teknis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik keamanan dan teknis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung menyalakan plasma tanpa memeriksa kebocoran dan base pressure.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung keamanan dan teknis</h3></summary>
-
+  <summary><h3>B. Laju Alir Gas (sccm) dan Waktu Tinggal (Residence Time)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan seberapa cepat gas segar menggantikan produk samping di ruang reaksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian mekanisme di balik keamanan dan teknis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keamanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung waktu tinggal rata-rata gas $\tau_{\text{res}}$ dari volume, tekanan, dan aliran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik keamanan dan teknis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keamanan pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Aliran terlalu lambat menumpuk produk samping; aliran terlalu cepat membuang gas sebelum bereaksi [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — gauge Lorenz memisahkan persamaan gelombang potensial. Pembaca dikenalkan pada kosakata pokoknya — keamanan; teknis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik keamanan dan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\tau_{\text{res}} = \frac{P \cdot V}{Q}$ (satuan konsisten, mis. Torr·L dibagi Torr·L/s; $1\text{ sccm} \approx 0{,}0127$ Torr·L/s pada 273 K) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Ubah sccm ke Torr·L/s. 2) Hitung $P \cdot V$ dalam Torr·L. 3) Bagi untuk mendapat detik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $V = 20$ L, $P = 0{,}1$ Torr, $Q = 20$ sccm ($0{,}254$ Torr·L/s) → $\tau_{\text{res}} = 2 / 0{,}254 \approx 7{,}9$ detik [S1]. Latihan: bagaimana $\tau_{\text{res}}$ berubah jika aliran $Q$ digandakan ke 40 sccm (jawaban: menjadi setengahnya, $\approx 3{,}9$ detik).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik keamanan dan teknis. Ruang subbab sebelumnya ("Mekanisme keamanan dan teknis langkah demi langkah") dan subbab berikutnya ("Penerapan keamanan dan teknis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Abaikan gradien suhu lokal saat estimasi awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keamanan dan teknis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keamanan dan teknis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik keamanan dan teknis dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan keamanan dan teknis pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian mekanisme di balik keamanan dan teknis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keamanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keamanan dalam mekanisme di balik keamanan dan teknis</li>
-    <li>Pokok teknis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keamanan dan teknis, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (keamanan; teknis) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik keamanan dan teknis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keamanan dan teknis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keamanan dan teknis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik keamanan dan teknis yang memuat keamanan: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada keamanan dan teknis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keamanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keamanan dan teknis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik keamanan dan teknis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keamanan dan teknis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keamanan dan teknis" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci konsistensi proses Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keamanan dan teknis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira membuka katup gas lebih besar otomatis menaikkan efisiensi reaksi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan keamanan dan teknis</h3></summary>
-
+  <summary><h3>C. Deteksi Kebocoran Sederhana (Rate-of-Rise Test)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan ruang bebas retak atau seal O-ring kotor sebelum menyalakan daya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian mekanisme di balik keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik keamanan dan teknis.</p>
-
+  <p>Menghitung laju kenaikan tekanan saat katup pompa ditutup sementara.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keamanan dalam mekanisme di balik keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Outgassing dinding ruang vs kebocoran udara nyata (air leak menaikkan tekanan terus secara linier) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — keamanan; teknis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik keamanan dan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Leak rate $q_L = V \cdot \frac{\Delta P}{\Delta t}$ (Torr·L/s) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Tutup katup utama pompa. 2) Catat tekanan tiap 30 detik selama 3 menit. 3) Bandingkan terhadap batas lulus lab [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $V = 10$ L; tekanan naik dari 10 mTorr ke 28 mTorr dalam 60 s ($\Delta P = 0{,}018$ Torr) → $q_L = 10 \times 0{,}018 / 60 = 0{,}003$ Torr·L/s [S1]. Latihan: hitung $q_L$ bila $V = 20$ L dan $\Delta P = 0{,}015$ Torr dalam 60 s (jawaban: $0{,}005$ Torr·L/s).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik keamanan dan teknis. Ruang subbab sebelumnya ("Penerapan keamanan dan teknis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pencarian titik bocor mikro helium ada di manual alat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keamanan dan teknis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik keamanan dan teknis untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik keamanan dan teknis dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga kemurnian warna plasma Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keamanan dan teknis, kekeliruan khas pembaca adalah tertukar antara keamanan dan teknis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap plasma berwarna pucat aneh sebagai masalah catu daya padahal O-ring bocor.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Jendela Pengamatan (Viewport) dan Seal O-Ring</h3></summary>
+  <p><strong>Catatan:</strong> Memilih kaca pengamatan agar tahan vakum sekaligus aman untuk diagnosa/foto.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan kaca borosilikat biasa dari kuarsa (fused silica) untuk transmisi UV.</p>
+  <h4>Poin bahasan</h4>
+  <p>Borosilikat menyerap UV-C; kuarsa meloloskan UV hingga ~190 nm (penting untuk spektroskopi OES); seal Viton tahan suhu dan gas reaktif lebih baik daripada NBR biasa [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Optical transmission window: rentang panjang gelombang yang lolos melewati jendela pengamatan [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Gunakan kuarsa bila ingin mengukur spektrum UV. 2) Cek goresan pada kaca dan O-ring sebelum vakum [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: garis emisi OH di 309 nm gagal terbaca lewat jendela akrilik, tetapi terbaca kuat lewat kuarsa [S1]. Latihan: sebutkan satu alasan kaca jendela tergores dalam tidak aman untuk vakum besar (jawaban: perbedaan tekanan 1 atm menciptakan gaya besar yang bisa memecahkan kaca).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penting untuk Bab 10 (OES) dan Bab 11 (foto).</p>
+  <h4>Keterkaitan</h4>
+  <p>Praktik lab vakum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kaca akrilik tipis di dekat plasma panas sehingga melengkung/bocor.</p>
+  </details>
+  <details>
+  <summary><h3>E. Keselamatan Gas Proses (Gas Inert vs Reaktif/Beracun)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga laboratorium aman dari asfiksia maupun gas beracun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyebutkan perbedaan bahaya argon/nitrogen dari gas oksigen dan etsa.</p>
+  <h4>Poin bahasan</h4>
+  <p>Argon/N₂ tidak beracun tetapi dapat menggantikan oksigen ruangan (asfiksia); oksigen tinggi memicu kebakaran pompa oli biasa; gas etsa halogen sangat korosif/beracun [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Oxygen-compatible oil: pelumas khusus pompa vakum saat mengalirkan gas oksigen pekat [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Pasang sensor oksigen bila memakai gas inert besar di ruang tertutup. 2) Salurkan knalpot pompa ke scrubber/exhaust luar [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pompa oli hidrokarbon biasa yang memompa gas oksigen murni berisiko meledak akibat oksidasi minyak panas [S1]. Latihan: sebutkan risiko utama kebocoran tabung argon di ruang bawah tanah tanpa ventilasi (jawaban: pengusiran oksigen yang menyebabkan sesak/pingsan tanpa bau peringatan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dirinci bersama keselamatan Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Wajib sebelum praktikum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuang gas buang pompa langsung ke dalam ruang lab tertutup.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 8: Batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave; Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata; Batas keabsahan dan kegagalan model jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Pemrosesan Plasma untuk Semikonduktor dan Material</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan tiga aplikasi industri utama: etsa, deposisi tipis (PECVD/sputtering), dan pembersihan permukaan.</p>
   <details>
-  <summary><h3>A. Pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Etsa Plasma (Reactive Ion Etching / RIE)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukir pola nanometer pada wafer dengan ketajaman vertikal tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan sinergi kimia radikal + tumbukan ion fisik tegak lurus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian jenis plasma laboratorium: arc dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Etsa kimia murni bersifat isotropik (mengikis ke segala arah); ion sheath mempercepat pengikisan hanya ke dasar parit (anisotropik) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — jenis plasma laboratorium: arc; glow discharge; mikrowave — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Etch rate ($ER = \Delta d / \Delta t$, nm/mnt); Selectivity ($S = ER_{\text{target}} / ER_{\text{mask}}$) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Ukur ketebalan lapisan sebelum dan sesudah proses. 2) Hitung $ER$ dan rasio selektivitas [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: mengikis silikon 600 nm dalam 4 menit memberi $ER = 150$ nm/mnt; bila masker hanya terkikis 15 nm ($3{,}75$ nm/mnt), maka selektivitas $S = 40:1$ [S1]. Latihan: berapa lama mengikis 900 nm pada $ER = 150$ nm/mnt (jawaban: 6 menit).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kimia spesifik resep pabrik semikonduktor di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok hubungan dasar jenis plasma laboratorium: arc pada subbab ini</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (jenis plasma laboratorium: arc; glow discharge; mikrowave) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi langsung Bab 6.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, kekeliruan khas pembaca adalah tertukar antara jenis plasma laboratorium: arc dan glow discharge, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira menaikkan energi ion selalu menaikkan selektivitas terhadap masker.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Deposisi Tipis: Sputtering vs PECVD</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua cara melapisi substrat memakai plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pada akhir subbab, pembaca sanggup membedakan jenis plasma laboratorium: arc dari glow discharge dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-
+  <p>Memilih sputtering (fisik) vs PECVD (kimia berbantuan plasma).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan jenis plasma laboratorium: arc dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sputtering melontarkan atom dari target padat (logam/oksida); PECVD mengurai gas prekursor menjadi film tipis (SiO₂, Si₃N₄) pada suhu lebih rendah daripada CVD termal [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (jenis plasma laboratorium: arc; glow discharge; mikrowave) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Deposition rate ($DR = d / t$, nm/mnt) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Tentukan apakah bahan tersedia sebagai target padat atau gas. 2) Cek batas suhu substrat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave yang memuat jenis plasma laboratorium: arc: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis plasma laboratorium: arc diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: suhu substrat PECVD ~250–350 °C (aman bagi logam aluminium), sedangkan CVD termal sering butuh &gt; 700 °C [S1]. Latihan: hitung tebal film setelah 12 menit pada laju deposisi 25 nm/mnt (jawaban: 300 nm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") dan subbab berikutnya ("Batas keabsahan dan kegagalan model jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Proses manufaktur skala fab lengkap di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait ke Bab 3.D dan 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode bayangan: muatan cermin pada konduktor ter-ground); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memilih CVD termal suhu tinggi pada substrat polimer yang mudah meleleh.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>C. Pembersihan dan Aktivasi Permukaan (Plasma Cleaning)</h3></summary>
+  <p><strong>Catatan:</strong> Menaikkan keterbasahan plastik/kaca sebelum direkatkan atau dicat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengukur keberhasilan aktivasi dari penurunan sudut kontak air.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok kegagalan model jenis plasma laboratorium: arc pada subbab ini</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Plasma oksigen atau udara memutus kontaminan hidrokarbon tipis dan membentuk gugus polar hidrofilik [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Contact angle ($\theta$): sudut tetesan air di permukaan (makin kecil makin hidrofilik/mudah menempel) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Ukur sudut kontak awal. 2) Beri paparan plasma singkat 30–120 detik. 3) Ukur ulang segera [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave yang memuat jenis plasma laboratorium: arc: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis plasma laboratorium: arc diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: permukaan PTFE/polimer memiliki sudut kontak $85^\circ$ sebelum plasma, lalu turun ke $25^\circ$ setelah 60 detik plasma oksigen [S2]. Latihan: apakah penurunan sudut kontak menandakan permukaan makin mudah dibasahi air atau makin menolak air (jawaban: makin mudah dibasahi / hidrofilik).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efek penuaan (hydrophobic recovery) membuat permukaan harus segera diproses.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi cepat di lab.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu 1 minggu setelah plasma cleaning baru mengoleskan lem.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>D. Nitriding dan Modifikasi Permukaan Logam Ringan</h3></summary>
+  <p><strong>Catatan:</strong> Gambaran ringkas pengerasan permukaan baja memakai plasma nitrogen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jenis plasma laboratorium: arc dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan keuntungan kontrol lokal dan ramah lingkungan dibanding gas konvensional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang jenis plasma laboratorium: arc dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Ion nitrogen aktif berdifusi pada suhu 400–550 °C membentuk lapisan nitrid keras tahan aus [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (jenis plasma laboratorium: arc; glow discharge; mikrowave) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Case depth: kedalaman lapisan permukaan yang termodifikasi ($\mu$m) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Bersihkan permukaan dari oksida dengan sputtering awal argon. 2) Alirkan N₂/H₂ pada suhu terkontrol [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: perlakuan plasma 4 jam menghasilkan kedalaman lapisan keras ~40 μm dengan laju rata-rata 10 μm/jam [S2]. Latihan: perkirakan waktu kasar untuk 60 μm jika laju linier sama (jawaban: 6 jam — catatan: difusi nyata mengikuti akar waktu $\sqrt{t}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail metalurgi perlakuan panas ada di Bidang 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Wawasan lintas disiplin.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap laju difusi selalu linier tanpa memperhitungkan perlambatan akar waktu.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>E. Kendali Keseragaman dan Pengulangan Proses</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa hasil di tepi wafer sering berbeda dari bagian tengah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung persentase ketidakseragaman (non-uniformity) dari 5 titik ukur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Ukur di titik tengah dan 4 tepi; variasi dipicu distribusi gas, profil medan listrik, dan suhu dinding [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$NU = \frac{\max - \min}{2 \cdot \bar{x}} \times 100\%$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Ukur ketebalan di 5–9 titik. 2) Hitung rata-rata, maks, min, dan $NU$. 3) Perbaiki aliran gas/jarak elektroda bila $NU &gt; 5\%$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 5 titik laju etsa memberi 104, 100, 99, 98, 99 nm/mnt ($\bar{x}=100$, maks=104, min=98) → $NU = (104-98)/200 = 3{,}0\%$ [S1]. Latihan: hitung $NU$ bila maks=110, min=90, rata-rata=100 (jawaban: $10\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan sistem penyalaan dan diagnosis". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jembatan ke diagnosis Bab 9–10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengukur 1 titik tengah sampel lalu menyatakan seluruh luas merata.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 9: Contoh penerapan gagasan sistem penyalaan dan diagnosis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis; Mekanisme sistem penyalaan dan diagnosis langkah demi langkah; Penerapan sistem penyalaan dan diagnosis pada kasus nyata; Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan sistem penyalaan dan diagnosis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Diagnosis Dasar Plasma — Probe Langmuir</h2></summary>
+<p><strong>Catatan:</strong> Mengukur langsung kerapatan elektron, suhu elektron, dan potensial plasma dengan seutas kawat halus.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>A. Prinsip Kerja dan Rangkaian Probe Langmuir</h3></summary>
+  <p><strong>Catatan:</strong> Menyisipkan elektroda kawat kecil ke plasma dan menyapu tegangannya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis.</p>
-
+  <p>Menggambar kurva karakteristik I–V probe dengan benar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan sistem penyalaan dan diagnosis</li>
-    <li>Pokok hubungan dasar sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ujung tungsten/platinum halus (diameter ~0,1–0,5 mm) berinsulasi keramik; tegangan disapu dari negatif dalam ke positif [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Probe current $I(V_B) = I_e(V_B) - I_i(V_B)$ sebagai fungsi tegangan bias probe $V_B$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Sapu tegangan perlahan dari $-50$ V hingga $+30$ V. 2) Rekam arus kecil (μA–mA) secara akurat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada bias sangat negatif ($-40$ V), seluruh elektron tertolak sehingga yang terukur hanya arus saturasi ion $I_{is}$ [S1]. Latihan: bagian kurva mana yang terjadi ketika $I_{\text{probe}} = 0$ (jawaban: tepat pada potensial mengambang $V_f$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Ruang subbab berikutnya ("Mekanisme sistem penyalaan dan diagnosis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi probe kecil agar tidak mengganggu plasma.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem penyalaan dan diagnosis meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Ke depan, hasilnya diteruskan ke "Mekanisme sistem penyalaan dan diagnosis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Inti Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sistem penyalaan dan diagnosis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan batang logam tebal yang menyedot habis elektron dan mengubah plasma.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme sistem penyalaan dan diagnosis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Membaca Tiga Daerah Kurva I–V Probe</h3></summary>
+  <p><strong>Catatan:</strong> Arus saturasi ion, daerah transisi eksponensial, dan saturasi elektron.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan $V_f$, $V_p$, dan $I_{is}$ secara visual dari grafik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sistem penyalaan dalam contoh penerapan gagasan sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Titik potong nol = $V_f$; lutut (knee) atas = potensial plasma $V_p$; daerah tengah eksponensial untuk menghitung $T_e$ [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$I_e = I_{es} \exp\left(\frac{e(V_B - V_p)}{k_B T_e}\right)$ untuk $V_B &lt; V_p$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Kurangkan $I_{is}$ dari arus total untuk mendapat $I_e$. 2) Plot $\ln(I_e)$ terhadap $V_B$. 3) Ambil kemiringan garis lurus [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika kemiringan plot $\ln(I_e)$ vs $V_B$ adalah $0{,}5\ \text{V}^{-1}$, maka $T_e = 1 / 0{,}5 = 2{,}0$ eV [S1]. Latihan: hitung $T_e$ bila kemiringan garis lurusnya $0{,}25\ \text{V}^{-1}$ (jawaban: $4{,}0$ eV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") dan subbab berikutnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Valid jika distribusi elektron mendekati Maxwellian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sistem penyalaan dan diagnosis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan sistem penyalaan dan diagnosis dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan langsung ke Bab 6.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sistem penyalaan dan diagnosis, kekeliruan khas pembaca adalah tertukar antara sistem penyalaan dan diagnosis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengambil kemiringan dari arus total tanpa mengurangkan arus ion dulu.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan sistem penyalaan dan diagnosis pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Menghitung Kerapatan Elektron ($n_e$) dari Arus Saturasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah arus terukur dalam mA menjadi jumlah elektron per $\text{cm}^3$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung $n_e$ dari arus saturasi ion Bohm $I_{is}$ dan luas probe $A_p$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sistem penyalaan dalam contoh penerapan gagasan sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Arus Bohm: $I_{is} \approx 0{,}6\,e\,n_e\,A_p\,u_B$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$n_e = \frac{I_{is}}{0{,}6\,e\,A_p\,u_B}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Hitung luas permukaan silinder ujung probe $A_p$. 2) Hitung $u_B$ dari $T_e$. 3) Substitusi $I_{is}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $I_{is} = 0{,}1$ mA ($10^{-4}$ A), $A_p = 10^{-5}\ \text{m}^2$, $u_B = 2.690$ m/s → $n_e = 10^{-4} / (0{,}6 \times 1{,}602\times 10^{-19} \times 10^{-5} \times 2690) \approx 3{,}87 \times 10^{16}\ \text{m}^{-3} = 3{,}87 \times 10^{10}\ \text{cm}^{-3}$ [S1]. Latihan: jika $I_{is}$ naik $2\times$ pada $T_e$ sama, berapa $n_e$ barunya (jawaban: naik $2\times$, $\approx 7{,}74 \times 10^{10}\ \text{cm}^{-3}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Mekanisme sistem penyalaan dan diagnosis langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Periksa pula efek pelebaran sheath di sekitar probe silinder halus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sistem penyalaan dan diagnosis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pengukuran langsung parameter Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sistem penyalaan dan diagnosis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mengalikan faktor luas silinder $2\pi r L$ dengan benar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>D. Tantangan Probe pada Plasma RF dan Kontaminasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa probe DC biasa rusak dibaca di reaktor 13,56 MHz.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis.</p>
-
+  <p>Mengenali perlunya filter kompensasi RF dan pembersihan ujung probe.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan sistem penyalaan dan diagnosis</li>
-    <li>Pokok kegagalan model sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Osilasi potensial RF mendistorsi kurva I–V sehingga $T_e$ tampak terlalu tinggi; endapan isolator (deposition) menutupi ujung kawat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>RF-compensated probe: probe yang diberi induktor/kapasitor penapis agar ujungnya ikut berosilasi sefase plasma [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Pasang RF choke filter pada 13,56 MHz. 2) Beri bias negatif sesaat untuk membersihkan lapisan tipis (sputter cleaning) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tanpa kompensasi RF, suhu elektron 3 eV sering terbaca palsu menjadi 8–10 eV [S1]. Latihan: sebutkan satu tanda visual bahwa ujung probe sudah tertutup lapisan isolator tipis (jawaban: arus probe mendadak anjlok drastis dan kurva mengalami histeresis).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perancangan rangkaian choke RF ada di Bidang 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem penyalaan dan diagnosis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan sistem penyalaan dan diagnosis dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sistem penyalaan dalam contoh penerapan gagasan sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Pelengkap Bab 5 dan 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sistem penyalaan dan diagnosis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai probe DC mentah tanpa filter di dalam plasma RF berdaya tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>E. Alternatif Cepat: Double Probe dan Retarding Field Analyzer</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kebutuhan referensi dinding ground besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengetahui keunggulan double probe pada plasma melayang atau tanpa dinding logam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sistem penyalaan dalam contoh penerapan gagasan sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Double probe terdiri dari dua kawat identik terisolasi yang hanya menarik arus maksimum sebatas arus ion (gangguan sangat kecil) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Symmetric double probe: kurva I–V berbentuk huruf S (tanh) simetris [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Gunakan double probe untuk plasma gas mulia kecil atau kaca tanpa elektroda referensi luas [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: arus total ditarik double probe tidak pernah melampaui $I_{is}$ (mikro–miliampere) sehingga jauh lebih lembut bagi plasma kecil [S1]. Latihan: sebutkan satu keunggulan utama double probe terhadap single probe (jawaban: tidak membutuhkan elektroda ground referensi dan sangat minim mengganggu plasma).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis") dan subbab berikutnya ("Sintesis sementara mengenai sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan sistem penyalaan dan diagnosis dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Transisi ke diagnosis non-kontak Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyambungkan satu ujung double probe langsung ke ground.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian contoh penerapan gagasan sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sistem penyalaan dalam contoh penerapan gagasan sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan sistem penyalaan dan diagnosis untuk dipakai pada bab berikutnya, "Keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 10: Keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition); Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah; Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Diagnosis Non-Kontak — Spektroskopi Emisi Optik (OES)</h2></summary>
+<p><strong>Catatan:</strong> Mengukur jenis atom, suhu, dan kestabilan proses hanya dari cahaya yang keluar lewat jendela.</p>
   <details>
-  <summary><h3>A. Pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Keunggulan OES: Tanpa Menyentuh Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa OES menjadi favorit lini industri semikonduktor dan lab.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan plasma processing (semikonduktor dari deposition) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini.</p>
-
+  <p>Menjelaskan keuntungan metode optik dibanding probe fisik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian plasma processing (semikonduktor dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Nol gangguan ke plasma, tahan plasma sangat panas/korosif, pemantauan real-time lewat serat optik [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: plasma processing (semikonduktor, deposition) dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>OES (Optical Emission Spectroscopy): penguraian cahaya plasma berdasarkan panjang gelombang $\lambda$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada plasma processing (semikonduktor, deposition) bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal plasma processing (semikonduktor, deposition) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Arahkan lensa serat optik tegak lurus jendela kuarsa. 2) Rekam spektrum 200–900 nm. 3) Cocokkan puncak ke database NIST [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini diambil kasus yang memuat plasma processing (semikonduktor, lalu plasma processing (semikonduktor, deposition) dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data plasma processing (semikonduktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga plasma processing (semikonduktor, deposition) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: munculnya puncak kuat di 309 nm (OH) atau 337 nm ($\text{N}_2$) saat plasma argon menandakan kebocoran udara/uap air [S1]. Latihan: sebutkan satu batas OES dibanding probe Langmuir (jawaban: tidak langsung memberi nilai $n_e$ absolut tanpa model radiasi tambahan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Database transisi NIST tersedia terbuka daring.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, plasma processing (semikonduktor, deposition) meletakkan bekal bagi seluruh rangkaian keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan plasma processing (semikonduktor dari deposition) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar plasma processing (semikonduktor pada subbab ini</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: plasma processing (semikonduktor, deposition) dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — plasma processing (semikonduktor; deposition) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada plasma processing (semikonduktor, deposition) bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal plasma processing (semikonduktor, deposition) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini diambil kasus yang memuat plasma processing (semikonduktor, lalu plasma processing (semikonduktor, deposition) dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data plasma processing (semikonduktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga plasma processing (semikonduktor, deposition) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan langsung ke Bab 7.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada plasma processing (semikonduktor, deposition), kekeliruan khas pembaca adalah tertukar antara plasma processing (semikonduktor dan deposition), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengarahkan spektrometer melalui kaca plastik biasa lalu mencari garis UV 250 nm.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Mengidentifikasi Spesies Gas dan Deteksi Kebocoran</h3></summary>
+  <p><strong>Catatan:</strong> Membaca sidik jari unsur dari garis emisi khas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai plasma processing (semikonduktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan spektrum argon murni dari argon terkontaminasi nitrogen/oksigen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme plasma processing (semikonduktor dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini</li>
-    <li>Pokok deposition) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Argon khas di 750–850 nm; oksigen atom di 777 nm; hidrogen $H_\alpha$ di 656,3 nm; nitrogen pita 337 nm [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti plasma processing (semikonduktor, deposition) sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Spectral fingerprint: susunan garis unik yang hanya dimiliki satu jenis atom/molekul [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur plasma processing (semikonduktor, deposition) diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi plasma processing (semikonduktor, deposition) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Ambil spektrum latar (background) sebelum plasma menyala. 2) Kurangkan latar dari spektrum plasma. 3) Identifikasi 5 puncak tertinggi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus plasma processing (semikonduktor dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada plasma processing (semikonduktor, deposition), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data plasma processing (semikonduktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang plasma processing (semikonduktor, deposition) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saat O-ring bocor kecil, rasio intensitas garis $I_{337}(\text{N}_2) / I_{750}(\text{Ar})$ melonjak lebih dari $5\times$ [S1]. Latihan: garis merah 656,3 nm adalah penanda unsur gas apa (jawaban: hidrogen, garis Balmer $H_\alpha$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengukuran resolusi tinggi efek Zeeman/Stark di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil plasma processing (semikonduktor, deposition) sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi cepat pemeliharaan lab.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada plasma processing (semikonduktor, deposition) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pengurangan spektrum latar lampu ruangan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)</h3></summary>
-
+  <summary><h3>C. Endpoint Detection pada Etsa Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui detik tepat saat seluruh lapisan tipis selesai terhapus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan plasma processing (semikonduktor dari deposition) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini.</p>
-
+  <p>Memantau turun-naiknya intensitas satu garis produk reaksi secara real-time.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang plasma processing (semikonduktor dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Begitu lapisan target habis, produk reaksi lenyap sehingga intensitas garis emisinya jatuh tajam → sinyal matikan mesin [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti plasma processing (semikonduktor, deposition) sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — plasma processing (semikonduktor; deposition) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Endpoint trace: grafik intensitas satu panjang gelombang terhadap waktu selama etsa [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur plasma processing (semikonduktor, deposition) diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi plasma processing (semikonduktor, deposition) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Pilih garis emisi unik produk reaksi. 2) Rekam grafik tiap 0,2–1 detik. 3) Hentikan RF saat kurva jatuh mendatar [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus plasma processing (semikonduktor dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada plasma processing (semikonduktor, deposition), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data plasma processing (semikonduktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang plasma processing (semikonduktor, deposition) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: intensitas CO/SiF stabil di 5.000 counts selama 3 menit lalu anjlok ke 800 counts di menit 3:15 → proses etsa dihentikan tepat waktu [S1]. Latihan: sebutkan kerugian jika etsa tidak dihentikan saat endpoint tercapai (jawaban: pengikisan berlebih / over-etching merusak lapisan di bawahnya).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pelengkap langsung Bab 8.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil plasma processing (semikonduktor, deposition) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan plasma processing (semikonduktor dari deposition) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan plasma processing (semikonduktor dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti plasma processing (semikonduktor, deposition) sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur plasma processing (semikonduktor, deposition) diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi plasma processing (semikonduktor, deposition) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus plasma processing (semikonduktor dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada plasma processing (semikonduktor, deposition), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data plasma processing (semikonduktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang plasma processing (semikonduktor, deposition) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)") dan subbab berikutnya ("Sintesis sementara mengenai plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil plasma processing (semikonduktor, deposition) sebagai bahan mentahnya.</p>
-
+  <p>Nilai industri nyata OES.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada plasma processing (semikonduktor, deposition) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menebak waktu etsa tetap saja tanpa memantau perubahan intensitas.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai plasma processing (semikonduktor, deposition)</h3></summary>
-
+  <summary><h3>D. Actinometry Sederhana untuk Memantau Radikal</h3></summary>
+  <p><strong>Catatan:</strong> Menormalkan sinyal agar kebal terhadap perubahan daya atau jendela kotor.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai plasma processing (semikonduktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggunakan rasio intensitas gas reaktif terhadap sedikit gas mulia tracer (argon).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai plasma processing (semikonduktor dalam keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Jika jendela mulai berembun tipis, kedua garis turun bersama sehingga rasionya tetap mencerminkan perubahan kerapatan radikal [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah plasma processing (semikonduktor, deposition), dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\frac{n_X}{n_{\text{Ar}}} \propto \frac{I_X}{I_{\text{Ar}}}$ (pada syarat energi eksitasi mirip) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks plasma processing (semikonduktor, deposition).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada plasma processing (semikonduktor, deposition), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Tambah 1–5% gas tracer argon. 2) Ukur $I_X$ dan $I_{750}(\text{Ar})$. 3) Pantau rasionya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini yang memuat plasma processing (semikonduktor: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada plasma processing (semikonduktor, deposition) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada plasma processing (semikonduktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada plasma processing (semikonduktor, deposition), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: intensitas $I_X$ turun dari 1.000 ke 800 dan $I_{\text{Ar}}$ turun dari 500 ke 400 → rasio tetap $2{,}0$ (artinya jendela sedikit kotor, bukan radikalnya turun!) [S1]. Latihan: hitung rasio bila $I_X = 900$ dan $I_{\text{Ar}} = 300$ (jawaban: $3{,}0$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Syarat utama: kedua tingkat eksitasi harus mirip agar kurva sensitivitas serupa.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan plasma processing (semikonduktor, deposition) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada keamanan dan teknis". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Meningkatkan akurasi OES [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai intensitas mentah absolut saat jendela pengamatan mulai tertutup lapisan tipis.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pengantar Singkat Interferometri Mikrowave</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kerapatan elektron rata-rata tanpa probe fisik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengetahui prinsip pergeseran fasa gelombang mikro melewati plasma.</p>
+  <h4>Poin bahasan</h4>
+  <p>Gelombang mikro berfrekuensi di atas $f_{pe}$ menembus plasma dan mengalami pergeseran fasa sebanding dengan kerapatan garis elektron $\int n_e\,dl$ [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\Delta \phi \propto \frac{n_e \cdot L}{f}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Pastikan $f_{\text{probe}} &gt; f_{pe}$ agar gelombang tidak dipantulkan. 2) Ukur beda fasa saat plasma nyala vs mati [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk plasma $n_e = 10^{11}\ \text{cm}^{-3}$ ($f_{pe} \approx 2{,}85$ GHz), pilih interferometri di 10–35 GHz agar tembus penuh [S1]. Latihan: apa yang terjadi jika frekuensi gelombang lebih rendah dari $f_{pe}$ (jawaban: gelombang terpantul / cutoff dan tidak menembus plasma).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Derivasi indeks bias plasma ada di Bab 4 buku [S1]/[S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap gelombang radio menembus semua kerapatan plasma.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 11: Parameter penentu dan sensitivitasnya pada keamanan dan teknis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian keamanan dan teknis dan kedudukannya dalam bab ini; Mekanisme keamanan dan teknis langkah demi langkah; Bukti, data, dan contoh pendukung keamanan dan teknis; Pertanyaan terbuka terkait keamanan dan teknis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada keamanan dan teknis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Fotografi dan Dokumentasi Visual Plasma</h2></summary>
+<p><strong>Catatan:</strong> Teknik sederhana memotret lucutan tanpa membuat sensor kamera rusak atau gambar overexposed.</p>
   <details>
-  <summary><h3>A. Pengertian keamanan dan teknis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tantangan Utama Memotret Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Rentang kecerahan ekstrem antara filamen terang dan daerah gelap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keamanan dan teknis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keamanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengatur eksposur manual agar warna asli dan struktur lapisan terlihat jelas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keamanan dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mode auto kamera sering membakar terang pusat plasma menjadi putih polos; matikan flash dan kunci ISO rendah [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keamanan dan teknis sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — keamanan; teknis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dynamic range: rasio bagian paling terang ke paling gelap yang mampu direkam sensor kamera [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keamanan dan teknis diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keamanan dan teknis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Matikan lampu lab (ruang gelap). 2) Gunakan tripod dan mode Manual (M). 3) Mulai dari ISO 100–200 dan kecepatan rana cepat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keamanan dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada keamanan dan teknis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keamanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keamanan dan teknis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: glow discharge redup butuh 1/15–1/4 detik, sedangkan busur arc sangat terang butuh 1/4000 detik + filter ND gelap [S1]. Latihan: mengapa flash kamera wajib dimatikan saat memotret plasma (jawaban: kilatan flash memantul di kaca jendela dan menenggelamkan cahaya plasma asli).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Ruang subbab berikutnya ("Mekanisme keamanan dan teknis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fotografi seni di luar cakupan fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keamanan dan teknis meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada keamanan dan teknis. Ke depan, hasilnya diteruskan ke "Mekanisme keamanan dan teknis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keamanan dan teknis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme keamanan dan teknis langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keamanan dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis</li>
-    <li>Pokok teknis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keamanan dan teknis, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — keamanan; teknis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keamanan dan teknis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keamanan dan teknis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada keamanan dan teknis yang memuat keamanan: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada keamanan dan teknis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keamanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keamanan dan teknis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Ruang subbab sebelumnya ("Pengertian keamanan dan teknis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keamanan dan teknis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menopang dokumentasi eksperimen Bab 1–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keamanan dan teknis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memotret arc terang langsung tanpa filter gelap sehingga sensor jenuh putih.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung keamanan dan teknis</h3></summary>
-
+  <summary><h3>B. Teknik Filter dan Pengurangan Cahaya Berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi sensor kamera saat merekam busur plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis.</p>
-
+  <p>Memilih filter ND (Neutral Density) atau kaca gelap untuk fotografi busur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung keamanan pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Filter ND menurunkan seluruh intensitas cahaya tanpa mengubah warna; jangan mengarahkan kamera tanpa filter ke arc berarus besar [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (keamanan; teknis) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada keamanan dan teknis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>ND8 = meredam 3 stop ($1/8$ cahaya masuk); ND1000 = 10 stop ($1/1000$ cahaya masuk) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Pasang filter ND sesuai kecerahan. 2) Gunakan Live View (bukan jendela bidik optik langsung mata!) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: memotret busur dengan ND8 memangkas cahaya masuk menjadi $12{,}5\%$ sehingga detail filamen biru tampak tegas [S1]. Latihan: berapa persen cahaya lolos pada filter ND16 (4 stop) (jawaban: $1/16 = 6{,}25\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada keamanan dan teknis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme keamanan dan teknis langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selalu utamakan keselamatan mata di atas kamera.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keamanan dan teknis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada keamanan dan teknis dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Terkait ke Bab 4.D dan 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melihat busur lewat viewfinder optik DSLR secara langsung.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait keamanan dan teknis</h3></summary>
-
+  <summary><h3>C. Pencatatan Metadata Teknis pada Setiap Foto</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah foto indah menjadi data ilmiah yang dapat dibandingkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis.</p>
-
+  <p>Menyertakan gas, tekanan, daya, jarak celah, dan parameter kamera.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait keamanan dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Foto tanpa catatan tekanan dan arus tidak bisa diulang maupun dipakai memverifikasi perubahan [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — keamanan; teknis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada keamanan dan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Photo log: catatan ringkas parameter fisik + eksposur untuk setiap bingkai [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Buat nama file sistematis (mis. `Ar_100mTorr_50W.jpg`). 2) Jaga posisi tripod tetap untuk perbandingan seri tekanan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membandingkan 4 foto argon pada 50, 100, 300, dan 800 mTorr dengan eksposur identik langsung memperlihatkan menyempitnya daerah gelap katoda [S1]. Latihan: sebutkan satu alasan menjaga eksposur tetap sama saat membandingkan seri tekanan (jawaban: agar perubahan kecerahan foto mencerminkan kondisi plasma asli, bukan koreksi kamera).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung keamanan dan teknis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjaga ketelitian eksperimen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung keamanan dan teknis" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada keamanan dan teknis dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pendukung laporan lab.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kamera mengubah ISO otomatis antar-foto seri perbandingan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang keamanan dan teknis</h3></summary>
-
+  <summary><h3>D. High-Speed Video untuk Transisi dan Filamen DBD</h3></summary>
+  <p><strong>Catatan:</strong> Menangkap kejadian mikro–milidetik yang tak terlihat mata telanjang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keamanan dan teknis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keamanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memahami kebutuhan frame rate (fps) terhadap durasi lucutan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang keamanan dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mata manusia merata-rata puluhan ms; kamera 1.000–10.000 fps mulai membekukan osilasi busur dan gerak filamen [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keamanan dan teknis sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — keamanan; teknis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Frame interval $\Delta t = 1 / \text{fps}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keamanan dan teknis diringkas oleh pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keamanan dan teknis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Hitung durasi kejadian fisik. 2) Pilih fps yang cukup untuk menangkap minimal 5–10 frame per siklus [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keamanan dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada keamanan dan teknis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keamanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keamanan dan teknis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: video 1.000 fps memiliki jeda 1 ms antar-bingkai sehingga mampu memetakan perambatan busur berdurasi 10 ms [S2]. Latihan: berapa jeda waktu antar-frame pada kamera 5.000 fps (jawaban: 0,2 ms).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait keamanan dan teknis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kamera ultra-high-speed (ICCD nanodetik) merupakan instrumen riset lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait keamanan dan teknis" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keamanan dan teknis sebagai bahan mentahnya.</p>
-
+  <p>Kaitan ke Bab 5.E (DBD).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira video ponsel 30 fps sanggup membekukan kilatan DBD nanodetik.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam keamanan dan teknis</h3></summary>
-
+  <summary><h3>E. Analisis Warna dan Profil Intensitas Sederhana dari Foto</h3></summary>
+  <p><strong>Catatan:</strong> Mengekstrak ketebalan sheath dan keseragaman secara kuantitatif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis.</p>
-
+  <p>Membaca grafik kecerahan piksel sepanjang garis tengah foto plasma.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam keamanan dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Software pengolah citra gratis (seperti ImageJ) dapat mengukur tebal daerah gelap katoda dalam piksel lalu mengonversi ke mm lewat penggaris skala [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keamanan dan teknis, dibaca persis dalam pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — keamanan; teknis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pixel calibration: faktor konversi mm/piksel dari foto penggaris di posisi yang sama [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keamanan dan teknis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keamanan dan teknis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Foto penggaris skala di bidang fokus. 2) Ambil profil garis intensitas. 3) Ukur lebar daerah gelap [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada keamanan dan teknis yang memuat keamanan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada keamanan dan teknis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keamanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keamanan dan teknis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: penggaris 10 mm terukur 200 piksel ($0{,}05$ mm/px); lebar daerah gelap 90 piksel setara **4,5 mm** [S1]. Latihan: hitung lebar sebenarnya bila terukur 120 piksel pada skala sama (jawaban: 6,0 mm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada keamanan dan teknis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan mengandalkan kanal RGB kamera untuk suhu elektron kuantitatif (gunakan OES).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang keamanan dan teknis" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada keamanan dan teknis untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur panjang piksel tanpa kalibrasi skala.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 12: Perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition); Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah; Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Keselamatan Kerja Laboratorium Plasma</h2></summary>
+<p><strong>Catatan:</strong> Prosedur perlindungan manusia dari empat bahaya utama: listrik, radiasi, gas, dan panas/vakum.</p>
   <details>
-  <summary><h3>A. Pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Bahaya Tegangan Tinggi DC, AC, dan RF</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga nol kecelakaan sengatan listrik mematikan di sekitar reaktor.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Pada akhir subbab, pembaca sanggup membedakan plasma processing (semikonduktor dari deposition) dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition).</p>
-
+  <p>Menerapkan prinsip LOTO, grounding chassis, dan pemakaian satu tangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian plasma processing (semikonduktor dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Arus AC 50/60 Hz sebesar 10–20 mA sudah berbahaya; kapasitor catu daya menyimpan muatan mematikan bahkan setelah sakelar dimatikan [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: plasma processing (semikonduktor, deposition) dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Discharge stick (tongkat pentanah): alat berinsulasi untuk mengosongkan muatan kapasitor sisa sebelum disentuh [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada plasma processing (semikonduktor, deposition) bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal plasma processing (semikonduktor, deposition) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Matikan sumber &amp; cabut steker. 2) Ground-kan kapasitor dengan discharge stick. 3) Verifikasi nol volt dengan voltmeter [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) diambil kasus yang memuat plasma processing (semikonduktor, lalu plasma processing (semikonduktor, deposition) dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data plasma processing (semikonduktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga plasma processing (semikonduktor, deposition) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kapasitor 10 μF bermuatan 2.000 V menyimpan energi $E = \frac{1}{2} C V^2 = 0{,}5(10^{-5})(4\times 10^6) = 20$ J (sangat berbahaya!) [S1]. Latihan: hitung energi tersimpan bila $V$ naik ke 4.000 V (jawaban: 80 J, naik $4\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan standar sertifikasi kelistrikan resmi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, plasma processing (semikonduktor, deposition) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai plasma processing (semikonduktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok hubungan dasar plasma processing (semikonduktor pada subbab ini</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: plasma processing (semikonduktor, deposition) dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada plasma processing (semikonduktor, deposition) bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal plasma processing (semikonduktor, deposition) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) diambil kasus yang memuat plasma processing (semikonduktor, lalu plasma processing (semikonduktor, deposition) dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data plasma processing (semikonduktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga plasma processing (semikonduktor, deposition) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian plasma processing (semikonduktor, deposition) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Wajib di semua eksperimen.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada plasma processing (semikonduktor, deposition), kekeliruan khas pembaca adalah tertukar antara plasma processing (semikonduktor dan deposition), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membuka tutup catu daya segera setelah tombol mati ditekan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Perisai Radiasi RF, Mikrowave, dan Sinar UV</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah luka bakar RF, kerusakan mata UV, dan gangguan instrumen sekitar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil plasma processing (semikonduktor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memeriksa sangkar Faraday logam dan kebocoran daya mikrowave.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme plasma processing (semikonduktor dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perisai logam memblokir emisi RF 13,56 MHz dan 2,45 GHz; kacamata polikarbonat memblokir UV-C dari jendela kuarsa [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: plasma processing (semikonduktor, deposition) dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>RF leakage check: pemindaian celah pintu reaktor dengan alat ukur medan elektromagnetik [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada plasma processing (semikonduktor, deposition) bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal plasma processing (semikonduktor, deposition) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Pastikan pintu perisai logam rapat dan interlock aktif. 2) Gunakan kacamata UV di sekitar jendela kuarsa [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) diambil kasus yang memuat plasma processing (semikonduktor, lalu plasma processing (semikonduktor, deposition) dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data plasma processing (semikonduktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga plasma processing (semikonduktor, deposition) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jendela kuarsa terbuka melepas UV-C tinggi sementara kacamata polikarbonat standar sudah meredam $&gt; 99\%$ UV [S1]. Latihan: sebutkan satu bahaya tersembunyi bila perisai logam RF dilepas (jawaban: luka bakar RF lokal dan gangguan elektronik sensitif di sekitar lab).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)") dan subbab berikutnya ("Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas paparan resmi mengacu regulasi otoritas setempat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar plasma processing (semikonduktor, deposition)" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan ke Bab 4.D dan 5.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada plasma processing (semikonduktor, deposition), kekeliruan khas pembaca adalah tertukar antara plasma processing (semikonduktor dan deposition), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengintip plasma UV dari dekat lewat jendela kuarsa tanpa kacamata.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pencegahan Implosi Ruang Vakum dan Tekanan Berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Mengamankan pecahan kaca dan penutup ruang saat vakum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai plasma processing (semikonduktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengenali bahaya kaca datar biasa dan pentingnya perisai polikarbonat luar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan plasma processing (semikonduktor dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Tekanan atmosfer memberi gaya ~10 ton per meter persegi pada permukaan vakum; ruang kaca wajib diberi jaring/perisai pelindung luar [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti plasma processing (semikonduktor, deposition) sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — plasma processing (semikonduktor; deposition) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Atmospheric force: $F = P_{\text{atm}} \cdot A \approx 101.325\,\text{N/m}^2 \cdot A$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur plasma processing (semikonduktor, deposition) diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi plasma processing (semikonduktor, deposition) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Hitung gaya atmosfer pada pelat/jendela. 2) Pasang pelindung luar anti-pecah di sekitar tabung kaca vakum [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus plasma processing (semikonduktor dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada plasma processing (semikonduktor, deposition), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data plasma processing (semikonduktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang plasma processing (semikonduktor, deposition) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jendela diameter 20 cm ($A = 0{,}0314\ \text{m}^2$) menanggung gaya $\approx 3.183$ N (~324 kgf!) [S1]. Latihan: hitung gaya pada jendela persegi $0{,}2 \times 0{,}2$ m (jawaban: $101.325 \times 0{,}04 = 4.053$ N ~413 kgf).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain mekanis flange CF/KF mengikuti katalog vakum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil plasma processing (semikonduktor, deposition) sebagai bahan mentahnya.</p>
-
+  <p>Terkait ke Bab 7.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada plasma processing (semikonduktor, deposition) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan toples kaca tipis rumah tangga sebagai ruang vakum.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)</h3></summary>
-
+  <summary><h3>D. Ventilasi, Gas Beracun, dan Manajemen Suhu Panas</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi paru-paru dan kulit dari asap, ozon, dan permukaan panas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Pada akhir subbab, pembaca sanggup membedakan plasma processing (semikonduktor dari deposition) dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition).</p>
-
+  <p>Menjalankan exhaust lokal serta prosedur darurat kebocoran gas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan plasma processing (semikonduktor dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Ozon dari DBD/arc, oksida nitrogen, dan uap logam panas; elektroda tetap panas beberapa menit setelah plasma padam [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah plasma processing (semikonduktor, deposition), dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — plasma processing (semikonduktor; deposition) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Cool-down period: waktu tunggu wajib sebelum membuka ruang panas atau menyentuh target [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks plasma processing (semikonduktor, deposition).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada plasma processing (semikonduktor, deposition), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Jalankan exhaust 5 menit sebelum mulai dan 5 menit setelah selesai. 2) Pakai sarung tangan tahan panas saat membongkar [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) yang memuat plasma processing (semikonduktor: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada plasma processing (semikonduktor, deposition) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada plasma processing (semikonduktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada plasma processing (semikonduktor, deposition), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: setelah eksperimen arc 10 menit, elektroda tungsten tetap di atas 300 °C sehingga wajib menunggu dingin atau memakai penjepit [S1]. Latihan: sebutkan satu gas hasil lucutan udara yang berbau tajam dan mengiritasi paru-paru (jawaban: ozon / O₃).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup aspek K3 inti.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Wajib pada Bab 2–11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada plasma processing (semikonduktor, deposition) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gauge Lorenz memisahkan persamaan gelombang potensial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mematikan kipas exhaust bersamaan dengan mematikan busur saat asap masih penuh.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor, deposition)</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Pra-Operasi (5-Point Safety Gate)</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi cepat 2 menit sebelum tombol HV/RF ditekan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil plasma processing (semikonduktor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan disiplin aman bersama seluruh anggota tim lab.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>1) Grounding &amp; interlock aktif? 2) Tekanan &amp; kebocoran lolos? 3) Exhaust menyala? 4) Kacamata/APD dipakai? 5) Teman jaga (buddy system) hadir? [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah plasma processing (semikonduktor, deposition), dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (plasma processing (semikonduktor; deposition)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Buddy system: larangan bekerja sendirian saat menguji tegangan tinggi mematikan [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks plasma processing (semikonduktor, deposition).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada plasma processing (semikonduktor, deposition), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tunda eksperimen jika salah satu dari 5 titik gagal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) yang memuat plasma processing (semikonduktor: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada plasma processing (semikonduktor, deposition) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada plasma processing (semikonduktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada plasma processing (semikonduktor, deposition), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 1 pengecekan 30 detik menemukan kabel ground penutup logam terlepas → dipasang kembali sebelum menyalakan RF 500 W [S1]. Latihan: sebutkan alasan utama larangan eksperimen tegangan tinggi sendirian (jawaban: tidak ada orang yang dapat memutus daya darurat dan memanggil bantuan bila terjadi sengatan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan plasma processing (semikonduktor, deposition)" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami plasma processing (semikonduktor, deposition) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar wajib seluruh praktikum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bekerja sendirian di lab malam hari saat menguji catu daya kV.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 13: Parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis; Penerapan sistem penyalaan dan diagnosis pada kasus nyata; Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Perbandingan Lengkap Empat Jenis Plasma Lab</h2></summary>
+<p><strong>Catatan:</strong> Menyusun matriks perbandingan glow, arc, RF (CCP/ICP), dan mikrowave.</p>
   <details>
-  <summary><h3>A. Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tabel Perbandingan Tekanan, Kerapatan, dan Suhu</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan keempat rezim secara numerik berdampingan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menempatkan parameter khas tiap jenis plasma pada satu peta perbandingan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sistem penyalaan dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Glow DC ($0{,}01$–$10$ Torr, $n_e\sim 10^9$–$10^{11}\ \text{cm}^{-3}$, non-LTE); Arc (~1 atm, $10^{16}$–$10^{18}$, LTE); RF ICP ($1$–$50$ mTorr, $10^{11}$–$10^{12}$, non-LTE); Mikrowave ECR ($&lt; 10$ mTorr, $10^{11}$–$10^{12}$) [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Comparison matrix: alat cepat memilih jenis sumber untuk eksperimen baru [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Cek kebutuhan suhu gas ($T_g$ dingin vs panas). 2) Cek kebutuhan kerapatan $n_e$. 3) Cek ketersediaan pompa vakum [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk melapisi plastik sensitif panas ($T_g &lt; 100\ ^\circ$C), arc otomatis tercoret dan glow/RF/DBD terpilih [S1]. Latihan: jenis mana memiliki kerapatan elektron tertinggi (jawaban: arc discharge).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rentang dapat beririsan pada variasi pulsa.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem penyalaan dan diagnosis meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</li>
-    <li>Pokok hubungan dasar sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sistem penyalaan dan diagnosis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sistem penyalaan dan diagnosis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sintesis Bab 3–5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sistem penyalaan dan diagnosis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fotolistrik Einstein E=hf dan pergeseran Compton); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memilih arc untuk eksperimen etsa permukaan polimer tipis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan sistem penyalaan dan diagnosis pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Biaya Peralatan, Perawatan, dan Kerumitan Sistem</h3></summary>
+  <p><strong>Catatan:</strong> Menilai trade-off anggaran lab pendidikan vs riset lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan sumber paling terjangkau (glow/DBD) terhadap paling kompleks (ICP/ECR).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sistem penyalaan dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Glow DC &amp; DBD murah (tidak perlu matching network mahal); RF CCP/ICP butuh generator + matching box + pompa vakum baik; ECR butuh magnet kuat [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cost-complexity ladder: urutan naik biaya dan keahlian operasi sumber plasma [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Mulai lab pengajaran dari glow DC atau DBD udara sebelum berinvestasi ke RF ICP [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: lab dasar dengan anggaran terbatas dapat membangun modul glow DC + jendela kaca + multimeter jauh di bawah harga 1 sistem ICP lengkap [S1]. Latihan: komponen mahal apa yang wajib ada pada plasma RF tetapi tidak dibutuhkan pada glow DC (jawaban: RF matching network dan generator 13,56 MHz).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimasi biaya kualitatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Panduan perancangan lab.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sistem penyalaan dan diagnosis, kekeliruan khas pembaca adalah tertukar antara sistem penyalaan dan diagnosis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membeli reaktor ICP tanpa anggaran pelatihan teknisi dan pompa cadangan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>C. Kecocokan Aplikasi: Bersih, Etsa, Deposisi, Pemanas</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan satu aplikasi ke sumber plasma paling efektif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memilih kandidat terbaik untuk 4 kebutuhan lab nyata.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</li>
-    <li>Pokok kegagalan model sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pemanas ekstrem → Arc; Demonstrasi/sputtering dasar → Glow DC; Etsa semikonduktor/wafer → RF ICP/CCP; Sterilisasi plastik kontinu → DBD atmosfer [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — sistem penyalaan; diagnosis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Application fit: kesesuaian sifat fisika plasma terhadap sasaran material [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Tentukan sifat benda kerja (konduktif vs isolator, tahan panas vs tidak). 2) Pilih sumber paling pas [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: wafer kaca isolator membutuhkan RF/DBD karena DC tidak bisa menembus isolator secara kontinu [S1]. Latihan: sumber mana paling tepat untuk melebur sampel logam kecil di atmosfer (jawaban: arc discharge).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Penerapan sistem penyalaan dan diagnosis pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengecualian pulsa DC ada pada industri lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sistem penyalaan dan diagnosis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sistem penyalaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sistem penyalaan dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kaitan langsung ke Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sistem penyalaan dan diagnosis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai glow DC kontinu untuk sampel kaca tanpa konduktor.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>D. Perbandingan Kemudahan Diagnosis dan Pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Sumber mana yang paling mudah diukur pemula.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menilai tingkat gangguan RF dan panas ekstrem terhadap probe dan OES.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sistem penyalaan dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Glow DC paling ramah bagi probe Langmuir pemula; Arc terlalu panas bagi kawat probe (gunakan OES!); RF butuh filter kompensasi; DBD terlalu sempit untuk probe fisik [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Diagnostic accessibility: kemudahan mengambil data tanpa merusak alat ukur [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Pakai Langmuir untuk glow DC/ICP terkompensasi. 2) Wajib pakai OES untuk arc dan DBD [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: memasukkan kawat tungsten halus ke pusat arc 10.000 K akan langsung melelehkan ujung probe [S1]. Latihan: metode diagnosis utama mana yang paling aman untuk plasma busur (jawaban: spektroskopi emisi optik / OES).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Integrasi Bab 9–10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan sistem penyalaan dan diagnosis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Pada akhir subbab, pembaca sanggup membedakan sistem penyalaan dari diagnosis dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sistem penyalaan dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis untuk dipakai pada bab berikutnya, "Model teoretis untuk plasma processing (semikonduktor, deposition)". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Membantu rencana praktikum.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sistem penyalaan dan diagnosis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada sistem penyalaan dan diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memaksakan probe Langmuir DC biasa ke dalam nyala obor arc.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Ringkasan Pohon Keputusan Memilih Sumber Plasma Lab</h3></summary>
+  <p><strong>Catatan:</strong> Alur empat pertanyaan untuk menentukan jenis reaktor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjalankan penyaringan cepat dari kebutuhan sampel ke jenis sumber.</p>
+  <h4>Poin bahasan</h4>
+  <p>1) Butuh panas ekstrem? → Arc. 2) Tanpa vakum? → DBD atmosfer. 3) Sampel isolator/kerapatan tinggi? → RF/Mikrowave. 4) Selain itu → Glow DC [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Source selection tree: panduan ringkas perencanaan eksperimen [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ikuti keempat pertanyaan sebelum membeli komponen [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: eksperimen modifikasi film plastik di udara ruang → langkah 2 langsung memilih DBD atmosfer [S2]. Latihan: bila sampel logam tahan vakum dan ingin belajar kurva Paschen serta probe Langmuir dasar, mana pilihan terbaik (jawaban: glow discharge DC).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis Bab 2–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih reaktor canggih hanya karena tren riset.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 14: Model teoretis untuk plasma processing (semikonduktor, deposition)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah; Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata; Salah tafsir yang lazim mengenai plasma processing (semikonduktor, deposition); Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk plasma processing (semikonduktor, deposition) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Desain Eksperimen Praktikum Plasma Dasar</h2></summary>
+<p><strong>Catatan:</strong> Tiga rancangan praktikum terstruktur bagi mahasiswa maupun penghobi riset berkeamanan tinggi.</p>
   <details>
-  <summary><h3>A. Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Praktikum 1: Mengukur Kurva Paschen pada Tabung Udara/Argon</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati sendiri titik minimum tegangan breakdown.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian model teoretis untuk plasma processing (semikonduktor, deposition). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai plasma processing (semikonduktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengambil 8 titik tekanan dan memplot $V_B$ terhadap $p \cdot d$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme plasma processing (semikonduktor dalam model teoretis untuk plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Peralatan: tabung kaca berperisai, pompa kasar, manometer, catu daya DC ber-ballast [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah plasma processing (semikonduktor, deposition), dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — plasma processing (semikonduktor; deposition) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk plasma processing (semikonduktor, deposition), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Paschen curve plot: grafik log-log atau semi-log $V_B$ vs $pd$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks plasma processing (semikonduktor, deposition).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada plasma processing (semikonduktor, deposition), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Tetapkan jarak $d$. 2) Atur tekanan bertahap. 3) Naikkan tegangan pelan hingga nyala dan catat $V_B$. 4) Ulangi 3 kali per titik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk plasma processing (semikonduktor, deposition) yang memuat plasma processing (semikonduktor: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada plasma processing (semikonduktor, deposition) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada plasma processing (semikonduktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada plasma processing (semikonduktor, deposition), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada $d = 2$ cm, titik minimum muncul di sekitar $p = 0{,}28$ Torr untuk udara dengan $V_B \approx 330$ V [S1]. Latihan: mengapa eksperimen diulang 3 kali di tiap tekanan (jawaban: mengurangi variasi statistik waktu tunda breakdown).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk plasma processing (semikonduktor, deposition). Ruang subbab berikutnya ("Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wajib mematuhi checklist keselamatan Bab 12.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, plasma processing (semikonduktor, deposition) meletakkan bekal bagi seluruh rangkaian model teoretis untuk plasma processing (semikonduktor, deposition). Ke depan, hasilnya diteruskan ke "Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada plasma processing (semikonduktor, deposition) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi RLC saat XL=XC; f=1/(2 pi akar LC)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menaikkan tegangan sangat cepat hingga melewati titik breakdown aktual.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Praktikum 2: Pengukuran $T_e$ dan $n_e$ dengan Probe Langmuir</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah data sapuan arus–tegangan menjadi dua parameter utama plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian model teoretis untuk plasma processing (semikonduktor, deposition). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai plasma processing (semikonduktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengukur kurva I–V, menentukan $V_f$, $V_p$, $T_e$, dan $n_e$ pada glow argon.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan plasma processing (semikonduktor dalam model teoretis untuk plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Gunakan data 15–20 titik tegangan di sekitar daerah transisi eksponensial [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah plasma processing (semikonduktor, deposition), dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — plasma processing (semikonduktor; deposition) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk plasma processing (semikonduktor, deposition). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Semi-log fit: regresi garis lurus $\ln(I_e)$ terhadap $V_B$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks plasma processing (semikonduktor, deposition).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada plasma processing (semikonduktor, deposition), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Catat $I_{is}$ di bias negatif dalam. 2) Kurangkan dari $I$ total. 3) Hitung $T_e$ dari kebalikan kemiringan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk plasma processing (semikonduktor, deposition) yang memuat plasma processing (semikonduktor: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada plasma processing (semikonduktor, deposition) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada plasma processing (semikonduktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada plasma processing (semikonduktor, deposition), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: selisih $\ln(I_e)$ naik $1{,}0$ saat $V_B$ naik $2{,}5$ V → $T_e = 2{,}5$ eV [S1]. Latihan: berapa $T_e$ jika $\ln(I_e)$ naik $2{,}0$ saat $V_B$ naik $4{,}0$ V (jawaban: $2{,}0$ eV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kunci keselamatan: gunakan resistor pembatas pada rangkaian probe.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme plasma processing (semikonduktor, deposition) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada plasma processing (semikonduktor, deposition) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mengoreksi arus saturasi ion sebelum mengambil logaritma.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai plasma processing (semikonduktor, deposition)</h3></summary>
-
+  <summary><h3>C. Praktikum 3: Spektroskopi OES dan Deteksi Kebocoran</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan spektrum argon murni dengan sedikit udara.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian model teoretis untuk plasma processing (semikonduktor, deposition). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok plasma processing (semikonduktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi munculnya garis nitrogen 337 nm sebagai indikator kebocoran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai plasma processing (semikonduktor dalam model teoretis untuk plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Sengaja buka katup jarum udara sangat sedikit untuk melihat perubahan warna ungu → merah muda [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: plasma processing (semikonduktor, deposition) dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (plasma processing (semikonduktor; deposition)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk plasma processing (semikonduktor, deposition) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Purity monitoring: perbandingan rasio puncak kontaminan terhadap gas utama [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada plasma processing (semikonduktor, deposition) bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal plasma processing (semikonduktor, deposition) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Rekam spektrum argon bersih. 2) Tambah 1% udara. 3) Rekam ulang dan hitung rasio $I_{337}/I_{750}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk plasma processing (semikonduktor, deposition) diambil kasus yang memuat plasma processing (semikonduktor, lalu plasma processing (semikonduktor, deposition) dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data plasma processing (semikonduktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga plasma processing (semikonduktor, deposition) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: rasio naik dari 0,02 (bersih) menjadi 0,45 (bocor 1% udara) — naik $&gt; 22\times$ lipat [S1]. Latihan: sebutkan warna visual yang bergeser ketika nitrogen mulai mendominasi plasma argon (jawaban: dari ungu-kebiruan menjadi merah muda/violet kemerahan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan jendela kuarsa bila mengamati UV dekat 300–350 nm.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan plasma processing (semikonduktor, deposition) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk plasma processing (semikonduktor, deposition) dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada plasma processing (semikonduktor, deposition), kekeliruan khas pembaca adalah tertukar antara plasma processing (semikonduktor dan deposition), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira seluruh perubahan warna disebabkan perubahan suhu gas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)</h3></summary>
-
+  <summary><h3>D. Praktikum Tambahan: Aktivasi Permukaan Plastik (DBD/Glow)</h3></summary>
+  <p><strong>Catatan:</strong> Melihat bukti nyata plasma mengubah sifat permukaan benda padat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian model teoretis untuk plasma processing (semikonduktor, deposition). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil plasma processing (semikonduktor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengukur sudut kontak tetesan air sebelum dan sesudah perlakuan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang plasma processing (semikonduktor dalam model teoretis untuk plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Sampel: keping polietilen/akrilik bersih; ukur foto tetesan air samping memakai ImageJ [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti plasma processing (semikonduktor, deposition) sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — plasma processing (semikonduktor; deposition) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk plasma processing (semikonduktor, deposition). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Wettability gain = $\theta_{\text{awal}} - \theta_{\text{akhir}}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur plasma processing (semikonduktor, deposition) diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi plasma processing (semikonduktor, deposition) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Foto tetesan air awal. 2) Beri paparan plasma 60 detik. 3) Foto tetesan baru dan bandingkan [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus plasma processing (semikonduktor dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada plasma processing (semikonduktor, deposition), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data plasma processing (semikonduktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang plasma processing (semikonduktor, deposition) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sudut kontak turun dari $82^\circ$ ke $30^\circ$ → peningkatan keterbasahan $52^\circ$ [S2]. Latihan: jika tetesan air melebar hampir rata di permukaan ($&lt; 15^\circ$), apakah energi permukaan naik atau turun (jawaban: naik / makin hidrofilik).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai plasma processing (semikonduktor, deposition)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penerapan langsung Bab 8.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai plasma processing (semikonduktor, deposition)" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor, deposition)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil plasma processing (semikonduktor, deposition) sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan fisika ke aplikasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyentuh permukaan yang baru selesai diolah dengan jari berminyak sebelum ditetesi air.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor, deposition)</h3></summary>
-
+  <summary><h3>E. Format Laporan Singkat dan Analisis Ketidakpastian</h3></summary>
+  <p><strong>Catatan:</strong> Menulis laporan eksperimen plasma yang jujur terhadap ralat alat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan plasma processing (semikonduktor, deposition) secara tepat dalam rangkaian model teoretis untuk plasma processing (semikonduktor, deposition). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok plasma processing (semikonduktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyertakan parameter operasi, ketidakpastian ukur, dan perbandingan teori.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam plasma processing (semikonduktor dalam model teoretis untuk plasma processing (semikonduktor, deposition)</li>
-    <li>Pokok deposition) pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Ralat pembacaan tekanan, offset multimeter, noise sinyal, dan deviasi dari model ideal [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: plasma processing (semikonduktor, deposition) dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (plasma processing (semikonduktor; deposition)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk plasma processing (semikonduktor, deposition) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Error bar: rentang ketidakpastian ukur pada setiap titik grafik [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada plasma processing (semikonduktor, deposition) bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal plasma processing (semikonduktor, deposition) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Laporkan nilai ± ralat. 2) Diskusikan sumber selisih terhadap literatur [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk plasma processing (semikonduktor, deposition) diambil kasus yang memuat plasma processing (semikonduktor, lalu plasma processing (semikonduktor, deposition) dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data plasma processing (semikonduktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga plasma processing (semikonduktor, deposition) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pengukuran $T_e = 2{,}8 \pm 0{,}3$ eV (ralat ~11%) dinilai wajar bagi probe Langmuir dasar [S1]. Latihan: sebutkan satu sumber ralat terbesar pada pembacaan kurva Paschen di lab sederhana (jawaban: ketidakstabilan pembacaan tekanan atau kontaminasi permukaan katoda).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk plasma processing (semikonduktor, deposition). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang plasma processing (semikonduktor, deposition)" sebagai bekal masuk; tanpa bekal itu, plasma processing (semikonduktor, deposition) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk plasma processing (semikonduktor, deposition) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk plasma processing (semikonduktor, deposition) dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kualitas ilmiah laporan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis angka $T_e = 2{,}81739$ eV tanpa menyertakan batas ketidakpastian.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 15: Sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis; Mekanisme sistem penyalaan dan diagnosis langkah demi langkah; Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis; Pertanyaan terbuka terkait sistem penyalaan dan diagnosis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Troubleshooting Praktis Plasma Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Daftar pencarian cepat gejala umum di ruang reaksi menuju penyebab dan perbaikan pertama.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>A. Plasma Gagal Menyala Meski Tegangan Sudah Naik</h3></summary>
+  <p><strong>Catatan:</strong> Tiga pengecekan tercepat: Paschen, kontak listrik, dan interlock.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyelesaikan masalah breakdown gagal dalam urutan logis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis</li>
-    <li>Pokok hubungan dasar sistem penyalaan pada subbab ini</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Tekanan terlalu rendah/tinggi di luar minimum Paschen, kabel HV putus, katoda tertutup isolator, atau interlock pintu belum rapat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Open-circuit vs pressure fault: membedakan masalah kabel dari masalah tekanan gas [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Cek pembacaan tekanan. 2) Cek posisi $p \cdot d$ di kurva Paschen. 3) Cek tegangan terminal dan arus bocor [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tekanan 0,001 Torr pada celah 1 cm memberi $pd = 0{,}001$ Torr·cm (terlalu kiri!) → naikkan argon ke 0,3 Torr langsung menyala [S1]. Latihan: sebutkan satu alasan plasma gagal menyala jika tekanan terlalu tinggi (1 atm) pada sumber 1 kV (jawaban: butuh tegangan puluhan kV atau celah mikro agar medan cukup kuat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Ruang subbab berikutnya ("Mekanisme sistem penyalaan dan diagnosis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selalu matikan daya sebelum memeriksa kabel.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sistem penyalaan dan diagnosis meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Ke depan, hasilnya diteruskan ke "Mekanisme sistem penyalaan dan diagnosis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Kaitan langsung ke Bab 2.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sistem penyalaan dan diagnosis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Terus menaikkan tegangan tinggi sampai merusak insulator.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme sistem penyalaan dan diagnosis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Plasma Berkedip, Tidak Stabil, atau Berpindah ke Arc</h3></summary>
+  <p><strong>Catatan:</strong> Menangani ketidakstabilan arus dan lonjakan panas lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sistem penyalaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengoreksi ballast resistor, aliran gas, dan titik kotor katoda.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sistem penyalaan dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ballast terlalu kecil, gas berfluktuasi, ada sudut tajam/debu di katoda yang memicu hotspot emisi medan [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Glow-to-arc instability: lonjakan arus tak terkendali akibat pemanasan titik lokal [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Turunkan daya sementara. 2) Cek kebesaran ballast. 3) Bersihkan sudut tajam dan debu di permukaan katoda [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: mengganti ballast dari $2\ \text{k}\Omega$ ke $10\ \text{k}\Omega$ menghilangkan kedipan dan menjaga arus stabil 50 mA [S1]. Latihan: mengapa debu/serpihan tajam di katoda memicu percikan lokal (jawaban: memperkuat medan listrik lokal sehingga breakdown terjadi lebih dulu di titik itu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kaitan ke Bab 2.D dan 3.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga keselamatan alat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sistem penyalaan dan diagnosis, kekeliruan khas pembaca adalah tertukar antara sistem penyalaan dan diagnosis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membiarkan plasma berkedip liar sambil tetap merekam data.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>C. Warna Plasma Berubah Aneh atau Tampak Pucat</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi kebocoran udara dan pengotor organik di ruang vakum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan kontaminasi oksigen/nitrogen/air dari masalah catu daya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sistem penyalaan dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Argon berubah merah muda = bocor N₂/udara; tampak pucat kehijauan/biru asing = uap oli pompa atau residu organik dinding [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sistem penyalaan dan diagnosis sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — sistem penyalaan; diagnosis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Outgassing contamination: pelepasan uap air/minyak yang menempel di dinding ruang saat dipanaskan plasma [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sistem penyalaan dan diagnosis diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sistem penyalaan dan diagnosis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Lakukan rate-of-rise test (Bab 7.C). 2) Rekam spektrum OES (Bab 10.B). 3) Bersihkan dinding dengan alkohol isopropil &amp; keringkan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sistem penyalaan dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada sistem penyalaan dan diagnosis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sistem penyalaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sistem penyalaan dan diagnosis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: garis $309$ nm (OH) yang kuat membuktikan ruang masih menyimpan kelembapan → lakukan pemanasan ringan (bake-out) dan pemompaan lebih lama [S1]. Latihan: jika warna argon kembali ungu cerah setelah mengencangkan klem flange, apa akar masalah sebelumnya (jawaban: kebocoran udara lewat seal flange).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Ruang subbab sebelumnya ("Mekanisme sistem penyalaan dan diagnosis langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Integrasi Bab 7 dan 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sistem penyalaan dan diagnosis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sistem penyalaan dan diagnosis sebagai bahan mentahnya.</p>
-
+  <p>Diagnosis cepat lab.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sistem penyalaan dan diagnosis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fotolistrik Einstein E=hf dan pergeseran Compton, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menambah daya RF untuk 'memperbaiki' warna plasma yang bocor udara.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>D. Daya Pantul RF Tinggi di Matching Network</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga generator RF tidak trip atau rusak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyesuaikan posisi kapasitor load dan tune secara sistematis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sistem penyalaan dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Posisi awal salah, perubahan tekanan/aliran gas, kabel koaksial longgar, atau plasma tiba-tiba padam [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sistem penyalaan dan diagnosis, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Impedance mismatch: ketidaksesuaian impedansi beban terhadap $50\ \Omega$ generator [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sistem penyalaan dan diagnosis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sistem penyalaan dan diagnosis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Turunkan daya ke level penyalaan rendah. 2) Setel tune dan load bergantian hingga $P_r &lt; 2\%\ P_f$. 3) Baru naikkan daya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis yang memuat sistem penyalaan: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada sistem penyalaan dan diagnosis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sistem penyalaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sistem penyalaan dan diagnosis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $P_r$ turun dari 40 W ke 2 W pada $P_f = 200$ W (dari 20% menjadi 1%) setelah penyetelan kapasitor [S1]. Latihan: berapa efisiensi transfer daya ke sistem pada $P_r = 1\%$ (jawaban: $99\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kaitan langsung ke Bab 5.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mencegah kerusakan generator.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan auto-matcher berburu tanpa memeriksa apakah gas sudah masuk.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sistem penyalaan dan diagnosis</h3></summary>
-
+  <summary><h3>E. Sinyal Probe Langmuir Berisik atau Melayang</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan data I–V dapat dipercaya secara ilmiah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sistem penyalaan dan diagnosis secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sistem penyalaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi gangguan RF, kontak ground loop, dan kotoran isolator.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sistem penyalaan dalam sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis</li>
-    <li>Pokok diagnosis pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pelapisan ujung probe, kabel terlalu panjang tanpa perisai, atau pergeseran daya plasma selama sapuan lambat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sistem penyalaan dan diagnosis dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (sistem penyalaan; diagnosis) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Hysteresis loop: perbedaan kurva saat tegangan disapu naik vs disapu turun akibat lapisan tipis di probe [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sistem penyalaan dan diagnosis bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sistem penyalaan dan diagnosis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Bandingkan kurva sapu naik dan turun. 2) Bersihkan ujung probe bila berhisteresis. 3) Perpendek kabel dan periksa filter RF [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis diambil kasus yang memuat sistem penyalaan, lalu sistem penyalaan dan diagnosis dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sistem penyalaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sistem penyalaan dan diagnosis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kurva naik dan turun yang terpisah &gt; 2 V menandakan permukaan probe kotor sehingga wajib dibersihkan sebelum mengambil data [S1]. Latihan: sebutkan satu cara membersihkan tipis ujung kawat tungsten tanpa membongkar ruang vakum (jawaban: memberi bias ion bombardment negatif singkat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sistem penyalaan dan diagnosis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sistem penyalaan dan diagnosis" sebagai bekal masuk; tanpa bekal itu, sistem penyalaan dan diagnosis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang sistem penyalaan dan diagnosis dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan langsung ke Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil rata-rata kurva berhisteresis parah tanpa membersihkan probe.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 16: Perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave; Bukti, data, dan contoh pendukung jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave; Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Glosarium Ringkas dan Rumus Inti Buku 30</h2></summary>
+<p><strong>Catatan:</strong> Kumpulan rumus cepat dan kosakata bilingual fisika plasma laboratorium.</p>
   <details>
-  <summary><h3>A. Pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Ringkasan Rumus Hitung Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Satu halaman untuk $\lambda_D$, $f_{pe}$, $u_B$, Paschen, $n_e$, $\tau_{\text{res}}$, dan $NU$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jenis plasma laboratorium: arc — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memastikan satuan SI/eV/Torr selalu tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian jenis plasma laboratorium: arc dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>$\lambda_D$, $f_{pe}$, $\omega_{ce}$, $n_g$, $\lambda_m$, $u_B$, $V_p - V_f$, Child–Langmuir, $I_{is}$, $E = hc/\lambda$, dan $NU$ [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Unit alert: $T_e$ dalam eV untuk rumus praktis ($1\text{ eV} \approx 11.605$ K); $1\text{ Torr} = 133{,}32$ Pa [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Periksa apakah $n_e$ dalam $\text{cm}^{-3}$ atau $\text{m}^{-3}$ sebelum substitusi. 2) Cek orde hasil [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jenis plasma laboratorium: arc dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jenis plasma laboratorium: arc yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada $n_e = 10^{10}\ \text{cm}^{-3}$, $f_{pe} \approx 900$ MHz [S2]. Latihan: konversi $10^{10}\ \text{cm}^{-3}$ ke $\text{m}^{-3}$ (jawaban: $10^{16}\ \text{m}^{-3}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus referensi cepat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok hubungan dasar jenis plasma laboratorium: arc pada subbab ini</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — jenis plasma laboratorium: arc; glow discharge; mikrowave — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pegangan seluruh Bab 1–15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, kekeliruan khas pembaca adalah tertukar antara jenis plasma laboratorium: arc dan glow discharge, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan $n_e$ satuan $\text{m}^{-3}$ ke rumus yang meminta $\text{cm}^{-3}$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>B. Padanan Istilah Plasma Laboratorium</h3></summary>
+  <p><strong>Catatan:</strong> Menyamakan bahasa Indonesia dan Inggris jurnal/katalog alat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pada akhir subbab, pembaca sanggup membedakan jenis plasma laboratorium: arc dari glow discharge dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-
+  <p>Memahami istilah teknis baku internasional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung jenis plasma laboratorium: arc pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Glow discharge, arc discharge, breakdown, cathode fall, negative glow, positive column, sheath, presheath, Bohm velocity, CCP/ICP, DBD, ECR, OES, actinometry, sputtering, RIE, PECVD [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (jenis plasma laboratorium: arc; glow discharge; mikrowave) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Standard terminology: menghindari salah tafsir saat membaca buku teks dan datasheet [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pertahankan istilah asli Inggris bila lebih lazim dalam literatur lab [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: membedakan plasma non-termal (glow/DBD) dari plasma termal LTE (arc) [S2]. Latihan: apa padanan Inggris untuk 'lapisan muatan ruang di tepi dinding' (jawaban: plasma sheath).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") dan subbab berikutnya ("Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Glosarium ringkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jenis plasma laboratorium: arc dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan jenis plasma laboratorium: arc dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (jenis plasma laboratorium: arc; glow discharge; mikrowave) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") dan subbab berikutnya ("Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Referensi Bab 1–15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, kekeliruan khas pembaca adalah tertukar antara jenis plasma laboratorium: arc dan glow discharge, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tertukar menggunakan istilah sputtering untuk etsa kimia murni.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>C. Konstanta Fisika Penting untuk Hitungan Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Menghimpun konstanta dasar agar tidak salah pangkat sepuluh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan nilai eksak konsisten sepanjang perhitungan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai jenis plasma laboratorium: arc dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>$e = 1{,}602\times 10^{-19}$ C, $m_e = 9{,}109\times 10^{-31}$ kg, $k_B = 1{,}381\times 10^{-23}$ J/K, $\varepsilon_0 = 8{,}854\times 10^{-12}$ F/m, $1\text{ u} = 1{,}661\times 10^{-27}$ kg [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SI baseline: hindari mencampur konstanta Gaussian cgs dengan rumus SI [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selalu periksa konsistensi sistem satuan sebelum mengevaluasi akar kuadrat [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave diambil kasus yang memuat jenis plasma laboratorium: arc, lalu jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jenis plasma laboratorium: arc dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: massa ion argon ($40$ u) $= 40 \times 1{,}661\times 10^{-27} = 6{,}644\times 10^{-26}$ kg [S1]. Latihan: hitung massa ion nitrogen atom ($14$ u) dalam kg (jawaban: $\approx 2{,}325\times 10^{-26}$ kg).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengacu nilai CODATA baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pendukung latihan Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, kekeliruan khas pembaca adalah tertukar antara jenis plasma laboratorium: arc dan glow discharge, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampur $m_e$ dalam gram dengan $e$ dalam coulomb.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>D. Perbedaan Cepat: Buku 30 vs Buku 31</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan estafet bersih di dalam rumpun Fisika Plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis plasma laboratorium: arc tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengetahui perpindahan skala dari tabung kaca ke bintang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Buku 30: plasma lab, catu daya, vakum, pemrosesan, probe, OES; Buku 31: keseimbangan hidrostatik matahari, tekanan gas vs gravitasi, sintesis rumpun Plasma [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — jenis plasma laboratorium: arc; glow discharge; mikrowave — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Scale transition: dari cm tanpa gravitasi (lab) ke jutaan km dikuasai gravitasi (bintang) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan konsep dasar $T, n, \lambda_D$ dari Buku 30 saat membaca studi matahari di Buku 31 [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave yang memuat jenis plasma laboratorium: arc: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis plasma laboratorium: arc diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: di Buku 30 gaya gravitasi diabaikan penuh; di Buku 31 gravitasi adalah gaya penahan utama [S2]. Latihan: di buku mana keseimbangan tekanan gas vs gravitasi matahari dibahas (jawaban: Buku 31).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") dan subbab berikutnya ("Sintesis sementara mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjaga kerapian seri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Estafet langsung ke Buku 31.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hukum gravitasi penting dalam desain tabung glow 10 cm.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</h3></summary>
-
+  <summary><h3>E. Tujuh Prinsip Aman dan Cerdas di Lab Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Ringkasan sikap kerja peneliti plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave secara tepat dalam rangkaian perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Pada akhir subbab, pembaca sanggup membedakan jenis plasma laboratorium: arc dari glow discharge dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-
+  <p>Menjaga keselamatan dan mutu data di setiap sesi lab.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai jenis plasma laboratorium: arc dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave</li>
-    <li>Pokok glow discharge pada subbab ini</li>
-    <li>Pokok mikrowave pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>1) Cek ground &amp; interlock; 2) Gunakan ballast/matching; 3) Ukur base pressure &amp; leak; 4) Verifikasi $p\cdot d$; 5) Jangan percaya data sebelum cek ralat; 6) Gunakan OES untuk plasma panas; 7) Dokumentasikan setiap foto dan parameter [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — jenis plasma laboratorium: arc; glow discharge; mikrowave — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Lab ethos: keselamatan lebih dulu, baru akurasi data [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tempelkan tujuh prinsip ini di dekat panel daya reaktor [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave yang memuat jenis plasma laboratorium: arc: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis plasma laboratorium: arc diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: disiplin mencatat parameter di setiap foto menghemat berjam-jam pengulangan eksperimen [S1]. Latihan: prinsip mana yang wajib dilakukan sebelum menyentuh kapasitor catu daya DC yang baru dimatikan (jawaban: discharge/grounding dan verifikasi nol volt).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave" sebagai bekal masuk; tanpa bekal itu, jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami jenis plasma laboratorium: arc, glow discharge, RF dan mikrowave untuk dipakai pada bab berikutnya, "Pendalaman: fotografi plasma". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Persiapan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompati daftar cek karena eksperimen dianggap 'sudah biasa'.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 17: Pendalaman: fotografi plasma</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui besaran penentu dan hubungan dasar fotografi plasma; Mekanisme fotografi plasma langkah demi langkah; Penerapan fotografi plasma pada kasus nyata; Teknik pengukuran yang terkait dengan fotografi plasma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: fotografi plasma sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Latihan Integratif Fisika Plasma Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Lima soal terhitung untuk menguji pemahaman lintas bab dari Debye hingga etsa.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar fotografi plasma</h3></summary>
-
+  <summary><h3>A. Latihan 1: Panjang Debye dan Frekuensi Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan apakah suatu gas terionisasi memenuhi syarat plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian pendalaman: fotografi plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fotografi plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung $\lambda_D$ dan $f_{pe}$ dari $T_e$ dan $n_e$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: fotografi plasma</li>
-    <li>Pokok hubungan dasar fotografi plasma pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Plasma ICP: $n_e = 10^{11}\ \text{cm}^{-3}$, $T_e = 4$ eV, ukuran ruang $L = 20$ cm [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotografi plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — fotografi plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: fotografi plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\lambda_D \approx 7430\sqrt{T_e/n_e}$ cm; $f_{pe} \approx 9000\sqrt{n_e}$ Hz [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotografi plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotografi plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusi nilai numerik lalu bandingkan $\lambda_D$ terhadap $L$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: fotografi plasma yang memuat fotografi plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada fotografi plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotografi plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotografi plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $\lambda_D \approx 7430\sqrt{4\times 10^{-11}} \approx 0{,}047$ mm ($\ll 200$ mm, sah plasma!). Latihan: hitung $f_{pe}$ dalam GHz (jawaban: $9000\sqrt{10^{11}} \approx 2{,}85\times 10^9$ Hz $\approx 2{,}85$ GHz).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: fotografi plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme fotografi plasma langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 1.A dan 5.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fotografi plasma meletakkan bekal bagi seluruh rangkaian pendalaman: fotografi plasma. Ke depan, hasilnya diteruskan ke "Mekanisme fotografi plasma langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar penentuan rezim.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotografi plasma ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mengambil akar kuadrat sebelum mengalikan 7.430.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme fotografi plasma langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Latihan 2: Tegangan Nyala Tabung Glow dengan Ballast</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung arus kerja dan daya resistor pembatas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian pendalaman: fotografi plasma. Pada akhir subbab, pembaca sanggup membedakan fotografi plasma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: fotografi plasma.</p>
-
+  <p>Menjamin resistor aman terhadap panas disipasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fotografi plasma langkah demi langkah dalam pendalaman: fotografi plasma</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Catu daya 1.200 V DC, $V_{\text{plasma}} = 350$ V, $R_b = 17\ \text{k}\Omega$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fotografi plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — fotografi plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: fotografi plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$I = (V_{\text{sumber}} - V_{\text{plasma}}) / R_b$; $P = I^2 R_b$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fotografi plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fotografi plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung $I$ (mA) lalu hitung daya disipasi $P$ (W) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: fotografi plasma yang memuat fotografi plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada fotografi plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fotografi plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fotografi plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $I = (1200-350)/17.000 = 0{,}05$ A = 50 mA. Latihan: hitung daya panas di resistor ballast (jawaban: $0{,}05^2 \times 17.000 = 42{,}5$ W → pilih resistor min 100 W).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: fotografi plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fotografi plasma") dan subbab berikutnya ("Penerapan fotografi plasma pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 2.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fotografi plasma" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fotografi plasma pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Desain rangkaian aman.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fotografi plasma ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengalikan $V_{\text{sumber}}^2/R_b$ tanpa mengurangkan $V_{\text{plasma}}$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan fotografi plasma pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Latihan 3: Kecepatan Bohm dan Potensial Mengambang</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir energi ion minimum di dinding isolator.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian pendalaman: fotografi plasma. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fotografi plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung $u_B$ dan $V_p - V_f$ untuk plasma argon.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fotografi plasma pada kasus nyata dalam pendalaman: fotografi plasma</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Argon ($M_i = 6{,}64\times 10^{-26}$ kg), $T_e = 5$ eV [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotografi plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — fotografi plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: fotografi plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$u_B = \sqrt{k_B T_e/M_i}$; $V_p - V_f \approx 4{,}7\,T_e(\text{eV})$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotografi plasma diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotografi plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ubah eV ke joule untuk $u_B$; langsung kalikan 4,7 untuk $V_p - V_f$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotografi plasma dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada fotografi plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotografi plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotografi plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $V_p - V_f \approx 4{,}7 \times 5 = 23{,}5$ V. Latihan: hitung $u_B$ (jawaban: $\sqrt{8{,}01\times 10^{-19} / 6{,}64\times 10^{-26}} \approx 3.473$ m/s).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: fotografi plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme fotografi plasma langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 6.A–B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fotografi plasma langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fotografi plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotografi plasma sebagai bahan mentahnya.</p>
-
+  <p>Dasar interaksi permukaan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fotografi plasma rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: fotografi plasma. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai $T_e$ dalam eV langsung di dalam akar tanpa mengonversi ke joule.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan fotografi plasma</h3></summary>
-
+  <summary><h3>D. Latihan 4: Waktu Tinggal Gas dan Rate-of-Rise</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kualitas ruang vakum dan kecepatan pembaruan gas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian pendalaman: fotografi plasma. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotografi plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung $\tau_{\text{res}}$ dan laju bocor $q_L$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fotografi plasma dalam pendalaman: fotografi plasma</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>$V = 15$ L, $P = 0{,}2$ Torr, $Q = 30$ sccm ($\approx 0{,}38$ Torr·L/s); uji bocor: $\Delta P = 0{,}01$ Torr dalam 50 s [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotografi plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — fotografi plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: fotografi plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\tau_{\text{res}} = PV/Q$; $q_L = V\Delta P/\Delta t$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotografi plasma bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotografi plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi kedua besaran dengan satuan Torr·L dan detik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: fotografi plasma diambil kasus yang memuat fotografi plasma, lalu fotografi plasma dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotografi plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotografi plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $\tau_{\text{res}} = (0{,}2 \times 15)/0{,}38 \approx 7{,}9$ detik. Latihan: hitung laju bocor $q_L$ (jawaban: $15 \times 0{,}01 / 50 = 0{,}003$ Torr·L/s).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: fotografi plasma. Ruang subbab sebelumnya ("Penerapan fotografi plasma pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 7.B–C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fotografi plasma pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fotografi plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: fotografi plasma dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Persiapan vakum.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fotografi plasma, kekeliruan khas pembaca adalah tertukar antara fotografi plasma dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan mTorr dan Torr bersamaan tanpa konversi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam fotografi plasma</h3></summary>
-
+  <summary><h3>E. Latihan 5: Laju Etsa dan Selektivitas RIE</h3></summary>
+  <p><strong>Catatan:</strong> Menilai mutu proses ukir semikonduktor dari data tebal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian pendalaman: fotografi plasma. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fotografi plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung $ER$ target, $ER$ masker, dan rasio selektivitas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fotografi plasma dalam pendalaman: fotografi plasma</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Target terkikis 750 nm dalam 5 menit; masker terkikis 25 nm dalam waktu yang sama [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fotografi plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — fotografi plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: fotografi plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$S = ER_{\text{target}} / ER_{\text{mask}}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fotografi plasma bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fotografi plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung kedua laju lalu bagi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: fotografi plasma diambil kasus yang memuat fotografi plasma, lalu fotografi plasma dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fotografi plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fotografi plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $ER_{\text{target}} = 750/5 = 150$ nm/mnt; $ER_{\text{mask}} = 25/5 = 5$ nm/mnt. Latihan: hitung rasio selektivitas $S$ (jawaban: $150/5 = 30:1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: fotografi plasma. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fotografi plasma") dan subbab berikutnya ("Sintesis sementara mengenai fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 8.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fotografi plasma" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fotografi plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: fotografi plasma dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi nilai terbalik sehingga selektivitas tampak &lt; 1.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai fotografi plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fotografi plasma secara tepat dalam rangkaian pendalaman: fotografi plasma. Pada akhir subbab, pembaca sanggup membedakan fotografi plasma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: fotografi plasma.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fotografi plasma dalam pendalaman: fotografi plasma</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fotografi plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — fotografi plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: fotografi plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fotografi plasma diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fotografi plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fotografi plasma dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada fotografi plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fotografi plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fotografi plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: fotografi plasma. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fotografi plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fotografi plasma" sebagai bekal masuk; tanpa bekal itu, fotografi plasma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: fotografi plasma untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang keamanan dan teknis". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fotografi plasma sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 18: Salah tafsir yang lazim tentang keamanan dan teknis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian keamanan dan teknis dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar keamanan dan teknis; Mekanisme keamanan dan teknis langkah demi langkah; Penerapan keamanan dan teknis pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang keamanan dan teknis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Tren Riset Modern dan Transisi ke Buku 31</h2></summary>
+<p><strong>Catatan:</strong> Menutup Buku 30 dengan pandangan ke teknologi plasma terkini dan estafet menuju Matahari.</p>
   <details>
-  <summary><h3>A. Pengertian keamanan dan teknis dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Plasma Medis dan Sterilisasi Suhu Ruang</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan radikal aktif plasma atmosfer dingin untuk kesehatan dan pangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian salah tafsir yang lazim tentang keamanan dan teknis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keamanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali peran spesies reaktif oksigen dan nitrogen (RONS) tanpa membakar jaringan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian keamanan dalam salah tafsir yang lazim tentang keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Plasma jet dingin atmosfer (helium/argon + sedikit udara) membunuh bakteri dan mempercepat penyembuhan luka [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (keamanan; teknis) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keamanan dan teknis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cold atmospheric plasma (CAP): jet DBD non-termal pada $T_g &lt; 40\ ^\circ$C [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Jaga jarak nozzle aman. 2) Pastikan arus bocor listrik di bawah batas aman medis [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sterilisasi permukaan alat plastik sensitif panas memakai CAP selama 60 detik tanpa merusak bentuknya [S2]. Latihan: mengapa plasma termal (arc) tidak bisa dipakai langsung untuk sterilisasi kulit manusia (jawaban: suhu gas ribuan kelvin akan membakar jaringan secara fatal).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang keamanan dan teknis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aspek uji klinis berada di Bidang 05.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keamanan dan teknis meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang keamanan dan teknis. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang keamanan dan teknis dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar keamanan dan teknis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian salah tafsir yang lazim tentang keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang keamanan dan teknis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang keamanan dan teknis</li>
-    <li>Pokok hubungan dasar keamanan pada subbab ini</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — keamanan; teknis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang keamanan dan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang keamanan dan teknis. Ruang subbab sebelumnya ("Pengertian keamanan dan teknis dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme keamanan dan teknis langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian keamanan dan teknis dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme keamanan dan teknis langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang keamanan dan teknis dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi modern [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keamanan dan teknis, kekeliruan khas pembaca adalah tertukar antara keamanan dan teknis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira plasma medis sama dengan pemotong plasma bengkel.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme keamanan dan teknis langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Propulsi Plasma untuk Wahana Antariksa (Hall Thruster)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan ion dipercepat sebagai pendorong ber-efisiensi sangat tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian salah tafsir yang lazim tentang keamanan dan teknis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keamanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami mengapa dorongan kecil ion sangat berguna di ruang hampa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme keamanan dalam salah tafsir yang lazim tentang keamanan dan teknis</li>
-    <li>Pokok teknis langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hall thruster mengionisasi gas xenon/kripton dan mempercepat ion hingga puluhan km/s (gaya dorong mN namun berjalan berbulan-bulan) [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keamanan dan teknis, dibaca persis dalam pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — keamanan; teknis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang keamanan dan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Specific impulse ($I_{sp}$): ukuran efisiensi bahan bakar propulsi ($I_{sp}$ listrik bisa 1.500–3.000 s vs roket kimia ~300–450 s) [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keamanan dan teknis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keamanan dan teknis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Cek kebutuhan dorong kecil kontinu di orbit. 2) Pakai sumber daya panel surya untuk catu daya thruster [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang keamanan dan teknis yang memuat keamanan: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada keamanan dan teknis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keamanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keamanan dan teknis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: thruster berdaya 1,5 kW menghasilkan gaya ~90 mN selama ribuan jam untuk menggeser orbit satelit [S2]. Latihan: sebutkan alasan Hall thruster tidak dipakai untuk meluncur dari permukaan Bumi (jawaban: gaya dorongnya jauh lebih kecil daripada berat roket di gravitasi Bumi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang keamanan dan teknis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar keamanan dan teknis") dan subbab berikutnya ("Penerapan keamanan dan teknis pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain satelit detail di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar keamanan dan teknis" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan keamanan dan teknis pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi antariksa [S2].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keamanan dan teknis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi RLC saat XL=XC; f=1/(2 pi akar LC)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyamakan thruster ion kecil dengan mesin roket peluncur.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan keamanan dan teknis pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Reaktor Plasma untuk Lingkungan dan Energi Hijau</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan polutan gas dan mendukung sintesis bahan bakar sintetis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian salah tafsir yang lazim tentang keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang keamanan dan teknis.</p>
-
+  <p>Mengetahui potensi DBD/microwave untuk merombak $\text{CO}_2$ atau VOC.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan keamanan dalam salah tafsir yang lazim tentang keamanan dan teknis</li>
-    <li>Pokok teknis pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Elektron panas mengaktifkan molekul stabil seperti $\text{CO}_2$ dan $\text{CH}_4$ pada suhu ruang tanpa memanaskan seluruh volume gas [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (keamanan; teknis) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keamanan dan teknis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Energy efficiency: mol produk aktif per kWh energi listrik masuk [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Ukur laju alir gas dan daya masuk. 2) Bandingkan energi per mol terhadap proses katalitik termal [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: plasma memecah uap pelarut organik (VOC) beracun menjadi $\text{CO}_2$ dan air pada aliran udara suhu ruang [S2]. Latihan: sebutkan satu keunggulan konversi plasma terhadap pemanasan tungku konvensional (jawaban: energi terfokus pada elektron panas tanpa memanaskan seluruh massa gas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang keamanan dan teknis. Ruang subbab sebelumnya ("Mekanisme keamanan dan teknis langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan analisis kelayakan industri penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme keamanan dan teknis langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang keamanan dan teknis dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Wawasan riset terkini.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keamanan dan teknis, kekeliruan khas pembaca adalah tertukar antara keamanan dan teknis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan kebutuhan sumber listrik terbarukan saat menilai efisiensi hijau.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model keamanan dan teknis</h3></summary>
-
+  <summary><h3>D. Estafet Langsung ke Buku 31 (Mengapa Matahari Stabil)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah skala pengamatan dari sentimeter ke juta kilometer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian salah tafsir yang lazim tentang keamanan dan teknis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai keamanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menunjukkan konsep Buku 30 yang tetap berlaku di bintang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang keamanan dan teknis</li>
-    <li>Pokok kegagalan model keamanan pada subbab ini</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Quasi-netralitas, tekanan termal plasma, dan interaksi medan magnet tetap berlaku — namun kini ditambah gravitasi diri bintang raksasa [S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keamanan dan teknis sebagaimana dirumuskan pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (keamanan; teknis) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang keamanan dan teknis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Scale jump: $n_e \sim 10^{10}\ \text{cm}^{-3}$ (lab) menuju inti matahari $n \sim 10^{26}\ \text{cm}^{-3}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keamanan dan teknis diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keamanan dan teknis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bawa pemahaman tekanan gas $P = n k_B T$ ke Bab 1 Buku 31 untuk memahami keseimbangan hidrostatik [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keamanan dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada keamanan dan teknis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keamanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keamanan dan teknis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tekanan termal plasma inti matahari harus menahan beban gravitasi miliaran miliar ton lapisan di atasnya [S2]. Latihan: berapa orde kenaikan kerapatan partikel dari glow lab ($10^{10}\ \text{cm}^{-3}$) ke inti matahari ($10^{26}\ \text{cm}^{-3}$) (jawaban: 16 orde magnitudo / $10^{16}\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang keamanan dan teknis. Ruang subbab sebelumnya ("Penerapan keamanan dan teknis pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail fusi nuklir bintang ada di cabang Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan keamanan dan teknis pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan keamanan dan teknis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keamanan dan teknis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan keamanan dan teknis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keamanan dan teknis secara tepat dalam rangkaian salah tafsir yang lazim tentang keamanan dan teknis. Pada akhir subbab, pembaca sanggup membedakan keamanan dari teknis dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang keamanan dan teknis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan keamanan dalam salah tafsir yang lazim tentang keamanan dan teknis</li>
-    <li>Pokok teknis pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keamanan dan teknis dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — keamanan; teknis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang keamanan dan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keamanan dan teknis bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keamanan dan teknis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang keamanan dan teknis diambil kasus yang memuat keamanan, lalu keamanan dan teknis dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keamanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keamanan dan teknis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang keamanan dan teknis. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model keamanan dan teknis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model keamanan dan teknis" sebagai bekal masuk; tanpa bekal itu, keamanan dan teknis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang keamanan dan teknis untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang keamanan dan teknis dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penghubung resmi ke Buku 31.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada keamanan dan teknis, kekeliruan khas pembaca adalah tertukar antara keamanan dan teknis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira plasma matahari diatur oleh tegangan elektroda seperti tabung kaca.</p>
   </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri sebagai benang merah bahasannya.</p>
-
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Penutup: Menguasai Cahaya Terkendali dengan Disiplin</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum pesan utama bahwa eksperimen plasma memadukan fisika, optik, dan keselamatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri.</p>
-
+  <p>Mengunci kerangka kerja ilmiah dari penyalaan hingga analisis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pahami tekanan &amp; Paschen, kendalikan daya &amp; vakum, ukur dengan probe/OES, dokumentasikan jujur, dan selalu prioritaskan keselamatan [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Experimental rigor: perpaduan keberanian mengeksplorasi dan kehati-hatian terukur [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan daftar periksa Bab 12 dan rumus Bab 16 sebagai teman tetap di meja laboratorium [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: satu praktikum glow discharge argon yang tertib mengajarkan mekanika tumbukan, vakum, optik, dan analisis data sekaligus [S1]. Latihan: sebutkan dua instrumen diagnostik paling fundamental yang dipelajari di buku ini (jawaban: probe Langmuir dan spektroskopi emisi optik / OES).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penutup seluruh Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Buku 30 secara tuntas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengutamakan efek cahaya dramatis tanpa disiplin keselamatan dan pengukuran.</p>
   </details>
-
-  <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rumus Larmor bagi radiasi muatan yang dipercepat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: plasma di Laboratorium: Busur, Glow Discharge, dan Proses Industri. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fisika Plasma. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
