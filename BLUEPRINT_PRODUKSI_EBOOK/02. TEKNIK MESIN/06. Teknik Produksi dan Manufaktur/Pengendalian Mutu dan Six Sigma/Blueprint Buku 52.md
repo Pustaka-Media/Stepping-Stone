@@ -193,18 +193,18 @@
 <p>Menyajikan panduan alur pembacaan buku dari pemikiran pelopor mutu hingga budaya kualitas dan sintesis akhir.</p>
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Blok 1 (<code>Bab 2–5</code>): Pelopor mutu (Deming, Juran, Ishikawa, Crosby/Feigenbaum) dan filosofi <em>TQM</em>.</li>
-  <li>Blok 2 (<code>Bab 6–8</code>): Tujuh prinsip manajemen mutu, pengantar <code>ISO 9001:2015</code>, dan pendekatan proses.</li>
-  <li>Blok 3 (<code>Bab 9–11</code>): Pengantar biaya mutu (<em>COQ</em>), tujuh alat mutu dasar (<em>7 QC Tools</em>), dan manajemen variasi.</li>
-  <li>Blok 4 (<code>Bab 12–15</code>): Budaya kualitas, kepemimpinan, keterlibatan karyawan, dan manajemen pemasok.</li>
-  <li>Blok 5 (<code>Bab 16–18</code>): Studi kasus transformasi <em>TQM</em>, jembatan ke Buku 53–59, dan daftar periksa akhir.</li>
+  <li>Blok 1 (<code>Bab 2–4</code>): Pelopor mutu (Deming, Juran, Ishikawa, Crosby, dan Feigenbaum).</li>
+  <li>Blok 2 (<code>Bab 5–6</code>): Tujuh prinsip manajemen mutu dan gambaran struktur klausul <code>ISO 9001:2015</code>.</li>
+  <li>Blok 3 (<code>Bab 7–9</code>): Pengantar biaya mutu (<em>COQ</em>), tujuh alat mutu dasar (<em>7 QC Tools</em>), serta variasi dan kapabilitas proses.</li>
+  <li>Blok 4 (<code>Bab 10–15</code>): Budaya kualitas, kepemimpinan, keterlibatan karyawan, manajemen pemasok, pengukuran kinerja, dan sejarah standar mutu.</li>
+  <li>Blok 5 (<code>Bab 16–18</code>): Studi kasus transformasi <em>TQM</em>, peta jalan seri (Buku 53–61), dan daftar periksa akhir.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Struktur buku: <code>18</code> bab dan <code>91</code> subbab (<code>6</code> subbab pada Bab 1; <code>5</code> subbab pada Bab 2–18).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Pelajari Blok 1–2 untuk fondasi teori dan standar. (2) Gunakan Blok 3 untuk perangkat kerja. (3) Terapkan Blok 4–5 pada kepemimpinan tim.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari <code>17</code> bab lanjutan (Bab 2–18), Blok 1 (<code>4</code> bab) + Blok 2 (<code>3</code> bab) = <code>7</code> bab (<code>41,2%</code>) membahas fondasi dan sistem mutu. Latihan: Berapa persen bab pada Blok 3–5 (<code>10</code> bab)? Jawaban: <code>10 / 17 = 58,8%</code>.</p>
+<p>Dari <code>17</code> bab lanjutan (Bab 2–18), Blok 1 (<code>3</code> bab) + Blok 2 (<code>2</code> bab) = <code>5</code> bab (<code>29,4%</code>) membahas fondasi dan prinsip sistem mutu. Latihan: Berapa persen bab pada Blok 4 (<code>6</code> bab)? Jawaban: <code>6 / 17 = 35,3%</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Peta navigasi struktur aktual Bab 2 hingga Bab 18.</p>
 <h4>Keterkaitan</h4>
@@ -633,7 +633,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pabrik dengan biaya pencegahan <code>Rp10 juta</code>, penilaian <code>Rp25 juta</code>, kegagalan internal <code>Rp45 juta</code>, eksternal <code>Rp20 juta</code> memiliki $COQ = Rp100\text{ juta}$ (<code>65%</code> di kegagalan!). Latihan: Berapa persen porsi pencegahan? Jawaban: <code>10%</code>.</p>
 <h4>Batas Cakupan</h4>
-<p>Penghubung ke pengantar biaya mutu di Bab 9.</p>
+<p>Penghubung ke pengantar biaya mutu (COQ) di Bab 7.</p>
 <h4>Keterkaitan</h4>
 <p>Merujuk DeFeo (2017) dan Montgomery (2020) Bab 1.</p>
 <h4>Kesalahan umum</h4>
@@ -1000,7 +1000,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Identifikasi pos pengeluaran utama pada tiap kategori. (2) Hitung proporsi persen masing-masing. (3) Susun rencana penggeseran anggaran dari kegagalan ke pencegahan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Data kuartalan: <code>P = Rp20 jt</code>, <code>A = Rp40 jt</code>, <code>F_int = Rp90 jt</code>, <code>F_ext = Rp50 jt</code> → $COQ = Rp200\text{ jt}$. Kegagalan menyedot <code>140 / 200 = 70%</code>! Latihan: Berapa persen porsi <em>Prevention</em>? Jawaban: <code>10%</code>.</p>
+<p>Data kuartalan: <code>P = Rp20 jt</code>, <code>A = Rp40 jt</code>, <code>F_int = Rp90 jt</code>, <code>F_ext = Rp50 jt</code> → $COQ = Rp200\text{ jt}$. Kegagalan menyedot <code>140 / 200 = 70%</code>! Latihan: Berapa rasio biaya kegagalan eksternal (<code>F_ext</code>) terhadap pencegahan (<code>P</code>)? Jawaban: <code>50 / 20 = 2,5×</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Pengenalan ringkas sebelum pembahasan penuh di Buku 57.</p>
 <h4>Keterkaitan</h4>
@@ -2030,7 +2030,7 @@
 <h4>Contoh &amp; latihan</h4>
 <p>Pemasok cadangan terbukti menyelamatkan jadwal pengiriman pabrik ketika pemasok utama mengalami gangguan banjir. Latihan: Dua indikator utama kesehatan pemasok? Jawaban: <em>Lot Acceptance Rate (LAR)</em> dan <em>On-Time Delivery (OTD)</em>.</p>
 <h4>Batas Cakupan</h4>
-<p>Penutup Bab 13 sebelum studi kasus <em>TQM</em> Bab 14.</p>
+<p>Penutup Bab 13 sebelum pengukuran kinerja dan keluhan pelanggan di Bab 14.</p>
 <h4>Keterkaitan</h4>
 <p>Merujuk ISO (2015) Klausul 8.4 & 9.3.</p>
 <h4>Kesalahan umum</h4>
@@ -2151,7 +2151,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Pilih proses spesifik yang ingin ditingkatkan. (2) Kumpulkan data tolok ukur pembanding. (3) Adaptasi praktik terbaik dengan uji <em>PDCA</em>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Lini A memiliki <em>FPY</em> <code>98%</code> sementara Lini B <code>91%</code> ($	ext{Gap} = 7\%$). Menyamakan urutan kerja <em>setup</em> Lini B ke pola Lini A menaikkan hasil menjadi <code>96%</code>. Latihan: Mengapa <em>internal benchmarking</em> adalah awal termudah? Jawaban: Data terbuka, biaya rendah, dan konteks budaya sama.</p>
+<p>Lini A memiliki <em>FPY</em> <code>98%</code> sementara Lini B <code>91%</code> ($\text{Gap} = 7\%$). Menyamakan urutan kerja <em>setup</em> Lini B ke pola Lini A menaikkan hasil menjadi <code>96%</code>. Latihan: Mengapa <em>internal benchmarking</em> adalah awal termudah? Jawaban: Data terbuka, biaya rendah, dan konteks budaya sama.</p>
 <h4>Batas Cakupan</h4>
 <p>Sumber inspirasi peningkatan terobosan.</p>
 <h4>Keterkaitan</h4>
@@ -2578,7 +2578,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>(1) Satukan tinjauan <em>OEE</em> (kapasitas + mutu) di rapat operasi. (2) Hitung jam mesin yang terbuang akibat <em>scrap</em>. (3) Jadikan perbaikan mutu sebagai cara tercepat menambah kapasitas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika kapasitas mesin <code>100 jam/minggu</code> dan <em>yield</em> naik dari <code>85%</code> ke <code>95%</code>, jam produksi baik meningkat dari <code>85</code> menjadi <code>95 jam/minggu</code> (<code>+10 jam</code> kapasitas gratis!). Latihan: Berapa persen kenaikan kapasitas bersih? Jawaban: <code>10 / 85 = 11,8%</code>.</p>
+<p>Jika kapasitas mesin <code>120 jam/minggu</code> dan <em>yield</em> naik dari <code>80%</code> ke <code>90%</code>, jam produksi baik meningkat dari <code>96</code> menjadi <code>108 jam/minggu</code> (<code>+12 jam</code> kapasitas tambahan tanpa membeli mesin). Latihan: Berapa persen kenaikan kapasitas bersih? Jawaban: <code>12 / 96 = 12,5%</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Sinergi lintas cabang di Bidang 02 Teknik Mesin.</p>
 <h4>Keterkaitan</h4>
