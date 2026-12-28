@@ -319,7 +319,7 @@
   <p><strong>Catatan:</strong> Membandingkan kawat kuningan polos (brass), kawat berlapis seng (zinc-coated), dan kawat mikro (tungsten/molibdenum).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memilih jenis dan diameter kawat sesuai kecepatan potong, ketebalan material, dan radius sudut dalam minimum.</p>
-  <h4>Poin bahasan</h4><p>Kawat kuningan standar ($arnothing 0,25\text{ mm}$, serbaguna &amp; murah); kawat lapis seng/difusi (kecepatan potong 20–40% lebih tinggi, tahan panas); kawat halus $\varnothing 0,10\text{–}0,15\text{ mm}$ atau tungsten $\varnothing 0,05\text{ mm}$ untuk sudut dalam sangat tajam [S-3].</p>
+  <h4>Poin bahasan</h4><p>Kawat kuningan standar ($\varnothing 0,25\text{ mm}$, serbaguna &amp; murah); kawat lapis seng/difusi (kecepatan potong 20–40% lebih tinggi, tahan panas); kawat halus $\varnothing 0,10\text{–}0,15\text{ mm}$ atau tungsten $\varnothing 0,05\text{ mm}$ untuk sudut dalam sangat tajam [S-3].</p>
   <h4>Definisi &amp; notasi</h4><p>Kawat brass (CuZn37); zinc-coated; radius sudut min $R_{\min} = d_w/2 + s_o$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung radius sudut minimum: dengan kawat $d_w = 0,25\text{ mm}$ dan spark gap $s_o = 0,025\text{ mm}$, radius sudut dalam terkecil teoritis adalah $0,125 + 0,025 = 0,150\text{ mm}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: cetakan stamping konektor elektronik yang menuntut sudut dalam $R \le 0,08\text{ mm}$ harus beralih ke kawat halus $\varnothing 0,10\text{ mm}$ [S-3]. Latihan: hitung radius sudut dalam minimum bila memakai kawat $\varnothing 0,20\text{ mm}$ dan spark gap $0,020\text{ mm}$.</p>
@@ -1032,7 +1032,7 @@
   <p><strong>Catatan:</strong> Membandingkan tampilan mikro permukaan serta karakteristik riak/striation keempat proses.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memprediksi apakah permukaan tepi butuh pengamplasan, pemolesan, atau siap pakai.</p>
-  <h4>Poin bahasan</h4><p>Rentang khas: Wire EDM dengan 3 skim cut ($R_a$ 0,2–0,5 $\mu$m, seragam matte halus); Laser cutting ($R_{z5}$ bervariasi theo ISO 9013, garis striation rapat vertikal); AWJ ($R_a$ 1,5–6 $\mu$m di Q4–Q5, tekstur sandblasted doff); USM ($R_a$ 0,3–1,5 $\mu$m tergantung ukuran grit abrasif) [S-1, S-4, S-5].</p>
+  <h4>Poin bahasan</h4><p>Rentang khas: Wire EDM dengan 3 skim cut ($R_a$ 0,2–0,5 $\mu$m, seragam matte halus); Laser cutting ($R_{z5}$ bervariasi menurut ISO 9013, garis striation rapat vertikal); AWJ ($R_a$ 1,5–6 $\mu$m di Q4–Q5, tekstur sandblasted doff); USM ($R_a$ 0,3–1,5 $\mu$m tergantung ukuran grit abrasif) [S-1, S-4, S-5].</p>
   <h4>Definisi &amp; notasi</h4><p>$R_a$ ($\mu$m); $R_{z5}$ ($\mu$m); tekstur matte vs striation.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi fungsi: bila tepi bersentuhan langsung dengan seal karet O-ring atau permukaan geser, jangan andalkan rough laser/AWJ Q2; pilih skim EDM atau finishing CNC susulan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: permukaan geser punch/die yang dipotong Wire EDM 3 skim siap langsung dipakai merakit setelah deburring ringan [S-3]. Latihan: identifikasi ciri visual yang membedakan tepi hasil Laser, AWJ, dan Wire EDM hanya dari foto makro.</p>
