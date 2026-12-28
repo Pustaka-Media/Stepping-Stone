@@ -1421,7 +1421,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Jumlahkan seluruh biaya satu trip. 2) Bagi dengan jumlah produk terkirim [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: total Rp 13 jt / 600 unit = **Rp 21.667/unit** (atau Rp 1.806/kg bersih) [S1]. Latihan: hitung biaya per unit bila memakai pooling palet Rp 30.000/trip dibanding beli Rp 120.000 (jawaban: hemat Rp 900.000/600 = Rp 1.500/unit → menjadi Rp 20.167/unit).</p>
+  <p>Contoh: total Rp 13 jt / 600 unit = <strong>Rp 21.667/unit</strong> (atau Rp 1.806/kg bersih) [S1]. Latihan: hitung biaya per unit bila memakai pooling palet Rp 30.000/trip dibanding beli Rp 120.000 (jawaban: hemat Rp 900.000/600 = Rp 1.500/unit → menjadi Rp 20.167/unit).</p>
   <h4>Batas Cakupan</h4>
   <p>Angka biaya ilustratif.</p>
   <h4>Keterkaitan</h4>
@@ -1482,7 +1482,7 @@
   <h4>Tujuan</h4>
   <p>Menentukan baut pengunci skid, dinding plywood, VCI barrier bag, dan desikan.</p>
   <h4>Poin bahasan</h4>
-  <p>Rangka kayu solid **ISPM 15 HT** + dinding plywood 15 mm; mesin dibaut ke balok skid; dibungkus film VCI + 2 kg silica gel per peti [S1][S3].</p>
+  <p>Rangka kayu solid <strong>ISPM 15 HT</strong> + dinding plywood 15 mm; mesin dibaut ke balok skid; dibungkus film VCI + 2 kg silica gel per peti [S1][S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Export pack spec: spesifikasi berlapis dari dalam (VCI) ke luar (plywood + cap HT) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1530,7 +1530,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bandingkan rasio biaya proteksi terhadap nilai kargo (lazim 1–3% untuk mesin). 2) Evaluasi biaya perbaikan di negara tujuan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rp 12 jt / Rp 600 jt = **2,0%** nilai produk untuk melindungi dari karat dan kerusakan perjalanan 32 hari [S1]. Latihan: berapa rasio bila nilai 2 mesin Rp 400 jt (jawaban: $3{,}0\%$).</p>
+  <p>Contoh: Rp 12 jt / Rp 600 jt = <strong>2,0%</strong> nilai produk untuk melindungi dari karat dan kerusakan perjalanan 32 hari [S1]. Latihan: berapa rasio bila nilai 2 mesin Rp 400 jt (jawaban: $3{,}0\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Belum termasuk premi asuransi kargo.</p>
   <h4>Keterkaitan</h4>
@@ -1857,7 +1857,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung volume total dan bandingkan terhadap berat aktual [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 1 peti udara = $240.000/6000 = 40$ kg (lebih besar dari 25 kg) → 10 peti ditagih **400 kg**. Latihan: hitung angka W/M tertagih jika dikirim lewat laut LCL (jawaban: $10 \times 0{,}24 = 2{,}4\ \text{m}^3$ vs $0{,}25$ ton → **2,4 W/M**).</p>
+  <p>Contoh: 1 peti udara = $240.000/6000 = 40$ kg (lebih besar dari 25 kg) → 10 peti ditagih <strong>400 kg</strong>. Latihan: hitung angka W/M tertagih jika dikirim lewat laut LCL (jawaban: $10 \times 0{,}24 = 2{,}4\ \text{m}^3$ vs $0{,}25$ ton → <strong>2,4 W/M</strong>).</p>
   <h4>Batas Cakupan</h4>
   <p>Faktor pembagi udara bisa berbeda untuk kurir ekspres (5000).</p>
   <h4>Keterkaitan</h4>

@@ -162,7 +162,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 3: Keselamatan AGV dan AMR (<code>ISO 3691-4:2023</code> &amp; <code>ANSI/ITSDF B56.5</code>)</h2></summary>
+<summary><h2>Bab 3: Keselamatan AGV dan AMR (ISO 3691-4:2023 &amp; ANSI/ITSDF B56.5)</h2></summary>
 <p><strong>Catatan:</strong> Menguasai persyaratan keselamatan wajib agar manusia dan robot bekerja berdampingan tanpa insiden.</p>
   <details>
   <summary><h3>A. Ruang Lingkup dan Perubahan Kunci <code>ISO 3691-4:2023</code></h3></summary>
@@ -231,7 +231,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 4: Navigasi, <em>Fleet Management</em>, dan Manajemen Trafik Armada</h2></summary>
+<summary><h2>Bab 4: Navigasi, Fleet Management, dan Manajemen Trafik Armada</h2></summary>
 <p><strong>Catatan:</strong> Memahami bagaimana puluhan robot dikoordinasikan tanpa macet (<em>deadlock</em>) atau tabrakan.</p>
   <details>
   <summary><h3>A. Membandingkan Teknologi Navigasi: Magnetik, <em>QR</em>, Reflektor, dan <em>SLAM</em></h3></summary>
@@ -369,7 +369,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 6: Arsitektur dan Jenis Sistem AS/RS (<em>Automated Storage &amp; Retrieval</em>)</h2></summary>
+<summary><h2>Bab 6: Arsitektur dan Jenis Sistem AS/RS (Automated Storage &amp; Retrieval)</h2></summary>
 <p><strong>Catatan:</strong> Mengenal ragam teknologi penyimpanan vertikal otomatis dari beban palet hingga tote kecepatan tinggi.</p>
   <details>
   <summary><h3>A. Mengenal <code>Unit-Load AS/RS</code> (<em>Stacker Crane</em> Palet)</h3></summary>
@@ -438,7 +438,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 7: Struktur Rak, Toleransi, dan Keselamatan AS/RS (<code>ANSI MH16.1-2023</code>)</h2></summary>
+<summary><h2>Bab 7: Struktur Rak, Toleransi, dan Keselamatan AS/RS (ANSI MH16.1-2023)</h2></summary>
 <p><strong>Catatan:</strong> Memahami kaidah struktural rak baja, pelat kapasitas, toleransi tegak lurus, dan inspeksi kerusakan.</p>
   <details>
   <summary><h3>A. Prinsip Desain Rak Baja Industri (<code>ANSI MH16.1-2023</code>)</h3></summary>
@@ -507,7 +507,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 8: Perhitungan <em>Throughput</em> dan Waktu Siklus AS/RS</h2></summary>
+<summary><h2>Bab 8: Perhitungan Throughput dan Waktu Siklus AS/RS</h2></summary>
 <p><strong>Catatan:</strong> Menghitung kapasitas simpan-ambil derek AS/RS dengan rumus FEM/Bozer-White secara akurat.</p>
   <details>
   <summary><h3>A. Memahami <code>Single-Command</code> (<code>SC</code>) vs <code>Dual-Command</code> (<code>DC</code>)</h3></summary>
@@ -576,7 +576,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 9: Stasiun <em>Goods-to-Person</em> (<code>GTP</code>), Ergonomi, dan <em>Picking</em></h2></summary>
+<summary><h2>Bab 9: Stasiun Goods-to-Person (GTP), Ergonomi, dan Picking</h2></summary>
 <p><strong>Catatan:</strong> Merancang stasiun kerja operator agar cepat, akurat, dan bebas kelelahan otot.</p>
   <details>
   <summary><h3>A. Membandingkan <em>Picker-to-Goods</em> vs <em>Goods-to-Person</em> (<code>GTP</code>)</h3></summary>
@@ -645,7 +645,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 10: Arsitektur Inti <em>Warehouse Management System</em> (<code>WMS</code>)</h2></summary>
+<summary><h2>Bab 10: Arsitektur Inti Warehouse Management System (WMS)</h2></summary>
 <p><strong>Catatan:</strong> Memahami fungsi inti WMS dalam mengatur seluruh siklus hidup stok dari penerimaan hingga pengiriman.</p>
   <details>
   <summary><h3>A. Alur <em>Inbound</em>: <em>ASN</em>, Penerimaan, <em>QC</em>, dan <em>Directed Putaway</em></h3></summary>
@@ -714,7 +714,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 11: Integrasi Sistem: <code>ERP</code>–<code>WMS</code>–<code>WCS</code>–<code>PLC</code> dan Protokol Data</h2></summary>
+<summary><h2>Bab 11: Integrasi Sistem: ERP–WMS–WCS–PLC dan Protokol Data</h2></summary>
 <p><strong>Catatan:</strong> Merancang jembatan komunikasi andal antar-perangkat lunak dan perangkat keras otomasi.</p>
   <details>
   <summary><h3>A. Arsitektur Antarmuka: <em>REST API</em>, <em>Message Queue</em>, dan <em>EDI</em></h3></summary>
@@ -783,7 +783,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 12: Analitik Gudang, <em>Dashboard</em> KPI, dan <em>Digital Twin</em></h2></summary>
+<summary><h2>Bab 12: Analitik Gudang, Dashboard KPI, dan Digital Twin</h2></summary>
 <p><strong>Catatan:</strong> Mengubah data transaksi WMS dan robot menjadi keputusan perbaikan kapasitas yang cepat.</p>
   <details>
   <summary><h3>A. Merancang <em>Dashboard</em> Operasional <em>Real-Time</em> untuk Pengawas</h3></summary>
@@ -852,7 +852,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 13: Pemeliharaan, Keandalan, dan <em>MTBF/MTTR</em> Sistem Otomatis</h2></summary>
+<summary><h2>Bab 13: Pemeliharaan, Keandalan, dan MTBF/MTTR Sistem Otomatis</h2></summary>
 <p><strong>Catatan:</strong> Menjaga ketersediaan AGV, AS/RS, dan sensor di atas 97% melalui perawatan terencana.</p>
   <details>
   <summary><h3>A. Menyusun Strategi Perawatan <em>AGV/AMR</em> dan <em>AS/RS</em></h3></summary>
@@ -1059,7 +1059,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 16: Analisis Biaya (<code>CapEx/OpEx</code>), <code>TCO</code>, dan <em>ROI</em> Proyek</h2></summary>
+<summary><h2>Bab 16: Analisis Biaya (CapEx/OpEx), TCO, dan ROI Proyek</h2></summary>
 <p><strong>Catatan:</strong> Menyusun proposal bisnis yang terukur dan dipercaya manajemen keuangan untuk menyetujui investasi.</p>
   <details>
   <summary><h3>A. Memecah Komponen Biaya Investasi (<code>CapEx</code>) Secara Lengkap</h3></summary>
@@ -1128,7 +1128,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 17: Pengadaan, <em>Commissioning</em> (<code>FAT/SAT</code>), dan <em>Go-Live</em></h2></summary>
+<summary><h2>Bab 17: Pengadaan, Commissioning (FAT/SAT), dan Go-Live</h2></summary>
 <p><strong>Catatan:</strong> Mengawal proyek dari pemilihan vendor hingga pengujian serah terima yang tahan uji puncak.</p>
   <details>
   <summary><h3>A. Menyusun <em>Request for Proposal</em> (<code>RFP</code>) Berbasis Kinerja</h3></summary>
@@ -1197,7 +1197,7 @@
   </details>
 </details>
 <details>
-<summary><h2>Bab 18: Glosarium, <em>Checklist</em> Kesiapan, dan Peta Langkah Berikutnya</h2></summary>
+<summary><h2>Bab 18: Glosarium, Checklist Kesiapan, dan Peta Langkah Berikutnya</h2></summary>
 <p><strong>Catatan:</strong> Menyediakan ringkasan istilah baku, daftar cek proyek, serta panduan menuju buku lanjutan.</p>
   <details>
   <summary><h3>A. Glosarium Inti Gudang Pintar (Dwibahasa Baku)</h3></summary>

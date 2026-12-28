@@ -1202,7 +1202,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Jumlahkan terpasang + remnant + scrap. 2) Hitung selisih tak terlacak. 3) Masukkan remnant ke register [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selisih 4 kg / 720 kg = **0,56%** (sangat akurat) [S1]. Latihan: hitung persen total sisa (remnant + scrap) terhadap berat beli 720 kg (jawaban: $76/720 \approx 10{,}56\%$).</p>
+  <p>Contoh: selisih 4 kg / 720 kg = <strong>0,56%</strong> (sangat akurat) [S1]. Latihan: hitung persen total sisa (remnant + scrap) terhadap berat beli 720 kg (jawaban: $76/720 \approx 10{,}56\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Studi kasus ringkas.</p>
   <h4>Keterkaitan</h4>
@@ -1332,7 +1332,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pisahkan pencatatan waste shell vs dasar/atap. 2) Simpan angka aktual untuk katalog proyek [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: shell 2.400 kg (waste 4% = 96 kg) + dasar/atap 900 kg (waste 20% = 180 kg) → total waste 276 kg / 3.300 kg = **8,36%** [S1]. Latihan: hitung persen waste rata-rata bila shell 3.000 kg (waste 5%) dan dasar 1.000 kg (waste 21%) (jawaban: $360/4000 = 9{,}0\%$).</p>
+  <p>Contoh: shell 2.400 kg (waste 4% = 96 kg) + dasar/atap 900 kg (waste 20% = 180 kg) → total waste 276 kg / 3.300 kg = <strong>8,36%</strong> [S1]. Latihan: hitung persen waste rata-rata bila shell 3.000 kg (waste 5%) dan dasar 1.000 kg (waste 21%) (jawaban: $360/4000 = 9{,}0\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup Bab 12.</p>
   <h4>Keterkaitan</h4>
