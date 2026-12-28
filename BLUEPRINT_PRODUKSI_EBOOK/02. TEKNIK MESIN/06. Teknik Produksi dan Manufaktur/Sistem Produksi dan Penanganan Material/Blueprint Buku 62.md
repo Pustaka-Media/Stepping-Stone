@@ -26,7 +26,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang glosarium dasar Buku 01 dan tidak menggambar layout detail Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kompas ruang lingkup keseluruhan Bab 2–18. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menjadi kompas ruang lingkup keseluruhan Bab 2–18. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membeli mesin baru mahal tanpa mengecek apakah struktur sistem produksi yang dipilih cocok dengan profil permintaan pasar.</p>
   </details>
@@ -49,7 +49,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas strategi pemasaran atau penetapan harga jual korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar pemetaan Matriks Hayes–Wheelwright di Bab 2. Sumber: [S2] Wikipedia.</p>
+  <p>Menyiapkan dasar pemetaan Matriks Hayes–Wheelwright di Bab 2. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengejar pabrik yang sekaligus termurah per unit, paling fleksibel untuk ribuan varian, dan paling rendah investasi awalnya.</p>
   </details>
@@ -72,7 +72,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas peramalan permintaan statistik deret waktu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung Bab 2 (Matriks Produk–Proses). Sumber: [S1] Dotwork (2026).</p>
+  <p>Menjadi pengantar langsung Bab 2 (Matriks Produk–Proses). Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membangun lini khusus mahal untuk produk yang tren pasarnya masih baru dan belum terbukti bertahan lama.</p>
   </details>
@@ -118,7 +118,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas data statistik ekonomi makro industri nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup bab orientasi sebelum membedah Matriks Hayes–Wheelwright di Bab 2. Sumber: [S2] Wikipedia.</p>
+  <p>Menutup bab orientasi sebelum membedah Matriks Hayes–Wheelwright di Bab 2. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa seluruh gedung pabrik memakai satu label sistem tunggal padahal departemen pemrosesan dan perakitannya bekerja dengan pola berbeda.</p>
   </details>
@@ -149,7 +149,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas proyek konstruksi skala tunggal secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alat diagnostik utama untuk Bab 3–6. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menjadi alat diagnostik utama untuk Bab 3–6. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Memperlakukan seluruh 50 produk perusahaan sebagai satu titik rata-rata alih-alih memplot setiap keluarga produk secara terpisah.</p>
   </details>
@@ -170,9 +170,9 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pabrik botol plastik tetap memproduksi 1 SKU air mineral paling laris memakai mesin batch manual yang harus disetel ulang tiap hari, sehingga biaya per botol 20% lebih mahal dibanding pesaing berjalur khusus. Latihan: sebutkan 2 tindakan koreksi bila sebuah produk melenceng ke atas diagonal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis titik impas akuntansi rinci (dibahas di Bab 11).</p>
+  <p>Tidak membahas analisis titik impas akuntansi rinci (dibahas di Bab 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan tanda bahaya dengan strategi peralihan ke lini aliran di Bab 5. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menghubungkan tanda bahaya dengan strategi peralihan ke lini aliran di Bab 5. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira mempertahankan fleksibilitas tinggi selalu baik meskipun pelanggan hanya meminta 2 jenis produk standar sepanjang tahun.</p>
   </details>
@@ -195,7 +195,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas keputusan likuidasi aset mesin bekas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan FMS sebagai jalan tengah di Bab 7. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menyiapkan pembahasan FMS sebagai jalan tengah di Bab 7. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membeli lini transfer otomatis penuh untuk produk rintisan yang desain dan volumenya masih berubah setiap kuartal.</p>
   </details>
@@ -215,10 +215,11 @@
   <p>Langkah pemisahan: urutkan SKU berdasarkan volume tahunan → alokasikan ~80% volume stabil (<em>runners</em>) ke lini aliran berdedikasi → arahkan sisa pesanan kecil tak rutin (<em>strangers</em>) ke area jobbing/batch fleksibel terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pabrik komponen listrik menempatkan 3 varian stopkontak terlaris pada lini perakitan khusus berkecepatan tinggi, sementara pesanan warna khusus hotel ditangani terpisah di sel kecil fleksibel. Latihan: sebutkan 2 manfaat langsung memisahkan <em>runners</em> dari <em>strangers</em>.</p>
+    <p><strong>Penegasan batas PWP vs RRS:</strong> Subbab ini hanya memperkenalkan konsep <em>Plant-within-a-plant</em> (PWP) pada Matriks Hayes–Wheelwright [S6] sebagai prinsip pemisahan misi produksi. Prosedur kuantitatif klasifikasi <em>Runners–Repeaters–Strangers</em> (RRS) berbasis ambang frekuensi dan volume mingguan dibahas tuntas pada Bab 14B.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain arsitektur bangunan pabrik sipil.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani matriks teoritis ke keputusan arsitektur hibrida di Bab 7 &amp; 14. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menjembatani matriks teoritis ke keputusan arsitektur hibrida di Bab 7 &amp; 14. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyelipkan pesanan darurat 10 unit kustom ke tengah lini perakitan massal yang sedang mengejar target ribuan unit.</p>
   </details>
@@ -235,13 +236,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Diagonal drift</em>: pergeseran bertahap teknologi modern (FMS, cetak 3D industri, SMED) yang memperlebar area operasi efisien di luar garis diagonal sempit 1979.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tinjau ulang: gunakan matriks sebagai <strong>peta pembuka diskusi</strong> bersama tim penjualan dan teknik, lalu lengkapi dengan perhitungan biaya nyata (Bab 11) serta analisis aliran WIP (Bab 8).</p>
+  <p>Tinjau ulang: gunakan matriks sebagai <strong>peta pembuka diskusi</strong> bersama tim penjualan dan teknik, lalu lengkapi dengan perhitungan biaya nyata (Bab 10) serta analisis aliran WIP (Bab 8).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: teknologi mesin CNC 5-sumbu dan pengganti palet otomatis kini memungkinkan batch kecil diproduksi dengan biaya per unit mendekati produksi massal tanpa terjebak di atas diagonal. Latihan: jelaskan mengapa diagonal matriks sebaiknya dianggap sebagai kecenderungan, bukan hukum mati.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas historiografi akademik artikel asli 1979 secara panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup kerangka pemetaan strategis sebelum membedah detail keempat sistem di Bab 3–6. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menutup kerangka pemetaan strategis sebelum membedah detail keempat sistem di Bab 3–6. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Menolak investasi teknologi fleksibel hanya karena secara kaku mengira produk harus selalu tepat menempel di garis diagonal klasik.</p>
   </details>
@@ -272,7 +273,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma optimasi penjadwalan job shop (milik Buku 07).</p>
   <h4>Keterkaitan</h4>
-  <p>Membandingkan secara langsung dengan sistem batch di Bab 4. Sumber: [S2] Wikipedia.</p>
+  <p>Membandingkan secara langsung dengan sistem batch di Bab 4. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa tata letak garis lurus tetap pada bengkel pesanan unik sehingga setengah mesin di baris selalu menganggur.</p>
   </details>
@@ -295,7 +296,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kurikulum pelatihan vokasi permesinan.</p>
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan analisis perbandingan biaya per unit di Bab 11. Sumber: [S2] Wikipedia.</p>
+  <p>Mempersiapkan analisis perbandingan biaya per unit di Bab 10. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengganti operator terampil job shop dengan pekerja tanpa pelatihan demi memangkas gaji sehingga tingkat scrap dan waktu setup melonjak.</p>
   </details>
@@ -318,7 +319,7 @@
   <h4>Batas Cakupan</h4>
   <p>Rumus kuantitatif Little's Law dibahas lengkap di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengarahkan pembaca pada alasan memilih sistem seluler atau batch terencana. Sumber: [S2] Wikipedia.</p>
+  <p>Mengarahkan pembaca pada alasan memilih sistem seluler atau batch terencana. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Melepas lebih banyak surat perintah kerja ke lantai bengkel dengan harapan 'pekerjaan lebih cepat selesai' — padahal justru memperpanjang antrean.</p>
   </details>
@@ -338,10 +339,11 @@
   <p>Formula ringkas: $\text{Harga Dasar} = C_{\text{bahan}} + (\text{Jam Mesin} + \text{Jam Setup}) \times \text{Tarif Jam} + C_{\text{subkontrak}} + \text{Margin Risiko}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: bengkel CNC yang sering lupa memasukkan jam pemrograman CAM dan uji coba sampel pertama mengalami kerugian pada pesanan 1–2 unit meski mesin terus penuh. Latihan: sebutkan 2 komponen biaya tersembunyi yang wajib masuk saat menghitung penawaran pesanan MTO.</p>
+    <p><strong>Contoh terhitung:</strong> Untuk satu poros kustom dengan $C_{\text{bahan}} = \text{Rp500.000}$, waktu mesin $4\,\text{jam}$ dan waktu <em>setup</em> $2\,\text{jam}$ pada tarif $\text{Rp200.000/jam}$, biaya subkontrak perlakuan panas $C_{\text{subkontrak}} = \text{Rp150.000}$, serta margin risiko $10\%$ dari subtotal biaya langsung, diperoleh subtotal $= 500.000 + (4 + 2) \times 200.000 + 150.000 = \text{Rp1.850.000}$ dan margin risiko $= 10\% \times 1.850.000 = \text{Rp185.000}$, sehingga harga dasar penawaran adalah $\mathbf{\text{Rp2.035.000}}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas detail algoritma penjadwalan mesin Buku 07.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan operasional jobbing dengan analisis biaya Bab 10. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan operasional jobbing dengan analisis biaya Bab 10. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Memberi harga dan janji kirim tetap tanpa menanyakan beban antrean bottleneck yang sedang menumpuk di bengkel.</p>
   </details>
@@ -364,7 +366,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang pembahasan penuh transisi Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 3 secara mulus menuju sistem Batch di Bab 4. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan Bab 3 secara mulus menuju sistem Batch di Bab 4. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Tetap melayani pesanan berulang ribuan unit di jalur jobbing acak sehingga kalah harga saat ditender ulang pelanggan.</p>
   </details>
@@ -395,7 +397,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rumus EOQ/EPQ persediaan gudang secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan ukuran batch dengan ledakan WIP di Bab 8. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan ukuran batch dengan ledakan WIP di Bab 8. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpan stok barang jadi raksasa berminggu-minggu hanya untuk menutupi lamanya waktu ganti cetakan di mesin.</p>
   </details>
@@ -418,7 +420,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik SMED langkah demi langkah secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alasan kuat untuk mempelajari transisi menuju aliran garis di Bab 5. Sumber: [S2] Wikipedia.</p>
+  <p>Menjadi alasan kuat untuk mempelajari transisi menuju aliran garis di Bab 5. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengukur efisiensi operator hanya dari kecepatan potong mesin tanpa peduli apakah output batch tersebut menumpuk berdebu di lorong gudang.</p>
   </details>
@@ -441,7 +443,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas regulasi CPOB/GMP farmasi secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pemahaman seimbang sebelum memasuki sistem produksi massal di Bab 5. Sumber: [S2] Wikipedia.</p>
+  <p>Melengkapi pemahaman seimbang sebelum memasuki sistem produksi massal di Bab 5. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap sistem batch selalu 'ketinggalan zaman' dan harus dihapuskan tanpa memperhitungkan biaya sanitasi atau ketertelusuran lot.</p>
   </details>
@@ -464,7 +466,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perangkat keras quick-die-change hidrolik rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan perbandingan efisiensi terhadap lini massal di Bab 5. Sumber: [S2] Wikipedia.</p>
+  <p>Menyiapkan perbandingan efisiensi terhadap lini massal di Bab 5. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba memotong ukuran batch menjadi setengahnya tanpa mengurangi waktu setup terlebih dahulu sehingga kapasitas mesin langsung habis terpakai setup.</p>
   </details>
@@ -487,7 +489,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menambah perhitungan matematika baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 sebelum membahas lini perakitan massal Bab 5. Sumber: [S2] Wikipedia.</p>
+  <p>Menutup Bab 4 sebelum membahas lini perakitan massal Bab 5. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Melupakan pencatatan sisa waktu tunggu antar-departemen sehingga lead time batch terlihat singkat di kertas namun lama di kenyataan.</p>
   </details>
@@ -518,7 +520,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma penyeimbangan lini COMSOAL/RPW kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan struktur lini dengan penurunan WIP di Bab 8. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan struktur lini dengan penurunan WIP di Bab 8. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Menaruh stasiun pengerjaan sangat cepat di sebelah stasiun sangat lambat tanpa batas buffer sehingga barang menumpuk tak terkendali.</p>
   </details>
@@ -541,7 +543,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan akuntansi penyusutan aset.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan analisis titik impas volume di Bab 11. Sumber: [S2] Wikipedia.</p>
+  <p>Menyiapkan analisis titik impas volume di Bab 10. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan biaya per unit rendah akan otomatis terwujud meskipun volume pesanan aktual hanya setengah dari kapasitas lini.</p>
   </details>
@@ -564,7 +566,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas strategi RCM lengkap (milik rumpun Manajemen Perawatan).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan keandalan mesin dengan penerapan Little's Law Bab 8. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan keandalan mesin dengan penerapan Little's Law Bab 8. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Menekan seluruh biaya pemeliharaan pada lini massal demi penghematan anggaran jangka pendek sehingga lini sering berhenti mendadak.</p>
   </details>
@@ -587,7 +589,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis ergonomi biomekanik mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi tinjauan sistem dengan aspek sumber daya manusia. Sumber: [S2] Wikipedia.</p>
+  <p>Melengkapi tinjauan sistem dengan aspek sumber daya manusia. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Memaksa satu operator melakukan gerakan identik yang berat selama 8 jam penuh tanpa rotasi lalu kaget saat mutu menurun di jam ke-7.</p>
   </details>
@@ -610,7 +612,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas otomasi industri robotik rinci (milik Buku 68).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan lini diskrit ke sistem kontinu pada Bab 6. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan lini diskrit ke sistem kontinu pada Bab 6. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampuradukkan istilah 'produksi massal diskrit' dengan 'proses kontinu' pada dokumen laporan perencanaan kapasitas.</p>
   </details>
@@ -641,7 +643,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik proses kimia atau termodinamika reaktor.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi spektrum paling kanan dari Matriks Hayes–Wheelwright. Sumber: [S2] Wikipedia.</p>
+  <p>Melengkapi spektrum paling kanan dari Matriks Hayes–Wheelwright. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Menjalankan pabrik proses kontinu dengan pola kerja berhenti setiap akhir pekan layaknya bengkel permesinan biasa.</p>
   </details>
@@ -664,7 +666,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan instrumentasi SCADA/DCS.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan ekstrem kanan dari evolusi tenaga kerja Bab 3–6. Sumber: [S2] Wikipedia.</p>
+  <p>Menunjukkan ekstrem kanan dari evolusi tenaga kerja Bab 3–6. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangi investasi pelatihan simulasi darurat operator ruang kendali saat tidak ada masalah yang sedang terjadi.</p>
   </details>
@@ -687,7 +689,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis keuangan pasar komoditas global.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan perbandingan grafis kurva biaya lintas sistem di Bab 11. Sumber: [S2] Wikipedia.</p>
+  <p>Menyiapkan perbandingan grafis kurva biaya lintas sistem di Bab 10. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Membangun kapasitas pabrik kontinu terlalu optimis melebihi daya serap pasar realistis selama 5–10 tahun pertama.</p>
   </details>
@@ -710,7 +712,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas manajemen proyek shutdown rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup spektrum empat sistem utama sebelum masuk ke solusi hibrida Bab 7. Sumber: [S2] Wikipedia.</p>
+  <p>Menutup spektrum empat sistem utama sebelum masuk ke solusi hibrida Bab 7. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Menunda jadwal perbaikan besar melampaui batas aman inspeksi demi mengejar target output satu kuartal tambahan.</p>
   </details>
@@ -733,7 +735,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menambah subtopik baru di luar empat sistem dasar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjembatani blok dasar menuju Fixed vs Flexible Manufacturing di Bab 7. Sumber: [S2] Wikipedia.</p>
+  <p>Menjembatani blok dasar menuju Fixed vs Flexible Manufacturing di Bab 7. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampuradukkan istilah fleksibilitas produk (bisa membuat banyak varian) dengan fleksibilitas volume (bisa naik-turun kapasitas).</p>
   </details>
@@ -810,7 +812,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemilihan merek controller CNC komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi peringatan praktis bagi analisis biaya modal Bab 11. Sumber: [S5] TranZact (2026).</p>
+  <p>Menjadi peringatan praktis bagi analisis biaya modal Bab 10. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
   <p>Membeli mesin otomatis canggih untuk 'menutupi' masalah jadwal yang berantakan dan data stok yang tidak akurat.</p>
   </details>
@@ -956,7 +958,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengamatan singkat beberapa jam tidak mewakili stabilitas musiman tahunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Memastikan perhitungan lead time di Bab 9 akurat dan bebas bias. Sumber: [S3] Fabrico (2026).</p>
+  <p>Menghubungkan keakuratan data WIP dan throughput di Bab 8 sebagai masukan bagi analisis kapasitas efektif serta bottleneck di Bab 9. Sumber: [S3] Fabrico (2026).</p>
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hanya angka antrean paling tinggi pada hari paling sibuk sebagai rata-rata kinerja bulanan.</p>
   </details>
@@ -1030,6 +1032,7 @@
   <p>Aturan emas: satu jam waktu terbuang di stasiun <strong>bottleneck</strong> adalah satu jam output hilang bagi seluruh pabrik — tidak dapat dikembalikan. Satu jam terbuang di stasiun non-bottleneck biasanya masih tertutup oleh kelonggaran kapasitasnya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pabrik menaruh operator paling junior dan penundaan perawatan pada mesin heat treatment yang ternyata menjadi bottleneck satu-satunya bagi 4 lini perakitan. Latihan: hitung kapasitas efektif harian jika mesin berkecepatan 30 unit/jam beroperasi 7 jam bersih dengan 2 kali setup @ 30 menit dan OEE 85%.</p>
+    <p><strong>Contoh terhitung:</strong> Lini bekerja selama $420\,\text{menit}$ ($7\,\text{jam}$) waktu bersih per shift dengan laju desain $30\,\text{unit/jam}$, mengalami $2$ kali <em>setup</em> masing-masing $30\,\text{menit}$ (total $60\,\text{menit}$), dan memiliki OEE $85\%$ pada waktu jalan efektif. Waktu jalan tersedia $= 420 - 60 = 360\,\text{menit} = 6\,\text{jam}$, sehingga kapasitas efektif harian $= 6 \times 30 \times 0{,}85 = \mathbf{153\,\text{unit/hari}}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang rumus lengkap perhitungan OEE (milik rumpun Manajemen Perawatan).</p>
   <h4>Keterkaitan</h4>
@@ -1056,7 +1059,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan pembiayaan kredit mesin baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi sebelum membandingkan struktur biaya di Bab 11. Sumber: [S4] Project Production Institute.</p>
+  <p>Menjadi fondasi sebelum membandingkan struktur biaya di Bab 10. Sumber: [S4] Project Production Institute.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung membeli mesin tambahan bernilai miliaran rupiah sebelum memverifikasi mengapa mesin yang ada hanya berjalan efektif 55% waktu.</p>
   </details>
@@ -1079,7 +1082,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimasi matematis heuristik komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Menajamkan desain sistem lini massal Bab 5. Sumber: [S2] Wikipedia.</p>
+  <p>Menajamkan desain sistem lini massal Bab 5. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Memecah tugas perakitan secara simetris menurut ruang fisik tanpa mengukur detik nyata masing-masing gerakan operator.</p>
   </details>
@@ -1133,7 +1136,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pajak penghasilan badan atau penyusutan fiskal khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi rumus penentu pada titik perpotongan crossover di Subbab B. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menjadi rumus penentu pada titik perpotongan crossover di Subbab B. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membandingkan dua sistem hanya dari harga beli mesin ($FC$) tanpa memperhitungkan penghematan upah dan scrap per unit ($VC$).</p>
   </details>
@@ -1156,7 +1159,7 @@
   <h4>Batas Cakupan</h4>
   <p>Asumsi volume stabil dan dapat diserap pasar; wajib diuji sensitivitas terhadap penurunan permintaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberi angka tegas bagi diskusi matriks Hayes–Wheelwright Bab 2. Sumber: [S1] Dotwork (2026).</p>
+  <p>Memberi angka tegas bagi diskusi matriks Hayes–Wheelwright Bab 2. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Memilih lini khusus mahal pada volume 30.000 unit hanya karena 'per unit terlihat murah' tanpa mengecek batas $Q^* = 73.333$ unit.</p>
   </details>
@@ -1225,7 +1228,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan tinjauan direktur keuangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup blok kuantitatif sebelum memasuki alur keputusan dan transformasi di Bab 11–18. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menutup blok kuantitatif sebelum memasuki alur keputusan dan transformasi di Bab 11–18. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Mendasarkan investasi produksi bernilai miliaran semata pada satu angka perkiraan penjualan tanpa uji sensitivitas.</p>
   </details>
@@ -1256,7 +1259,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metodologi survei pasar pelanggan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan langsung sumbu produk Matriks Bab 2. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menerapkan langsung sumbu produk Matriks Bab 2. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Meminta departemen teknik merancang sistem produksi ketika tim penjualan hanya memberi jawaban 'pokoknya bisa buat sebanyak mungkin'.</p>
   </details>
@@ -1299,10 +1302,11 @@
   <p>Rumus skor: $\text{Skor} = \sum (w_i \times s_i)$ dengan skala $s_i = 1–5$ dan $\sum w_i = 1{,}00$. Pastikan setiap angka skor didukung fakta (misal angka $Q^*$, lead time estimasi, dan kesiapan teknisi).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: meskipun Lini Khusus unggul di biaya unit (skor 5), rendahnya skor fleksibilitas (1) dan tingginya risiko investasi (2) membuat Sistem Sel Modular keluar sebagai pemenang dengan skor total tertinggi. Latihan: sesuaikan bobot kriteria untuk sebuah pabrik baru pembuat komponen keselamatan kendaraan listrik.</p>
+    <p><strong>Contoh terhitung:</strong> Dengan bobot kriteria biaya per unit ($w_1 = 0{,}35$), fleksibilitas varian ($w_2 = 0{,}25$), kecepatan perubahan desain ($w_3 = 0{,}20$), dan risiko investasi modal ($w_4 = 0{,}20$): <em>Lini Khusus</em> mendapat skor $(5, 2, 2, 3) \Rightarrow 0{,}35(5) + 0{,}25(2) + 0{,}20(2) + 0{,}20(3) = 1{,}75 + 0{,}50 + 0{,}40 + 0{,}60 = \mathbf{3{,}25}$, sedangkan <em>Sel Modular</em> mendapat skor $(3, 5, 4, 4) \Rightarrow 0{,}35(3) + 0{,}25(5) + 0{,}20(4) + 0{,}20(4) = 1{,}05 + 1{,}25 + 0{,}80 + 0{,}80 = \mathbf{3{,}90}$. Maka Sel Modular unggul $0{,}65$ poin pada skenario campuran produk beragam.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode AHP matematis lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan seluruh evaluasi Bab 2, 7, 8, dan 10. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menyatukan seluruh evaluasi Bab 2, 7, 8, dan 10. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah-ubah angka bobot tabel setelah melihat hasilnya demi membenarkan mesin favorit seorang manajer.</p>
   </details>
@@ -1325,7 +1329,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas gambar denah CAD arsitektur pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan transformasi sistem di Bab 13–14. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menyiapkan pembahasan transformasi sistem di Bab 13–14. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Menaruh semua mesin rapat memblokir satu sama lain hingga saat harus menambah satu mesin baru, seluruh pabrik terpaksa dihentikan dan dibongkar.</p>
   </details>
@@ -1402,7 +1406,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hukum ketenagakerjaan pemindahan tugas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan fleksibilitas volume dengan perlindungan risiko Bab 10. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan fleksibilitas volume dengan perlindungan risiko Bab 10. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Menciptakan sel yang terputus dinding atau kabel di tengah sehingga operator tidak bebas berpindah mesin saat beban berubah.</p>
   </details>
@@ -1502,7 +1506,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas restrukturisasi korporat besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan metode <em>plant-within-a-plant</em> Bab 2 ke lapangan nyata. Sumber: [S1] Dotwork (2026).</p>
+  <p>Mengaplikasikan metode <em>plant-within-a-plant</em> Bab 2 ke lapangan nyata. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membongkar seluruh mesin di pabrik secara serentak pada satu akhir pekan sehingga pengiriman ke pelanggan macet berminggu-minggu.</p>
   </details>
@@ -1625,7 +1629,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas rumus optimasi safety stock multi-eselon penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 4 (batch) dan Bab 5 (massal) menjadi satu desain pabrik utuh. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menghubungkan Bab 4 (batch) dan Bab 5 (massal) menjadi satu desain pabrik utuh. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan kedua area mendorong barang secepat mungkin tanpa titik pemisah terkendali sehingga rak supermarket meluap.</p>
   </details>
@@ -1648,7 +1652,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kebijakan penjualan/diskon penghapusan SKU lama.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pemisahan sistem dengan Matriks Hayes–Wheelwright Bab 2. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menghubungkan pemisahan sistem dengan Matriks Hayes–Wheelwright Bab 2. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Memasukkan produk 'strangers' ke dalam lini cepat karena alasan 'mesinnya sedang dekat' hingga merusak irama seluruh pesanan besar.</p>
   </details>
@@ -1671,7 +1675,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas analisis tren pemasaran digital.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjaga keselarasan siklus hidup produk sepanjang waktu. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menjaga keselarasan siklus hidup produk sepanjang waktu. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan lini berdedikasi mahal tetap dikuasai oleh produk lama yang penjualannya tinggal seperempat dari masa kejayaannya.</p>
   </details>
@@ -1717,7 +1721,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sistem penilaian bonus karyawan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek desain hibrida sebelum memasuki topik transisi digital dan otomasi di Bab 15–16. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menutup aspek desain hibrida sebelum memasuki topik transisi digital dan otomasi di Bab 15–16. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Membuat pembagian sub-pabrik yang terlalu terpecah (silo) sehingga kedua tim enggan berbagi alat atau membantu saat darurat.</p>
   </details>
@@ -1871,7 +1875,7 @@
   <h4>Batas Cakupan</h4>
   <p>Data kasus bersifat simulasi edukatif berbasis pola nyata industri manufaktur nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 1, 2, 4, dan 8 dalam satu skenario nyata. Sumber: [S1] Dotwork (2026).</p>
+  <p>Mengintegrasikan Bab 1, 2, 4, dan 8 dalam satu skenario nyata. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan pabrik 'kekurangan luas gedung' dan menyewa gudang tambahan sebelum membersihkan penumpukan WIP.</p>
   </details>
@@ -1963,7 +1967,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menambah teori baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan ringkasan daftar periksa diagnostik di Bab 17–18. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menyiapkan ringkasan daftar periksa diagnostik di Bab 17–18. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira hasil luar biasa tersebut hanya mungkin dicapai dengan membeli perangkat lunak ERP atau robot baru.</p>
   </details>
@@ -1973,7 +1977,7 @@
 
 
 <details>
-<summary><h2>Bab 17: Tujuh Kesalahan Fatal dalam Menata Sistem Produksi</h2></summary>
+<summary><h2>Bab 17: Lima Kesalahan Fatal dalam Menata Sistem Produksi</h2></summary>
 
 <p><strong>Catatan:</strong> Bab ini merangkum jebakan keputusan klasik yang sering menghabiskan miliaran rupiah modal pabrik tanpa memperbaiki kinerja pengiriman.</p>
 
@@ -2040,7 +2044,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas hukum pembatalan kontrak pelanggan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguatkan pelajaran Bab 2, 7, dan 10. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menguatkan pelajaran Bab 2, 7, dan 10. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Terpukau oleh pameran teknologi otomasi tanpa menghitung titik impas kapasitas aktual pabrik sendiri.</p>
   </details>
@@ -2063,7 +2067,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas aturan penalti pesanan darurat tim penjualan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguatkan konsep PWP dan RRS di Bab 14. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menguatkan konsep PWP dan RRS di Bab 14. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Menerima seluruh permintaan sisipan mendadak di lantai pabrik tanpa mengecek biaya kehilangan output pelanggan reguler.</p>
   </details>
@@ -2086,7 +2090,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang teknis pemeliharaan RCM.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 62 dengan Buku 60–61 dan rumpun Keandalan. Sumber: [S2] Wikipedia.</p>
+  <p>Menghubungkan Buku 62 dengan Buku 60–61 dan rumpun Keandalan. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S8] Groover (2019).</p>
   <h4>Kesalahan umum</h4>
   <p>Meniru tata letak lini ramping perusahaan kelas dunia tanpa membangun disiplin perawatan mesin dan kualitas yang setara.</p>
   </details>
@@ -2117,7 +2121,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan studi konsultan teknik industri penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyimpulkan inti praktis seluruh Bab 1–17. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menyimpulkan inti praktis seluruh Bab 1–17. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencari solusi perangkat lunak mahal padahal skor diagnostik dasar aliran fisik masih di bawah 5.</p>
   </details>
@@ -2209,7 +2213,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak ada materi teknis baru di subbab penutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup penuh Buku 62 dalam rumpun Sistem Produksi dan Penanganan Material. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menutup penuh Buku 62 dalam rumpun Sistem Produksi dan Penanganan Material. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Terus memadamkan api keterlambatan harian dengan lembur akhir pekan tanpa pernah meninjau ulang kesesuaian sistem produksi.</p>
   </details>
@@ -2232,7 +2236,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan rapat perencanaan penjualan &amp; operasi bulanan (S&amp;OP).</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian Buku 62 secara strategis dan berkelanjutan. Sumber: [S1] Dotwork (2026).</p>
+  <p>Menutup seluruh rangkaian Buku 62 secara strategis dan berkelanjutan. Sumber: [S6] Hayes &amp; Wheelwright (1979); [S9] Heizer et al. (2020).</p>
   <h4>Kesalahan umum</h4>
   <p>Menunggu krisis keterlambatan pelanggan memuncak baru meninjau ulang kesesuaian sistem produksi pabrik.</p>
   </details>
@@ -2250,5 +2254,9 @@
 <li><strong>[S3]</strong> Fabrico. (2026, 4 Juli). <em>Little's Law in Manufacturing: WIP, Throughput, Lead Time</em>. <a href="https://www.fabrico.io/blog/littles-law/">https://www.fabrico.io/blog/littles-law/</a></li>
 <li><strong>[S4]</strong> Choo, H. J. J. Project Production Institute. <em>Little's Law — A Practical Approach to Understanding Production System Performance</em>. <a href="https://projectproduction.org/journal/littles-law-a-practical-approach-to-understanding-production-system-performance/">https://projectproduction.org/journal/littles-law-a-practical-approach-to-understanding-production-system-performance/</a></li>
 <li><strong>[S5]</strong> TranZact. (2026, 8 September). <em>Flexible Manufacturing System (FMS): How It Works (Dedicated Line vs FMS)</em>. <a href="https://letstranzact.ai/blogs/flexible-manufacturing-system">https://letstranzact.ai/blogs/flexible-manufacturing-system</a></li>
+<li><strong>[S6]</strong> Hayes, R. H., &amp; Wheelwright, S. C. (1979). Link manufacturing process and product life cycles. <em>Harvard Business Review</em>, 57(1), 133–140.</li>
+<li><strong>[S7]</strong> Hopp, W. J., &amp; Spearman, M. L. (2011). <em>Factory Physics</em> (3rd ed.). Waveland Press.</li>
+<li><strong>[S8]</strong> Groover, M. P. (2019). <em>Automation, Production Systems, and Computer-Integrated Manufacturing</em> (5th ed.). Pearson.</li>
+<li><strong>[S9]</strong> Heizer, J., Render, B., &amp; Munson, C. (2020). <em>Operations Management: Sustainability and Supply Chain Management</em> (13th ed.). Pearson.</li>
 </ol>
 </details>
