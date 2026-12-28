@@ -334,7 +334,7 @@
   <h4>Poin bahasan</h4><p>1. Persamaan resmi IEC 60255-151:2009: t = TMS × [0,14 / (M^0,02 − 1)] dengan M = I/I_p (Sumber: IEC 60255-151:2009).<br/>2. Rentang efektif kurva dependen antara 2× hingga minimum 20× nilai setelan G_S (Sumber: IEC 60255-151:2009).<br/>3. Penggunaan utama SI pada penyulang distribusi yang variasi arus gangguannya antara sumber dan ujung tidak terlalu ekstrem (Sumber: RelayProtect, 2026).</p>
   <h4>Definisi &amp; notasi</h4><p>M = I/I_p (multiple of pickup); TMS (Time Multiplier Setting, tanpa satuan, ref 1,0); k = 0,14; α = 0,02.</p>
   <h4>Rumus &amp; prosedur</h4><p>t = TMS × 0,14 / (M^0,02 − 1). Contoh perhitungan: pada M = 5, M^0,02 = 1,03272, sehingga t/TMS = 0,14/0,03272 = 4,280 s. Prosedur: hitung M, cari nilai dasar pada TMS = 1,0, lalu kalikan dengan TMS terpilih.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Relai penyulang 20 kV memakai IEC SI dengan I_p = 300 A dan TMS = 0,20. Pada gangguan I_f = 1.500 A (M = 5), waktu operasi t = 0,20 × 4.280 = 0,856 s. Latihan: Hitung waktu operasi relai tersebut jika arus gangguan naik menjadi 3.000 A (M = 10).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Relai penyulang 20 kV memakai IEC SI dengan I_p = 300 A dan TMS = 0,20. Pada gangguan I_f = 1.500 A (M = 5), waktu operasi t = 0,20 × 4,280 = 0,856 s. Latihan: Hitung waktu operasi relai tersebut jika arus gangguan naik menjadi 3.000 A (M = 10).</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas karakteristik matematis IEC SI; koordinasi multi-tingkat diuraikan pada Bab 6.</p>
   <h4>Keterkaitan</h4><p>Menjadi acuan perbandingan terhadap kurva VI dan EI di Bab 5.C–D.</p>
   <h4>Kesalahan umum</h4><p>Mencampur konstanta k = 0,14 (IEC SI) dengan rumus IEEE Moderately Inverse.</p>
