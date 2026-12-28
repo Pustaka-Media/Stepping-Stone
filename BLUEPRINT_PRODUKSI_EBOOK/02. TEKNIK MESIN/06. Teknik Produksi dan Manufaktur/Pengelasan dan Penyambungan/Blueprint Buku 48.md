@@ -173,7 +173,7 @@
   <h4>Poin bahasan</h4><p>Parameter pulsed: arus puncak I_p, arus dasar I_b, duty cycle D (%), dan frekuensi; pendinginan parsial kolam di fase I_b menghasilkan riak halus dan oksidasi minimal.</p>
   <h4>Definisi &amp; notasi</h4><p>Arus rata-rata efektif: I_avg = I_p · D + I_b · (1 − D), dengan D dinyatakan sebagai fraksi (0–1) (O'Brien, 2004; AWS D1.6/D1.6M:2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Setel I_p cukup untuk mencairkan akar penuh, lalu pilih I_b sekitar 25–40% dari I_p agar busur tetap stabil tanpa membuat kolam meleleh berlebih (burn-through).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Las GTAW pulsed pipa 316L memakai I_p = 110 A, I_b = 35 A, dan duty cycle D = 0,40 (40%). Arus rata-ratanya adalah I_avg = 110(0,40) + 35(0,60) = 65.0 A — turun 36% dibanding DC kontinu 110 A sehingga risiko burn-through dan heat tint berkurang drastis. Latihan: Hitung I_avg bila duty cycle diturunkan menjadi 0,30.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Las GTAW pulsed pipa 316L memakai I_p = 110 A, I_b = 35 A, dan duty cycle D = 0,40 (40%). Arus rata-ratanya adalah I_avg = 110(0,40) + 35(0,60) = 65.0 A — turun 40,9% (sekitar 41%) dibanding DC kontinu 110 A sehingga risiko burn-through dan heat tint berkurang drastis. Latihan: Hitung I_avg bila duty cycle diturunkan menjadi 0,30.</p>
   <h4>Batas Cakupan</h4><p>Pengaturan frekuensi ultra-tinggi (&gt; 1 kHz) pada inverter khusus disinggung sebatas prinsip.</p>
   <h4>Keterkaitan</h4><p>Melengkapi teknik pengelasan pipa tipis dan mengantar ke Bab 3 (sensitisasi).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan arus dasar I_b terlalu rendah (&lt; 10% I_p) pada mesin lama sehingga busur padam saat fase dasar.</p>
@@ -1031,7 +1031,7 @@
   <h4>Poin bahasan</h4><p>Selisih titik leleh: baja ~1500 °C vs aluminium ~660 °C; selisih muai termal ~2× lipat; kelarutan padat besi dalam aluminium sangat rendah sehingga membentuk lapisan IMC tebal sangat rapuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Beda pemuaian bebas: ΔL = (α_Al − α_Fe) · L · ΔT (Kou, 2020; Groover, 2020).</p>
   <h4>Rumus &amp; prosedur</h4><p>DILARANG menyuruh juru las TIG/MIG melelehkan pelat baja langsung ke pelat aluminium sebagai sambungan struktural beban — hasilnya pasti patah getas saat diketuk ringan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panjang sambungan 500 mm dan perubahan suhu ΔT = 200 K, perbedaan muai termal antara aluminium dan baja mencapai ΔL = 1.16 mm! Dikombinasikan dengan lapisan Fe₂Al₅ rapuh, sambungan langsung pecah saat pendinginan. Latihan: Sebutkan 3 metode non-fusion atau solid-state yang dapat menggantikan las fusion langsung baja–aluminium.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada panjang sambungan 500 mm dan perubahan suhu ΔT = 200 K dengan α_Al = 23,6 × 10⁻⁶ /K dan α_Fe = 12,0 × 10⁻⁶ /K, perbedaan muai termal antara aluminium dan baja mencapai ΔL = (23,6 − 12,0) × 10⁻⁶ × 500 × 200 = 1,16 mm! Dikombinasikan dengan lapisan Fe₂Al₅ rapuh, sambungan langsung pecah saat pendinginan. Latihan: Sebutkan 3 metode non-fusion atau solid-state yang dapat menggantikan las fusion langsung baja–aluminium.</p>
   <h4>Batas Cakupan</h4><p>Kajian termo-dinamika fasa Fe–Al biner secara mikroskopik dirujuk ke literatur metalurgi.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan bahasan IMC buku ini dengan Buku 47 (brazing/perekat).</p>
   <h4>Kesalahan umum</h4><p>Mencoba mengelas braket aluminium ke sasis baja karbon dengan kawat ER4043 dan arus tinggi.</p>
@@ -1306,7 +1306,7 @@
 <li>O'Brien, R. L. (Ed.). (2004). <em>Welding Handbook, Vol. 2: Welding Processes, Part 1</em> (ed. ke-9). Miami, FL: American Welding Society. ISBN 0-87171-729-8.</li>
 <li>Kou, S. (2020). <em>Welding Metallurgy</em> (ed. ke-3). Hoboken, NJ: John Wiley &amp; Sons. ISBN 978-1-119-52481-6.</li>
 <li>AWS D1.6/D1.6M:2017. <em>Structural Welding Code — Stainless Steel</em> (ed. ke-3). Miami, FL: American Welding Society.</li>
-<li>AWS D1.2/D1.2M. <em>Structural Welding Code — Aluminum</em>. Miami, FL: American Welding Society.</li>
-<li>AWS D1.9/D1.9M. <em>Structural Welding Code — Titanium</em>. Miami, FL: American Welding Society.</li>
-<li>AWS D17.1/D17.1M. <em>Specification for Fusion Welding for Aerospace Applications</em>. Miami, FL: American Welding Society.</li>
+<li>AWS D1.2/D1.2M:2014. <em>Structural Welding Code — Aluminum</em> (ed. ke-6). Miami, FL: American Welding Society. ISBN 978-0-87171-840-2.</li>
+<li>AWS D1.9/D1.9M:2015. <em>Structural Welding Code — Titanium</em> (ed. ke-2). Miami, FL: American Welding Society. ISBN 978-0-87171-852-5.</li>
+<li>AWS D17.1/D17.1M:2024. <em>Specification for Fusion Welding for Aerospace Applications</em>. Miami, FL: American Welding Society.</li>
 </ul>
