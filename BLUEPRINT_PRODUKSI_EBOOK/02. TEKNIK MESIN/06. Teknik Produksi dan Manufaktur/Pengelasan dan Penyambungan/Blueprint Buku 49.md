@@ -79,7 +79,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jangan memesan uji RT mahal sebelum sambungan lulus uji visual VT terlebih dahulu, karena cacat permukaan kasar sering mengaburkan hasil film radiografi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kontrak struktur baja EXC2 (EN 1090-2), gambar menentukan ISO 5817-C. Inspektor kemudian membuka ISO 17637 untuk mengatur jarak dan pencahayaan VT, serta ISO 17635 untuk memetakan level C ke tingkat penerimaan PT/MT/UT/RT yang sesuai. Latihan: Mengapa ISO 5817 saja tidak menjawab 'berapa persen lasan yang harus diuji UT'?</p>
   <h4>Batas Cakupan</h4><p>Kualifikasi personel NDT ISO 9712 berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjadi kerangka kerja segmen NDT Bab 12–16.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kerangka kerja segmen NDT Bab 9–14.</p>
   <h4>Kesalahan umum</h4><p>Mengharapkan dokumen ISO 5817 mencantumkan frekuensi sampling inspeksi proyek.</p>
   </details>
   <details>
@@ -136,7 +136,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu bandingkan hasil perkalian rumus dengan batas maksimum (cap) di kolom kanan tabel dan ambil nilai yang lebih KECIL.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk pelat t = 6 mm, batas undercut adalah Level B = 0.30 mm, Level C = 0.50 mm, dan Level D = 1.00 mm. Untuk pelat t = 12 mm, batasnya Level B = 0.50 mm, Level C = 0.50 mm (terpotong cap!), dan Level D = 1.00 mm (terpotong cap!). Latihan: Sebuah undercut 0,6 mm pada pelat 12 mm — nyatakan lulus/tolak untuk level B, C, dan D.</p>
   <h4>Batas Cakupan</h4><p>Untuk undercut akar/shrinkage groove (5013), plafon C (1 mm) dan D (2 mm) berbeda dari undercut permukaan.</p>
-  <h4>Keterkaitan</h4><p>Diterapkan langsung pada inspeksi visual Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan langsung pada inspeksi visual Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Melupakan batas maksimum (cap) sehingga meluluskan undercut 1,2 mm pada pelat 12 mm di level C.</p>
   </details>
   <details>
@@ -162,7 +162,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa dahulu apakah pori menembus permukaan (kode 2017, otomatis tolak di level B), lalu ukur diameter pori terbesar dan hitung akumulasi luas proyeksinya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada las tumpul multi-layer tebal s = 12 mm, batas diameter satu pori internal adalah B = 2.4 mm, C = 3.6 mm, dan D = 4.8 mm. Jika dalam panjang 100 mm dan lebar 12 mm terdapat 5 pori berdiameter 2 mm, luas proyeksi totalnya = 15.7 mm² atau 1.31% — LULUS untuk B (≤2%), C (≤3%), maupun D (≤5%). Latihan: Bagaimana status satu pori permukaan berdiameter 1,0 mm pada lasan level B?</p>
   <h4>Batas Cakupan</h4><p>Porositas memanjang (wormhole) dan kluster memiliki batas khusus di Tabel 1 ISO 5817:2023.</p>
-  <h4>Keterkaitan</h4><p>Digunakan langsung pada interpretasi film RT Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada interpretasi film RT Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan diameter pori secara linier alih-alih luas proyeksi lingkaran.</p>
   </details>
   <details>
@@ -173,9 +173,9 @@
   <h4>Poin bahasan</h4><p>Level B: h ≤ 0,1t (max 3 mm); Level C: h ≤ 0,15t (max 4 mm); Level D: h ≤ 0,25t (max 5 mm); bahaya lentur sekunder akibat eksentrisitas beban.</p>
   <h4>Definisi &amp; notasi</h4><p>Linear misalignment h adalah pergeseran sumbu/permukaan antara dua pelat sejajar yang disambung tumpul (ISO 5817:2023).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa misalignment pada tahap fit-up sebelum pengelasan penuh — memperbaiki misalignment setelah las penuh jauh lebih mahal daripada mengatur ulang klem tack weld.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sambungan tumpul dua pelat baja tebal t = 10 mm, batas linear misalignment adalah Level B = 1.0 mm, Level C = 1.5 mm, dan Level D = 2.5 mm. Pengukuran hi-lo gauge sebesar 2,0 mm GAGAL pada level B tetapi masih lulus C dan D. Latihan: Tentukan batas misalignment untuk pelat tebal 25 mm pada level B, C, dan D.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada sambungan tumpul dua pelat baja tebal t = 10 mm, batas linear misalignment adalah Level B = 1.0 mm, Level C = 1.5 mm, dan Level D = 2.5 mm. Pengukuran hi-lo gauge sebesar 2,0 mm GAGAL pada level B dan C, tetapi masih lulus level D. Latihan: Tentukan batas misalignment untuk pelat tebal 25 mm pada level B, C, dan D.</p>
   <h4>Batas Cakupan</h4><p>Ketidaksejajaran sudut (angular misalignment) diatur pada ISO 13920 dan bukan baris 507.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kualitas persiapan fit-up Bab 11 dengan inspeksi visual Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kualitas persiapan fit-up Bab 8 dengan inspeksi visual Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan pemeriksaan hi-lo saat tack weld dan baru mengukurnya setelah seluruh sambungan selesai.</p>
   </details>
 </details>
@@ -206,7 +206,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Berikan prioritas tinggi pada inspeksi VT, PT, dan MT karena ketiganya berfokus penuh pada deteksi diskontinuitas pemecah permukaan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dua pori identik berdiameter 1,5 mm pada pelat tebal 10 mm di level B: pori yang berada tepat di tengah ketebalan (internal, batas 2,0 mm) DITERIMA, sedangkan pori yang terbuka di permukaan (kode 2017) DITOLAK mutlak. Latihan: Sebutkan 2 alasan mekanis dan lingkungan mengapa permukaan balok I sangat sensitif terhadap undercut.</p>
   <h4>Batas Cakupan</h4><p>Pengujian fraktografi kelelahan korosi (corrosion fatigue) berada di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menjadi landasan pemilihan PT/MT pada Bab 13–14.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan pemilihan PT/MT pada Bab 10–11.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan undercut dan arc strike di permukaan balok dengan alasan 'hanya cacat kosmetik kecil'.</p>
   </details>
   <details>
@@ -232,7 +232,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jangan otomatis menggerinda habis semua imperfection mikro di luar cakupan tolak; pastikan klasifikasi ISO 5817 terlebih dahulu, dan batasi perbaikan berulang pada satu titik tanpa persetujuan insinyur las.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Menggerinda dan mengelas ulang pori internal kecil 2,2 mm pada sambungan baja karbon rendah-paduan tebal 3 kali berturut-turut menurunkan ketangguhan impak HAZ di bawah syarat desain karena siklus panas berulang. Evaluasi ECA dapat memutuskan apakah pengurangan risiko jauh lebih baik lewat pemotongan penuh atau penerimaan bersyarat. Latihan: Sebutkan 2 kerugian mekanis dari melakukan repair las di tempat yang sama terlalu sering.</p>
   <h4>Batas Cakupan</h4><p>Prosedur perhitungan FFS penuh (API 579 / BS 7910) berada di ranah inspeksi integritas lanjutan.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan keputusan inspeksi dengan teknik perbaikan aman Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan keputusan inspeksi dengan teknik perbaikan aman Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menyuruh juru las langsung mengelas menumpuk di atas area yang ditolak tanpa menggali cacat hingga bersih terlebih dahulu.</p>
   </details>
   <details>
@@ -245,7 +245,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu bersihkan permukaan dan konfirmasi indikasi mencurigakan dengan metode kedua (misal VT pembesaran + PT) sebelum menerbitkan perintah bongkar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada inspeksi partikel magnetik (MT), sebuah garis tipis muncul tepat sejajar batas kaki las yang kasar dan bergelombang. Pemeriksaan visual dengan kaca pembesar dan penggerindaan tipis 0,2 mm membuktikan indikasi itu hanyalah lipatan kecil di tepi percikan, bukan retak panas. Latihan: Mengapa ketidaksejajaran tinggi akar las pada RT sering disalahartikan sebagai lack of penetration?</p>
   <h4>Batas Cakupan</h4><p>Klasifikasi citra digital otomatis berbasis AI tidak diuraikan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pemahaman interpretasi PT/MT/UT/RT pada Bab 13–16.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman interpretasi PT/MT/UT/RT pada Bab 10–13.</p>
   <h4>Kesalahan umum</h4><p>Menerbitkan penolakan las langsung hanya dari satu foto gelap tanpa pemeriksaan lokasi fisik.</p>
   </details>
 </details>
@@ -276,7 +276,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pencegahan memutus minimal 1 sisi segitiga: (1) turunkan hidrogen (elektroda low-hydrogen kering &amp; baja bersih kering); (2) beri preheat untuk memperlambat pendinginan agar tidak membentuk martensit; (3) turunkan tegangan jepit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Baja paduan struktural memiliki komposisi C = 0,20%, Mn = 1,40%, Cr = 0,25%, Ni = 0,15%, Cu = 0,15%. Maka CE = 0,20 + 1,40/6 + 0,25/5 + (0,15+0,15)/15 = 0.503. Karena CE &gt; 0,50, lasan ini WAJIB diberi preheat terhitung dan elektroda rendah hidrogen untuk mencegah retak dingin tertunda! Latihan: Hitung CE untuk baja C = 0,15%, Mn = 1,00%, Cr = 0%, Ni = 0%, Cu = 0%.</p>
   <h4>Batas Cakupan</h4><p>Metode penentuan suhu preheat EN 1011-2 penuh dirujuk ke kode fabrikasi baja.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan kewajiban waktu tunda inspeksi NDT 24–48 jam pada baja kekuatan tinggi (Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan kewajiban waktu tunda inspeksi NDT 24–48 jam pada baja kekuatan tinggi (Bab 11.B).</p>
   <h4>Kesalahan umum</h4><p>Melakukan uji MT tepat 5 menit setelah lasan baja kekuatan tinggi dingin lalu langsung mengirimnya sebelum retak tertunda muncul.</p>
   </details>
   <details>
@@ -302,7 +302,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bila desain sambungan T pelat tebal (&gt; 25 mm) tak dapat diubah, pilih baja ber-kadar sulfur sangat rendah (S ≤ 0,005%) atau lakukan buttering lembut pada permukaan pelat dasar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kaki anjungan lepas pantai baja tebal 40 mm yang dilas sambungan T penuh, uji UT mendeteksi diskontinuitas bertingkat 5 mm di bawah garis fusi. Solusi desain mengganti pelat ke baja Z35 dan memperhalus bevel sambungan mencegah terulangnya robekan. Latihan: Mengapa uji visual VT permukaan luar hampir selalu gagal mendeteksi lamellar tearing awal?</p>
   <h4>Batas Cakupan</h4><p>Pengujian tarik arah-Z penuh dirujuk ke EN 10164 / ASTM A770.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan dengan teknik pemeriksaan UT arah normal Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan teknik pemeriksaan UT arah normal Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengandalkan uji penetran permukaan pada sambungan T tebal yang sangat rentan lamellar tearing.</p>
   </details>
   <details>
@@ -385,7 +385,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan RT ketika proyek menuntut verifikasi ketat kuantitas dan ukuran porositas internal; gunakan VT/PT untuk menolak pori permukaan pada level B.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pemeriksaan pipa tekanan tinggi tebal 16 mm, hasil RT langsung memperlihatkan sebaran 15 pori bulat gelap berdiameter 1–2 mm, sehingga luas proyeksi % mudah dihitung terhadap batas ISO 5817. Sebaliknya, pada UT manual pori acak kecil sering kali berada di bawah ambang pencatatan. Latihan: Mengapa porositas selalu tampak GELAP sedangkan inklusi tungsten pada GTAW tampak TERANG di film RT?</p>
   <h4>Batas Cakupan</h4><p>Kalibrasi densitas film optik dan penetrameter IQI dirujuk ke Buku 49 Material dan Metalurgi.</p>
-  <h4>Keterkaitan</h4><p>Mempersiapkan pemahaman pembacaan RT Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan pemahaman pembacaan RT Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan MT saja untuk mencari porositas internal dalam pada pelat tebal.</p>
   </details>
 </details>
@@ -403,7 +403,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bersihkan terak 100% sampai ke sudut toe menggunakan palu terak dan sikat/gerinda ringan setiap selesai satu lintasan sebelum lintasan berikutnya dimulai.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pengelasan pipa multi-pass dengan SMAW, ditemukan dua garis gelap sejajar di sepanjang tepi akar pada film RT (wagon tracks). Penyebabnya adalah alur akar cembung tajam sehingga sikat kawat tidak menjangkau celah terak di sudut sisi bevel. Menggerinda permukaan lintasan akar sedikit cekung/datar sebelum hot pass menghapus seluruh inklusi. Latihan: Mengapa proses GMAW solid wire dan GTAW tidak mungkin menghasilkan inklusi terak tebal?</p>
   <h4>Batas Cakupan</h4><p>Kajian viskositas kimia terak silikat/rutile tidak diuraikan.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan kualitas pembersihan antar-lintas dengan evaluasi RT Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kualitas pembersihan antar-lintas dengan evaluasi RT Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Langsung memulai lintasan baru di atas kantong terak kecil sambil berharap busur akan 'mengapungkannya' ke atas.</p>
   </details>
   <details>
@@ -416,7 +416,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Begitu ujung tungsten tidak sengaja menyentuh kolam cair atau kawat, hentikan pengelasan segera, potong/gerinda ulang ujung tungsten, dan bersihkan area kontak sebelum lanjut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Film RT pada pipa stainless 316L menunjukkan satu titik putih bulat tajam berdiameter 1,2 mm. Pemeriksaan membuktikan juru las tidak sengaja menyentuh kolam saat mulai busur tetapi tetap melanjutkan tanpa mengganti tungsten yang tercemar. Latihan: Sebutkan 2 penyebab mengapa ujung tungsten AC aluminium kadang patah menetes ke kolam las.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan umur elektroda lanthanated vs ceriated dibahas pada Bab 10.E Buku 48.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi kontras pembacaan film RT Bab 5.E dan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kontras pembacaan film RT Bab 5.E dan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Tetap memakai ujung tungsten yang sudah menempel gumpalan logam beku untuk menyelesaikan sisa sambungan.</p>
   </details>
   <details>
@@ -429,7 +429,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Gunakan arus cukup agar busur selalu memotong langsung logam dasar (bukan menumpangi kolam cair dingin); pada GMAW pelat tebal, hindari mode short-circuit dan pilih spray/pulsed.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah sambungan tumpul tebal 16 mm yang dilas GMAW short-circuit tampak mengilap sempurna pada uji visual (VT). Namun saat diuji ultrasonik sudut (UT), terdeteksi reflektor planar tinggi sepanjang 80 mm tepat di dinding bevel 60° (sidewall LOF). Beralih ke mode spray/pulsed menyelesaikan masalah. Latihan: Mengapa uji UT sudut sering kali lebih andal daripada RT dalam menangkap sidewall LOF?</p>
   <h4>Batas Cakupan</h4><p>Kajian tegangan permukaan cairan dan wetability mikro berada di ranah fisika busur.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan sensitivitas UT Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan sensitivitas UT Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menganggap tampilan manik luar yang halus rapi menjamin fusi penuh pada dinding bevel di bawahnya.</p>
   </details>
   <details>
@@ -442,7 +442,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa fit-up celah akar (root gap) dan root face sesuai WPS sebelum menyalakan busur pertama; pastikan juru las melihat pembentukan lubang kunci (keyhole) konsisten.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pipa bertekanan dengan syarat ISO 5817-C, juru las merapatkan celah akar hingga 0 mm agar tidak jebol. Hasil RT memperlihatkan pita gelap lurus tipis tepat di garis tengah akar (4021) sepanjang 120 mm — langsung DITOLAK penuh karena level C melarang incomplete root penetration. Latihan: Sebutkan 2 faktor fit-up utama yang mencegah lack of penetration.</p>
   <h4>Batas Cakupan</h4><p>Desain sambungan partial penetration (PPBW) yang disengaja di gambar kerja merupakan kategori terpisah.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi pemahaman fit-up Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman fit-up Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Merapatkan celah akar tanpa menyesuaikan kenaikan arus sehingga busur gagal menembus ke sisi belakang.</p>
   </details>
   <details>
@@ -595,7 +595,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Rekap seluruh temuan berdasarkan kode ISO 6520-1 setiap akhir minggu, lalu prioritaskan tindakan korektif pada 2 kode cacat penyumbang terbesar (prinsip Pareto).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Dari 140 sambungan pipa yang diuji RT, 7 sambungan ditolak sehingga tingkat cacatnya = 5.0%. Berdasarkan panjang las, bila 250 mm harus diperbaiki dari total 5.000 mm lasan yang diuji, maka repair rate panjang = 5.0%. Latihan: Jika dari 10 temuan tolak, 6 di antaranya adalah kode 2011 (porositas) dan 3 adalah 5011 (undercut), tindakan pencegahan apa yang menjadi prioritas nomor satu?</p>
   <h4>Batas Cakupan</h4><p>Metodologi statistik Six Sigma DMAIC lengkap berada pada buku manajemen kualitas.</p>
-  <h4>Keterkaitan</h4><p>Menutup segmen pencegahan dan beralih ke segmen inspeksi NDT (Bab 12–16).</p>
+  <h4>Keterkaitan</h4><p>Menutup segmen pencegahan dan beralih ke segmen inspeksi NDT (Bab 9–14).</p>
   <h4>Kesalahan umum</h4><p>Menghitung tingkat cacat hanya untuk menyalahkan individu juru las tanpa memeriksa data kondisi mesin dan bahan.</p>
   </details>
 </details>
@@ -639,7 +639,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Terapkan tanda tahan (witness/hold point) pada akhir fit-up dan akhir root pass untuk setiap sambungan kritis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pipa dinding tebal 25 mm, pengawas melakukan VT langsung pada lintasan akar setelah dibersihkan. Ia menemukan cekungan akar kurang dalam di kuadran bawah dan memperbaikinya dalam 10 menit sebelum 8 lintasan pengisi ditumpuk di atasnya. Latihan: Sebutkan 3 item yang hanya bisa diperiksa pada tahap VT pra-las.</p>
   <h4>Batas Cakupan</h4><p>Prosedur dokumentasi foto digital proyek mengikuti sistem mutu klien.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan fit-up Bab 8.C dengan NDT lanjut Bab 13–16.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan fit-up Bab 8.C dengan NDT lanjut Bab 10–13.</p>
   <h4>Kesalahan umum</h4><p>Memfokuskan 100% perhatian inspeksi hanya pada tampilan manik penutup paling atas (cap).</p>
   </details>
   <details>
@@ -652,7 +652,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Lanjut ke PT/MT bila curiga retak permukaan sangat halus (terutama baja kekuatan tinggi/stainless); lanjut ke UT/RT untuk memverifikasi isi internal sambungan butt full-penetration kritis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sepuluh sambungan tumpul pelat 20 mm seluruhnya lulus VT dengan profil sangat halus dan bebas undercut. Namun karena sambungan menerima beban fatik jembatan (ISO 5817-B), pengujian UT sudut wajib ditambahkan dan berhasil menangkap satu sidewall LOF tersembunyi. Latihan: Mengapa PT tetap diwajibkan pada sambungan stainless 316L kritis meski hasil VT tampak bersih?</p>
   <h4>Batas Cakupan</h4><p>Pemilihan tingkat sampling NDT proyek diatur oleh ISO 17635:2025 dan kode desain.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke Bab 13 (PT), Bab 14 (MT), Bab 15 (UT), dan Bab 16 (RT).</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke Bab 10 (PT), Bab 11 (MT), Bab 12 (UT), dan Bab 13 (RT).</p>
   <h4>Kesalahan umum</h4><p>Menganggap lulus VT 100% berarti bebas seluruh cacat internal.</p>
   </details>
   <details>
@@ -683,7 +683,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pastikan permukaan las kering dan bersih dari oli, cat, serta terak sebelum menyemprotkan penetran. Untuk stainless/titanium, pastikan bahan PT bebas klorin/sulfur (low-halogen).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pipa sanitasi 316L, retak kawah mikro selebar 0,05 mm lolos dari pandangan mata saat VT, namun muncul sebagai garis merah tajam (bleed-out) di atas latar putih developer saat uji PT berdurasi dwell 15 menit. Latihan: Mengapa menyemprotkan pelarut pembersih (cleaner) langsung ke permukaan saat menghapus penetran berlebih berisiko menghilangkan indikasi cacat asli?</p>
   <h4>Batas Cakupan</h4><p>Kajian fisika tegangan permukaan dan sudut kapiler cairan penetran rinci berada di Buku 49 NDT Material (Material dan Metalurgi).</p>
-  <h4>Keterkaitan</h4><p>Menindaklanjuti VT Bab 12 untuk material non-feromagnetik Buku 48.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti VT Bab 9 untuk material non-feromagnetik Buku 48.</p>
   <h4>Kesalahan umum</h4><p>Melakukan uji PT pada pelat panas (&gt; 50 °C) sehingga penetran menguap kering sebelum masuk ke retak.</p>
   </details>
   <details>
@@ -696,7 +696,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu ukur dimensi bleed-out pada saat waktu pengembangan yang tepat (umumnya 10–30 menit), karena bila dibiarkan terlalu lama noda melebar dan mengaburkan bentuk aslinya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah indikasi merah pada sambungan 304L memiliki panjang L = 4,5 mm dan lebar W = 1,0 mm. Karena L/W = 4,5 &gt; 3, indikasi diklasifikasikan sebagai LINIER dan wajib dievaluasi sebagai dugaan retak/LOF (nol toleransi ISO 5817!). Latihan: Klasifikasikan indikasi PT berdimensi panjang 2,0 mm dan lebar 1,2 mm.</p>
   <h4>Batas Cakupan</h4><p>Rincian sensitivitas level 1–4 penetran fluoresen dirujuk ke ISO 3452-1.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan aturan planar vs bulat Bab 3.A dengan keputusan terima/tolak Bab 13.C.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aturan planar vs bulat Bab 3.A dengan keputusan terima/tolak Bab 10.C.</p>
   <h4>Kesalahan umum</h4><p>Langsung menilai ukuran cacat asli sama persis dengan ukuran bercak merah bleed-out yang sudah meluas 30 menit.</p>
   </details>
   <details>
@@ -709,7 +709,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bila ditemukan indikasi linier tipis yang meragukan, bersihkan area, lakukan pengamatan pembesaran atau penggerindaan verifikasi sangat ringan (0,1–0,2 mm), lalu uji PT ulang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pipa 316L berstandar ISO 5817-B (ISO 23277 Level 1), muncul dua titik bulat merah berdiameter 1,5 mm. Meski bukan retak, pori permukaan tersebut tetap DITOLAK karena level B melarang pori terbuka (2017). Latihan: Mengapa indikasi linier sepanjang 2,5 mm tetap harus ditolak meski muncul pada komponen berstandar ISO 5817-D bila terkonfirmasi retak?</p>
   <h4>Batas Cakupan</h4><p>Angka tabel panjang maksimum indikasi per 100 mm las diuji langsung terhadap teks resmi ISO 23277.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan VT Bab 12 dengan MT Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan VT Bab 9 dengan MT Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Memakai penetran biasa mengandung klorin/sulfur tinggi pada baja tahan karat austenitik atau titanium.</p>
   </details>
   <details>
@@ -735,7 +735,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Bersihkan seluruh permukaan uji PT menggunakan lap bersih bebas minyak segera setelah hasil dicatat dan difoto.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada perbaikan sambungan tangki, operator langsung mengelas ulang di atas sisa kapur developer PT yang belum dicuci; hasilnya langsung timbul porositas dan inklusi di seluruh jalur perbaikan. Latihan: Mengapa pengujian PT fluoresen wajib dilakukan di ruangan redup dengan lampu UV-A terkalibrasi?</p>
   <h4>Batas Cakupan</h4><p>Pengolahan limbah cair kimia PT dirujuk ke aturan lingkungan perusahaan.</p>
-  <h4>Keterkaitan</h4><p>Menutup segmen PT dan membuka segmen MT Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menutup segmen PT dan membuka segmen MT Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menyimpan kaleng aerosol PT di atas meja las yang terkena percikan bunga api.</p>
   </details>
 </details>
@@ -1311,4 +1311,9 @@
 <li>Groover, M. P. (2020). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (ed. ke-7). Hoboken, NJ: John Wiley &amp; Sons. ISBN 978-1-119-47531-6.</li>
 <li>AWS D1.6/D1.6M:2017. <em>Structural Welding Code — Stainless Steel</em> (ed. ke-3). Miami, FL: American Welding Society.</li>
 <li>AWS D17.1/D17.1M. <em>Specification for Fusion Welding for Aerospace Applications</em>. Miami, FL: American Welding Society.</li>
+<li>ISO 10042. <em>Welding — Arc-welded joints in aluminium and its alloys — Quality levels for imperfections</em>. Geneva: International Organization for Standardization.</li>
+<li>ISO 23277. <em>Non-destructive testing of welds — Penetrant testing — Acceptance levels</em>. Geneva: International Organization for Standardization.</li>
+<li>ISO 23278. <em>Non-destructive testing of welds — Magnetic particle testing — Acceptance levels</em>. Geneva: International Organization for Standardization.</li>
+<li>ISO 11666. <em>Non-destructive testing of welds — Ultrasonic testing — Acceptance levels</em>. Geneva: International Organization for Standardization.</li>
+<li>ISO 10675. <em>Non-destructive testing of welds — Acceptance levels for radiographic testing</em>. Geneva: International Organization for Standardization.</li>
 </ul>
