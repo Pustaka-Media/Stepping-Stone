@@ -17,32 +17,34 @@
 
 <h2>Daftar Bab Buku 34</h2>
 
-- **Bab 1:** Ruang Lingkup Toksikologi Narkoba dan Batas Disiplin (5 subbab)
-- **Bab 2:** Amfetamina dan Metamfetamina: Kimia, Kiralitas, dan Metabolit (5 subbab)
-- **Bab 3:** MDMA, MDA, dan Turunan Fenetilamina Ekstasi (5 subbab)
-- **Bab 4:** Opioid Alami: Morfin, Kodein, dan Pengaruh Biji Poppy (5 subbab)
-- **Bab 5:** Heroin (Diasetilmorfin) dan Penanda Definitif 6-MAM (5 subbab)
-- **Bab 6:** Opioid Sintetik: Fentanil, Tramadol, Metadon, dan Oksikodon (5 subbab)
-- **Bab 7:** GHB, GBL, dan Obat Depresan dalam Kejahatan DFC (5 subbab)
-- **Bab 8:** Ketamina dan Depresan Sintetik Lainnya (5 subbab)
-- **Bab 9:** Narkotika Sintetik Baru (NPS): Katinon dan Kanabinoid Sintetik (5 subbab)
-- **Bab 10:** Spesimen Biologis, Koleksi, Pengawetan, dan Rantai Bukti (6 subbab)
-- **Bab 11:** Preparasi Sampel Toksikologi: LLE, SPE, dan Derivatisasi (5 subbab)
-- **Bab 12:** Skrining Immunoassay dan Risiko Reaktivitas Silang (5 subbab)
-- **Bab 13:** Konfirmasi GC-MS dan Analisis Stereoisomer (5 subbab)
-- **Bab 14:** Konfirmasi LC-MS/MS Multi-Analit Beresolusi Tinggi (5 subbab)
-- **Bab 15:** Validasi Metode, Efek Matriks, dan Ketidakpastian (5 subbab)
-- **Bab 16:** Aplikasi Forensik: Kematian, DUID, dan DFC (5 subbab)
-- **Bab 17:** Pengujian Tempat Kerja dan Deteksi Adulterasi (5 subbab)
-- **Bab 18:** Pengujian Anti-Doping Olahraga (WADA) (5 subbab)
-- **Bab 19:** Aplikasi di Indonesia dan Peran BNN (5 subbab)
-- **Bab 20:** Kesalahan Umum dan Jebakan Interpretasi Analitik (5 subbab)
-- **Bab 21:** Keselamatan Laboratorium dan Standar ISO/IEC 17025 (5 subbab)
+<ul>
+<li><strong>Bab 1:</strong> Ruang Lingkup Toksikologi Narkoba dan Batas Disiplin (5 subbab)</li>
+<li><strong>Bab 2:</strong> Amfetamina dan Metamfetamina: Kimia, Kiralitas, dan Metabolit (5 subbab)</li>
+<li><strong>Bab 3:</strong> MDMA, MDA, dan Turunan Fenetilamina Ekstasi (5 subbab)</li>
+<li><strong>Bab 4:</strong> Opioid Alami: Morfin, Kodein, dan Pengaruh Biji Poppy (5 subbab)</li>
+<li><strong>Bab 5:</strong> Heroin (Diasetilmorfin) dan Penanda Definitif 6-MAM (5 subbab)</li>
+<li><strong>Bab 6:</strong> Opioid Sintetik: Fentanil, Tramadol, Metadon, dan Oksikodon (5 subbab)</li>
+<li><strong>Bab 7:</strong> GHB, GBL, dan Obat Depresan dalam Kejahatan DFC (5 subbab)</li>
+<li><strong>Bab 8:</strong> Ketamina dan Depresan Sintetik Lainnya (5 subbab)</li>
+<li><strong>Bab 9:</strong> Narkotika Sintetik Baru (NPS): Katinon dan Kanabinoid Sintetik (5 subbab)</li>
+<li><strong>Bab 10:</strong> Spesimen Biologis, Koleksi, Pengawetan, dan Rantai Bukti (6 subbab)</li>
+<li><strong>Bab 11:</strong> Preparasi Sampel Toksikologi: LLE, SPE, dan Derivatisasi (5 subbab)</li>
+<li><strong>Bab 12:</strong> Skrining Immunoassay dan Risiko Reaktivitas Silang (5 subbab)</li>
+<li><strong>Bab 13:</strong> Konfirmasi GC-MS dan Analisis Stereoisomer (5 subbab)</li>
+<li><strong>Bab 14:</strong> Konfirmasi LC-MS/MS Multi-Analit Beresolusi Tinggi (5 subbab)</li>
+<li><strong>Bab 15:</strong> Validasi Metode, Efek Matriks, dan Ketidakpastian (5 subbab)</li>
+<li><strong>Bab 16:</strong> Aplikasi Forensik: Kematian, DUID, dan DFC (5 subbab)</li>
+<li><strong>Bab 17:</strong> Pengujian Tempat Kerja dan Deteksi Adulterasi (5 subbab)</li>
+<li><strong>Bab 18:</strong> Pengujian Anti-Doping Olahraga (WADA) (5 subbab)</li>
+<li><strong>Bab 19:</strong> Aplikasi di Indonesia dan Peran BNN (5 subbab)</li>
+<li><strong>Bab 20:</strong> Kesalahan Umum dan Jebakan Interpretasi Analitik (5 subbab)</li>
+<li><strong>Bab 21:</strong> Keselamatan Laboratorium dan Standar ISO/IEC 17025 (5 subbab)</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Ruang Lingkup Toksikologi Narkoba dan Batas Disiplin</h2></summary>
 
-**Catatan:** Bab pembuka menetapkan cakupan analitik amfetamina, opioid, GHB, dan narkotika sintetik beserta batas terhadap farmakologi klinis Bidang 05.
+<p><strong>Catatan:</strong> Bab pembuka menetapkan cakupan analitik amfetamina, opioid, GHB, dan narkotika sintetik beserta batas terhadap farmakologi klinis Bidang 05.</p>
 
 <details>
 <summary><h3>A. Klasifikasi Narkoba dan Zat Psikoaktif untuk Analisis Toksikologi</h3></summary>
@@ -64,16 +66,16 @@
 <p>Toksikologi narkoba analitik berfokus pada identifikasi, konfirmasi, dan kuantifikasi zat psikoaktif terlarang beserta metabolitnya di dalam spesimen biologis maupun barang bukti.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Rasio polaritas dan pilihan awal platform: `log P < 3` dan termolabil -> `LC-MS/MS`; amina volatil/derivatisasi -> `GC-MS`.</p>
+<p>Rasio polaritas dan pilihan awal platform: <code>log P < 3</code> dan termolabil -> <code>LC-MS/MS</code>; amina volatil/derivatisasi -> <code>GC-MS</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Metamfetamina (`Mr 149,2`) mudah dianalisis lewat `GC-MS` setelah derivatisasi HFBA/TFAA maupun langsung via `LC-MS/MS` ESI positif.</p>
+<p>Metamfetamina (<code>Mr 149,2</code>) mudah dianalisis lewat <code>GC-MS</code> setelah derivatisasi HFBA/TFAA maupun langsung via <code>LC-MS/MS</code> ESI positif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme farmakologi klinis atau terapi kecanduan (Bidang 05 Kedokteran dan Ilmu Kesehatan, rumpun Farmakologi Dasar dan Farmakokinetik).</p>
 
 <h4>Keterkaitan</h4>
-<p>Menjadi landasan pengelompokan kimia pada Bab 2 hingga Bab 9. Sumber: Levine & Kerrigan, 2020; Moffat et al., 2011.</p>
+<p>Menjadi landasan pengelompokan kimia pada Bab 2 hingga Bab 9. Sumber: Levine &amp; Kerrigan, 2020; Moffat et al., 2011; UU RI No. 35 Tahun 2009 tentang Narkotika &amp; Permenkes pembaruan daftar narkotika.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganggap pengujian narkoba cukup berupa pemeriksaan zat induk tanpa memantau metabolit unik.</p>
@@ -97,13 +99,13 @@
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Nilai `cut-off` adalah batas konsentrasi administratif untuk membedakan hasil positif dari negatif guna menekan positif palsu akibat paparan pasif atau makanan.</p>
+<p>Nilai <code>cut-off</code> adalah batas konsentrasi administratif untuk membedakan hasil positif dari negatif guna menekan positif palsu akibat paparan pasif atau makanan.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Keputusan biner uji tempat kerja: `C_terukur >= cut-off` -> Positif terkonfirmasi; `C_terukur < cut-off` -> Negatif.</p>
+<p>Keputusan biner uji tempat kerja: <code>C_terukur >= cut-off</code> -> Positif terkonfirmasi; <code>C_terukur < cut-off</code> -> Negatif.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada urin skrining tempat kerja SAMHSA, ambang konfirmasi metamfetamina adalah `250 ng/mL` disertai syarat adanya amfetamina `>= 100 ng/mL`.</p>
+<p>Pada urin skrining tempat kerja SAMHSA, ambang konfirmasi metamfetamina adalah <code>250 ng/mL</code> disertai syarat adanya amfetamina <code>>= 100 ng/mL</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas hukum acara pidana persidangan secara mendalam.</p>
@@ -136,16 +138,16 @@
 <p>Laboratorium rujukan nasional mengintegrasikan uji cepat lapangan (*presumptive*) dengan konfirmasi laboratorium berstandar hukum (*confirmatory*).</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Alur sampel resmi: `Penyegelan lokasi -> Registrasi BNN/Labfor -> Skrining -> Konfirmasi GC/LC-MS -> Berita Acara Pemeriksaan`.</p>
+<p>Alur sampel resmi: <code>Penyegelan lokasi -> Registrasi BNN/Labfor -> Skrining -> Konfirmasi GC/LC-MS -> Berita Acara Pemeriksaan</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Identifikasi pil ekstasi sitaan di BNN wajib dibuktikan minimal melalui waktu retensi dan spektra massa EI GC-MS atau dua transisi MRM LC-MS/MS terhadap standar acuan.</p>
+<p>Identifikasi pil ekstasi sitaan di BNN wajib dibuktikan minimal melalui waktu retensi dan spektra massa EI GC-MS atau dua transisi MRM LC-MS/MS terhadap standar acuan. Latihan: jika 100 sampel sitaan masuk ke BNN dan 12% membutuhkan uji lanjutan HRMS di laboratorium pusat, hitung jumlah sampel yang dirujuk.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak menguraikan kebijakan penegakan hukum aparat kepolisian di luar aspek analitik kimia.</p>
 
 <h4>Keterkaitan</h4>
-<p>Menjadi konteks nasional yang diangkat kembali pada Bab 19. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Menghubungkan peran kelembagaan nasional dengan alur regulasi dan pelaporan di Bab 19. Sumber: UU RI No. 35 Tahun 2009 tentang Narkotika &amp; Permenkes terkait (kelembagaan nasional); prinsip mutu analitik merujuk Levine &amp; Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan hasil positif tes warna lapangan Marquis sudah sah sebagai putusan final identifikasi zat.</p>
@@ -172,10 +174,10 @@
 <p>Jendela deteksi adalah rentang waktu sejak konsumsi terakhir di mana senyawa induk atau metabolitnya masih dapat diukur di atas batas cut-off metode.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Estimasi waktu dari panjang rambut (pertumbuhan rata-rata `1,0 cm/bulan`): `t_paparan (bulan) ≈ Panjang_segmen (cm)`.</p>
+<p>Estimasi waktu dari panjang rambut (pertumbuhan rata-rata <code>1,0 cm/bulan</code>): <code>t_paparan (bulan) ≈ Panjang_segmen (cm)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Segmen rambut proksimal `0–3 cm` menggambarkan riwayat paparan narkoba selama kurang lebih 3 bulan terakhir.</p>
+<p>Segmen rambut proksimal <code>0–3 cm</code> menggambarkan riwayat paparan narkoba selama kurang lebih 3 bulan terakhir. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemodelan farmakokinetika populasi medis multi-kompartemen (Bidang 05).</p>
@@ -205,13 +207,13 @@
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Penanda metabolit (`biomarker`) adalah produk biotransformasi spesifik yang dimanfaatkan analis untuk membedakan konsumsi obat terlarang dari obat resep legal.</p>
+<p>Penanda metabolit (<code>biomarker</code>) adalah produk biotransformasi spesifik yang dimanfaatkan analis untuk membedakan konsumsi obat terlarang dari obat resep legal.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Contoh penanda kunci: `6-MAM` untuk heroin; `amfetamina/metamfetamina rasio` untuk penggunaan metamfetamina.</p>
+<p>Contoh penanda kunci: <code>6-MAM</code> untuk heroin; <code>amfetamina/metamfetamina rasio</code> untuk penggunaan metamfetamina.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Analis menilai keberadaan `6-MAM > 10 ng/mL` dalam urin sebagai bukti definitif heroin, bukan menilai efektivitas analgesik morfin di rumah sakit.</p>
+<p>Analis menilai keberadaan <code>6-MAM > 10 ng/mL</code> dalam urin sebagai bukti definitif heroin, bukan menilai efektivitas analgesik morfin di rumah sakit. Latihan: klasifikasikan ke Bidang 07 atau Bidang 05: (a) optimasi rasio MRM fentanil; (b) mekanisme depresi napas reseptor mu.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Buku ini TIDAK membahas farmakologi (di bidang 05 KEDOKTERAN DAN ILMU KESEHATAN, rumpun Farmakologi Dasar dan Farmakokinetik).</p>
@@ -229,21 +231,21 @@
 <details>
 <summary><h2>Bab 2: Amfetamina dan Metamfetamina: Kimia, Kiralitas, dan Metabolit</h2></summary>
 
-**Catatan:** Bab ini mengulas struktur amina fenetilamina, pemisahan enansiomer d/l, serta metabolisme analitik untuk membedakan obat legal dari penyalahgunaan.
+<p><strong>Catatan:</strong> Bab ini mengulas struktur amina fenetilamina, pemisahan enansiomer d/l, serta metabolisme analitik untuk membedakan obat legal dari penyalahgunaan.</p>
 
 <details>
 <summary><h3>A. Struktur Fenetilamina, Sifat Basa Lemah, dan Volatilitas</h3></summary>
 
-<p><strong>Brief:</strong> Menganalisis pengaruh gugus metil pada atom alfa dan nitrogen terhadap sifat basa (`pKa`) dan kelarutan amfetamina serta metamfetamina (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menganalisis pengaruh gugus metil pada atom alfa dan nitrogen terhadap sifat basa (<code>pKa</code>) dan kelarutan amfetamina serta metamfetamina (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat memanfaatkan nilai `pKa` untuk merancang ekstraksi cair-cair atau SPE basa yang optimal.</p>
+<p>Mahasiswa dapat memanfaatkan nilai <code>pKa</code> untuk merancang ekstraksi cair-cair atau SPE basa yang optimal.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kerangka dasar beta-fenetilamina dengan `pKa` sekitar `9,9–10,1` (basa lemah).</li>
-<li>Dalam suasana asam (`pH < 7`), molekul bermuatan positif (larut air); dalam suasana basa (`pH > 11`), molekul netral (larut organik).</li>
-<li>Risiko kehilangan akibat penguapan basa bebas (`free base`) saat pengeringan ekstrak nitrogen suhu tinggi.</li>
+<li>Kerangka dasar beta-fenetilamina dengan <code>pKa</code> sekitar <code>9,9–10,1</code> (basa lemah).</li>
+<li>Dalam suasana asam (<code>pH < 7</code>), molekul bermuatan positif (larut air); dalam suasana basa (<code>pH > 11</code>), molekul netral (larut organik).</li>
+<li>Risiko kehilangan akibat penguapan basa bebas (<code>free base</code>) saat pengeringan ekstrak nitrogen suhu tinggi.</li>
 <li>Penambahan HCl/asam asetat ringan pada metanol sebelum evaporasi untuk membentuk garam non-volatil.</li>
 </ul>
 
@@ -251,10 +253,10 @@
 <p>Pengasaman ringan sebelum penguapan ekstrak mencegah kehilangan amfetamina dan metamfetamina karena garam hidrokloridanya memiliki tekanan uap jauh lebih rendah daripada basa bebas.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Persamaan Henderson-Hasselbalch pada `pH 12,0`: `log([B]/[BH+]) = 12,0 - 9,9 = 2,1`, sehingga `>99%` analit berada dalam bentuk basa netral terekstrak.</p>
+<p>Persamaan Henderson-Hasselbalch pada <code>pH 12,0</code>: <code>log([B]/[BH+]) = 12,0 - 9,9 = 2,1</code>, sehingga <code>>99%</code> analit berada dalam bentuk basa netral terekstrak.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika ekstrak metamfetamina basa bebas dikeringkan pada 60 C tanpa setetes asam metanolik, kehilangan dapat melampaui `50%`.</p>
+<p>Jika ekstrak metamfetamina basa bebas dikeringkan pada 60 C tanpa setetes asam metanolik, kehilangan dapat melampaui <code>50%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme pelepasan dopamin di celah sinaps (ranah Farmakologi Bidang 05).</p>
@@ -270,27 +272,27 @@
 <details>
 <summary><h3>B. Kiralitas Enansiomer d- dan l-Metamfetamina serta Sumber Legal</h3></summary>
 
-<p><strong>Brief:</strong> Menjelaskan pentingnya pemisahan isomer optik `d-` (dekstro) terhadap `l-` (levo) metamfetamina untuk membedakan sabu ilegal dari obat dekongestan hidung legal (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menjelaskan pentingnya pemisahan isomer optik <code>d-</code> (dekstro) terhadap <code>l-</code> (levo) metamfetamina untuk membedakan sabu ilegal dari obat dekongestan hidung legal (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu menafsirkan rasio persentase `%d-isomer` dan `%l-isomer` dalam pengujian forensik maupun tempat kerja.</p>
+<p>Mahasiswa mampu menafsirkan rasio persentase <code>%d-isomer</code> dan <code>%l-isomer</code> dalam pengujian forensik maupun tempat kerja.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Perbedaan sifat: `d-metamfetamina` (aktif kuat CNS, penyalahgunaan) vs `l-metamfetamina` (aktif perifer, ada pada inhaler hidung Vicks tertentu).</li>
-<li>Derivatisasi kiral menggunakan pereaksi seperti `TPC` (*trifluoroacetyl-L-prolyl chloride*) untuk membentuk diastereomer.</li>
+<li>Perbedaan sifat: <code>d-metamfetamina</code> (aktif kuat CNS, penyalahgunaan) vs <code>l-metamfetamina</code> (aktif perifer, ada pada inhaler hidung Vicks tertentu).</li>
+<li>Derivatisasi kiral menggunakan pereaksi seperti <code>TPC</code> (*trifluoroacetyl-L-prolyl chloride*) untuk membentuk diastereomer.</li>
 <li>Pemisahan diastereomer pada kolom GC non-polar standar atau pemisahan langsung via kolom kiral LC-MS/MS.</li>
-<li>Kriteria laboratorium: proporsi `>20% d-isomer` (atau aturan `>= 80% d`) menandakan sumber non-inhaler.</li>
+<li>Kriteria laboratorium: proporsi <code>>20% d-isomer</code> (atau aturan <code>>= 80% d</code>) menandakan sumber non-inhaler.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Analisis kiral adalah metode pemisahan pasangan bayangan cermin (enansiomer) guna memastikan asal produk obat legal versus sintesis ilegal.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perhitungan persentase isomer: `%d = (C_d / (C_d + C_l)) x 100%`.</p>
+<p>Perhitungan persentase isomer: <code>%d = (C_d / (C_d + C_l)) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin positif metamfetamina `600 ng/mL` dianalisis kiral menunjukkan `l = 570 ng/mL` dan `d = 30 ng/mL` (`%d = 5%`), konsisten dengan penggunaan dekongestan inhaler legal.</p>
+<p>Urin positif metamfetamina <code>600 ng/mL</code> dianalisis kiral menunjukkan <code>l = 570 ng/mL</code> dan <code>d = 30 ng/mL</code> (<code>%d = 5%</code>), konsisten dengan penggunaan dekongestan inhaler legal. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sintesis asimetris prekursor kimia organik.</p>
@@ -313,20 +315,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>N-demetilasi metamfetamina menghasilkan `amfetamina` sebagai metabolit aktif utama (sekitar 5–15% dosis).</li>
+<li>N-demetilasi metamfetamina menghasilkan <code>amfetamina</code> sebagai metabolit aktif utama (sekitar 5–15% dosis).</li>
 <li>Ekskresi urin dipengaruhi pH: urin asam mempercepat ekskresi bentuk utuh, urin basa memperlambatnya.</li>
 <li>Keberadaan amfetamina murni tanpa metamfetamina mengindikasikan konsumsi amfetamina (atau lisdeksamfetamina).</li>
-<li>Penggunaan obat antiparkinson selegilin membentuk rasio khusus `l-metamfetamina` dan `l-amfetamina`.</li>
+<li>Penggunaan obat antiparkinson selegilin membentuk rasio khusus <code>l-metamfetamina</code> dan <code>l-amfetamina</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Rasio metabolit (`M/P`) membantu memvalidasi apakah analit yang ditemukan berasal dari metabolisme normal di dalam tubuh atau kontaminasi langsung.</p>
+<p>Rasio metabolit (<code>M/P</code>) membantu memvalidasi apakah analit yang ditemukan berasal dari metabolisme normal di dalam tubuh atau kontaminasi langsung.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada urin positif metamfetamina, proporsi tipikal: `C_AMF / (C_MET + C_AMF)` berkisar antara `0,05` hingga `0,35`.</p>
+<p>Pada urin positif metamfetamina, proporsi tipikal: <code>C_AMF / (C_MET + C_AMF)</code> berkisar antara <code>0,05</code> hingga <code>0,35</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin dengan `MET = 800 ng/mL` dan `AMF = 160 ng/mL` (`rasio = 0,17`) konsisten dengan konsumsi metamfetamina aktif.</p>
+<p>Urin dengan <code>MET = 800 ng/mL</code> dan <code>AMF = 160 ng/mL</code> (<code>rasio = 0,17</code>) konsisten dengan konsumsi metamfetamina aktif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas interaksi metabolik enzim hati secara klinis (Bidang 05).</p>
@@ -349,9 +351,9 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jalur sintesis efedrin/pseudoefedrin cenderung menghasilkan dominan `d-metamfetamina`.</li>
-<li>Jalur sintesis P2P (*phenyl-2-propanone*) menghasilkan campuran rasemat `d,l-metamfetamina` sebelum pemurnian kiral.</li>
-<li>Analisis profil impuritas minor menggunakan ekstraksi pelarut dan `GC-MS` mode scan penuh.</li>
+<li>Jalur sintesis efedrin/pseudoefedrin cenderung menghasilkan dominan <code>d-metamfetamina</code>.</li>
+<li>Jalur sintesis P2P (*phenyl-2-propanone*) menghasilkan campuran rasemat <code>d,l-metamfetamina</code> sebelum pemurnian kiral.</li>
+<li>Analisis profil impuritas minor menggunakan ekstraksi pelarut dan <code>GC-MS</code> mode scan penuh.</li>
 <li>Peran profil kimia dalam mendukung intelijen forensik BNN.</li>
 </ul>
 
@@ -362,7 +364,7 @@
 <p>Kemiripan dua sampel barang bukti sering dihitung menggunakan koefisien korelasi Pearson atau jarak kosinus dari puncak-puncak pengotor terukur.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika dua sampel kristal sabu sitaan sama-sama mengandung rasio `d-isomer >98%` serta puncak pengotor sisa efedrin yang serupa, keduanya kemungkinan berasal dari jalur produksi yang sama.</p>
+<p>Jika dua sampel kristal sabu sitaan sama-sama mengandung rasio <code>d-isomer >98%</code> serta puncak pengotor sisa efedrin yang serupa, keduanya kemungkinan berasal dari jalur produksi yang sama. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak memaparkan instruksi langkah sintesis atau cara ekstraksi prekursor terlarang.</p>
@@ -378,27 +380,27 @@
 <details>
 <summary><h3>E. Derivatisasi Asilasi dan Pengukuran Cepat Amfetamina GC-MS</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan peran pereaksi fluorinasi asil (`HFBA`, `TFAA`, `PFPA`) dalam memperbaiki bentuk puncak dan fragmen ion GC-MS amfetamina (Moffat et al., 2011; Skoog et al., 2018).</p>
+<p><strong>Brief:</strong> Menguraikan peran pereaksi fluorinasi asil (<code>HFBA</code>, <code>TFAA</code>, <code>PFPA</code>) dalam memperbaiki bentuk puncak dan fragmen ion GC-MS amfetamina (Moffat et al., 2011; Skoog et al., 2018).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu memilih pereaksi derivatisasi untuk meningkatkan sensitivitas serta menaikkan massa ion fragmen bebas latar.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Amina primer/sekunder tanpa derivatisasi sering berekor (tailing) pada kolom GC dan menghasilkan ion dasar kecil `m/z 44` atau `58`.</li>
-<li>Derivatisasi `HFBA` (*heptafluorobutyric anhydride*) menaikkan massa ion menjadi lebih spesifik (`m/z 240`, `254`, `213`).</li>
+<li>Amina primer/sekunder tanpa derivatisasi sering berekor (tailing) pada kolom GC dan menghasilkan ion dasar kecil <code>m/z 44</code> atau <code>58</code>.</li>
+<li>Derivatisasi <code>HFBA</code> (*heptafluorobutyric anhydride*) menaikkan massa ion menjadi lebih spesifik (<code>m/z 240</code>, <code>254</code>, <code>213</code>).</li>
 <li>Penurunan interferensi latar belakang matriks dan perbaikan simetri puncak.</li>
 <li>Waktu reaksi singkat (15–30 menit pada 60–70 C) dengan pengendalian kelembapan ketat.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Derivatisasi asilasi mengonversi gugus amina polar (`-NH2`/`-NH-`) menjadi amida terfluorinasi yang lebih volatil, stabil termal, dan menghasilkan fragmen MS diagnostik.</p>
+<p>Derivatisasi asilasi mengonversi gugus amina polar (<code>-NH2</code>/<code>-NH-</code>) menjadi amida terfluorinasi yang lebih volatil, stabil termal, dan menghasilkan fragmen MS diagnostik.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Ion penanda tipikal derivat HFBA metamfetamina: `m/z 254` (kuantifikasi), `210`, dan `118`.</p>
+<p>Ion penanda tipikal derivat HFBA metamfetamina: <code>m/z 254</code> (kuantifikasi), <code>210</code>, dan <code>118</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan derivatisasi HFBA, batas kuantifikasi (`LOQ`) metamfetamina pada GC-MS mode SIM mudah mencapai `5–10 ng/mL` dalam urin maupun darah.</p>
+<p>Dengan derivatisasi HFBA, batas kuantifikasi (<code>LOQ</code>) metamfetamina pada GC-MS mode SIM mudah mencapai <code>5–10 ng/mL</code> dalam urin maupun darah. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik sintesis pereaksi fluorokimia organik.</p>
@@ -416,7 +418,7 @@
 <details>
 <summary><h2>Bab 3: MDMA, MDA, dan Turunan Fenetilamina Ekstasi</h2></summary>
 
-**Catatan:** Bab ini mengulas profil kimia 3,4-metilenedioksimetamfetamina (MDMA), metabolit utamanya, serta tantangan analisis tablet campuran.
+<p><strong>Catatan:</strong> Bab ini mengulas profil kimia 3,4-metilenedioksimetamfetamina (MDMA), metabolit utamanya, serta tantangan analisis tablet campuran.</p>
 
 <details>
 <summary><h3>A. Struktur Metilenedioksi pada MDMA, MDA, dan MDEA</h3></summary>
@@ -428,9 +430,9 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Cincin `3,4-metilenedioksi` sebagai ciri khas yang menggeser sifat polaritas dan ion fragmentasi.</li>
-<li>Perbedaan substituen nitrogen: MDA (`-H`, Mr 179), MDMA (`-CH3`, Mr 193), dan MDEA (`-C2H5`, Mr 207).</li>
-<li>Sifat basa lemah (`pKa ≈ 9,9`) yang memungkinkan ekstraksi bersama amfetamina/metamfetamina.</li>
+<li>Cincin <code>3,4-metilenedioksi</code> sebagai ciri khas yang menggeser sifat polaritas dan ion fragmentasi.</li>
+<li>Perbedaan substituen nitrogen: MDA (<code>-H</code>, Mr 179), MDMA (<code>-CH3</code>, Mr 193), dan MDEA (<code>-C2H5</code>, Mr 207).</li>
+<li>Sifat basa lemah (<code>pKa ≈ 9,9</code>) yang memungkinkan ekstraksi bersama amfetamina/metamfetamina.</li>
 <li>Metabolisme utama MDMA menjadi MDA melalui N-demetilasi.</li>
 </ul>
 
@@ -438,10 +440,10 @@
 <p>MDMA adalah turunan fenetilamina bercincin metilenedioksi yang kerap beredar dalam bentuk tablet bermotif maupun kapsul kristal.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perhitungan rasio metabolit urin MDMA: `R_MDA = C_MDA / (C_MDMA + C_MDA)` (umumnya `0,05–0,25`).</p>
+<p>Perhitungan rasio metabolit urin MDMA: <code>R_MDA = C_MDA / (C_MDMA + C_MDA)</code> (umumnya <code>0,05–0,25</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin menunjukkan `MDMA = 1.200 ng/mL` dan `MDA = 150 ng/mL` (`R_MDA = 0,11`), konsisten dengan konsumsi MDMA murni.</p>
+<p>Urin menunjukkan <code>MDMA = 1.200 ng/mL</code> dan <code>MDA = 150 ng/mL</code> (<code>R_MDA = 0,11</code>), konsisten dengan konsumsi MDMA murni. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas efek psikologi empatogenik atau terapi psikiatri klinis (Bidang 05).</p>
@@ -457,27 +459,27 @@
 <details>
 <summary><h3>B. Metabolisme O-Demetilenasi dan Stabilitas Konjugat</h3></summary>
 
-<p><strong>Brief:</strong> Menelaah pembentukan metabolit `HMMA` dan `HMA` yang terkonjugasi glukuronida/sulfat dalam urin (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menelaah pembentukan metabolit <code>HMMA</code> dan <code>HMA</code> yang terkonjugasi glukuronida/sulfat dalam urin (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa memahami kapan tahap hidrolisis konjugat diperlukan dalam pengujian metabolit sekunder MDMA.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jalur minor menjadi `MDA` versus jalur dominan O-demetilenasi menjadi `HHMA/HMMA` terkonjugasi.</li>
+<li>Jalur minor menjadi <code>MDA</code> versus jalur dominan O-demetilenasi menjadi <code>HHMA/HMMA</code> terkonjugasi.</li>
 <li>Ketersediaan MDMA bebas tinggi pada urin sehingga uji rutin umumnya cukup mengukur MDMA dan MDA bebas.</li>
-<li>Stabilitas MDMA yang baik dalam urin maupun darah bila disimpan dingin (`-20 C`).</li>
-<li>Jendela deteksi urin rata-rata `2–4 hari` pasca-konsumsi.</li>
+<li>Stabilitas MDMA yang baik dalam urin maupun darah bila disimpan dingin (<code>-20 C</code>).</li>
+<li>Jendela deteksi urin rata-rata <code>2–4 hari</code> pasca-konsumsi.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Konjugasi fase II meningkatkan kelarutan air metabolit fenolik MDMA sehingga mempercepat ekskresinya melalui ginjal.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Fraksi MDMA utuh diekskresikan lewat urin mencapai sekitar `15–25%` dari dosis awal pada pH urin normal.</p>
+<p>Fraksi MDMA utuh diekskresikan lewat urin mencapai sekitar <code>15–25%</code> dari dosis awal pada pH urin normal.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk uji konfirmasi rutin tempat kerja, pengukuran `MDMA` dan `MDA` bebas sudah cukup akurat tanpa wajib hidrolisis enzimatik.</p>
+<p>Untuk uji konfirmasi rutin tempat kerja, pengukuran <code>MDMA</code> dan <code>MDA</code> bebas sudah cukup akurat tanpa wajib hidrolisis enzimatik. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas interaksi obat SSRI secara farmakologis (Bidang 05).</p>
@@ -502,18 +504,18 @@
 <ul>
 <li>Ketidaksesuaian besar kadar MDMA antar-tablet meski cetakan logo tampak identik (50–250 mg/tablet).</li>
 <li>Keberadaan pengencer aktif (*adulterants*) seperti kafein, parasetamol, metamfetamina, atau PMMA berbahaya.</li>
-<li>Pentingnya penentuan kuantitatif (`% kemurnian`) pada penyelidikan kasus keracunan fatal.</li>
+<li>Pentingnya penentuan kuantitatif (<code>% kemurnian</code>) pada penyelidikan kasus keracunan fatal.</li>
 <li>Penggunaan uji cepat warna Marquis sebagai skrining awal non-spesifik.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Adulterant` adalah zat psikoaktif lain yang sengaja ditambahkan untuk meniru atau memperkuat efek MDMA namun sering kali meningkatkan risiko toksisitas fatal.</p>
+<p><code>Adulterant</code> adalah zat psikoaktif lain yang sengaja ditambahkan untuk meniru atau memperkuat efek MDMA namun sering kali meningkatkan risiko toksisitas fatal.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perhitungan kemurnian tablet: `%MDMA = (Massa_MDMA_terukur / Massa_tablet_total) x 100%`.</p>
+<p>Perhitungan kemurnian tablet: <code>%MDMA = (Massa_MDMA_terukur / Massa_tablet_total) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Satu tablet berbobot `300 mg` mengandung `120 mg` MDMA basa (`40%`), sehingga berisiko tinggi memicu overdosis dibanding tablet lama berkadar 60 mg.</p>
+<p>Satu tablet berbobot <code>300 mg</code> mengandung <code>120 mg</code> MDMA basa (<code>40%</code>), sehingga berisiko tinggi memicu overdosis dibanding tablet lama berkadar 60 mg. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas operasi penindakan penyelundupan narkotika.</p>
@@ -536,20 +538,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Antibodi spesifik amfetamina/metamfetamina sering kurang peka (`cross-reactivity < 10–30%`) terhadap cincin metilenedioksi MDMA.</li>
-<li>Penggunaan panel immunoassay terpisah khusus `MDMA/Ecstasy` pada uji cepat modern.</li>
+<li>Antibodi spesifik amfetamina/metamfetamina sering kurang peka (<code>cross-reactivity < 10–30%</code>) terhadap cincin metilenedioksi MDMA.</li>
+<li>Penggunaan panel immunoassay terpisah khusus <code>MDMA/Ecstasy</code> pada uji cepat modern.</li>
 <li>Sebaliknya, risiko positif palsu akibat dekongestan, pseudoefedrin, atau obat flu.</li>
-<li>Kewajiban konfirmasi semua hasil positif skrining dengan `GC-MS` atau `LC-MS/MS`.</li>
+<li>Kewajiban konfirmasi semua hasil positif skrining dengan <code>GC-MS</code> atau <code>LC-MS/MS</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Cross-reactivity` menyatakan seberapa kuat antibodi immunoassay bereaksi dengan senyawa lain yang memiliki kemiripan struktur terhadap analit target.</p>
+<p><code>Cross-reactivity</code> menyatakan seberapa kuat antibodi immunoassay bereaksi dengan senyawa lain yang memiliki kemiripan struktur terhadap analit target.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Persentase reaksi silang: `%CR = (Cut-off_target / Konsentrasi_analog_setara) x 100%`.</p>
+<p>Mekanisme perhitungan persentase reaktivitas silang (<code>%CR</code>) dibahas terpusat pada Subbab 12.C; pada Bab 3 ini cukup dicatat apakah antibodi memenuhi sensitivitas terhadap MDMA/MDA.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika kit amfetamina (`cut-off 500 ng/mL`) baru bereaksi positif terhadap MDMA pada `2.500 ng/mL`, maka `%CR = (500 / 2.500) x 100% = 20%`.</p>
+<p>Jika kit amfetamina (<code>cut-off 500 ng/mL</code>) baru bereaksi positif terhadap MDMA pada <code>2.500 ng/mL</code>, maka <code>%CR = (500 / 2.500) x 100% = 20%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas rekayasa biokimia produksi antibodi monoklonal.</p>
@@ -572,20 +574,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pada `LC-MS/MS` ESI+: `MDMA` (`m/z 194 -> 163`, `105`), `MDA` (`m/z 180 -> 163`, `105`).</li>
-<li>Pada `GC-MS` derivat HFBA: peningkatan ketajaman puncak dan pemisahan mudah dari kafein maupun metamfetamina.</li>
-<li>Penggunaan standar internal berlabel isotop (`MDMA-d5`, `MDA-d5`).</li>
-<li>Pemisahan garis dasar wajib antara isomer posisi seperti `MDEA` vs senyawa fenetilamina seberat molekul sama.</li>
+<li>Pada <code>LC-MS/MS</code> ESI+: <code>MDMA</code> (<code>m/z 194 -> 163</code>, <code>105</code>), <code>MDA</code> (<code>m/z 180 -> 163</code>, <code>105</code>).</li>
+<li>Pada <code>GC-MS</code> derivat HFBA: peningkatan ketajaman puncak dan pemisahan mudah dari kafein maupun metamfetamina.</li>
+<li>Penggunaan standar internal berlabel isotop (<code>MDMA-d5</code>, <code>MDA-d5</code>).</li>
+<li>Pemisahan garis dasar wajib antara isomer posisi seperti <code>MDEA</code> vs senyawa fenetilamina seberat molekul sama.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Standar internal deuterated (`MDMA-d5`) mengoreksi kehilangan ekstraksi cair-cair dan fluktuasi supresi ion di sumber ESI secara sangat presisi.</p>
+<p>Standar internal deuterated (<code>MDMA-d5</code>) mengoreksi kehilangan ekstraksi cair-cair dan fluktuasi supresi ion di sumber ESI secara sangat presisi.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Rasio ion konfirmasi: `I(105) / I(163)` harus berada dalam toleransi `±20%` (ANSI/ASB) terhadap standar kalibrasi.</p>
+<p>Rasio ion konfirmasi: <code>I(105) / I(163)</code> harus berada dalam toleransi <code>±20%</code> (ANSI/ASB) terhadap standar kalibrasi.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan volume sampel `100 uL` urin yang diencerkan, `LC-MS/MS` mudah mencapai `LOQ = 10 ng/mL` untuk MDMA dan MDA.</p>
+<p>Dengan volume sampel <code>100 uL</code> urin yang diencerkan, <code>LC-MS/MS</code> mudah mencapai <code>LOQ = 10 ng/mL</code> untuk MDMA dan MDA. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perancangan perangkat keras spektrometer massa.</p>
@@ -603,7 +605,7 @@
 <details>
 <summary><h2>Bab 4: Opioid Alami: Morfin, Kodein, dan Pengaruh Biji Poppy</h2></summary>
 
-**Catatan:** Bab ini mengulas struktur fenantren morfin dan kodein, konjugasi glukuronida, serta interpretasi rasio morfin terhadap kodein.
+<p><strong>Catatan:</strong> Bab ini mengulas struktur fenantren morfin dan kodein, konjugasi glukuronida, serta interpretasi rasio morfin terhadap kodein.</p>
 
 <details>
 <summary><h3>A. Struktur Alkaloid Fenantren dan Sifat Amfoter Morfin</h3></summary>
@@ -615,9 +617,9 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Morfin memiliki gugus fenol (`pKa ≈ 9,9`) dan amina tersier (`pKa ≈ 8,0`) sehingga bersifat **amfoter**.</li>
-<li>Pada `pH > 10,5`, gugus fenol morfin terionisasi menjadi anion fenolat sehingga sulit terekstrak ke pelarut organik.</li>
-<li>Rentang pH ekstraksi ideal morfin: `pH 8,5–9,2` (buffer karbonat/borat).</li>
+<li>Morfin memiliki gugus fenol (<code>pKa ≈ 9,9</code>) dan amina tersier (<code>pKa ≈ 8,0</code>) sehingga bersifat **amfoter**.</li>
+<li>Pada <code>pH > 10,5</code>, gugus fenol morfin terionisasi menjadi anion fenolat sehingga sulit terekstrak ke pelarut organik.</li>
+<li>Rentang pH ekstraksi ideal morfin: <code>pH 8,5–9,2</code> (buffer karbonat/borat).</li>
 <li>Kodein tidak memiliki fenol bebas sehingga stabil diekstrak pada rentang basa lebih luas.</li>
 </ul>
 
@@ -625,10 +627,10 @@
 <p>Sifat amfoter adalah kemampuan suatu molekul memiliki gugus asam dan basa sekaligus, sehingga netralitas maksimumnya tercapai hanya pada rentang pH sempit di sekitar titik isoelektriknya.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Titik netralitas maksimum morfin: `pI = (pKa_amina + pKa_fenol) / 2 ≈ (8,0 + 9,9) / 2 = 8,95`.</p>
+<p>Titik netralitas maksimum morfin: <code>pI = (pKa_amina + pKa_fenol) / 2 ≈ (8,0 + 9,9) / 2 = 8,95</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika ekstraksi cair-cair morfin dilakukan pada `pH 12`, perolehan kembali dapat anjlok di bawah `10%`, sedangkan pada `pH 9,0` mencapai `>85%`.</p>
+<p>Jika ekstraksi cair-cair morfin dilakukan pada <code>pH 12</code>, perolehan kembali dapat anjlok di bawah <code>10%</code>, sedangkan pada <code>pH 9,0</code> mencapai <code>>85%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sintesis total morfin di laboratorium kimia organik.</p>
@@ -637,7 +639,7 @@
 <p>Menjelaskan syarat pH kritis pada ekstraksi cair-cair Bab 11. Sumber: Moffat et al., 2011.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Mengekstrak morfin pada pH sangat basa (`pH 12–13`) mengikuti protokol ekstraksi amfetamina.</p>
+<p>Mengekstrak morfin pada pH sangat basa (<code>pH 12–13</code>) mengikuti protokol ekstraksi amfetamina.</p>
 
 </details>
 
@@ -651,36 +653,36 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sebagian besar morfin urin (>80%) berada dalam bentuk terkonjugasi `morfin-3-glukuronida (M3G)` dan `morfin-6-glukuronida (M6G)`.</li>
-<li>Hidrolisis enzimatik (beta-glukuronidase, `pH 5–6,8`, `50–60 C`) lembut dan menjaga keutuhan `6-MAM`.</li>
-<li>Hidrolisis asam pekat (`HCl 120 C`) cepat namun menghancurkan `6-MAM` menjadi morfin.</li>
-<li>Pengukuran langsung `M3G/M6G` tanpa hidrolisis memungkinkan dilakukan pada `LC-MS/MS` modern.</li>
+<li>Pembentukan metabolit fase II morfin-3-glukuronida (M3G) dan morfin-6-glukuronida (M6G) di hati.</li>
+<li>Perbedaan polaritas dan distribusi M3G/M6G dalam darah dibanding urin.</li>
+<li>Alasan pelaporan morfin bebas vs morfin total dalam interpretasi toksikologi.</li>
+<li>Rujukan prosedur teknis hidrolisis enzimatik dan kontrol efisiensi M3G pada Subbab 11.C.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Hidrolisis enzimatik adalah reaksi pemutusan ikatan glikosidik pada metabolit konjugat urin untuk membebaskan senyawa induk guna meningkatkan efisiensi ekstraksi dan deteksi.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Total morfin: `M_total = M_bebas + M_terlepas_dari_M3G + M_terlepas_dari_M6G`.</p>
+<p>Proporsi konjugasi urin: <code>%Terkonjugasi = ((C_total - C_bebas) / C_total) x 100%</code>. Langkah teknis enzim, suhu, dan durasi inkubasi dibahas rinci pada Subbab 11.C.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel urin yang hanya menunjukkan `morfin bebas = 120 ng/mL` dapat melonjak menjadi `1.450 ng/mL` setelah inkubasi beta-glukuronidase.</p>
+<p>Sampel urin yang hanya menunjukkan <code>morfin bebas = 120 ng/mL</code> dapat melonjak menjadi <code>1.450 ng/mL</code> setelah inkubasi beta-glukuronidase. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas aktivitas biologis analgesik M6G secara klinis (Bidang 05).</p>
 
 <h4>Keterkaitan</h4>
-<p>Berhubungan langsung dengan preservasi penanda heroin `6-MAM` di Subbab 5.B. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Berhubungan langsung dengan preservasi penanda heroin <code>6-MAM</code> di Subbab 5.B. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Melakukan hidrolisis asam panas pada urin tersangka heroin sehingga menghancurkan bukti `6-MAM`.</p>
+<p>Melakukan hidrolisis asam panas pada urin tersangka heroin sehingga menghancurkan bukti <code>6-MAM</code>.</p>
 
 </details>
 
 <details>
 <summary><h3>C. Interpretasi Rasio Morfin terhadap Kodein dan Konsumsi Biji Poppy</h3></summary>
 
-<p><strong>Brief:</strong> Menetapkan kriteria analitik rasio `M/C` untuk membedakan penggunaan heroin, obat batuk kodein, serta konsumsi makanan berbiji poppy (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menetapkan kriteria analitik rasio <code>M/C</code> untuk membedakan penggunaan heroin, obat batuk kodein, serta konsumsi makanan berbiji poppy (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu membaca profil rasio morfin dan kodein guna mencegah tuduhan penyalahgunaan yang keliru.</p>
@@ -688,19 +690,19 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Biji poppy (*poppy seed*) alami dapat mengandung residu renik morfin dan kodein dari getah opium.</li>
-<li>Konsumsi kodein resep menghasilkan `kodein > morfin` (pada fase awal-menengah).</li>
-<li>Konsumsi heroin menghasilkan `morfin >> kodein` disertai kemungkinan ditemukannya `6-MAM`.</li>
-<li>Peningkatan ambang cut-off opioid urin menjadi `2.000 ng/mL` untuk mengurangi kasus biji poppy.</li>
+<li>Konsumsi kodein resep menghasilkan <code>kodein > morfin</code> (pada fase awal-menengah).</li>
+<li>Konsumsi heroin menghasilkan <code>morfin >> kodein</code> disertai kemungkinan ditemukannya <code>6-MAM</code>.</li>
+<li>Peningkatan ambang cut-off opioid urin menjadi <code>2.000 ng/mL</code> untuk mengurangi kasus biji poppy.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Rasio morfin terhadap kodein (`M/C`) membantu memisahkan sumber paparan opioid alami dari konsumsi obat resep atau heroin terlarang.</p>
+<p>Rasio morfin terhadap kodein (<code>M/C</code>) membantu memisahkan sumber paparan opioid alami dari konsumsi obat resep atau heroin terlarang.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Indikator arah: `C_morfin / C_kodein > 1` (dan `morfin > 2.000 ng/mL`) mengarah kuat ke morfin/heroin; `< 1` mengarah ke kodein.</p>
+<p>Indikator arah: <code>C_morfin / C_kodein > 1</code> (dan <code>morfin > 2.000 ng/mL</code>) mengarah kuat ke morfin/heroin; <code>< 1</code> mengarah ke kodein.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin dengan `kodein = 3.500 ng/mL` dan `morfin = 450 ng/mL` (`M/C = 0,13`) sesuai dengan penggunaan obat batuk resep kodein.</p>
+<p>Urin dengan <code>kodein = 3.500 ng/mL</code> dan <code>morfin = 450 ng/mL</code> (<code>M/C = 0,13</code>) sesuai dengan penggunaan obat batuk resep kodein. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penentuan dosis obat antitusif klinis (Bidang 05).</p>
@@ -709,7 +711,7 @@
 <p>Mendukung verifikasi kasus tempat kerja pada Bab 17. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Menuduh konsumsi heroin hanya karena adanya morfin `350 ng/mL` pada urin tanpa memeriksa kodein atau `6-MAM`.</p>
+<p>Menuduh konsumsi heroin hanya karena adanya morfin <code>350 ng/mL</code> pada urin tanpa memeriksa kodein atau <code>6-MAM</code>.</p>
 
 </details>
 
@@ -723,9 +725,9 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pembentukan `hidromorfon` renik sebagai metabolit minor morfin pada pemakai kronis dosis tinggi.</li>
-<li>Pembentukan `norkodein` dan `normorfin` melalui CYP3A4.</li>
-<li>Kemiripan massa eksak antara morfin dan hidromorfon (`Mr 285,3`) yang menuntut pemisahan kromatografi tajam.</li>
+<li>Pembentukan <code>hidromorfon</code> renik sebagai metabolit minor morfin pada pemakai kronis dosis tinggi.</li>
+<li>Pembentukan <code>norkodein</code> dan <code>normorfin</code> melalui CYP3A4.</li>
+<li>Kemiripan massa eksak antara morfin dan hidromorfon (<code>Mr 285,3</code>) yang menuntut pemisahan kromatografi tajam.</li>
 <li>Pemisahan wajib isomer konstitusional pada kolom C18 atau bifénil.</li>
 </ul>
 
@@ -733,10 +735,10 @@
 <p>Isobar/isomer konstitusional seperti morfin dan hidromorfon memiliki massa molekul tepat sama sehingga hanya dapat dibedakan secara pasti oleh waktu retensi dan ion fragmen unik.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Verifikasi pemisahan kromatografi: resolusi puncak `Rs = 2 x (tR2 - tR1) / (w1 + w2) >= 1,5`.</p>
+<p>Verifikasi pemisahan kromatografi: resolusi puncak <code>Rs = 2 x (tR2 - tR1) / (w1 + w2) >= 1,5</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika morfin terelusi pada `3,2 min` dan hidromorfon pada `4,1 min` dengan lebar puncak rata-rata `0,3 min`, maka `Rs = 6,0` (bebas tumpang tindih).</p>
+<p>Jika morfin terelusi pada <code>3,2 min</code> dan hidromorfon pada <code>4,1 min</code> dengan lebar puncak rata-rata <code>0,3 min</code>, maka <code>Rs = 2(4,1 - 3,2) / (0,3 + 0,3) = 1,8 / 0,6 = 3,0</code> (bebas tumpang tindih). Latihan: hitung resolusi <code>Rs</code> bila <code>tR1 = 3,2 min</code>, <code>tR2 = 4,1 min</code>, dan lebar puncak masing-masing <code>0,15 min</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kinetika variasi genetik CYP2D6 pasien rumah sakit (Bidang 05).</p>
@@ -745,23 +747,23 @@
 <p>Menunjang validasi selektivitas LC-MS/MS pada Bab 15. Sumber: Moffat et al., 2011.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Menganggap seluruh sinyal `m/z 286` pada metode LC-MS/MS cepat pasti berasal dari morfin.</p>
+<p>Menganggap seluruh sinyal <code>m/z 286</code> pada metode LC-MS/MS cepat pasti berasal dari morfin.</p>
 
 </details>
 
 <details>
 <summary><h3>E. Derivatisasi Sililasi (BSTFA) untuk GC-MS Morfin dan Kodein</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan langkah konversi gugus hidroksil (`-OH`) menjadi trimetilsilil (TMS) menggunakan BSTFA+1%TMCS agar morfin tajam di GC-MS (Moffat et al., 2011; Skoog et al., 2018).</p>
+<p><strong>Brief:</strong> Menguraikan langkah konversi gugus hidroksil (<code>-OH</code>) menjadi trimetilsilil (TMS) menggunakan BSTFA+1%TMCS agar morfin tajam di GC-MS (Moffat et al., 2011; Skoog et al., 2018).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu menjelaskan mengapa morfin tanpa sililasi sulit diukur pada GC-MS tingkat rendah.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Dua gugus `-OH` polar pada morfin menyebabkan adsorpsi kuat di kolom GC dan degradasi puncak.</li>
-<li>Pereaksi `BSTFA + 1% TMCS` menggantikan hidrogen aktif dengan gugus TMS menghasilkan `morfin-diTMS`.</li>
-<li>Ion diagnostik `morfin-diTMS`: `m/z 429` (ion molekul kuat), `414`, `401`.</li>
+<li>Dua gugus <code>-OH</code> polar pada morfin menyebabkan adsorpsi kuat di kolom GC dan degradasi puncak.</li>
+<li>Pereaksi <code>BSTFA + 1% TMCS</code> menggantikan hidrogen aktif dengan gugus TMS menghasilkan <code>morfin-diTMS</code>.</li>
+<li>Ion diagnostik <code>morfin-diTMS</code>: <code>m/z 429</code> (ion molekul kuat), <code>414</code>, <code>401</code>.</li>
 <li>Pengendalian bebas air mutlak agar pereaksi sililasi tidak terurai.</li>
 </ul>
 
@@ -769,10 +771,10 @@
 <p>Sililasi TMS mengubah gugus hidroksil polar menjadi eter silil non-polar bervolatilitas tinggi yang tahan panas dan menghasilkan ion massa tinggi diagnostik.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pertambahan massa setiap gugus TMS adalah `+72 Da`: morfin (`Mr 285`) + `2 x 72` = `morfin-diTMS` (`Mr 429`).</p>
+<p>Pertambahan massa setiap gugus TMS adalah <code>+72 Da</code>: morfin (<code>Mr 285</code>) + <code>2 x 72</code> = <code>morfin-diTMS</code> (<code>Mr 429</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Reaksi pada `70 C` selama `20 menit` mengonversi morfin, kodein (`m/z 371`), dan `6-MAM` (`m/z 399`) secara simultan untuk injeksi GC-MS.</p>
+<p>Reaksi pada <code>70 C</code> selama <code>20 menit</code> mengonversi morfin, kodein (<code>m/z 371</code>), dan <code>6-MAM</code> (<code>m/z 399</code>) secara simultan untuk injeksi GC-MS. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik sintesis pereaksi organosilikon.</p>
@@ -790,7 +792,7 @@
 <details>
 <summary><h2>Bab 5: Heroin (Diasetilmorfin) dan Penanda Definitif 6-MAM</h2></summary>
 
-**Catatan:** Bab ini mengulas hidrolisis cepat heroin menjadi 6-asetilmorfin (6-MAM) sebagai bukti tunggal paling sah atas penggunaan heroin.
+<p><strong>Catatan:</strong> Bab ini mengulas hidrolisis cepat heroin menjadi 6-asetilmorfin (6-MAM) sebagai bukti tunggal paling sah atas penggunaan heroin.</p>
 
 <details>
 <summary><h3>A. Hidrolisis Cepat Heroin Menjadi 6-MAM dan Morfin</h3></summary>
@@ -802,56 +804,56 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Heroin (diasetilmorfin) dihidrolisis oleh esterase darah menjadi `6-asetilmorfin (6-MAM)` dalam waktu paruh 2–6 menit.</li>
-<li>Hidrolisis lanjutan `6-MAM` menjadi morfin berlangsung lebih lambat (`t1/2 ~ 20–40 menit`).</li>
-<li>Kebutuhan mutlak penggunaan tabung pengawet `NaF` untuk menghambat hidrolisis *in vitro* pada sampel darah.</li>
+<li>Heroin (diasetilmorfin) dihidrolisis oleh esterase darah menjadi <code>6-asetilmorfin (6-MAM)</code> dalam waktu paruh 2–6 menit.</li>
+<li>Hidrolisis lanjutan <code>6-MAM</code> menjadi morfin berlangsung lebih lambat (<code>t1/2 ~ 20–40 menit</code>).</li>
+<li>Kebutuhan mutlak penggunaan tabung pengawet <code>NaF</code> untuk menghambat hidrolisis *in vitro* pada sampel darah.</li>
 <li>Penyimpanan sampel dingin/beku segera setelah koleksi.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Hidrolisis ester diasetilmorfin menyebabkan `6-MAM` menjadi penanda unik karena kodein atau morfin alami tidak dapat membentuk `6-MAM` di dalam tubuh manusia.</p>
+<p>Hidrolisis ester diasetilmorfin menyebabkan <code>6-MAM</code> menjadi penanda unik karena kodein atau morfin alami tidak dapat membentuk <code>6-MAM</code> di dalam tubuh manusia.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Skema hidrolisis bertahap: `Heroin (t1/2 ~ 3 menit) -> 6-MAM (t1/2 ~ 30 menit) -> Morfin`.</p>
+<p>Skema hidrolisis bertahap: <code>Heroin (t1/2 ~ 3 menit) -> 6-MAM (t1/2 ~ 30 menit) -> Morfin</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada darah korban yang disimpan tanpa `NaF` di suhu ruang selama 24 jam, seluruh sisa heroin dan sebagian besar `6-MAM` akan berubah menjadi morfin.</p>
+<p>Pada darah korban yang disimpan tanpa <code>NaF</code> di suhu ruang selama 24 jam, seluruh sisa heroin dan sebagian besar <code>6-MAM</code> akan berubah menjadi morfin. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas gejala depresi pernapasan klinis pasien overdosis (Bidang 05).</p>
 
 <h4>Keterkaitan</h4>
-<p>Menegaskan pentingnya tabung `NaF/K-oksalat` pada koleksi darah Bab 10. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Menegaskan pentingnya tabung <code>NaF/K-oksalat</code> pada koleksi darah Bab 10. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Menunda pembekuan spesimen urin/darah tersangka heroin sehingga bukti `6-MAM` hilang terhidrolisis.</p>
+<p>Menunda pembekuan spesimen urin/darah tersangka heroin sehingga bukti <code>6-MAM</code> hilang terhidrolisis.</p>
 
 </details>
 
 <details>
 <summary><h3>B. Peran 6-MAM sebagai Bukti Forensik Tunggal Heroin</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan jendela deteksi singkat `6-MAM` serta ambang batas konfirmasi `10 ng/mL` dalam pengujian urin tempat kerja dan forensik (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menguraikan jendela deteksi singkat <code>6-MAM</code> serta ambang batas konfirmasi <code>10 ng/mL</code> dalam pengujian urin tempat kerja dan forensik (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu membedakan makna positif `6-MAM` terhadap rasio morfin tinggi tanpa `6-MAM`.</p>
+<p>Mahasiswa mampu membedakan makna positif <code>6-MAM</code> terhadap rasio morfin tinggi tanpa <code>6-MAM</code>.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Jendela deteksi `6-MAM` urin umumnya singkat (`~8–24 jam` pasca-konsumsi).</li>
-<li>Ambang konfirmasi SAMHSA/tempat kerja untuk `6-MAM` urin: `10 ng/mL`.</li>
-<li>Pada sampel darah forensik, keberadaan `6-MAM` menunjukkan kematian terjadi cepat pasca-injeksi.</li>
-<li>Penggunaan cairan vitreus mata karena lebih stabil melindungi `6-MAM` dari hidrolisis pascakematian.</li>
+<li>Jendela deteksi <code>6-MAM</code> urin umumnya singkat (<code>~8–24 jam</code> pasca-konsumsi).</li>
+<li>Ambang konfirmasi SAMHSA/tempat kerja untuk <code>6-MAM</code> urin: <code>10 ng/mL</code>.</li>
+<li>Pada sampel darah forensik, keberadaan <code>6-MAM</code> menunjukkan kematian terjadi cepat pasca-injeksi.</li>
+<li>Penggunaan cairan vitreus mata karena lebih stabil melindungi <code>6-MAM</code> dari hidrolisis pascakematian.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`6-MAM` (6-monoasetilmorfin) adalah bukti patognomonik kimiawi atas penggunaan heroin yang menyingkirkan kemungkinan asal biji poppy atau kodein.</p>
+<p><code>6-MAM</code> (6-monoasetilmorfin) adalah bukti patognomonik kimiawi atas penggunaan heroin yang menyingkirkan kemungkinan asal biji poppy atau kodein.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada kasus dugaan heroin, jika `6-MAM >= 10 ng/mL` dan `morfin >= 2.000 ng/mL`, kesimpulan konfirmasi adalah **positif heroin**.</p>
+<p>Pada kasus dugaan heroin, jika <code>6-MAM >= 10 ng/mL</code> dan <code>morfin >= 2.000 ng/mL</code>, kesimpulan konfirmasi adalah **positif heroin**.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika cairan vitreus menunjukkan `6-MAM = 15 ng/mL` sementara darah jantung sudah negatif, bukti cairan vitreus tetap sah mengonfirmasi heroin.</p>
+<p>Jika cairan vitreus menunjukkan <code>6-MAM = 15 ng/mL</code> sementara darah jantung sudah negatif, bukti cairan vitreus tetap sah mengonfirmasi heroin. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik otopsi medis forensik (dibahas sekilas di Buku 31).</p>
@@ -860,7 +862,7 @@
 <p>Berhubungan langsung dengan preservasi sampel pada Subbab 4.B. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Menyatakan bukan kasus heroin semata karena `6-MAM` sudah tidak terdeteksi padahal jarak kejadian dan pengambilan urin >36 jam.</p>
+<p>Menyatakan bukan kasus heroin semata karena <code>6-MAM</code> sudah tidak terdeteksi padahal jarak kejadian dan pengambilan urin >36 jam.</p>
 
 </details>
 
@@ -870,24 +872,24 @@
 <p><strong>Brief:</strong> Mengenali penanda alkaloid minor penyerta heroin jalanan untuk membedakan heroin ilegal dari morfin farmasi murni (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa memahami nilai konfirmatif `asetilkodein` saat `6-MAM` sudah tidak terdeteksi.</p>
+<p>Mahasiswa memahami nilai konfirmatif <code>asetilkodein</code> saat <code>6-MAM</code> sudah tidak terdeteksi.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
 <li>Asetilkodein terbentuk saat asetilasi getah opium mentah yang mengandung kodein alami.</li>
 <li>Papaverin dan noskapin kerap terbawa dalam heroin ilegal dari sumber geologis tertentu.</li>
-<li>Deteksi bersama dengan metode `LC-MS/MS` ultra-sensitif.</li>
+<li>Deteksi bersama dengan metode <code>LC-MS/MS</code> ultra-sensitif.</li>
 <li>Tidak adanya asetilkodein/noskapin pada produk morfin atau diamorfin farmasi murni.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Asetilkodein` adalah produk samping asetilasi heroin jalanan yang berfungsi sebagai penanda pendukung konsumsi heroin gelap.</p>
+<p><code>Asetilkodein</code> adalah produk samping asetilasi heroin jalanan yang berfungsi sebagai penanda pendukung konsumsi heroin gelap.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kehadiran pasangan `6-MAM + asetilkodein + rasio M/C > 1` memperkuat kepastian pembuktian forensik.</p>
+<p>Kehadiran pasangan <code>6-MAM + asetilkodein + rasio M/C > 1</code> memperkuat kepastian pembuktian forensik.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada uji rambut pengguna kronis, deteksi simultan `6-MAM` dan `asetilkodein` membantu menyingkirkan kemungkinan paparan farmasi.</p>
+<p>Pada uji rambut pengguna kronis, deteksi simultan <code>6-MAM</code> dan <code>asetilkodein</code> membantu menyingkirkan kemungkinan paparan farmasi. Hitungan: bila kadar 6-MAM urin turun 40% dari <code>25 ng/mL</code> akibat penyimpanan hangat, tersisa <code>15 ng/mL</code>. Latihan: apakah masih di atas cut-off <code>10 ng/mL</code>?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemetaan geopolitik jalur peredaran opium dunia.</p>
@@ -906,24 +908,24 @@
 <p><strong>Brief:</strong> Mengkaji bahaya modern pencampuran heroin jalanan dengan fentanil berpotensi tinggi serta tantangan batas deteksi sub-ng/mL (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu menjelaskan mengapa uji immunoassay heroin biasa gagal mendeteksi fentanil dan perlunya metode `LC-MS/MS` khusus.</p>
+<p>Mahasiswa mampu menjelaskan mengapa uji immunoassay heroin biasa gagal mendeteksi fentanil dan perlunya metode <code>LC-MS/MS</code> khusus.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Potensi fentanil jauh lebih kuat dibanding heroin sehingga kadar darah fatal sering berada di bawah `5–10 ng/mL`.</li>
+<li>Potensi fentanil jauh lebih kuat dibanding heroin sehingga kadar darah fatal sering berada di bawah <code>5–10 ng/mL</code>.</li>
 <li>Kegagalan total strip opiat klasik untuk bereaksi dengan struktur fentanil sintetik.</li>
 <li>Pentingnya menyertakan panel fentanil dan norfentanil dalam uji forensik kematian overdosis.</li>
 <li>Protokol kewaspadaan APD sarung tangan ganda saat menangani barang bukti serbuk putih tak dikenal.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Pencampuran heroin dengan fentanil menuntut instrumen berkemampuan deteksi ultra-renik (`LOQ <= 0,5 ng/mL`) guna mencegah kegagalan identifikasi penyebab kematian.</p>
+<p>Pencampuran heroin dengan fentanil menuntut instrumen berkemampuan deteksi ultra-renik (<code>LOQ <= 0,5 ng/mL</code>) guna mencegah kegagalan identifikasi penyebab kematian.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perbandingan ambang fatal tipikal: morfin darah `~200–1.000 ng/mL` versus fentanil darah `~3–30 ng/mL`.</p>
+<p>Perbandingan ambang fatal tipikal: morfin darah <code>~200–1.000 ng/mL</code> versus fentanil darah <code>~3–30 ng/mL</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel darah overdosis yang hanya menunjukkan morfin `80 ng/mL` (tampak rendah) dapat ternyata menyimpan fentanil `12 ng/mL` yang menjadi penyebab fatal utama.</p>
+<p>Sampel darah overdosis yang hanya menunjukkan morfin <code>80 ng/mL</code> (tampak rendah) dapat ternyata menyimpan fentanil <code>12 ng/mL</code> yang menjadi penyebab fatal utama. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak menguraikan mekanisme depresi pernapasan reseptor mu-opioid (Bidang 05).</p>
@@ -939,27 +941,27 @@
 <details>
 <summary><h3>E. Optimasi Kuantifikasi 6-MAM dengan GC-MS dan LC-MS/MS</h3></summary>
 
-<p><strong>Brief:</strong> Menentukan pilihan instrumen, standar internal `6-MAM-d3`/`d6`, dan ion konfirmasi guna menjamin presisi di dekat ambang `10 ng/mL` (Moffat et al., 2011; Skoog et al., 2018).</p>
+<p><strong>Brief:</strong> Menentukan pilihan instrumen, standar internal <code>6-MAM-d3</code>/<code>d6</code>, dan ion konfirmasi guna menjamin presisi di dekat ambang <code>10 ng/mL</code> (Moffat et al., 2011; Skoog et al., 2018).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu menetapkan transisi MRM atau ion derivat TMS terbaik untuk pengukuran bebas gangguan `6-MAM`.</p>
+<p>Mahasiswa mampu menetapkan transisi MRM atau ion derivat TMS terbaik untuk pengukuran bebas gangguan <code>6-MAM</code>.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pada `LC-MS/MS` ESI+: `6-MAM` (`m/z 328 -> 165`, `211`) tanpa perlu derivatisasi.</li>
-<li>Pada `GC-MS` derivat TMS: `m/z 399`, `340`, `287`.</li>
+<li>Pada <code>LC-MS/MS</code> ESI+: <code>6-MAM</code> (<code>m/z 328 -> 165</code>, <code>211</code>) tanpa perlu derivatisasi.</li>
+<li>Pada <code>GC-MS</code> derivat TMS: <code>m/z 399</code>, <code>340</code>, <code>287</code>.</li>
 <li>Pemisahan wajib dari asetilkodein dan morfin menggunakan gradien elusi C18.</li>
-<li>Verifikasi tidak adanya hidrolisis balik `6-MAM` selama proses preparasi SPE.</li>
+<li>Verifikasi tidak adanya hidrolisis balik <code>6-MAM</code> selama proses preparasi SPE.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Penggunaan standar internal `6-MAM-d6` memastikan bahwa setiap sedikit hidrolisis atau kehilangan saat SPE terkoreksi secara akurat.</p>
+<p>Penggunaan standar internal <code>6-MAM-d6</code> memastikan bahwa setiap sedikit hidrolisis atau kehilangan saat SPE terkoreksi secara akurat.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Batas konfirmasi `LOQ <= 2–5 ng/mL` wajib divalidasi untuk menjamin keandalan keputusan di dekat cut-off `10 ng/mL`.</p>
+<p>Batas konfirmasi <code>LOQ <= 2–5 ng/mL</code> wajib divalidasi untuk menjamin keandalan keputusan di dekat cut-off <code>10 ng/mL</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan injeksi langsung urin terencerkan atau SPE basa ringan, `LC-MS/MS` mencapai `LOQ = 1,0 ng/mL` untuk `6-MAM` dalam <5 menit.</p>
+<p>Dengan injeksi langsung urin terencerkan atau SPE basa ringan, <code>LC-MS/MS</code> mencapai <code>LOQ = 1,0 ng/mL</code> untuk <code>6-MAM</code> dalam <5 menit. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik desain mekanis autosampler LC.</p>
@@ -968,7 +970,7 @@
 <p>Menghubungkan teori instrumen Bab 13 dan 14. Sumber: Moffat et al., 2011; Skoog et al., 2018.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Mengukur `6-MAM` memakai metode GC-MS suhu injektor terlalu panas yang mendorong hidrolisis termal.</p>
+<p>Mengukur <code>6-MAM</code> memakai metode GC-MS suhu injektor terlalu panas yang mendorong hidrolisis termal.</p>
 
 </details>
 
@@ -977,32 +979,32 @@
 <details>
 <summary><h2>Bab 6: Opioid Sintetik: Fentanil, Tramadol, Metadon, dan Oksikodon</h2></summary>
 
-**Catatan:** Bab ini membahas opioid semi-sintetik dan sintetik non-morfin yang luput dari deteksi immunoassay opiat klasik.
+<p><strong>Catatan:</strong> Bab ini membahas opioid semi-sintetik dan sintetik non-morfin yang luput dari deteksi immunoassay opiat klasik.</p>
 
 <details>
 <summary><h3>A. Fentanil dan Analognya (Norfentanil, Karfentanil, Asetilfentanil)</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan struktur piperidin fentanil, metabolit penanda `norfentanil`, dan batas deteksi ekstrem sub-ng/mL (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menguraikan struktur piperidin fentanil, metabolit penanda <code>norfentanil</code>, dan batas deteksi ekstrem sub-ng/mL (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa dapat mengidentifikasi tantangan analisis analog fentanil yang hanya berbeda sedikit pada gugus asil atau alkil.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Metabolisme utama N-dealkilasi membentuk `norfentanil` yang menjadi penanda paling tahan lama dalam urin.</li>
+<li>Metabolisme utama N-dealkilasi membentuk <code>norfentanil</code> yang menjadi penanda paling tahan lama dalam urin.</li>
 <li>Keberadaan ratusan analog fentanil desainer dengan pergeseran massa sangat tipis.</li>
-<li>Kebutuhan `LC-MS/MS` atau `LC-HRMS` karena konsentrasi aktif di darah sangat rendah (`ng/mL` hingga `pg/mL`).</li>
+<li>Kebutuhan <code>LC-MS/MS</code> atau <code>LC-HRMS</code> karena konsentrasi aktif di darah sangat rendah (<code>ng/mL</code> hingga <code>pg/mL</code>).</li>
 <li>Keselamatan kerja laboratorium saat menimbang standar serbuk fentanil.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Norfentanil` adalah metabolit utama hasil N-dealkilasi fentanil yang umumnya memiliki konsentrasi urin jauh lebih tinggi daripada senyawa induknya.</p>
+<p><code>Norfentanil</code> adalah metabolit utama hasil N-dealkilasi fentanil yang umumnya memiliki konsentrasi urin jauh lebih tinggi daripada senyawa induknya.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada `LC-MS/MS` ESI+: fentanil (`m/z 337 -> 188`, `105`) dan norfentanil (`m/z 233 -> 84`, `150`).</p>
+<p>Pada <code>LC-MS/MS</code> ESI+: fentanil (<code>m/z 337 -> 188</code>, <code>105</code>) dan norfentanil (<code>m/z 233 -> 84</code>, <code>150</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Rasio urin `norfentanil/fentanil` lazim berada di atas `1,0` pada pemakaian berjam-jam sebelum pengambilan sampel.</p>
+<p>Rasio urin <code>norfentanil/fentanil</code> lazim berada di atas <code>1,0</code> pada pemakaian berjam-jam sebelum pengambilan sampel. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas farmakodinamika klinis fentanil anestesi (Bidang 05).</p>
@@ -1018,27 +1020,27 @@
 <details>
 <summary><h3>B. Metadon dan Metabolit EDDP dalam Pengawasan Program Terapi</h3></summary>
 
-<p><strong>Brief:</strong> Menjelaskan kimia metadon, sifat lipofiliknya, dan penggunaan metabolit `EDDP` untuk memverifikasi kepatuhan konsumsi versus manipulasi urin (Levine & Kerrigan, 2020; Moffat et al., 2011).</p>
+<p><strong>Brief:</strong> Menjelaskan kimia metadon, sifat lipofiliknya, dan penggunaan metabolit <code>EDDP</code> untuk memverifikasi kepatuhan konsumsi versus manipulasi urin (Levine & Kerrigan, 2020; Moffat et al., 2011).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu menjelaskan mengapa sampel urin mengandung metadon tinggi tetapi `EDDP` nol dicurigai sebagai *spiking* langsung.</p>
+<p>Mahasiswa mampu menjelaskan mengapa sampel urin mengandung metadon tinggi tetapi <code>EDDP</code> nol dicurigai sebagai *spiking* langsung.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Metadon dimetabolisme menjadi `EDDP` (*2-ethylidene-1,5-dimethyl-3,3-diphenylpyrrolidine*) yang bersifat tidak aktif.</li>
+<li>Metadon dimetabolisme menjadi <code>EDDP</code> (*2-ethylidene-1,5-dimethyl-3,3-diphenylpyrrolidine*) yang bersifat tidak aktif.</li>
 <li>Pengukuran simultan metadon dan EDDP pada uji kepatuhan pasien maupun forensik.</li>
-<li>Kasus *spiking* langsung: pasien menambahkan tetes metadon ke dalam tabung urin -> metadon positif tinggi, `EDDP` negatif.</li>
+<li>Kasus *spiking* langsung: pasien menambahkan tetes metadon ke dalam tabung urin -> metadon positif tinggi, <code>EDDP</code> negatif.</li>
 <li>Perubahan waktu paruh metadon yang panjang sehingga mudah terdeteksi di urin.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`EDDP` adalah penanda biotransformasi wajib yang membuktikan bahwa metadon benar-benar telah melewati metabolisme hati pengguna.</p>
+<p><code>EDDP</code> adalah penanda biotransformasi wajib yang membuktikan bahwa metadon benar-benar telah melewati metabolisme hati pengguna.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kriteria kepatuhan konsumsi valid: `Metadon >= cut-off` DAN `EDDP >= cut-off` (lazim `100–300 ng/mL`).</p>
+<p>Kriteria kepatuhan konsumsi valid: <code>Metadon >= cut-off</code> DAN <code>EDDP >= cut-off</code> (lazim <code>100–300 ng/mL</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin dengan `metadon = 1.500 ng/mL` dan `EDDP < 10 ng/mL` mengindikasikan manipulasi pencampuran obat langsung ke cangkir sampel.</p>
+<p>Urin dengan <code>metadon = 1.500 ng/mL</code> dan <code>EDDP < 10 ng/mL</code> mengindikasikan manipulasi pencampuran obat langsung ke cangkir sampel. Hitungan: metadon <code>400 ng/mL</code> dan EDDP <code>200 ng/mL</code> memberi rasio <code>0,50</code>. Latihan: tafsirkan bila EDDP <code>0 ng/mL</code> namun metadon <code>900 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas protokol medis terapi substitusi metadon (Bidang 05).</p>
@@ -1054,7 +1056,7 @@
 <details>
 <summary><h3>C. Tramadol dan Metabolit O-Desmetiltramadol (ODT)</h3></summary>
 
-<p><strong>Brief:</strong> Menelaah sifat kimia tramadol, metabolit aktif `ODT`, dan peningkatan temuan penyalahgunaan tablet tramadol di Indonesia (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menelaah sifat kimia tramadol, metabolit aktif <code>ODT</code>, dan peningkatan temuan penyalahgunaan tablet tramadol di Indonesia (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa dapat memilih metode GC-MS/LC-MS/MS untuk membedakan tramadol dari analit berstruktur mirip.</p>
@@ -1062,19 +1064,19 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Tramadol merupakan opioid atipikal sintetik yang sering disalahgunakan bersama obat lain.</li>
-<li>Metabolit utama: `O-desmetiltramadol (ODT)` dan `N-desmetiltramadol (NDT)`.</li>
+<li>Metabolit utama: <code>O-desmetiltramadol (ODT)</code> dan <code>N-desmetiltramadol (NDT)</code>.</li>
 <li>Ketiadaan deteksi pada strip opiat klasik karena struktur sikloheksanolnya berbeda dari morfin.</li>
-<li>Pentingnya pengujian simultan `tramadol` dan `ODT` pada darah maupun urin.</li>
+<li>Pentingnya pengujian simultan <code>tramadol</code> dan <code>ODT</code> pada darah maupun urin.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`O-desmetiltramadol` adalah metabolit utama tramadol yang menjadi indikator konfirmasi aktif dalam spesimen biologis.</p>
+<p><code>O-desmetiltramadol</code> adalah metabolit utama tramadol yang menjadi indikator konfirmasi aktif dalam spesimen biologis.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada `LC-MS/MS` ESI+: tramadol (`m/z 264 -> 58`, `246`) dan ODT (`m/z 250 -> 58`).</p>
+<p>Pada <code>LC-MS/MS</code> ESI+: tramadol (<code>m/z 264 -> 58</code>, <code>246</code>) dan ODT (<code>m/z 250 -> 58</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Rasio `ODT/tramadol` yang sangat rendah pada sampel darah dapat mengindikasikan konsumsi overdosis akut baru beberapa saat sebelum kematian.</p>
+<p>Rasio <code>ODT/tramadol</code> yang sangat rendah pada sampel darah dapat mengindikasikan konsumsi overdosis akut baru beberapa saat sebelum kematian. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pedoman peresepan analgesik tramadol klinis (Bidang 05).</p>
@@ -1090,7 +1092,7 @@
 <details>
 <summary><h3>D. Oksikodon, Hidrokodon, dan Ketidaksensitifan Panel Opiat Lama</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan mengapa opioid semi-sintetik berbasis tebain (`oksikodon`, `oksimorfon`) memerlukan panel uji immunoassay tersendiri (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menguraikan mengapa opioid semi-sintetik berbasis tebain (<code>oksikodon</code>, <code>oksimorfon</code>) memerlukan panel uji immunoassay tersendiri (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu menjelaskan keterbatasan antibodi morfin dalam mengenali gugus 14-hidroksil pada oksikodon.</p>
@@ -1098,25 +1100,25 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Adanya gugus keton di posisi 6 dan hidroksil di posisi 14 pada oksikodon menurunkan reaktivitas silang panel opiat standar.</li>
-<li>Metabolisme oksikodon menghasilkan `noroksikodon` dan `oksimorfon`.</li>
+<li>Metabolisme oksikodon menghasilkan <code>noroksikodon</code> dan <code>oksimorfon</code>.</li>
 <li>Penambahan panel *expanded opiates* pada uji tempat kerja dan rumah sakit modern.</li>
-<li>Konfirmasi tepat menggunakan `LC-MS/MS`.</li>
+<li>Konfirmasi tepat menggunakan <code>LC-MS/MS</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Panel *expanded opiates* memperluas penapisan urin dari sekadar morfin/kodein menjadi termasuk oksikodon, hidrokodon, dan hidromorfon.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Persentase reaksi silang oksikodon pada strip opiat klasik kerap berada di bawah `<10–25%`.</p>
+<p>Persentase reaksi silang oksikodon pada strip opiat klasik kerap berada di bawah <code><10–25%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin berkadar oksikodon `600 ng/mL` bisa lolos negatif pada strip opiat klasik `300 ng/mL`, tetapi terdeteksi jelas pada panel oksikodon khusus.</p>
+<p>Urin berkadar oksikodon <code>600 ng/mL</code> bisa lolos negatif pada strip opiat klasik <code>300 ng/mL</code>, tetapi terdeteksi jelas pada panel oksikodon khusus. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas manajemen nyeri kronis ortopedi (Bidang 05).</p>
 
 <h4>Keterkaitan</h4>
-<p>Melengkapi pemahaman keterbatasan immunoassay pada Bab 12. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Mekanisme gagalnya antibodi morfin mendeteksi opioid sintetik dibahas rinci pada Subbab 12.D; konfirmasi multi-analit dibahas pada Bab 14. Sumber: Levine &amp; Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan pasien bebas seluruh opioid hanya dari tes cepat strip opiat klasik negatif.</p>
@@ -1126,27 +1128,27 @@
 <details>
 <summary><h3>E. Optimasi SPE Mixed-Mode (MCX) untuk Ekstraksi Multi-Opioid</h3></summary>
 
-<p><strong>Brief:</strong> Menjelaskan keuntungan kartrid penukar kation kuat fasa terbalik (`MCX`) untuk membersihkan ekstrak darah dan urin multi-opioid sekaligus (Moffat et al., 2011).</p>
+<p><strong>Brief:</strong> Menjelaskan keuntungan kartrid penukar kation kuat fasa terbalik (<code>MCX</code>) untuk membersihkan ekstrak darah dan urin multi-opioid sekaligus (Moffat et al., 2011).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa dapat menjalankan protokol pencucian metanol agresif tanpa menghilangkan analit opioid basa lemah.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Opioid terprotonasi pada kondisi asam (`pH 4–6`) terikat kuat lewat interaksi ionik dengan gugus sulfonat (`-SO3-`) sorben MCX.</li>
+<li>Opioid terprotonasi pada kondisi asam (<code>pH 4–6</code>) terikat kuat lewat interaksi ionik dengan gugus sulfonat (<code>-SO3-</code>) sorben MCX.</li>
 <li>Pencucian dengan metanol murni mampu membuang hampir seluruh lipid dan fosfolipid darah tanpa menggeser analit.</li>
-<li>Elusi menggunakan metanol mengandung `2–5% NH4OH` untuk menetralkan opioid sekaligus memutus ikatan ionik.</li>
-<li>Ekstrak akhir sangat bersih dengan efek matriks minimal pada `LC-MS/MS`.</li>
+<li>Elusi menggunakan metanol mengandung <code>2–5% NH4OH</code> untuk menetralkan opioid sekaligus memutus ikatan ionik.</li>
+<li>Ekstrak akhir sangat bersih dengan efek matriks minimal pada <code>LC-MS/MS</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`SPE mixed-mode` (MCX) menggabungkan retensi hidrofobik dan pertukaran kation kuat sehingga tahan pencucian pelarut organik murni.</p>
+<p><code>SPE mixed-mode</code> (MCX) menggabungkan retensi hidrofobik dan pertukaran kation kuat sehingga tahan pencucian pelarut organik murni.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pelepasan analit: `R-SO3-...NH3+-Opioid + NH4OH -> R-SO3-NH4+ + Opioid(netral) + H2O`.</p>
+<p>Pelepasan analit: <code>R-SO3-...NH3+-Opioid + NH4OH -> R-SO3-NH4+ + Opioid(netral) + H2O</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dibandingkan ekstraksi protein precipitation biasa, `MCX` mampu menekan supresi ion ESI fentanil dan oksikodon dari `-45%` menjadi `<10%`.</p>
+<p>Dibandingkan ekstraksi protein precipitation biasa, <code>MCX</code> mampu menekan supresi ion ESI fentanil dan oksikodon dari <code>-45%</code> menjadi <code><10%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas manufaktur silika resin penukar ion.</p>
@@ -1164,32 +1166,32 @@
 <details>
 <summary><h2>Bab 7: GHB, GBL, dan Obat Depresan dalam Kejahatan DFC</h2></summary>
 
-**Catatan:** Bab ini mengulas kimia gamma-hidroksibutirat (GHB), prekursornya GBL, tantangan kadar endogen alami, serta jendela deteksi ekstrem singkat.
+<p><strong>Catatan:</strong> Bab ini mengulas kimia gamma-hidroksibutirat (GHB), prekursornya GBL, tantangan kadar endogen alami, serta jendela deteksi ekstrem singkat.</p>
 
 <details>
 <summary><h3>A. Kimia GHB, Prekursor GBL, dan Interkonversi Berbasis pH</h3></summary>
 
-<p><strong>Brief:</strong> Menjelaskan kesetimbangan siklisasi antara asam `GHB` dan lakton `GBL` yang sangat bergantung pada nilai pH larutan (Levine & Kerrigan, 2020; Moffat et al., 2011).</p>
+<p><strong>Brief:</strong> Menjelaskan kesetimbangan siklisasi antara asam <code>GHB</code> dan lakton <code>GBL</code> yang sangat bergantung pada nilai pH larutan (Levine & Kerrigan, 2020; Moffat et al., 2011).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu mencegah interkonversi spontan `GHB <-> GBL` selama preparasi dan penyimpanan sampel.</p>
+<p>Mahasiswa mampu mencegah interkonversi spontan <code>GHB <-> GBL</code> selama preparasi dan penyimpanan sampel.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Dalam suasana asam kuat (`pH < 2`), GHB cepat menutup cincin menjadi `GBL` (*gamma-butyrolactone*).</li>
-<li>Dalam suasana basa (`pH > 10`), GBL terhidrolisis sempurna membuka cincin menjadi ion `GHB`.</li>
-<li>GBL dan `1,4-butanediol (1,4-BD)` berfungsi sebagai prekursor yang segera diubah tubuh menjadi GHB.</li>
+<li>Dalam suasana asam kuat (<code>pH < 2</code>), GHB cepat menutup cincin menjadi <code>GBL</code> (*gamma-butyrolactone*).</li>
+<li>Dalam suasana basa (<code>pH > 10</code>), GBL terhidrolisis sempurna membuka cincin menjadi ion <code>GHB</code>.</li>
+<li>GBL dan <code>1,4-butanediol (1,4-BD)</code> berfungsi sebagai prekursor yang segera diubah tubuh menjadi GHB.</li>
 <li>Kebutuhan kontrol pH netral selama penyimpanan spesimen.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`GHB` adalah asam lemak rantai pendek berwujud garam higroskopis, sedangkan `GBL` adalah ester siklik netral yang mudah menembus pelarut organik.</p>
+<p><code>GHB</code> adalah asam lemak rantai pendek berwujud garam higroskopis, sedangkan <code>GBL</code> adalah ester siklik netral yang mudah menembus pelarut organik.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kesetimbangan pH: `GHB (pH asam) <-> GBL + H2O`; `GBL + OH- -> GHB-`.</p>
+<p>Kesetimbangan pH: <code>GHB (pH asam) <-> GBL + H2O</code>; <code>GBL + OH- -> GHB-</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika sampel minuman atau urin ber-pH 1 disimpan pada suhu panas, fraksi `GHB` akan berubah sebagian menjadi `GBL` sehingga pengukuran GHB tunggal menjadi bias rendah.</p>
+<p>Jika sampel minuman atau urin ber-pH 1 disimpan pada suhu panas, fraksi <code>GHB</code> akan berubah sebagian menjadi <code>GBL</code> sehingga pengukuran GHB tunggal menjadi bias rendah. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penggunaan medis natrium oksibat pada gangguan tidur narkolepsi (Bidang 05).</p>
@@ -1213,19 +1215,19 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>GHB secara alami terdapat di dalam jaringan otak dan metabolisme tubuh dalam kadar rendah.</li>
-<li>Pembentukan *in vitro* GHB dapat melonjak tinggi dalam sampel darah postmortem akibat fermentasi mikroba bila tanpa pengawet `NaF`.</li>
-<li>Cut-off umum untuk dugaan paparan eksogen: darah hidup `>= 4–5 mg/L` (`ug/mL`), urin `>= 10 mg/L`.</li>
-<li>Pada darah postmortem, batas interpretasi jauh lebih konservatif (`>= 30–50 mg/L`) dengan pembanding cairan vitreus.</li>
+<li>Pembentukan *in vitro* GHB dapat melonjak tinggi dalam sampel darah postmortem akibat fermentasi mikroba bila tanpa pengawet <code>NaF</code>.</li>
+<li>Cut-off umum untuk dugaan paparan eksogen: darah hidup <code>>= 4–5 mg/L</code> (<code>ug/mL</code>), urin <code>>= 10 mg/L</code>.</li>
+<li>Pada darah postmortem, batas interpretasi jauh lebih konservatif (<code>>= 30–50 mg/L</code>) dengan pembanding cairan vitreus.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Cut-off GHB sengaja ditetapkan jauh di atas kadar fisiologis normal guna mencegah tuduhan keliru akibat variasi endogen atau dekomposisi sampel.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perbandingan matriks: `GHB_urin >= 10 mg/L` mendukung paparan eksogen apabila pengambilan `<12 jam` pasca-kejadian.</p>
+<p>Perbandingan matriks: <code>GHB_urin >= 10 mg/L</code> mendukung paparan eksogen apabila pengambilan <code><12 jam</code> pasca-kejadian.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel darah postmortem tanpa NaF menunjukkan `22 mg/L` GHB sementara cairan vitreus `<2 mg/L`, mengindikasikan pembentukan artefak pascakematian.</p>
+<p>Sampel darah postmortem tanpa NaF menunjukkan <code>22 mg/L</code> GHB sementara cairan vitreus <code><2 mg/L</code>, mengindikasikan pembentukan artefak pascakematian. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tatalaksana rawat inap pasien koma GHB (Bidang 05).</p>
@@ -1234,22 +1236,22 @@
 <p>Menghubungkan koleksi cepat kasus DFC pada Subbab 16.B. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Menyatakan seseorang dibius GHB berdasarkan kadar urin `3 mg/L` di bawah ambang `10 mg/L`.</p>
+<p>Menyatakan seseorang dibius GHB berdasarkan kadar urin <code>3 mg/L</code> di bawah ambang <code>10 mg/L</code>.</p>
 
 </details>
 
 <details>
 <summary><h3>C. Jendela Deteksi Ekstrem Singkat dan Manajemen Waktu Sampling</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan eliminasi super cepat GHB (`t1/2 ~ 30–60 menit`) yang menyebabkan jendela deteksi hanya hitungan jam (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menguraikan eliminasi super cepat GHB (<code>t1/2 ~ 30–60 menit</code>) yang menyebabkan jendela deteksi hanya hitungan jam (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat menjelaskan mengapa pengumpulan urin segera (`<12 jam`) dan darah (`<8 jam`) mutlak krusial pada kasus DFC.</p>
+<p>Mahasiswa dapat menjelaskan mengapa pengumpulan urin segera (<code><12 jam</code>) dan darah (<code><8 jam</code>) mutlak krusial pada kasus DFC.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
 <li>GHB dibersihkan dengan sangat cepat menjadi CO2 dan air melalui siklus asam sitrat.</li>
-<li>Jendela deteksi darah umumnya hanya `4–8 jam`, dan urin `8–12 jam`.</li>
+<li>Jendela deteksi darah umumnya hanya <code>4–8 jam</code>, dan urin <code>8–12 jam</code>.</li>
 <li>Keterlambatan pelaporan korban DFC (>24 jam) sering membuat urin sudah kembali ke rentang endogen normal.</li>
 <li>Pemanfaatan pengujian segmen rambut sebagai upaya akhir apabila kejadian sudah lewat berminggu-minggu.</li>
 </ul>
@@ -1258,10 +1260,10 @@
 <p>Eliminasi cepat GHB menjadikan faktor kecepatan waktu pengumpulan sampel sebagai penentu utama keberhasilan pembuktian kasus DFC.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kinetika penurunan: jika puncak darah `60 mg/L` dengan `t1/2 = 45 menit`, dalam `4 jam` (5,3 waktu paruh) kadar turun menjadi `~1,5 mg/L` (di bawah cut-off).</p>
+<p>Kinetika penurunan: jika puncak darah <code>60 mg/L</code> dengan <code>t1/2 = 45 menit</code>, dalam <code>4 jam</code> (5,3 waktu paruh) kadar turun menjadi <code>~1,5 mg/L</code> (di bawah cut-off).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Korban yang melapor 18 jam pasca-kejadian kemungkinan besar menghasilkan nilai urin GHB negatif meskipun benar-benar terpapar.</p>
+<p>Korban yang melapor 18 jam pasca-kejadian kemungkinan besar menghasilkan nilai urin GHB negatif meskipun benar-benar terpapar. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas aspek konseling psikologis korban kekerasan seksual.</p>
@@ -1280,24 +1282,24 @@
 <p><strong>Brief:</strong> Menjelaskan mengapa GHB hampir tidak tersedia pada panel strip immunoassay cepat sehingga membutuhkan pengujian instrumental terarah (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu memilih pendekatan analisis GHB langsung via `LC-MS/MS` maupun derivatisasi `BSTFA` pada `GC-MS`.</p>
+<p>Mahasiswa mampu memilih pendekatan analisis GHB langsung via <code>LC-MS/MS</code> maupun derivatisasi <code>BSTFA</code> pada <code>GC-MS</code>.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ukuran molekul GHB yang sangat kecil (`Mr 104`) menyulitkan pembentukan antibodi spesifik untuk strip immunoassay.</li>
+<li>Ukuran molekul GHB yang sangat kecil (<code>Mr 104</code>) menyulitkan pembentukan antibodi spesifik untuk strip immunoassay.</li>
 <li>Risiko terlewatnya kasus DFC apabila laboratorium hanya mengandalkan skrining panel obat rutin.</li>
-<li>Analisis `LC-MS/MS` mode `ESI-` (`m/z 103 -> 85`, `57`) langsung setelah pengenceran/protein precipitation.</li>
-<li>Alternatif `GC-MS` dengan derivatisasi `BSTFA` membentuk `GHB-diTMS` (`m/z 233`, `204`, `147`).</li>
+<li>Analisis <code>LC-MS/MS</code> mode <code>ESI-</code> (<code>m/z 103 -> 85</code>, <code>57</code>) langsung setelah pengenceran/protein precipitation.</li>
+<li>Alternatif <code>GC-MS</code> dengan derivatisasi <code>BSTFA</code> membentuk <code>GHB-diTMS</code> (<code>m/z 233</code>, <code>204</code>, <code>147</code>).</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Ketidakadaan uji cepat rutin mewajibkan analis secara proaktif memasukkan pengujian terarah `GHB` setiap kali menerima permintaan kasus dugaan DFC.</p>
+<p>Ketidakadaan uji cepat rutin mewajibkan analis secara proaktif memasukkan pengujian terarah <code>GHB</code> setiap kali menerima permintaan kasus dugaan DFC.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Penggunaan standar internal `GHB-d6` wajib untuk menjamin ketepatan rasio kuantifikasi terhadap gangguan latar bermassa rendah (`m/z 103`).</p>
+<p>Penggunaan standar internal <code>GHB-d6</code> wajib untuk menjamin ketepatan rasio kuantifikasi terhadap gangguan latar bermassa rendah (<code>m/z 103</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada `GC-MS`, derivatisasi `GHB-diTMS` menghasilkan puncak tajam jauh dari area kebisingan pelarut serta mampu memisahkan GHB dari isomer beta-hidroksibutirat (`BHB`).</p>
+<p>Pada <code>GC-MS</code>, derivatisasi <code>GHB-diTMS</code> menghasilkan puncak tajam jauh dari area kebisingan pelarut serta mampu memisahkan GHB dari isomer beta-hidroksibutirat (<code>BHB</code>). Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas desain teknis sensor kimia kolorimetri minuman komersial.</p>
@@ -1313,27 +1315,27 @@
 <details>
 <summary><h3>E. Pemisahan GHB dari Isomer Endogen Alfa/Beta-Hidroksibutirat</h3></summary>
 
-<p><strong>Brief:</strong> Mencegah positif palsu dengan memastikan pemisahan kromatografi penuh antara `GHB`, `AHB`, dan `BHB` yang meningkat pada pasien ketoasidosis (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Mencegah positif palsu dengan memastikan pemisahan kromatografi penuh antara <code>GHB</code>, <code>AHB</code>, dan <code>BHB</code> yang meningkat pada pasien ketoasidosis (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat mengidentifikasi risiko interferensi isobar `BHB` (`Mr 104`) pada pasien diabetes atau puasa berkepanjangan.</p>
+<p>Mahasiswa dapat mengidentifikasi risiko interferensi isobar <code>BHB</code> (<code>Mr 104</code>) pada pasien diabetes atau puasa berkepanjangan.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ketiga senyawa (alfa-, beta-, dan gamma-hidroksibutirat) memiliki rumus molekul tepat sama (`C4H8O3`, `Mr 104,1`).</li>
-<li>Pada kondisi puasa berat atau diabetes tak terkontrol, `BHB` dalam darah dapat melonjak tajam.</li>
-<li>Pemisahan wajib dengan kolom polar/HILIC pada `LC-MS/MS` atau kolom kapiler `GC-MS` tervalidasi.</li>
+<li>Ketiga senyawa (alfa-, beta-, dan gamma-hidroksibutirat) memiliki rumus molekul tepat sama (<code>C4H8O3</code>, <code>Mr 104,1</code>).</li>
+<li>Pada kondisi puasa berat atau diabetes tak terkontrol, <code>BHB</code> dalam darah dapat melonjak tajam.</li>
+<li>Pemisahan wajib dengan kolom polar/HILIC pada <code>LC-MS/MS</code> atau kolom kapiler <code>GC-MS</code> tervalidasi.</li>
 <li>Verifikasi rasio ion produk spesifik untuk membedakan isomer.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Isomer endogen `BHB` adalah badan keton yang berpotensi menimbulkan positif palsu GHB apabila metode kromatografi tidak memisahkan keduanya sampai garis dasar.</p>
+<p>Isomer endogen <code>BHB</code> adalah badan keton yang berpotensi menimbulkan positif palsu GHB apabila metode kromatografi tidak memisahkan keduanya sampai garis dasar.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Resolusi puncak wajib `Rs >= 1,5` antara `GHB` dan `BHB` pada uji validasi selektivitas.</p>
+<p>Resolusi puncak wajib <code>Rs >= 1,5</code> antara <code>GHB</code> dan <code>BHB</code> pada uji validasi selektivitas.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Bila `GHB` keluar pada `2,8 min` dan `BHB` pada `3,5 min` (`w = 0,25 min`), maka `Rs = 2,8` (terpisah aman bebas gangguan).</p>
+<p>Bila <code>GHB</code> keluar pada <code>2,8 min</code> dan <code>BHB</code> pada <code>3,5 min</code> (<code>w = 0,25 min</code>), maka <code>Rs = 2,8</code> (terpisah aman bebas gangguan). Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tata laksana medis ketoasidosis diabetik (Bidang 05).</p>
@@ -1351,32 +1353,32 @@
 <details>
 <summary><h2>Bab 8: Ketamina dan Depresan Sintetik Lainnya</h2></summary>
 
-**Catatan:** Bab ini membahas profil analitik ketamina, metabolit norketamina, serta obat sedatif sintetik penyerta dalam kasus penyalahgunaan.
+<p><strong>Catatan:</strong> Bab ini membahas profil analitik ketamina, metabolit norketamina, serta obat sedatif sintetik penyerta dalam kasus penyalahgunaan.</p>
 
 <details>
 <summary><h3>A. Kimia Ketamina, Norketamina, dan Tren Penyalahgunaan</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan struktur arilsikloheksilamin ketamina, sifat basa lemahnya (`pKa ≈ 7,5`), dan peran metabolit norketamina (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menguraikan struktur arilsikloheksilamin ketamina, sifat basa lemahnya (<code>pKa ≈ 7,5</code>), dan peran metabolit norketamina (Moffat et al., 2011; Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu memilih metode ekstraksi serta transisi MRM untuk identifikasi simultan ketamina dan norketamina.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Ketamina (`Mr 237,7`) tergolong basa lemah stabil yang mudah diekstrak pada pH netral-basa.</li>
-<li>N-demetilasi hati membentuk `norketamina` yang lebih polar dan memiliki jendela deteksi urin lebih panjang.</li>
+<li>Ketamina (<code>Mr 237,7</code>) tergolong basa lemah stabil yang mudah diekstrak pada pH netral-basa.</li>
+<li>N-demetilasi hati membentuk <code>norketamina</code> yang lebih polar dan memiliki jendela deteksi urin lebih panjang.</li>
 <li>Temuan umum pada kasus hiburan malam, DFC, serta campuran barang bukti tablet ekstasi.</li>
 <li>Perluasan skrining laboratorium karena ketamina tidak terdeteksi panel opiat atau amfetamina standar.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Norketamina` adalah metabolit utama ketamina yang berfungsi sebagai bukti konfirmasi penting penggunaan sistemik ketamina.</p>
+<p><code>Norketamina</code> adalah metabolit utama ketamina yang berfungsi sebagai bukti konfirmasi penting penggunaan sistemik ketamina.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Transisi `LC-MS/MS` ESI+: ketamina (`m/z 238 -> 125`, `207`) dan norketamina (`m/z 224 -> 125`, `207`).</p>
+<p>Transisi <code>LC-MS/MS</code> ESI+: ketamina (<code>m/z 238 -> 125</code>, <code>207</code>) dan norketamina (<code>m/z 224 -> 125</code>, <code>207</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin positif mengandung `ketamina = 250 ng/mL` dan `norketamina = 480 ng/mL`, mengonfirmasi metabolisme aktif.</p>
+<p>Urin positif mengandung <code>ketamina = 250 ng/mL</code> dan <code>norketamina = 480 ng/mL</code>, mengonfirmasi metabolisme aktif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas indikasi anestesi veteriner atau psikiatri depresi klinis (Bidang 05).</p>
@@ -1385,7 +1387,7 @@
 <p>Melengkapi cakupan zat DFC setelah GHB pada Bab 7. Sumber: Moffat et al., 2011; Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Mengabaikan pemeriksaan `norketamina` yang justru sering bertahan lebih lama daripada ketamina induk.</p>
+<p>Mengabaikan pemeriksaan <code>norketamina</code> yang justru sering bertahan lebih lama daripada ketamina induk.</p>
 
 </details>
 
@@ -1399,20 +1401,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Kadar aktif sangat rendah (`ng/mL`) pada flunitrazepam (metabolit `7-aminoflunitrazepam`) dan alprazolam.</li>
-<li>Kehadiran benzodiazepin desainer seperti `etizolam` dan `klonazolam` pada pasar gelap daring.</li>
+<li>Kadar aktif sangat rendah (<code>ng/mL</code>) pada flunitrazepam (metabolit <code>7-aminoflunitrazepam</code>) dan alprazolam.</li>
+<li>Kehadiran benzodiazepin desainer seperti <code>etizolam</code> dan <code>klonazolam</code> pada pasar gelap daring.</li>
 <li>Konjugasi glukuronida tinggi sehingga kerap membutuhkan hidrolisis beta-glukuronidase.</li>
-<li>Keunggulan `LC-MS/MS` dan `LC-HRMS` untuk penapisan multi-benzodiazepin.</li>
+<li>Keunggulan <code>LC-MS/MS</code> dan <code>LC-HRMS</code> untuk penapisan multi-benzodiazepin.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`7-aminoflunitrazepam` adalah metabolit penanda utama flunitrazepam yang lebih stabil dalam spesimen urin dibanding senyawa induknya.</p>
+<p><code>7-aminoflunitrazepam</code> adalah metabolit penanda utama flunitrazepam yang lebih stabil dalam spesimen urin dibanding senyawa induknya.</p>
 
 <h4>Rumus & prosedur</h4>
 <p>Hidrolisis enzimatik melepaskan bentuk bebas dari konjugat glukuronida untuk meningkatkan sensitivitas deteksi urin.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan `LOQ = 1,0 ng/mL`, `LC-MS/MS` dapat melacak jejak `7-aminoflunitrazepam` hingga beberapa hari pasca-kejadian DFC.</p>
+<p>Dengan <code>LOQ = 1,0 ng/mL</code>, <code>LC-MS/MS</code> dapat melacak jejak <code>7-aminoflunitrazepam</code> hingga beberapa hari pasca-kejadian DFC. Hitungan: rasio norketamina/ketamina <code>180 / 60 = 3,0</code> menunjukkan metabolisme aktif. Latihan: hitung rasio bila ketamina <code>45 ng/mL</code> dan norketamina <code>135 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas terapi penarikan kecanduan benzodiazepin rumah sakit (Bidang 05).</p>
@@ -1431,24 +1433,24 @@
 <p><strong>Brief:</strong> Mengenali profil kimia hipnotik non-benzodiazepin (Z-drugs) yang sering luput dari skrining immunoassay konvensional (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu menjelaskan perlunya penambahan transisi MRM khusus `zolpidem` dan metabolit `ZPCA` pada panel LC-MS/MS.</p>
+<p>Mahasiswa mampu menjelaskan perlunya penambahan transisi MRM khusus <code>zolpidem</code> dan metabolit <code>ZPCA</code> pada panel LC-MS/MS.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Struktur kimia imidazopiridin (`zolpidem`) dan siklopirolon (`zopiklon`) berbeda total dari inti benzodiazepin.</li>
+<li>Struktur kimia imidazopiridin (<code>zolpidem</code>) dan siklopirolon (<code>zopiklon</code>) berbeda total dari inti benzodiazepin.</li>
 <li>Tidak bereaksi silang dengan strip skrining benzodiazepin biasa.</li>
-<li>Metabolit utama `zolpidem phenyl-4-carboxylic acid (ZPCA)` memperpanjang jendela deteksi urin.</li>
+<li>Metabolit utama <code>zolpidem phenyl-4-carboxylic acid (ZPCA)</code> memperpanjang jendela deteksi urin.</li>
 <li>Ketidakstabilan *in vitro* zopiklon yang menuntut penyimpanan dingin terlindung cahaya.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Z-drugs` merupakan obat tidur modern yang sering terlibat dalam kasus mengemudi terganggu (*DUID*) maupun DFC.</p>
+<p><code>Z-drugs</code> merupakan obat tidur modern yang sering terlibat dalam kasus mengemudi terganggu (*DUID*) maupun DFC.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada `LC-MS/MS` ESI+: zolpidem (`m/z 308 -> 235`, `263`).</p>
+<p>Pada <code>LC-MS/MS</code> ESI+: zolpidem (<code>m/z 308 -> 235</code>, <code>263</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada darah kasus kecelakaan pagi hari, kadar zolpidem `85 ng/mL` sudah mampu mengganggu kewaspadaan koordinasi motorik pengemudi.</p>
+<p>Pada darah kasus kecelakaan pagi hari, kadar zolpidem <code>85 ng/mL</code> sudah mampu mengganggu kewaspadaan koordinasi motorik pengemudi. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas terapi gangguan insomnia klinis (Bidang 05).</p>
@@ -1471,8 +1473,8 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Sifat asam lemah (`pKa ≈ 7,3–8,0`) yang memerlukan pengasaman sampel (`pH 3–5`) sebelum ekstraksi organik.</li>
-<li>Ionisasi optimal pada mode `ESI-` (`[M-H]-`) di `LC-MS/MS` atau derivatisasi metilasi pada `GC-MS`.</li>
+<li>Sifat asam lemah (<code>pKa ≈ 7,3–8,0</code>) yang memerlukan pengasaman sampel (<code>pH 3–5</code>) sebelum ekstraksi organik.</li>
+<li>Ionisasi optimal pada mode <code>ESI-</code> (<code>[M-H]-</code>) di <code>LC-MS/MS</code> atau derivatisasi metilasi pada <code>GC-MS</code>.</li>
 <li>Keberadaan temuan sesekali pada obat antikejang atau penyalahgunaan sedatif campuran.</li>
 <li>Stabilitas tinggi dalam spesimen darah maupun jaringan.</li>
 </ul>
@@ -1481,10 +1483,10 @@
 <p>Perbedaan sifat asam-basa memungkinkan pemisahan fraksi asam/netral (barbiturat) dan fraksi basa (amfetamina/opioid) selama ekstraksi cair-cair bertingkat.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Pada `pH 4,0`, rasio `[HA]/[A-]` fenobarbital (`pKa 7,3`) mencapai `>1.900`, sehingga >99,9% berada dalam bentuk netral larut eter/kloroform.</p>
+<p>Pada <code>pH 4,0</code>, rasio <code>[HA]/[A-]</code> fenobarbital (<code>pKa 7,3</code>) mencapai <code>>1.900</code>, sehingga >99,9% berada dalam bentuk netral larut eter/kloroform.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika sampel diekstrak pada `pH 9,5` seperti amfetamina, barbiturat terionisasi larut air dan tidak terekstrak.</p>
+<p>Jika sampel diekstrak pada <code>pH 9,5</code> seperti amfetamina, barbiturat terionisasi larut air dan tidak terekstrak. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tata laksana epilepsi klinis (Bidang 05).</p>
@@ -1508,7 +1510,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Temuan umum darah kematian overdosis: gabungan opioid + benzodiazepin + etanol.</li>
-<li>Pentingnya menyertakan analisis etanol darah (`HS-GC-FID`) berdampingan dengan skrining narkoba.</li>
+<li>Pentingnya menyertakan analisis etanol darah (<code>HS-GC-FID</code>) berdampingan dengan skrining narkoba.</li>
 <li>Evaluasi risiko menyeluruh berdasarkan seluruh profil analit kuantitatif, bukan satu angka tunggal.</li>
 <li>Pelaporan jelas adanya polifarmasi pada kesimpulan laboratorium.</li>
 </ul>
@@ -1517,10 +1519,10 @@
 <p>Polifarmasi depresan adalah keberadaan simultan dua atau lebih zat penekan saraf pusat yang secara kumulatif meningkatkan risiko kegagalan pernapasan.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Total beban toksik tidak dihitung dari satu nilai `C_maks` tertinggi, melainkan dari interaksi seluruh depresan aktif yang terukur.</p>
+<p>Total beban toksik tidak dihitung dari satu nilai <code>C_maks</code> tertinggi, melainkan dari interaksi seluruh depresan aktif yang terukur.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Darah mengandung morfin `120 ng/mL`, alprazolam `60 ng/mL`, dan etanol `0,12 g/dL` secara bersama-sama memiliki risiko fatal jauh di atas paparan tunggal masing-masing.</p>
+<p>Darah mengandung morfin <code>120 ng/mL</code>, alprazolam <code>60 ng/mL</code>, dan etanol <code>0,12 g/dL</code> secara bersama-sama memiliki risiko fatal jauh di atas paparan tunggal masing-masing. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perhitungan Widmark alkohol secara penuh (dibahas di Buku 31).</p>
@@ -1538,7 +1540,7 @@
 <details>
 <summary><h2>Bab 9: Narkotika Sintetik Baru (NPS): Katinon dan Kanabinoid Sintetik</h2></summary>
 
-**Catatan:** Bab ini mengulas tantangan deteksi *New Psychoactive Substances* (NPS) yang terus bermutasi seperti katinon sintetik dan kanabinoid sintetik.
+<p><strong>Catatan:</strong> Bab ini mengulas tantangan deteksi *New Psychoactive Substances* (NPS) yang terus bermutasi seperti katinon sintetik dan kanabinoid sintetik.</p>
 
 <details>
 <summary><h3>A. Katinon Sintetik (Mefedron, MDPV, Alfa-PVP, dan Metilon)</h3></summary>
@@ -1546,24 +1548,24 @@
 <p><strong>Brief:</strong> Mengenali ciri gugus beta-keton pada inti fenetilamina katinon sintetik yang beredar di Indonesia serta instabilitas termalnya di GC (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat membedakan spektra massa dan pergeseran `+14 Da` gugus karbonil katinon dibanding amfetamina.</p>
+<p>Mahasiswa dapat membedakan spektra massa dan pergeseran <code>+14 Da</code> gugus karbonil katinon dibanding amfetamina.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
 <li>Struktur beta-keto amfetamina (misal: mefedron, metilon, etilon, alfa-PVP/flakka).</li>
-<li>Kecenderungan degradasi oksidatif/termal pada injektor GC panas sehingga lebih stabil pada `LC-MS/MS`.</li>
+<li>Kecenderungan degradasi oksidatif/termal pada injektor GC panas sehingga lebih stabil pada <code>LC-MS/MS</code>.</li>
 <li>Sifat basa lemah yang dapat ikut terekstrak bersama panel amfetamina.</li>
 <li>Pembaruan regulasi daftar NPS Indonesia melalui Permenkes perubahan penggolongan narkotika.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Katinon sintetik` adalah analog struktur senyawa katinon alami (tanaman khat) yang dimodifikasi gugus sampingnya untuk menghindari larangan hukum lama.</p>
+<p><code>Katinon sintetik</code> adalah analog struktur senyawa katinon alami (tanaman khat) yang dimodifikasi gugus sampingnya untuk menghindari larangan hukum lama.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perbedaan massa akibat tambahan atom oksigen beta-keto (`=O` menggantikan `H2`): `+14 Da` dibanding analog amfetamina.</p>
+<p>Perbedaan massa akibat tambahan atom oksigen beta-keto (<code>=O</code> menggantikan <code>H2</code>): <code>+14 Da</code> dibanding analog amfetamina.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Mefedron (`4-MMC`, Mr 177) mudah terkonfirmasi pada `LC-MS/MS` ESI+ melalui transisi `m/z 178 -> 160` (lepas air) dan `145`.</p>
+<p>Mefedron (<code>4-MMC</code>, Mr 177) mudah terkonfirmasi pada <code>LC-MS/MS</code> ESI+ melalui transisi <code>m/z 178 -> 160</code> (lepas air) dan <code>145</code>. Hitungan: massa teoretis <code>351,2067 Da</code> vs terukur <code>351,2078 Da</code> memberi galat <code>+3,1 ppm</code>. Latihan: apakah memenuhi kriteria <code>&lt;5 ppm</code>?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas etnobotani tanaman khat secara menyeluruh.</p>
@@ -1593,13 +1595,13 @@
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Kanabinoid sintetik` meniru efek biologis THC dengan potensi pengikatan jauh lebih kuat tetapi memiliki kerangka kimia yang sepenuhnya berbeda.</p>
+<p><code>Kanabinoid sintetik</code> meniru efek biologis THC dengan potensi pengikatan jauh lebih kuat tetapi memiliki kerangka kimia yang sepenuhnya berbeda.</p>
 
 <h4>Rumus & prosedur</h4>
 <p>Kadar aktif barang bukti cairan atau tembakau sintetik kerap tidak merata (*hot-spot*), menuntut homogenisasi penuh sebelum penimbangan.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Ekstraksi metanol dari 50 mg daun tembakau sinte diikuti `LC-HRMS` mampu mengidentifikasi `MDMB-4en-PINACA` berdasarkan massa eksak `[M+H]+` dan fragmen MS/MS.</p>
+<p>Ekstraksi metanol dari 50 mg daun tembakau sinte diikuti <code>LC-HRMS</code> mampu mengidentifikasi <code>MDMB-4en-PINACA</code> berdasarkan massa eksak <code>[M+H]+</code> dan fragmen MS/MS. Hitungan: transisi <code>178 &rarr; 160</code> menunjukkan kehilangan <code>H2O</code> (18 Da). Latihan: berapa kehilangan massa untuk <code>178 &rarr; 146</code>?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas ekologi budidaya tanaman ganja alami.</p>
@@ -1615,27 +1617,27 @@
 <details>
 <summary><h3>C. Tantangan Skrining Non-Target dan Keterbatasan Basis Data</h3></summary>
 
-<p><strong>Brief:</strong> Menelaah strategi deteksi proaktif senyawa desainer baru menggunakan `LC-HRMS` (Q-TOF/Orbitrap) dan pustaka daring (Levine & Kerrigan, 2020; Skoog et al., 2018).</p>
+<p><strong>Brief:</strong> Menelaah strategi deteksi proaktif senyawa desainer baru menggunakan <code>LC-HRMS</code> (Q-TOF/Orbitrap) dan pustaka daring (Levine & Kerrigan, 2020; Skoog et al., 2018).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa memahami alur identifikasi tentatif NPS ketika standar acuan bersertifikat belum tersedia di pasar.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Penggunaan pemindaian penuh (`Full Scan` + `DDA/DIA MS/MS`) dengan galat massa `<5 ppm`.</li>
+<li>Penggunaan pemindaian penuh (<code>Full Scan</code> + <code>DDA/DIA MS/MS</code>) dengan galat massa <code><5 ppm</code>.</li>
 <li>Pencocokan pola fragmentasi terhadap pustaka internasional seperti HighResNPS, SWGDRUG, atau UNODC.</li>
 <li>Pemisahan tegas antara identifikasi tentatif (skrining) versus konfirmasi penuh (dengan standar murni).</li>
 <li>Pertukaran data cepat antar-laboratorium forensik nasional.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Identifikasi berbasis `LC-HRMS` memanfaatkan akurasi massa tinggi untuk memprediksi rumus molekul unik (`formula elucidation`) senyawa baru tanpa harus mengetahui daftar MRM-nya terlebih dahulu.</p>
+<p>Identifikasi berbasis <code>LC-HRMS</code> memanfaatkan akurasi massa tinggi untuk memprediksi rumus molekul unik (<code>formula elucidation</code>) senyawa baru tanpa harus mengetahui daftar MRM-nya terlebih dahulu.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Galat massa relatif: `ppm = ((m_ukur - m_teori) / m_teori) x 10^6` (batas aman `<5 ppm`).</p>
+<p>Galat massa relatif: <code>ppm = ((m_ukur - m_teori) / m_teori) x 10^6</code> (batas aman <code><5 ppm</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika ion prekursor terukur `358,2132` dibandingkan teori `358,2125`, galat `+1,95 ppm` mengonfirmasi kecocokan rumus molekul yang tepat.</p>
+<p>Jika ion prekursor terukur <code>358,2132</code> dibandingkan teori <code>358,2125</code>, galat <code>+1,95 ppm</code> mengonfirmasi kecocokan rumus molekul yang tepat. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pengembangan algoritma komputasi pembelajaran mesin spektra massa.</p>
@@ -1658,20 +1660,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Contoh klasik: `2-MMC`, `3-MMC`, dan `4-MMC` (mefedron) memiliki massa eksak identik hingga empat desimal.</li>
-<li>Pemisahan wajib mengandalkan perbedaan waktu retensi pada kolom `HPLC` atau `GC` khusus serta perbandingan rasio fragmen MS/MS.</li>
+<li>Contoh klasik: <code>2-MMC</code>, <code>3-MMC</code>, dan <code>4-MMC</code> (mefedron) memiliki massa eksak identik hingga empat desimal.</li>
+<li>Pemisahan wajib mengandalkan perbedaan waktu retensi pada kolom <code>HPLC</code> atau <code>GC</code> khusus serta perbandingan rasio fragmen MS/MS.</li>
 <li>Implikasi hukum besar apabila satu isomer sudah dilarang sedangkan isomer lain masih di luar daftar.</li>
-<li>Penggunaan teknik pendukung seperti `FT-IR` atau `NMR` pada barang bukti sitaan murni.</li>
+<li>Penggunaan teknik pendukung seperti <code>FT-IR</code> atau <code>NMR</code> pada barang bukti sitaan murni.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Regioisomer` adalah senyawa berumus molekul sama yang hanya berbeda posisi penempatan gugus substituen pada cincin aromatiknya.</p>
+<p><code>Regioisomer</code> adalah senyawa berumus molekul sama yang hanya berbeda posisi penempatan gugus substituen pada cincin aromatiknya.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kepatuhan identifikasi isomer menuntut kecocokan simultan: `tR_sampel = tR_standar (±0,1 min)` DAN pola rasio fragmen identik.</p>
+<p>Kepatuhan identifikasi isomer menuntut kecocokan simultan: <code>tR_sampel = tR_standar (±0,1 min)</code> DAN pola rasio fragmen identik.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada barang bukti serbuk putih, konfirmasi gabungan `GC-MS` dan `FT-IR` membedakan secara tegas antara `4-MMC` dan `3-MMC`.</p>
+<p>Pada barang bukti serbuk putih, konfirmasi gabungan <code>GC-MS</code> dan <code>FT-IR</code> membedakan secara tegas antara <code>4-MMC</code> dan <code>3-MMC</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penentuan struktur kristalografi sinar-X penuh.</p>
@@ -1704,10 +1706,10 @@
 <p>Laboratorium forensik modern memelihara siklus pembaruan berkelanjutan antara data intelijen sitaan lapangan dan daftar target instrumen.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Verifikasi cepat penambahan analit baru meliputi minimum pengujian `LOQ`, selektivitas blanko, dan kesesuaian rasio ion.</p>
+<p>Verifikasi cepat penambahan analit baru meliputi minimum pengujian <code>LOQ</code>, selektivitas blanko, dan kesesuaian rasio ion.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Ketika jenis katinon baru terdeteksi di bandara, BNN menambahkannya ke perpustakaan skrining nasional dalam hitungan minggu setelah standar murni diperoleh.</p>
+<p>Ketika jenis katinon baru terdeteksi di bandara, BNN menambahkannya ke perpustakaan skrining nasional dalam hitungan minggu setelah standar murni diperoleh. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme legislasi DPR untuk pengesahan undang-undang.</p>
@@ -1725,7 +1727,7 @@
 <details>
 <summary><h2>Bab 10: Spesimen Biologis, Koleksi, Pengawetan, dan Rantai Bukti</h2></summary>
 
-**Catatan:** Bab ini mengulas standar koleksi spesimen urin, darah, cairan oral, rambut, serta prosedur rantai bukti guna menjamin keabsahan hukum hasil uji.
+<p><strong>Catatan:</strong> Bab ini mengulas standar koleksi spesimen urin, darah, cairan oral, rambut, serta prosedur rantai bukti guna menjamin keabsahan hukum hasil uji.</p>
 
 <details>
 <summary><h3>A. Koleksi dan Uji Keabsahan Urin (Kreatinin, pH, Suhu, Oksidator)</h3></summary>
@@ -1733,24 +1735,24 @@
 <p><strong>Brief:</strong> Menguraikan langkah pemeriksaan cepat untuk mendeteksi manipulasi, pengenceran, atau penggantian sampel urin (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu menerapkan kriteria spesimen urin encer (*dilute*), tidak valid, atau teradulterasi sesuai standar SAMHSA.</p>
+<p>Mahasiswa mampu menerapkan prosedur pengambilan sampel urin lapangan, pembacaan awal strip suhu, dan penyegelan botol sesuai standar rantai bukti.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Pemeriksaan suhu segera saat koleksi (`32–38 C` dalam 4 menit).</li>
-<li>Pengukuran kreatinin (`normal >= 20 mg/dL`; `encer 2–20 mg/dL`; `penggantian < 2 mg/dL`) dan berat jenis.</li>
-<li>Pengecekan pH abnormal (`<4` atau `>9`) serta uji strip oksidator (pemutih, nitrit, glutaraldehida).</li>
-<li>Penggunaan segel pengaman *tamper-evident* dan saksi koleksi.</li>
+<li>Persiapan area koleksi bebas sumber air tambahan dan pewarnaan toilet.</li>
+<li>Pemeriksaan suhu awal dalam 4 menit pertama untuk mendeteksi dugaan substitusi di tempat.</li>
+<li>Pembagian volume ke botol koleksi dan penyegelan tamper-evident di hadapan donor.</li>
+<li>Rujukan batas angka SVT (kreatinin, berat jenis, pH, oksidan) dibahas lengkap pada Subbab 17.B.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Adulterasi urin` adalah tindakan sengaja menambahkan bahan kimia rumah tangga atau air ke dalam sampel urin untuk menggagalkan reaksi antibodi immunoassay.</p>
+<p><code>Adulterasi urin</code> adalah tindakan sengaja menambahkan bahan kimia rumah tangga atau air ke dalam sampel urin untuk menggagalkan reaksi antibodi immunoassay.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Klasifikasi cepat: jika `kreatinin < 20 mg/dL` DAN `berat jenis < 1,003`, sampel dikategorikan urin encer (*dilute specimen*).</p>
+<p>Alur koleksi lapangan: verifikasi identitas &rarr; pengumpulan urin &rarr; baca strip suhu (&lt;4 menit) &rarr; segel botol &rarr; tanda tangan donor dan petugas.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel urin bersuhu `28 C` dengan kreatinin `1,2 mg/dL` tidak boleh langsung dinyatakan negatif bersih melainkan ditandai tidak valid/substitusi.</p>
+<p>Jika volume terkumpul hanya <code>25 mL</code> padahal protokol split specimen meminta <code>45 mL</code>, petugas mencatat <em>shy bladder</em> dan meminta koleksi ulang dalam batas waktu 3 jam. Latihan: sebutkan 3 alasan penolakan fisik wadah sampel sebelum segel dipasang.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tata cara disiplin kepegawaian perusahaan.</p>
@@ -1773,20 +1775,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Tabung tutup abu-abu mengandung `NaF` (inhibitor enzim/mikroba) dan `K-oksalat` (antikoagulan).</li>
-<li>Pencegahan hidrolisis *in vitro* heroin/`6-MAM` serta pencegahan pembentukan GHB endogen pasca-koleksi.</li>
+<li>Tabung tutup abu-abu mengandung <code>NaF</code> (inhibitor enzim/mikroba) dan <code>K-oksalat</code> (antikoagulan).</li>
+<li>Pencegahan hidrolisis *in vitro* heroin/<code>6-MAM</code> serta pencegahan pembentukan GHB endogen pasca-koleksi.</li>
 <li>Darah perifer (femoral) lebih dipilih pada kasus kematian daripada darah rongga jantung untuk menekan bias PMR.</li>
-<li>Penyimpanan jangka pendek `4 C` dan jangka panjang `-20 C`.</li>
+<li>Penyimpanan jangka pendek <code>4 C</code> dan jangka panjang <code>-20 C</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Natrium fluorida (NaF)` menghambat enzim esterase darah dan aktivitas fermentasi bakteri sehingga menstabilkan konsentrasi analit labil selama transit.</p>
+<p><code>Natrium fluorida (NaF)</code> menghambat enzim esterase darah dan aktivitas fermentasi bakteri sehingga menstabilkan konsentrasi analit labil selama transit.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Konsentrasi pengawet ideal pada tabung abu-abu forensik: `1–2% b/v NaF`.</p>
+<p>Konsentrasi pengawet ideal pada tabung abu-abu forensik: <code>1–2% b/v NaF</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penggunaan tabung tanpa NaF menyebabkan kadar `6-MAM` menurun drastis dan kadar `GHB` meningkat palsu selama penyimpanan ruang.</p>
+<p>Penggunaan tabung tanpa NaF menyebabkan kadar <code>6-MAM</code> menurun drastis dan kadar <code>GHB</code> meningkat palsu selama penyimpanan ruang. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik flebotomi klinis medis rumah sakit.</p>
@@ -1805,24 +1807,24 @@
 <p><strong>Brief:</strong> Menelaah keunggulan koleksi non-invasif cairan oral untuk pengujian pinggir jalan (*DUID*) maupun tempat kerja modern (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat menjelaskan pengaruh pH rongga mulut terhadap rasio konsentrasi saliva terhadap plasma (`S/P ratio`).</p>
+<p>Mahasiswa dapat menjelaskan pengaruh pH rongga mulut terhadap rasio konsentrasi saliva terhadap plasma (<code>S/P ratio</code>).</p>
 
 <h4>Poin bahasan</h4>
 <ul>
 <li>Koleksi cepat tanpa kebutuhan privasi kamar mandi sehingga menekan risiko manipulasi/substitusi sampel.</li>
 <li>Korelasi baik dengan kadar obat bebas aktif dalam darah untuk jendela paparan baru (jam hingga 1–2 hari).</li>
-<li>Senyawa basa lemah (amfetamina, metamfetamina, kokain) cenderung terkonsentrasi tinggi di air liur yang sedikit asam (`S/P > 1`).</li>
+<li>Senyawa basa lemah (amfetamina, metamfetamina, kokain) cenderung terkonsentrasi tinggi di air liur yang sedikit asam (<code>S/P > 1</code>).</li>
 <li>Penggunaan alat swab berpengawet buffer untuk menstabilkan analit selama pengiriman.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Rasio S/P` menyatakan perbandingan konsentrasi obat dalam air liur terhadap plasma berdasarkan kesetimbangan difusi bentuk bebas tidak terionisasi.</p>
+<p><code>Rasio S/P</code> menyatakan perbandingan konsentrasi obat dalam air liur terhadap plasma berdasarkan kesetimbangan difusi bentuk bebas tidak terionisasi.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perkiraan teoretis difusi basa lemah: `S/P = (1 + 10^(pKa - pH_saliva)) / (1 + 10^(pKa - pH_plasma))`.</p>
+<p>Perkiraan teoretis difusi basa lemah: <code>S/P = (1 + 10^(pKa - pH_saliva)) / (1 + 10^(pKa - pH_plasma))</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk metamfetamina (`pKa 9,9`) dengan `pH_saliva = 6,4` dan `pH_plasma = 7,4`, nilai `S/P` teoretis bisa mencapai `~10`, membuat konsentrasi di air liur sangat tinggi.</p>
+<p>Untuk metamfetamina (<code>pKa 9,9</code>) dengan <code>pH_saliva = 6,4</code> dan <code>pH_plasma = 7,4</code>, nilai <code>S/P</code> teoretis bisa mencapai <code>~10</code>, membuat konsentrasi di air liur sangat tinggi. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas fisiologi kelenjar ludah medis.</p>
@@ -1847,8 +1849,8 @@
 <ul>
 <li>Pemotongan rambut sedekat mungkin dengan kulit kepala (area vertex posterior) dengan orientasi pangkal-ujung jelas.</li>
 <li>Pencucian bertingkat menggunakan pelarut organik/air (contoh: diklorometana/metanol) untuk menghilangkan asap luar.</li>
-<li>Segmentasi `1 cm` per segmen (~1 bulan pertumbuhan) guna memetakan kronologi riwayat pemakaian.</li>
-<li>Konfirmasi keberadaan metabolit (seperti `6-MAM` atau `amfetamina`) di samping senyawa induk.</li>
+<li>Segmentasi <code>1 cm</code> per segmen (~1 bulan pertumbuhan) guna memetakan kronologi riwayat pemakaian.</li>
+<li>Konfirmasi keberadaan metabolit (seperti <code>6-MAM</code> atau <code>amfetamina</code>) di samping senyawa induk.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
@@ -1858,7 +1860,7 @@
 <p>Pedoman evaluasi pencucian *wash-to-hair ratio*: jika rasio pencucian akhir masih tinggi, risiko kontaminasi eksternal wajib dilaporkan.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pemotongan segmen `0–1 cm` (bulan 1), `1–2 cm` (bulan 2), dan `2–3 cm` (bulan 3) membantu membuktikan apakah konsumsi terjadi baru-baru ini atau sudah lama berhenti.</p>
+<p>Pemotongan segmen <code>0–1 cm</code> (bulan 1), <code>1–2 cm</code> (bulan 2), dan <code>2–3 cm</code> (bulan 3) membantu membuktikan apakah konsumsi terjadi baru-baru ini atau sudah lama berhenti. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perawatan kosmetika rambut.</p>
@@ -1882,25 +1884,25 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Cairan vitreus mata: terlindung anatomis dari pembusukan dan redistribusi postmortem (*PMR*).</li>
-<li>Keandalan sangat tinggi untuk deteksi `6-MAM`, etanol, dan verifikasi `GHB`.</li>
+<li>Keandalan sangat tinggi untuk deteksi <code>6-MAM</code>, etanol, dan verifikasi <code>GHB</code>.</li>
 <li>Homogenat jaringan hati/otot bila tubuh mengalami pembusukan lanjut.</li>
 <li>Dokumentasi lengkap lokasi pengambilan anatomis setiap tabung spesimen.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Cairan vitreus` adalah cairan bening di dalam bola mata yang sangat jarang terpengaruh oleh difusi pasif pascakematian maupun fermentasi bakteri cepat.</p>
+<p><code>Cairan vitreus</code> adalah cairan bening di dalam bola mata yang sangat jarang terpengaruh oleh difusi pasif pascakematian maupun fermentasi bakteri cepat.</p>
 
 <h4>Rumus & prosedur</h4>
 <p>Rasio konsentrasi darah terhadap vitreus membantu menilai apakah obat dikonsumsi sesaat sebelum kematian atau telah terakumulasi.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada jasad dengan pembusukan darah sedang, penemuan `6-MAM` dalam cairan vitreus tetap sah mengonfirmasi paparan heroin.</p>
+<p>Pada jasad dengan pembusukan darah sedang, penemuan <code>6-MAM</code> dalam cairan vitreus tetap sah mengonfirmasi paparan heroin. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas prosedur pembedahan autopsi forensik (Buku 31).</p>
 
 <h4>Keterkaitan</h4>
-<p>Mendukung stabilitas penanda `6-MAM` pada Subbab 5.B. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Mendukung stabilitas penanda <code>6-MAM</code> pada Subbab 5.B. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan kematian tidak terkait narkoba hanya karena sampel darah jantung rusak parah.</p>
@@ -1924,13 +1926,13 @@
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>`Chain of custody` menjamin secara hukum bahwa sampel yang dianalisis di laboratorium adalah barang bukti identik yang diambil dari subjek tanpa perubahan apa pun.</p>
+<p><code>Chain of custody</code> menjamin secara hukum bahwa sampel yang dianalisis di laboratorium adalah barang bukti identik yang diambil dari subjek tanpa perubahan apa pun.</p>
 
 <h4>Rumus & prosedur</h4>
 <p>Aturan tanpa celah: setiap bukaan segel untuk alikuot wajib disegel kembali dengan tanggal dan paraf analis yang memproses.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Satu celah waktu serah terima tanpa tanda tangan penerima dapat membuat hasil LC-MS/MS paling akurat sekalipun ditolak oleh majelis hakim.</p>
+<p>Satu celah waktu serah terima tanpa tanda tangan penerima dapat membuat hasil LC-MS/MS paling akurat sekalipun ditolak oleh majelis hakim. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas hukum acara pidana nasional secara rinci.</p>
@@ -1948,7 +1950,7 @@
 <details>
 <summary><h2>Bab 11: Preparasi Sampel Toksikologi: LLE, SPE, dan Derivatisasi</h2></summary>
 
-**Catatan:** Bab ini menguraikan teknik ekstraksi, pembersihan matriks biologis, dan derivatisasi analit sebelum injeksi kromatografi.
+<p><strong>Catatan:</strong> Bab ini menguraikan teknik ekstraksi, pembersihan matriks biologis, dan derivatisasi analit sebelum injeksi kromatografi.</p>
 
 <details>
 <summary><h3>A. Ekstraksi Cair-Cair (LLE) Berbasis Kontrol pH</h3></summary>
@@ -1970,10 +1972,10 @@
 <p>Ekstraksi cair-cair memindahkan analit tidak terionisasi dari fase air ke pelarut organik berdasarkan koefisien partisi.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Fraksi netral basa: `f_0 = 1 / (1 + 10^(pKa - pH))`.</p>
+<p>Fraksi netral basa: <code>f_0 = 1 / (1 + 10^(pKa - pH))</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Amfetamina (`pKa 9,9`) pada `pH 11,5` berada dalam bentuk basa bebas sehingga terekstraksi ke butil klorida.</p>
+<p>Amfetamina (<code>pKa 9,9</code>) pada <code>pH 11,5</code> berada dalam bentuk basa bebas sehingga terekstraksi ke butil klorida. Hitungan: amfetamina (<code>pKa 9,9</code>) pada <code>pH 11,9</code> memiliki <code>f_0 = 99,0%</code>. Latihan: hitung <code>f_0</code> pada <code>pH 9,9</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik ekstraksi industri skala besar.</p>
@@ -1982,7 +1984,7 @@
 <p>Menjadi dasar preparasi sebelum derivatisasi GC-MS pada Bab 13. Sumber: Levine & Kerrigan, 2020; Moffat et al., 2011.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Mengekstraksi morfin amfoter pada pH terlalu basa (`pH > 12`) sehingga gugus fenol terionisasi dan hilang.</p>
+<p>Mengekstraksi morfin amfoter pada pH terlalu basa (<code>pH > 12</code>) sehingga gugus fenol terionisasi dan hilang.</p>
 
 </details>
 
@@ -2003,13 +2005,13 @@
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Kolom `mixed-mode SPE` memberikan selektivitas tinggi terhadap narkoba basa melalui kombinasi interaksi nonpolar dan pertukaran kation.</p>
+<p>Kolom <code>mixed-mode SPE</code> memberikan selektivitas tinggi terhadap narkoba basa melalui kombinasi interaksi nonpolar dan pertukaran kation.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Perolehan kembali: `%R = (C_ekstrak / C_spike) x 100%` (target `80-110%`).</p>
+<p>Perolehan kembali: <code>%R = (C_ekstrak / C_spike) x 100%</code> (target <code>80-110%</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Darah pascakematian yang diencerkan dapar fosfat pH 6 dan disentrifugasi dapat dimurnikan bersih pada kolom Clean Screen DAU.</p>
+<p>Darah pascakematian yang diencerkan dapar fosfat pH 6 dan disentrifugasi dapat dimurnikan bersih pada kolom Clean Screen DAU. Hitungan: <em>spiked</em> <code>100 ng/mL</code> dengan hasil ekstrak <code>88 ng/mL</code> memberi <code>%R = 88%</code>. Latihan: hitung <code>%R</code> untuk ekstrak <code>72 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kolom afinitas antibodi khusus.</p>
@@ -2042,10 +2044,10 @@
 <p>Hidrolisis memutus ikatan glukuronida sehingga kadar total opioid dapat diukur setara dengan standar kalibrasi aglikon.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Efisiensi hidrolisis: `%H = (C_morfin_terukur / C_morfin_teoretis_M3G) x 100%`.</p>
+<p>Efisiensi hidrolisis: <code>%H = (C_morfin_terukur / C_morfin_teoretis_M3G) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Uji konfirmasi 6-MAM wajib memakai alikuot non-hidrolisis agar bukti penggunaan heroin tidak hilang.</p>
+<p>Uji konfirmasi 6-MAM wajib memakai alikuot non-hidrolisis agar bukti penggunaan heroin tidak hilang. Hitungan: <code>124 ng/mL</code> teoretis dari M3G dan terukur <code>111,6 ng/mL</code> memberi <code>%H = 90%</code>. Latihan: hitung <code>%H</code> bila terukur <code>99,2 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas enzim metabolisme fase I di hati.</p>
@@ -2078,10 +2080,10 @@
 <p>Derivatisasi mengganti hidrogen aktif dengan gugus lipofilik volatil agar analit tidak terserap dinding kolom GC.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Reaksi sililasi: `R-OH + BSTFA -> R-O-Si(CH3)3 + hasil samping volatil`.</p>
+<p>Reaksi sililasi: <code>R-OH + BSTFA -> R-O-Si(CH3)3 + hasil samping volatil</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>GHB yang sangat polar diubah menjadi di-TMS-GHB (`m/z 233, 204, 147`) sebelum dianalisis GC-MS.</p>
+<p>GHB yang sangat polar diubah menjadi di-TMS-GHB (<code>m/z 233, 204, 147</code>) sebelum dianalisis GC-MS. Hitungan: GHB (<code>104 Da</code>) dengan 2 gugus TMS (+72 Da/gugus) menjadi <code>248 Da</code>. Latihan: hitung massa derivat di-TMS morfin (<code>285 Da</code>).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sintesis organik preparatif.</p>
@@ -2111,13 +2113,13 @@
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Metode `dilute-and-shoot` mempercepat alur kerja LC-MS/MS dengan mengorbankan tingkat pemurnian fisik sampel.</p>
+<p>Metode <code>dilute-and-shoot</code> mempercepat alur kerja LC-MS/MS dengan mengorbankan tingkat pemurnian fisik sampel.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Faktor pengenceran: `DF = V_akhir / V_sampel`.</p>
+<p>Faktor pengenceran: <code>DF = V_akhir / V_sampel</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pengenceran urin `1:10` dengan standar internal deuterasi memungkinkan kuantifikasi simultan 40 analit opioid dan stimulan.</p>
+<p>Pengenceran urin <code>1:10</code> dengan standar internal deuterasi memungkinkan kuantifikasi simultan 40 analit opioid dan stimulan. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas validasi robotika cair secara rinci.</p>
@@ -2135,7 +2137,7 @@
 <details>
 <summary><h2>Bab 12: Skrining Immunoassay dan Risiko Reaktivitas Silang</h2></summary>
 
-**Catatan:** Bab ini mengulas prinsip skrining cepat antibodi-antigen untuk amfetamina serta opioid beserta strategi mitigasi positif palsu.
+<p><strong>Catatan:</strong> Bab ini mengulas prinsip skrining cepat antibodi-antigen untuk amfetamina serta opioid beserta strategi mitigasi positif palsu.</p>
 
 <details>
 <summary><h3>A. Prinsip ELISA, EMIT, CEDIA, dan FPIA</h3></summary>
@@ -2157,10 +2159,10 @@
 <p>Pada immunoassay kompetitif, makin tinggi konsentrasi analit dalam sampel makin sedikit konjugat berlabel yang terikat antibodi.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kurva respon sigmoid empat parameter (4PL): `y = d + (a - d) / (1 + (x/c)^b)`.</p>
+<p>Kurva respon sigmoid empat parameter (4PL): <code>y = d + (a - d) / (1 + (x/c)^b)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel urin positif morfin menurunkan aktivitas pengikatan konjugat enzim pada lempeng ELISA sehingga absorbansi turun.</p>
+<p>Sampel urin positif morfin menurunkan aktivitas pengikatan konjugat enzim pada lempeng ELISA sehingga absorbansi turun. Hitungan: absorbansi turun dari <code>1,20</code> menjadi <code>0,48</code> sehingga B/B0 = <code>40%</code>. Latihan: hitung B/B0 bila absorbansi <code>0,60</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas rekayasa antibodi monoklonal.</p>
@@ -2190,13 +2192,13 @@
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Tes strip cepat memberikan indikasi awal (`presumptive`) dan tidak memiliki spesifisitas struktur seperti spektrometri massa.</p>
+<p>Tes strip cepat memberikan indikasi awal (<code>presumptive</code>) dan tidak memiliki spesifisitas struktur seperti spektrometri massa.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Nilai prediksi positif: `PPV = TP / (TP + FP)`.</p>
+<p>Nilai prediksi positif: <code>PPV = TP / (TP + FP)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada populasi prevalensi rendah, positif palsu strip amfetamina dapat mencapai proporsi besar bila tanpa konfirmasi.</p>
+<p>Pada populasi prevalensi rendah, positif palsu strip amfetamina dapat mencapai proporsi besar bila tanpa konfirmasi. Hitungan: 8 TP dan 12 FP memberi <code>PPV = 8 / 20 = 40%</code>. Latihan: hitung PPV jika FP turun menjadi 2.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas alat pembaca optik portabel secara elektronik.</p>
@@ -2229,10 +2231,10 @@
 <p>Reaktivitas silang terjadi karena kesamaan gugus fenetilamina sehingga antibodi mengikat struktur analog di luar analit target.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Persentase reaktivitas silang: `%CR = (Cut-off_target / C_analog_setara) x 100%`.</p>
+<p>Persentase reaktivitas silang: <code>%CR = (Cut-off_target / C_analog_setara) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Konsumsi obat dekongestan dosis tinggi dapat menembus ambang skrining `1.000 ng/mL` amfetamina pada uji EMIT.</p>
+<p>Konsumsi obat dekongestan dosis tinggi dapat menembus ambang skrining <code>1.000 ng/mL</code> amfetamina pada uji EMIT. Hitungan: cut-off <code>1.000 ng/mL</code> dan respons setara pseudoefedrin <code>50.000 ng/mL</code> memberi <code>%CR = 2%</code>. Latihan: hitung <code>%CR</code> bila setara pada <code>25.000 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas farmakodinamik obat flu.</p>
@@ -2257,18 +2259,18 @@
 <ul>
 <li>Antibodi opioid klasik sangat peka pada morfin dan kodein namun lemah pada oksikodon.</li>
 <li>Fentanil, metadon, tramadol, dan buprenorfin membutuhkan reagen immunoassay terpisah.</li>
-<li>Konsumsi biji poppy (*Papaver somniferum*) dapat menembus ambang morfin `300 ng/mL`.</li>
+<li>Konsumsi biji poppy (*Papaver somniferum*) dapat menembus ambang morfin <code>300 ng/mL</code>.</li>
 <li>Penggunaan rifampisin atau kuinolon jarang namun pernah dilaporkan mengganggu beberapa kit.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Kegagalan mengenali celah spektrum antibodi menyebabkan `negatif palsu` pada overdosis opioid sintetik berbahaya.</p>
+<p>Kegagalan mengenali celah spektrum antibodi menyebabkan <code>negatif palsu</code> pada overdosis opioid sintetik berbahaya.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Sensitivitas diagnostik: `Se = TP / (TP + FN)`.</p>
+<p>Sensitivitas diagnostik: <code>Se = TP / (TP + FN)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Kasus keracunan fentanil dapat tampak negatif pada skrining opioid standar apabila tidak ditambahkan kit fentanil khusus.</p>
+<p>Kasus keracunan fentanil dapat tampak negatif pada skrining opioid standar apabila tidak ditambahkan kit fentanil khusus. Hitungan: 35 terdeteksi dari 50 overdosis memberi <code>Se = 70%</code>. Latihan: hitung <code>Se</code> bila 48 kasus terdeteksi.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas gejala klinis overdosis.</p>
@@ -2293,7 +2295,7 @@
 <ul>
 <li>Ambang skrining umumnya disetel lebih tinggi daripada ambang konfirmasi.</li>
 <li>Uji kurva ROC untuk menyeimbangkan laju positif palsu dan negatif palsu.</li>
-<li>Verifikasi kontrol kualitas negatif, di bawah cut-off (`-25%`), dan di atas cut-off (`+25%`).</li>
+<li>Verifikasi kontrol kualitas negatif, di bawah cut-off (<code>-25%</code>), dan di atas cut-off (<code>+25%</code>).</li>
 <li>Evaluasi stabilitas suhu reagen dan tanggal kedaluwarsa kit.</li>
 </ul>
 
@@ -2301,10 +2303,10 @@
 <p>Pemilihan cut-off merupakan kompromi statistik antara sensitivitas deteksi dan perlindungan terhadap tuduhan keliru.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Spesifisitas diagnostik: `Sp = TN / (TN + FP)`.</p>
+<p>Spesifisitas diagnostik: <code>Sp = TN / (TN + FP)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penurunan cut-off opiat urin dari `2.000 ng/mL` menjadi `300 ng/mL` menaikkan deteksi morfin tetapi juga sensitivitas biji poppy.</p>
+<p>Penurunan cut-off opiat urin dari <code>2.000 ng/mL</code> menjadi <code>300 ng/mL</code> menaikkan deteksi morfin tetapi juga sensitivitas biji poppy. Hitungan: 196 negatif sejati dari 200 sampel negatif memberi <code>Sp = 98%</code>. Latihan: hitung laju positif palsu (<code>1 - Sp</code>).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas audit finansial pengadaan reagen.</p>
@@ -2322,7 +2324,7 @@
 <details>
 <summary><h2>Bab 13: Konfirmasi GC-MS dan Analisis Stereoisomer</h2></summary>
 
-**Catatan:** Bab ini membahas konfigurasi kromatografi gas-spektrometri massa (GC-MS) untuk konfirmasi selektif amfetamina, opioid, dan GHB.
+<p><strong>Catatan:</strong> Bab ini membahas konfigurasi kromatografi gas-spektrometri massa (GC-MS) untuk konfirmasi selektif amfetamina, opioid, dan GHB.</p>
 
 <details>
 <summary><h3>A. Pemilihan Kolom Kapiler dan Program Suhu GC</h3></summary>
@@ -2330,13 +2332,13 @@
 <p><strong>Brief:</strong> Menentukan fase diam, panjang kolom, serta gradien suhu guna memisahkan amfetamina, opioid, dan metabolit isomerik (Skoog et al., 2018; Moffat et al., 2011).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu merancang pemisahan dasar (`Rs >= 1,5`) antara pasangan analit kritis.</p>
+<p>Mahasiswa mampu merancang pemisahan dasar (<code>Rs >= 1,5</code>) antara pasangan analit kritis.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
 <li>Kolom nonpolar 5%-fenil-95%-dimetilpolisiloksan (DB-5ms, 30 m x 0,25 mm x 0,25 um).</li>
-<li>Gas pembawa helium murni tinggi dengan laju alir konstan `1,0-1,2 mL/min`.</li>
-<li>Injektor split/splitless pada suhu `250-280 C` dengan liner silanisasi.</li>
+<li>Gas pembawa helium murni tinggi dengan laju alir konstan <code>1,0-1,2 mL/min</code>.</li>
+<li>Injektor split/splitless pada suhu <code>250-280 C</code> dengan liner silanisasi.</li>
 <li>Program suhu bertahap untuk memisahkan volatil amfetamina sekaligus opioid berat.</li>
 </ul>
 
@@ -2344,10 +2346,10 @@
 <p>Resolusi kromatografi gas dikendalikan oleh volatilitas turunan analit dan interaksi dispersif dengan fase diam.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Resolusi puncak: `Rs = 2(tR2 - tR1) / (w1 + w2)`.</p>
+<p>Resolusi puncak: <code>Rs = 2(tR2 - tR1) / (w1 + w2)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pemisahan turunan TMS morfin dan kodein membutuhkan ramp akhir `10 C/min` hingga `300 C`.</p>
+<p>Pemisahan turunan TMS morfin dan kodein membutuhkan ramp akhir <code>10 C/min</code> hingga <code>300 C</code>. Hitungan: <code>tR1 = 8,20</code>, <code>tR2 = 8,55</code>, <code>w1 = 0,18</code>, <code>w2 = 0,20 min</code> memberi <code>Rs = 1,84</code>. Latihan: apakah memenuhi <code>Rs &gt;= 1,5</code>?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas desain manufaktur detektor.</p>
@@ -2380,10 +2382,10 @@
 <p>Identifikasi pasti pada GC-MS bertumpu pada kecocokan waktu retensi dan rasio intensitas ion diagnostik.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Rasio ion relatif: `IR = (Area_kualifier / Area_kuantifier) x 100%`.</p>
+<p>Rasio ion relatif: <code>IR = (Area_kualifier / Area_kuantifier) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk metamfetamina-HFB, pemantauan ion `m/z 254` (kuantifier) dengan kualifier `210` dan `118` memberikan selektivitas kuat.</p>
+<p>Untuk metamfetamina-HFB, pemantauan ion <code>m/z 254</code> (kuantifier) dengan kualifier <code>210</code> dan <code>118</code> memberikan selektivitas kuat. Hitungan: area kualifier <code>42.000</code> vs kuantifier <code>100.000</code> memberi <code>IR = 42%</code>. Latihan: tentukan rentang terima <code>±20%</code> bila <code>IR_kal = 40%</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas ionisasi kimia tekanan atmosfer.</p>
@@ -2406,9 +2408,9 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Metana atau amonia sebagai gas reaktan pada mode PCI mempertahankan ion molekul semu `[M+H]+`.</li>
+<li>Metana atau amonia sebagai gas reaktan pada mode PCI mempertahankan ion molekul semu <code>[M+H]+</code>.</li>
 <li>GC-MS/MS (SRM) memangkas derau kimia secara drastis pada darah pascakematian kotor.</li>
-<li>Batas deteksi dapat turun hingga sub-`ng/mL` untuk metabolit jejak.</li>
+<li>Batas deteksi dapat turun hingga sub-<code>ng/mL</code> untuk metabolit jejak.</li>
 <li>Pemeliharaan sumber ion tetap wajib guna menjaga stabilitas vakum.</li>
 </ul>
 
@@ -2416,10 +2418,10 @@
 <p>Ionisasi lunak menjaga bobot molekul analit ketika fragmentasi EI 70 eV terlalu ekstrem dan kehilangan ion induk.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Transisi MS/MS dinyatakan sebagai `ion prekursor -> ion produk` pada energi tumbukan tertentu.</p>
+<p>Transisi MS/MS dinyatakan sebagai <code>ion prekursor -> ion produk</code> pada energi tumbukan tertentu.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Analisis derivat GHB sering memanfaatkan PCI untuk memastikan integritas massa molekul utuh.</p>
+<p>Analisis derivat GHB sering memanfaatkan PCI untuk memastikan integritas massa molekul utuh. Hitungan: <code>S/N</code> naik dari <code>6</code> (single quad) menjadi <code>48</code> (MS/MS), yaitu <code>8x</code>. Latihan: jelaskan efeknya pada LOD.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas spektrometri massa Orbitrap beresolusi tinggi.</p>
@@ -2442,20 +2444,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Toleransi waktu retensi relatif (RRT) terhadap standar internal maksimal `±1-2%`.</li>
-<li>Toleransi rasio ion kualifier/kuantifier umumnya `±20%` relatif (atau sesuai tabel WADA).</li>
+<li>Toleransi waktu retensi relatif (RRT) terhadap standar internal maksimal <code>±1-2%</code>.</li>
+<li>Toleransi rasio ion kualifier/kuantifier umumnya <code>±20%</code> relatif (atau sesuai tabel WADA).</li>
 <li>Pembandingan terhadap kalibrator yang disuntikkan dalam batch yang sama.</li>
-<li>Pencatatan bentuk puncak dan rasio signal-to-noise (`S/N >= 3` identifikasi, `>= 10` kuantifikasi).</li>
+<li>Pencatatan bentuk puncak dan rasio signal-to-noise (<code>S/N >= 3</code> identifikasi, <code>>= 10</code> kuantifikasi).</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Kegagalan satu saja kriteria rasio ion menggugurkan identifikasi meskipun puncak muncul tepat di waktu retensi target.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Deviasi rasio ion: `%Dev = ((IR_sampel - IR_kal) / IR_kal) x 100%`.</p>
+<p>Deviasi rasio ion: <code>%Dev = ((IR_sampel - IR_kal) / IR_kal) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika `IR_kal` sebesar `45%`, sampel hanya diterima bila berada di rentang `36%` hingga `54%` (toleransi `±20%`).</p>
+<p>Jika <code>IR_kal</code> sebesar <code>45%</code>, sampel hanya diterima bila berada di rentang <code>36%</code> hingga <code>54%</code> (toleransi <code>±20%</code>). Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sanksi etik penyimpangan data.</p>
@@ -2464,7 +2466,7 @@
 <p>Dipakai langsung pada pelaporan forensik Bab 16. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Melaporkan positif ketika `IR_sampel` melenceng `35%` karena adanya ko-elusi latar.</p>
+<p>Melaporkan positif ketika <code>IR_sampel</code> melenceng <code>35%</code> karena adanya ko-elusi latar.</p>
 
 </details>
 
@@ -2474,24 +2476,24 @@
 <p><strong>Brief:</strong> Menguraikan derivatisasi kiral memakai pereaksi MTPA/TPC serta kolom kiral untuk membedakan sabu dari dekongestan legal (Levine & Kerrigan, 2020; Moffat et al., 2011).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa mampu menghitung rasio persen enansiomer `d/l` dan menginterpretasikan sumber paparan.</p>
+<p>Mahasiswa mampu mengoptimalkan parameter kolom kapiler dan program suhu GC-MS untuk memisahkan diastereomer derivat TPC dengan resolusi dasar.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Reaksi amina kiral dengan pereaksi (R)-(-)-TPC menghasilkan pasangan diastereomer.</li>
-<li>Diastereomer dapat dipisahkan pada kolom kapiler achiral DB-5ms standar.</li>
-<li>Inhaler dekongestan nasal legal mengandung `>99%` l-metamfetamina.</li>
-<li>Narkoba gelap umumnya berupa rasemat atau dominan d-metamfetamina.</li>
+<li>Kondisi reaksi derivatisasi dengan (R)-(-)-TPC anhidrat untuk membentuk diastereomer stabil.</li>
+<li>Pemilihan kolom achiral DB-5ms (30 m x 0,25 mm) vs kolom kiral selektif.</li>
+<li>Optimasi ramp suhu lambat (2–4 °C/menit) di zona elusi 180–230 °C agar puncak terpisah sempurna.</li>
+<li>Pengendalian suhu injektor untuk mencegah rasemisasi termal selama injeksi.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
-<p>Konfirmasi enansiomer wajib dilakukan sebelum memutus positif metamfetamina pada kasus sengketa obat flu.</p>
+<p>Pemisahan diastereomer memanfaatkan perbedaan energi interaksi permukaan dengan fase diam achiral sehingga sepasang enansiomer menghasilkan dua waktu retensi berbeda. Interpretasi sumber legal dan perhitungan persen isomer dibahas pada Subbab 2.B.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Proporsi isomer d: `%d = (Area_d / (Area_d + Area_l)) x 100%`.</p>
+<p>Faktor pemisahan diastereomer: <code>alpha = (tR2 - t0) / (tR1 - t0)</code> dengan syarat <code>Rs &gt;= 1,5</code> pada kromatogram GC-MS.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika terukur `85% l-isomer` dan `15% d-isomer`, hasil mengarah kuat pada paparan obat bebas atau selegilin, bukan sabu murni.</p>
+<p>Diastereomer pertama terelusi pada <code>tR1 = 12,4 min</code> dan kedua pada <code>tR2 = 13,0 min</code> dengan <code>t0 = 1,4 min</code>, sehingga <code>alpha = 11,6 / 11,0 = 1,055</code>. Latihan: bila lebar dasar keduanya <code>0,25 min</code>, hitung resolusi <code>Rs</code> dan tentukan apakah pemisahan dasar tercapai.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas farmakologi reseptor adrenergik.</p>
@@ -2509,7 +2511,7 @@
 <details>
 <summary><h2>Bab 14: Konfirmasi LC-MS/MS Multi-Analit Beresolusi Tinggi</h2></summary>
 
-**Catatan:** Bab ini mengulas pengembangan metode kromatografi cair-spektrometri massa tandem untuk kuantifikasi simultan opioid, stimulan, dan NPS.
+<p><strong>Catatan:</strong> Bab ini mengulas pengembangan metode kromatografi cair-spektrometri massa tandem untuk kuantifikasi simultan opioid, stimulan, dan NPS.</p>
 
 <details>
 <summary><h3>A. Optimasi Fase Gerak, Kolom, dan Elusi Gradien</h3></summary>
@@ -2524,17 +2526,17 @@
 <li>Fase gerak umum: air/formiat amonium pH 3,0 (A) dan metanol/asetonitril + 0,1% asam format (B).</li>
 <li>Kolom biphenyl meningkatkan retensi dan pemisahan analog aromatik opioid sintetik.</li>
 <li>Larangan memakai dapar non-volatil (fosfat/borat) yang mengkristal pada sumber ESI.</li>
-<li>Elusi gradien cepat memisahkan >30 analit dalam waktu lari `<10 menit`.</li>
+<li>Elusi gradien cepat memisahkan >30 analit dalam waktu lari <code><10 menit</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Pemisahan kromatografi yang baik tetap esensial di LC-MS/MS terutama untuk isomer bermassa sama dan transisi identik.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Faktor retensi: `k = (tR - t0) / t0`.</p>
+<p>Faktor retensi: <code>k = (tR - t0) / t0</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Morfin dan hidromorfon berbagi ion prekursor `m/z 286` sehingga wajib dipisahkan secara kromatografi minimal `Rs >= 1,5`.</p>
+<p>Morfin dan hidromorfon berbagi ion prekursor <code>m/z 286</code> sehingga wajib dipisahkan secara kromatografi minimal <code>Rs >= 1,5</code>. Hitungan: <code>t0 = 1,2 min</code> dan <code>tR = 3,6 min</code> memberi <code>k = 2,0</code>. Latihan: hitung <code>k</code> bila <code>tR = 4,2 min</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas desain pompa UHPLC secara mekanis.</p>
@@ -2557,20 +2559,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Amfetamina dan opioid terprotonasi kuat dalam mode ESI+ membentuk `[M+H]+`.</li>
-<li>GHB umumnya dianalisis dalam mode ESI- (`m/z 103 -> 85/57`) atau ESI+ dengan kontrol ketat.</li>
+<li>Amfetamina dan opioid terprotonasi kuat dalam mode ESI+ membentuk <code>[M+H]+</code>.</li>
+<li>GHB umumnya dianalisis dalam mode ESI- (<code>m/z 103 -> 85/57</code>) atau ESI+ dengan kontrol ketat.</li>
 <li>Optimasi *declustering potential* (DP) dan *collision energy* (CE) lewat infusi standar.</li>
-<li>Manajemen *dwell time* agar tiap puncak memperoleh minimal `12-15` titik data.</li>
+<li>Manajemen *dwell time* agar tiap puncak memperoleh minimal <code>12-15</code> titik data.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Mode *multiple reaction monitoring* (MRM) memfilter dua tahap massa sehingga rasio sinyal terhadap derau meningkat tajam.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Waktu siklus total = jumlah transisi x `(dwell time + inter-scan delay)`.</p>
+<p>Waktu siklus total = jumlah transisi x <code>(dwell time + inter-scan delay)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Fentanil terdeteksi peka melalui transisi `m/z 337 -> 188` (kuantifier) dan `337 -> 105` (kualifier).</p>
+<p>Fentanil terdeteksi peka melalui transisi <code>m/z 337 -> 188</code> (kuantifier) dan <code>337 -> 105</code> (kualifier). Hitungan: 20 transisi MRM (<em>dwell</em> 20 ms + delay 5 ms) memberi waktu siklus <code>0,5 s</code>. Latihan: berapa titik data pada puncak selebar <code>8 s</code>?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas ionisasi MALDI.</p>
@@ -2593,7 +2595,7 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>SIL-IS minimal memiliki pergeseran massa `+3 Da` (misal d3-morfin, d5-fentanil) agar tak tumpang tindih.</li>
+<li>SIL-IS minimal memiliki pergeseran massa <code>+3 Da</code> (misal d3-morfin, d5-fentanil) agar tak tumpang tindih.</li>
 <li>Pertahankan rasio deuterasi cukup agar tidak terjadi efek kromatografi isotop berlebihan.</li>
 <li>Cek *cross-talk* antara kanal analit konsentrasi tinggi dan SIL-IS.</li>
 <li>Standar internal ditambahkan sebelum seluruh tahap ekstraksi sampel.</li>
@@ -2603,10 +2605,10 @@
 <p>Standar internal isotop yang ko-elusi mengalami derajat supresi/penguatan ion hampir identik dengan analit target.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Rasio respons: `RR = Area_analit / Area_SIL_IS`.</p>
+<p>Rasio respons: <code>RR = Area_analit / Area_SIL_IS</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penggunaan `d5-fentanil` mengkompensasi variasi efisiensi ekstraksi maupun supresi matriks darah pascakematian.</p>
+<p>Penggunaan <code>d5-fentanil</code> mengkompensasi variasi efisiensi ekstraksi maupun supresi matriks darah pascakematian. Hitungan: area analit <code>150.000</code> dan SIL-IS <code>75.000</code> memberi <code>RR = 2,00</code>. Latihan: hitung <code>RR</code> bila keduanya tersupresi 30%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sintesis isotop stabil.</p>
@@ -2622,14 +2624,14 @@
 <details>
 <summary><h3>D. Skrining Beresolusi Tinggi (HRMS: Q-TOF / Orbitrap)</h3></summary>
 
-<p><strong>Brief:</strong> Menelaah keunggulan akuisisi massa akurat (`<5 ppm`) untuk identifikasi narkotika sintetik baru (NPS) tanpa standar awal (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menelaah keunggulan akuisisi massa akurat (<code><5 ppm</code>) untuk identifikasi narkotika sintetik baru (NPS) tanpa standar awal (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa memahami alur kerja skrining retrospektif dan konfirmasi pustaka spektra.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Resolusi massa `>= 30.000` (FWHM) memisahkan isobar dengan rumus molekul berbeda.</li>
+<li>Resolusi massa <code>>= 30.000</code> (FWHM) memisahkan isobar dengan rumus molekul berbeda.</li>
 <li>Mode Data-Dependent Acquisition (DDA) atau DIA menangkap spektrum MS/MS lengkap.</li>
 <li>Penelusuran retrospektif data mentah saat analog fentanil baru muncul di pasar.</li>
 <li>Identifikasi definitif tetap membutuhkan pencocokan standar rujukan bersertifikat.</li>
@@ -2639,10 +2641,10 @@
 <p>HRMS memungkinkan pelacakan zat psikoaktif baru yang belum memiliki metode MRM terjadwal.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kesalahan massa akurat: `ppm = ((m_ukur - m_teori) / m_teori) x 10^6`.</p>
+<p>Kesalahan massa akurat: <code>ppm = ((m_ukur - m_teori) / m_teori) x 10^6</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Analog fentanil yang terukur dengan kesalahan `<3 ppm` dan skor pustaka MS/MS tinggi dapat langsung dicurigai dan dikonfirmasi.</p>
+<p>Analog fentanil yang terukur dengan kesalahan <code><3 ppm</code> dan skor pustaka MS/MS tinggi dapat langsung dicurigai dan dikonfirmasi. Hitungan: <code>337,2274 Da</code> teoretis vs <code>337,2281 Da</code> memberi <code>+2,1 ppm</code>. Latihan: hitung ppm bila terbaca <code>337,2260 Da</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemrograman algoritma anotasi spektra.</p>
@@ -2666,7 +2668,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Injeksi blanko pelarut tepat setelah kalibrator tertinggi (ULOQ).</li>
-<li>Batas carryover: sinyal di blanko wajib `<20%` area LLOQ (atau `<10%` standar ketat).</li>
+<li>Batas carryover: sinyal di blanko wajib <code><20%</code> area LLOQ (atau <code><10%</code> standar ketat).</li>
 <li>Pencucian multi-pelarut (metanol/asetonitril/isopropanol + asam format).</li>
 <li>Waspada *in-source conversion* seperti konjugat glukuronida terurai menjadi morfin bebas.</li>
 </ul>
@@ -2675,10 +2677,10 @@
 <p>Carryover dari sampel overdosis dosis tinggi dapat mencemari sampel negatif tepat sesudahnya dan memicu positif palsu fatal.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Persen carryover: `%CO = (Area_blanko_setelah_ULOQ / Area_LLOQ) x 100%`.</p>
+<p>Persen carryover: <code>%CO = (Area_blanko_setelah_ULOQ / Area_LLOQ) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika sampel darah mengandung `5.000 ng/mL` metamfetamina, laboratorium wajib menyuntik ulang blanko dan sampel berikutnya bila dicurigai carryover.</p>
+<p>Jika sampel darah mengandung <code>5.000 ng/mL</code> metamfetamina, laboratorium wajib menyuntik ulang blanko dan sampel berikutnya bila dicurigai carryover. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perbaikan perangkat keras autosampler.</p>
@@ -2696,12 +2698,12 @@
 <details>
 <summary><h2>Bab 15: Validasi Metode, Efek Matriks, dan Ketidakpastian</h2></summary>
 
-**Catatan:** Bab ini menetapkan parameter validasi analitik mengacu pada ANSI/ASB Standard 036 dan ISO/IEC 17025 untuk menjamin keandalan hukum.
+<p><strong>Catatan:</strong> Bab ini menetapkan parameter validasi analitik mengacu pada ANSI/ASB Standard 036 dan ISO/IEC 17025 untuk menjamin keandalan hukum.</p>
 
 <details>
 <summary><h3>A. Linearitas, Model Kalibrasi, dan Pembobotan</h3></summary>
 
-<p><strong>Brief:</strong> Menguraikan pemilihan rentang kerja, jumlah kalibrator, dan regresi terbobot (`1/x` atau `1/x^2`) (Levine & Kerrigan, 2020).</p>
+<p><strong>Brief:</strong> Menguraikan pemilihan rentang kerja, jumlah kalibrator, dan regresi terbobot (<code>1/x</code> atau <code>1/x^2</code>) (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu memilih model regresi terbaik berdasarkan residu terukur.</p>
@@ -2709,19 +2711,19 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Minimal 6 level kalibrator non-nol terdistribusi sepanjang rentang dinamis.</li>
-<li>Pembobotan `1/x^2` menjaga akurasi di ujung rendah (LLOQ) saat rentang melebar >100x.</li>
-<li>Evaluasi plot residu: seluruh kalibrator harus berada dalam bias `±20%` (`±15%` di atas LLOQ).</li>
-<li>Koefisien determinasi `R^2 >= 0,99` tidak cukup tanpa inspeksi residu visual.</li>
+<li>Pembobotan <code>1/x^2</code> menjaga akurasi di ujung rendah (LLOQ) saat rentang melebar >100x.</li>
+<li>Evaluasi plot residu: seluruh kalibrator harus berada dalam bias <code>±20%</code> (<code>±15%</code> di atas LLOQ).</li>
+<li>Koefisien determinasi <code>R^2 >= 0,99</code> tidak cukup tanpa inspeksi residu visual.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Model regresi tanpa bobot didominasi oleh titik konsentrasi tinggi sehingga menyimpang tajam di dekat ambang cut-off.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Galat residu relatif: `%RE = ((C_hitung - C_nominal) / C_nominal) x 100%`.</p>
+<p>Galat residu relatif: <code>%RE = ((C_hitung - C_nominal) / C_nominal) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penggunaan model kuadratik terbobot `1/x^2` sering diperlukan untuk kurva ELISA maupun beberapa transisi ESI LC-MS/MS.</p>
+<p>Penggunaan model kuadratik terbobot <code>1/x^2</code> sering diperlukan untuk kurva ELISA maupun beberapa transisi ESI LC-MS/MS. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas desain eksperimen multivariat kompleks.</p>
@@ -2730,7 +2732,7 @@
 <p>Dasar kontrol kuantifikasi pada Bab 16 hingga Bab 18. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Memakai regresi linear tak terbobot untuk rentang `1-1.000 ng/mL` lalu mengklaim LLOQ akurat.</p>
+<p>Memakai regresi linear tak terbobot untuk rentang <code>1-1.000 ng/mL</code> lalu mengklaim LLOQ akurat.</p>
 
 </details>
 
@@ -2746,7 +2748,7 @@
 <ul>
 <li>Uji 3 level konsentrasi: Low QC (<=3x LLOQ), Mid QC, dan High QC (~80% ULOQ).</li>
 <li>Minimal 3 replikat per level per run selama 5 run terpisah.</li>
-<li>Kriteria ANSI/ASB 036: bias dalam `±20%` dan presisi `%CV <= 20%`.</li>
+<li>Kriteria ANSI/ASB 036: bias dalam <code>±20%</code> dan presisi <code>%CV <= 20%</code>.</li>
 <li>Sumber matriks kontrol wajib sedapat mungkin identik dengan sampel uji.</li>
 </ul>
 
@@ -2754,10 +2756,10 @@
 <p>Bias mengukur kedekatan rata-rata terhadap nilai benar sedangkan presisi mengukur konsistensi pengulangan.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Bias persen: `%Bias = ((Rata2_ukur - C_nominal) / C_nominal) x 100%`.</p>
+<p>Bias persen: <code>%Bias = ((Rata2_ukur - C_nominal) / C_nominal) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Bila Mid QC `100 ng/mL` menghasilkan rata-rata `108 ng/mL` dengan `%CV 7%`, metode memenuhi syarat akurasi dan presisi.</p>
+<p>Bila Mid QC <code>100 ng/mL</code> menghasilkan rata-rata <code>108 ng/mL</code> dengan <code>%CV 7%</code>, metode memenuhi syarat akurasi dan presisi. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas uji antar-laboratorium penuh.</p>
@@ -2776,13 +2778,13 @@
 <p><strong>Brief:</strong> Menguraikan eksperimen *post-extraction spike* dan infusi pascakolom untuk mengukur supresi ion pada LC-MS/MS (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat menilai apakah matriks darah atau urin mengganggu ionisasi melebihi batas `±25%`.</p>
+<p>Mahasiswa dapat menilai apakah matriks darah atau urin mengganggu ionisasi melebihi batas <code>±25%</code>.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
 <li>Gunakan minimum 10 lot matriks berbeda (bebas analit) untuk menguji variasi antar-individu.</li>
 <li>Bandingkan rata-rata area Set B (spiked pasca-ekstraksi) dengan Set A (standar murni).</li>
-<li>Periksa CV efek matriks antar-lot wajib `<= 15%`.</li>
+<li>Periksa CV efek matriks antar-lot wajib <code><= 15%</code>.</li>
 <li>Bila efek matriks >25%, perbaiki preparasi atau pastikan SIL-IS mengkompensasinya.</li>
 </ul>
 
@@ -2790,10 +2792,10 @@
 <p>Efek matriks timbul akibat komponen endogen yang berko-elusi dan mengubah efisiensi transfer ion di tetesan ESI.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Ionisasi matriks: `%ME = (Area_B / Area_A) x 100%` (`<100%` supresi, `>100%` penguatan).</p>
+<p>Ionisasi matriks: <code>%ME = (Area_B / Area_A) x 100%</code> (<code><100%</code> supresi, <code>>100%</code> penguatan).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika `%ME` fentanil `68%` (supresi `32%`) tetapi `%ME` ternormalisasi `d5-fentanil` mencapai `99%`, koreksi isotop berhasil.</p>
+<p>Jika <code>%ME</code> fentanil <code>68%</code> (supresi <code>32%</code>) tetapi <code>%ME</code> ternormalisasi <code>d5-fentanil</code> mencapai <code>99%</code>, koreksi isotop berhasil. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas fisika pembentukan tetesan Rayleigh.</p>
@@ -2816,8 +2818,8 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>LOD dievaluasi dengan syarat `S/N >= 3` plus pemenuhan kriteria rasio ion.</li>
-<li>LLOQ memenuhi bias `±20%`, `%CV <= 20%`, serta `S/N >= 10`.</li>
+<li>LOD dievaluasi dengan syarat <code>S/N >= 3</code> plus pemenuhan kriteria rasio ion.</li>
+<li>LLOQ memenuhi bias <code>±20%</code>, <code>%CV <= 20%</code>, serta <code>S/N >= 10</code>.</li>
 <li>Uji selektivitas mencakup 10 sumber matriks blanko dan analit sejenis pada konsentrasi tinggi.</li>
 <li>Uji interferensi standar internal agar kontribusi ke kanal analit tidak melampaui batas.</li>
 </ul>
@@ -2826,10 +2828,10 @@
 <p>Selektivitas memastikan respons analitik benar-benar berasal dari senyawa target tanpa kontribusi obat lain.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Batas kuantifikasi wajib lebih kecil atau sama dengan nilai cut-off administratif (umumnya `<= 0,5 x cut-off`).</p>
+<p>Batas kuantifikasi wajib lebih kecil atau sama dengan nilai cut-off administratif (umumnya <code><= 0,5 x cut-off</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk ambang konfirmasi morfin `300 ng/mL`, LLOQ ideal berada di `<= 50 ng/mL` guna memberi margin keputusan kuat.</p>
+<p>Untuk ambang konfirmasi morfin <code>300 ng/mL</code>, LLOQ ideal berada di <code><= 50 ng/mL</code> guna memberi margin keputusan kuat. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pengujian sensitivitas biologis.</p>
@@ -2848,13 +2850,13 @@
 <p><strong>Brief:</strong> Mengimplementasikan perhitungan *measurement uncertainty* berbasis data QC jangka panjang (pendekatan bottom-up/top-down) (Levine & Kerrigan, 2020).</p>
 
 <h4>Tujuan</h4>
-<p>Mahasiswa dapat menghitung ketidakpastian diperluas (`k=2`, 95,45%) untuk laporan batas hukum.</p>
+<p>Mahasiswa dapat menghitung ketidakpastian diperluas (<code>k=2</code>, 95,45%) untuk laporan batas hukum.</p>
 
 <h4>Poin bahasan</h4>
 <ul>
 <li>Kumpulkan komponen tipe A (presisi QC jangka panjang) dan tipe B (sertifikat CRM, pipet).</li>
 <li>Gabungkan menggunakan akar jumlah kuadrat (RSS).</li>
-<li>Kalikan dengan faktor cakupan `k=2` (tingkat kepercayaan sekitar 95%).</li>
+<li>Kalikan dengan faktor cakupan <code>k=2</code> (tingkat kepercayaan sekitar 95%).</li>
 <li>Sangat vital ketika konsentrasi berada dekat ambang batas legislatif (per se limit).</li>
 </ul>
 
@@ -2862,10 +2864,10 @@
 <p>Ketidakpastian pengukuran memberikan rentang interval kepercayaan di sekitar nilai terukur demi keadilan pembuktian.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Ketidakpastian diperluas: `U = k x u_c` (umumnya `k = 2`).</p>
+<p>Ketidakpastian diperluas: <code>U = k x u_c</code> (umumnya <code>k = 2</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika konsentrasi amfetamina darah `210 ng/mL ± 25 ng/mL`, batas bawahnya (`185 ng/mL`) masih di bawah cut-off `200 ng/mL`.</p>
+<p>Jika konsentrasi amfetamina darah <code>210 ng/mL ± 25 ng/mL</code>, batas bawahnya (<code>185 ng/mL</code>) masih di bawah cut-off <code>200 ng/mL</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kalkulasi statistik Bayesian kompleks.</p>
@@ -2883,7 +2885,7 @@
 <details>
 <summary><h2>Bab 16: Aplikasi Forensik: Kematian, DUID, dan DFC</h2></summary>
 
-**Catatan:** Bab ini menerapkan metode analitik toksikologi narkoba pada investigasi kematian, berkendara di bawah pengaruh obat (DUID), dan kejahatan fasilitasi obat (DFC).
+<p><strong>Catatan:</strong> Bab ini menerapkan metode analitik toksikologi narkoba pada investigasi kematian, berkendara di bawah pengaruh obat (DUID), dan kejahatan fasilitasi obat (DFC).</p>
 
 <details>
 <summary><h3>A. Toksikologi Pascakematian dan Rasio Metabolit</h3></summary>
@@ -2896,8 +2898,8 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Prioritaskan darah vena femoral daripada darah jantung untuk menekan bias PMR.</li>
-<li>Periksa rasio morfin bebas terhadap morfin total (F/T): `>0,5` sering dikaitkan dengan kematian cepat.</li>
-<li>Rasio kodein/morfin `<1` mengarah ke heroin/morfin; `>1` umumnya terkait konsumsi kodein.</li>
+<li>Periksa rasio morfin bebas terhadap morfin total (F/T): <code>>0,5</code> sering dikaitkan dengan kematian cepat.</li>
+<li>Rasio kodein/morfin <code><1</code> mengarah ke heroin/morfin; <code>>1</code> umumnya terkait konsumsi kodein.</li>
 <li>Uji rambut dan cairan vitreus membantu menilai riwayat pemakaian serta stabilitas.</li>
 </ul>
 
@@ -2905,10 +2907,10 @@
 <p>Tidak ada satu angka konsentrasi fatal tunggal yang berlaku universal karena toleransi pengguna sangat bervariasi.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Rasio bebas/total: `F/T = C_morfin_bebas / C_morfin_total`.</p>
+<p>Rasio bebas/total: <code>F/T = C_morfin_bebas / C_morfin_total</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Kehadiran `6-MAM` di cairan vitreus meski negatif di darah menguatkan penggunaan heroin sesaat sebelum kematian.</p>
+<p>Kehadiran <code>6-MAM</code> di cairan vitreus meski negatif di darah menguatkan penggunaan heroin sesaat sebelum kematian. Hitungan: morfin bebas <code>180 ng/mL</code> dan total <code>300 ng/mL</code> memberi rasio <code>F/T = 0,60</code>. Latihan: tafsirkan bila <code>F/T &gt; 0,5</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas otopsi patologi anatomi.</p>
@@ -2941,10 +2943,10 @@
 <p>Tujuan uji DUID adalah mengaitkan keberadaan zat aktif di sirkulasi dengan penurunan performa mengemudi saat kejadian.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Estimasi penurunan: `C(t) = C_0 x e^(-k_e x t)` (hanya ilustrasi konseptual terbatas).</p>
+<p>Estimasi penurunan: <code>C(t) = C_0 x e^(-k_e x t)</code> (hanya ilustrasi konseptual terbatas).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Keberadaan amfetamina dalam darah pengemudi dengan gejala agresif menjadi bukti kuat dibanding hanya metabolit di urin.</p>
+<p>Keberadaan amfetamina dalam darah pengemudi dengan gejala agresif menjadi bukti kuat dibanding hanya metabolit di urin. Hitungan: dengan <code>k_e = 0,10/jam</code> dan <code>C_0 = 200 ng/mL</code>, maka <code>C(4) ≈ 134 ng/mL</code>. Latihan: hitung perkiraan <code>C(8)</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas uji koordinasi fisik polisi (DRE).</p>
@@ -2967,26 +2969,26 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>GHB eksogen hilang dari darah dalam `4-8 jam` dan urin dalam `10-12 jam`.</li>
-<li>Sampel urin pertama wajib dikumpulkan segera memakai pengawet NaF/kalium oksalat.</li>
-<li>Analisis rambut segmental dapat dicoba 4 minggu setelah kejadian jika spesimen awal terlewat.</li>
-<li>Wajib terapkan batas cut-off endogen (`10 mg/L` urin, `5 mg/L` darah) untuk GHB.</li>
+<li>Alur investigasi DFC: pencatatan kronologi gejala, jenis minuman, dan jeda waktu pengambilan sampel.</li>
+<li>Cakupan panel multi-obat DFC selain GHB: flunitrazepam, zolpidem, ketamina, dan skopolamin.</li>
+<li>Strategi pengumpulan sampel alternatif (rambut segmental 4–6 minggu pascakejadian) saat pelaporan tertunda.</li>
+<li>Rujukan dasar kimia, batas endogen, dan jendela deteksi GHB terdapat pada Bab 7.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Keberhasilan pengungkapan kasus DFC sangat ditentukan oleh kecepatan pengambilan sampel dan sensitivitas metode jejak.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Rasio jendela deteksi: darah (`<8 jam`) < urin (`<12 jam`) < rambut (mingguan/bulanan).</p>
+<p>Rasio jendela deteksi: darah (<code><8 jam</code>) < urin (<code><12 jam</code>) < rambut (mingguan/bulanan).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada jeda 24 jam pascakejadian, pemeriksaan urin dengan LC-MS/MS ultra-sensitif tetap direkomendasikan bersama pencatatan jeda waktu.</p>
+<p>Korban melapor <code>36 jam</code> pascakejadian dengan dugaan minuman dicampur sedatif. Karena sampel urin awal melewati jendela optimal zat eliminasi cepat, penyidik tetap mengamankan urin LC-MS/MS ultra-sensitif sekaligus menjadwalkan pengambilan rambut <code>4 minggu</code> kemudian. Latihan: hitung panjang segmen rambut proksimal (laju tumbuh <code>1 cm/bulan</code>) yang mewakili periode kejadian 4 minggu lalu.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas konseling psikologis korban.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melengkapi bahasan GHB di Bab 8. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Melengkapi bahasan kimia, ambang endogen, dan jendela deteksi GHB di Bab 7. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menunda pengumpulan sampel urin korban hingga keesokan hari sehingga GHB terekskresi tuntas.</p>
@@ -3016,7 +3018,7 @@
 <p>Skor risiko kualitatif meningkat tajam bila dua depresan SSP terdeteksi bersamaan di darah.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Kadar morfin sedang disertai etanol darah tinggi dan alprazolam kerap ditemukan pada investigasi kematian mendadak.</p>
+<p>Kadar morfin sedang disertai etanol darah tinggi dan alprazolam kerap ditemukan pada investigasi kematian mendadak. Hitungan: etanol <code>0,12 g/dL</code> bersama morfin <code>120 ng/mL</code> mempertinggi risiko depresi napas fatal. Latihan: sebutkan 2 depresan lain yang perlu diuji.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme ikatan reseptor secara mendalam (Bidang 05).</p>
@@ -3052,7 +3054,7 @@
 <p>Format opini: didukung oleh bukti analitik, literatur terverifikasi, dan konteks kasus.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Menyatakan `ditemukan 6-MAM terkonfirmasi GC-MS/MS` lebih akurat daripada `korban terbukti menyuntik heroin` tanpa konteks.</p>
+<p>Menyatakan <code>ditemukan 6-MAM terkonfirmasi GC-MS/MS</code> lebih akurat daripada <code>korban terbukti menyuntik heroin</code> tanpa konteks. Hitungan: hasil <code>240 ng/mL</code> dengan <code>U = 12%</code> dilaporkan <code>240 ± 29 ng/mL</code>. Latihan: nilai terhadap cut-off <code>200 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas strategi hukum pembela.</p>
@@ -3070,7 +3072,7 @@
 <details>
 <summary><h2>Bab 17: Pengujian Tempat Kerja dan Deteksi Adulterasi</h2></summary>
 
-**Catatan:** Bab ini mengulas standar skrining narkoba tempat kerja, verifikasi validitas spesimen (SVT), dan peran Medical Review Officer (MRO).
+<p><strong>Catatan:</strong> Bab ini mengulas standar skrining narkoba tempat kerja, verifikasi validitas spesimen (SVT), dan peran Medical Review Officer (MRO).</p>
 
 <details>
 <summary><h3>A. Standar Panel 5-Drug dan Panel Diperluas</h3></summary>
@@ -3084,8 +3086,8 @@
 <ul>
 <li>Panel dasar mencakup amfetamina, opioid/opiat, kokain, kanabinoid, dan PCP.</li>
 <li>Pembaruan panel opioid mencakup hidrokodon, hidromorfon, oksikodon, dan oksimorfon.</li>
-<li>Cut-off konfirmasi metamfetamina `250 ng/mL` mensyaratkan amfetamina `>= 100 ng/mL`.</li>
-<li>Cut-off konfirmasi morfin/kodein `2.000 ng/mL` dan `6-MAM` `10 ng/mL`.</li>
+<li>Cut-off konfirmasi metamfetamina <code>250 ng/mL</code> mensyaratkan amfetamina <code>>= 100 ng/mL</code>.</li>
+<li>Cut-off konfirmasi morfin/kodein <code>2.000 ng/mL</code> dan <code>6-MAM</code> <code>10 ng/mL</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
@@ -3095,7 +3097,7 @@
 <p>Keputusan: positif terkonfirmasi hanya bila skrining >= cut-off AND konfirmasi >= cut-off.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Hasil skrining opiat positif yang mengandung morfin `800 ng/mL` pada program ambang `2.000 ng/mL` dilaporkan negatif.</p>
+<p>Hasil skrining opiat positif yang mengandung morfin <code>800 ng/mL</code> pada program ambang <code>2.000 ng/mL</code> dilaporkan negatif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kebijakan HRD tentang sanksi karyawan.</p>
@@ -3118,20 +3120,20 @@
 
 <h4>Poin bahasan</h4>
 <ul>
-<li>Suhu urin segar wajib `32-38 C` dalam waktu 4 menit pasca-pengumpulan.</li>
-<li>Urin encer: kreatinin `>= 2 mg/dL` dan `< 20 mg/dL` disertai berat jenis `>1,0010` hingga `<1,0030`.</li>
-<li>Urin substitusi: kreatinin `< 2 mg/dL` dan berat jenis `<= 1,0010` atau `>= 1,0200`.</li>
-<li>Urin teradulterasi: pH `< 4,0` atau `>= 11,0`, atau terdeteksi nitrit/kromat/pemutih.</li>
+<li>Suhu urin segar wajib <code>32-38 C</code> dalam waktu 4 menit pasca-pengumpulan.</li>
+<li>Urin encer: kreatinin <code>>= 2 mg/dL</code> dan <code>< 20 mg/dL</code> disertai berat jenis <code>>1,0010</code> hingga <code><1,0030</code>.</li>
+<li>Urin substitusi: kreatinin <code>< 2 mg/dL</code> dan berat jenis <code><= 1,0010</code> atau <code>>= 1,0200</code>.</li>
+<li>Urin teradulterasi: pH <code>< 4,0</code> atau <code>>= 11,0</code>, atau terdeteksi nitrit/kromat/pemutih.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Pengujian validitas spesimen melindungi integritas program dari upaya manipulasi fisik maupun kimiawi sampel.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kriteria encer: `2 <= Cr < 20 mg/dL` AND `1,0010 < SG < 1,0030`.</p>
+<p>Kriteria encer: <code>2 <= Cr < 20 mg/dL</code> AND <code>1,0010 < SG < 1,0030</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel bersuhu `28 C` dengan kreatinin `0,8 mg/dL` diidentifikasi sebagai dugaan substitusi cairan eksternal.</p>
+<p>Sampel bersuhu <code>28 C</code> dengan kreatinin <code>0,8 mg/dL</code> diidentifikasi sebagai dugaan substitusi cairan eksternal. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas prosedur hukum pemecatan pekerja.</p>
@@ -3164,10 +3166,10 @@
 <p>Adulteran bekerja dengan cara merusak analit target atau menghambat reaksi antibodi-enzim pada pengujian skrining.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Indikator nitrit abnormal umumnya `>= 500 mcg/mL` pada pedoman validitas spesimen.</p>
+<p>Indikator nitrit abnormal umumnya <code>>= 500 mcg/mL</code> pada pedoman validitas spesimen.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penambahan pemutih membuat pH melonjak di atas `11` dan dapat menurunkan respons uji immunoassay secara drastis.</p>
+<p>Penambahan pemutih membuat pH melonjak di atas <code>11</code> dan dapat menurunkan respons uji immunoassay secara drastis. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik kimia analitik air limbah.</p>
@@ -3191,7 +3193,7 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>MRO memverifikasi resep dokter yang sah bagi kodein, oksikodon, atau amfetamina medis.</li>
-<li>Pemeriksaan rasio enansiomer `d/l` membantu MRO menilai penggunaan obat flu legal.</li>
+<li>Pemeriksaan rasio enansiomer <code>d/l</code> membantu MRO menilai penggunaan obat flu legal.</li>
 <li>Hasil laboratorium *non-negative* ditahan kerahasiaannya selama wawancara MRO.</li>
 <li>MRO dapat memerintahkan uji ulang botol B (*split specimen*) bila diminta donor.</li>
 </ul>
@@ -3203,7 +3205,7 @@
 <p>Hasil akhir HR = verifikasi laboratorium + verifikasi penjelasan medis sah.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Positif kodein terkonfirmasi dapat diubah MRO menjadi negatif apabila pasien menunjukkan resep aktif yang valid.</p>
+<p>Positif kodein terkonfirmasi dapat diubah MRO menjadi negatif apabila pasien menunjukkan resep aktif yang valid. Hitungan: kodein <code>2.800 ng/mL</code> dengan resep aktif terverifikasi MRO berubah menjadi negatif terverifikasi. Latihan: sebutkan 1 dokumen yang dicek MRO.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas konsultasi psikiatri perusahaan.</p>
@@ -3236,10 +3238,10 @@
 <p>Skema *split specimen* menjamin objektivitas karena sampel pembanding dapat diuji ulang di fasilitas independen.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Keputusan rekonfirmasi: `terdeteksi >= LOD` -> konsisten dengan hasil positif botol A.</p>
+<p>Keputusan rekonfirmasi: <code>terdeteksi >= LOD</code> -> konsisten dengan hasil positif botol A.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Permintaan uji ulang botol B wajib diproses dalam batas waktu yang ditetapkan kebijakan program tanpa membuka segel sebelumnya.</p>
+<p>Permintaan uji ulang botol B wajib diproses dalam batas waktu yang ditetapkan kebijakan program tanpa membuka segel sebelumnya. Hitungan: <code>60 mL</code> urin dibagi Botol A <code>40 mL</code> dan Botol B <code>20 mL</code>. Latihan: sebutkan syarat konfirmasi Botol B.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas arsitektur sistem informasi laboratorium.</p>
@@ -3257,7 +3259,7 @@
 <details>
 <summary><h2>Bab 18: Pengujian Anti-Doping Olahraga (WADA)</h2></summary>
 
-**Catatan:** Bab ini mengulas aturan pengujian doping berbasis daftar terlarang WADA, klasifikasi stimulan/narkotika dalam kompetisi, dan standar laboratorium.
+<p><strong>Catatan:</strong> Bab ini mengulas aturan pengujian doping berbasis daftar terlarang WADA, klasifikasi stimulan/narkotika dalam kompetisi, dan standar laboratorium.</p>
 
 <details>
 <summary><h3>A. Daftar Terlarang WADA: Stimulan (S6) dan Narkotika (S7)</h3></summary>
@@ -3279,10 +3281,10 @@
 <p>Daftar terlarang WADA diperbarui setiap tahun sehingga laboratorium wajib menyesuaikan panel analitik secara berkala.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Keputusan `AAF` (*Adverse Analytical Finding*) merujuk pada kategori larangan sesuai tanggal pengambilan sampel.</p>
+<p>Keputusan <code>AAF</code> (*Adverse Analytical Finding*) merujuk pada kategori larangan sesuai tanggal pengambilan sampel.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Morfin dalam urin memiliki *decision limit* WADA sehingga kadar rendah dari kodein/makanan tidak langsung memicu sanksi.</p>
+<p>Morfin dalam urin memiliki *decision limit* WADA sehingga kadar rendah dari kodein/makanan tidak langsung memicu sanksi. Hitungan: sampel atlet tanggal <code>2024-06-01</code> tunduk pada larangan tramadol dalam kompetisi. Latihan: sebutkan kode kelas WADA untuk morfin.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kode etik olahraga internasional.</p>
@@ -3307,7 +3309,7 @@
 <ul>
 <li>Zat *non-threshold* (amfetamina, fentanil): cukup konfirmasi identitas dengan sensitivitas memenuhi MRPL.</li>
 <li>Zat *threshold* (morfin, efedrin, pseudoefedrin): wajib kuantifikasi melampaui *decision limit* (DL).</li>
-<li>Contoh MRPL stimulan umumnya berada di rentang puluhan hingga ratusan `ng/mL`.</li>
+<li>Contoh MRPL stimulan umumnya berada di rentang puluhan hingga ratusan <code>ng/mL</code>.</li>
 <li>Laporan DL menyertakan koreksi ketidakpastian pengukuran (MU).</li>
 </ul>
 
@@ -3315,10 +3317,10 @@
 <p>Konsep MRPL memastikan semua laboratorium terakreditasi WADA di dunia memiliki tingkat sensitivitas seragam.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Untuk zat berambang: `C_terukur > DL` (dengan `DL = T + g_U`).</p>
+<p>Untuk zat berambang: <code>C_terukur > DL</code> (dengan <code>DL = T + g_U</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pseudoefedrin di urin atlet baru dilaporkan AAF bila melampaui `150 mcg/mL` (mempertimbangkan DL dan MU).</p>
+<p>Pseudoefedrin di urin atlet baru dilaporkan AAF bila melampaui <code>150 mcg/mL</code> (mempertimbangkan DL dan MU). Hitungan: ambang <code>T = 150 mcg/mL</code> dan <code>g_U = 12 mcg/mL</code> memberi <code>DL = 162 mcg/mL</code>. Latihan: putuskan hasil sampel <code>158 mcg/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sanksi diskualifikasi federasi.</p>
@@ -3342,8 +3344,8 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Volume minimum urin 90 mL dibagi ke botol A (60 mL) dan botol B (30 mL).</li>
-<li>Jika berat jenis (SG) `< 1,005` (alat refraktometer), sampel dianggap encer dan diminta sampel tambahan.</li>
-<li>Pada atlet terdehidrasi pasca-lomba (`SG > 1,020`), kadar zat *threshold* dikoreksi terhadap SG 1,020.</li>
+<li>Jika berat jenis (SG) <code>< 1,005</code> (alat refraktometer), sampel dianggap encer dan diminta sampel tambahan.</li>
+<li>Pada atlet terdehidrasi pasca-lomba (<code>SG > 1,020</code>), kadar zat *threshold* dikoreksi terhadap SG 1,020.</li>
 <li>Analisis Sampel B dilaksanakan dengan pengawasan atlet atau perwakilannya.</li>
 </ul>
 
@@ -3351,10 +3353,10 @@
 <p>Koreksi berat jenis mencegah atlet yang dehidrasi berat dinyatakan melampaui ambang secara tidak adil.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Koreksi SG: `C_kor = C_ukur x ((1,020 - 1) / (SG_sampel - 1))`.</p>
+<p>Koreksi SG: <code>C_kor = C_ukur x ((1,020 - 1) / (SG_sampel - 1))</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin pasca-maraton dengan `SG 1,030` memiliki konsentrasi mentah lebih pekat sehingga wajib dikoreksi ke basis `1,020`.</p>
+<p>Urin pasca-maraton dengan <code>SG 1,030</code> memiliki konsentrasi mentah lebih pekat sehingga wajib dikoreksi ke basis <code>1,020</code>. Hitungan: <code>180 mcg/mL</code> pada <code>SG 1,030</code> dikoreksi ke <code>1,020</code> menjadi <code>120 mcg/mL</code>. Latihan: hitung bila <code>SG = 1,025</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas jadwal keberadaan atlet (*whereabouts*).</p>
@@ -3363,7 +3365,7 @@
 <p>Sejalan dengan prosedur rantai bukti Bab 10. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Tidak mengoreksi kadar pseudoefedrin atau morfin pada sampel dengan berat jenis `> 1,020`.</p>
+<p>Tidak mengoreksi kadar pseudoefedrin atau morfin pada sampel dengan berat jenis <code>> 1,020</code>.</p>
 
 </details>
 
@@ -3390,7 +3392,7 @@
 <p>Kesesuaian izin TUE dinilai terhadap jenis zat, dosis, dan masa berlaku sertifikat medis.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Konsumsi stimulan mirip amfetamina (misal DMAA) dari suplemen tanpa disadari tetap berpotensi menghasilkan AAF.</p>
+<p>Konsumsi stimulan mirip amfetamina (misal DMAA) dari suplemen tanpa disadari tetap berpotensi menghasilkan AAF. Hitungan: kapsul <code>500 mg</code> terkontaminasi <code>0,1%</code> stimulan mengandung <code>500 mcg</code> zat terlarang. Latihan: jelaskan makna <em>strict liability</em>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas hukum arbitrase olahraga (CAS).</p>
@@ -3415,7 +3417,7 @@
 <ul>
 <li>Laboratorium wajib memelihara akreditasi ISO/IEC 17025 sekaligus lisensi WADA ISL.</li>
 <li>Mengikuti skema EQAS (*External Quality Assessment Scheme*) berkala.</li>
-<li>Waktu pelaporan hasil skrining kompetisi utama sering dibatasi `24-48 jam`.</li>
+<li>Waktu pelaporan hasil skrining kompetisi utama sering dibatasi <code>24-48 jam</code>.</li>
 <li>Satu positif palsu berat dapat berujung pencabutan izin akreditasi.</li>
 </ul>
 
@@ -3426,7 +3428,7 @@
 <p>Kinerja EQAS dinilai berdasarkan ketepatan identifikasi kualitatif dan skor-z kuantitatif.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Selama kejuaraan besar, laboratorium membagi shift kerja 24 jam penuh dengan verifikasi berlapis sebelum unggah ke sistem ADAMS.</p>
+<p>Selama kejuaraan besar, laboratorium membagi shift kerja 24 jam penuh dengan verifikasi berlapis sebelum unggah ke sistem ADAMS. Hitungan: target <code>24 jam</code> dikurangi analisis <code>14 jam</code> menyisakan <code>10 jam</code> verifikasi ganda. Latihan: hitung skor-z bila <code>x_lab = 112</code>, <code>x_ref = 100</code>, <code>SD = 8</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas manajemen anggaran ajang olahraga.</p>
@@ -3444,7 +3446,7 @@
 <details>
 <summary><h2>Bab 19: Aplikasi di Indonesia dan Peran BNN</h2></summary>
 
-**Catatan:** Bab ini mengontekstualisasikan toksikologi narkoba pada regulasi nasional Indonesia, alur kerja Laboratorium BNN, dan jejaring Puslabfor.
+<p><strong>Catatan:</strong> Bab ini mengontekstualisasikan toksikologi narkoba pada regulasi nasional Indonesia, alur kerja Laboratorium BNN, dan jejaring Puslabfor.</p>
 
 <details>
 <summary><h3>A. Kerangka Hukum UU No. 35 Tahun 2009 tentang Narkotika</h3></summary>
@@ -3469,13 +3471,13 @@
 <p>Kecocokan identitas: nama IUPAC + struktur + nomor CAS dibandingkan lampiran UU/Permenkes terbaru.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Munculnya turunan katinon atau fentanil baru memerlukan pembaruan standar referensi di lab agar dapat dijerat regulasi terbaru.</p>
+<p>Munculnya turunan katinon atau fentanil baru memerlukan pembaruan standar referensi di lab agar dapat dijerat regulasi terbaru. Hitungan: penambahan 12 NPS pada daftar 180 narkotika menghasilkan <code>192 zat</code>. Latihan: sebutkan golongan UU 35/2009 untuk kodein.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tafsir hukum pidana vonis pengadilan.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melengkapi ruang lingkup Indonesia yang dibuka pada Bab 1. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Melengkapi ruang lingkup Indonesia yang dibuka pada Bab 1. Sumber: UU RI No. 35 Tahun 2009 tentang Narkotika &amp; Permenkes pembaruan daftar narkotika (ketentuan hukum); prinsip identifikasi struktur merujuk Levine &amp; Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Merujuk daftar lampiran UU 2009 awal tanpa mengecek pembaruan Permenkes terkini.</p>
@@ -3505,13 +3507,13 @@
 <p>Alur pengujian: penerimaan segel -> skrining -> konfirmasi GC-MS/LC-MS/MS -> laporan berita acara.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pengujian rambut di lab BNN memungkinkan deteksi riwayat paparan amfetamina atau opioid selama beberapa bulan terakhir.</p>
+<p>Pengujian rambut di lab BNN memungkinkan deteksi riwayat paparan amfetamina atau opioid selama beberapa bulan terakhir. Hitungan: batch <code>40 sampel</code> dengan 15% QC+blanko membutuhkan minimal <code>6 injeksi</code> kontrol. Latihan: sebutkan 2 barang bukti non-biologis.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas struktur organisasi penindakan lapangan BNN.</p>
 
 <h4>Keterkaitan</h4>
-<p>Menghubungkan teknik instrumental Bab 13 dan Bab 14 ke praktik lokal. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Menghubungkan teknik instrumental Bab 13 dan Bab 14 ke praktik lokal BNN. Sumber: UU RI No. 35 Tahun 2009 tentang Narkotika &amp; pedoman kelembagaan BNN (tugas nasional); prinsip ISO/IEC 17025 &amp; instrumentasi merujuk Levine &amp; Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menganggap uji strip urin awal di lapangan sudah menggantikan pengujian laboratorium BNN.</p>
@@ -3541,13 +3543,13 @@
 <p>Skema rujukan ditentukan oleh sifat barang bukti dan kewenangan penyidik pemohon.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Kasus keracunan obat sirup oplosan atau kapsul penenang ilegal sering memerlukan koordinasi teknis antara BPOM dan Puslabfor.</p>
+<p>Kasus keracunan obat sirup oplosan atau kapsul penenang ilegal sering memerlukan koordinasi teknis antara BPOM dan Puslabfor. Hitungan: 30% dari <code>50 kasus</code> campuran berarti <code>15 kasus</code> koordinasi BPOM-Puslabfor. Latihan: instansi mana yang mengawasi obat palsu?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme anggaran antar-kementerian.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melanjutkan pemetaan kelembagaan di Bab 1. Sumber: Moffat et al., 2011; Levine & Kerrigan, 2020.</p>
+<p>Melanjutkan pemetaan kelembagaan di Bab 1. Sumber: UU RI No. 35 Tahun 2009 tentang Narkotika &amp; Permenkes terkait (jejaring BNN, Puslabfor Polri, BPOM, Kemenkes); prinsip rujukan forensik merujuk Levine &amp; Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Mengirim sampel barang bukti kriminal tanpa surat permohonan resmi penyidik.</p>
@@ -3577,13 +3579,13 @@
 <p>Hasil pro justitia wajib mencantumkan metode uji, kesimpulan senyawa, dan penggolongan regulasi.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penerbitan SKBN harus tetap mewaspadai potensi positif palsu akibat obat flu atau obat resep yang dikonsumsi sah.</p>
+<p>Penerbitan SKBN harus tetap mewaspadai potensi positif palsu akibat obat flu atau obat resep yang dikonsumsi sah. Hitungan: dari <code>120 pemohon</code> SKBN dengan 3 strip reaktif (2,5%), ketiga sampel wajib dikonfirmasi. Latihan: berapa persen negatif awal?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas biaya administrasi layanan publik.</p>
 
 <h4>Keterkaitan</h4>
-<p>Sejalan dengan prosedur SVT dan MRO di Bab 17. Sumber: Skoog et al., 2018; Levine & Kerrigan, 2020.</p>
+<p>Sejalan dengan prosedur SVT dan MRO di Bab 17. Sumber: UU RI No. 35 Tahun 2009 tentang Narkotika &amp; regulasi SKBN/BAP nasional; prinsip konfirmasi orthogonal merujuk Levine &amp; Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menyatakan seseorang pengguna narkotika hanya dari strip positif tanpa konfirmasi atau tinjauan riwayat obat.</p>
@@ -3613,13 +3615,13 @@
 <p>Indikator kapasitas: cakupan akreditasi + waktu tanggap uji + ketersediaan CRM.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Laboratorium daerah dapat melakukan skrining awal tervalidasi dan merujuk kasus konfirmasi kompleks ke balai pusat.</p>
+<p>Laboratorium daerah dapat melakukan skrining awal tervalidasi dan merujuk kasus konfirmasi kompleks ke balai pusat. Hitungan: stok CRM <code>4 bulan</code> vs waktu impor <code>6 bulan</code> menimbulkan celah <code>2 bulan</code>. Latihan: sebutkan 1 strategi mitigasi daerah.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas rancangan kebijakan fiskal pemerintah.</p>
 
 <h4>Keterkaitan</h4>
-<p>Menjadi landasan perencanaan laboratorium pada Bab 21. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Menjadi landasan perencanaan laboratorium daerah pada Bab 21. Sumber: Prinsip penjaminan mutu &amp; manajemen CRM merujuk Levine &amp; Kerrigan, 2020 serta Skoog et al., 2018; konteks jejaring nasional merujuk UU RI No. 35 Tahun 2009 tentang Narkotika.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Memaksakan analisis kuantitatif zat baru memakai instrumen tanpa standar referensi sah.</p>
@@ -3631,7 +3633,7 @@
 <details>
 <summary><h2>Bab 20: Kesalahan Umum dan Jebakan Interpretasi Analitik</h2></summary>
 
-**Catatan:** Bab ini merangkum kesalahan teknis, administratif, dan interpretatif paling sering terjadi dalam toksikologi narkoba beserta mitigasinya.
+<p><strong>Catatan:</strong> Bab ini merangkum kesalahan teknis, administratif, dan interpretatif paling sering terjadi dalam toksikologi narkoba beserta mitigasinya.</p>
 
 <details>
 <summary><h3>A. Ketergantungan Berlebihan pada Skrining Tunggal</h3></summary>
@@ -3656,7 +3658,7 @@
 <p>Skema dua tahap wajib: Imunoasai (seleksi) -> GC-MS / LC-MS/MS (kepastian struktur).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Kasus sengketa obat batuk atau bupropion hampir seluruhnya selesai begitu hasil dikonfirmasi melalui LC-MS/MS.</p>
+<p>Kasus sengketa obat batuk atau bupropion hampir seluruhnya selesai begitu hasil dikonfirmasi melalui LC-MS/MS. Hitungan: spesifisitas 98% pada 1.000 orang bebas narkoba tetap memicu <code>20 positif palsu</code>. Latihan: mengapa konfirmasi orthogonal menekan angka ini?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tuntutan perdata malapraktik.</p>
@@ -3692,7 +3694,7 @@
 <p>Indeks keandalan pra-analitik ditentukan oleh jenis tabung, pengawet, suhu, dan jeda waktu.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Kadar 6-MAM negatif pada darah pascakematian yang disimpan di suhu ruang tiga hari tidak membuktikan absennya heroin.</p>
+<p>Kadar 6-MAM negatif pada darah pascakematian yang disimpan di suhu ruang tiga hari tidak membuktikan absennya heroin. Hitungan: degradasi <code>6-MAM</code> 25%/hari dari <code>40 ng/mL</code> menyisakan <code>22,5 ng/mL</code> pada hari ke-2. Latihan: hitung sisa hari ke-3.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas logistik kurir komersial.</p>
@@ -3717,7 +3719,7 @@
 <ul>
 <li>Periksa simetri puncak dan rasio ion setiap kali bentuk puncak melebar atau berbahu.</li>
 <li>Evaluasi blanko pasca-ULOQ untuk memastikan carryover terkendali.</li>
-<li>Waspadai supresi ion ekstrem yang menjatuhkan area standar internal hingga `<50%`.</li>
+<li>Waspadai supresi ion ekstrem yang menjatuhkan area standar internal hingga <code><50%</code>.</li>
 <li>Periksa kembali kurva kalibrasi bila kontrol QC melenceng sistematis.</li>
 </ul>
 
@@ -3725,10 +3727,10 @@
 <p>Pemeriksaan visual kromatogram dan pemantauan area standar internal mencegah kesalahan kuantifikasi senyap.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Kriteria area IS: biasanya berada dalam `50-150%` rata-rata area kalibrator.</p>
+<p>Kriteria area IS: biasanya berada dalam <code>50-150%</code> rata-rata area kalibrator.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Anjloknya area d5-fentanil hingga `20%` pada sampel darah busuk menandakan supresi ekstrem sehingga sampel wajib diencerkan dan diuji ulang.</p>
+<p>Anjloknya area d5-fentanil hingga <code>20%</code> pada sampel darah busuk menandakan supresi ekstrem sehingga sampel wajib diencerkan dan diuji ulang. Hitungan: rata-rata area IS <code>200.000</code> memberi batas <code>100.000–300.000</code>. Latihan: apakah area IS <code>85.000</code> diterima?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemrograman perangkat lunak kromatografi.</p>
@@ -3764,7 +3766,7 @@
 <p>Pendekatan multi-parameter: konsentrasi + rasio metabolit + matriks + riwayat.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Menyebut kadar morfin darah tertentu `pasti mematikan` tanpa melihat toleransi pengguna adalah kesalahan ahli yang fatal.</p>
+<p>Menyebut kadar morfin darah tertentu <code>pasti mematikan</code> tanpa melihat toleransi pengguna adalah kesalahan ahli yang fatal. Hitungan: toleransi pengguna kronis dapat mencapai <code>2–3x</code> kadar toksik pengguna naif. Latihan: sebutkan 2 faktor konteks kasus wajib.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas farmakologi molekuler (Bidang 05).</p>
@@ -3800,7 +3802,7 @@
 <p>Aturan emas: jika tidak terdokumentasi secara akurat, secara hukum hal itu dianggap tidak pernah terjadi.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pengulangan ekstraksi tanpa alasan tertulis atau penimpaan file lama akan menghancurkan kredibilitas lab saat audit forensik.</p>
+<p>Pengulangan ekstraksi tanpa alasan tertulis atau penimpaan file lama akan menghancurkan kredibilitas lab saat audit forensik. Hitungan: 3 cacat integrasi manual dari <code>30 berkas</code> adalah <code>10%</code>. Latihan: sebutkan arti huruf 'C' pada ALCOA+.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas hukum perlindungan data pribadi secara luas.</p>
@@ -3818,7 +3820,7 @@
 <details>
 <summary><h2>Bab 21: Keselamatan Laboratorium dan Standar ISO/IEC 17025</h2></summary>
 
-**Catatan:** Bab penutup menetapkan protokol keselamatan penanganan opioid poten, pengelolaan limbah, serta sistem penjaminan mutu berbasis ISO/IEC 17025.
+<p><strong>Catatan:</strong> Bab penutup menetapkan protokol keselamatan penanganan opioid poten, pengelolaan limbah, serta sistem penjaminan mutu berbasis ISO/IEC 17025.</p>
 
 <details>
 <summary><h3>A. Penanganan Aman Fentanil dan Opioid Potensi Tinggi</h3></summary>
@@ -3843,13 +3845,13 @@
 <p>Hierarki kontrol: eliminasi/substitusi -> rekayasa ventilasi -> administratif -> APD.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Selalu gunakan larutan standar encer tersertifikat (`1 mg/mL`) daripada menimbang serbuk murni fentanil jika memungkinkan.</p>
+<p>Selalu gunakan larutan standar encer tersertifikat (<code>1 mg/mL</code>) daripada menimbang serbuk murni fentanil jika memungkinkan. Hitungan: standar <code>1 mg/mL</code> diencerkan <code>1:1.000</code> menghasilkan <code>1.000 ng/mL</code>. Latihan: berapa volume awal untuk membuat <code>10 mL</code> larutan kerja?</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tata laksana kegawatdaruratan medis rumah sakit.</p>
 
 <h4>Keterkaitan</h4>
-<p>Melengkapi pembahasan fentanil pada Bab 7. Sumber: Levine & Kerrigan, 2020.</p>
+<p>Melengkapi pembahasan fentanil dan analognya pada Bab 6 (serta Subbab 5.D). Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Menimbang serbuk putih tak dikenal dari barang bukti di neraca terbuka tanpa pelindung aliran udara.</p>
@@ -3879,7 +3881,7 @@
 <p>Klasifikasi wadah: berlabel jenis bahan, tanggal pengisian, tanda bahaya, dan tingkat kepenuhan maksimal 80%.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Limbah fasa gerak LC-MS/MS berisi metanol dan asam format wajib masuk jerigen non-halogen bersegel di lemari asam.</p>
+<p>Limbah fasa gerak LC-MS/MS berisi metanol dan asam format wajib masuk jerigen non-halogen bersegel di lemari asam. Hitungan: jerigen <code>10 L</code> (maks 80%) hanya diisi <code>8 L</code>. Latihan: pisahkan wadah diklorometana vs metanol.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perizinan insinerator industri.</p>
@@ -3915,7 +3917,7 @@
 <p>Siklus jaminan mutu: validasi -> verifikasi QC batch -> uji profisiensi -> audit internal.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Asesor akreditasi selalu menelusuri jejak kalibrasi mikropipet dan sertifikat CRM pada setiap metode kuantitatif yang diaudit.</p>
+<p>Asesor akreditasi selalu menelusuri jejak kalibrasi mikropipet dan sertifikat CRM pada setiap metode kuantitatif yang diaudit. Hitungan: semua neraca, pipet, dan MS wajib memiliki kalibrasi tertelusur sebelum asesmen KAN. Latihan: sebutkan standar produsen CRM.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penyusunan dokumen manual mutu lengkap.</p>
@@ -3939,19 +3941,19 @@
 <h4>Poin bahasan</h4>
 <ul>
 <li>Sisipkan kontrol negatif, kontrol rendah, dan kontrol tinggi minimal 10% dari total injeksi batch.</li>
-<li>Plot hasil QC pada grafik Levey-Jennings (`±2 SD` peringatan, `±3 SD` penolakan).</li>
+<li>Plot hasil QC pada grafik Levey-Jennings (<code>±2 SD</code> peringatan, <code>±3 SD</code> penolakan).</li>
 <li>Ikuti program uji profisiensi (PT) eksternal seperti CAP atau SKA minimal setahun sekali.</li>
-<li>Lakukan analisis akar masalah (CAPA) bila muncul outlier `z-score > 2`.</li>
+<li>Lakukan analisis akar masalah (CAPA) bila muncul outlier <code>z-score > 2</code>.</li>
 </ul>
 
 <h4>Definisi & notasi</h4>
 <p>Grafik kontrol harian mendeteksi penurunan kinerja instrumen secara dini sebelum menimbulkan laporan keliru.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Skor-z uji profisiensi: `z = (x_lab - x_ref) / SD_ref` (`|z| <= 2` memuaskan).</p>
+<p>Skor-z uji profisiensi: <code>z = (x_lab - x_ref) / SD_ref</code> (<code>|z| <= 2</code> memuaskan).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Munculnya enam titik QC berturut-turut di atas rata-rata menandakan *shift* kalibrasi yang wajib ditelusuri.</p>
+<p>Munculnya enam titik QC berturut-turut di atas rata-rata menandakan *shift* kalibrasi yang wajib ditelusuri. Hitungan: <code>x_lab = 218</code>, <code>x_ref = 200</code>, <code>SD_ref = 10</code> memberi <code>z = +1,8</code>. Latihan: hitung skor-z bila <code>x_lab = 226</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas statistika Six Sigma industri manufaktur.</p>
@@ -3960,7 +3962,7 @@
 <p>Melengkapi konsep validasi dan akreditasi pada Subbab 21.C. Sumber: Levine & Kerrigan, 2020.</p>
 
 <h4>Kesalahan umum</h4>
-<p>Tetap merilis hasil sampel ketika kontrol QC tinggi melampaui batas `±20%` dari nilai target.</p>
+<p>Tetap merilis hasil sampel ketika kontrol QC tinggi melampaui batas <code>±20%</code> dari nilai target.</p>
 
 </details>
 
@@ -3987,7 +3989,7 @@
 <p>Ketersediaan operasional meningkat seiring kepatuhan *tune check* mingguan dan verifikasi sensitivitas.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pembersihan cone ESI rutin setiap minggu pada sampel urin dilute-and-shoot menjaga respons sinyal stabil sepanjang bulan.</p>
+<p>Pembersihan cone ESI rutin setiap minggu pada sampel urin dilute-and-shoot menjaga respons sinyal stabil sepanjang bulan. Hitungan: waktu henti turun dari <code>12 jam</code> ke <code>3 jam/bulan</code> (efisiensi <code>75%</code>). Latihan: sebutkan 2 komponen GC-MS yang rutin diganti.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kontrak servis vendor komersial.</p>
