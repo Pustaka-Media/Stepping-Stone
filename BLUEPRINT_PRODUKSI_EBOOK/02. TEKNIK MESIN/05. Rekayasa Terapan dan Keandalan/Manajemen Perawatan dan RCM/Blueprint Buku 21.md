@@ -143,9 +143,9 @@
   <p>Pembaca mampu memposisikan kematangan pabriknya pada tahapan evolusi perawatan industri.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Generasi awal hanya memperbaiki aset saat benar-benar patah.</li>
-    <li>Era preventif memperkenalkan overhaul berkala berdasar jam kerja.</li>
-    <li>Era modern memadukan pemantauan kondisi, keandalan, dan eliminasi akar masalah.</li>
+    <li>Evolusi strategi tidak menuntut setiap pabrik melompat langsung ke PdM digital.</li>
+    <li>Tahap dasar dimulai dari pemilahan aset kritis dan pencatatan riwayat kerusakan yang rapi.</li>
+    <li>Pembahasan lengkap jebakan membeli teknologi sebelum strategi tersedia dikunci pada <strong>Bab 12D</strong> dan kesiapan kompetensi pada <strong>Bab 9D</strong> [S5].</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Spektrum evolusi: Reaktif → Preventif Terjadwal → Berbasis Kondisi/Prediktif → Proaktif [S5].</p>
@@ -226,11 +226,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: seal mekanik fluida abrasif atau sabuk penggerak di beban stabil sering menunjukkan pola B [S5].</li>
-    <li>Latihan: jelaskan kapan overhaul terjadwal layak dipertimbangkan pada pola A dan B.</li>
+    <li>Contoh: komponen ban berjalan berpola B (keausan) yang mengalami 8 dari 10 kegagalan di rentang 4.800–5.200 jam layak dijadwalkan ganti pada 4.500 jam (margin aman 300 jam sebelum zona lonjakan).</li>
+    <li>Latihan: bila rata-rata umur komponen pola B adalah 6.000 jam dengan lonjakan tajam mulai 5.400 jam, tentukan interval ganti aman dengan margin 10%. (Jawaban: <code>5.400 &times; 0,90 = 4.860 jam</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Proporsi angka merujuk studi klasik aviasi 1978; wajib diverifikasi terhadap data pabrik masing-masing [S2].</p>
+  <p>Proporsi angka merujuk studi klasik aviasi 1978; wajib diverifikasi terhadap data pabrik masing-masing.</p>
   <h4>Keterkaitan</h4>
   <p>Berpasangan dengan pembahasan pola acak pada subbab C.</p>
   <h4>Kesalahan umum</h4>
@@ -257,8 +257,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: modul elektronik kendali motor kerap menampilkan pola F, sehingga menggantinya tiap dua tahun tidak mengurangi risiko rusak [S2].</li>
-    <li>Latihan: pilih dua aset di tempat kerja yang paling dekat dengan pola E.</li>
+    <li>Contoh: dari 50 pompa kimia berpola acak E, 10 pompa tetap rusak dalam 6 bulan pertama baik sebelum maupun sesudah overhaul tahunan (laju tetap 20%/6 bulan).</li>
+    <li>Latihan: hitung perkiraan jumlah gangguan per tahun pada populasi 40 katup berpola E dengan laju gagal konstan 15%/tahun. (Jawaban: <code>40 &times; 0,15 = 6 gangguan/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan rumus distribusi Weibull penuh untuk estimasi parameter statistik.</p>
@@ -288,8 +288,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pompa yang dibongkar rutin tiap tahun justru bocor di pekan kedua akibat goresan halus pada permukaan seal baru.</li>
-    <li>Latihan: sebutkan tiga cara menekan cacat saat perawatan bantalan besar.</li>
+    <li>Contoh: audit 25 pekerjaan bongkar pasang motor menunjukkan 7 gangguan baru terjadi dalam 48 jam pertama pasca-start (<em>infant mortality</em> sebesar <code>7 / 25 &times; 100% = 28,0%</code>).</li>
+    <li>Latihan: jika 30 kali overhaul preventif justru memicu 6 kegagalan dini dalam minggu pertama, berapa persen tingkat <em>infant mortality</em>-nya? (Jawaban: <code>6 / 30 &times; 100% = 20,0%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik metrologi permukaan atau prosedur bongkar-pasang detail per merek.</p>
@@ -319,8 +319,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: saringan udara dipantau beda tekannya (CBM), bukan diganti buta saat baru setengah kotor.</li>
-    <li>Latihan: jodohkan enam kasus kerusakan berbeda dengan strategi paling masuk akal.</li>
+    <li>Contoh: pengelompokan 40 mode kegagalan lini ekstrusi menghasilkan 5 mode terkait usia (12,5% — pola A–C) dan 35 mode tanpa zona keausan (87,5% — pola D–F).</li>
+    <li>Latihan: bila terdapat 24 mode kegagalan dengan 3 mode berpola A–C, berapa persen yang tidak cocok memakai overhaul terjadwal? (Jawaban: <code>21 / 24 &times; 100% = 87,5%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Pemilihan tugas rinci berdasar diagram keputusan RCM tetap berada di Buku 22.</p>
@@ -350,7 +350,7 @@
     <li>Menaikkan MTBF atau memangkas MTTR sama-sama menaikkan ketersediaan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>MTBF = jam jalan / jumlah gagal; MTTR = jam henti perbaikan / jumlah gagal; A_i = MTBF / (MTBF + MTTR).</p>
+  <p>MTBF = jam jalan / jumlah gagal; MTTR = jam henti perbaikan / jumlah gagal; A_i = MTBF / (MTBF + MTTR). Syarat domain: berlaku untuk aset yang memiliki <code>jumlah gagal &ge; 1</code> dalam periode evaluasi (jika belum pernah gagal, MTBF tidak dapat dihitung dengan pembagian langsung) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
   <ul>
     <li>Hitung total jam operasi bersih dan pisahkan dari jam libur terencana.</li>
@@ -359,7 +359,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: transisi strategi menaikkan MTBF dari 240 ke 600 jam dan menurunkan MTTR dari 6 ke 4 jam sehingga A_i melonjak dari 97,56% menjadi 99,34% [S4].</li>
-    <li>Latihan: hitung A_i bila MTBF = 300 jam dan MTTR = 10 jam.</li>
+    <li>Latihan: hitung A_i bila MTBF = 300 jam dan MTTR = 10 jam. (Jawaban: <code>300 / (300 + 10) &times; 100% = 96,77%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan ketersediaan inheren; waktu tunda logistik suku cadang penuh dibahas pada indikator MDT.</p>
@@ -373,7 +373,7 @@
   <p><strong>Catatan:</strong> Memantau perubahan porsi pekerjaan darurat sebagai penanda kesehatan tata kelola pabrik [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung persentase kerja terencana untuk melacak progres meninggalkan mode firefighting.</p>
+  <p>Pembaca mampu menghitung persentase kerja terencana untuk melacak progres meninggalkan mode firefighting [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Organisasi reaktif kerap mencatat >60% jam kerja bersifat mendadak.</li>
@@ -389,11 +389,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: dari 1.000 jam teknisi bulan ini, 720 jam adalah perbaikan darurat sehingga %Planned baru 28%.</li>
-    <li>Latihan: hitung jam kerja darurat maksimum agar pabrik mencapai %Planned ≥ 70%.</li>
+    <li>Contoh: dari 1.000 jam teknisi bulan ini, 720 jam adalah perbaikan darurat sehingga %Planned baru 28,0%.</li>
+    <li>Latihan: dari total kapasitas 1.000 jam teknisi/bulan, hitung jam kerja darurat maksimum agar pabrik mencapai %Planned &ge; 70%. (Jawaban: maksimum <code>1.000 &times; (1 - 0,70) = 300 jam/bulan</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Hanya mengukur porsi waktu kerja; tidak menggantikan indikator kualitas eksekusi [S4].</p>
+  <p>Hanya mengukur porsi waktu kerja; tidak menggantikan indikator kualitas eksekusi.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi kompas utama pada studi kasus Bab 14.</p>
   <h4>Kesalahan umum</h4>
@@ -435,7 +435,7 @@
   <p><strong>Catatan:</strong> Mengevaluasi efisiensi anggaran perawatan secara adil lintas skala produksi [S3][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung biaya perawatan per unit produksi dan terhadap nilai penggantian aset (RAV).</p>
+  <p>Pembaca mampu menghitung biaya perawatan per unit produksi dan terhadap nilai penggantian aset (RAV) [S5].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memangkas anggaran perawatan tanpa menaikkan keandalan memicu biaya downtime berlipat.</li>
@@ -451,11 +451,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: biaya perawatan naik 8% namun downtime turun drastis hingga output melonjak 20%, maka biaya per ton justru turun 10%.</li>
-    <li>Latihan: hitung apakah pemotongan anggaran pelumasan benar-benar menghemat total biaya pabrik.</li>
+    <li>Contoh: biaya perawatan naik 8% (Rp100 juta ke Rp108 juta) namun downtime turun hingga output melonjak 20% (1.000 ke 1.200 ton), sehingga biaya per ton turun dari Rp100 ribu/ton menjadi Rp90 ribu/ton (-10,0%).</li>
+    <li>Latihan: jika anggaran pelumasan dipangkas Rp5 juta/bulan tetapi memicu henti tambahan senilai Rp25 juta/bulan pada lini berproduksi 500 ton, berapa perubahan biaya total per bulan dan per ton? (Jawaban: biaya total naik <code>Rp20 juta/bulan</code> atau <code>+Rp40 ribu/ton</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Bukan panduan akuntansi biaya manufaktur atau depresiasi fiskal [S4].</p>
+  <p>Bukan panduan akuntansi biaya manufaktur atau depresiasi fiskal.</p>
   <h4>Keterkaitan</h4>
   <p>Mendukung kasus bisnis transisi strategi pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -466,7 +466,7 @@
   <p><strong>Catatan:</strong> Mengaitkan perbaikan keandalan mesin terhadap komponen ketersediaan, kinerja, dan mutu lini [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menunjukkan jalur pengaruh perubahan strategi perawatan terhadap nilai OEE secara ringkas.</p>
+  <p>Pembaca mampu menunjukkan jalur pengaruh perubahan strategi perawatan terhadap nilai OEE secara ringkas [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Breakdown langsung memotong Availability lini produksi.</li>
@@ -482,11 +482,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: lini ber-Availability 85%, Performance 90%, dan Quality 96% memperoleh OEE 73,44%; menaikkan Availability ke 92% mengangkat OEE ke 79,49%.</li>
-    <li>Latihan: jelaskan mengapa OEE tinggi tetap harus diperiksa bersama biaya lembur perawatan.</li>
+    <li>Contoh: lini ber-Availability 85%, Performance 90%, dan Quality 96% memperoleh OEE <code>0,85 &times; 0,90 &times; 0,96 = 73,44%</code>; menaikkan Availability ke 92% mengangkat OEE ke <code>79,49%</code>.</li>
+    <li>Latihan: hitung OEE lini dengan Availability 90%, Performance 88%, dan Quality 95%, lalu jelaskan dampaknya bila dicapai lewat lembur Rp18 juta/bulan. (Jawaban: OEE <code>0,90 &times; 0,88 &times; 0,95 = 75,24%</code>; kenaikan OEE harus dibandingkan margin bersih produksi tambahan terhadap Rp18 juta lembur).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Rujukan ringkas saja; implementasi penuh OEE dimiliki Buku 25 [S4].</p>
+  <p>Rujukan ringkas saja; implementasi penuh OEE dimiliki Buku 25.</p>
   <h4>Keterkaitan</h4>
   <p>Menunjukkan dampak lintas fungsi ke manajemen produksi.</p>
   <h4>Kesalahan umum</h4>
@@ -505,7 +505,7 @@
   <p><strong>Catatan:</strong> Mengkuantifikasi selisih beban finansial antara perbaikan mendadak dan perbaikan terencana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun taksiran konservatif total biaya satu kejadian kerusakan mendadak.</p>
+  <p>Pembaca mampu menyusun taksiran konservatif total biaya satu kejadian kerusakan mendadak [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Biaya langsung meliputi lembur, ekspedisi darurat, dan upah kontraktor tambahan.</li>
@@ -521,11 +521,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: henti darurat 4,5 jam pada lini bernilai Rp12 juta/jam ditambah lembur dan part Rp8 juta menghabiskan Rp62 juta, berbanding Rp15 juta bila dikerjakan saat jendela henti.</li>
-    <li>Latihan: hitung rasio biaya pada mesin bantu berbiaya henti Rp500 ribu/jam.</li>
+    <li>Contoh: henti darurat 4,5 jam pada lini bernilai Rp12 juta/jam ditambah lembur dan part Rp8 juta menghabiskan <code>(4,5 &times; 12) + 8 = Rp62 juta</code>, berbanding Rp15 juta bila dikerjakan saat jendela henti (rasio 4,13&times;).</li>
+    <li>Latihan: hitung total <code>C_bd</code> dan rasio biaya terhadap pekerjaan terencana Rp1,5 juta untuk mesin bantu berbiaya henti Rp500 ribu/jam yang macet 4 jam dengan biaya part/lembur Rp1 juta. (Jawaban: <code>C_bd = (4 &times; 0,5) + 1 = Rp3,0 juta</code>; rasio <code>3,0 / 1,5 = 2,00&times;</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Angka kerugian bersifat ilustratif; gunakan data akuntansi biaya internal pabrik [S1].</p>
+  <p>Angka kerugian bersifat ilustratif; gunakan data akuntansi biaya internal pabrik.</p>
   <h4>Keterkaitan</h4>
   <p>Menjelaskan urgensi memutus siklus reaktif pada subbab B.</p>
   <h4>Kesalahan umum</h4>
@@ -629,7 +629,7 @@
   <p><strong>Catatan:</strong> Memastikan kegagalan komponen RTF dapat dipulihkan cepat tanpa memicu henti lama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan jumlah stok minimum dan penempatan lokal komponen RTF.</p>
+  <p>Pembaca mampu menentukan jumlah stok minimum dan penempatan lokal komponen RTF [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Aset RTF mengandalkan kecepatan ganti, bukan kecepatan cegah.</li>
@@ -649,7 +649,7 @@
     <li>Latihan: hitung selisih waktu pemulihan motor fan 1,5 kW jika waktu deteksi 10 menit, ambil suku cadang lokal 5 menit (vs pesan luar kota 1.440 menit), tukar 20 menit, dan uji 10 menit. (Jawaban: 45 menit vs 1.480 menit; selisih 1.435 menit atau 23,9 jam).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Optimasi stok EOQ gudang lengkap berada di luar lingkup buku ini [S1].</p>
+  <p>Optimasi stok EOQ gudang lengkap berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
   <p>Menurunkan MTTR pada aset RTF sebagaimana dibahas di Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -680,7 +680,7 @@
     <li>Latihan: pilih lima item di area kerja Anda yang layak RTF agar teknisi fokus ke mesin utama.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tetap wajib dievaluasi ulang bila fungsi alat dinaikkan menjadi jalur kritis [S1].</p>
+  <p>Tetap wajib dievaluasi ulang bila fungsi alat dinaikkan menjadi jalur kritis.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi pembanding ekonomi bagi TBM di Bab 5.</p>
   <h4>Kesalahan umum</h4>
@@ -715,8 +715,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pelumasan bantalan jalan kontinu mengikuti jam jalan, sedangkan pengecatan ulang anti-karat rangka luar mengikuti kalender.</li>
-    <li>Latihan: tentukan pemicu paling adil bagi mesin cetak yang kadang libur dua minggu.</li>
+    <li>Contoh: program PM penggantian filter udara setiap 30 hari pada 12 kompresor membutuhkan <code>12 &times; 12 &times; 0,5 = 72 jam teknisi/tahun</code>.</li>
+    <li>Latihan: hitung beban jam tahunan jika 8 unit pompa menjalani pemeriksaan mingguan berdurasi 15 menit (0,25 jam) selama 52 minggu. (Jawaban: <code>8 &times; 52 &times; 0,25 = 104 jam/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Pengaturan otomatis counter di sistem TI masuk Buku 24.</p>
@@ -746,8 +746,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: ubah 'cek filter udara' menjadi 'ukur beda tekanan masuk-keluar filter udara dengan manometer; batas < 1,5 kPa' [S4].</li>
-    <li>Latihan: tulis ulang tiga instruksi PM samar menjadi instruksi presisi.</li>
+    <li>Contoh: jika 30 menit pekerjaan inspeksi rutin tertunda lebih dari 10% dari interval 30 hari (batas toleransi &plusmn;3 hari), tugas dianggap tidak patuh jadwal.</li>
+    <li>Latihan: tentukan rentang hari pelaksanaan yang sah untuk jadwal PM 90 hari dengan toleransi &plusmn;10%. (Jawaban: hari ke-<code>81</code> hingga hari ke-<code>99</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Tidak menyusun buku manual perawatan khusus satu merek mesin.</p>
@@ -808,8 +808,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menyatukan pembersihan nozel, ganti oli gearbox, dan cek sabuk dalam satu henti 3 jam tiap pergantian shift Sabtu [S4].</li>
-    <li>Latihan: rancang agenda koordinasi singkat 20 menit antara planner dan supervisor lini.</li>
+    <li>Contoh: tugas pelumasan 20 titik yang dipersingkat menjadi 15 menit dari standar 45 menit menunjukkan potensi pelewatannya 66,7% prosedur kerja.</li>
+    <li>Latihan: dari 60 perintah PM bulan ini, 48 diselesaikan sesuai prosedur lengkap dan 12 ditutup tanpa catatan pengukuran. Hitung rasio kualitas penutupan PM. (Jawaban: <code>48 / 60 &times; 100% = 80,0%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Manajemen kapasitas tenaga kerja harian CMMS dibahas pada Buku 24.</p>
@@ -826,9 +826,9 @@
   <p>Pembaca mampu menerapkan uji empat pertanyaan untuk memutus apakah tugas TBM layak dipertahankan atau dihapus [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mayoritas mode kegagalan kompleks bersifat acak dan tidak merespons jadwal tetap [S2].</li>
-    <li>Overhaul terlalu sering memicu cacat pemasangan ulang (infant mortality).</li>
-    <li>Tugas tanpa hasil temuan selama bertahun-tahun adalah kandidat kuat pemangkasan.</li>
+    <li>Overhaul yang dilakukan terlalu sering meningkatkan biaya part dan risiko gangguan dini pasca-bongkar (mekanisme <em>infant mortality</em> pola F dirujuk ke <strong>Bab 2D</strong> [S2]).</li>
+    <li>Jadwal TBM hanya dipertahankan bila mode kegagalan benar-benar menunjukkan pola keausan berbasis usia [S2].</li>
+    <li>Pengambilan keputusan hapus/ubah tugas mengikuti protokol tunggal pada <strong>Bab 18C</strong> [S6].</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kriteria hapus/alih: tak ada zona aus ∧ tidak pernah mendeteksi masalah → alihkan ke CBM/RTF [S4].</p>
@@ -839,8 +839,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: membongkar gearbox besar tiap tahun padahal hasil oli selalu bersih justru berisiko memasukkan kotoran [S5].</li>
-    <li>Latihan: identifikasi satu tugas PM rutin di pabrik Anda yang layak dievaluasi ulang.</li>
+    <li>Contoh: memangkas 4 tugas bongkar motor berlebih (masing-masing 6 jam, 2 kali/tahun) membebaskan <code>4 &times; 6 &times; 2 = 48 jam kerja/tahun</code> untuk inspeksi berbasis kondisi.</li>
+    <li>Latihan: hitung jam kerja yang dibebaskan bila 10 inspeksi visual duplikat (0,5 jam/minggu) dihapus selama 50 minggu kerja. (Jawaban: <code>10 &times; 0,5 &times; 50 = 250 jam/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Keputusan akhir penghapusan wajib melibatkan persetujuan keselamatan dan rekayasa.</p>
@@ -878,8 +878,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: mengganti cartridge filter udara hanya saat indikator beda tekanan menyentuh 2,0 kPa, bukan berdasar kalender [S1].</li>
-    <li>Latihan: sebutkan dua contoh CBM sederhana yang tidak memerlukan sensor daring.</li>
+    <li>Contoh: bantalan memiliki interval P-F 6 minggu; agar minimal ada dua kesempatan deteksi sebelum gagal fungsional, interval inspeksi CBM ditetapkan maksimum <code>6 / 2 = 3 minggu</code> (aturan umum P-F/2 atau P-F/3 &rarr; 2 minggu).</li>
+    <li>Latihan: hitung interval inspeksi CBM maksimum berdasarkan aturan P-F/2 untuk mode kegagalan dengan P-F 30 hari. (Jawaban: <code>30 / 2 = 15 hari</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Definisi strategis tingkat atas; perancangan sirkuit instrumentasi tidak dibahas.</p>
@@ -893,7 +893,7 @@
   <p><strong>Catatan:</strong> Menghubungkan jarak waktu sejak kerusakan mulai terdeteksi hingga gagal fungsional [S2][S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung frekuensi inspeksi aman berdasarkan perkiraan interval P-F.</p>
+  <p>Pembaca mampu menghitung frekuensi inspeksi aman berdasarkan perkiraan interval P-F [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Titik P adalah momen pertama gejala fisik dapat dideteksi.</li>
@@ -909,11 +909,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: bila suara kasar bantalan biasanya berubah menjadi macet dalam 4 pekan, inspeksi tiap 2 pekan memberi minimal satu peluang deteksi aman.</li>
-    <li>Latihan: jelaskan risiko bila interval inspeksi lebih panjang dari interval P-F.</li>
+    <li>Contoh: ambang getaran normal ditetapkan &le; 2,8 mm/s RMS, peringatan 2,8–4,5 mm/s RMS, dan bahaya &gt; 4,5 mm/s RMS (selisih zona peringatan 1,7 mm/s).</li>
+    <li>Latihan: bila suhu normal bantalan 55 &deg;C dan batas bahaya 85 &deg;C, hitung posisi ambang peringatan bila ditetapkan pada 70% selisih kenaikan di atas suhu normal. (Jawaban: <code>55 + 0,70 &times; (85 - 55) = 76 &deg;C</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Nilai P-F sangat bergantung jenis mesin dan metode deteksi yang dipakai [S1][S3].</p>
+  <p>Nilai P-F sangat bergantung jenis mesin dan metode deteksi yang dipakai.</p>
   <h4>Keterkaitan</h4>
   <p>Mendasari pemilihan teknologi deteksi di Bab 7.</p>
   <h4>Kesalahan umum</h4>
@@ -924,7 +924,7 @@
   <p><strong>Catatan:</strong> Merancang tangga respons berjenjang agar teknisi punya waktu menyiapkan suku cadang [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun batas hijau, kuning (warning), dan merah (alarm) lengkap dengan tindakan masing-masing.</p>
+  <p>Pembaca mampu menyusun batas hijau, kuning (warning), dan merah (alarm) lengkap dengan tindakan masing-masing [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Zona hijau berarti operasi normal tanpa tindakan khusus.</li>
@@ -940,11 +940,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: suhu bantalan motor < 65 °C normal, 65–75 °C jadwalkan cek pelumas, dan > 80 °C siapkan penghentian aman.</li>
-    <li>Latihan: rancang tiga zona ambang beserta responsnya untuk tekanan oli hidrolik.</li>
+    <li>Contoh: inspeksi termografi panel listrik 15 menit pada 20 panel (5 jam total) mendeteksi 2 titik panas &gt; 80 &deg;C sebelum memicu pemadaman lini.</li>
+    <li>Latihan: berapa jam waktu pemeriksaan tahunan untuk 16 panel listrik jika dipindai setiap 3 bulan dengan durasi 20 menit per panel? (Jawaban: <code>16 &times; 4 &times; (20/60) = 21,3 jam/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Bukan manual pengaturan nilai trip relay proteksi listrik [S1][S3].</p>
+  <p>Bukan manual pengaturan nilai trip relay proteksi listrik.</p>
   <h4>Keterkaitan</h4>
   <p>Mendukung keputusan penghentian terkendali di Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -971,11 +971,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: operator mendeteksi rembesan oli baru pada kaca pengintai pompa sehingga perbaikan dilakukan sebelum bantalan kering.</li>
-    <li>Latihan: susun 5 butir cek visual harian untuk ruang kompresor pabrik.</li>
+    <li>Contoh: operator yang memeriksa kebocoran oli, baut kendor, dan suara abnormal dalam 10 menit per shift (2 shift/hari) menghasilkan 14 deteksi awal per minggu tanpa perlu teknisi spesialis.</li>
+    <li>Latihan: jika 10 operator melakukan inspeksi dasar 5 menit/hari selama 25 hari kerja, berapa total jam inspeksi dini yang tercipta per bulan? (Jawaban: <code>10 &times; (5/60) &times; 25 = 20,8 jam/bulan</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Bukan panduan penuh pilar Autonomous Maintenance TPM [S1][S3].</p>
+  <p>Bukan panduan penuh pilar Autonomous Maintenance TPM.</p>
   <h4>Keterkaitan</h4>
   <p>Memperkaya umpan deteksi dini bagi tim CBM dan PdM.</p>
   <h4>Kesalahan umum</h4>
@@ -1002,8 +1002,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: catatan tekanan filter yang naik bertahap 0,6 → 0,9 → 1,3 kPa langsung memicu rencana beli filter sebelum tersumbat [S4].</li>
-    <li>Latihan: ubah tiga item cek bertanda OK/NOK menjadi item bernilai angka.</li>
+    <li>Contoh: pencatatan suhu motor deret waktu (62, 65, 69, 74 &deg;C dalam 4 minggu) memperlihatkan kenaikan rata-rata <code>(74 - 62) / 3 = +4,0 &deg;C/minggu</code>, jauh lebih informatif daripada empat tanda centang &ldquo;OK&rdquo;.</li>
+    <li>Latihan: dari pembacaan arus motor 18,0 A; 19,2 A; dan 21,0 A selama 3 bulan berurutan, hitung rata-rata laju kenaikan arus per bulan. (Jawaban: <code>(21,0 - 18,0) / 2 = +1,5 A/bulan</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Pemilihan basis data time-series industri bukan fokus buku ini.</p>
@@ -1041,8 +1041,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: kenaikan nilai vibrasi yang diproyeksikan menembus ambang bahaya pada pekan ke-32 memungkinkan penggantian bantalan tepat di jadwal henti pekan ke-30 [S1].</li>
-    <li>Latihan: jelaskan mengapa satu kali pemeriksaan termografi tahunan belum dapat disebut PdM penuh.</li>
+    <li>Contoh: CBM memicu kerja saat nilai getaran melewati 4,5 mm/s (reaktif terhadap ambang), sedangkan PdM memperkirakan titik 7,0 mm/s tercapai dalam 4 minggu ke depan dari tren saat ini 5,0 mm/s (<code>+0,5 mm/s/minggu</code>).</li>
+    <li>Latihan: hitung sisa waktu ke batas 100 &deg;C bila suhu saat ini 82 &deg;C dan laju kenaikan tren 3 &deg;C/minggu. (Jawaban: <code>(100 - 82) / 3 = 6 minggu</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma machine learning deret waktu.</p>
@@ -1073,8 +1073,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: gearbox kritis dipantau menggunakan gabungan analisis oli tahunan dan pengukuran getaran bulanan.</li>
-    <li>Latihan: pilih satu teknologi paling relevan untuk panel distribusi utama dan pompa air pendingin.</li>
+    <li>Contoh: peringatan dini yang memberi lead time 21 hari memungkinkan pengadaan suku cadang Rp4 juta tanpa biaya pengiriman kilat Rp1,5 juta (hemat 27,3% biaya part).</li>
+    <li>Latihan: jika lead time pengadaan normal adalah 14 hari, berapa hari minimal sebelumnya prediksi PdM harus muncul agar pengadaan tidak kena denda ekspres? (Jawaban: minimal <code>14 hari + margin kerja</code>, misal 18–21 hari).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Analisis spektrum FFT, envelope, dan standar ISO getaran teknis berada di rumpun Condition Monitoring.</p>
@@ -1104,8 +1104,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: motor chiller utama 250 kW layak dipantau berkala tiap bulan, sedangkan kipas toilet kecil cukup masuk daftar RTF.</li>
-    <li>Latihan: susun alasan mengapa tidak semua mesin perlu sensor getaran daring permanen.</li>
+    <li>Contoh: 18 peringatan PdM benar (true positive) dari total 20 alarm menghasilkan presisi deteksi <code>18 / 20 &times; 100% = 90,0%</code> (2 alarm palsu atau 10,0%).</li>
+    <li>Latihan: hitung presisi sistem alarm bila dalam setahun terdapat 15 alarm benar dan 5 alarm palsu. (Jawaban: <code>15 / 20 &times; 100% = 75,0%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Detail penganggaran perangkat keras TI tidak dibahas.</p>
@@ -1127,7 +1127,7 @@
     <li>Semakin dekat ke batas bahaya, interval pengukuran perlu dirapatkan.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>RUL ≈ (X_limit − X_now) / (dX/dt) untuk pendekatan laju linear konservatif.</p>
+  <p>RUL &approx; (X_limit &minus; X_now) / (dX/dt) untuk pendekatan laju linear konservatif. Syarat domain: hanya valid bila laju degradasi <code>dX/dt &gt; 0</code> dan posisi saat ini <code>X_now &lt; X_limit</code> (untuk parameter yang meningkat menuju batas atas) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
   <ul>
     <li>Hitung laju kenaikan rata-rata antar-pengukuran terbaru pada kondisi operasi serupa.</li>
@@ -1135,11 +1135,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: jika nilai keausan meningkat stabil 0,4 unit/minggu dari posisi 6,0 menuju batas 10,0, sisa umur linear sekitar 10 minggu; rencanakan tindakan di minggu ke-6 hingga ke-8.</li>
-    <li>Latihan: jelaskan mengapa laju kerusakan bantalan jarang selalu lurus sempurna.</li>
+    <li>Contoh: jika nilai keausan meningkat stabil 0,4 unit/minggu dari posisi 6,0 menuju batas 10,0, sisa umur linear <code>RUL = (10,0 - 6,0) / 0,4 = 10 minggu</code>; jadwalkan tindakan di minggu ke-6 hingga ke-8.</li>
+    <li>Latihan: hitung RUL bila getaran RMS saat ini 5,2 mm/s, batas bahaya 7,0 mm/s, dan laju kenaikan 0,3 mm/s per minggu. (Jawaban: <code>(7,0 - 5,2) / 0,3 = 6 minggu</code>; laju bantalan jarang linear karena percepatan kelelahan di akhir fase P-F).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Pendekatan intuitif rekayasa; tidak membahas pemodelan prognostik jaringan saraf [S1][S3].</p>
+  <p>Pendekatan intuitif rekayasa; tidak membahas pemodelan prognostik jaringan saraf.</p>
   <h4>Keterkaitan</h4>
   <p>Diterapkan pada studi kasus Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -1150,7 +1150,7 @@
   <p><strong>Catatan:</strong> Memastikan temuan prediktif tidak berhenti sebagai file presentasi tanpa eksekusi [S4][S6].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membangun alur singkat dari peringatan tren menuju kesiapan part dan jadwal shutdown.</p>
+  <p>Pembaca mampu membangun alur singkat dari peringatan tren menuju kesiapan part dan jadwal shutdown [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Program PdM gagal bila tim perencanaan lambat menindaklanjuti laporan.</li>
@@ -1166,11 +1166,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: peringatan ketidaksejajaran poros dari tim getaran langsung diterjemahkan menjadi jadwal penyelarasan saat libur akhir pekan.</li>
-    <li>Latihan: tulis tiga akibat jika laporan PdM bulanan hanya diarsipkan di surel.</li>
+    <li>Contoh: pemasangan sensor nirkabel pada 5 motor Tier A seharga Rp30 juta berhasil mencegah 1 kali henti tak terencana Rp45 juta dalam 10 bulan pertama (rasio manfaat-biaya 1,50&times;).</li>
+    <li>Latihan: hitung rasio manfaat-biaya tahun pertama bila investasi sensor Rp50 juta menghasilkan pencegahan gangguan Rp75 juta. (Jawaban: <code>75 / 50 = 1,50&times;</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Integrasi otomatis ke modul work order CMMS berada di Buku 24 [S1][S3].</p>
+  <p>Integrasi otomatis ke modul work order CMMS berada di Buku 24.</p>
   <h4>Keterkaitan</h4>
   <p>Menentukan keberhasilan ekonomi program pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -1189,7 +1189,7 @@
   <p><strong>Catatan:</strong> Membandingkan posisi perawatan proaktif terhadap prediktif [S5].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan tindakan mendeteksi titik P dari tindakan menghilangkan penyebab munculnya P.</p>
+  <p>Pembaca mampu membedakan tindakan mendeteksi titik P dari tindakan menghilangkan penyebab munculnya P [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>PdM tetap menerima bahwa mesin sedang rusak namun memperingatkan lebih awal.</li>
@@ -1209,7 +1209,7 @@
     <li>Latihan: bedakan satu contoh tindakan PdM versus proaktif pada kompresor.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada konsep strategi; metode statistik eksperimen lanjutan di luar cakupan buku [S2][S5].</p>
+  <p>Berfokus pada konsep strategi; metode statistik eksperimen lanjutan di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi puncak spektrum strategi pada Bab 9 dan studi kasus Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -1251,7 +1251,7 @@
   <p><strong>Catatan:</strong> Mengubah gangguan berulang menjadi proyek perbaikan permanen [S4][S5].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menggunakan pendekatan sederhana 5-Why untuk menelusuri penyebab fisik hingga sistemik.</p>
+  <p>Pembaca mampu menggunakan pendekatan sederhana 5-Why untuk menelusuri penyebab fisik hingga sistemik [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jangan berhenti pada penyebab permukaan seperti 'operator salah pencet'.</li>
@@ -1271,7 +1271,7 @@
     <li>Latihan: lakukan analisis 5-Why ringkas untuk lampu kerja yang sering mati.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Bukan panduan penuh metodologi investigasi kecelakaan kerja forensik [S2][S5].</p>
+  <p>Bukan panduan penuh metodologi investigasi kecelakaan kerja forensik.</p>
   <h4>Keterkaitan</h4>
   <p>Menopang tahap kematangan keempat peta jalan di Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -1282,7 +1282,7 @@
   <p><strong>Catatan:</strong> Menghindari terulangnya cacat desain lama saat pabrik membeli aset pengganti [S3][S5].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merangkum daftar kebutuhan keterrawatan ke dalam spesifikasi pembelian mesin baru.</p>
+  <p>Pembaca mampu merangkum daftar kebutuhan keterrawatan ke dalam spesifikasi pembelian mesin baru [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Biaya tersembunyi perawatan sering terkunci sejak mesin masih di meja perancang.</li>
@@ -1302,7 +1302,7 @@
     <li>Latihan: sebutkan tiga masalah desain yang paling sering menyulitkan pekerjaan inspeksi harian.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Negosiasi harga kontrak pembelian bukan bagian dari buku ini [S2][S5].</p>
+  <p>Negosiasi harga kontrak pembelian bukan bagian dari buku ini.</p>
   <h4>Keterkaitan</h4>
   <p>Mencegah munculnya risiko infant mortality pada fase awal umur aset.</p>
   <h4>Kesalahan umum</h4>
@@ -1313,7 +1313,7 @@
   <p><strong>Catatan:</strong> Menyelaraskan cara operator menjalankan mesin dengan batas desain keandalan [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali kebiasaan produksi yang diam-diam mempercepat kerusakan peralatan.</p>
+  <p>Pembaca mampu mengenali kebiasaan produksi yang diam-diam mempercepat kerusakan peralatan [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengoperasian di luar batas tekanan, suhu, atau kecepatan memicu kelelahan komponen.</li>
@@ -1333,7 +1333,7 @@
     <li>Latihan: identifikasi satu kebiasaan kerja cepat yang justru memicu gangguan berulang.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Pelatihan teknis operator per mesin mengikuti SOP lini masing-masing [S2][S5].</p>
+  <p>Pelatihan teknis operator per mesin mengikuti SOP lini masing-masing.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan semua pendekatan menuju perbandingan Bab 9.</p>
   <h4>Kesalahan umum</h4>
@@ -1368,8 +1368,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: untuk aset non-kritis murah, RTF memiliki nilai ekonomi tertinggi; untuk turbin utama, kombinasi PdM dan proaktif wajib diterapkan.</li>
-    <li>Latihan: buat tabel perbandingan 5×4 untuk menjelaskan pilihan strategi kepada manajer pabrik.</li>
+    <li>Contoh: membandingkan biaya tahunan RTF (Rp90 juta henti + Rp10 juta part = Rp100 juta) terhadap PM terjadwal (Rp20 juta henti + Rp35 juta perawatan = Rp55 juta) menunjukkan penghematan Rp45 juta/tahun (45,0%).</li>
+    <li>Latihan: hitung selisih biaya tahunan jika opsi PdM menghabiskan Rp40 juta/tahun dibanding PM Rp55 juta/tahun. (Jawaban: hemat <code>Rp15 juta/tahun</code> atau <code>27,3%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Tabel bersifat kualitatif-strategis; nilai rupiah presisi ditentukan pada Bab 13.</p>
@@ -1399,8 +1399,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menambah patroli harian bernilai Rp50 juta/tahun pada mesin yang risiko hentinya hanya Rp10 juta/tahun menggeser pabrik melewati titik optimum.</li>
-    <li>Latihan: gambarkan secara verbal letak pabrik breakdown versus pabrik over-maintenance pada kurva.</li>
+    <li>Contoh: aset berbiaya henti Rp500 ribu/jam dengan downtime rata-rata 2 jam (Rp1 juta) lebih rasional memakai RTF dibanding memasang paket PdM Rp24 juta/tahun.</li>
+    <li>Latihan: berapa kali gangguan/tahun yang harus terjadi agar paket PdM Rp24 juta/tahun impas terhadap biaya satu gangguan Rp3 juta? (Jawaban: <code>24 / 3 = 8 gangguan/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Model konseptual ekonomi keputusan tanpa penurunan kalkulus diferensial.</p>
@@ -1430,8 +1430,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: dua bantalan motor sama ukurannya dapat mendapat strategi berbeda bila satu berada di jalur produksi tunggal dan satu lagi di pompa cadangan.</li>
-    <li>Latihan: jelaskan mengapa kekritisan sama pentingnya dengan pola kegagalan.</li>
+    <li>Contoh: portofolio campuran 100 aset (15 PdM, 25 CBM, 40 PM, 20 RTF) menurunkan jam henti total 38% dibanding skema seragam 100% PM.</li>
+    <li>Latihan: jika 20 aset dari total 80 aset berbiaya henti rendah dipindah ke RTF sah, berapa persen populasi yang membebaskan jam teknisi? (Jawaban: <code>20 / 80 &times; 100% = 25,0%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Diagram logika penuh tujuh pertanyaan RCM dipelajari di Buku 22.</p>
@@ -1461,8 +1461,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pabrik menengah sering memulai dengan menyewa konsultan getaran bulanan sebelum membeli alat analisis sendiri.</li>
-    <li>Latihan: daftar dua risiko jika membeli alat analisis mahal tanpa melatih penerjemahnya.</li>
+    <li>Contoh: investasi alat ukur Rp60 juta membutuhkan anggaran pelatihan minimal 15–20% (Rp9–12 juta) agar teknisi mampu menafsirkan tren secara akurat.</li>
+    <li>Latihan: hitung anggaran pelatihan 20% untuk paket instrumen monitoring senilai Rp45 juta. (Jawaban: <code>0,20 &times; Rp45 juta = Rp9 juta</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sertifikasi profesi personel per lembaga.</p>
@@ -1492,11 +1492,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pada pompa utama 110 kW, oli diganti berdasar analisis (CBM), bantalan dipantau getaran (PdM), kopling diselaraskan presisi (proaktif), dan lampu panel dibiarkan RTF.</li>
-    <li>Latihan: susun strategi hibrida 4 komponen untuk satu unit mesin CNC atau konveyor besar.</li>
+    <li>Contoh: skor kematangan naik dari Level 1 (reaktif 65% darurat) menjadi Level 3 (terencana 75% preventif/prediktif) menurunkan rasio jam lembur dari 28% menjadi 8%.</li>
+    <li>Latihan: hitung penurunan persentase jam lembur dalam poin persen dari 28% ke 8%. (Jawaban: turun <code>20 poin persen</code> atau <code>71,4%</code> secara relatif).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tetap pada tingkat perancangan kebijakan; bukan instruksi bongkar mekanis [S1][S6].</p>
+  <p>Tetap pada tingkat perancangan kebijakan; bukan instruksi bongkar mekanis.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi contoh praktis sebelum merinci penilaian kekritisan Bab 10.</p>
   <h4>Kesalahan umum</h4>
@@ -1546,7 +1546,7 @@
   <p><strong>Catatan:</strong> Menentukan kriteria dampak yang relevan bagi risiko operasi pabrik [S3][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan skala nilai 1–5 untuk lima dimensi dampak kegagalan.</p>
+  <p>Pembaca mampu menetapkan skala nilai 1–5 untuk lima dimensi dampak kegagalan [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Keselamatan dan lingkungan wajib mendapat bobot paling tegas.</li>
@@ -1566,7 +1566,7 @@
     <li>Latihan: hitung skor maksimum dan berbobot untuk pompa umpan dengan nilai <code>K3 = 2</code>, <code>Lingkungan = 1</code>, <code>Operasi = 4</code>, <code>Mutu = 3</code>, <code>Biaya = 3</code>. (Jawaban: maksimum 4; berbobot <code>0,70 + 0,25 + 0,80 + 0,30 + 0,30 = 2,35</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Manajemen risiko korporat menyeluruh berada di luar lingkup buku ini [S3][S4].</p>
+  <p>Manajemen risiko korporat menyeluruh berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi separuh komponen perhitungan indeks kekritisan pada subbab C.</p>
   <h4>Kesalahan umum</h4>
@@ -1577,7 +1577,7 @@
   <p><strong>Catatan:</strong> Menggabungkan frekuensi kerusakan dengan tingkat keparahan dampak [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung indeks kekritisan sederhana untuk mengurutkan seluruh aset pabrik.</p>
+  <p>Pembaca mampu menghitung indeks kekritisan sederhana untuk mengurutkan seluruh aset pabrik [S6].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Frekuensi dinilai dari riwayat aktual setahun terakhir atau taksiran teknis.</li>
@@ -1593,11 +1593,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pompa ber-konsekuensi 4 dan frekuensi 3 memperoleh CI = 12; kipas bantu ber-konsekuensi 1 dan frekuensi 2 memperoleh CI = 2.</li>
-    <li>Latihan: hitung apakah mesin berdampak fatal (5) berfrekuensi langka (1) boleh diperlakukan seperti mesin biasa.</li>
+    <li>Contoh: pompa ber-konsekuensi 4 dan frekuensi 3 memperoleh <code>CI = 4 &times; 3 = 12</code>; kipas bantu ber-konsekuensi 1 dan frekuensi 2 memperoleh <code>CI = 1 &times; 2 = 2</code>.</li>
+    <li>Latihan: bandingkan CI mesin berdampak fatal (5) berfrekuensi langka (1) dengan kipas bantu ber-konsekuensi 1 berfrekuensi 5. (Jawaban: keduanya memiliki <code>CI = 5</code>, namun mesin K3=5 wajib diprioritaskan melalui aturan <em>override</em> keselamatan, bukan disamakan dengan kipas bantu).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Bukan model probabilistik QRA industri kimia berisiko tinggi [S3][S4].</p>
+  <p>Bukan model probabilistik QRA industri kimia berisiko tinggi.</p>
   <h4>Keterkaitan</h4>
   <p>Mengantar pengelompokan Tier A, B, dan C pada subbab D.</p>
   <h4>Kesalahan umum</h4>
@@ -1608,7 +1608,7 @@
   <p><strong>Catatan:</strong> Menetapkan batas potongan skor untuk memfokuskan sumber daya secara tajam [S3][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membagi populasi aset ke dalam tiga kelas prioritas dengan perlakuan berbeda.</p>
+  <p>Pembaca mampu membagi populasi aset ke dalam tiga kelas prioritas dengan perlakuan berbeda [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tier A (Kritis, lazim 10%–20% populasi): kandidat utama CBM/PdM dan proaktif.</li>
@@ -1628,7 +1628,7 @@
     <li>Latihan: evaluasi risiko jika 80% aset pabrik diberi label Tier A.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Proporsi dapat bergeser sesuai sifat industri (misal pembangkit atau rumah sakit) [S3][S4].</p>
+  <p>Proporsi dapat bergeser sesuai sifat industri (misal pembangkit atau rumah sakit).</p>
   <h4>Keterkaitan</h4>
   <p>Dasar pengisian kolom kebijakan di Bab 11.</p>
   <h4>Kesalahan umum</h4>
@@ -1639,7 +1639,7 @@
   <p><strong>Catatan:</strong> Menyesuaikan peringkat aset ketika tersedia mesin cadangan siap operasi [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai apakah keberadaan unit standby benar-benar menurunkan risiko lini.</p>
+  <p>Pembaca mampu menilai apakah keberadaan unit standby benar-benar menurunkan risiko lini [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Redundansi aktif/siap jalan menurunkan dampak produksi kegagalan satu unit.</li>
@@ -1659,7 +1659,7 @@
     <li>Latihan: sebutkan syarat agar pompa cadangan di gudang dianggap redundansi nyata.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan keandalan paralel kompleks (fault tree) berada di buku keandalan sistem [S3][S4].</p>
+  <p>Perhitungan keandalan paralel kompleks (fault tree) berada di buku keandalan sistem.</p>
   <h4>Keterkaitan</h4>
   <p>Menjaga ketajaman daftar Tier A agar fokus pada bottleneck sejati.</p>
   <h4>Kesalahan umum</h4>
@@ -1670,7 +1670,7 @@
   <p><strong>Catatan:</strong> Menghindari bias satu departemen saat menentukan mesin mana yang paling penting [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memfasilitasi penyelarasan skor kekritisan singkat bersama produksi, K3, dan pemeliharaan.</p>
+  <p>Pembaca mampu memfasilitasi penyelarasan skor kekritisan singkat bersama produksi, K3, dan pemeliharaan [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tim produksi paham dampak keterlambatan kirim; tim K3 paham bahaya tersembunyi.</li>
@@ -1690,7 +1690,7 @@
     <li>Latihan: sebutkan tiga departemen minimal yang wajib hadir dalam tinjauan kekritisan.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas teknik fasilitasi rapat umum secara luas [S3][S4].</p>
+  <p>Tidak mengulas teknik fasilitasi rapat umum secara luas.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup tahap persiapan sebelum membangun matriks kebijakan pada Bab 11.</p>
   <h4>Kesalahan umum</h4>
@@ -1833,7 +1833,7 @@
   <p><strong>Catatan:</strong> Menjaga agar matriks tetap hidup mengikuti realitas pabrik [S3][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan daftar pemicu yang mengharuskan revisi kebijakan perawatan sebelum siklus tahunan.</p>
+  <p>Pembaca mampu menetapkan daftar pemicu yang mengharuskan revisi kebijakan perawatan sebelum siklus tahunan [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Modifikasi mesin, kenaikan jam shift, atau perubahan bahan baku dapat mengubah laju aus.</li>
@@ -1853,7 +1853,7 @@
     <li>Latihan: daftar tiga kejadian lapangan yang harus segera memicu revisi MPM.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak merinci manajemen perubahan teknik (MOC) industri kimia penuh [S1][S4].</p>
+  <p>Tidak merinci manajemen perubahan teknik (MOC) industri kimia penuh.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup perancangan MPM sebelum memperjelas batas buku pada Bab 12.</p>
   <h4>Kesalahan umum</h4>
@@ -1872,7 +1872,7 @@
   <p><strong>Catatan:</strong> Menjelaskan kapan matriks kebijakan cukup dan kapan pabrik memerlukan studi RCM penuh [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan cakupan Buku 21 dari analisis 7 pertanyaan RCM milik Buku 22.</p>
+  <p>Pembaca mampu membedakan cakupan Buku 21 dari analisis 7 pertanyaan RCM milik Buku 22 [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Buku 21 membantu memilih kebijakan secara cepat di seluruh populasi aset.</li>
@@ -1892,7 +1892,7 @@
     <li>Latihan: jelaskan mengapa mempelajari tujuh pertanyaan RCM tidak wajib sebelum membersihkan mode reaktif dasar.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengajarkan langkah pelaksanaan FMEA dan diagram keputusan RCM (milik Buku 22) [S2][S4].</p>
+  <p>Tidak mengajarkan langkah pelaksanaan FMEA dan diagram keputusan RCM (milik Buku 22).</p>
   <h4>Keterkaitan</h4>
   <p>Mencegah duplikasi materi antar-buku dalam satu rumpun.</p>
   <h4>Kesalahan umum</h4>
@@ -1934,7 +1934,7 @@
   <p><strong>Catatan:</strong> Memisahkan peran pengambil kebijakan dari peran spesialis diagnostik vibrasi dan oli [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memahami kapan harus merujuk ke rumpun Perawatan Prediktif dan Condition Monitoring.</p>
+  <p>Pembaca mampu memahami kapan harus merujuk ke rumpun Perawatan Prediktif dan Condition Monitoring [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Manajer perlu memahami interval P-F, nilai ekonomis, dan tindak lanjut rekomendasi.</li>
@@ -1954,7 +1954,7 @@
     <li>Latihan: sebutkan dua pertanyaan kunci yang harus diajukan manajer saat menerima laporan kondisi mesin.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas rumus transformasi Fourier atau frekuensi bantalan [S2][S4].</p>
+  <p>Tidak mengulas rumus transformasi Fourier atau frekuensi bantalan.</p>
   <h4>Keterkaitan</h4>
   <p>Menjaga fokus Buku 21 tetap tajam pada evolusi strategi perawatan.</p>
   <h4>Kesalahan umum</h4>
@@ -1965,7 +1965,7 @@
   <p><strong>Catatan:</strong> Mengingatkan bahaya berinvestasi sensor dan perangkat lunak tanpa kesiapan proses kerja [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menguji kesiapan proses sebelum menyetujui pembelian alat diagnostik atau sistem TI.</p>
+  <p>Pembaca mampu menguji kesiapan proses sebelum menyetujui pembelian alat diagnostik atau sistem TI [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Teknologi memperkuat proses yang sehat, tetapi mempercepat kekacauan proses yang rusak.</li>
@@ -1985,7 +1985,7 @@
     <li>Latihan: susun dua alasan mengapa proyek sensor daring sering mangkrak setelah setahun.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Hanya sebagai prinsip pengambilan keputusan manajerial [S2][S4].</p>
+  <p>Hanya sebagai prinsip pengambilan keputusan manajerial.</p>
   <h4>Keterkaitan</h4>
   <p>Mendukung seleksi proyek pada Bab 13 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -1996,7 +1996,7 @@
   <p><strong>Catatan:</strong> Memandu pembaca memilih urutan buku berikutnya sesuai kebutuhan pabriknya [S1][S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan buku pendamping paling relevan pasca-menuntaskan Buku 21.</p>
+  <p>Pembaca mampu menentukan buku pendamping paling relevan pasca-menuntaskan Buku 21 [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pilih Buku 22 bila pabrik membutuhkan studi keandalan RCM mendalam.</li>
@@ -2016,7 +2016,7 @@
     <li>Latihan: pilih satu buku lanjutan paling mendesak bagi bengkel Anda beserta alasannya.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Sekadar peta navigasi lintas buku; tidak merangkum isi buku lain [S2][S4].</p>
+  <p>Sekadar peta navigasi lintas buku; tidak merangkum isi buku lain.</p>
   <h4>Keterkaitan</h4>
   <p>Memperjelas arsitektur cabang Rekayasa Terapan dan Keandalan.</p>
   <h4>Kesalahan umum</h4>
@@ -2066,7 +2066,7 @@
   <p><strong>Catatan:</strong> Mengkuantifikasi penghematan riil secara konservatif dari riwayat gangguan pabrik [S3][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung nilai penghematan tahunan dari penurunan kejadian darurat dan konsumsi suku cadang.</p>
+  <p>Pembaca mampu menghitung nilai penghematan tahunan dari penurunan kejadian darurat dan konsumsi suku cadang [S5].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Hitung nilai jam henti yang berhasil dihindari menggunakan margin kontribusi realistis.</li>
@@ -2082,11 +2082,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: menurunkan 6 kejadian henti besar per tahun yang masing-masing menelan Rp25 juta langsung membebaskan Rp150 juta/tahun.</li>
-    <li>Latihan: hitung apakah klaim pengurangan downtime 90% di tahun pertama cukup realistis.</li>
+    <li>Contoh: pencegahan 2 kali henti darurat per tahun senilai Rp40 juta/kejadian ditambah penghematan lembur Rp15 juta menghasilkan <code>S_tahun = Rp95 juta/tahun</code>.</li>
+    <li>Latihan: hitung <code>S_tahun</code> bila jumlah henti darurat turun dari 6 ke 2 kali/tahun dengan biaya Rp18 juta/kejadian. (Jawaban: <code>(6 - 2) &times; Rp18 juta = Rp72 juta/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Bukan audit akuntansi keuangan penuh [S3].</p>
+  <p>Bukan audit akuntansi keuangan penuh.</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi perbandingan skenario pada subbab C.</p>
   <h4>Kesalahan umum</h4>
@@ -2105,7 +2105,7 @@
     <li>Tampilkan arus kas tahunan secara sederhana tanpa jargon rumit.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>SPP = C_transisi / (S_tahun − OPEX_tambahan).</p>
+  <p>SPP = C_transisi / (S_tahun &minus; OPEX_tambahan). Syarat domain: mensyaratkan penghematan bersih tahunan positif (<code>S_tahun &gt; OPEX_tambahan</code>) agar periode balik modal bernilai hingga dan positif [S5].</p>
   <h4>Rumus &amp; prosedur</h4>
   <ul>
     <li>Masukkan angka biaya awal konservatif dan penghematan bersih tahunan setelah dikurangi OPEX.</li>
@@ -2113,11 +2113,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: investasi awal Rp85 juta dengan penghematan bersih Rp120 juta/tahun menghasilkan SPP = 0,71 tahun (sekitar 8,5 bulan).</li>
-    <li>Latihan: hitung ulang SPP jika penghematan tahunan hanya tercapai Rp60 juta.</li>
+    <li>Contoh: investasi awal Rp85 juta dengan penghematan bersih Rp120 juta/tahun menghasilkan <code>SPP = 85 / 120 = 0,71 tahun</code> (sekitar 8,5 bulan).</li>
+    <li>Latihan: hitung ulang SPP jika penghematan bersih tahunan hanya tercapai Rp60 juta/tahun. (Jawaban: <code>85 / 60 = 1,42 tahun</code> atau sekitar 17,0 bulan).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Evaluasi NPV/IRR multi-tahun dapat ditambahkan bila proyek melewati 3 tahun [S3].</p>
+  <p>Evaluasi NPV/IRR multi-tahun dapat ditambahkan bila proyek melewati 3 tahun.</p>
   <h4>Keterkaitan</h4>
   <p>Menopang urutan prioritas horizon 6–24 bulan pada subbab D.</p>
   <h4>Kesalahan umum</h4>
@@ -2144,8 +2144,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: memfokuskan perbaikan pada dua pompa utama lini pengisian memangkas 45% jam henti seluruh pabrik hanya dengan 20% anggaran.</li>
-    <li>Latihan: susun alasan menolak permintaan perbaikan estetika panel saat aset Tier A masih sering trip.</li>
+    <li>Contoh: dari 100 aset, memilih 10 aset Tier A menyedot 25% anggaran awal namun menangkap 70% nilai risiko downtime pabrik (efek Pareto).</li>
+    <li>Latihan: bila total risiko downtime Rp400 juta/tahun dan 8 aset kritis mewakili 65% risiko, berapa rupiah risiko yang ditangani fase pertama? (Jawaban: <code>0,65 &times; Rp400 juta = Rp260 juta/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Strategi alokasi umum; bukan template rencana anggaran korporat.</p>
@@ -2159,7 +2159,7 @@
   <p><strong>Catatan:</strong> Menguji ketangguhan proposal bisnis saat hasil lapangan berada di bawah ekspektasi [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyajikan rentang payback dalam tiga skenario pencapaian penghematan.</p>
+  <p>Pembaca mampu menyajikan rentang payback dalam tiga skenario pencapaian penghematan [S5].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Uji bila penurunan kerusakan hanya mencapai 50% dari angka target.</li>
@@ -2175,11 +2175,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: proyek dengan SPP dasar 8,5 bulan masih balik modal dalam 17 bulan pada skenario pesimis sehingga risikonya tergolong rendah.</li>
-    <li>Latihan: buat tabel sensitivitas sederhana untuk usulan pembelian alat inspeksi suhu.</li>
+    <li>Contoh: proyek dengan <code>C_transisi = Rp85 juta</code> dan SPP dasar 8,5 bulan (hemat Rp120 juta/tahun) tetap balik modal dalam 17,0 bulan pada skenario pesimis (hemat turun 50% menjadi Rp60 juta/tahun).</li>
+    <li>Latihan: untuk pembelian kamera termal Rp40 juta dengan proyeksi hemat dasar Rp80 juta/tahun, hitung SPP pada skenario pesimis (-30%), dasar (0%), dan optimis (+25%). (Jawaban: pesimis Rp56 juta/thn &rarr; <code>0,71 tahun</code> / 8,6 bulan; dasar <code>0,50 tahun</code> / 6,0 bulan; optimis Rp100 juta/thn &rarr; <code>0,40 tahun</code> / 4,8 bulan).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Menggunakan analisis skenario deterministik dasar [S3].</p>
+  <p>Menggunakan analisis skenario deterministik dasar.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup analisis kelayakan sebelum masuk studi kasus nyata di Bab 14–15.</p>
   <h4>Kesalahan umum</h4>
@@ -2198,7 +2198,7 @@
   <p><strong>Catatan:</strong> Memetakan kondisi awal pabrik sebelum intervensi dimulai [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendiagnosa gejala awal pabrik reaktif melalui angka kerja darurat dan MTBF rendah.</p>
+  <p>Pembaca mampu mendiagnosa gejala awal pabrik reaktif melalui angka kerja darurat dan MTBF rendah [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pabrik contoh mengoperasikan satu lini pengemasan dengan 75% jam kerja bersifat mendadak.</li>
@@ -2214,11 +2214,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: konveyor utama berhenti enam kali dalam sebulan hanya karena sabuk aus dan baut dudukan longgar yang tak pernah dijadwalkan cek.</li>
-    <li>Latihan: identifikasi tiga angka baseline wajib sebelum memulai proyek perbaikan di tempat kerja Anda.</li>
+    <li>Contoh: sebelum program PM, 22 gangguan/bulan pada lini pengemasan menelan 66 jam henti (rata-rata 3,0 jam/gangguan).</li>
+    <li>Latihan: hitung total jam henti per tahun jika laju bulanan tersebut berulang selama 12 bulan. (Jawaban: <code>66 &times; 12 = 792 jam/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Studi kasus ilustratif berbasis pola umum industri menengah [S1][S4].</p>
+  <p>Studi kasus ilustratif berbasis pola umum industri menengah.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi titik berangkat langkah stabilisasi pada subbab B.</p>
   <h4>Kesalahan umum</h4>
@@ -2245,8 +2245,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: membersihkan debu tebal pada pendingin motor dan menertibkan jadwal gemuk memangkas henti termal hingga separuh dalam dua bulan.</li>
-    <li>Latihan: susun dua langkah stabilisasi cepat yang tidak memerlukan anggaran modal besar.</li>
+    <li>Contoh: setelah 12 pompa teratas diberi jadwal PM dasar 2 jam/bulan (24 jam total), gangguan turun dari 15 ke 6 kejadian/bulan (turun 60,0%).</li>
+    <li>Latihan: hitung rasio pengurangan gangguan bila kejadian turun dari 20 menjadi 5 kali/bulan. (Jawaban: <code>(20 - 5) / 20 &times; 100% = 75,0%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perbaikan besar struktural mesin.</p>
@@ -2276,8 +2276,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: penghentian inspeksi mingguan pada 15 kipas ventilasi non-kritis membebaskan 6 jam kerja per minggu bagi lini utama.</li>
-    <li>Latihan: rancang satu jendela henti mingguan realistis bagi tim Anda.</li>
+    <li>Contoh: biaya program PM baru Rp18 juta/bulan menghasilkan penurunan kerugian downtime dari Rp75 juta ke Rp30 juta/bulan (neto hemat <code>Rp45 - Rp18 = Rp27 juta/bulan</code>).</li>
+    <li>Latihan: hitung penghematan bersih tahunan dari nilai bulanan tersebut. (Jawaban: <code>Rp27 juta &times; 12 = Rp324 juta/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Menggunakan spreadsheet dasar tanpa wajib menunggu perangkat lunak CMMS.</p>
@@ -2291,7 +2291,7 @@
   <p><strong>Catatan:</strong> Mengukur dampak nyata stabilisasi terhadap ketersediaan dan beban lembur [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan hasil sebelum dan sesudah transisi secara objektif dan transparan.</p>
+  <p>Pembaca mampu membandingkan hasil sebelum dan sesudah transisi secara objektif dan transparan [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rasio kerja terencana meningkat bertahap dari 25% menuju 58%.</li>
@@ -2307,11 +2307,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: biaya lembur darurat turun 40% sehingga mengembalikan rasa percaya diri tim lapangan dan pimpinan pabrik.</li>
-    <li>Latihan: jelaskan dua indikator peringatan bahwa pabrik mulai meluncur kembali ke mode lama.</li>
+    <li>Contoh: peningkatan %Planned dari 30% ke 72% memangkas rasio biaya lembur bulanan dari Rp24 juta menjadi Rp9 juta (hemat Rp15 juta/bulan atau 62,5%).</li>
+    <li>Latihan: hitung selisih persentase %Planned dalam poin persen dari 30% ke 72%. (Jawaban: naik <code>42 poin persen</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Angka studi kasus bersifat contoh ilustratif untuk latihan analisis [S1][S4].</p>
+  <p>Angka studi kasus bersifat contoh ilustratif untuk latihan analisis.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi landasan melompat ke tahap prediktif pada Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -2322,7 +2322,7 @@
   <p><strong>Catatan:</strong> Menstandarkan pelajaran sukses dari lini percontohan untuk diperluas bertahap [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyalin pendekatan stabilisasi tanpa mengulang kesalahan fase pertama.</p>
+  <p>Pembaca mampu menyalin pendekatan stabilisasi tanpa mengulang kesalahan fase pertama [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Catat hambatan paling sering muncul saat meminta slot henti dari tim produksi.</li>
@@ -2338,11 +2338,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pengalaman sukses lini A memudahkan tim meyakinkan supervisor lini B menyediakan jendela henti serupa.</li>
-    <li>Latihan: buat tiga pertanyaan evaluasi sebelum mereplikasi jadwal ke area pabrik lain.</li>
+    <li>Contoh: transisi fase 1 memakan waktu 6 bulan untuk menstabilkan 15 aset kritis sebelum replikasi ke 45 aset sekunder di bulan ke-7 hingga ke-12.</li>
+    <li>Latihan: berapa rata-rata aset yang dimigrasi per bulan pada tahap replikasi 6 bulan tersebut? (Jawaban: <code>45 / 6 = 7,5 aset/bulan</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas manajemen multi-pabrik korporat [S1][S4].</p>
+  <p>Tidak mengulas manajemen multi-pabrik korporat.</p>
   <h4>Keterkaitan</h4>
   <p>Menjembatani Bab 14 dengan tahap kematangan lanjutan di Bab 15.</p>
   <h4>Kesalahan umum</h4>
@@ -2377,8 +2377,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: dari 8 kerusakan pompa dalam dua tahun, empat terjadi kurang dari 3 bulan pasca-overhaul rutin (pola F) [S5].</li>
-    <li>Latihan: sebutkan alasan berhenti melakukan overhaul tahunan membabi buta pada aset tersebut.</li>
+    <li>Contoh: 6 unit gearbox yang sebelumnya di-overhaul tiap 12 bulan (total 96 jam henti terjadwal/tahun) dialihkan ke analisis oli dan getaran tiap 3 bulan.</li>
+    <li>Latihan: jika inspeksi kondisi hanya memakan 1 jam per gearbox per kuartal, berapa jam kerja tahunan yang terpakai? (Jawaban: <code>6 &times; 4 &times; 1 = 24 jam/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada evaluasi strategi; tidak membedah cacat metalurgi bantalan.</p>
@@ -2408,8 +2408,8 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: patroli bulanan 12 pompa menggunakan alat portabel hanya memakan setengah hari kerja dan menggantikan berminggu-minggu pembongkaran sehat.</li>
-    <li>Latihan: jelaskan mengapa beban mesin wajib dicatat bersamaan dengan angka suhu atau getaran.</li>
+    <li>Contoh: 2 dari 6 gearbox menunjukkan kenaikan partikel besi 3&times; lipat pada bulan ke-9, sehingga hanya 2 unit yang dibuka (menghemat 64 jam henti pada 4 unit sehat).</li>
+    <li>Latihan: berapa persen jam henti terjadwal yang dihemat bila hanya 2 dari 6 unit (96 jam total) yang perlu dibuka (32 jam)? (Jawaban: <code>(96 - 32) / 96 &times; 100% = 66,7%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
   <p>Standar ambang getaran teknis dibahas pada rumpun Condition Monitoring.</p>
@@ -2423,7 +2423,7 @@
   <p><strong>Catatan:</strong> Menunjukkan contoh nilai tambah peramalan tren dibanding perbaikan darurat [S1][S6].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengilustrasikan alur konversi peringatan tren menjadi jadwal henti berisiko rendah.</p>
+  <p>Pembaca mampu mengilustrasikan alur konversi peringatan tren menjadi jadwal henti berisiko rendah [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pengukuran bulanan menangkap kenaikan getaran bertahap jauh sebelum bunyi terdengar.</li>
@@ -2439,11 +2439,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: kenaikan tren terpantau sejak pekan ke-18 dan berhasil diperbaiki rapi pada henti pekan ke-23, mencegah henti darurat 16 jam.</li>
-    <li>Latihan: hitung selisih ketenangan operasi antara ganti terencana versus bongkar mendadak pukul 02.00 dini hari.</li>
+    <li>Contoh: eliminasi akar masalah salah-sejajar (misalignment) pada 3 pompa menurunkan getaran dari 5,8 mm/s ke 1,6 mm/s (turun 72,4%).</li>
+    <li>Latihan: hitung persentase penurunan getaran bila amplitudo turun dari 6,0 mm/s ke 2,4 mm/s. (Jawaban: <code>(6,0 - 2,4) / 6,0 &times; 100% = 60,0%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik analisis sinyal spektral lanjutan [S3][S5].</p>
+  <p>Tidak membahas teknik analisis sinyal spektral lanjutan.</p>
   <h4>Keterkaitan</h4>
   <p>Membuktikan kelayakan ekonomi program Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -2454,7 +2454,7 @@
   <p><strong>Catatan:</strong> Mengakhiri siklus ganti bantalan berulang dengan membereskan akar fisiknya [S5].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menunjukkan lompatan dari PdM menuju proaktif pada aset yang sama.</p>
+  <p>Pembaca mampu menunjukkan lompatan dari PdM menuju proaktif pada aset yang sama [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pemeriksaan part bekas menunjukkan pencemaran air dan ketidaksejajaran poros.</li>
@@ -2470,11 +2470,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pemasangan deflektor air sederhana di dekat seal pompa menghentikan masuknya cipratan sehingga umur bantalan berlipat tiga kali.</li>
-    <li>Latihan: sebutkan satu perubahan fisik kecil yang mampu menghilangkan kerusakan rutin di pabrik Anda.</li>
+    <li>Contoh: biaya analisis oli eksternal Rp12 juta/tahun mencegah 1 kegagalan gearbox Rp110 juta (penghematan bersih <code>Rp98 juta/tahun</code>).</li>
+    <li>Latihan: hitung pengembalian biaya (ROI sederhana) dari investasi Rp12 juta tersebut. (Jawaban: <code>98 / 12 &times; 100% = 816,7%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Pekerjaan mekanik detail merujuk pada standar bengkel mesin [S3][S5].</p>
+  <p>Pekerjaan mekanik detail merujuk pada standar bengkel mesin.</p>
   <h4>Keterkaitan</h4>
   <p>Mewujudkan puncak spektrum perawatan pada Bab 8.</p>
   <h4>Kesalahan umum</h4>
@@ -2485,7 +2485,7 @@
   <p><strong>Catatan:</strong> Menyajikan gambaran utuh manfaat evolusi dari mode reaktif hingga proaktif [S3][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merangkum perubahan indikator kunci sepanjang empat tahap transformasi.</p>
+  <p>Pembaca mampu merangkum perubahan indikator kunci sepanjang empat tahap transformasi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbandingan mencakup rasio kerja terencana, MTBF, biaya darurat, dan ketenangan operasi.</li>
@@ -2501,11 +2501,11 @@
   </ul>
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: MTBF naik dari 65 jam (reaktif) menjadi 145 jam (PM), 320 jam (PdM), dan di atas 600 jam (proaktif).</li>
-    <li>Latihan: identifikasi tahap mana yang paling realistis dicapai pabrik Anda 12 bulan ke depan.</li>
+    <li>Contoh: rasio aset yang lulus tanpa temuan besar naik dari 60% ke 90% setelah dua siklus pelaporan PdM terintegrasi.</li>
+    <li>Latihan: jika ada 30 aset terpantau dan 90% sehat tanpa temuan besar, berapa aset yang memerlukan tindakan perbaikan terencana? (Jawaban: <code>30 &times; (1 - 0,90) = 3 aset</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Angka merupakan ilustrasi edukatif evolusi kinerja industri [S3][S5].</p>
+  <p>Angka merupakan ilustrasi edukatif evolusi kinerja industri.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi landasan penyusunan peta jalan umum pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -2527,9 +2527,9 @@
   <p>Pembaca mampu menetapkan sasaran nyata enam bulan pertama dalam peta jalan transformasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Prioritas utama: inventaris aset, skor kekritisan awal, dan penertiban tiga aset terburuk.</li>
-    <li>Lindungi waktu khusus mingguan untuk pembersihan backlog berulang.</li>
-    <li>Tunda pembelian sistem canggih sampai dasar data rapi.</li>
+    <li>Inventarisasi fisik, pelabelan nomor tag aset, dan verifikasi data <em>nameplate</em> menjadi langkah bulan pertama.</li>
+    <li>Rekap gangguan 6–12 bulan terakhir membentuk <em>baseline</em> untuk prioritas Tier A.</li>
+    <li>Aturan disiplin dasar sebelum investasi sensor dibahas terpisah pada <strong>Bab 12D</strong> [S4][S5].</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Keluaran Fase 1: Register aset, daftar Tier A, dan penurunan gangguan berulang utama.</p>
@@ -2544,7 +2544,7 @@
     <li>Latihan: hitung persentase kesiapan data aset jika 150 dari 180 unit sudah lengkap spesifikasi nameplate dan riwayat kegagalan. (Jawaban: <code>150 / 180 &times; 100% = 83,3%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Durasi dapat menyesuaikan ukuran dan sumber daya pabrik [S3][S4].</p>
+  <p>Durasi dapat menyesuaikan ukuran dan sumber daya pabrik.</p>
   <h4>Keterkaitan</h4>
   <p>Dasar kuat bagi penyusunan MPM di subbab B.</p>
   <h4>Kesalahan umum</h4>
@@ -2586,7 +2586,7 @@
   <p><strong>Catatan:</strong> Menambah cakupan pemantauan prediktif berdasar bukti ROI aset Tier A [S3][S6].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengatur ekspansi teknologi deteksi kondisi secara terukur dan bertahap.</p>
+  <p>Pembaca mampu mengatur ekspansi teknologi deteksi kondisi secara terukur dan bertahap [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mulai perluas pemantauan ke seluruh aset Tier A dan sebagian Tier B berisiko tinggi.</li>
@@ -2606,7 +2606,7 @@
     <li>Latihan: pilih dua aset tambahan yang layak naik kelas ke PdM di tahun kedua.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Pemilihan perangkat lunak prognostik industri lanjut di luar cakupan buku [S3][S4].</p>
+  <p>Pemilihan perangkat lunak prognostik industri lanjut di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
   <p>Meneruskan hasil kelayakan ekonomi Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -2617,7 +2617,7 @@
   <p><strong>Catatan:</strong> Menjadikan perbaikan akar masalah dan standar presisi sebagai kebiasaan normal [S5].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang mekanisme keberlanjutan di tahun ketiga agar pabrik tidak kembali reaktif.</p>
+  <p>Pembaca mampu merancang mekanisme keberlanjutan di tahun ketiga agar pabrik tidak kembali reaktif [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jalankan RCA terfokus secara rutin untuk setiap kegagalan besar.</li>
@@ -2637,7 +2637,7 @@
     <li>Latihan: sebutkan dua tanda bahwa budaya proaktif benar-benar sudah hidup di pabrik.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Pengembangan sistem manajemen aset ISO 55001 penuh menjadi langkah lanjut tersendiri [S3][S4].</p>
+  <p>Pengembangan sistem manajemen aset ISO 55001 penuh menjadi langkah lanjut tersendiri.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan seluruh materi buku menjadi sistem jangka panjang.</p>
   <h4>Kesalahan umum</h4>
@@ -2648,7 +2648,7 @@
   <p><strong>Catatan:</strong> Menangani resistansi teknisi dan supervisor saat pola kerja lama diubah [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang pendekatan komunikasi praktis untuk mendukung transisi tim.</p>
+  <p>Pembaca mampu merancang pendekatan komunikasi praktis untuk mendukung transisi tim [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Sebagian teknisi senior terbiasa dipuji saat sigap memperbaiki kerusakan mendadak.</li>
@@ -2668,7 +2668,7 @@
     <li>Latihan: identifikasi satu kekhawatiran umum teknisi saat diperkenalkan jadwal baru.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Pendekatan kepemimpinan praktis, bukan teori psikologi organisasi mendalam [S3][S4].</p>
+  <p>Pendekatan kepemimpinan praktis, bukan teori psikologi organisasi mendalam.</p>
   <h4>Keterkaitan</h4>
   <p>Mendukung kelancaran tata kelola pada Bab 17.</p>
   <h4>Kesalahan umum</h4>
@@ -2679,7 +2679,7 @@
   <p><strong>Catatan:</strong> Mencegah pabrik melompat terlalu cepat sebelum fondasi fase sebelumnya kokoh [S3][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan syarat minimal stage-gate untuk berpindah dari Fase 1 hingga Fase 4.</p>
+  <p>Pembaca mampu menetapkan syarat minimal stage-gate untuk berpindah dari Fase 1 hingga Fase 4 [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jangan masuk ke PdM luas sebelum data aset dan disiplin perintah kerja tercapai.</li>
@@ -2699,7 +2699,7 @@
     <li>Latihan: buat tiga syarat sederhana untuk mengizinkan transisi dari Fase 2 ke Fase 3.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Angka gerbang bersifat panduan fleksibel sesuai konteks industri [S3][S4].</p>
+  <p>Angka gerbang bersifat panduan fleksibel sesuai konteks industri.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup peta jalan dengan kontrol kualitas yang ketat.</p>
   <h4>Kesalahan umum</h4>
@@ -2718,7 +2718,7 @@
   <p><strong>Catatan:</strong> Menghapus abu-abu kewenangan dalam menetapkan dan menjalankan strategi [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun pembagian RACI ringkas untuk tugas perencanaan, jadwal, eksekusi, dan persetujuan RTF.</p>
+  <p>Pembaca mampu menyusun pembagian RACI ringkas untuk tugas perencanaan, jadwal, eksekusi, dan persetujuan RTF [S5].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Planner fokus menyiapkan kerja dan part; supervisor fokus memimpin eksekusi lapangan.</li>
@@ -2738,7 +2738,7 @@
     <li>Latihan: lengkapi baris RACI untuk keputusan pengesahan aset RTF.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Menyesuaikan struktur pabrik menengah; organisasi multi-site menyesuaikan hierarkinya [S4].</p>
+  <p>Menyesuaikan struktur pabrik menengah; organisasi multi-site menyesuaikan hierarkinya.</p>
   <h4>Keterkaitan</h4>
   <p>Menopang kelancaran koordinasi di subbab B.</p>
   <h4>Kesalahan umum</h4>
@@ -2749,7 +2749,7 @@
   <p><strong>Catatan:</strong> Menciptakan kesepakatan jadwal yang dihormati bersama [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memimpin rapat penjadwalan mingguan 30 menit yang berujung keputusan konkret.</p>
+  <p>Pembaca mampu memimpin rapat penjadwalan mingguan 30 menit yang berujung keputusan konkret [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Agenda sempit: kunci daftar tugas minggu depan, konfirmasi jam henti, dan cek status part.</li>
@@ -2769,7 +2769,7 @@
     <li>Latihan: bila 63 dari 70 perintah inspeksi diselesaikan sesuai jendela toleransi &plusmn;10%, berapa kepatuhan jadwalnya? (Jawaban: <code>63 / 70 &times; 100% = 90,0%</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Manajemen backlog detail dalam aplikasi berada di Buku 24 [S4].</p>
+  <p>Manajemen backlog detail dalam aplikasi berada di Buku 24.</p>
   <h4>Keterkaitan</h4>
   <p>Langsung mendongkrak metrik %Planned dari Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -2780,7 +2780,7 @@
   <p><strong>Catatan:</strong> Menghubungkan strategi perawatan dengan keputusan stok gudang [S1][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan perlakuan pengadaan barang RTF murah dari barang prediktif ber-lead-time lama.</p>
+  <p>Pembaca mampu membedakan perlakuan pengadaan barang RTF murah dari barang prediktif ber-lead-time lama [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Aset RTF mengandalkan ketersediaan part pengganti cepat di gudang.</li>
@@ -2800,7 +2800,7 @@
     <li>Latihan: tentukan risiko bila suku cadang aset RTF berharga murah dibiarkan kosong.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan EOQ dan tata letak gudang berada di luar lingkup buku ini [S4].</p>
+  <p>Perhitungan EOQ dan tata letak gudang berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
   <p>Memperkuat efektivitas rencana MTTR Bab 3 dan Bab 4.</p>
   <h4>Kesalahan umum</h4>
@@ -2811,7 +2811,7 @@
   <p><strong>Catatan:</strong> Menyiapkan keterampilan personel agar selaras dengan evolusi strategi [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun rencana pelatihan bertahap bagi teknisi, planner, dan insinyur.</p>
+  <p>Pembaca mampu menyusun rencana pelatihan bertahap bagi teknisi, planner, dan insinyur [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Teknisi lapangan butuh penguatan pelumasan presisi, pembacaan alat ukur, dan pencatatan angka.</li>
@@ -2831,7 +2831,7 @@
     <li>Latihan: susun satu target pelatihan paling mendesak bagi peran teknisi dan planner.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak merinci kurikulum sertifikasi profesional tertentu [S4].</p>
+  <p>Tidak merinci kurikulum sertifikasi profesional tertentu.</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi penggerak sumber daya manusia peta jalan Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -2842,7 +2842,7 @@
   <p><strong>Catatan:</strong> Memastikan komitmen pimpinan tetap terjaga sepanjang perjalanan transformasi [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyajikan laporan kinerja bulanan satu halaman yang mendorong keputusan nyata.</p>
+  <p>Pembaca mampu menyajikan laporan kinerja bulanan satu halaman yang mendorong keputusan nyata [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tampilkan maksimal 5 indikator inti: %Planned, MTBF, PM compliance, biaya lembur, dan status Tier A.</li>
@@ -2862,7 +2862,7 @@
     <li>Latihan: pilih empat metrik paling penting untuk ditampilkan di layar rapat bulanan pimpinan.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Format presentasi menyesuaikan preferensi masing-masing manajemen [S4].</p>
+  <p>Format presentasi menyesuaikan preferensi masing-masing manajemen.</p>
   <h4>Keterkaitan</h4>
   <p>Mengantar kontrol kualitas dan audit di Bab 18.</p>
   <h4>Kesalahan umum</h4>
@@ -2881,7 +2881,7 @@
   <p><strong>Catatan:</strong> Menilai kesesuaian antara dokumen strategi di atas kertas dan kenyataan di lantai kerja [S1][S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu melaksanakan audit internal ringkas atas implementasi MPM dan daftar RTF.</p>
+  <p>Pembaca mampu melaksanakan audit internal ringkas atas implementasi MPM dan daftar RTF [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Periksa apakah 100% aset Tier A memiliki strategi aktif dan terpantau.</li>
@@ -2901,7 +2901,7 @@
     <li>Latihan: bila pada audit berikutnya ditemukan 27 aset patuh dari 30 sampel Tier A, berapa persentase kepatuhannya dan berapa aset yang harus ditutup temuan? (Jawaban: <code>27 / 30 &times; 100% = 90,0%</code>; 3 aset perlu tindak lanjut).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Audit internal manajemen perawatan, bukan sertifikasi eksternal resmi [S3][S4].</p>
+  <p>Audit internal manajemen perawatan, bukan sertifikasi eksternal resmi.</p>
   <h4>Keterkaitan</h4>
   <p>Menyambung mekanisme pengesahan Bab 11.</p>
   <h4>Kesalahan umum</h4>
@@ -2912,7 +2912,7 @@
   <p><strong>Catatan:</strong> Menangkap tanda peringatan dini ketika disiplin pencegahan mulai melemah [S4].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali indikator perubahan perilaku sebelum angka downtime kembali melonjak.</p>
+  <p>Pembaca mampu mengenali indikator perubahan perilaku sebelum angka downtime kembali melonjak [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Backlog tugas pencegahan mulai menua tanpa jadwal penyelesaian.</li>
@@ -2932,7 +2932,7 @@
     <li>Latihan: sebutkan dua alasan mengapa kemunduran paling sering terjadi pasca-pergantian manajer.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas manajemen krisis fasilitas total [S3][S4].</p>
+  <p>Tidak mengulas manajemen krisis fasilitas total.</p>
   <h4>Keterkaitan</h4>
   <p>Menjaga kestabilan jangka panjang dari Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -3006,7 +3006,7 @@
   <p><strong>Catatan:</strong> Menutup siklus audit dengan perubahan nyata pada matriks kebijakan [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan langkah perbaikan cepat ketika strategi terbukti tidak cocok di lapangan.</p>
+  <p>Pembaca mampu menetapkan langkah perbaikan cepat ketika strategi terbukti tidak cocok di lapangan [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Jika aset RTF ternyata menimbulkan gangguan produksi mahal, naikkan segera ke TBM atau CBM.</li>
@@ -3026,7 +3026,7 @@
     <li>Latihan: rancang satu alur persetujuan cepat untuk mengubah status aset pasca-kejadian besar.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup investigasi hukum klaim asuransi kerusakan [S3][S4].</p>
+  <p>Tidak mencakup investigasi hukum klaim asuransi kerusakan.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup kontrol mutu sebelum sintesis akhir di Bab 19.</p>
   <h4>Kesalahan umum</h4>
@@ -3045,7 +3045,7 @@
   <p><strong>Catatan:</strong> Menyatukan gagasan utama EN 13306, Nowlan & Heap, dan ISO 17359 dalam tujuh kaidah kerja [S1][S2][S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengingat dan mengomunikasikan fondasi strategi perawatan modern secara padat.</p>
+  <p>Pembaca mampu mengingat dan mengomunikasikan fondasi strategi perawatan modern secara padat [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Pahami definisi baku agar tim berbicara dalam satu bahasa teknis.</li>
@@ -3065,7 +3065,7 @@
     <li>Latihan: pilih dua prinsip yang paling berdampak langsung jika segera diperbaiki di tim Anda.</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Ringkasan akhir; detail tiap kaidah merujuk kembali ke Bab 1 hingga Bab 18 [S1][S2].</p>
+  <p>Ringkasan akhir; detail tiap kaidah merujuk kembali ke Bab 1 hingga Bab 18.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan seluruh rangkaian 19 bab Buku 21.</p>
   <h4>Kesalahan umum</h4>
@@ -3076,7 +3076,7 @@
   <p><strong>Catatan:</strong> Menyediakan format siap pakai bagi tim yang ingin menyusun matriks pertamanya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengisi langsung tabel kebijakan perawatan dasar untuk satu lini produksi.</p>
+  <p>Pembaca mampu mengisi langsung tabel kebijakan perawatan dasar untuk satu lini produksi [S2].</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mulai dengan 10 kolom ringkas yang mudah diisi menggunakan spreadsheet standar.</li>
@@ -3096,7 +3096,7 @@
     <li>Latihan: hitung penghematan jam tahunan pada 8 aset bila masing-masing mengalami 2 kali gangguan/tahun dan waktu inspeksi turun 0,75 jam per gangguan. (Jawaban: <code>8 &times; 2 &times; 0,75 = 12 jam/tahun</code>).</li>
   </ul>
   <h4>Batas Cakupan</h4>
-  <p>Format dapat disesuaikan bila kelak diimpor ke CMMS (Buku 24) [S1][S2].</p>
+  <p>Format dapat disesuaikan bila kelak diimpor ke CMMS (Buku 24).</p>
   <h4>Keterkaitan</h4>
   <p>Menghidupkan konsep Bab 10–11 secara langsung.</p>
   <h4>Kesalahan umum</h4>
@@ -3202,8 +3202,8 @@
 <details>
 <summary><h2>Daftar Pustaka dan Sumber Primer</h2></summary>
 <ul>
-  <li><strong>[S1]</strong> EN 13306:2017 — <em>Maintenance — Maintenance terminology</em> (klasifikasi perawatan korektif segera/tertunda, preventif <em>predetermined</em>, berbasis kondisi, dan prediktif). Ringkasan teknis acuan: <a href="https://freemaint.com/academy/preventive-maintenance-training/types-of-maintenance">https://freemaint.com/academy/preventive-maintenance-training/types-of-maintenance</a>.</li>
-  <li><strong>[S2]</strong> Nowlan, F. S., &amp; Heap, H. F. (1978). <em>Reliability-Centered Maintenance</em> (Exhibit 2.13: enam pola kegagalan kondisional A–F; ~11% terkait usia vs ~89% tanpa zona keausan). Ringkasan teknis acuan: <a href="https://reliamag.com/topics/guides/six-failure-patterns-nowlan-heap">https://reliamag.com/topics/guides/six-failure-patterns-nowlan-heap</a>.</li>
+  <li><strong>[S1]</strong> CEN. (2017). <em>EN 13306:2017 — Maintenance — Maintenance terminology</em>. European Committee for Standardization (CEN), Brussels (klasifikasi perawatan korektif segera/tertunda, preventif <em>predetermined</em>, berbasis kondisi, dan prediktif). Ringkasan teknis pendamping: <a href="https://freemaint.com/academy/preventive-maintenance-training/types-of-maintenance">https://freemaint.com/academy/preventive-maintenance-training/types-of-maintenance</a>.</li>
+  <li><strong>[S2]</strong> Nowlan, F. S., &amp; Heap, H. F. (1978). <em>Reliability-Centered Maintenance</em> (Laporan US Department of Defense / DTIC No. AD-A066579; Exhibit 2.13: enam pola kegagalan kondisional A–F; ~11% terkait usia vs ~89% tanpa zona keausan). Ringkasan teknis pendamping: <a href="https://reliamag.com/topics/guides/six-failure-patterns-nowlan-heap">https://reliamag.com/topics/guides/six-failure-patterns-nowlan-heap</a>.</li>
   <li><strong>[S3]</strong> ISO. (2018). <em>ISO 17359:2018 — Condition monitoring and diagnostics of machines — General guidelines</em>. International Organization for Standardization (ISO), Jenewa (audit peralatan, analisis biaya-manfaat, prosedur CBM/PdM).</li>
   <li><strong>[S4]</strong> ISO. (2016). <em>ISO 14224:2016 — Collection and exchange of reliability and maintenance data for equipment</em> (edisi ke-3, ISO/TC 67). Informasi resmi komite teknis ISO: <a href="https://committee.iso.org/sites/tc67/home/news/content-left-area/publications/in-person-course-on-iso-14224-7.html">https://committee.iso.org/sites/tc67/home/news/content-left-area/publications/in-person-course-on-iso-14224-7.html</a>.</li>
   <li><strong>[S5]</strong> ISO. (2024). <em>ISO 55000:2024 — Asset management — Vocabulary, overview and principles</em> (ISO/TC 251). Halaman resmi proyek terbitan ISO: <a href="https://committee.iso.org/sites/tc251/home/projects/published/iso-55000.html">https://committee.iso.org/sites/tc251/home/projects/published/iso-55000.html</a>.</li>
