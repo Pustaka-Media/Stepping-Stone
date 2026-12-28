@@ -1275,7 +1275,7 @@
   <p>Hubungan: E = K_a · Φ · ω = K_e · Φ · N. Pada ω dalam rad/s: E / ω = T / I_a = K_a · Φ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk P = 4, Z = 600, dan A = 4: K_a = (4 × 600) / (2π × 4) = 95,493 dan K_e = 0,20. Cek pada Φ = 0,02 Wb dan ω = 125,66 rad/s: E = 95,493 × 0,02 × 125,66 = 240,0 V. Latihan: hitung K_a dan K_e jika A diubah menjadi 2 (gelombang).</p>
+  <p>Untuk P = 4, Z = 600, dan A = 4: K_a = (4 × 600) / (2π × 4) = 95,493 dan K_e = (4 × 600) / (60 × 4) = 10 (sehingga pada Φ = 0,02 Wb diperoleh K_e · Φ = 0,20 V/rpm). Cek pada Φ = 0,02 Wb dan ω = 125,66 rad/s: E = 95,493 × 0,02 × 125,66 = 240,0 V. Latihan: hitung K_a dan K_e jika A diubah menjadi 2 (gelombang).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dalam literatur Amerika lama, satuan kecepatan sering memakai rpm dan torsi dalam lb·ft sehingga faktor konversi berbeda.</p>
