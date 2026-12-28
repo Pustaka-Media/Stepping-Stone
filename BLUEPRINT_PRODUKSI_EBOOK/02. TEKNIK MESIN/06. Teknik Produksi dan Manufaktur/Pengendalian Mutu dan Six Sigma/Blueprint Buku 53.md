@@ -20,7 +20,7 @@
   <p><strong>Catatan:</strong> Membedakan lulus per-potong dari kemampuan konsisten proses memproduksi sesuai spesifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konsep variasi alami pada setiap hasil manufaktur.</p>
-  <h4>Poin bahasan</h4><p>['Tidak ada dua poros atau lubang hasil produksi yang berukuran identik mutlak', 'Satu sampel lulus inspeksi tidak menjamin lot produksi seluruhnya bebas cacat', 'Keputusan mutu berbasis sebaran data jauh lebih andal daripada nilai rata-rata saja', 'Pemahaman variasi mendasari perhitungan Cp, Cpk, Pp, dan Ppk']</p>
+  <h4>Poin bahasan</h4><p>Tidak ada dua poros atau lubang hasil produksi yang berukuran identik mutlak; Satu sampel lulus inspeksi tidak menjamin lot produksi seluruhnya bebas cacat; Keputusan mutu berbasis sebaran data jauh lebih andal daripada nilai rata-rata saja; Pemahaman variasi mendasari perhitungan Cp, Cpk, Pp, dan Ppk.</p>
   <h4>Definisi &amp; notasi</h4><p>Variasi (sebaran) adalah perbedaan nilai antar-unit yang diproduksi pada kondisi yang tampak sama.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi awal: (1) kumpulkan sampel terukur n ≥ 25–30; (2) amati pusat dan rentang sebaran; (3) bandingkan terhadap batas spesifikasi pelanggan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dua mesin bubut menghasilkan rata-rata diameter 20,00 mm, namun Mesin A berkisar 19,98–20,02 mm sedangkan Mesin B 19,85–20,15 mm. Jika toleransi 20,00 ± 0,05 mm, hanya Mesin A yang layak. Latihan: sebutkan mengapa nilai rata-rata saja berbahaya dipakai menilai kualitas mesin. (Kunci: menyembunyikan besarnya sebaran/variasi yang dapat melampaui batas toleransi). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -33,7 +33,7 @@
   <p><strong>Catatan:</strong> Menjaga agar fokus tetap pada ukuran pemusatan, distribusi, histogram, dan kapabilitas proses.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan pemilik bahasan untuk probabilitas lanjut, peta kendali SPC, dan analisis sistem pengukuran (MSA).</p>
-  <h4>Poin bahasan</h4><p>['Cakupan inti: distribusi normal, skewness, outlier, pemusatan/sebaran, Cp/Cpk/Pp/Ppk, histogram, USL/LSL vs batas proses, dan data tak normal pengantar', 'Rujukan keluar: probabilitas teoretis dan inferensi lanjut (01 Matematika — Statistika)', 'Rujukan keluar: peta kendali X-bar/R, I-MR, p/np/c/u (milik Buku 54)', 'Rujukan keluar: Gage R&amp;R dan kalibrasi sistem ukur (milik Buku 29 — MSA)']</p>
+  <h4>Poin bahasan</h4><p>Cakupan inti: distribusi normal, skewness, outlier, pemusatan/sebaran, Cp/Cpk/Pp/Ppk, histogram, USL/LSL vs batas proses, dan data tak normal pengantar; Rujukan keluar: probabilitas teoretis dan inferensi lanjut (01 Matematika — Statistika); Rujukan keluar: peta kendali X-bar/R, I-MR, p/np/c/u (milik Buku 54); Rujukan keluar: Gage R&amp;R dan kalibrasi sistem ukur (milik Buku 29 — MSA).</p>
   <h4>Definisi &amp; notasi</h4><p>Urutan prasyarat mutu industri: MSA (Buku 29) → stabilitas SPC (Buku 54) → kapabilitas (Buku 53).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur cek pra-analisis: (1) pastikan alat ukur layak (Buku 29); (2) pastikan data stabil tanpa sinyal khusus (Buku 54); (3) hitung indeks kapabilitas (Buku 53).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: menghitung Cpk dari timbangan yang belum diuji Gage R&amp;R mencampur variasi alat ukur dengan variasi proses asli. Latihan: ke buku mana pembahasan lengkap peta kendali X-bar/R dan aturan Nelson dirujuk? (Kunci: Buku 54). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -46,7 +46,7 @@
   <p><strong>Catatan:</strong> Memilih metode statistik dan kapabilitas yang sesuai jenis data pengukuran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan data kontinu (diameter, massa, suhu) dari data atribut (lulus/gagal, jumlah cacat).</p>
-  <h4>Poin bahasan</h4><p>['Data kontinu diukur pada skala nyata (mm, kg, MPa, detik) dan menjadi fokus ISO 22514-2:2017', 'Data atribut bersifat hitungan bulat (cacat per unit atau unit gagal)', 'Data kontinu mengandung jauh lebih banyak informasi per sampel dibanding atribut', "Konversi data kontinu menjadi sekadar 'OK/NG' membuang informasi arah pergeseran"]</p>
+  <h4>Poin bahasan</h4><p>Data kontinu diukur pada skala nyata (mm, kg, MPa, detik) dan menjadi fokus ISO 22514-2:2017; Data atribut bersifat hitungan bulat (cacat per unit atau unit gagal); Data kontinu mengandung jauh lebih banyak informasi per sampel dibanding atribut; Konversi data kontinu menjadi sekadar 'OK/NG' membuang informasi arah pergeseran.</p>
   <h4>Definisi &amp; notasi</h4><p>Karakteristik mutu kontinu (variable data) vs diskrit (attribute data).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur klasifikasi: (1) periksa apakah besaran dapat dibagi desimal bermakna; (2) bila ya, gunakan histogram &amp; Cp/Cpk; (3) bila tidak, gunakan rasio cacat/DPMO (Buku 55).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: ketebalan pelapisan 52,4 µm adalah data kontinu, sedangkan jumlah goresan pada panel adalah data atribut. Latihan: ISO 22514-2:2017 berlaku khusus untuk jenis karakteristik mutu apa? (Kunci: karakteristik mutu kontinu). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -59,7 +59,7 @@
   <p><strong>Catatan:</strong> Mengenalkan struktur model distribusi waktu-bergantung menurut edisi kedua ISO 22514-2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami pembaruan cakupan dan konsep dasar ISO 22514-2:2017.</p>
-  <h4>Poin bahasan</h4><p>['ISO 22514-2:2017 menggantikan edisi 2013 dan ISO 21747:2006', 'Mengakui bahwa proses nyata jarang benar-benar stasioner dan normal murni sepanjang waktu', 'Mengelompokkan hasil proses ke dalam 8 kemungkinan tipe distribusi berbasis waktu', 'Menekankan bahwa indeks hitung adalah estimasi titik sehingga interval kepercayaan disarankan']</p>
+  <h4>Poin bahasan</h4><p>ISO 22514-2:2017 menggantikan edisi 2013 dan ISO 21747:2006; Mengakui bahwa proses nyata jarang benar-benar stasioner dan normal murni sepanjang waktu; Mengelompokkan hasil proses ke dalam 8 kemungkinan tipe distribusi berbasis waktu; Menekankan bahwa indeks hitung adalah estimasi titik sehingga interval kepercayaan disarankan.</p>
   <h4>Definisi &amp; notasi</h4><p>Estimasi titik (point estimate) vs interval kepercayaan (confidence interval) indeks kapabilitas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan pelaporan standar: (1) definisikan model distribusi; (2) nyatakan metode lokasi &amp; dispersi; (3) laporkan indeks beserta ukuran sampel N.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: melapor Cpk = 1,40 dari hanya n = 15 sangat tidak pasti; ISO 22514-2:2017 menyarankan menyertakan interval kepercayaan agar risiko sampel kecil terlihat. Latihan: edisi ISO 22514-2 tahun berapa yang menggantikan versi 2013? (Kunci: ISO 22514-2:2017). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -72,7 +72,7 @@
   <p><strong>Catatan:</strong> Menghindari bias pencatatan, pembulatan berlebih, atau pemilihan sampel yang mengaburkan kapabilitas asli.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang rencana pengambilan sampel awal sebelum analisis distribusi dimulai.</p>
-  <h4>Poin bahasan</h4><p>['Catat data berurutan sesuai waktu produksi untuk mendeteksi tren atau pergeseran shift', 'Hindari pembulatan angka ukur terlalu kasar yang merusak resolusi histogram', 'Sertakan variasi nyata antar-operator, lot bahan, dan waktu operasi bila mengevaluasi Pp/Ppk', 'Dokumentasikan kondisi khusus (ganti pahat, mati listrik) di samping baris data']</p>
+  <h4>Poin bahasan</h4><p>Catat data berurutan sesuai waktu produksi untuk mendeteksi tren atau pergeseran shift; Hindari pembulatan angka ukur terlalu kasar yang merusak resolusi histogram; Sertakan variasi nyata antar-operator, lot bahan, dan waktu operasi bila mengevaluasi Pp/Ppk; Dokumentasikan kondisi khusus (ganti pahat, mati listrik) di samping baris data.</p>
   <h4>Definisi &amp; notasi</h4><p>Pengambilan sampel berurutan waktu (time-ordered sampling) vs acak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan praktis: ambil resolusi alat ukur minimal 10 kali lebih halus daripada lebar toleransi gambar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: mencatat diameter baut dalam milimeter penuh '10 mm' pada toleransi ±0,1 mm menghilangkan seluruh bentuk sebaran; alat harus mencatat minimal hingga 0,01 mm. Latihan: mengapa urutan waktu pengambilan sampel penting disimpan meski nantinya diplot sebagai histogram? (Kunci: agar pergeseran atau tren antar-waktu dapat diperiksa terlebih dahulu). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -90,7 +90,7 @@
   <p><strong>Catatan:</strong> Menghitung pusat massa distribusi dan menilai kepekaannya terhadap nilai ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung mean sampel x_bar dari kumpulan pengukuran manufaktur.</p>
-  <h4>Poin bahasan</h4><p>['Mean sampel x_bar adalah jumlah seluruh observasi dibagi banyaknya sampel n', 'Merupakan penaksir lokasi paling efisien untuk distribusi normal simetris', 'Sangat peka terhadap satu atau dua nilai pencilan (outlier) ekstrem', 'Bandingkan x_bar terhadap nilai target nominal T untuk mengukur bias proses']</p>
+  <h4>Poin bahasan</h4><p>Mean sampel x_bar adalah jumlah seluruh observasi dibagi banyaknya sampel n; Merupakan penaksir lokasi paling efisien untuk distribusi normal simetris; Sangat peka terhadap satu atau dua nilai pencilan (outlier) ekstrem; Bandingkan x_bar terhadap nilai target nominal T untuk mengukur bias proses.</p>
   <h4>Definisi &amp; notasi</h4><p>x_bar = (1/n) × sum(x_i) untuk i = 1..n; target nominal T; bias lokasi = x_bar - T.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung: (1) jumlahkan seluruh n data; (2) bagi dengan n (n ≥ 1); (3) hitung selisih terhadap target T.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: lima hasil ukur panjang pin (mm): 10,01; 9,99; 10,02; 9,98; 10,00 → x_bar = 50,00/5 = 10,00 mm (bias 0,00 mm). Latihan: jika nilai kelima salah ketik menjadi 11,00 mm, hitung x_bar baru. (Kunci: 10,20 mm). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -103,7 +103,7 @@
   <p><strong>Catatan:</strong> Menggunakan nilai tengah terurut ketika data miring (skewed) atau mengandung nilai ekstrem.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan median dan menafsirkan selisihnya terhadap mean pada data waktu siklus.</p>
-  <h4>Poin bahasan</h4><p>['Median membagi data terurut menjadi 50% di bawah dan 50% di atas (kuantil X_50%)', 'Tidak berubah drastis meskipun satu nilai ekstrem melonjak 10 kali lipat', 'Dalam ISO 22514-2:2017, X_50% dipakai sebagai acuan lokasi untuk beberapa distribusi tak normal', 'Pada distribusi simetris sempurna, mean sama dengan median']</p>
+  <h4>Poin bahasan</h4><p>Median membagi data terurut menjadi 50% di bawah dan 50% di atas (kuantil X_50%); Tidak berubah drastis meskipun satu nilai ekstrem melonjak 10 kali lipat; Dalam ISO 22514-2:2017, X_50% dipakai sebagai acuan lokasi untuk beberapa distribusi tak normal; Pada distribusi simetris sempurna, mean sama dengan median.</p>
   <h4>Definisi &amp; notasi</h4><p>Median (M atau X_50%): nilai ke-(n+1)/2 jika n ganjil; rata-rata dua nilai tengah jika n genap.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) urutkan data kecil ke besar; (2) tentukan posisi tengah; (3) bandingkan |mean - median| untuk cek indikasi kemiringan.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: waktu siklus layanan (detik): 12, 13, 14, 15, 46 → mean = 20,0 s, sedangkan median = 14,0 s (jauh lebih menggambarkan kondisi normal). Latihan: hitung median dari data genap: 10, 12, 14, 20. (Kunci: 13). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2; NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -116,7 +116,7 @@
   <p><strong>Catatan:</strong> Mengenali nilai yang paling sering muncul untuk menangkap indikasi dua populasi tercampur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kemungkinan campuran dua mesin/shift ketika muncul dua puncak modus.</p>
-  <h4>Poin bahasan</h4><p>['Modus adalah nilai atau kelas interval dengan frekuensi kemunculan tertinggi', 'Satu puncak (unimodal) adalah ciri proses tunggal yang sehat', 'Dua puncak (bimodal) sering menandakan dua mesin, dua operator, atau dua lot bahan tercampur', 'Gunakan bersama histogram untuk melihat pemisahan puncak secara visual']</p>
+  <h4>Poin bahasan</h4><p>Modus adalah nilai atau kelas interval dengan frekuensi kemunculan tertinggi; Satu puncak (unimodal) adalah ciri proses tunggal yang sehat; Dua puncak (bimodal) sering menandakan dua mesin, dua operator, atau dua lot bahan tercampur; Gunakan bersama histogram untuk melihat pemisahan puncak secara visual.</p>
   <h4>Definisi &amp; notasi</h4><p>Modus tunggal (unimodal) vs modus ganda (bimodal/multimodal).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur deteksi: (1) bentuk histogram dengan lebar kelas wajar; (2) hitung jumlah puncak jelas; (3) jika ≥ 2, stratifikasi data berdasarkan mesin/shift/lot.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pengukuran tebal lembaran menunjukkan dua puncak di 1,95 mm dan 2,05 mm; stratifikasi membuktikan Shift A memakai setelan berbeda dari Shift B. Latihan: kondisi produksi apa yang paling sering memicu histogram bermodus dua (bimodal)? (Kunci: tercampurnya dua populasi berbeda seperti dua mesin, cetakan, operator, atau lot bahan). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -129,7 +129,7 @@
   <p><strong>Catatan:</strong> Menjadikan posisi relatif ketiganya sebagai indikator cepat arah kemiringan kurva.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan arah kemiringan (skewness) dari urutan nilai mean, median, dan modus.</p>
-  <h4>Poin bahasan</h4><p>['Simetris (normal): mean ≈ median ≈ modus', 'Miring kanan (positif): modus kurang dari median kurang dari mean (ekor panjang ke kanan, misal waktu tunggu/kekasaran)', 'Miring kiri (negatif): mean kurang dari median kurang dari modus (ekor panjang ke kiri, misal efisiensi/rendemen)', 'Perbedaan besar menuntut pemeriksaan distribusi sebelum memakai rumus Cpk normal']</p>
+  <h4>Poin bahasan</h4><p>Simetris (normal): mean ≈ median ≈ modus; Miring kanan (positif): modus kurang dari median kurang dari mean (ekor panjang ke kanan, misal waktu tunggu/kekasaran); Miring kiri (negatif): mean kurang dari median kurang dari modus (ekor panjang ke kiri, misal efisiensi/rendemen); Perbedaan besar menuntut pemeriksaan distribusi sebelum memakai rumus Cpk normal.</p>
   <h4>Definisi &amp; notasi</h4><p>Indikator arah skewness kualitatif dari urutan ketiga ukuran pemusatan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur cepat: (1) hitung mean, median, modus; (2) periksa urutan nilainya; (3) konfirmasi dengan grafik histogram dan uji normalitas Bab 7.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pengukuran kerataan (batas bawah 0,00 mm) mencatat modus 0,02 mm, median 0,03 mm, dan mean 0,045 mm → distribusi miring kanan (positif). Latihan: jika mean = 92%, median = 96%, dan modus = 98%, ke arah mana distribusi miring? (Kunci: miring kiri / skewness negatif). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -142,7 +142,7 @@
   <p><strong>Catatan:</strong> Mengenal pemangkasan persentase kecil ekor atas-bawah untuk menaksir pusat proses yang stabil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung trimmed mean 10% sederhana pada kumpulan data pengukuran kecil.</p>
-  <h4>Poin bahasan</h4><p>['Trimmed mean memangkas k% nilai terendah dan k% tertinggi sebelum menghitung rata-rata', 'Lebih tahan outlier dibanding mean murni namun memakai lebih banyak informasi dibanding median', 'Wajib mencantumkan alasan teknis bila data ekstrem diabaikan dalam laporan resmi', 'Tidak boleh dipakai untuk menyembunyikan cacat proses nyata dari pelanggan']</p>
+  <h4>Poin bahasan</h4><p>Trimmed mean memangkas k% nilai terendah dan k% tertinggi sebelum menghitung rata-rata; Lebih tahan outlier dibanding mean murni namun memakai lebih banyak informasi dibanding median; Wajib mencantumkan alasan teknis bila data ekstrem diabaikan dalam laporan resmi; Tidak boleh dipakai untuk menyembunyikan cacat proses nyata dari pelanggan.</p>
   <h4>Definisi &amp; notasi</h4><p>Trimmed mean k% dengan jumlah data terbuang per ekor m = floor(n × k/100).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) urutkan data; (2) buang sementara m nilai terkecil dan m terbesar; (3) hitung rata-rata dari sisa n - 2m data.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 10 data terurut [9,0; 9,9; 10,0; 10,0; 10,0; 10,1; 10,1; 10,1; 10,2; 12,0]. Dengan 10% trimmed (m=1 per sisi), rata-rata sisa 8 data = 80,4/8 = 10,05. Latihan: berapa mean biasa dari seluruh 10 data tersebut? (Kunci: 10,14). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -160,7 +160,7 @@
   <p><strong>Catatan:</strong> Menggunakan selisih maksimum–minimum sebagai ukuran variasi tercepat pada subgrup kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rentang R dan memahami kepekaannya terhadap ukuran sampel n.</p>
-  <h4>Poin bahasan</h4><p>['Range R = nilai maksimum dikurangi nilai minimum', 'Sangat cepat dihitung di lantai pabrik untuk subgrup kecil (n = 3–5)', 'Hanya memakai dua titik ekstrem dan mengabaikan seluruh nilai di tengah', 'Nilai R cenderung membesar seiring bertambahnya jumlah sampel n']</p>
+  <h4>Poin bahasan</h4><p>Range R = nilai maksimum dikurangi nilai minimum; Sangat cepat dihitung di lantai pabrik untuk subgrup kecil (n = 3–5); Hanya memakai dua titik ekstrem dan mengabaikan seluruh nilai di tengah; Nilai R cenderung membesar seiring bertambahnya jumlah sampel n.</p>
   <h4>Definisi &amp; notasi</h4><p>R = x_max - x_min; estimasi simpangan baku dalam subgrup sigma_within ≈ R_bar / d_2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) ambil data subgrup; (2) hitung R_i = max - min tiap subgrup; (3) rata-ratakan menjadi R_bar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: subgrup n = 5 memiliki data 49,8; 50,1; 50,0; 50,3; 49,9 → R = 50,3 - 49,8 = 0,5. Dengan konstanta d_2 = 2,326 (untuk n=5), taksiran sigma ≈ 0,5 / 2,326 = 0,215. Latihan: hitung R untuk subgrup: 12,1; 12,4; 11,9; 12,2. (Kunci: 0,5). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2; NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -173,7 +173,7 @@
   <p><strong>Catatan:</strong> Mengukur penyebaran rata-rata kuadrat deviasi terhadap mean dengan satuan asli proses.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung varians s^2 dan simpangan baku sampel s menggunakan pembagi n - 1.</p>
-  <h4>Poin bahasan</h4><p>['Varians s^2 menjumlahkan kuadrat selisih tiap titik terhadap x_bar dibagi (n - 1)', 'Simpangan baku s adalah akar kuadrat dari varians dan memiliki satuan fisik sama dengan data asli', 'Pembagi (n - 1) mengoreksi bias estimasi sampel (derajat bebas)', 'Dipakai sebagai penyebut indeks kinerja jangka panjang Pp dan Ppk']</p>
+  <h4>Poin bahasan</h4><p>Varians s^2 menjumlahkan kuadrat selisih tiap titik terhadap x_bar dibagi (n - 1); Simpangan baku s adalah akar kuadrat dari varians dan memiliki satuan fisik sama dengan data asli; Pembagi (n - 1) mengoreksi bias estimasi sampel (derajat bebas); Dipakai sebagai penyebut indeks kinerja jangka panjang Pp dan Ppk.</p>
   <h4>Definisi &amp; notasi</h4><p>s^2 = sum[(x_i - x_bar)^2] / (n - 1); s = sqrt(s^2) untuk n ≥ 2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung x_bar; (2) hitung (x_i - x_bar)^2 tiap data; (3) jumlahkan; (4) bagi (n-1); (5) tarik akar kuadrat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data 10, 12, 14, 16 (n=4, x_bar=13): kuadrat deviasi = 9+1+1+9 = 20 → s^2 = 20/3 = 6,67 → s = 2,58. Latihan: hitung s untuk data 4, 6, 8 (n=3). (Kunci: 2,00). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -186,7 +186,7 @@
   <p><strong>Catatan:</strong> Menjelaskan perbedaan paling fundamental yang memisahkan indeks Cp/Cpk dari Pp/Ppk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan variasi dalam-subgrup (short-term) dari variasi total keseluruhan (long-term).</p>
-  <h4>Poin bahasan</h4><p>['sigma_within: hanya menangkap variasi di dalam subgrup sempit (umumnya via R_bar/d_2 atau S_bar/c_4)', 'sigma_overall (s): menangkap seluruh variasi termasuk pergeseran antar-waktu/shift/lot', 'Pada proses stabil sempurna, sigma_within ≈ sigma_overall sehingga Cpk ≈ Ppk', 'Jika Ppk jauh lebih rendah dari Cpk, artinya proses mengalami pergeseran antar-waktu']</p>
+  <h4>Poin bahasan</h4><p>sigma_within: hanya menangkap variasi di dalam subgrup sempit (umumnya via R_bar/d_2 atau S_bar/c_4); sigma_overall (s): menangkap seluruh variasi termasuk pergeseran antar-waktu/shift/lot; Pada proses stabil sempurna, sigma_within ≈ sigma_overall sehingga Cpk ≈ Ppk; Jika Ppk jauh lebih rendah dari Cpk, artinya proses mengalami pergeseran antar-waktu.</p>
   <h4>Definisi &amp; notasi</h4><p>sigma_within (jangka pendek / potensial) vs sigma_overall = s (jangka panjang / aktual).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnosis: (1) hitung kedua sigma; (2) bandingkan rasio Cpk/Ppk; (3) bila selisih besar, cari penyebab pergeseran antar-subgrup lewat peta kendali Buku 54.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah mesin mencatat sigma_within = 0,04 mm dan sigma_overall = 0,08 mm → Cpk dua kali lipat lebih tinggi dari Ppk; menandakan proses stabil sesaat namun bergeser antar-shift. Latihan: bila Cpk = 1,60 dan Ppk = 0,95, apakah proses stabil dalam jangka panjang? (Kunci: tidak, terjadi pergeseran atau tren antar-subgrup). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -199,7 +199,7 @@
   <p><strong>Catatan:</strong> Mengukur lebar 50% data tengah secara tahan terhadap pencilan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung Q1, Q3, dan IQR untuk analisis boxplot dan deteksi awal outlier.</p>
-  <h4>Poin bahasan</h4><p>['Q1 (persentil ke-25) dan Q3 (persentil ke-75) membatasi setengah bagian tengah data', 'IQR = Q3 - Q1 kebal terhadap lonjakan ekstrem di ujung distribusi', 'Dipakai sebagai standar dasar pagar deteksi pencilan (Tukey fences: 1,5 × IQR)', 'Menjadi alternatif sebaran informatif bagi data tak simetris']</p>
+  <h4>Poin bahasan</h4><p>Q1 (persentil ke-25) dan Q3 (persentil ke-75) membatasi setengah bagian tengah data; IQR = Q3 - Q1 kebal terhadap lonjakan ekstrem di ujung distribusi; Dipakai sebagai standar dasar pagar deteksi pencilan (Tukey fences: 1,5 × IQR); Menjadi alternatif sebaran informatif bagi data tak simetris.</p>
   <h4>Definisi &amp; notasi</h4><p>IQR = Q3 - Q1; batas bawah pagar = Q1 - 1,5×IQR; batas atas pagar = Q3 + 1,5×IQR.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) urutkan data; (2) tentukan Q1 dan Q3; (3) hitung IQR = Q3 - Q1; (4) evaluasi data di luar pagar Tukey.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data memiliki Q1 = 48, Q3 = 52 → IQR = 4. Batas outlier bawah = 48 - 6 = 42; atas = 52 + 6 = 58. Data bernilai 61 terindikasi outlier. Latihan: hitung batas atas pagar Tukey jika Q1 = 10 dan Q3 = 16. (Kunci: 25). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -212,7 +212,7 @@
   <p><strong>Catatan:</strong> Membandingkan tingkat sebaran relatif antar-dua karakteristik yang berbeda rata-rata atau satuan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung CV (%) untuk mengevaluasi konsistensi relatif dua proses berbeda skala.</p>
-  <h4>Poin bahasan</h4><p>['CV = (s / x_bar) × 100% bersifat tak berdimensi', 'Berguna membandingkan ketelitian mesin pemotong baut 10 mm versus baut 100 mm', 'Hanya valid untuk skala rasio yang memiliki titik nol mutlak (bukan suhu Celsius)', 'Jangan gunakan CV jika nilai rata-rata mendekati nol']</p>
+  <h4>Poin bahasan</h4><p>CV = (s / x_bar) × 100% bersifat tak berdimensi; Berguna membandingkan ketelitian mesin pemotong baut 10 mm versus baut 100 mm; Hanya valid untuk skala rasio yang memiliki titik nol mutlak (bukan suhu Celsius); Jangan gunakan CV jika nilai rata-rata mendekati nol.</p>
   <h4>Definisi &amp; notasi</h4><p>Coefficient of Variation CV = (s / |x_bar|) × 100% dengan x_bar != 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pastikan data berskala rasio dengan x_bar jauh dari nol; (2) bagi s dengan x_bar; (3) kalikan 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Proses A (x_bar = 100, s = 2) → CV = 2%. Proses B (x_bar = 20, s = 1) → CV = 5%. Secara relatif Proses A lebih konsisten. Latihan: hitung CV untuk proses dengan x_bar = 50 g dan s = 1,5 g. (Kunci: 3,0%). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -230,7 +230,7 @@
   <p><strong>Catatan:</strong> Menghindari histogram terlalu rata (kelas terlalu sedikit) atau bergerigi acak (kelas terlalu banyak).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung jumlah kelas k dan lebar kelas h menggunakan aturan akar n atau Sturges.</p>
-  <h4>Poin bahasan</h4><p>['Aturan sederhana praktis: k ≈ sqrt(n) atau Sturges k = 1 + 3,322 × log10(n)', 'Lebar kelas h = (x_max - x_min) / k (bulatkan ke angka bersih)', 'Semua batang kelas wajib memiliki lebar sama agar luas mewakili frekuensi secara jujur', 'Gunakan minimal n ≥ 30–50 agar pola bentuk distribusi mulai terbaca stabil']</p>
+  <h4>Poin bahasan</h4><p>Aturan sederhana praktis: k ≈ sqrt(n) atau Sturges k = 1 + 3,322 × log10(n); Lebar kelas h = (x_max - x_min) / k (bulatkan ke angka bersih); Semua batang kelas wajib memiliki lebar sama agar luas mewakili frekuensi secara jujur; Gunakan minimal n ≥ 30–50 agar pola bentuk distribusi mulai terbaca stabil.</p>
   <h4>Definisi &amp; notasi</h4><p>Jumlah kelas k; lebar kelas h = R / k.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung R = x_max - x_min; (2) pilih k ≈ sqrt(n); (3) hitung h = R / k; (4) susun batas kelas non-tumpang tindih.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: n = 100 data dengan R = 1,20 mm → k = sqrt(100) = 10 kelas → h = 1,20 / 10 = 0,12 mm. Latihan: hitung k (aturan akar) dan lebar kelas untuk n = 64 data dengan R = 4,0 mm. (Kunci: k = 8 kelas; h = 0,50 mm). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -243,7 +243,7 @@
   <p><strong>Catatan:</strong> Menafsirkan pola lonceng, miring, datar, terpotong (truncated), dan dua puncak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengaitkan lima pola histogram klasik dengan kemungkinan kondisi nyata lantai produksi.</p>
-  <h4>Poin bahasan</h4><p>['Bentuk lonceng (normal): variasi alami stabil satu populasi', 'Bentuk terpotong tajam (cliff-like/truncated): indikasi barang cacat telah disortir 100% sebelum diukur', 'Dua puncak (bimodal): campuran dua mesin, cetakan, operator, atau lot', 'Pola gigi sisir (comb): pembulatan data berlebih atau resolusi alat ukur kasar']</p>
+  <h4>Poin bahasan</h4><p>Bentuk lonceng (normal): variasi alami stabil satu populasi; Bentuk terpotong tajam (cliff-like/truncated): indikasi barang cacat telah disortir 100% sebelum diukur; Dua puncak (bimodal): campuran dua mesin, cetakan, operator, atau lot; Pola gigi sisir (comb): pembulatan data berlebih atau resolusi alat ukur kasar.</p>
   <h4>Definisi &amp; notasi</h4><p>Lima pola diagnostik histogram: Bell, Skewed, Bimodal, Truncated, dan Comb.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur baca: (1) cek jumlah puncak; (2) cek simetri ekor; (3) cek apakah ujung terpotong tepat di garis USL/LSL; (4) periksa celah kosong.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: histogram berhenti tajam persis di garis USL = 10,05 mm tanpa satu pun nilai di atasnya menandakan proses masih menghasilkan cacat tetapi disortir sebelum pencatatan. Latihan: pola histogram apa yang muncul saat alat ukur hanya membaca sampai 1 desimal padahal proses butuh 2 desimal? (Kunci: pola gigi sisir / comb). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -256,7 +256,7 @@
   <p><strong>Catatan:</strong> Membandingkan secara visual apakah distribusi benar-benar nyaman berada di dalam pita spesifikasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai kondisi keterpusatan dan lebar relatif sebaran terhadap USL/LSL secara grafis.</p>
-  <h4>Poin bahasan</h4><p>['Gambar garis vertikal USL, LSL, dan Target nominal T pada sumbu mendatar yang sama', 'Bila ekor histogram menyentuh/melewati USL atau LSL, berarti cacat sedang diproduksi', 'Bila seluruh lonceng sempit tetapi bergeser ke dekat USL, cukup geser rata-rata ke target', 'Bila lonceng lebih lebar dari (USL - LSL), geser rata-rata saja tak cukup — wajib pangkas variasi']</p>
+  <h4>Poin bahasan</h4><p>Gambar garis vertikal USL, LSL, dan Target nominal T pada sumbu mendatar yang sama; Bila ekor histogram menyentuh/melewati USL atau LSL, berarti cacat sedang diproduksi; Bila seluruh lonceng sempit tetapi bergeser ke dekat USL, cukup geser rata-rata ke target; Bila lonceng lebih lebar dari (USL - LSL), geser rata-rata saja tak cukup — wajib pangkas variasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Lebar toleransi = USL - LSL; lebar proses alami (±3s) = 6s.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) plot histogram + garis USL/LSL; (2) cek apakah lebar 6s kurang dari (USL - LSL); (3) cek posisi x_bar terhadap titik tengah (USL+LSL)/2.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: seluruh batang histogram jauh lebih sempit dari jarak LSL–USL namun menempel di sisi kiri LSL → solusi utama adalah kalibrasi ulang offset mesin, bukan ganti mesin. Latihan: apa tindakan prioritas jika lebar lonceng (6s) lebih lebar daripada (USL - LSL)? (Kunci: kurangi variasi proses / perbaiki akar sebaran, bukan sekadar menggeser rata-rata). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2; NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -269,7 +269,7 @@
   <p><strong>Catatan:</strong> Membongkar sumber variasi tersembunyi dengan memisahkan histogram menurut faktor kategori.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan stratifikasi data gabungan untuk menemukan penyumbang utama variasi lebar.</p>
-  <h4>Poin bahasan</h4><p>['Satu histogram lebar sering merupakan gabungan beberapa histogram sempit yang bergeser', 'Pisahkan warna atau panel berdasarkan mesin A/B, shift pagi/malam, atau lot bahan', 'Stratifikasi cepat menemukan mesin mana yang perlu kalibrasi ulang', 'Catat variabel kategori sejak awal pencatatan data']</p>
+  <h4>Poin bahasan</h4><p>Satu histogram lebar sering merupakan gabungan beberapa histogram sempit yang bergeser; Pisahkan warna atau panel berdasarkan mesin A/B, shift pagi/malam, atau lot bahan; Stratifikasi cepat menemukan mesin mana yang perlu kalibrasi ulang; Catat variabel kategori sejak awal pencatatan data.</p>
   <h4>Definisi &amp; notasi</h4><p>Stratifikasi data adalah pemilahan himpunan data ke subkelompok homogen.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) identifikasi faktor dugaan (mesin/shift/lot); (2) plot histogram terpisah pada skala sumbu X sama; (3) bandingkan pusat dan lebarnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: gabungan 3 mesin memiliki lebar sebaran 0,40 mm, namun setelah distratifikasi tiap mesin hanya selebar 0,12 mm dengan rata-rata bergeser sedikit; cukup selaraskan setelan tengah ketiga mesin. Latihan: syarat sumbu apa yang wajib sama saat membandingkan dua histogram hasil stratifikasi? (Kunci: rentang skala dan lebar kelas sumbu X). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -282,7 +282,7 @@
   <p><strong>Catatan:</strong> Menilai secara visual seberapa dekat distribusi aktual mengikuti asumsi lonceng Gaussian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melakukan pemeriksaan kecocokan visual (overlay kurva normal) sebelum memakai rumus kapabilitas standar.</p>
-  <h4>Poin bahasan</h4><p>['Tumpangkan garis kurva normal berbasis x_bar dan s di atas batang histogram', 'Amati apakah puncak batang terlalu tinggi/runcing atau ekor terlalu panjang/tebal', 'Perbedaan kecil wajar pada sampel kecil (n = 30), tetapi deviasi besar perlu uji formal', 'Gunakan bersama plot probabilitas normal (Q-Q / probability plot) Bab 7']</p>
+  <h4>Poin bahasan</h4><p>Tumpangkan garis kurva normal berbasis x_bar dan s di atas batang histogram; Amati apakah puncak batang terlalu tinggi/runcing atau ekor terlalu panjang/tebal; Perbedaan kecil wajar pada sampel kecil (n = 30), tetapi deviasi besar perlu uji formal; Gunakan bersama plot probabilitas normal (Q-Q / probability plot) Bab 7.</p>
   <h4>Definisi &amp; notasi</h4><p>Visual goodness-of-fit overlay kurva normal vs frekuensi empiris.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) buat histogram; (2) tambahkan kurva normal (mu = x_bar, sigma = s); (3) tandai area penyimpangan mencolok di ekor.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: di sekitar rata-rata kurva tampak cocok namun ekor kanan jauh melampaui kurva normal → indikasi skewness positif atau outlier. Latihan: mengapa pemeriksaan ekor distribusi sangat penting dalam pengendalian mutu? (Kunci: bagian ekor justru tempat terjadinya produk cacat di luar USL/LSL). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2; ISO 5479:1997, Statistical interpretation of data — Tests for departure from the normal distribution).</p>
@@ -295,7 +295,7 @@
   <p><strong>Catatan:</strong> Menampilkan lima angka ringkasan sekaligus untuk membandingkan puluhan batch secara ringkas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca median, IQR, panjang kumis, dan titik pencilan pada boxplot sejajar.</p>
-  <h4>Poin bahasan</h4><p>['Boxplot jauh lebih hemat ruang daripada menumpuk 10 histogram terpisah', 'Menampilkan Q1, median, Q3, batas kumis, dan titik outlier sekaligus', 'Memudahkan deteksi pergeseran antar-shift atau antar-minggu secara visual', 'Tidak cocok mendeteksi pola dua puncak (bimodal) — tetap kombinasikan dengan histogram']</p>
+  <h4>Poin bahasan</h4><p>Boxplot jauh lebih hemat ruang daripada menumpuk 10 histogram terpisah; Menampilkan Q1, median, Q3, batas kumis, dan titik outlier sekaligus; Memudahkan deteksi pergeseran antar-shift atau antar-minggu secara visual; Tidak cocok mendeteksi pola dua puncak (bimodal) — tetap kombinasikan dengan histogram.</p>
   <h4>Definisi &amp; notasi</h4><p>Ringkasan lima angka: Min, Q1, Median, Q3, Max.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) buat boxplot per batch pada satu sumbu Y; (2) bandingkan tinggi kotak (variasi) dan garis tengah (lokasi); (3) cek titik outlier.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: boxplot 6 batch berturut-turut menunjukkan ukuran kotak stabil namun posisi median terus naik perlahan → sinyal keausan pahat. Latihan: pola distribusi apa yang tidak dapat terlihat jelas hanya dari satu gambar boxplot? (Kunci: pola dua puncak / bimodal). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -313,7 +313,7 @@
   <p><strong>Catatan:</strong> Mengenalkan dua parameter penentu kurva normal: mean (mu) dan simpangan baku (sigma).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan sifat simetri, bentuk lonceng, dan arti luas di bawah kurva normal.</p>
-  <h4>Poin bahasan</h4><p>['Total luas di bawah kurva normal selalu tepat sama dengan 1 (100%)', 'Kurva simetris penuh terhadap mean mu (mean = median = modus)', 'Parameter mu menggeser posisi mendatar; sigma mengatur lebar/kerataan kurva', 'Banyak dimensi pemesinan terkendali mendekati distribusi normal karena penjumlahan galat kecil']</p>
+  <h4>Poin bahasan</h4><p>Total luas di bawah kurva normal selalu tepat sama dengan 1 (100%); Kurva simetris penuh terhadap mean mu (mean = median = modus); Parameter mu menggeser posisi mendatar; sigma mengatur lebar/kerataan kurva; Banyak dimensi pemesinan terkendali mendekati distribusi normal karena penjumlahan galat kecil.</p>
   <h4>Definisi &amp; notasi</h4><p>f(x) ditentukan sepenuhnya oleh parameter lokasi mu dan skala sigma.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pemodelan: (1) pastikan data stabil &amp; unimodal; (2) taksir mu ≈ x_bar dan sigma ≈ s; (3) uji normalitas sebelum menghitung probabilitas cacat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dua mesin memiliki mu sama (50 mm), tetapi Mesin A (sigma = 0,1 mm) menghasilkan lonceng tinggi sempit sedangkan Mesin B (sigma = 0,3 mm) menghasilkan kurva landai lebar. Latihan: jika mean mu dinaikkan tanpa mengubah sigma, bagaimana perubahan bentuk kurva normal? (Kunci: bentuk tetap sama, seluruh kurva hanya bergeser ke kanan). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -326,7 +326,7 @@
   <p><strong>Catatan:</strong> Menghafal proporsi area utama kurva normal untuk estimasi cepat risiko cacat di lantai produksi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung perkiraan persentase produk yang berada di dalam dan di luar batas ±1s, ±2s, dan ±3s.</p>
-  <h4>Poin bahasan</h4><p>['mu ± 1 sigma mencakup ~68,27% populasi', 'mu ± 2 sigma mencakup ~95,45% populasi', 'mu ± 3 sigma mencakup ~99,73% populasi (0,27% atau ~2.700 PPM di luar batas)', 'Angka 0,135% di tiap ekor pada ±3 sigma menjadi dasar kuantil X_0,135% dan X_99,865% di ISO 22514-2:2017']</p>
+  <h4>Poin bahasan</h4><p>mu ± 1 sigma mencakup ~68,27% populasi; mu ± 2 sigma mencakup ~95,45% populasi; mu ± 3 sigma mencakup ~99,73% populasi (0,27% atau ~2.700 PPM di luar batas); Angka 0,135% di tiap ekor pada ±3 sigma menjadi dasar kuantil X_0,135% dan X_99,865% di ISO 22514-2:2017.</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang ±3 sigma = 6 sigma (lebar proses alami 99,73%).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur estimasi cepat: (1) hitung jarak USL/LSL ke mean dalam satuan sigma; (2) cocokkan terhadap pita 68,27% / 95,45% / 99,73%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: proses normal memiliki mu = 100 mm, sigma = 2 mm, LSL = 94 mm, USL = 106 mm. Jarak ke kedua batas tepat 3 sigma → ~99,73% produk lulus (~2.700 PPM cacat). Latihan: perkirakan persentase produk di luar batas jika toleransi tepat ±2 sigma. (Kunci: sekitar 4,55%). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2; NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -339,7 +339,7 @@
   <p><strong>Catatan:</strong> Mengubah batas spesifikasi nyata menjadi angka Z tak berdimensi untuk menghitung peluang cacat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung skor Z_U dan Z_L serta menafsirkan proporsi cacat di atas USL atau di bawah LSL.</p>
-  <h4>Poin bahasan</h4><p>['Skor Z menyatakan berapa simpangan baku jarak suatu nilai x dari rata-rata proses mu', 'Z_U = (USL - mu) / sigma dan Z_L = (mu - LSL) / sigma', 'Pada distribusi normal, Z_U dan Z_L langsung berhubungan dengan Cpk (Cpk = min(Z_U, Z_L) / 3)', 'Semakin besar skor Z, semakin kecil peluang produk keluar spesifikasi']</p>
+  <h4>Poin bahasan</h4><p>Skor Z menyatakan berapa simpangan baku jarak suatu nilai x dari rata-rata proses mu; Z_U = (USL - mu) / sigma dan Z_L = (mu - LSL) / sigma; Pada distribusi normal, Z_U dan Z_L langsung berhubungan dengan Cpk (Cpk = min(Z_U, Z_L) / 3); Semakin besar skor Z, semakin kecil peluang produk keluar spesifikasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Z = (x - mu) / sigma (satuan tak berdimensi).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur hitung peluang cacat: (1) hitung Z_U dan Z_L; (2) baca area ekor p_U dan p_L pada tabel normal baku; (3) jumlahkan p_total = p_U + p_L.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: mu = 20,04 mm, sigma = 0,02 mm, USL = 20,10 mm → Z_U = (20,10 - 20,04) / 0,02 = 3,00 (ekor atas ~0,135% atau 1.350 PPM). Latihan: hitung Z_L jika LSL = 19,98 mm. (Kunci: Z_L = 3,00). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control; ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -352,11 +352,11 @@
   <p><strong>Catatan:</strong> Menerjemahkan probabilitas ekor kurva normal ke dalam bahasa bisnis Parts Per Million (PPM).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi fraksi cacat desimal p_t menjadi angka PPM dan memperkirakan jumlah cacat per lot.</p>
-  <h4>Poin bahasan</h4><p>['p_t = p_L + p_U (fraksi cacat total di bawah LSL dan di atas USL)', 'PPM = p_t × 1.000.000', 'ISO 22514-2:2017 memakai notasi p_L, p_U, dan p_t untuk fraksi tak sesuai', 'Berguna memprediksi beban inspeksi dan biaya scrap pada volume produksi besar']</p>
+  <h4>Poin bahasan</h4><p>p_t = p_L + p_U (fraksi cacat total di bawah LSL dan di atas USL); PPM = p_t × 1.000.000; ISO 22514-2:2017 memakai notasi p_L, p_U, dan p_t untuk fraksi tak sesuai; Berguna memprediksi beban inspeksi dan biaya scrap pada volume produksi besar.</p>
   <h4>Definisi &amp; notasi</h4><p>PPM = (p_L + p_U) × 10^6.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) cari p_L dan p_U dari Z_L dan Z_U; (2) jumlahkan; (3) kalikan 10^6 untuk PPM dan kalikan N lot untuk estimasi unit gagal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bila p_L = 0,0002 dan p_U = 0,0013 → p_t = 0,0015 → 1.500 PPM. Pada produksi 20.000 unit, diperkirakan 0,0015 × 20.000 = 30 unit cacat. Latihan: berapa PPM bila p_t = 0,000063? (Kunci: 63 PPM). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
-  <h4>Batas Cakupan</h4><p>Konversi lengkap sigma level dengan pergeseran 1,5 sigma dibahas di Buku 55 (DMAIC).</p>
+  <h4>Batas Cakupan</h4><p>Konversi lengkap sigma level dengan pergeseran 1,5 sigma dibahas di Buku 55 (DMAIC). Fokus subbab ini terbatas pada probabilitas dasar ekor normal baku (Z); konversi operasional langsung dari Ppu/Ppl ke ppm dan DPMO dibahas pada Bab 11.D.</p>
   <h4>Keterkaitan</h4><p>Menyambung estimasi risiko biaya cacat pada Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Melupakan salah satu sisi ekor saat spesifikasi dua arah (hanya menghitung p_U).</p>
   </details>
@@ -365,7 +365,7 @@
   <p><strong>Catatan:</strong> Menggabungkan mean, simpangan baku, dan skor Z dalam satu kasus komponen mekanik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan penurunan PPM ketika rata-rata proses digeser tepat ke tengah toleransi.</p>
-  <h4>Poin bahasan</h4><p>['Proses yang tidak terpusat memiliki satu ekor jauh lebih berat daripada ekor lain', 'Menggeser mu ke tengah toleransi sering memangkas cacat lebih dari 50% tanpa biaya perangkat keras', 'Hitung ulang Z_U dan Z_L setelah simulasi pemusatan rata-rata', 'Gunakan sebagai bahan presentasi penghematan cepat tim produksi']</p>
+  <h4>Poin bahasan</h4><p>Proses yang tidak terpusat memiliki satu ekor jauh lebih berat daripada ekor lain; Menggeser mu ke tengah toleransi sering memangkas cacat lebih dari 50% tanpa biaya perangkat keras; Hitung ulang Z_U dan Z_L setelah simulasi pemusatan rata-rata; Gunakan sebagai bahan presentasi penghematan cepat tim produksi.</p>
   <h4>Definisi &amp; notasi</h4><p>Titik tengah toleransi M_spec = (USL + LSL) / 2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung Z_U, Z_L awal; (2) bandingkan terhadap kondisi terpusat mu = M_spec; (3) hitung pengurangan PPM.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: spesifikasi 50,00 ± 0,30 mm, sigma = 0,10 mm. Bila mu = 50,10 mm → Z_U = 2,0 (~2,28% cacat) dan Z_L = 4,0 (~0,003%) → total ~2,28%. Bila mu digeser ke 50,00 mm → Z_U = Z_L = 3,0 → total ~0,27% (turun hampir 88%). Latihan: hitung Z_U dan Z_L baru bila sigma diperkecil ke 0,075 mm pada mu = 50,00 mm. (Kunci: keduanya 4,0). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -383,7 +383,7 @@
   <p><strong>Catatan:</strong> Membedakan distribusi simetris dari distribusi miring kiri/kanan menggunakan koefisien skewness.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan tanda dan besar nilai skewness pada data mutu industri.</p>
-  <h4>Poin bahasan</h4><p>['Skewness ≈ 0 menunjukkan distribusi relatif simetris', 'Skewness positif (lebih dari 0) menandakan ekor panjang di kanan (umum pada waktu tunggu, kekasaran, eksentrisitas)', 'Skewness negatif (kurang dari 0) menandakan ekor panjang di kiri (umum pada kekuatan tarik terpotong batas atas/rendemen)', 'Nilai |skewness| lebih dari 0,5–1,0 memberi sinyal kuat deviasi dari normalitas']</p>
+  <h4>Poin bahasan</h4><p>Skewness ≈ 0 menunjukkan distribusi relatif simetris; Skewness positif (lebih dari 0) menandakan ekor panjang di kanan (umum pada waktu tunggu, kekasaran, eksentrisitas); Skewness negatif (kurang dari 0) menandakan ekor panjang di kiri (umum pada kekuatan tarik terpotong batas atas/rendemen); Nilai |skewness| lebih dari 0,5–1,0 memberi sinyal kuat deviasi dari normalitas.</p>
   <h4>Definisi &amp; notasi</h4><p>Koefisien kemiringan g_1 = [n / ((n-1)(n-2))] × sum[((x_i - x_bar)/s)^3].</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung skewness melalui perangkat lunak; (2) periksa arah ekor di histogram; (3) jika |g_1| lebih dari 0,5, lakukan uji normalitas formal Bab 7.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data kekasaran permukaan Ra menghasilkan g_1 = +1,45 (miring kanan kuat karena tak mungkin bernilai negatif). Latihan: apa makna fisis jika data rendemen kimia mencatat g_1 = -1,20? (Kunci: sebagian besar batch tinggi mendekati 100%, dengan segelintir batch gagal bernilai rendah menarik ekor ke kiri). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control; ISO 5479:1997, Statistical interpretation of data — Tests for departure from the normal distribution).</p>
@@ -396,7 +396,7 @@
   <p><strong>Catatan:</strong> Memahami mengapa distribusi ber-ekor tebal (leptokurtic) memproduksi lebih banyak cacat ekstrem dibanding normal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan excess kurtosis untuk mendeteksi risiko pencilan tinggi.</p>
-  <h4>Poin bahasan</h4><p>['Distribusi normal memiliki excess kurtosis = 0 (kurtosis penuh = 3)', 'Excess kurtosis positif (lebih dari 0, leptokurtic): puncak runcing dan ekor lebih tebal (banyak kejadian ekstrem)', 'Excess kurtosis negatif (kurang dari 0, platykurtic): puncak datar dan ekor pendek (sering akibat campuran proses/batas keras)', 'Ekor tebal meremehkan jumlah cacat sebenarnya bila memakai tabel normal standar']</p>
+  <h4>Poin bahasan</h4><p>Distribusi normal memiliki excess kurtosis = 0 (kurtosis penuh = 3); Excess kurtosis positif (lebih dari 0, leptokurtic): puncak runcing dan ekor lebih tebal (banyak kejadian ekstrem); Excess kurtosis negatif (kurang dari 0, platykurtic): puncak datar dan ekor pendek (sering akibat campuran proses/batas keras); Ekor tebal meremehkan jumlah cacat sebenarnya bila memakai tabel normal standar.</p>
   <h4>Definisi &amp; notasi</h4><p>Excess kurtosis k_ex = kurtosis - 3.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) cek nilai excess kurtosis; (2) tinjau histogram terutama di daerah ekor; (3) periksa kemungkinan outlier atau campuran beberapa sumber variasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data getaran mesin mencatat k_ex = +3,2 akibat beberapa lonjakan benturan mendadak meski rata-rata rendah. Latihan: kondisi apa yang umumnya membuat excess kurtosis bernilai negatif datar (platykurtic)? (Kunci: distribusi seragam, campuran beberapa rata-rata, atau pemotongan batas). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -409,12 +409,12 @@
   <p><strong>Catatan:</strong> Mengenalkan contoh fisik umum data tak normal di pabrik (kebulatan, waktu tunggu, konsentrasi, umur pakai).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi empat penyebab fisik alami ketidaknormalan data mutu.</p>
-  <h4>Poin bahasan</h4><p>['Batas alami satu sisi di nol (contoh: kebulatan, kerataan, jarak celah, konsentrasi pengotor)', 'Waktu proses atau waktu perbaikan (sering mendekati distribusi lognormal)', 'Umur lelah atau keausan komponen (sering mendekati distribusi Weibull)', 'Kondisi proses yang belum stabil (ada tren keausan pahat atau beda shift)']</p>
+  <h4>Poin bahasan</h4><p>Batas alami satu sisi di nol (contoh: kebulatan, kerataan, jarak celah, konsentrasi pengotor); Waktu proses atau waktu perbaikan (sering mendekati distribusi lognormal); Umur lelah atau keausan komponen (sering mendekati distribusi Weibull); Kondisi proses yang belum stabil (ada tren keausan pahat atau beda shift).</p>
   <h4>Definisi &amp; notasi</h4><p>Ketidaknormalan alami (inherent non-normality) vs ketidaknormalan buatan (akibat proses tak stabil/campuran).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur saring: (1) cek apakah ada penyebab fisik batas nol; (2) bila tidak ada, periksa kestabilan waktu (SPC) dan stratifikasi dulu sebelum transformasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kebulatan lubang selalu ≥ 0 mm sehingga wajar miring kanan; sedangkan diameter poros yang bimodal biasanya karena dua mesin tercampur. Latihan: distribusi apa yang sering menggambarkan data waktu penyelesaian layanan atau perbaikan? (Kunci: lognormal / miring kanan). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2; NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Pemodelan Weibull keandalan penuh berada pada rumpun Rekayasa Keandalan.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan pijakan untuk Bab 15 (kapabilitas data tak normal).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pijakan untuk Bab 14 (kapabilitas data tak normal).</p>
   <h4>Kesalahan umum</h4><p>Langsung menerapkan transformasi logaritma pada data bimodal yang sebenarnya hanya butuh dipisah per mesin.</p>
   </details>
   <details>
@@ -422,11 +422,11 @@
   <p><strong>Catatan:</strong> Menunjukkan seberapa jauh salah estimasi PPM bila Cpk normal dihitung pada data miring.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bias perkiraan ekor pada distribusi miring kanan terhadap batas USL.</p>
-  <h4>Poin bahasan</h4><p>['Rumus normal menganggap ekor kiri dan kanan sama panjang', 'Pada data miring kanan, ekor atas jauh lebih panjang sehingga peluang melewati USL sebenarnya lebih besar daripada perkiraan Z normal', 'Sebaliknya, batas bawah LSL palsu bisa terlihat terlalu dekat atau bahkan bernilai negatif', 'ISO 22514-2:2017 memakai kuantil aktual (X_0,135%, X_50%, X_99,865%) untuk mengatasi hal ini']</p>
+  <h4>Poin bahasan</h4><p>Rumus normal menganggap ekor kiri dan kanan sama panjang; Pada data miring kanan, ekor atas jauh lebih panjang sehingga peluang melewati USL sebenarnya lebih besar daripada perkiraan Z normal; Sebaliknya, batas bawah LSL palsu bisa terlihat terlalu dekat atau bahkan bernilai negatif; ISO 22514-2:2017 memakai kuantil aktual (X_0,135%, X_50%, X_99,865%) untuk mengatasi hal ini.</p>
   <h4>Definisi &amp; notasi</h4><p>Kuantil distribusi: X_0,135%, X_50%, dan X_99,865% pada ISO 22514-2:2017.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) identifikasi arah miring; (2) periksa batas spesifikasi di sisi ekor panjang; (3) hindari pelaporan Cpk normal mentah pada data sangat miring.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data waktu respons miring kanan menunjukkan estimasi cacat normal 0,1% padahal hitungan aktual melampaui USL mencapai 2,4%. Latihan: pada data miring kanan, rumus normal cenderung menaksir cacat di atas USL terlalu tinggi atau terlalu rendah? (Kunci: terlalu rendah / meremehkan risiko cacat ekor kanan). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
-  <h4>Batas Cakupan</h4><p>Rincian metode kuantil dibahas lebih lanjut pada Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Rincian metode kuantil dibahas lebih lanjut pada Bab 14. Subbab ini membatasi diri pada gejala visual kemencengan; konsekuensi bias ppm, uji formal, serta jalur transformasi/persentil non-normal dibahas penuh pada Bab 14.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan skewness langsung dengan risiko bisnis.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan estimasi cacat normal dari data kerataan dengan batas bawah negatif yang tak masuk akal.</p>
   </details>
@@ -435,11 +435,11 @@
   <p><strong>Catatan:</strong> Mencegah transformasi matematis prematur bila masalah sebenarnya hanyalah proses kotor atau tercampur.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjalankan tiga pemeriksaan wajib sebelum memutuskan data harus ditransformasi atau memakai model non-normal.</p>
-  <h4>Poin bahasan</h4><p>['Cek 1: apakah ada kesalahan ketik, satuan campur, atau outlier khusus yang jelas?', 'Cek 2: apakah data stabil secara waktu (tidak ada tren keausan)?', 'Cek 3: apakah data berasal dari satu populasi homogen (sudah distratifikasi)?', 'Jika ketiga sudah bersih dan tetap tak normal, baru pilih distribusi cocok/transformasi']</p>
+  <h4>Poin bahasan</h4><p>Cek 1: apakah ada kesalahan ketik, satuan campur, atau outlier khusus yang jelas?; Cek 2: apakah data stabil secara waktu (tidak ada tren keausan)?; Cek 3: apakah data berasal dari satu populasi homogen (sudah distratifikasi)?; Jika ketiga sudah bersih dan tetap tak normal, baru pilih distribusi cocok/transformasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Hierarki diagnosis: Bersihkan → Stabilkan → Stratifikasi → Pilih Distribusi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ikuti urutan empat langkah tanpa melompat langsung ke tombol transformasi perangkat lunak.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: tim hampir melakukan Box-Cox pada data berat botol yang tampak miring, namun stratifikasi mengungkap satu nosel pengisi macet setengah jam; setelah diperbaiki, data normal alami. Latihan: sebutkan 3 langkah pemeriksaan sebelum memutuskan melakukan transformasi data. (Kunci: periksa outlier/ketik, stabilitas waktu, dan homogenitas populasi/stratifikasi). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
-  <h4>Batas Cakupan</h4><p>Detail teknik transformasi dibahas pada Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Detail teknik transformasi dibahas pada Bab 14.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6 menuju uji normalitas formal Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Menganggap semua data gagal uji normalitas wajib langsung di-Box-Cox tanpa melihat grafik run chart.</p>
   </details>
@@ -453,7 +453,7 @@
   <p><strong>Catatan:</strong> Menilai kecocokan distribusi normal secara visual melalui kelurusan titik terhadap garis diagonal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan pola lurus, melengkung S, dan melengkung C pada Normal Probability Plot.</p>
-  <h4>Poin bahasan</h4><p>['Jika data normal, titik-titik data menempel rapi di sepanjang garis lurus referensi', 'Lengkungan bentuk busur (U/C) menandakan kemiringan (skewness) kuat', 'Lengkungan bentuk S menandakan ekor terlalu tebal atau tipis (kurtosis)', 'Titik tunggal yang melenceng jauh di ujung menandakan potensi outlier']</p>
+  <h4>Poin bahasan</h4><p>Jika data normal, titik-titik data menempel rapi di sepanjang garis lurus referensi; Lengkungan bentuk busur (U/C) menandakan kemiringan (skewness) kuat; Lengkungan bentuk S menandakan ekor terlalu tebal atau tipis (kurtosis); Titik tunggal yang melenceng jauh di ujung menandakan potensi outlier.</p>
   <h4>Definisi &amp; notasi</h4><p>Normal Probability Plot memplot kuantil sampel terhadap kuantil distribusi normal baku.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur baca: (1) amati keselarasan titik tengah; (2) perhatikan deviasi tajam di kedua ujung ekor; (3) konfirmasi dengan p-value uji formal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: seluruh 50 titik diameter poros berada lurus dalam pita kepercayaan 95% plot normal sehingga asumsi normalitas aman dipakai. Latihan: pola lengkung seperti huruf apa pada Q-Q plot yang sering menandakan kemiringan (skewness)? (Kunci: pola busur / C atau J). (Sumber: ISO 5479:1997, Statistical interpretation of data — Tests for departure from the normal distribution; NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -466,7 +466,7 @@
   <p><strong>Catatan:</strong> Menggunakan uji formal favorit perangkat lunak mutu karena bobot ekstra pada bagian ekor distribusi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan statistik AD dan p-value terhadap tingkat signifikansi alpha = 0,05.</p>
-  <h4>Poin bahasan</h4><p>['Uji Anderson-Darling memberi bobot lebih besar di area ekor dibanding uji Kolmogorov-Smirnov', 'Sangat cocok untuk analisis kapabilitas karena cacat berada di ekor distribusi', 'Hipotesis nol H0: data berasal dari distribusi normal', 'Jika p-value ≥ 0,05 → gagal menolak H0 (data cukup konsisten normal); jika p-value kurang dari 0,05 → indikasi tak normal']</p>
+  <h4>Poin bahasan</h4><p>Uji Anderson-Darling memberi bobot lebih besar di area ekor dibanding uji Kolmogorov-Smirnov; Sangat cocok untuk analisis kapabilitas karena cacat berada di ekor distribusi; Hipotesis nol H0: data berasal dari distribusi normal; Jika p-value ≥ 0,05 → gagal menolak H0 (data cukup konsisten normal); jika p-value kurang dari 0,05 → indikasi tak normal.</p>
   <h4>Definisi &amp; notasi</h4><p>Statistik Anderson-Darling (AD) dan nilai peluang p-value (ambang umum alpha = 0,05).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur keputusan: (1) jalankan uji AD bersama Q-Q plot; (2) cek p-value; (3) bila p kurang dari 0,05, periksa besar deviasi praktis pada ekor.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: uji AD memberi statistik 0,32 dengan p-value = 0,52 (≥ 0,05) → aman memakai indeks kapabilitas normal. Latihan: bila uji Anderson-Darling memberi p-value = 0,012 (kurang dari 0,05), apa kesimpulan statistiknya? (Kunci: menolak H0 / data signifikan menyimpang dari distribusi normal). (Sumber: ISO 5479:1997, Statistical interpretation of data — Tests for departure from the normal distribution; NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -479,7 +479,7 @@
   <p><strong>Catatan:</strong> Memilih uji normalitas berdaya statistik tinggi terutama saat n ≤ 50.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kegunaan Shapiro-Wilk terhadap Anderson-Darling.</p>
-  <h4>Poin bahasan</h4><p>['Uji Shapiro-Wilk (W) sangat kuat mendeteksi penyimpangan pada sampel kecil hingga sedang', 'Jika W mendekati 1,0 dan p-value ≥ 0,05, data selaras dengan distribusi normal', 'Tersedia di hampir seluruh perangkat lunak statistik modern (R, Python SciPy, Minitab)', 'Tetap harus didampingi pemeriksaan grafik histogram/Q-Q']</p>
+  <h4>Poin bahasan</h4><p>Uji Shapiro-Wilk (W) sangat kuat mendeteksi penyimpangan pada sampel kecil hingga sedang; Jika W mendekati 1,0 dan p-value ≥ 0,05, data selaras dengan distribusi normal; Tersedia di hampir seluruh perangkat lunak statistik modern (R, Python SciPy, Minitab); Tetap harus didampingi pemeriksaan grafik histogram/Q-Q.</p>
   <h4>Definisi &amp; notasi</h4><p>Statistik Shapiro-Wilk W (0 kurang dari W ≤ 1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pastikan data bebas duplikat pembulatan kasar; (2) jalankan uji W; (3) evaluasi p-value terhadap alpha = 0,05.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 30 data ketebalan pelat memberi W = 0,972 dan p-value = 0,59 → tidak ada bukti deviasi dari normalitas. Latihan: kisaran nilai W mendekati angka berapa yang menunjukkan kesesuaian baik dengan distribusi normal? (Kunci: mendekati 1,0). (Sumber: ISO 5479:1997, Statistical interpretation of data — Tests for departure from the normal distribution).</p>
@@ -492,12 +492,12 @@
   <p><strong>Catatan:</strong> Memahami mengapa p-value saja tak pernah boleh menggantikan penilaian rekayasa dan grafik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bias daya uji normalitas pada sampel n = 10 dan sampel n = 2.000.</p>
-  <h4>Poin bahasan</h4><p>['Pada sampel sangat kecil (n kurang dari 15–20), uji sering gagal mendeteksi data yang sebenarnya sangat miring (p tetap besar)', 'Pada sampel sangat besar (n lebih dari 1.000), penyimpangan mikro tak signifikan secara praktis bisa menghasilkan p kurang dari 0,05', 'Selalu gabungkan penilaian visual Q-Q plot, besar skewness, dan dampaknya terhadap estimasi ekor', 'Gunakan sampel ideal n = 50–100 untuk pengujian normalitas rutin yang seimbang']</p>
+  <h4>Poin bahasan</h4><p>Pada sampel sangat kecil (n kurang dari 15–20), uji sering gagal mendeteksi data yang sebenarnya sangat miring (p tetap besar); Pada sampel sangat besar (n lebih dari 1.000), penyimpangan mikro tak signifikan secara praktis bisa menghasilkan p kurang dari 0,05; Selalu gabungkan penilaian visual Q-Q plot, besar skewness, dan dampaknya terhadap estimasi ekor; Gunakan sampel ideal n = 50–100 untuk pengujian normalitas rutin yang seimbang.</p>
   <h4>Definisi &amp; notasi</h4><p>Signifikansi statistik (p-value) vs signifikansi praktis rekayasa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) periksa ukuran n; (2) jika n sangat besar dan p kurang dari 0,05, cek apakah Q-Q plot sebenarnya nyaris lurus; (3) putuskan secara proporsional.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 2.500 pembacaan diameter otomatis memberi p = 0,01 akibat pembulatan sensor 0,001 mm, namun Q-Q plot hampir lurus sempurna dan selisih PPM kurang dari 5 → masih layak memakai model normal. Latihan: mengapa uji normalitas pada n = 8 tidak cukup untuk menjamin data benar-benar normal? (Kunci: daya deteksi uji sangat lemah pada sampel kecil). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan kurva power uji formal berada di bidang 01 Matematika.</p>
-  <h4>Keterkaitan</h4><p>Mencegah salah pilih model distribusi di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Mencegah salah pilih model distribusi di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menolak model normal pada n = 3.000 hanya karena p = 0,03 tanpa pernah membuka Q-Q plot.</p>
   </details>
   <details>
@@ -505,9 +505,9 @@
   <p><strong>Catatan:</strong> Menyatukan visualisasi dan uji formal ke satu protokol singkat yang siap dijalankan tim QA.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun urutan empat langkah verifikasi normalitas sebelum analisis kapabilitas.</p>
-  <h4>Poin bahasan</h4><p>['Langkah 1: cek kebersihan data, outlier, dan stabilitas urutan waktu', 'Langkah 2: plot histogram dan Normal Probability Plot (Q-Q)', 'Langkah 3: jalankan uji Anderson-Darling atau Shapiro-Wilk', 'Langkah 4: dokumentasikan keputusan (Normal / Non-Normal / Transformasi)']</p>
+  <h4>Poin bahasan</h4><p>Langkah 1: cek kebersihan data, outlier, dan stabilitas urutan waktu; Langkah 2: plot histogram dan Normal Probability Plot (Q-Q); Langkah 3: jalankan uji Anderson-Darling atau Shapiro-Wilk; Langkah 4: dokumentasikan keputusan (Normal / Non-Normal / Transformasi).</p>
   <h4>Definisi &amp; notasi</h4><p>Protokol keputusan normalitas terdokumentasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bila grafik dan uji formal sepakat normal → lanjut Bab 10; bila sepakat tak normal → lanjut Bab 15.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila grafik dan uji formal sepakat normal → lanjut Bab 10; bila sepakat tak normal → lanjut Bab 14.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: laporan kapabilitas pabrik selalu menempelkan gambar Q-Q plot kecil dan angka p-value AD di samping kotak Cpk. Latihan: apa yang harus dicantumkan di laporan kapabilitas agar pembaca yakin asumsi normalitas telah diperiksa? (Kunci: Q-Q plot / histogram dan hasil uji normalitas seperti AD/Shapiro-Wilk). (Sumber: ISO 5479:1997, Statistical interpretation of data — Tests for departure from the normal distribution; ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
   <h4>Batas Cakupan</h4><p>Pengujian multivariat normalitas berada di bidang 01 Matematika.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 7 menuju penanganan outlier Bab 8.</p>
@@ -523,7 +523,7 @@
   <p><strong>Catatan:</strong> Mengidentifikasi nilai mencurigakan secara objektif tanpa mengandalkan tebakan mata semata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan dua aturan penyaringan outlier sederhana pada data pengukuran kontinu.</p>
-  <h4>Poin bahasan</h4><p>['Aturan Tukey (tahan miring): nilai di luar [Q1 - 1,5×IQR ; Q3 + 1,5×IQR] adalah kandidat outlier', 'Aturan Z-score (data normal): nilai dengan |Z| lebih dari 3,0 sangat jarang terjadi secara alami', 'Kedua aturan hanya memberi tanda peringatan (flag), bukan izin otomatis menghapus data', 'Tandai baris data yang terindikasi agar mudah diperiksa ke log mesin']</p>
+  <h4>Poin bahasan</h4><p>Aturan Tukey (tahan miring): nilai di luar [Q1 - 1,5×IQR ; Q3 + 1,5×IQR] adalah kandidat outlier; Aturan Z-score (data normal): nilai dengan |Z| lebih dari 3,0 sangat jarang terjadi secara alami; Kedua aturan hanya memberi tanda peringatan (flag), bukan izin otomatis menghapus data; Tandai baris data yang terindikasi agar mudah diperiksa ke log mesin.</p>
   <h4>Definisi &amp; notasi</h4><p>Pagar dalam (inner fence 1,5×IQR) dan pagar luar (outer fence 3,0×IQR).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung Q1, Q3, IQR; (2) tandai data di luar pagar dalam; (3) periksa log fisik pada nomor sampel tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data memiliki Q1 = 20,00, Q3 = 20,20 → IQR = 0,20 → batas pagar 19,70 hingga 20,50. Nilai 20,62 ditandai kandidat outlier. Latihan: hitung batas bawah pagar luar (3,0×IQR) untuk data tersebut. (Kunci: 19,40). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -536,7 +536,7 @@
   <p><strong>Catatan:</strong> Menentukan apakah outlier boleh diperbaiki, dihapus, atau justru wajib dipertahankan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi tiga kategori penyebab umum nilai ekstrem dalam catatan mutu.</p>
-  <h4>Poin bahasan</h4><p>['Kategori 1 (Galat ketik/input): misal koma desimal bergeser (10,2 menjadi 102) → boleh diperbaiki jika log asli terbukti', 'Kategori 2 (Galat alat ukur): listrik mati atau benda uji terjatuh saat ditimbang → boleh diulang dengan catatan', 'Kategori 3 (Anomali proses nyata): pahat gompal, listrik padam, lonjakan suhu → WAJIB dipertahankan atau dicatat dalam NCR', 'Jangan pernah membuang Kategori 3 hanya untuk memperindah angka Cpk']</p>
+  <h4>Poin bahasan</h4><p>Kategori 1 (Galat ketik/input): misal koma desimal bergeser (10,2 menjadi 102) → boleh diperbaiki jika log asli terbukti; Kategori 2 (Galat alat ukur): listrik mati atau benda uji terjatuh saat ditimbang → boleh diulang dengan catatan; Kategori 3 (Anomali proses nyata): pahat gompal, listrik padam, lonjakan suhu → WAJIB dipertahankan atau dicatat dalam NCR; Jangan pernah membuang Kategori 3 hanya untuk memperindah angka Cpk.</p>
   <h4>Definisi &amp; notasi</h4><p>Valid assignable cause (penyebab khusus terbuktikan secara fisik).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur keputusan: periksa bukti fisik → bila murni galat input terkonfirmasi, koreksi; bila tidak diketahui, pertahankan dan laporkan keduanya (dengan &amp; tanpa outlier).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: nilai 105 mm di antara data ~10,5 mm jelas salah desimal saat diketik manual dan cocok dengan foto kaliper 10,5 mm → diperbaiki dengan jejak revisi. Latihan: jika satu produk cacat nyata terukur jauh di luar batas tanpa ada kesalahan alat ukur, apakah boleh dihapus agar Cpk naik? (Kunci: tidak boleh, wajib dipertahankan dan diselidiki penyebabnya). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -549,7 +549,7 @@
   <p><strong>Catatan:</strong> Menunjukkan secara kuantitatif betapa besar satu angka liar menghancurkan nilai Cpk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung perbandingan simpangan baku dan Cpk sebelum serta sesudah kehadiran satu outlier.</p>
-  <h4>Poin bahasan</h4><p>['Karena deviasi dikuadratkan dalam rumus varians, satu outlier menaikkan s secara drastis', 'Mean ikut tertarik ke arah outlier sehingga pusat tampak bergeser', 'Nilai Cp dan Cpk anjlok tajam meski 99% produk lain sebenarnya presisi', 'Melaporkan analisis sensitivitas (dengan &amp; tanpa outlier) membantu keputusan rekayasa objektif']</p>
+  <h4>Poin bahasan</h4><p>Karena deviasi dikuadratkan dalam rumus varians, satu outlier menaikkan s secara drastis; Mean ikut tertarik ke arah outlier sehingga pusat tampak bergeser; Nilai Cp dan Cpk anjlok tajam meski 99% produk lain sebenarnya presisi; Melaporkan analisis sensitivitas (dengan &amp; tanpa outlier) membantu keputusan rekayasa objektif.</p>
   <h4>Definisi &amp; notasi</h4><p>Analisis sensitivitas dua skenario (full dataset vs cleaned dataset).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung x_bar, s, dan Cpk penuh; (2) hitung ulang tanpa kandidat outlier hanya sebagai pembanding; (3) cantumkan keduanya disertai penjelasan akar masalah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada toleransi 10,00 ± 0,50 mm, 29 data normal memiliki s = 0,08 mm (Cp ≈ 2,08). Masuknya 1 data rusak bernilai 10,90 mm mendongkrak s menjadi 0,18 mm (Cp anjlok ke 0,93). Latihan: mengapa kuadrat selisih pada rumus varians membuat s jauh lebih peka terhadap outlier dibanding IQR? (Kunci: karena selisih besar yang dikuadratkan membesar secara eksponensial). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -562,7 +562,7 @@
   <p><strong>Catatan:</strong> Mengenali kapan beberapa titik ekstrem sebenarnya merupakan tanda proses membutuhkan perbaikan SPC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi pola berulang outlier berdasarkan shift, waktu, atau nomor mesin.</p>
-  <h4>Poin bahasan</h4><p>['Satu outlier terisolasi mungkin kebetulan acak; 3–4 outlier dalam satu minggu adalah pola sistemik', 'Periksa keterkaitan waktu kemunculan outlier dengan pergantian bahan, operator, atau suhu ruang', 'Jika outlier terus muncul, artinya proses belum stabil secara statistik (alih ke Buku 54)', 'Cpk belum layak dijadikan klaim jaminan sebelum sumber ketidakstabilan dihentikan']</p>
+  <h4>Poin bahasan</h4><p>Satu outlier terisolasi mungkin kebetulan acak; 3–4 outlier dalam satu minggu adalah pola sistemik; Periksa keterkaitan waktu kemunculan outlier dengan pergantian bahan, operator, atau suhu ruang; Jika outlier terus muncul, artinya proses belum stabil secara statistik (alih ke Buku 54); Cpk belum layak dijadikan klaim jaminan sebelum sumber ketidakstabilan dihentikan.</p>
   <h4>Definisi &amp; notasi</h4><p>Outlier berulang (recurring special causes).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tandai waktu tiap outlier; (2) kelompokkan menurut shift/lot/suhu; (3) jalankan tindakan korektif akar masalah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: lonjakan diameter berlebih selalu terjadi 15 menit pertama setelah mesin baru menyala setiap pagi → akar masalah adalah pemanasan spindel yang belum stabil. Latihan: ke buku mana tindak lanjut stabilisasi sinyal khusus berulang dirujuk? (Kunci: Buku 54 — Peta Kendali SPC). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control; ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -575,11 +575,11 @@
   <p><strong>Catatan:</strong> Menyusun jejak audit singkat setiap kali ada data ekstrem yang dikoreksi atau diberi tanda khusus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan catatan pengecualian data yang siap dipertanggungjawabkan saat audit pelanggan.</p>
-  <h4>Poin bahasan</h4><p>['Simpan selalu file data mentah asli sebagai cadangan tak berubah (read-only)', 'Buat kolom komentar khusus di sebelah nilai ekstrem berisi bukti pemeriksaan', 'Cantumkan jumlah data awal, jumlah data dikoreksi, dan alasannya pada lembar ringkasan', 'Minta persetujuan kepala QA sebelum mengecualikan titik dari perhitungan resmi']</p>
+  <h4>Poin bahasan</h4><p>Simpan selalu file data mentah asli sebagai cadangan tak berubah (read-only); Buat kolom komentar khusus di sebelah nilai ekstrem berisi bukti pemeriksaan; Cantumkan jumlah data awal, jumlah data dikoreksi, dan alasannya pada lembar ringkasan; Minta persetujuan kepala QA sebelum mengecualikan titik dari perhitungan resmi.</p>
   <h4>Definisi &amp; notasi</h4><p>Data Exclusion Log yang terdokumentasi dan tertaut bukti.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan tegas: tidak ada data yang boleh hilang tanpa catatan tertulis alasan dan bukti.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: log mencatat 'Baris 47, x = 88,0 mm dikoreksi menjadi 8,80 mm; bukti foto kartu ukur asli ditandatangani Supervisor QA'. Latihan: mengapa berkas data mentah awal tetap wajib disimpan utuh? (Kunci: menjaga integritas audit agar setiap koreksi dapat diverifikasi ulang). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas manajemen keamanan TI.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas manajemen keamanan TI. Subbab ini mengatur pencatatan keputusan outlier di tahap pra-analisis; integrasi log pengecualian ke dalam laporan resmi siap audit dibahas pada Bab 15.D.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 8 menuju perbedaan batas spesifikasi dan batas proses Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menghapus baris data bermasalah langsung dari berkas utama tanpa menyisakan jejak.</p>
   </details>
@@ -593,7 +593,7 @@
   <p><strong>Catatan:</strong> Membedakan batas yang ditetapkan desainer/pelanggan dari batas yang mampu dicapai mesin secara alami.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kesalahan fatal menyamakan batas spesifikasi dengan batas kendali proses.</p>
-  <h4>Poin bahasan</h4><p>['USL dan LSL (suara pelanggan / VoC): berasal dari kebutuhan fungsi desain dan gambar teknik', 'Batas proses alami (±3s, suara proses / VoP): berasal dari variasi aktual kinerja mesin', 'Batas kendali peta X-bar (UCL/LCL pada Buku 54) berlaku untuk rata-rata subgrup, bukan unit individu', 'Proses dapat sangat stabil namun seluruhnya di luar USL/LSL (tidak kapabel)']</p>
+  <h4>Poin bahasan</h4><p>USL dan LSL (suara pelanggan / VoC): berasal dari kebutuhan fungsi desain dan gambar teknik; Batas proses alami (±3s, suara proses / VoP): berasal dari variasi aktual kinerja mesin; Batas kendali peta X-bar (UCL/LCL pada Buku 54) berlaku untuk rata-rata subgrup, bukan unit individu; Proses dapat sangat stabil namun seluruhnya di luar USL/LSL (tidak kapabel).</p>
   <h4>Definisi &amp; notasi</h4><p>Voice of the Customer (VoC: USL/LSL) vs Voice of the Process (VoP: ±3s).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) hitung lebar toleransi T = USL - LSL; (2) hitung lebar proses W_p = 6s; (3) bandingkan apakah W_p jauh lebih kecil dari T.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: gambar menetapkan 50,00 ± 0,10 mm (VoC, lebar 0,20 mm), sementara mesin menghasilkan 6s = 0,26 mm (VoP) → proses stabil tetapi tak mampu memenuhi toleransi tanpa perbaikan. Latihan: mengapa garis USL/LSL tidak boleh dipakai sebagai pengganti UCL/LCL di peta kendali rata-rata? (Kunci: UCL/LCL mengukur kestabilan alami proses, sedangkan USL/LSL adalah syarat pelanggan). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control; ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -606,7 +606,7 @@
   <p><strong>Catatan:</strong> Memetakan empat kemungkinan posisi nyata mesin agar tindakan perbaikan tidak salah arah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan tindakan rekayasa tepat untuk tiap kombinasi Stabil/Tak Stabil dan Kapabel/Tak Kapabel.</p>
-  <h4>Poin bahasan</h4><p>['Stabil &amp; Kapabel (Ideal): pertahankan pemantauan rutin dan lanjutkan produksi seri', 'Stabil tapi Tak Kapabel: proses terkendali tapi variasi terlalu lebar/tergeser → butuh perbaikan desain/mesin atau pergeseran rata-rata', 'Tak Stabil tapi tampak Kapabel (sementara): ada sinyal khusus tersembunyi → wajib stabilkan dulu (Buku 54)', 'Tak Stabil &amp; Tak Kapabel (Kritis): hentikan pengiriman tanpa sortir, stabilkan proses baru evaluasi ulang']</p>
+  <h4>Poin bahasan</h4><p>Stabil &amp; Kapabel (Ideal): pertahankan pemantauan rutin dan lanjutkan produksi seri; Stabil tapi Tak Kapabel: proses terkendali tapi variasi terlalu lebar/tergeser → butuh perbaikan desain/mesin atau pergeseran rata-rata; Tak Stabil tapi tampak Kapabel (sementara): ada sinyal khusus tersembunyi → wajib stabilkan dulu (Buku 54); Tak Stabil &amp; Tak Kapabel (Kritis): hentikan pengiriman tanpa sortir, stabilkan proses baru evaluasi ulang.</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks 2×2 Stabilitas (SPC) terhadap Kapabilitas (Cpk/Ppk).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan emas: selalu kejar STABILITAS terlebih dahulu sebelum mengejar angka KAPABILITAS.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: mesin presisi menghasilkan 100% produk di dalam batas namun rata-rata meloncat-loncat tiap 2 jam (Tak Stabil, tampak Kapabel) → berisiko keluar batas kapan saja. Latihan: apa tindakan prioritas pada proses yang Stabil namun Tak Kapabel karena lonceng terlalu lebar? (Kunci: pangkas variasi alami proses lewat perbaikan mesin/metode, atau tinjau ulang toleransi bila memungkinkan). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -619,11 +619,11 @@
   <p><strong>Catatan:</strong> Menangani fitur yang hanya memiliki batas atas (misal kebulatan/kerataan) atau hanya batas bawah (misal kekuatan tarik).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih rumus indeks kapabilitas yang tepat untuk spesifikasi satu sisi (one-sided).</p>
-  <h4>Poin bahasan</h4><p>['Spesifikasi dua sisi memiliki LSL dan USL sekaligus (contoh: diameter poros 20,00 ± 0,05 mm)', 'Spesifikasi satu sisi atas hanya punya USL (contoh: kekasaran Ra ≤ 1,6 µm; kebulatan ≤ 0,02 mm)', 'Spesifikasi satu sisi bawah hanya punya LSL (contoh: kekuatan tarik ≥ 400 MPa)', 'Pada spesifikasi satu sisi, indeks Cp tidak terdefinisi — gunakan hanya Cpk_U atau Cpk_L']</p>
+  <h4>Poin bahasan</h4><p>Spesifikasi dua sisi memiliki LSL dan USL sekaligus (contoh: diameter poros 20,00 ± 0,05 mm); Spesifikasi satu sisi atas hanya punya USL (contoh: kekasaran Ra ≤ 1,6 µm; kebulatan ≤ 0,02 mm); Spesifikasi satu sisi bawah hanya punya LSL (contoh: kekuatan tarik ≥ 400 MPa); Pada spesifikasi satu sisi, indeks Cp tidak terdefinisi — gunakan hanya Cpk_U atau Cpk_L.</p>
   <h4>Definisi &amp; notasi</h4><p>Cpk_U = (USL - mu) / (3×sigma); Cpk_L = (mu - LSL) / (3×sigma).</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) periksa apakah gambar memberi dua batas atau satu batas; (2) jika satu sisi, laporkan hanya indeks sisi yang ada; (3) jangan mengarang LSL nol bila bukan batas fungsional asli.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: syarat kekuatan tarik kabel baja hanya memiliki LSL = 500 MPa. Jika mu = 560 MPa dan sigma = 15 MPa → Cpk_L = (560 - 500) / (3×15) = 1,33. Latihan: hitung Cpk_U untuk kekasaran dengan USL = 2,0 µm, mu = 1,1 µm, dan sigma = 0,20 µm. (Kunci: 1,50). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
-  <h4>Batas Cakupan</h4><p>Catatan: data satu sisi berbatas nol sering miring kanan sehingga perlu cek Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Catatan: data satu sisi berbatas nol sering miring kanan sehingga perlu cek Bab 14. Subbab ini hanya memperkenalkan perbedaan konsep spesifikasi dua sisi vs satu sisi; rumus dan perhitungan indeks Cpu/Ppu serta Cpl/Ppl dibahas penuh pada Bab 13.A–B.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan batas spesifikasi dengan rumus Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memaksa menghitung Cp pada spesifikasi satu sisi dengan memasukkan batas nol buatan.</p>
   </details>
@@ -632,7 +632,7 @@
   <p><strong>Catatan:</strong> Menggunakan persen pemakaian toleransi sebagai indikator intuitif yang mudah dipahami operator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rasio pemakaian toleransi (%Tolerance Used) untuk laporan harian cepat.</p>
-  <h4>Poin bahasan</h4><p>['Persen toleransi terpakai = [6s / (USL - LSL)] × 100% = (1 / Cp) × 100%', 'Pada Cp = 1,00, proses memakan tepat 100% lebar toleransi (hampir tak ada ruang geser)', 'Pada Cp = 1,33, proses hanya memakai 75% toleransi (tersisa 25% ruang aman)', 'Pada Cp = 2,00, proses hanya memakai 50% toleransi']</p>
+  <h4>Poin bahasan</h4><p>Persen toleransi terpakai = [6s / (USL - LSL)] × 100% = (1 / Cp) × 100%; Pada Cp = 1,00, proses memakan tepat 100% lebar toleransi (hampir tak ada ruang geser); Pada Cp = 1,33, proses hanya memakai 75% toleransi (tersisa 25% ruang aman); Pada Cp = 2,00, proses hanya memakai 50% toleransi.</p>
   <h4>Definisi &amp; notasi</h4><p>Tolerance Utilization %TU = [6×sigma / (USL - LSL)] × 100%.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) hitung T = USL - LSL; (2) hitung 6×sigma; (3) bagi 6×sigma dengan T lalu kalikan 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: toleransi T = 0,60 mm dan sigma = 0,06 mm → 6×sigma = 0,36 mm → %TU = (0,36/0,60)×100% = 60% (setara Cp = 1,67). Latihan: berapa %TU yang setara dengan nilai Cp = 1,33? (Kunci: sekitar 75,2%). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
@@ -645,11 +645,11 @@
   <p><strong>Catatan:</strong> Menghubungkan lebar USL/LSL terhadap kemampuan proses dan biaya scrap pabrik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kerja sama antara insinyur desain dan kualitas saat mengevaluasi toleransi kritis.</p>
-  <h4>Poin bahasan</h4><p>['Mempersempit toleransi tanpa kebutuhan fungsional langsung menjatuhkan Cp dan Cpk', 'Memaksa pabrik melakukan sortir 100%, mengganti mesin mahal, atau menanggung scrap tinggi', 'Gunakan data kapabilitas historis sebagai umpan balik saat menetapkan toleransi produk baru', 'Selalu pisahkan fitur fungsional kritis dari fitur bebas']</p>
+  <h4>Poin bahasan</h4><p>Mempersempit toleransi tanpa kebutuhan fungsional langsung menjatuhkan Cp dan Cpk; Memaksa pabrik melakukan sortir 100%, mengganti mesin mahal, atau menanggung scrap tinggi; Gunakan data kapabilitas historis sebagai umpan balik saat menetapkan toleransi produk baru; Selalu pisahkan fitur fungsional kritis dari fitur bebas.</p>
   <h4>Definisi &amp; notasi</h4><p>Trade-off lebar toleransi (USL - LSL) terhadap biaya manufaktur dan kemampuan mesin.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur tinjauan: bila Cp kurang dari 1,0 terus-menerus pada fitur non-kritis, ajukan evaluasi kelonggaran toleransi ke tim desain.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: melonggarkan toleransi penutup plastik non-kritis dari ±0,05 mm ke ±0,15 mm menaikkan Cpk dari 0,65 ke 1,95 dan memangkas scrap hampir nol. Latihan: siapa yang wajib menyetujui perubahan lebar USL/LSL pada gambar teknik? (Kunci: tim desain/rekayasa produk dan pelanggan terkait). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan biaya toleransi desain (Taguchi loss function) dirujuk pada Bab 16.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan biaya toleransi desain (Taguchi loss function) dirujuk pada Bab 16. Subbab ini memberi pengantar intuitif hubungan lebar toleransi dan risiko mutu; analisis biaya manufaktur, scrap/rework, dan tinjauan DFM penuh dibahas pada Bab 16.C–D.</p>
   <h4>Keterkaitan</h4><p>Menutup bagian dasar menuju rumus lengkap kapabilitas Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mengubah batas USL/LSL secara sepihak di lembar Excel laporan agar Cpk terlihat lulus.</p>
   </details>
@@ -665,10 +665,10 @@
   <h4>Tujuan</h4><p>Menghitung dan menafsirkan nilai Cp sebagai potensi maksimum proses apabila rata-rata tepat berada di tengah toleransi.</p>
   <h4>Poin bahasan</h4><p>Definisi rasio toleransi terhadap 6 sigma dalam-subgrup; makna nilai Cp kurang dari 1,0, Cp = 1,0, Cp = 1,33, dan Cp = 1,67; syarat asumsi distribusi normal dan stabilitas proses.</p>
   <h4>Definisi &amp; notasi</h4><p>Cp = (USL - LSL) / (6 * sigma_within); USL (Upper Specification Limit); LSL (Lower Specification Limit); sigma_within (estimasi simpangan baku dalam-subgrup, misalnya R-bar / d2 atau S-bar / c4).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan data berada dalam keadaan terkendali statistik dan tidak menyimpang signifikan dari normalitas (Bab 5 dan Bab 9). 2. Hitung sigma_within dari rata-rata rentang (R-bar / d2) atau rata-rata simpangan baku (S-bar / c4). 3. Hitung Cp = (USL - LSL) / (6 * sigma_within). 4. Bandingkan hasil terhadap target industri (umumnya Cp ≥ 1,33 untuk proses berjalan dan ≥ 1,67 untuk proses baru atau karakteristik kritis).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan data berada dalam keadaan terkendali statistik dan tidak menyimpang signifikan dari normalitas (Bab 5 dan Bab 7). 2. Hitung sigma_within dari rata-rata rentang (R-bar / d2) atau rata-rata simpangan baku (S-bar / c4). 3. Hitung Cp = (USL - LSL) / (6 * sigma_within). 4. Bandingkan hasil terhadap target industri (umumnya Cp ≥ 1,33 untuk proses berjalan dan ≥ 1,67 untuk proses baru atau karakteristik kritis).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: diameter poros memiliki LSL = 19,90 mm, USL = 20,10 mm (lebar 0,20 mm), dan sigma_within = 0,025 mm. Maka Cp = 0,20 / (6 * 0,025) = 0,20 / 0,15 = 1,33. Latihan: jika lebar toleransi 0,30 mm dan sigma_within = 0,030 mm, hitung Cp dan nilai potensi ppm cacatnya jika terpusat sempurna. (Kunci: Cp = 1,67; potensi cacat ~0,57 ppm). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Tidak memperhitungkan pergeseran rata-rata proses; pembuktian tabel probabilitas normal baku dirujuk ke buku 01 MATEMATIKA — Statistika.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan bahasan toleransi Bab 9 menuju indeks Cpk pada Subbab B.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan bahasan toleransi Bab 7 menuju indeks Cpk pada Subbab B.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan proses pasti bebas cacat hanya karena Cp = 1,50 tanpa memeriksa posisi rata-rata terhadap USL dan LSL.</p>
   </details>
   <details>
@@ -759,7 +759,7 @@
   <p><strong>Catatan:</strong> Menggunakan perbandingan rasio Cpk/Ppk sebagai indikator dini ketidakstabilan antar-waktu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendiagnosis sumber variasi khusus (common cause vs special cause) dari perbandingan Cp vs Pp dan Cpk vs Ppk.</p>
-  <h4>Poin bahasan</h4><p>Arti Cp lebih dari lebih dari  Pp (adanya pergeseran mean, perbedaan shift/mesin/batch); arti Cp ~ Pp dan Cpk ~ Ppk (proses stabil); rasio diagnostic Cp/Pp sebagai saringan awal sebelum membuka peta kendali.</p>
+  <h4>Poin bahasan</h4><p>Arti Cp jauh lebih besar dari  Pp (adanya pergeseran mean, perbedaan shift/mesin/batch); arti Cp ~ Pp dan Cpk ~ Ppk (proses stabil); rasio diagnostic Cp/Pp sebagai saringan awal sebelum membuka peta kendali.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio stabilitas = Pp / Cp = sigma_within / sigma_overall (mendekati 1,0 menunjukkan proses stabil dalam waktu).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Hitung kedua pasangan indeks (Cp, Cpk) dan (Pp, Ppk) dari dataset yang sama. 2. Hitung rasio Pp / Cp. 3. Jika Pp / Cp kurang dari 0,80, curigai adanya variasi antar-subgrup signifikan (drift, pergantian lot, beda operator). 4. Verifikasi dugaan dengan mengurutkan data berdasarkan waktu dan merujuk ke peta kendali (Buku 54).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: poros bubut mencatat Cp = 1,60, Cpk = 1,50, tetapi Pp = 0,95 dan Ppk = 0,88 (rasio Pp/Cp = 0,59). Hal ini menunjukkan setiap jam mesin presisi tinggi, namun terjadi pergeseran besar antar-shift atau akibat keausan pahat. Latihan: apa makna jika Pp ternyata sedikit lebih besar dari Cp pada sampel terbatas? (Kunci: dapat terjadi karena fluktuasi sampling acak atau subgrup terlalu lebar/tidak rasional sehingga sigma_within terestimasi terlalu tinggi). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
@@ -774,7 +774,7 @@
   <h4>Tujuan</h4><p>Menghitung perkiraan ppm cacat sisi atas, sisi bawah, dan total menggunakan skor Z dan fungsi distribusi normal kumulatif.</p>
   <h4>Poin bahasan</h4><p>Hubungan Z_upper = 3 * Ppu dan Z_lower = 3 * Ppl; penjumlahan ekor atas dan bawah untuk total ppm; peringatan bahwa konversi ini gagal total apabila data tidak normal.</p>
   <h4>Definisi &amp; notasi</h4><p>ppm_upper = (1 - Phi(3 * Ppu)) * 10^6; ppm_lower = Phi(-3 * Ppl) * 10^6; ppm_total = ppm_upper + ppm_lower.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Uji normalitas data terlebih dahulu (Bab 9). 2. Hitung Z_upper = 3 * Ppu dan Z_lower = 3 * Ppl. 3. Cari peluang ekor normal baku P(Z lebih dari Z_upper) dan P(Z kurang dari -Z_lower). 4. Kalikan masing-masing dengan 1.000.000 lalu jumlahkan untuk mendapat ppm total.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Uji normalitas data terlebih dahulu (Bab 7). 2. Hitung Z_upper = 3 * Ppu dan Z_lower = 3 * Ppl. 3. Cari peluang ekor normal baku P(Z lebih dari Z_upper) dan P(Z kurang dari -Z_lower). 4. Kalikan masing-masing dengan 1.000.000 lalu jumlahkan untuk mendapat ppm total.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Ppu = 1,00 (Z = 3,00 → 1.350 ppm) dan Ppl = 1,33 (Z = 4,00 → 32 ppm). Maka total perkiraan cacat adalah 1.382 ppm (sekitar 0,14% unit di luar spesifikasi). Latihan: jika proses terpusat dengan Ppk = 1,33 di kedua sisi, berapa perkiraan total ppm? (Kunci: ~64 ppm, masing-masing ~32 ppm). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan tingkat sigma dan DPMO proyek perbaikan menyeluruh (Six Sigma DMAIC) dibahas di Buku 55.</p>
   <h4>Keterkaitan</h4><p>Mempersiapkan interpretasi interval kepercayaan pada Bab 12.</p>
@@ -878,7 +878,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Konfirmasi pada gambar teknik bahwa LSL memang tidak ada (hanya USL). 2. Periksa bentuk distribusi karena batas alami nol sering membuat data miring ke kanan. 3. Jika normal, hitung Cpu/Ppu. 4. Jika miring kuat, gunakan metode non-normal Bab 14.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: batas maksimum kekasaran permukaan Ra adalah USL = 1,60 um, dengan x_bar = 1,00 um dan sigma_within = 0,15 um. Maka Cpu = (1,60 - 1,00) / 0,45 = 1,33. Latihan: jika rata-rata turun menjadi 0,80 um dengan distribusi tetap simetris, berapa Cpu barunya? (Kunci: 1,78). (Sumber: ISO 22514-2:2017, Statistical methods in process management — Capability and performance — Part 2).</p>
   <h4>Batas Cakupan</h4><p>Analisis korelasi kekasaran terhadap umur lelah material berada pada disiplin pengujian material.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan bahasan spesifikasi Bab 9 ke kasus satu sisi.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan bahasan spesifikasi Bab 7 ke kasus satu sisi.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan angka LSL = 0 secara buatan pada kekasaran permukaan lalu menghitung Cp dan Cpl.</p>
   </details>
   <details>
@@ -888,7 +888,7 @@
   <h4>Tujuan</h4><p>Menghitung kapabilitas untuk parameter seperti kuat tarik, gaya cabut konektor, atau efisiensi pompa.</p>
   <h4>Poin bahasan</h4><p>Rumus Cpl/Ppl; ketiadaan Cp; contoh industri rekayasa mesin dan perakitan; interpretasi jarak aman rata-rata di atas ambang minimum keselamatan.</p>
   <h4>Definisi &amp; notasi</h4><p>Cpl = (mu_hat - LSL) / (3 * sigma_within); Ppl = (x_bar - LSL) / (3 * sigma_overall).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi bahwa spesifikasi hanya menetapkan ambang batas bawah LSL. 2. Uji distribusi data terhadap normalitas (Bab 9). 3. Hitung Cpl (jangka pendek) dan Ppl (jangka panjang). 4. Evaluasi risiko ekor kiri karena kegagalan struktural terjadi pada ekor bawah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi bahwa spesifikasi hanya menetapkan ambang batas bawah LSL. 2. Uji distribusi data terhadap normalitas (Bab 7). 3. Hitung Cpl (jangka pendek) dan Ppl (jangka panjang). 4. Evaluasi risiko ekor kiri karena kegagalan struktural terjadi pada ekor bawah.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: kuat tarik baut minimum LSL = 800 MPa, x_bar = 920 MPa, sigma_within = 30 MPa. Maka Cpl = (920 - 800) / 90 = 1,33. Latihan: bila variasi naik sehingga sigma_within = 40 MPa, hitung Cpl baru dan bahas risikonya. (Kunci: Cpl = 1,00; risiko kegagalan naik signifikan). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan faktor keamanan desain mekanik (factor of safety) berada pada disiplin elemen mesin.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Subbab A untuk kasus batas fisik bawah.</p>
@@ -945,10 +945,10 @@
   <h4>Tujuan</h4><p>Menilai tingkat risiko salah keputusan apabila distribusi miring dipaksa memakai rumus 3-sigma normal.</p>
   <h4>Poin bahasan</h4><p>Contoh pergeseran ekor panjang pada waktu tunggu, kekasaran permukaan, atau tingkat kebocoran; overestimation atau underestimation ppm cacat; mengapa Ppk tampak sangat bagus padahal cacat aktual tinggi.</p>
   <h4>Definisi &amp; notasi</h4><p>Kemencengan (skewness g1) dan keruncingan berlebih (excess kurtosis g2); uji normalitas ISO 5479.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Tampilkan histogram beserta kurva normal teoretis. 2. Jalankan uji formal normalitas (mis. Anderson–Darling atau Shapiro–Wilk) sesuai Bab 9 dan ISO 5479. 3. Bila nilai-p kurang dari 0,05 dan plot probabilitas menunjukkan pola lengkung jelas, hentikan penggunaan rumus normal baku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Tampilkan histogram beserta kurva normal teoretis. 2. Jalankan uji formal normalitas (mis. Anderson–Darling atau Shapiro–Wilk) sesuai Bab 7 dan ISO 5479. 3. Bila nilai-p kurang dari 0,05 dan plot probabilitas menunjukkan pola lengkung jelas, hentikan penggunaan rumus normal baku.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: data kebocoran katup sangat miring ke kanan dengan USL = 5,0 mL/mnt; rumus normal memberi Ppu = 1,80 (prediksi kurang dari 1 ppm), padahal 1,5% unit aktual melebihi 5,0 mL/mnt akibat ekor kanan panjang. Latihan: mengapa mengandalkan histogram saja tanpa uji Q-Q/probabilitas bisa keliru? (Kunci: jumlah bin yang buruk dapat menyembunyikan ekor panjang). (Sumber: ISO 5479:1997, Statistical interpretation of data — Tests for departure from the normal distribution).</p>
   <h4>Batas Cakupan</h4><p>Pembuktian matematis statistik uji Anderson–Darling dirujuk ke buku 01 MATEMATIKA — Statistika.</p>
-  <h4>Keterkaitan</h4><p>Melanjutkan uji normalitas Bab 9 menuju dua jalur solusi pada Subbab B dan C.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan uji normalitas Bab 7 menuju dua jalur solusi pada Subbab B dan C.</p>
   <h4>Kesalahan umum</h4><p>Menghapus titik data di ekor kanan sebagai outlier semata-mata agar uji normalitas lulus.</p>
   </details>
   <details>
@@ -1031,7 +1031,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Pastikan batas sumbu mendatar mencakup minimal seluruh rentang dari LSL hingga USL beserta data terjauh. 2. Gunakan jumlah bin yang proporsional (mis. aturan Sturges atau akar N). 3. Beri legenda tegas untuk membedakan kurva within dan overall. 4. Tulis satuan ukuran pada sumbu mendatar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah histogram memperlihatkan puncak sangat rapi di dalam USL/LSL, namun setelah skala sumbu diperluas ternyata dua batang data berada jauh di luar batas atas. Latihan: mengapa kurva within terlihat lebih ramping dibanding kurva overall? (Kunci: sigma_within tidak memasukkan variasi antar-subgrup). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Pedoman desain infografis korporasi berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Memperkuat kualitas penyajian histogram dari Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat kualitas penyajian histogram dari Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Menyembunyikan titik pengamatan di luar spesifikasi dengan memotong sumbu X tepat di garis LSL dan USL.</p>
   </details>
   <details>
@@ -1057,7 +1057,7 @@
   <h4>Rumus &amp; prosedur</h4><p>1. Tandai setiap titik ekstrem pada grafik waktu. 2. Investigasi catatan produksi untuk mencari bukti penyebab khusus fisik. 3. Bila bukti sah ditemukan, hitung dan laporkan indeks 'bersih' berdampingan dengan indeks 'mentah'. 4. Simpan berkas data mentah tanpa diedit.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 1 titik ekstrem bernilai 25,0 mm pada poros 20,0 mm disebabkan operator mencatat salah koma saat listrik padam; dicatat di log pengecualian dengan tanggal dan paraf supervisor. Latihan: bolehkah mengecualikan 3 data tertinggi semata-mata karena 'terlihat aneh secara statistik'? (Kunci: tidak, tanpa verifikasi penyebab fisik khusus). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Prosedur audit eksternal ISO 9001 klausul 9.2 tidak dibahas rinci di sini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan integritas data Bab 4 dengan akuntabilitas pelaporan akhir.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan dokumentasi outlier Bab 8 dengan akuntabilitas pelaporan akhir.</p>
   <h4>Kesalahan umum</h4><p>Menghapus baris data cacat dari tabel sumber Excel sebelum menghitung ulang agar lolos target Ppk.</p>
   </details>
   <details>
