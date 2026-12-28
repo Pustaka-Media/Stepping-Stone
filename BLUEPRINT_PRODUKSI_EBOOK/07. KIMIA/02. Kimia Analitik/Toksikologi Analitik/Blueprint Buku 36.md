@@ -497,7 +497,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rasio konsentrasi: PCB indikator biasanya <code>10^3–10^5</code> kali lebih pekat daripada TCDD.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Bila total PCB minyak trafo <code>80 mg/kg</code>, pengenceran awal sebelum injeksi GC-MS diperlukan agar tidak mencemari sistem vakum. Latihan: tentukan faktor pengenceran bila ULOQ alat adalah <code>2 mg/L</code>.</p>
+<p>Jika ekstrak awal minyak trafo setara <code>80 mg/L</code> dan batas atas kurva (ULOQ) adalah <code>2 mg/L</code>, maka diperlukan faktor pengenceran minimal <code>80 / 2 = 40 kali</code> (misal <code>50 kali</code> agar masuk rentang tengah kalibrasi). Latihan: tentukan faktor pengenceran minimal bila ekstrak setara <code>120 mg/L</code> dengan ULOQ <code>3 mg/L</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perancangan detektor tangkap elektron.</p>
 <h4>Keterkaitan</h4>
@@ -705,7 +705,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Pengenceran isotop menjadikan kuantifikasi ultra-jejak sangat tahan terhadap kehilangan fisik selama tahapan preparasi panjang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Konsentrasi analit: <code>C_n = (A_n x Q_s) / (A_s x RRF x m_sampel)</code>.</p>
+<p>Konsentrasi analit: Konsentrasi teoretis spike standar internal: <code>C_spike = Q_s / m_sampel</code> (kuantifikasi akhir HRMS dibahas di Bab 11.A).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Jika <code>A_n = 50.000</code>, <code>A_s = 100.000</code>, <code>Q_s = 100 pg</code>, <code>RRF = 1,0</code>, dan <code>m = 10 g</code>, maka <code>C_n = 5,0 pg/g</code>. Latihan: hitung <code>C_n</code> bila <code>A_n = 80.000</code>.</p>
 <h4>Batas Cakupan</h4>
@@ -862,7 +862,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rasio elusi diuji memakai standar pembanding sebelum memproses sampel nyata.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Bila <code>92%</code> TCDD jatuh pada Fraksi 2 dan hanya <code>2%</code> di Fraksi 1, kinerja fraksinasi sangat baik. Latihan: apa risikonya bila 40% TCDD lolos ke Fraksi 1?</p>
+<p>Dari spike awal <code>500 pg</code> TCDD, jika Fraksi 2 menampung <code>460 pg</code> (<code>460/500 = 92%</code>) dan Fraksi 1 hanya <code>10 pg</code> (<code>2%</code>), pemisahan fraksi dinilai sangat bersih. Latihan: hitung persen TCDD yang lolos ke Fraksi 1 jika terukur <code>200 pg</code> dari <code>500 pg</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kromatografi cair preparatif skala besar.</p>
 <h4>Keterkaitan</h4>
@@ -887,7 +887,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Efisiensi fraksi karbon: <code>%Rec = (Area_13C_setelah / Area_13C_teoretis) x 100%</code>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika standar 13C12-TCDD pulih <code>82%</code> setelah elusi balik toluena, tahapan karbon berhasil. Latihan: tentukan status jika pemulihan hanya <code>15%</code>.</p>
+<p>Jika luas puncak standar 13C12-TCDD setelah kolom karbon <code>82.000</code> dibanding luas teoretis awal <code>100.000</code>, maka <code>%Rec = (82.000 / 100.000) x 100% = 82%</code> (tahapan berhasil). Latihan: hitung <code>%Rec</code> dan status EPA 1613B jika luas terukur <code>15.000</code> dari <code>100.000</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas proses produksi karbon aktif industri.</p>
 <h4>Keterkaitan</h4>
@@ -1017,7 +1017,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Batas toleransi EPA 1613B umumnya sekitar <code>±15%</code> dari rasio teoretis.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika sampel TCDD menunjukkan rasio <code>0,82</code>, nilainya masuk rentang <code>0,65–0,89</code> (terkonfirmasi). Latihan: putuskan kelayakan bila rasio sampel terukur <code>0,54</code>.</p>
+<p>Dari kelimpahan alami isotop <code>35Cl</code> (75,8%) dan <code>37Cl</code> (24,2%), distribusi binomial 4 atom Cl pada TCDD memberi rasio teoretis <code>M/(M+2) = 0,77</code> (sedangkan 6 atom Cl memberi <code>1,24</code>). Rasio terukur <code>0,82</code> berada dekat nilai teori (+6,5%). Latihan: hitung deviasi persen jika rasio terukur <code>0,54</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas simulasi distribusi binomial statistik penuh.</p>
 <h4>Keterkaitan</h4>
@@ -1042,7 +1042,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Contoh transisi TCDD: <code>m/z 321,9 &rarr; 258,9</code> (kehilangan COCl).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Penggunaan dua transisi SRM per kongener dengan rasio terkontrol menekan derau kimia hingga <code>10–50x</code> lebih rendah dari SIM. Latihan: berapa kehilangan massa dari <code>321,9</code> ke <code>258,9</code>?</p>
+<p>Contoh transisi MRM TCDF: prekursor <code>m/z 305,9</code> menjadi produk <code>m/z 242,9</code> dengan kehilangan fragmen <code>COCl</code> sebesar <code>305,9 - 242,9 = 63,0 Da</code>. Latihan: hitung kehilangan massa pada transisi TCDD dari <code>m/z 321,9</code> ke <code>258,9</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas arsitektur vakum turbomolekuler.</p>
 <h4>Keterkaitan</h4>
@@ -1122,7 +1122,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Positif lapangan (<code>&gt;= 50 ppm Cl-ekivalen</code>) &rarr; pengambilan sampel &rarr; konfirmasi GC.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Bila <code>100</code> trafo disaring dan <code>25</code> reaktif, 25 sampel tersebut wajib uji GC untuk memastikan apakah benar PCB atau klorin lain. Latihan: berapa % trafo yang lolos negatif awal?</p>
+<p>Dari <code>100</code> trafo tua yang disaring, bila <code>25</code> unit reaktif positif (<code>25%</code>) untuk uji lanjut GC, maka <code>100 - 25 = 75</code> unit dinyatakan negatif awal. Latihan: hitung jumlah dan persen trafo negatif awal bila <code>36</code> dari <code>120</code> unit reaktif positif.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas keselamatan tegangan tinggi gardu listrik.</p>
 <h4>Keterkaitan</h4>
@@ -1172,7 +1172,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Respons sampel = respons total - respons blanko pelarut DMSO.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sampel limbah kasar tanpa silika asam memberi <code>80 pg BEQ/g</code> akibat PAH; setelah cleanup tersisa <code>6 pg BEQ/g</code>. Latihan: hitung berapa % bias positif dari PAH tersebut.</p>
+<p>Sampel limbah kasar tanpa silika asam memberi <code>80 pg BEQ/g</code> akibat PAH; setelah cleanup tersisa <code>6 pg BEQ/g</code>, sehingga kontribusi gangguan PAH sebesar <code>80 - 6 = 74 pg BEQ/g</code>. Latihan: hitung berapa % bias positif dari PAH tersebut.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas toksisitas seluler jangka panjang.</p>
 <h4>Keterkaitan</h4>
@@ -1227,7 +1227,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Batas bawah = <code>0,85 x R_teori</code>; Batas atas = <code>1,15 x R_teori</code>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk 2,3,7,8-TCDF (R teori = <code>0,77</code>), rentang lolos adalah <code>0,65–0,89</code>. Jika sampel terukur <code>0,94</code>, puncak ditolak. Latihan: tentukan batas lolos ±15% untuk rasio teoretis <code>1,24</code> pada PeCDD.</p>
+<p>Untuk OCDD (8 Cl, R teori = <code>0,89</code>), rentang lolos ±15% adalah <code>0,76–1,02</code>. Jika sampel terukur <code>1,08</code>, puncak ditolak akibat interferensi. Latihan: tentukan batas lolos ±15% untuk rasio teoretis <code>1,24</code> pada PeCDD.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kalkulasi distribusi binomial isotop dari prinsip pertama fisika nuklir.</p>
 <h4>Keterkaitan</h4>
@@ -1512,7 +1512,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Status kepatuhan: <code>C_ukur <= C_baku_mutu</code>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Minyak trafo dengan PCB terukur <code>68 mg/kg (ppm)</code> melampaui batas <code>50 mg/kg</code> sehingga wajib dikelola sebagai limbah PCB. Latihan: tentukan status minyak trafo dengan PCB <code>32 mg/kg</code>.</p>
+<p>Minyak trafo dengan PCB terukur <code>540 mg/kg (ppm)</code> melampaui batas <code>500 mg/kg</code> sehingga masuk kategori limbah PCB berkadar tinggi berdasarkan PermenLHK P.29/2020. Latihan: tentukan status minyak trafo dengan PCB <code>32 mg/kg</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tarif denda administratif pelanggaran limbah B3.</p>
 <h4>Keterkaitan</h4>
@@ -1640,7 +1640,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Baku mutu emisi adalah batas kadar maksimum pencemar udara yang diperbolehkan dibuang ke atmosfer dari sumber tidak bergerak.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p><code>Laju Emisi Massa (mg/jam) = C_TEQ (ng/Nm3) x Q (Nm3/jam) x 10^-6</code>.</p>
+<p><code>Laju Emisi Massa (ug/jam) = C_TEQ (ng/Nm3) x Q (Nm3/jam) x 10^-3</code>.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Emisi <code>0,08 ng TEQ/Nm3</code> dengan debit <code>50.000 Nm3/jam</code> menghasilkan laju <code>4,0 ug TEQ/jam</code>. Latihan: hitung laju emisi tahunan jika beroperasi <code>8.000 jam/tahun</code>.</p>
 <h4>Batas Cakupan</h4>
@@ -1952,7 +1952,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p><code>Efisiensi Anggaran = ((Biaya Full HRMS - Biaya Bertingkat) / Biaya Full HRMS) x 100%</code>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari <code>100</code> sampel daerah (skrining Rp1 jt, HRMS Rp10 jt), bila <code>15</code> positif lanjut HRMS, total biaya <code>Rp250 jt</code> vs <code>Rp1.000 jt</code> (hemat <code>75%</code>). Latihan: hitung biaya jika <code>25</code> sampel lanjut HRMS.</p>
+<p>Jika 1 unit HRMS nasional memproses <code>40 sampel/bulan</code> sementara antrean daerah mencapai <code>200 sampel</code>, waktu tunggu penuh mencapai <code>200 / 40 = 5,0 bulan</code>; bila skrining daerah menyaring hanya <code>40</code> sampel prioritas, waktu tunggu turun menjadi <code>1,0 bulan</code>. Latihan: hitung waktu tunggu bila antrean menjadi <code>160 sampel</code> tanpa skrining.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas proses pengadaan barang dan jasa pemerintah.</p>
 <h4>Keterkaitan</h4>
@@ -2237,7 +2237,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p><code>Penghematan Pelarut (%) = ((V_lama - V_baru) / V_lama) x 100%</code>.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Beralih dari Soxhlet <code>300 mL</code> ke ASE mikro <code>40 mL</code> per sampel menghemat <code>86,7%</code> pelarut (untuk 100 sampel hemat <code>26 liter</code>). Latihan: hitung penghematan untuk <code>50</code> sampel jika volume turun dari <code>250 mL</code> ke <code>50 mL</code>.</p>
+<p>Laboratorium berkapasitas <code>1.200 sampel/tahun</code> yang mengganti pelarut terklorinasi <code>200 mL/sampel</code> menjadi metode mikro hijau <code>30 mL/sampel</code> memangkas timbulan limbah B3 pelarut dari <code>240 L/tahun</code> menjadi <code>36 L/tahun</code> (hemat <code>204 L/tahun</code>). Latihan: hitung pengurangan limbah tahunan bila kapasitas <code>800 sampel/tahun</code>.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas daur ulang pelarut distilasi vakum skala pabrik.</p>
 <h4>Keterkaitan</h4>
