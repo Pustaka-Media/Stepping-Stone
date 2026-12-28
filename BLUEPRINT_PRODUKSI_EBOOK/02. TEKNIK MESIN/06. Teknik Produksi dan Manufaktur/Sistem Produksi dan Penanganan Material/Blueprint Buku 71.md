@@ -334,7 +334,7 @@
   <h4>Batas Cakupan</h4>
   <p>Sistem harus dalam kondisi stabil (rata-rata masuk ≈ keluar).</p>
   <h4>Keterkaitan</h4>
-  <p>Pemeriksa utama verifikasi Bab 9.</p>
+  <p>Pemeriksa utama verifikasi Bab 7 dan kasus Bab 10.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur TH dalam unit/jam dengan CT dalam menit.</p>
   </details>
@@ -380,7 +380,7 @@
   <h4>Batas Cakupan</h4>
   <p>Bottleneck bisa berpindah (shifting bottleneck) bila variasi tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Fokus utama kasus pabrik mainan Bab 12.</p>
+  <p>Fokus utama kasus pabrik mainan Bab 10–11.</p>
   <h4>Kesalahan umum</h4>
   <p>Membeli mesin baru tercepat di stasiun yang sudah punya banyak waktu menganggur.</p>
   </details>
