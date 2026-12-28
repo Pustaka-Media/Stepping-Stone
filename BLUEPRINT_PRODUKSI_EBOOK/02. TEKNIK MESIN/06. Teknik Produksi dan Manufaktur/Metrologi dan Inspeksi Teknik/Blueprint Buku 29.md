@@ -8,7 +8,7 @@
 <ul>
 <li><strong>[S1]</strong> Automotive Industry Action Group (AIAG). (2010). <em>Measurement Systems Analysis (MSA) Reference Manual</em> (ed. ke-4). Chrysler Group LLC, Ford Motor Company, dan General Motors Corporation. ISBN 978-1-60-534211-5.</li>
 <li><strong>[S2]</strong> ASTM International. (2024). <em>ASTM E2782-24: Standard Guide for Measurement Systems Analysis (MSA)</em>. DOI: 10.1520/E2782-24.</li>
-<li><strong>[S3]</strong> Joint Committee for Guides in Metrology (JCGM). (2008). <em>Evaluation of Measurement Data &mdash; Guide to the Expression of Uncertainty in Measurement (JCGM 100:2008)</em> (termasuk Amandemen 1:2026 tentang non-linearitas). BIPM. DOI: 10.59161/JCGM100-2008E.</li>
+<li><strong>[S3]</strong> Joint Committee for Guides in Metrology (JCGM). (2008). <em>Evaluation of Measurement Data &mdash; Guide to the Expression of Uncertainty in Measurement (JCGM 100:2008)</em>. BIPM. DOI: 10.59161/JCGM100-2008E.</li>
 <li><strong>[S4]</strong> Wheeler, D. J. (2006). <em>EMP III: Evaluating the Measurement Process &amp; Using Imperfect Data</em>. SPC Press. ISBN 978-0-945320-67-8.</li>
 </ul>
 
@@ -49,7 +49,7 @@
   <h4>Poin bahasan</h4><p>Kondisi referensi 20 derajat C vs lantai pabrik; variasi gaya tekan operator; kekakuan pencekam dan keausan anvil; distorsi termal benda kerja.</p>
   <h4>Definisi &amp; notasi</h4><p>Ekspansi termal dL = L * alpha * dT; contoh baja alpha = 11,5 x 10^-6 /derajat C; beda suhu dT (derajat C); kesalahan akibat suhu tidak terkendali.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung pergeseran dimensi akibat beda suhu antara ruang kalibrasi dan lini mesin; bandingkan terhadap toleransi gambar teknik sebelum menyalahkan operator [S1][S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Poros baja sepanjang L = 200 mm diukur pada dT = +10 derajat C di atas 20 derajat C: dL = 200 * 11,5e-6 * 10 = 0,023 mm. Jika toleransi ±0,020 mm, ekspansi termal sendiri sudah melampaui batas. Latihan: hitung dL untuk L = 100 mm pada dT = +5 derajat C. Kunci: 0,0115 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Poros baja sepanjang L = 200 mm diukur pada dT = +10 derajat C di atas 20 derajat C: dL = 200 * 11,5e-6 * 10 = 0,023 mm. Jika toleransi ±0,020 mm, ekspansi termal sendiri sudah melampaui batas. Latihan: hitung dL untuk L = 100 mm pada dT = +5 derajat C. Kunci: 0,00575 mm.</p>
   <h4>Batas Cakupan</h4><p>Hanya meninjau faktor termal linear orde satu; tidak membahas analisis elemen hingga termomekanik.</p>
   <h4>Keterkaitan</h4><p>Terhubung ke Bab 13 (lingkungan dan stabilitas) serta Buku 23.</p>
   </details>
