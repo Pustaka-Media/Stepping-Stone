@@ -127,7 +127,7 @@
   <h4>Tujuan</h4>
   <p>Memahami hubungan teori dasar DES, variabel, validasi, dan studi kasus.</p>
   <h4>Poin bahasan</h4>
-  <p>Blok 1 (Bab 2–5): konsep DES &amp; variabel; Blok 2 (Bab 6–8): data input, distribusi &amp; acak; Blok 3 (Bab 9–11): verifikasi, validasi &amp; eksperimen; Blok 4 (Bab 12–18): kasus pabrik mainan &amp; praktik [S1][S2][S3].</p>
+  <p>Blok 1 (Bab 2–4): konsep DES, variabel, &amp; bottleneck; Blok 2 (Bab 5–6): data input, distribusi, &amp; pengantar software; Blok 3 (Bab 7–9): verifikasi, validasi, replikasi, &amp; desain eksperimen; Blok 4 (Bab 10–11): studi kasus pabrik mainan; Blok 5 (Bab 12–18): aplikasi material handling, faktor manusia, templat, latihan, &amp; digital twin [S1][S2][S3].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Digital prototype: model virtual untuk menguji puluhan skenario 'bagaimana-jika' tanpa risiko [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -204,7 +204,7 @@
   <h4>Batas Cakupan</h4>
   <p>Prinsip trace manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Membantu verifikasi Bab 9.</p>
+  <p>Membantu verifikasi Bab 7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan waktu Blocked dan Starved menjadi Idle sehingga penyebab lambat tertutup.</p>
   </details>
@@ -531,7 +531,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma LCG pemrograman.</p>
   <h4>Keterkaitan</h4>
-  <p>Menopang Bab 10 (eksperimen).</p>
+  <p>Menopang Bab 8 (replikasi) dan Bab 9 (desain eksperimen).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengambil kesimpulan pemenang dari 1 kali jalan acak yang kebetulan sepi.</p>
   </details>
@@ -640,7 +640,7 @@
   <h4>Batas Cakupan</h4>
   <p>Berlaku di alat apa pun.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjang efisiensi Bab 10.</p>
+  <p>Menunjang efisiensi desain eksperimen di Bab 9 dan studi kasus Bab 10–11.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggambar ulang seluruh model hanya untuk mengganti 1 angka waktu layanan.</p>
   </details>
@@ -707,7 +707,7 @@
   <h4>Batas Cakupan</h4>
   <p>Standar keilmuan simulasi [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Gerbang mutu sebelum eksperimen Bab 10.</p>
+  <p>Gerbang mutu sebelum eksperimen Bab 9.</p>
   <h4>Kesalahan umum</h4>
   <p>Langsung mempercayai hasil eksperimen tanpa melakukan V&amp;V.</p>
   </details>
@@ -791,7 +791,7 @@
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Jembatan ke Bab 8 (eksperimen).</p>
+  <p>Jembatan ke Bab 8 (analisis output) dan Bab 9 (eksperimen).</p>
   <h4>Kesalahan umum</h4>
   <p>Mengklaim simulasi 100% bebas ketidakpastian.</p>
   </details>
@@ -858,7 +858,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan rumus distribusi-t formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menopang keputusan Bab 10.</p>
+  <p>Menopang keputusan skenario di Bab 9 dan Bab 11.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyatakan B menang tipis saat selisih hanya 1% dengan lebar ketidakpastian 5%.</p>
   </details>
