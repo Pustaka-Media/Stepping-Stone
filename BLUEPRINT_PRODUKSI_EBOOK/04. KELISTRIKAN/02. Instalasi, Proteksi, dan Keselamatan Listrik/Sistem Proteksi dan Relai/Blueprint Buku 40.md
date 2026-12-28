@@ -16,6 +16,8 @@
   <li>IEC 60287-1-1:2023 — <em>Electric cables — Calculation of the current rating</em> (acuan dasar KHA).</li>
   <li>IEEE Std C57.109-2018 — <em>IEEE Guide for Liquid-Immersed Transformers Through-Fault-Current Duration</em>.</li>
   <li>IEC 60871-1:2014 — <em>Shunt capacitors for a.c. power systems having a rated voltage above 1 000 V</em>.</li>
+  <li>IEC 61850-7-4 — <em>Communication networks and systems for power utility automation — Part 7-4: Basic communication structure — Compatible logical node classes and data object classes</em> (kelas PTOC/PIOC/RDIR/PVOC).</li>
+  <li>IEC 60364-4-43 — <em>Low-voltage electrical installations — Part 4-43: Protection for safety — Protection against overcurrent</em>.</li>
 </ul>
 
 <details>
@@ -2482,7 +2484,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penyulang berbeban normal 200 A mengalami CLPU 2,5 × (500 A) selama 15 detik. Dengan pickup 300 A (M = 1,67), kurva SI TMS = 0,20 trip terlalu cepat pada 2,42 s, sedangkan EI TMS = 0,74 bertahan hingga ~29,3 s.</p>
+  <p>Penyulang berbeban normal 200 A mengalami CLPU 2,5 × (500 A) selama 15 detik. Dengan pickup 300 A (M = 500/300 = 1,67), kurva SI TMS = 0,20 trip terlalu cepat pada 2,73 s, sedangkan EI TMS = 0,74 bertahan hingga 33,3 s.</p>
   <ul>
     <li>Hitung waktu bertahan kurva IEC VI TMS = 0,40 pada kondisi CLPU 500 A (M = 1,67) di atas.</li>
     <li>Jelaskan mengapa fitur pengali pickup sementara lebih aman dibanding menaikkan I_s permanen.</li>
@@ -3485,7 +3487,7 @@
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk trafo 2000 kVA (I_n = 57,7 A), titik inrush 10 × I_n adalah 577 A selama 0,10 s. Bila pickup 51 disetel 75 A (M = 7,69) dengan SI TMS = 0,15, waktu trip adalah 0,15 × 3,34 = 0,50 s — aman jauh di atas 0,10 s.</p>
+  <p>Untuk trafo 2000 kVA (I_n = 57,7 A), titik inrush 10 × I_n adalah 577 A selama 0,10 s. Bila pickup 51 disetel 75 A (M = 7,69) dengan SI TMS = 0,15, waktu trip adalah 0,15 × 3,36 = 0,50 s — aman jauh di atas 0,10 s.</p>
   <ul>
     <li>Uji ulang waktu trip pada contoh di atas bila kurva diganti ke EI TMS = 0,15 pada M = 7,69.</li>
     <li>Faktor fisik apa saja yang menyebabkan besar arus inrush berbeda-beda setiap kali trafo dinyalakan?</li>
