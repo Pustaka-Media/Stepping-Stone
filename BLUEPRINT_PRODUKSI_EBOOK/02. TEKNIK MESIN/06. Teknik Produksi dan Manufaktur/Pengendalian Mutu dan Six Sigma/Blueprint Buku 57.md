@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan uji kausalitas tunggal: apakah pos pengeluaran X tetap ada bila seluruh produk dirancang dan diproduksi sempurna tanpa risiko cacat? Jika ya, itu biaya produksi normal; jika tidak, masukkan ke salah satu kategori biaya mutu dan catat kode akun sumbernya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada lini pengecatan otomotif, biaya pengamplasan awal sebelum cat primer adalah proses normal (bukan COPQ), tetapi pengamplasan ulang akibat bintik debu di ruang cat wajib dicatat sebagai kegagalan internal. Latihan: susun daftar 8 aktivitas di lini manufaktur Anda dan uji masing-masing memakai kriteria kausalitas tunggal.</p>
+  <p>Pada lini pengecatan otomotif, biaya pengamplasan awal sebelum cat primer (Rp50 juta/bulan) adalah proses normal yang dikeluarkan dari akun COPQ, sedangkan pengamplasan ulang akibat bintik debu di ruang cat (Rp14 juta/bulan) wajib dicatat sebagai kegagalan internal (IF). Latihan: susun daftar 8 aktivitas di lini manufaktur Anda dan uji masing-masing memakai kriteria kausalitas tunggal.</p>
   <h4>Batas Cakupan</h4>
   <p>Menetapkan batas metodologis pengukuran COPQ; tidak membahas audit kepatuhan ISO 9001 yang dikaji pada Buku 59.</p>
   <h4>Keterkaitan</h4>
@@ -965,7 +965,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan pengamatan sampling kerja selama 5 shift pada 2 stasiun kerja kritis. Catat proporsi waktu operator yang habis untuk mengamplas ulang, meluruskan, mengencangkan kembali, atau memilih komponen yang seret. Kalikan persentase tersebut dengan total biaya tenaga kerja lini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lini perakitan melaporkan yield 99,2% di sistem ERP. Saat diamati langsung, 3 dari 15 operator menghabiskan 40% waktu kerja untuk merapikan komponen sebelum dipasang (setara 1,2 jam orang/shift per 15 pekerja, atau biaya tersembunyi Rp19 juta/bulan). Latihan: rancang lembar observasi sederhana 1 jam untuk menemukan hidden factory di satu area.</p>
+  <p>Lini perakitan melaporkan yield 99,2% di sistem ERP. Saat diamati langsung, 3 dari 15 operator menghabiskan 40% waktu kerja untuk merapikan komponen sebelum dipasang (setara 1,2 tenaga kerja penuh atau 9,6 jam-orang/shift pada shift 8 jam, dengan estimasi biaya tersembunyi Rp19 juta/bulan). Latihan: rancang lembar observasi sederhana 1 jam untuk menemukan hidden factory di satu area.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada identifikasi dan kuantifikasi ekonomi hidden factory; perbaikan budaya kerja menyeluruh di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
@@ -2197,7 +2197,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kurangkan biaya perawatan, kalibrasi, dan perangkat habis pakai tahunan dari penghematan bruto untuk mendapatkan arus kas hemat bersih. Bandingkan payback terhadap batas kebijakan perusahaan (umumnya 12–24 bulan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Alat inspeksi visi seharga Rp180 juta membutuhkan perawatan Rp12 juta/tahun (Rp1 juta/bulan). Jika menurunkan klaim retur dan scrap sebesar Rp16 juta/bulan, penghematan bersih adalah Rp15 juta/bulan. Payback = 180 / 15 = 12 bulan; ROQ tahun pertama bersih = (180 − 12) / 180 = 93,3%. Latihan: hitung payback dan ROQ untuk investasi fixture anti-salah Rp30 juta.</p>
+  <p>Alat inspeksi visi seharga Rp180 juta membutuhkan perawatan Rp12 juta/tahun (Rp1 juta/bulan). Jika menurunkan klaim retur dan scrap sebesar Rp16 juta/bulan, penghematan bersih adalah Rp15 juta/bulan. Payback = 180 / 15 = 12 bulan; ROQ tahun pertama bersih = (192 − 12) / 180 = 100% (penghematan bruto tahunan Rp192 juta dikurangi OPEX Rp12 juta dibagi investasi Rp180 juta). Latihan: hitung payback dan ROQ untuk investasi fixture anti-salah Rp30 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas perhitungan kelayakan proyek mutu; perbandingan evaluasi investasi mesin produksi umum milik Buku 08.</p>
   <h4>Keterkaitan</h4>
@@ -2519,7 +2519,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Plot tren rupiah untuk satu jenis cacat spesifik selama 12 bulan terakhir. Apabila grafik membentuk puncak berulang setiap 2–3 bulan setelah sebelumnya sempat dinyatakan 'selesai', tandai sebagai indikasi akar masalah belum ditemukan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Poros pompa patah setiap 4 bulan pada beban tinggi. Tim produksi terus menaikkan frekuensi inspeksi (Rp12 juta/bulan) dan mengganti suku cadang (Rp25 juta/kejadian = Rp169 juta/tahun). Investigasi metalografi akhirnya menemukan alur pasak terlalu tajam (radius fillet kecil); perbaikan program CNC Rp5 juta mengakhiri masalah selamanya. Latihan: identifikasi satu masalah berulang di tempat kerja dan hitung total biaya setahun terakhir.</p>
+  <p>Poros pompa patah setiap 4 bulan pada beban tinggi. Tim produksi terus menaikkan frekuensi inspeksi (Rp12 juta/bulan) dan mengganti suku cadang (Rp25 juta/kejadian; 3 kejadian/tahun × Rp25 juta + 12 bulan × Rp12 juta = Rp219 juta/tahun). Investigasi metalografi akhirnya menemukan alur pasak terlalu tajam (radius fillet kecil); perbaikan program CNC Rp5 juta mengakhiri masalah selamanya. Latihan: identifikasi satu masalah berulang di tempat kerja dan hitung total biaya setahun terakhir.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada pembuktian ekonomi kerugian berulang; teknik pencarian akar masalah 8D dibahas mendalam di Buku 58.</p>
   <h4>Keterkaitan</h4>
