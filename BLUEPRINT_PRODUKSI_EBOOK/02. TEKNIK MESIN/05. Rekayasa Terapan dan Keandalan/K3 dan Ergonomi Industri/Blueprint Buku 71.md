@@ -40,7 +40,7 @@
 <ul>
 <li>Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7 (hbk) / 978-1-84014-105-4 (pbk).</li>
 <li>UK Health and Safety Executive (HSE). (2004). <em>HSG245: Investigating accidents and incidents</em>. ISBN 0-7176-2827-2. https://www.hse.gov.uk/pubns/books/hsg245.htm</li>
-<li>ISO 45001:2018. <em>Occupational health and safety management systems — Requirements with guidance for use</em> (Klausul 6.1.2, 8.1.2, 8.1.3, 10.2).</li>
+<li>ISO 45001:2018. <em>Occupational health and safety management systems — Requirements with guidance for use</em> (Klausul 6.1.2, 7.2, 8.1.2, 8.1.3, 8.1.4.2, 9.3, 10.2).</li>
 <li>ICAM Australia / Cause-X &amp; Spire Safety. <em>ICAM Incident Investigation Framework</em>. https://www.cause-x.com/icam ; https://spiresafety.com.au/resources/icam-incident-investigation-a-summary/</li>
 <li>OSHA. <em>29 CFR 1904.39 — Reporting fatalities, hospitalizations, amputations, and losses of an eye</em>. https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39</li>
 <li>Republik Indonesia. <em>UU No. 1 Tahun 1970 Pasal 11</em> dan <em>Permenaker No. 03/MEN/1998 tentang Tata Cara Pelaporan dan Pemeriksaan Kecelakaan</em>. https://jdih.kemnaker.go.id/asset/data_puu/1998Permenaker003.pdf</li>
@@ -70,7 +70,7 @@
   <p>Uji paradigma: (1) Apa yang terjadi; (2) Mengapa tindakan tersebut tampak masuk akal saat kejadian; (3) Pertahanan organisasi mana yang gagal menahan risiko.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $120$ laporan insiden tahun lalu, $84$ kasus ditutup hanya dengan catatan peringatan lisan operator. Hitung proporsi penutupan berfokus individu: $(84/120)\times 100\% = 70{,}0\%$.</p>
+  <p>Dari $120$ laporan insiden tahun lalu, $84$ kasus ditutup hanya dengan catatan peringatan lisan operator. Hitung proporsi penutupan berfokus individu: $(84/120)\times 100\% = 70{,}0\%$. <em>Latihan pembaca:</em> Hitung proporsi penutupan berbasis individu bila $48$ dari $80$ insiden hanya ditutup dengan peringatan lisan. <em>Kunci singkat:</em> $(48/80)\times 100\% = 60{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sanksi pidana, gugatan perdata, atau prosedur disipliner HR.</p>
@@ -102,10 +102,10 @@
   <p>Uji substitusi: tanyakan apakah dua atau tiga rekan kompeten dengan pelatihan setara berpeluang melakukan tindakan serupa pada situasi tekanan yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi melewati penguncian panel karena sakelar cadangan rusak $3$ minggu. Jika $2$ dari $3$ teknisi shift lain mengaku pernah melakukannya akibat tekanan jadwal, fokus diarahkan ke perbaikan pemeliharaan dan jadwal.</p>
+  <p>Teknisi melewati penguncian panel karena sakelar cadangan rusak $3$ minggu. Jika $2$ dari $3$ teknisi shift lain mengaku pernah melakukannya akibat tekanan jadwal, fokus diarahkan ke perbaikan pemeliharaan dan jadwal. <em>Latihan pembaca:</em> Dari $5$ rekan kompeten pada situasi tekanan sama, $4$ mengaku mengambil jalan pintas serupa. Tentukan arah evaluasi kebijakan budaya adil. <em>Kunci singkat:</em> Proporsi rekan $4/5 = 80\%$, sehingga fokus perbaikan diarahkan ke kondisi sistem kerja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Batasnya berada pada evaluasi manajemen K3 internal, bukan putusan pengadilan ketenagakerjaan.</p>
+  <p>Hanya memperkenalkan kerangka filosofis budaya adil pada tingkat kebijakan organisasi; penerapan operasional pohon keputusan 3-pertanyaan pasca-klasifikasi <em>slip/lapse/mistake/pelanggaran</em> dibahas khusus pada Bab 10E.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi paradigma sistem dan menyiapkan landasan pelaporan sukarela. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
@@ -134,7 +134,7 @@
   <p>Siklus 4 tahap: Tanggap cepat $\rightarrow$ Investigasi akar penyebab $\rightarrow$ Tindakan korektif sesuai hierarki pengendalian $\rightarrow$ Verifikasi efektivitas dan pembaruan risiko.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika dari $25$ temuan investigasi hanya $15$ yang memperbarui register risiko area, tingkat sinkronisasi baru $(15/25)\times 100\% = 60{,}0\%$ dan berpotensi memicu ketidaksesuaian audit.</p>
+  <p>Jika dari $25$ temuan investigasi hanya $15$ yang memperbarui register risiko area, tingkat sinkronisasi baru $(15/25)\times 100\% = 60{,}0\%$ dan berpotensi memicu ketidaksesuaian audit. <em>Latihan pembaca:</em> Bila $18$ dari $30$ temuan investigasi telah masuk ke register HIRADC, berapa persen keselarasan Klausul 10.2 yang tercapai? <em>Kunci singkat:</em> $(18/30)\times 100\% = 60{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan audit sertifikasi ISO 45001 lintas departemen non-K3.</p>
@@ -166,7 +166,7 @@
   <p>Total biaya insiden $C_{tot} = C_{langsung} + C_{tidak\,langsung}$; rasio pengganda $R = C_{tidak\,langsung} / C_{langsung}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cedera jari menelan biaya langsung Rp12.000.000 dan biaya tersembunyi Rp42.000.000. Total kerugian Rp54.000.000 dengan rasio pengganda $42/12 = 3{,}5$.</p>
+  <p>Cedera jari menelan biaya langsung Rp12.000.000 dan biaya tersembunyi Rp42.000.000. Total kerugian Rp54.000.000 dengan rasio pengganda $42/12 = 3{,}5$. <em>Latihan pembaca:</em> Suatu kejadian menimbulkan biaya langsung Rp8.000.000 dan biaya henti produksi Rp28.000.000. Hitung total kerugian dan rasio penggandanya. <em>Kunci singkat:</em> Total Rp36.000.000; rasio $28/8 = 3{,}5$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya menyajikan estimasi kerugian operasional K3, bukan akuntansi aktuaria asuransi.</p>
@@ -198,7 +198,7 @@
   <p>Uji kalimat fakta: setiap klaim kunci harus menunjuk minimal satu sumber bukti fisik, catatan sistem, atau keterangan saksi yang saling menguatkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pernyataan operator terburu-buru dikoreksi menjadi log SCADA menunjukkan siklus dimulai $18$ detik lebih cepat dari interval standar $45$ detik.</p>
+  <p>Pernyataan operator terburu-buru dikoreksi menjadi log SCADA menunjukkan siklus dimulai $18$ detik lebih cepat dari interval standar $45$ detik. <em>Latihan pembaca:</em> Jika dari $10$ kesimpulan draf laporan terdapat $7$ yang merujuk bukti terverifikasi, berapa persen tingkat ketepatan netralitas draf? <em>Kunci singkat:</em> $(7/10)\times 100\% = 70{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup etika hukum advokat atau pemeriksaan forensik aparat.</p>
@@ -238,7 +238,7 @@
   <p>Klasifikasi awal mencatat pasangan $(D_{aktual}, D_{potensial})$ untuk memisahkan konsekuensi nyata dari skenario terburuk yang masuk akal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Baut penyangga lampu seberat $2{,}5\text{ kg}$ jatuh $1\text{ m}$ dari jalur pejalan kaki kosong. Dampak aktual nol (near-miss), namun dampak potensial cedera kepala berat sehingga wajib dicatat.</p>
+  <p>Baut penyangga lampu seberat $2{,}5\text{ kg}$ jatuh $1\text{ m}$ dari jalur pejalan kaki kosong. Dampak aktual nol (near-miss), namun dampak potensial cedera kepala berat sehingga wajib dicatat. <em>Latihan pembaca:</em> Catat pasangan $(D_{aktual}, D_{potensial})$ untuk baut $1{,}8\text{ kg}$ yang jatuh $3\text{ m}$ ke lorong kosong, lalu tentukan apakah wajib dicatat. <em>Kunci singkat:</em> Aktual nihil (near-miss), potensial cedera kepala berat; wajib dicatat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada klasifikasi K3 industri, bukan pencatatan insiden lalu lintas jalan raya.</p>
@@ -270,7 +270,7 @@
   <p>Rasio pelaporan $r_{NM} = N_{near\text{-}miss} / N_{cedera\,tercatat}$ dipakai memantau keaktifan budaya lapor, bukan memprediksi jumlah fatalitas secara linear.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik mencatat $180$ near-miss dan $6$ cedera tercatat dalam setahun sehingga $r_{NM} = 30{,}0$. Peningkatan pelaporan near-miss umumnya menandakan keterbukaan.</p>
+  <p>Pabrik mencatat $180$ near-miss dan $6$ cedera tercatat dalam setahun sehingga $r_{NM} = 30{,}0$. Peningkatan pelaporan near-miss umumnya menandakan keterbukaan. <em>Latihan pembaca:</em> Pabrik mencatat $150$ near-miss dan $5$ cedera tercatat dalam setahun. Berapa rasio $r_{NM}$? <em>Kunci singkat:</em> $150/5 = 30{,}0$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan risiko kuantitatif (QRA) atau simulasi Monte Carlo.</p>
@@ -302,7 +302,7 @@
   <p>Skor prioritas $S = P \times K$ (skala $1\text{--}5$). Ambang internal: $S \le 4$ minimal, $5\text{--}9$ rendah, $10\text{--}15$ sedang, $S \ge 16$ tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kejadian kabel panel terkelupas di area basah diberi $P=4$ dan $K=4$, sehingga $S=16$ (tingkat tinggi) dan wajib dipimpin manajer departemen bersama ahli K3.</p>
+  <p>Kejadian kabel panel terkelupas di area basah diberi $P=4$ dan $K=4$, sehingga $S=16$ (tingkat tinggi) dan wajib dipimpin manajer departemen bersama ahli K3. <em>Latihan pembaca:</em> Nilai bahaya kebocoran gas diberi probabilitas $P=3$ dan keparahan $K=5$. Hitung skor $S$ dan tentukan tingkat investigasinya. <em>Kunci singkat:</em> $S = 3\times 5 = 15$ (tingkat sedang).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ambang numerik internal pabrik tidak menggantikan batas pelaporan wajib regulator.</p>
@@ -334,7 +334,7 @@
   <p>Aturan komposisi tingkat sedang-tinggi: $3\text{--}5$ anggota meliputi $1$ ketua independen, $1$ perwakilan pekerja lini, $1$ spesialis K3, dan $1\text{--}2$ narasumber teknis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Investigasi near-miss forklift di gudang melibatkan manajer produksi lain sebagai ketua, pengemudi forklift senior, petugas K3, serta teknisi pemeliharaan armada.</p>
+  <p>Investigasi near-miss forklift di gudang melibatkan manajer produksi lain sebagai ketua, pengemudi forklift senior, petugas K3, serta teknisi pemeliharaan armada. <em>Latihan pembaca:</em> Tim investigasi beranggotakan $1$ ketua, $1$ wakil pekerja, $1$ ahli K3, dan $2$ teknisi. Berapa total anggota dan apakah memenuhi syarat $3\text{--}5$ orang? <em>Kunci singkat:</em> $5$ anggota; memenuhi standar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas komite investigasi eksternal pemerintah atau kepolisian.</p>
@@ -366,7 +366,7 @@
   <p>Aturan eskalasi: bila frekuensi kejadian serupa $f \ge 3$ dalam $90$ hari terakhir, tingkat investigasi otomatis naik $1$ jenjang dari skor tunggalnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Terjadi $4$ kejadian terpeleset ringan di jalur pengemasan dalam $60$ hari akibat kondensasi pipa. Meski tiap kejadian berskor rendah, klaster naik menjadi investigasi tingkat sedang.</p>
+  <p>Terjadi $4$ kejadian terpeleset ringan di jalur pengemasan dalam $60$ hari akibat kondensasi pipa. Meski tiap kejadian berskor rendah, klaster naik menjadi investigasi tingkat sedang. <em>Latihan pembaca:</em> Terjadi $3$ insiden tersandung serupa dalam $45$ hari terakhir. Apakah aturan eskalasi klaster ($f\ge 3$ dalam $90$ hari) aktif? <em>Kunci singkat:</em> Ya, aktif karena $3\ge 3$ dan $45\le 90$ hari; naik $1$ jenjang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis tren statistik jangka panjang dibahas lebih mendalam pada Bab 16.</p>
@@ -398,7 +398,7 @@
   <p>Target standar industri: ringkasan awal $\le 24$ jam, draf analisis tingkat sedang $\le 7$ hari kerja, laporan akhir lengkap $\le 14\text{--}30$ hari kerja sesuai kompleksitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk insiden tingkat sedang yang terjadi Senin $10{,}00$, ringkasan awal terbit Selasa $10{,}00$ dan draf analisis dijadwalkan selesai Rabu pekan berikutnya.</p>
+  <p>Untuk insiden tingkat sedang yang terjadi Senin $10{,}00$, ringkasan awal terbit Selasa $10{,}00$ dan draf analisis dijadwalkan selesai Rabu pekan berikutnya. <em>Latihan pembaca:</em> Insiden tingkat sedang terjadi Kamis $08{,}00$. Kapan tenggat ringkasan awal ($\le 24$ jam) dan draf analisis ($\le 7$ hari kerja)? <em>Kunci singkat:</em> Ringkasan Jumat $08{,}00$; draf Senin dua pekan berikutnya ($7$ hari kerja).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tenggat internal tidak menggeser kewajiban pelaporan cepat kepada regulator (Bab 15).</p>
@@ -438,7 +438,7 @@
   <p>Matriks fokus: K3 = paparan, pertahanan, keputusan kerja, organisasi; Kegagalan mesin = beban, material, cacat, degradasi fisik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pecahnya selang hidrolik bertekanan saat teknisi melintas memicu dua jalur: tim K3 menyelidiki absennya pelindung semburan dan prosedur isolasi, tim keandalan menganalisis kelelahan selang.</p>
+  <p>Pecahnya selang hidrolik bertekanan saat teknisi melintas memicu dua jalur: tim K3 menyelidiki absennya pelindung semburan dan prosedur isolasi, tim keandalan menganalisis kelelahan selang. <em>Latihan pembaca:</em> Dari $12$ pertanyaan investigasi insiden pompa pecah, $8$ fokus ke paparan dan pertahanan pekerja. Berapa persen porsi jalur K3? <em>Kunci singkat:</em> $(8/12)\times 100\% = 66{,}7\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mekanisme metalurgis retak, korosi, dan fatik berada di ranah <strong>Buku 13</strong>.</p>
@@ -470,7 +470,7 @@
   <p>Aturan urutan pengamanan: dokumentasi posisi relatif manusia–bahaya–pelindung wajib tuntas sebelum komponen mesin dilepas untuk pemeriksaan bengkel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada insiden terjepit konveyor, foto jarak tombol darurat dari posisi berdiri korban diambil lebih dahulu sebelum motor dan sabuk dibongkar tim pemeliharaan.</p>
+  <p>Pada insiden terjepit konveyor, foto jarak tombol darurat dari posisi berdiri korban diambil lebih dahulu sebelum motor dan sabuk dibongkar tim pemeliharaan. <em>Latihan pembaca:</em> Tersedia $10$ foto lokasi: $6$ diambil sebelum mesin dibongkar dan $4$ sesudahnya. Hitung rasio dokumentasi posisi awal. <em>Kunci singkat:</em> $(6/10)\times 100\% = 60{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teknik pemotongan spesimen fraktografi dan pengujian lab material dibahas di <strong>Buku 13</strong>.</p>
@@ -502,7 +502,7 @@
   <p>Kriteria eskalasi: gunakan ICAM penuh bila insiden melibatkan $\ge 2$ unit kerja, potensi cedera berat, atau kegagalan berulang di sistem manajemen K3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cedera punggung berulang akibat desain meja bongkar-muat dianalisis dengan ICAM, sedangkan analisis sebab retaknya poros penggerak dirujuk ke laporan teknis Buku 13.</p>
+  <p>Cedera punggung berulang akibat desain meja bongkar-muat dianalisis dengan ICAM, sedangkan analisis sebab retaknya poros penggerak dirujuk ke laporan teknis Buku 13. <em>Latihan pembaca:</em> Sebuah kejadian melibatkan $3$ unit kerja berbeda dan potensi cedera berat. Apakah memenuhi kriteria eskalasi ICAM penuh ($\ge 2$ unit)? <em>Kunci singkat:</em> Ya, $3\ge 2$ unit sehingga gunakan ICAM penuh.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan langkah kerja detail 5 Why/fishbone (Buku 12) atau uji NDT (Buku 13).</p>
@@ -534,7 +534,7 @@
   <p>Protokol serah-terima: kotak akar teknis dimasukkan ke pohon sebab K3 disertai tanda rujukan nomor laporan teknis, tanpa menduplikasi uraian metalurgi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tim K3 menerima ringkasan bahwa katup pengaman bocor akibat segel karet mengeras karena melewati batas suhu $110\,^\circ\text{C}$, lalu menelusuri mengapa batas suhu operasi dilanggar.</p>
+  <p>Tim K3 menerima ringkasan bahwa katup pengaman bocor akibat segel karet mengeras karena melewati batas suhu $110\,^\circ\text{C}$, lalu menelusuri mengapa batas suhu operasi dilanggar. <em>Latihan pembaca:</em> Dari $5$ temuan teknis komponen, $4$ sudah ditautkan ke kotak rujukan pohon sebab K3. Berapa persen kelengkapan integrasi antarmuka? <em>Kunci singkat:</em> $(4/5)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan keandalan Weibull atau perawatan prediktif.</p>
@@ -566,7 +566,7 @@
   <p>Pemisahan output: rekomendasi K3 mencakup isolasi, pelindung, dan prosedur kerja aman; rekomendasi teknis mencakup spesifikasi material dan interval ganti komponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kebocoran uap katup $8$ bar, tim K3 menambah pelindung flensa dan mengubah jalur inspeksi berjarak $1{,}5\text{ m}$ lebih jauh, tim teknis mengevaluasi mutu paking.</p>
+  <p>Pada kebocoran uap katup $8$ bar, tim K3 menambah pelindung flensa dan mengubah jalur inspeksi berjarak $1{,}5\text{ m}$ lebih jauh, tim teknis mengevaluasi mutu paking. <em>Latihan pembaca:</em> Pasca kebocoran uap, jarak aman inspeksi digeser dari $0{,}8\text{ m}$ menjadi $2{,}0\text{ m}$. Hitung penambahan jarak pengamanan. <em>Kunci singkat:</em> $2{,}0 - 0{,}8 = 1{,}2\text{ m}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menghitung ketebalan pipa atau kurva tegangan-regangan material flensa.</p>
@@ -606,7 +606,7 @@
   <p>Urutan wajib 4 langkah: Berhenti dan amati $\rightarrow$ Isolasi energi/evakuasi $\rightarrow$ Pertolongan medis $\rightarrow$ Pengamanan lokasi untuk bukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat pekerja pingsan di ruang terbatas, penyelidik dilarang masuk tanpa pengukuran oksigen (ambang aman $19{,}5\text{--}23{,}5\%$) dan prosedur penyelamatan berventilasi.</p>
+  <p>Saat pekerja pingsan di ruang terbatas, penyelidik dilarang masuk tanpa pengukuran oksigen (ambang aman $19{,}5\text{--}23{,}5\%$) dan prosedur penyelamatan berventilasi. <em>Latihan pembaca:</em> Pengukuran oksigen di tangki menunjukkan $18{,}2\%$. Bandingkan dengan ambang aman $19{,}5\text{--}23{,}5\%$ dan hitung kekurangannya. <em>Kunci singkat:</em> Kurang $1{,}3$ poin persen; tim dilarang masuk tanpa ventilasi/alat bantu napas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan buku panduan pertolongan pertama medis atau taktik pemadam kebakaran.</p>
@@ -638,7 +638,7 @@
   <p>Radius perimeter minimum ditetapkan mencakup titik kontak utama, lintasan lontaran serpihan, serta jarak pandang operator terakhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada insiden jatuhnya material dari rak setinggi $4\text{ m}$, perimeter dibuat selebar minimal $4\text{ m}$ ke setiap arah dan dijaga hingga foto serta pengukuran selesai.</p>
+  <p>Pada insiden jatuhnya material dari rak setinggi $4\text{ m}$, perimeter dibuat selebar minimal $4\text{ m}$ ke setiap arah dan dijaga hingga foto serta pengukuran selesai. <em>Latihan pembaca:</em> Beban jatuh dari ketinggian $3{,}5\text{ m}$. Berapa radius minimum perimeter pengamanan dasar sesuai aturan $1\times$ tinggi jatuh? <em>Kunci singkat:</em> Minimal $3{,}5\text{ m}$ ke segala arah dari titik jatuh.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemasangan garis polisi atau prosedur penyitaan barang bukti pidana.</p>
@@ -670,7 +670,7 @@
   <p>Daftar minimal fotografi: $4$ sudut lebar dari arah mata angin berbeda, $2$ sudut pandang operator, dan foto dekat seluruh tombol kontrol serta tanda bahaya terkait.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengambilan foto sakelar darurat disertai pita ukur menunjukkan tombol terhalang palet setinggi $1{,}2\text{ m}$ dan berada $6{,}5\text{ m}$ dari posisi kerja normal.</p>
+  <p>Pengambilan foto sakelar darurat disertai pita ukur menunjukkan tombol terhalang palet setinggi $1{,}2\text{ m}$ dan berada $6{,}5\text{ m}$ dari posisi kerja normal. <em>Latihan pembaca:</em> Daftar fotografi menuntut $4$ sudut lebar dan $2$ sudut pandang operator. Jika baru terkumpul $4$ foto total, berapa persen kelengkapan minimal? <em>Kunci singkat:</em> $(4/6)\times 100\% = 66{,}7\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada dokumentasi K3 internal, bukan fotografi forensik laboratorium kriminal.</p>
@@ -702,7 +702,7 @@
   <p>Metode triangulasi sederhana: catat jarak $(d_1, d_2)$ tiap objek utama dari dua kolom referensi untuk menghindari kesalahan taksiran sudut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Posisi palet penghalang tercatat $2{,}4\text{ m}$ dari Kolom B3 dan $3{,}1\text{ m}$ dari Kolom B4, sehingga rekonstruksi posisi tidak bergantung pada ingatan.</p>
+  <p>Posisi palet penghalang tercatat $2{,}4\text{ m}$ dari Kolom B3 dan $3{,}1\text{ m}$ dari Kolom B4, sehingga rekonstruksi posisi tidak bergantung pada ingatan. <em>Latihan pembaca:</em> Sebuah objek tercatat $3{,}0\text{ m}$ dari Kolom A1 dan $4{,}0\text{ m}$ dari Kolom A2. Berapa selisih jarak terhadap kedua kolom referensi? <em>Kunci singkat:</em> $4{,}0 - 3{,}0 = 1{,}0\text{ m}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memerlukan gambar CAD presisi tinggi atau survei geodesi.</p>
@@ -731,10 +731,10 @@
   <p>Selisih jam (<em>clock drift</em>) ialah perbedaan waktu internal antara jam server CCTV, kontroler mesin, dan jam laporan saksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Koreksi waktu peristiwa: $t_{asli} = t_{sistem} - \Delta t_{drift}$, di mana $\Delta t_{drift}$ diukur langsung terhadap referensi jam standar saat ekspor.</p>
+  <p>Definisikan $\Delta t_{drift} = t_{sistem} - t_{standar}$ (negatif bila jam sistem terlambat, positif bila mendahului). Koreksi waktu peristiwa: $t_{asli} = t_{sistem} - \Delta t_{drift}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Server CCTV terlambat $3$ menit $20$ detik dari jam dinding standar. Klip bertuliskan $14{:}10{:}00$ sebenarnya merekam kejadian pukul $14{:}13{:}20$.</p>
+  <p>Server CCTV terlambat $3$ menit $20$ detik ($\Delta t_{drift} = -00{:}03{:}20$). Untuk klip bertuliskan $14{:}10{:}00$: $t_{asli} = 14{:}10{:}00 - (-00{:}03{:}20) = 14{:}13{:}20$. <em>Latihan pembaca:</em> Jam PLC mendahului standar $+00{:}02{:}15$ ($\Delta t_{drift}=+00{:}02{:}15$). Jika log menunjukkan $09{:}45{:}30$, berapa waktu asli $t_{asli}$? <em>Kunci singkat:</em> $09{:}45{:}30 - 00{:}02{:}15 = 09{:}43{:}15$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembobolan sistem terenkripsi atau forensik siber.</p>
@@ -774,7 +774,7 @@
   <p>Indeks beban jam kerja 7 hari: $U = \sum H_{aktual} / H_{normal}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Seorang operator bekerja $60$ jam dalam $7$ hari terakhir dibanding standar $40$ jam, menghasilkan $U = 1{,}50$ sebagai fakta konteks kelelahan potensial.</p>
+  <p>Seorang operator bekerja $60$ jam dalam $7$ hari terakhir dibanding standar $40$ jam, menghasilkan $U = 1{,}50$ sebagai fakta konteks kelelahan potensial. <em>Latihan pembaca:</em> Seorang pekerja bertugas $52$ jam dalam $7$ hari dibanding jam normal $40$ jam. Hitung indeks beban jam kerja $U$. <em>Kunci singkat:</em> $U = 52/40 = 1{,}30$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Data rekam medis pribadi disimpan terbatas dan tidak disebarkan ke laporan umum.</p>
@@ -806,7 +806,7 @@
   <p>Bandingkan nilai ukur lapangan $X_{ukur}$ dengan nilai ambang standar tugas $X_{standar}$; catat selisih $\Delta X = X_{ukur} - X_{standar}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengukuran pencahayaan area bongkar-muat malam hari menunjukkan $85$ lux dibanding acuan $200$ lux, sehingga terdapat kekurangan $115$ lux di zona penandaan.</p>
+  <p>Pengukuran pencahayaan area bongkar-muat malam hari menunjukkan $85$ lux dibanding acuan $200$ lux, sehingga terdapat kekurangan $115$ lux di zona penandaan. <em>Latihan pembaca:</em> Kuat cahaya area inspeksi malam terukur $120$ lux dibanding standar $250$ lux. Hitung kekurangan pencahayaan $\Delta X$. <em>Kunci singkat:</em> $\Delta X = 120 - 250 = -130$ lux.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan dampak lingkungan eksternal atau analisis AMDAL.</p>
@@ -838,7 +838,7 @@
   <p>Rasio pengaman aktif $R_{guard} = N_{aktif} / N_{wajib}$ untuk setiap mesin yang terlibat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mesin kemas dirancang memiliki $4$ sensor pintu pengaman, namun $1$ sensor ditemukan terganjal pita perekat, sehingga $R_{guard} = 3/4 = 75\%$.</p>
+  <p>Mesin kemas dirancang memiliki $4$ sensor pintu pengaman, namun $1$ sensor ditemukan terganjal pita perekat, sehingga $R_{guard} = 3/4 = 75\%$. <em>Latihan pembaca:</em> Mesin press memiliki $5$ pelindung interlock wajib namun $2$ dinonaktifkan. Hitung rasio pengaman aktif $R_{guard}$. <em>Kunci singkat:</em> $R_{guard} = 3/5 = 60{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Diagnosis fisika material komponen yang patah berada di cakupan <strong>Buku 13</strong>.</p>
@@ -870,10 +870,10 @@
   <p>Uji keterpakaian SOP menilai $4$ dimensi: Akurat, Terkini, Dapat Diakses, dan Realistis Dijalankan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>SOP mewajibkan pengukuran gas di $3$ titik berjarak $2\text{ m}$ memakai selang panjang, tetapi unit hanya menyediakan selang $1\text{ m}$—menunjukkan prosedur tak realistis.</p>
+  <p>SOP mewajibkan pengukuran gas di $3$ titik berjarak $2\text{ m}$ memakai selang panjang, tetapi unit hanya menyediakan selang $1\text{ m}$—menunjukkan prosedur tak realistis. <em>Latihan pembaca:</em> Dari $8$ SOP di area produksi, $6$ sesuai praktik aktual dan $2$ sudah usang. Hitung persentase akurasi dokumen. <em>Kunci singkat:</em> $(6/8)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik penulisan hukum kontrak vendor.</p>
+  <p>Dibatasi pada inventarisasi bukti dokumen saat pengumpulan data (ketersediaan, versi mutakhir, dan selisih praktik); analisis mengapa desain SOP atau label memicu kesalahan eksekusi dibahas pada Bab 11D.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengarah ke pemetaan struktur organisasi pada elemen kelima. <em>Sumber:</em> Reason, J. (1997). <em>Managing the Risks of Organizational Accidents</em>. Ashgate/Routledge. ISBN 978-1-84014-104-7.</p>
@@ -902,7 +902,7 @@
   <p>Kelengkapan kategori dihitung sebagai jumlah kategori yang memiliki minimal satu bukti terverifikasi dibagi $5$; target sebelum lokakarya analisis adalah $5/5 = 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika <em>People</em>, <em>Environment</em>, <em>Equipment</em>, dan <em>Procedures</em> terisi tetapi <em>Organisation</em> kosong, skor baru $80\%$ dan tim wajib meminta log serah-terima shift.</p>
+  <p>Jika <em>People</em>, <em>Environment</em>, <em>Equipment</em>, dan <em>Procedures</em> terisi tetapi <em>Organisation</em> kosong, skor baru $80\%$ dan tim wajib meminta log serah-terima shift. <em>Latihan pembaca:</em> Jika baru $3$ dari $5$ kategori PEEPO memiliki bukti terverifikasi, berapa persen kelengkapan dan kategori mana yang harus dikejar? <em>Kunci singkat:</em> $3/5 = 60{,}0\%$; lengkapi $2$ kategori tersisa sebelum analisis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan audit finansial atau struktur hukum korporasi.</p>
@@ -942,7 +942,7 @@
   <p>Aturan penjadwalan: wawancarai saksi secara individu sedini mungkin, mulai dari saksi dengan risiko paparan atau cedera ringan yang sudah stabil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua saksi yang menyaksikan kejatuhan palet dijadwalkan di ruang berbeda pada slot $09{,}00$ dan $09{,}45$ tanpa menunggu di ruangan yang sama.</p>
+  <p>Dua saksi yang menyaksikan kejatuhan palet dijadwalkan di ruang berbeda pada slot $09{,}00$ dan $09{,}45$ tanpa menunggu di ruangan yang sama. <em>Latihan pembaca:</em> Ada $3$ saksi langsung yang masing-masing dijadwalkan wawancara $35$ menit dengan jeda $10$ menit. Berapa total waktu jadwal? <em>Kunci singkat:</em> $3\times 35 + 2\times 10 = 125$ menit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup tata cara interogasi penegak hukum atau pembacaan hak pidana.</p>
@@ -974,7 +974,7 @@
   <p>Proporsi waktu ideal: $15\%$ pembukaan, $45\%$ narasi bebas, $30\%$ klarifikasi, $10\%$ penutupan dan rangkuman bersama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam wawancara $40$ menit, sekitar $18$ menit diberikan penuh kepada saksi untuk bercerita tanpa disela oleh penyelidik.</p>
+  <p>Dalam wawancara $40$ menit, sekitar $18$ menit diberikan penuh kepada saksi untuk bercerita tanpa disela oleh penyelidik. <em>Latihan pembaca:</em> Dalam sesi wawancara $30$ menit, alokasikan menit ideal untuk porsi narasi bebas ($45\%$). <em>Kunci singkat:</em> $0{,}45\times 30 = 13{,}5$ menit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan asesmen psikologis klinis pascatrauma.</p>
@@ -1006,7 +1006,7 @@
   <p>Uji kalimat netral: hapus kata sifat evaluatif (ceroboh, terburu-buru, lupa) dan ganti pertanyaan ya/tidak dengan kalimat terbuka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Alih-alih bertanya apakah alarm tidak terdengar, tanyakan suara apa saja yang terdengar di area saat mendekati konveyor.</p>
+  <p>Alih-alih bertanya apakah alarm tidak terdengar, tanyakan suara apa saja yang terdengar di area saat mendekati konveyor. <em>Latihan pembaca:</em> Dari $10$ pertanyaan draf pewawancara, $3$ berupa pertanyaan ya/tidak tertutup. Berapa persen proporsi pertanyaan terbuka? <em>Kunci singkat:</em> $(7/10)\times 100\% = 70{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk wawancara internal keselamatan kerja.</p>
@@ -1038,7 +1038,7 @@
   <p>Klasifikasi sumber informasi saksi: $(L)$ dilihat langsung, $(D)$ didengar langsung, $(I)$ informasi sekunder dari orang lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saksi A melihat percikan dari sisi kanan, sedangkan Saksi B hanya mendengar bunyi letupan dari balik rak. Keduanya akurat menurut posisi masing-masing.</p>
+  <p>Saksi A melihat percikan dari sisi kanan, sedangkan Saksi B hanya mendengar bunyi letupan dari balik rak. Keduanya akurat menurut posisi masing-masing. <em>Latihan pembaca:</em> Saksi memberikan $9$ butir fakta: $5$ dilihat langsung ($L$), $2$ didengar ($D$), dan $2$ kabar sekunder ($I$). Hitung persen bukti langsung ($L+D$). <em>Kunci singkat:</em> $(7/9)\times 100\% = 77{,}8\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji kebohongan atau metode pemeriksaan saksi di persidangan.</p>
@@ -1070,7 +1070,7 @@
   <p>Aturan henti sementara: bila saksi terlihat terguncang atau kesulitan merangkai fakta dasar, hentikan wawancara dan jadwalkan ulang minimal $24$ jam setelah evaluasi kesiapan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah insiden jatuhnya muatan berat di dekat rekan kerja, wawancara lanjutan ditunda keesokan pagi setelah petugas medis memastikan kondisi saksi stabil.</p>
+  <p>Setelah insiden jatuhnya muatan berat di dekat rekan kerja, wawancara lanjutan ditunda keesokan pagi setelah petugas medis memastikan kondisi saksi stabil. <em>Latihan pembaca:</em> Wawancara dihentikan karena saksi terguncang pada pukul $10{,}15$. Kapan jadwal paling cepat untuk evaluasi ulang ($+24$ jam)? <em>Kunci singkat:</em> Paling cepat keesokan hari pukul $10{,}15$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memberikan diagnosis atau terapi psikologis.</p>
@@ -1110,7 +1110,7 @@
   <p>Gunakan selang waktu relatif $t - \Delta t$ untuk kejadian sebelum kontak utama ($t = 0$) ketika jam absolut belum seragam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $t = -12$ menit izin kerja ditutup sementara; $t = -4$ menit alarm tekanan berbunyi; $t = 0$ kebocoran uap terjadi; $t = +2$ menit katup utama ditutup.</p>
+  <p>Pada $t = -12$ menit izin kerja ditutup sementara; $t = -4$ menit alarm tekanan berbunyi; $t = 0$ kebocoran uap terjadi; $t = +2$ menit katup utama ditutup. <em>Latihan pembaca:</em> Peristiwa puncak terjadi pukul $15{,}20$ ($t=0$). Nyatakan waktu alarm pada $15{,}14$ dalam notasi waktu relatif. <em>Kunci singkat:</em> $t = -6$ menit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada kronologi operasional K3, bukan simulasi dinamika fluida transien.</p>
@@ -1142,7 +1142,7 @@
   <p>Uji batas awal: berhenti mundur ketika kondisi sebelum titik tersebut tidak mengubah peluang terjadinya rangkaian kejadian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika katup yang bocor baru dipasang $3$ hari sebelumnya oleh kontraktor, garis waktu dimulai sejak rapat serah-terima pekerjaan pemasangan katup tersebut.</p>
+  <p>Jika katup yang bocor baru dipasang $3$ hari sebelumnya oleh kontraktor, garis waktu dimulai sejak rapat serah-terima pekerjaan pemasangan katup tersebut. <em>Latihan pembaca:</em> Modifikasi katup dilakukan $5$ hari ($120$ jam) sebelum insiden. Berapa panjang jendela kronologi bila mundur hingga pemasangan? <em>Kunci singkat:</em> $120$ jam ($5$ hari).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Riwayat metalurgi tahunan pipa berada di ranah teknis Buku 13.</p>
@@ -1174,7 +1174,7 @@
   <p>Format kalimat setiap kartu peristiwa: <em>[Aktor/Alat] + [Aksi Spesifik] + [Objek]</em> pada waktu $t_i$, hindari kata sifat penilai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tulis Teknisi membuka keran bypass B2 sebagai peristiwa dan Label identifikasi keran B2 pudar sebagai kondisi pendukung di atasnya.</p>
+  <p>Tulis Teknisi membuka keran bypass B2 sebagai peristiwa dan Label identifikasi keran B2 pudar sebagai kondisi pendukung di atasnya. <em>Latihan pembaca:</em> Bila tersedia $14$ kartu kronologi dan $3$ di antaranya berisi opini penilai, berapa kartu fakta murni yang sudah siap pakai? <em>Kunci singkat:</em> $14 - 3 = 11$ kartu ($78{,}6\%$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak sama dengan pohon sebab akhir yang memiliki logika uji kausalitas (Bab 13).</p>
@@ -1206,7 +1206,7 @@
   <p>Uji kewajaran waktu-jarak: periksa apakah $v = d / \Delta t$ realistis untuk pergerakan manusia atau peralatan di area tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saksi menyebut ia berjalan $90\text{ m}$ dalam $15$ detik ($v = 6\text{ m/dtk}$). Kecepatan itu tidak wajar untuk jalan kaki normal ($1{,}2\text{--}1{,}5\text{ m/dtk}$), sehingga jam diverifikasi ulang.</p>
+  <p>Saksi menyebut ia berjalan $90\text{ m}$ dalam $15$ detik ($v = 6\text{ m/dtk}$). Kecepatan itu tidak wajar untuk jalan kaki normal ($1{,}2\text{--}1{,}5\text{ m/dtk}$), sehingga jam diverifikasi ulang. <em>Latihan pembaca:</em> Saksi menyatakan menempuh $60\text{ m}$ dalam $12$ detik. Hitung kecepatan $v = d/\Delta t$ dan nilai kewajarannya untuk jalan kaki. <em>Kunci singkat:</em> $v = 60/12 = 5{,}0\text{ m/dtk}$; terlalu cepat untuk jalan kaki normal ($1{,}2\text{--}1{,}5\text{ m/dtk}$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya menguji konsistensi dasar kinematika untuk verifikasi fakta K3.</p>
@@ -1238,7 +1238,7 @@
   <p>Ambang kesiapan analisis: seluruh kartu utama memiliki minimal $1$ rujukan bukti terverifikasi dan $0$ kontradiksi waktu besar yang belum ditandai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tim memeriksa $18$ kartu kronologi; $17$ kartu sudah berbukti ganda dan $1$ kartu minor diberi catatan keterbatasan data sebelum lanjut ke lokakarya ICAM.</p>
+  <p>Tim memeriksa $18$ kartu kronologi; $17$ kartu sudah berbukti ganda dan $1$ kartu minor diberi catatan keterbatasan data sebelum lanjut ke lokakarya ICAM. <em>Latihan pembaca:</em> Dari $20$ kartu utama kronologi, $18$ berbukti ganda dan $2$ masih bertanda celah bukti. Berapa persen kesiapan bukti ganda? <em>Kunci singkat:</em> $(18/20)\times 100\% = 90{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukan pengesahan laporan akhir manajemen.</p>
@@ -1278,7 +1278,7 @@
   <p>Alur ICAM 5 fase: Data PEEPO $\rightarrow$ Kronologi $\rightarrow$ Klasifikasi 4 kategori faktor $\rightarrow$ Bagan ICAM $\rightarrow$ Rekomendasi tindakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di sebuah pabrik perakitan, penggunaan ICAM membantu tim menemukan bahwa $4$ insiden serupa berakar pada perubahan prosedur lembur tanpa tinjauan risiko.</p>
+  <p>Di sebuah pabrik perakitan, penggunaan ICAM membantu tim menemukan bahwa $4$ insiden serupa berakar pada perubahan prosedur lembur tanpa tinjauan risiko. <em>Latihan pembaca:</em> Tim membutuhkan $5$ fase ICAM dengan alokasi hari $[2, 1, 2, 1, 2]$. Berapa total durasi lokakarya? <em>Kunci singkat:</em> $2+1+2+1+2 = 8$ hari.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menggunakan ICAM sebagai metodologi pengantar; tidak menggantikan alat 5 Why/fishbone (Buku 12).</p>
@@ -1310,7 +1310,7 @@
   <p>Urutan klasifikasi: bergerak dari kanan (dampak &amp; pertahanan yang gagal) ke kiri (tindakan $\rightarrow$ kondisi tugas/lingkungan $\rightarrow$ faktor organisasi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketiadaan penutup mata pisau (Pertahanan gagal), tangan masuk saat mesin berjalan (Tindakan individu), alat pendorong rusak (Kondisi tugas), anggaran suku cadang ditunda (Organisasi).</p>
+  <p>Ketiadaan penutup mata pisau (Pertahanan gagal), tangan masuk saat mesin berjalan (Tindakan individu), alat pendorong rusak (Kondisi tugas), anggaran suku cadang ditunda (Organisasi). <em>Latihan pembaca:</em> Dari $12$ faktor kontributor, $3$ pertahanan, $4$ tindakan, $3$ kondisi tugas, dan $2$ organisasi. Hitung persentase faktor laten (tugas+organisasi). <em>Kunci singkat:</em> $(5/12)\times 100\% = 41{,}7\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rincian tiap lapisan akan diuraikan penuh di Bab 9 hingga Bab 12.</p>
@@ -1342,7 +1342,7 @@
   <p>Uji sistemik: tanyakan apakah kondisi serupa juga dapat ditemukan pada lini kerja lain di bawah kebijakan manajemen yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketiadaan pelatihan operator untuk $1$ pekerja baru bersifat lokal; ketiadaan modul pelatihan bagi seluruh pekerja kontrak merupakan faktor organisasi.</p>
+  <p>Ketiadaan pelatihan operator untuk $1$ pekerja baru bersifat lokal; ketiadaan modul pelatihan bagi seluruh pekerja kontrak merupakan faktor organisasi. <em>Latihan pembaca:</em> Suatu celah prosedur ditemukan di $3$ dari $4$ lini produksi sejenis. Berapa persen sebaran sistemiknya? <em>Kunci singkat:</em> $(3/4)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menilai struktur kepemilikan perusahaan atau strategi bisnis makro.</p>
@@ -1374,7 +1374,7 @@
   <p>Pola tulis: <em>[Objek/Sistem] + [Kondisi/Kekurangan Terukur]</em> + rujukan kode bukti <code>[PEEPO-XX]</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tulis Serah-terima shift malam tidak mencatat status katup B2 yang masih setengah terbuka [P-04], alih-alih kalimat samar komunikasi buruk.</p>
+  <p>Tulis Serah-terima shift malam tidak mencatat status katup B2 yang masih setengah terbuka [P-04], alih-alih kalimat samar komunikasi buruk. <em>Latihan pembaca:</em> Dari $15$ kartu temuan, $12$ sudah memiliki kode bukti PEEPO. Berapa persen keterlacakan kartu saat ini? <em>Kunci singkat:</em> $(12/15)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menyertakan rumor atau opini tanpa sumber bukti.</p>
@@ -1406,7 +1406,7 @@
   <p>Rasio cakupan temuan: $K_{cakupan} = (N_{faktor\,tertangan} / N_{faktor\,kritis}) \times 100\%$; target wajib adalah $100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $8$ faktor kritis pada bagan ICAM ($3$ pertahanan, $2$ kondisi tugas, $3$ organisasi), minimal $8$ paket kontrol terikat harus dirancang.</p>
+  <p>Dari $8$ faktor kritis pada bagan ICAM ($3$ pertahanan, $2$ kondisi tugas, $3$ organisasi), minimal $8$ paket kontrol terikat harus dirancang. <em>Latihan pembaca:</em> Terdapat $6$ faktor kritis di bagan ICAM dan $4$ sudah memiliki tindakan kontrol terikat. Hitung $K_{cakupan}$. <em>Kunci singkat:</em> $(4/6)\times 100\% = 66{,}7\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rincian penyusunan CAPA dibahas tuntas pada Bab 14.</p>
@@ -1438,7 +1438,7 @@
   <p>Aturan efisiensi: insiden tingkat minimal–rendah cukup memakai analisis terstruktur singkat; tingkat sedang–tinggi memakai lokakarya ICAM penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Luka gores kertas di kantor tidak membutuhkan lokakarya ICAM $6$ orang, sedangkan insiden hampir tertimpa beban crane $3$ ton wajib memakai ICAM penuh.</p>
+  <p>Luka gores kertas di kantor tidak membutuhkan lokakarya ICAM $6$ orang, sedangkan insiden hampir tertimpa beban crane $3$ ton wajib memakai ICAM penuh. <em>Latihan pembaca:</em> Dalam setahun terjadi $14$ insiden minimal-rendah dan $4$ insiden sedang-tinggi. Berapa kasus yang wajib memakai ICAM penuh? <em>Kunci singkat:</em> $4$ kasus ($22{,}2\%$ dari total $18$ kejadian).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan detail 5 Why dan diagram tulang ikan ada di <strong>Buku 12</strong>.</p>
@@ -1478,7 +1478,7 @@
   <p>Peluang lolos sederhana (ilustrasi independen): bila tiga pertahanan masing-masing berpeluang gagal $p_1, p_2, p_3$, maka $P_g = p_1 \cdot p_2 \cdot p_3$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan tiga lapisan independen berpeluang gagal $0{,}10$ tiap lapis, $P_g = 0{,}10^3 = 0{,}001$ ($0{,}1\%$). Jika satu lapisan dilepas, peluang gagal naik menjadi $1{,}0\%$.</p>
+  <p>Dengan tiga lapisan independen berpeluang gagal $0{,}10$ tiap lapis, $P_g = 0{,}10^3 = 0{,}001$ ($0{,}1\%$). Jika satu lapisan dilepas, peluang gagal naik menjadi $1{,}0\%$. <em>Latihan pembaca:</em> Tiga pertahanan independen memiliki peluang gagal masing-masing $0{,}20$, $0{,}10$, dan $0{,}10$. Hitung peluang kegagalan bersama $P_g$. <em>Kunci singkat:</em> $P_g = 0{,}20\times 0{,}10\times 0{,}10 = 0{,}002$ ($0{,}2\%$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model perkalian independen hanya ilustrasi konseptual dan tidak menghitung kegagalan sebab bersama.</p>
@@ -1510,7 +1510,7 @@
   <p>Catat tiap baris audit pertahanan dengan status biner <code>[GAGAL]</code> atau <code>[ABSEN]</code> serta tingkat keterandalannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Alarm mundur forklift yang kabelnya putus berstatus <em>gagal</em>; jalur pejalan kaki terpisah yang memang tidak pernah dibuat di gudang berstatus <em>absen</em>.</p>
+  <p>Alarm mundur forklift yang kabelnya putus berstatus <em>gagal</em>; jalur pejalan kaki terpisah yang memang tidak pernah dibuat di gudang berstatus <em>absen</em>. <em>Latihan pembaca:</em> Audit mengidentifikasi $8$ pertahanan bermasalah: $5$ berstatus gagal berfungsi dan $3$ absen. Hitung persen pertahanan yang absen sejak awal. <em>Kunci singkat:</em> $(3/8)\times 100\% = 37{,}5\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis fisika kerusakan sensor berada di luar lingkup buku ini.</p>
@@ -1542,7 +1542,7 @@
   <p>Model lintasan risiko: bahaya menembus seluruh lapisan ketika lubang aktif dan kondisi laten sejajar pada waktu yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelindung motor dilepas untuk pembersihan (kegagalan aktif) bertemu kebijakan tanpa izin pelepasan pengaman dan jadwal inspeksi kosong (kondisi laten).</p>
+  <p>Pelindung motor dilepas untuk pembersihan (kegagalan aktif) bertemu kebijakan tanpa izin pelepasan pengaman dan jadwal inspeksi kosong (kondisi laten). <em>Latihan pembaca:</em> Dalam model lapisan, terdapat $2$ kegagalan aktif di titik kerja dan $4$ kondisi laten di sistem. Berapa rasio laten terhadap aktif? <em>Kunci singkat:</em> $4/2 = 2{,}0$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan mendalam tentang kategori tindakan dibahas di Bab 10.</p>
@@ -1574,7 +1574,7 @@
   <p>Rasio keefektifan lapisan $E_{lap} = N_{berhasil\,menahan} / N_{total\,terpicu}$ selama pemeriksaan rangkaian insiden.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kebocoran bahan kimia, dari $4$ lapisan perlindungan, sensor darurat dan pancuran mata bekerja baik ($2$ berhasil), sedangkan ventilasi dan prosedur isolasi gagal ($2$ gagal).</p>
+  <p>Pada kebocoran bahan kimia, dari $4$ lapisan perlindungan, sensor darurat dan pancuran mata bekerja baik ($2$ berhasil), sedangkan ventilasi dan prosedur isolasi gagal ($2$ gagal), sehingga $E_{lap} = 2/4 = 0{,}50$ ($50\%$). <em>Latihan pembaca:</em> Pada peristiwa lain, $3$ dari $5$ lapisan pertahanan berhasil menahan dampak lebih berat. Hitung nilai $E_{lap}$. <em>Kunci singkat:</em> $E_{lap} = 3/5 = 0{,}60$ ($60{,}0\%$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada evaluasi kualitatif dan penghitungan sederhana, bukan uji keandalan SIL.</p>
@@ -1606,7 +1606,7 @@
   <p>Skor kekuatan kontrol internal ($1\text{--}5$): Eliminasi $=5$, Substitusi $=4$, Rekayasa $=3$, Administratif $=2$, APD $=1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengganti pembersihan manual silinder berputar dengan alat pengikis berpegangan panjang bernilai $3$ (rekayasa), lebih kuat dibanding stiker peringatan bernilai $2$.</p>
+  <p>Mengganti pembersihan manual silinder berputar dengan alat pengikis berpegangan panjang bernilai $3$ (rekayasa), lebih kuat dibanding stiker peringatan bernilai $2$. <em>Latihan pembaca:</em> Dari $5$ usulan kontrol baru, $1$ eliminasi (skor $5$), $2$ rekayasa (skor $3$), dan $2$ administratif (skor $2$). Hitung rata-rata skor kekuatan kontrol. <em>Kunci singkat:</em> $(5+6+4)/5 = 3{,}0$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menjadi pengantar bagi prioritas CAPA yang dirinci di Bab 14.</p>
@@ -1644,7 +1644,7 @@
   <p>Uji awal niat: jika rencana kerja pekerja sudah benar tetapi eksekusinya meleset $\rightarrow$ slip atau lapse.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Operator bermaksud menekan sakelar hijau Pompa A tetapi menekan sakelar hijau Pompa B yang bersebelahan dan tak diberi pemisah warna (slip).</p>
+  <p>Operator bermaksud menekan sakelar hijau Pompa A tetapi menekan sakelar hijau Pompa B yang bersebelahan dan tak diberi pemisah warna (slip). <em>Latihan pembaca:</em> Dari $20$ kekeliruan yang dianalisis, $12$ berupa slip/lapse dan $8$ berupa mistake. Berapa persen kegagalan eksekusi? <em>Kunci singkat:</em> $(12/20)\times 100\% = 60{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas neuropsikologi klinis gangguan memori.</p>
@@ -1676,7 +1676,7 @@
   <p>Pohon klasifikasi singkat: Niat tepat? (Tidak $\rightarrow$ cek aturan tersedia? Ya = rule-based mistake; Tidak = knowledge-based mistake).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Teknisi mengira bunyi alarm tekanan tinggi disebabkan sensor rusak seperti minggu lalu, lalu menutup alarm tanpa membuang tekanan aktual.</p>
+  <p>Teknisi mengira bunyi alarm tekanan tinggi disebabkan sensor rusak seperti minggu lalu, lalu menutup alarm tanpa membuang tekanan aktual. <em>Latihan pembaca:</em> Dalam $10$ kejadian mistake, $7$ merupakan rule-based dan $3$ knowledge-based. Berapa persen kasus yang dipicu situasi baru tanpa SOP? <em>Kunci singkat:</em> $(3/10)\times 100\% = 30{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengkaji desain antarmuka SCADA tingkat lanjut.</p>
@@ -1708,7 +1708,7 @@
   <p>Hitung rasio deviasi teramati $r_{dev} = N_{langkah\,dilewati} / N_{langkah\,total}$ pada observasi tugas sejenis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $12$ pengamatan pembersihan mesin, $9$ kali pekerja melewatkan penguncian katup karena gembok hanya tersedia $2$ unit ($r_{dev} = 75\%$).</p>
+  <p>Dari $12$ pengamatan pembersihan mesin, $9$ kali pekerja melewatkan penguncian katup karena gembok hanya tersedia $2$ unit ($r_{dev} = 75\%$). <em>Latihan pembaca:</em> Observasi $15$ siklus kerja mencatat $6$ kali pekerja melewati penguncian katup. Hitung rasio deviasi $r_{dev}$. <em>Kunci singkat:</em> $r_{dev} = (6/15)\times 100\% = 40{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sabotase kriminal berada di luar cakupan buku dan diserahkan ke penegak hukum.</p>
@@ -1740,7 +1740,7 @@
   <p>Protokol komunikasi 3 arah: Pengirim menyatakan pesan $\rightarrow$ Penerima mengulang angka/lokasi $\rightarrow$ Pengirim mengonfirmasi tepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pesan matikan jalur tiga terdengar sebagai jalur lima di area bising $88\text{ dB}$; tanpa konfirmasi balik, jalur aktif terhenti mendadak.</p>
+  <p>Pesan matikan jalur tiga terdengar sebagai jalur lima di area bising $88\text{ dB}$; tanpa konfirmasi balik, jalur aktif terhenti mendadak. <em>Latihan pembaca:</em> Dalam $25$ perintah kerja radio, hanya $20$ yang dikonfirmasi balik (read-back). Hitung persentase kepatuhan komunikasi 3 arah. <em>Kunci singkat:</em> $(20/25)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas protokol radio penerbangan atau maritim.</p>
@@ -1772,7 +1772,7 @@
   <p>Alur 3 pertanyaan: (1) Niat merusak? (2) Sengaja abaikan risiko tanpa tekanan sistem? (3) Rekan setara mungkin bertindak sama?</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila jawaban pertanyaan 1 dan 2 adalah tidak dan pertanyaan 3 adalah ya, respons diarahkan ke perbaikan sistem kerja, bukan sanksi individu.</p>
+  <p>Bila jawaban pertanyaan 1 dan 2 adalah tidak dan pertanyaan 3 adalah ya, respons diarahkan ke perbaikan sistem kerja, bukan sanksi individu. <em>Latihan pembaca:</em> Dari $10$ kasus deviasi, $8$ lolos uji substitusi karena tekanan sistem yang sama. Berapa kasus yang diarahkan ke perbaikan sistem? <em>Kunci singkat:</em> $8$ kasus ($80{,}0\%$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Keputusan ketenagakerjaan akhir berada di kewenangan HR dan manajemen.</p>
@@ -1812,7 +1812,7 @@
   <p>Frekuensi interupsi $I_f = N_{interupsi} / T_{tugas}$ (kejadian per jam) selama rekonstruksi kondisi sebelum insiden.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat mengunci isolasi listrik selama $30$ menit, teknisi menerima $6$ panggilan radio ($I_f = 12$ interupsi/jam), meningkatkan risiko langkah terlewat.</p>
+  <p>Saat mengunci isolasi listrik selama $30$ menit, teknisi menerima $6$ panggilan radio ($I_f = 12$ interupsi/jam), meningkatkan risiko langkah terlewat. <em>Latihan pembaca:</em> Operator mendapat $5$ interupsi selama tugas kritis berdurasi $25$ menit ($0{,}417$ jam). Hitung frekuensi interupsi $I_f$ per jam. <em>Kunci singkat:</em> $I_f = 5/(25/60) = 12{,}0$ interupsi/jam.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengukuran EEG atau ergonomi kognitif laboratorium.</p>
@@ -1844,7 +1844,7 @@
   <p>Selisih jam istirahat antar shift $\Delta t_{rest} = t_{mulai\,baru} - t_{selesai\,lama}$ dibanding batas minimum kebijakan pabrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pekerja pulang pukul $23{,}00$ lalu masuk kembali pukul $07{,}00$ sehingga $\Delta t_{rest} = 8$ jam, di bawah standar pemulihan $11$ jam.</p>
+  <p>Pekerja pulang pukul $23{,}00$ lalu masuk kembali pukul $07{,}00$ sehingga $\Delta t_{rest} = 8$ jam, di bawah standar pemulihan $11$ jam. <em>Latihan pembaca:</em> Shift malam selesai pukul $06{,}00$ dan pekerja dipanggil kembali pukul $15{,}00$. Hitung $\Delta t_{rest}$ dan selisihnya terhadap standar $11$ jam. <em>Kunci singkat:</em> $\Delta t_{rest} = 9$ jam; kurang $2$ jam dari standar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendiagnosis gangguan tidur medis seperti sleep apnea.</p>
@@ -1876,7 +1876,7 @@
   <p>Selisih keterdengaran $\Delta L = L_{alarm} - L_{latar}$, idealnya bernilai positif jelas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Area kompresor memiliki $L_{latar} = 89\text{ dBA}$ sementara alarm lokal $86\text{ dBA}$ ($\Delta L = -3\text{ dBA}$), sehingga peringatan tenggelam.</p>
+  <p>Area kompresor memiliki $L_{latar} = 89\text{ dBA}$ sementara alarm lokal $86\text{ dBA}$ ($\Delta L = -3\text{ dBA}$), sehingga peringatan tenggelam. <em>Latihan pembaca:</em> Kebisingan ruang mesin $92\text{ dBA}$ dan alarm lokal $88\text{ dBA}$. Hitung $\Delta L$ dan nilai keterdengarannya. <em>Kunci singkat:</em> $\Delta L = 88 - 92 = -4\text{ dBA}$ (alarm tertutup bising latar).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rancangan pencahayaan dan ergonomi detail mengacu pada buku ergonomi terpisah.</p>
@@ -1908,7 +1908,7 @@
   <p>Checklist keterpakaian titik kerja: (1) Terlihat jelas; (2) Tak ambigu; (3) Sesuai urutan gerak; (4) Memakai satuan seragam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua tuas hidrolik berjarak $10\text{ cm}$ berwarna sama tanpa label arah buka/tutup menyebabkan kesalahan gerak saat ruang berdebu.</p>
+  <p>Dua tuas hidrolik berjarak $10\text{ cm}$ berwarna sama tanpa label arah buka/tutup menyebabkan kesalahan gerak saat ruang berdebu. <em>Latihan pembaca:</em> Dari $16$ label katup yang diperiksa, $4$ pudar atau tak terbaca jelas. Berapa persen label yang masih memenuhi checklist? <em>Kunci singkat:</em> $(12/16)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemrograman HMI atau standar desain grafis komersial.</p>
@@ -1940,7 +1940,7 @@
   <p>Lama kondisi tak standar berlangsung $T_{laten}$ (hari/pekan) sejak penyimpangan pertama hingga insiden terjadi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penutup samping mesin hilang selama $45$ hari ($T_{laten} = 45$ hari) tanpa henti operasi sementara hingga akhirnya terjadi kontak lengan pekerja.</p>
+  <p>Penutup samping mesin hilang selama $45$ hari ($T_{laten} = 45$ hari) tanpa henti operasi sementara hingga akhirnya terjadi kontak lengan pekerja. <em>Latihan pembaca:</em> Pengaman samping mesin dilaporkan rusak $12$ Maret dan insiden terjadi $11$ April ($30$ hari kemudian). Berapa lama $T_{laten}$? <em>Kunci singkat:</em> $T_{laten} = 30$ hari.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menganalisis kebijakan rantai pasok global di luar pemeliharaan lokal.</p>
@@ -1980,7 +1980,7 @@
   <p>Rasio pemenuhan perintah kerja keselamatan: $R_{WO} = WO_{selesai\,tepat\,waktu} / WO_{K3\,jatuh\,tempo} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $20$ perintah kerja perbaikan pengaman bulan lalu, hanya $9$ yang selesai tepat waktu ($R_{WO} = 45\%$), menunjukkan penumpukan risiko laten.</p>
+  <p>Dari $20$ perintah kerja perbaikan pengaman bulan lalu, hanya $9$ yang selesai tepat waktu ($R_{WO} = 45\%$), menunjukkan penumpukan risiko laten. <em>Latihan pembaca:</em> Dari $25$ perintah kerja K3 jatuh tempo, $15$ tuntas tepat waktu. Hitung rasio $R_{WO}$. <em>Kunci singkat:</em> $R_{WO} = (15/25)\times 100\% = 60{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas laporan laba rugi atau tata kelola keuangan korporasi.</p>
@@ -2012,13 +2012,13 @@
   <p>Rasio pekerja terverifikasi di area berisiko: $K_{area} = N_{lulus\,praktik} / N_{total\,bertugas} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $8$ teknisi kontraktor di area panas, $5$ memiliki sertifikat praktik sah sedangkan $3$ hanya ikut induksi slide ($K_{area} = 62{,}5\%$).</p>
+  <p>Dari $8$ teknisi kontraktor di area panas, $5$ memiliki sertifikat praktik sah sedangkan $3$ hanya ikut induksi slide ($K_{area} = 62{,}5\%$). <em>Latihan pembaca:</em> Di zona pengelasan terdapat $12$ pekerja kontraktor; $9$ lulus uji praktik. Hitung $K_{area}$. <em>Kunci singkat:</em> $K_{area} = (9/12)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang silabus pelatihan teknis spesifik mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi evaluasi prosedur perubahan operasional di subbab berikut. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+  <p>Melengkapi evaluasi prosedur perubahan operasional di subbab berikut. <em>Sumber:</em> ISO 45001:2018, Klausul 7.2 (Kompetensi) dan Klausul 8.1.4.2 (Kontraktor).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap tanda tangan daftar hadir induksi otomatis membuktikan kompetensi keselamatan.</p>
@@ -2044,7 +2044,7 @@
   <p>Audit perubahan: hitung persentase perubahan aktif yang memiliki catatan penilaian risiko tertulis sebelum implementasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kecepatan konveyor dinaikkan dari $18\text{ m/mnt}$ menjadi $24\text{ m/mnt}$ ($+33{,}3\%$) tanpa kajian jarak henti darurat dan tanpa MOC.</p>
+  <p>Kecepatan konveyor dinaikkan dari $18\text{ m/mnt}$ menjadi $24\text{ m/mnt}$ ($+33{,}3\%$) tanpa kajian jarak henti darurat dan tanpa MOC. <em>Latihan pembaca:</em> Laju lini ditingkatkan dari $20$ menjadi $25$ unit/menit tanpa kajian MOC. Hitung persentase kenaikan kecepatan. <em>Kunci singkat:</em> $((25-20)/20)\times 100\% = 25{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas manajemen perubahan perangkat lunak TI.</p>
@@ -2076,7 +2076,7 @@
   <p>Rata-rata usia temuan audit terbuka: $A_{avg} = (\sum \text{hari terbuka}) / N_{temuan\,terbuka}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebanyak $10$ temuan inspeksi pengaman lantai memiliki rata-rata usia terbuka $74$ hari tanpa penanggung jawab eksekusi jelas.</p>
+  <p>Sebanyak $10$ temuan inspeksi pengaman lantai memiliki rata-rata usia terbuka $74$ hari tanpa penanggung jawab eksekusi jelas. <em>Latihan pembaca:</em> Empat temuan audit terbuka berumur $30$, $45$, $60$, dan $85$ hari. Hitung rata-rata usia temuan $A_{avg}$. <em>Kunci singkat:</em> $A_{avg} = (30+45+60+85)/4 = 55{,}0$ hari.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada alur komunikasi keselamatan internal pabrik.</p>
@@ -2108,7 +2108,7 @@
   <p>Format kalimat: <em>[Proses Manajemen] + [Celah Spesifik Terbukti] + [Dampak ke Kondisi Kerja]</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tulis Proses MOC tidak mencakup perubahan kecepatan konveyor sehingga penyesuaian $+33{,}3\%$ berjalan tanpa uji jarak henti.</p>
+  <p>Tulis Proses MOC tidak mencakup perubahan kecepatan konveyor sehingga penyesuaian $+33{,}3\%$ berjalan tanpa uji jarak henti. <em>Latihan pembaca:</em> Dari $8$ rumusan faktor organisasi, $6$ menunjuk proses manajemen spesifik dan $2$ masih bernada umum. Berapa persen yang siap ditindaklanjuti? <em>Kunci singkat:</em> $(6/8)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup seluruh 4 kategori ICAM sebelum masuk ke pemodelan kausalitas Bab 13.</p>
@@ -2148,7 +2148,7 @@
   <p>Notasi gerbang logika sederhana: <code>DAN</code> bila seluruh sebab wajib hadir bersama, <code>ATAU</code> bila salah satu saja cukup memicu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cedera semburan uap terjadi akibat gerbang <code>DAN</code>: katup bocor, pekerja berada di lintasan semburan, dan pelindung flensa absen.</p>
+  <p>Cedera semburan uap terjadi akibat gerbang <code>DAN</code>: katup bocor, pekerja berada di lintasan semburan, dan pelindung flensa absen. <em>Latihan pembaca:</em> Sebuah simpul puncak memiliki $3$ cabang syarat pada gerbang DAN. Jika $1$ syarat dicegah permanen, berapa peluang simpul puncak terjadi lewat jalur itu? <em>Kunci singkat:</em> Nol, karena gerbang DAN menuntut seluruh syarat hadir bersama.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan perhitungan probabilitas kuantitatif Fault Tree Analysis (FTA) lanjutan.</p>
@@ -2180,7 +2180,7 @@
   <p>Uji panah kausalitas: baca setiap sambungan sebagai kalimat Karena $X$ terjadi, maka $Y$ terjadi tanpa kata hilang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jangan hubungkan langsung jadwal padat $\rightarrow$ terjepit; sisipkan simpul perantara penguncian mesin dilewati dan sakelar interlock nonaktif.</p>
+  <p>Jangan hubungkan langsung jadwal padat $\rightarrow$ terjepit; sisipkan simpul perantara penguncian mesin dilewati dan sakelar interlock nonaktif. <em>Latihan pembaca:</em> Dari $10$ panah kausalitas pada draf pohon, $2$ masih melompati tahap perantara fisik. Berapa persen sambungan yang sudah valid? <em>Kunci singkat:</em> $(8/10)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan diagram tulang ikan dasar (Buku 12).</p>
@@ -2212,7 +2212,7 @@
   <p>Jika $X$ tidak ada dan $Y$ tetap terjadi, maka $X$ bukan sebab perlu tunggal. Bila $\{X_1, X_2\}$ hadir namun $Y$ belum tentu terjadi, tambahkan syarat $X_3$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Oli di lantai tidak otomatis menjatuhkan orang; dibutuhkan syarat tambahan yaitu jalur dilalui pekerja dan daya cengkeram sepatu rendah.</p>
+  <p>Oli di lantai tidak otomatis menjatuhkan orang; dibutuhkan syarat tambahan yaitu jalur dilalui pekerja dan daya cengkeram sepatu rendah. <em>Latihan pembaca:</em> Bila $X$ terjadi pada $5$ kasus tanpa memicu $Y$, apakah $X$ merupakan sebab cukup tunggal bagi $Y$? <em>Kunci singkat:</em> Tidak, diperlukan syarat pendukung lain agar uji cukup terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Digunakan sebagai uji logika kualitatif dalam investigasi K3.</p>
@@ -2244,7 +2244,7 @@
   <p>Cek 3 kriteria titik henti: (1) Dalam kendali organisasi; (2) Dapat diberi tindakan terukur; (3) Perbaikannya menekan risiko di area lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Berhenti pada tidak ada jadwal inspeksi berkala penutup sabuk di CMMS sudah tepat karena dapat diperbaiki langsung oleh manajemen.</p>
+  <p>Berhenti pada tidak ada jadwal inspeksi berkala penutup sabuk di CMMS sudah tepat karena dapat diperbaiki langsung oleh manajemen. <em>Latihan pembaca:</em> Dari $9$ simpul ujung pohon sebab, $6$ berada dalam kendali perusahaan dan $3$ di luar kendali. Hitung proporsi simpul yang bisa diberi CAPA. <em>Kunci singkat:</em> $(6/9)\times 100\% = 66{,}7\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Simpul teknis metalurgi dirujuk ke laporan <strong>Buku 13</strong>.</p>
@@ -2276,7 +2276,7 @@
   <p>Batas keterbacaan visual: tampilkan $12\text{--}18$ simpul utama per halaman ringkasan; pindahkan sub-detail minor ke lampiran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $34$ simpul hasil diskusi, tim merangkum $15$ simpul kritis dengan $5$ akar berkode <code>R1</code>–<code>R5</code> untuk direktur pabrik.</p>
+  <p>Dari $34$ simpul hasil diskusi, tim merangkum $15$ simpul kritis dengan $5$ akar berkode <code>R1</code>–<code>R5</code> untuk direktur pabrik. <em>Latihan pembaca:</em> Diagram kerja berisi $30$ simpul diringkas menjadi $15$ simpul utama untuk manajemen. Berapa persen penyederhanaan visualnya? <em>Kunci singkat:</em> $((30-15)/30)\times 100\% = 50{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perangkat lunak CAD berbayar untuk penggambaran diagram.</p>
@@ -2316,7 +2316,7 @@
   <p>Setiap akar $R_i$ dipasangkan dengan: (1) Koreksi cepat $\le 48$ jam; (2) Tindakan sistemik permanen berdasar hierarki pengendalian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelindung sabuk hilang: hentikan mesin sementara (koreksi), pasang interlock pintu (korektif), dan audit $12$ konveyor lain (pencegahan).</p>
+  <p>Pelindung sabuk hilang: hentikan mesin sementara (koreksi), pasang interlock pintu (korektif), dan audit $12$ konveyor lain (pencegahan). <em>Latihan pembaca:</em> Untuk $4$ akar masalah, tim menyusun $4$ koreksi cepat dan $6$ tindakan korektif permanen. Berapa rata-rata tindakan permanen per akar? <em>Kunci singkat:</em> $6/4 = 1{,}5$ tindakan/akar.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup manajemen proyek konstruksi besar.</p>
@@ -2348,7 +2348,7 @@
   <p>Format baris CAPA: <code>[Kode Akar]</code> | <code>[Tindakan Konkret]</code> | <code>[Hierarki]</code> | <code>[PIC]</code> | <code>[Tenggat]</code> | <code>[Bukti]</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pasang $6$ lampu LED tahan debu di Lorong C hingga tingkat ukur $\ge 200$ lux oleh penanggung jawab Facility paling lambat 15 Januari.</p>
+  <p>Pasang $6$ lampu LED tahan debu di Lorong C hingga tingkat ukur $\ge 200$ lux oleh penanggung jawab Facility paling lambat 15 Januari. <em>Latihan pembaca:</em> Dari $10$ baris CAPA, $8$ sudah memiliki pemilik tunggal dan bukti penutupan terukur. Hitung persentase kepatuhan SMART. <em>Kunci singkat:</em> $(8/10)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengatur remunerasi atau sistem penilaian KPI individu HR.</p>
@@ -2380,7 +2380,7 @@
   <p>Utamakan level hierarki tinggi (Eliminasi/Substitusi/Rekayasa) untuk setiap risiko berpotensi tinggi sebelum mengandalkan APD.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pasang saluran drainase dan kisi anti-selip (Rekayasa) di jalur keluar kompresor alih-alih sekadar menambah rambu peringatan lantai licin.</p>
+  <p>Pasang saluran drainase dan kisi anti-selip (Rekayasa) di jalur keluar kompresor alih-alih sekadar menambah rambu peringatan lantai licin. <em>Latihan pembaca:</em> Dari $12$ CAPA terpilih, $9$ memakai kontrol rekayasa/substitusi dan $3$ administratif. Hitung porsi kontrol berdaya lindung tinggi. <em>Kunci singkat:</em> $(9/12)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis penganggaran modal (CapEx) rinci dibahas di disiplin manajemen proyek.</p>
@@ -2412,7 +2412,7 @@
   <p>Tingkat penutupan tepat waktu: $OTC = (N_{selesai\,\le\,tenggat} / N_{jatuh\,tempo}) \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $16$ tindakan CAPA jatuh tempo bulan ini, $12$ diverifikasi tepat waktu ($OTC = 75{,}0\%$) dan $4$ masuk eskalasi mingguan.</p>
+  <p>Dari $16$ tindakan CAPA jatuh tempo bulan ini, $12$ diverifikasi tepat waktu ($OTC = 75{,}0\%$) dan $4$ masuk eskalasi mingguan. <em>Latihan pembaca:</em> Pada kuartal ini $20$ CAPA jatuh tempo dan $17$ selesai tepat waktu. Hitung $OTC$. <em>Kunci singkat:</em> $OTC = (17/20)\times 100\% = 85{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mewajibkan perangkat lunak tertentu; spreadsheet terkontrol pun memadai.</p>
@@ -2444,7 +2444,7 @@
   <p>Checklist efektivitas: kontrol utuh dan aktif, tiada bahaya baru, operator paham cara pakai, dan nol pengulangan kejadian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Enam puluh hari setelah pemasangan interlock pintu, auditor memeriksa $5$ mesin pada shift malam untuk memastikan tidak ada sensor diganjal.</p>
+  <p>Enam puluh hari setelah pemasangan interlock pintu, auditor memeriksa $5$ mesin pada shift malam untuk memastikan tidak ada sensor diganjal. <em>Latihan pembaca:</em> Sebanyak $8$ dari $10$ kontrol lulus uji efektivitas $60$ hari. Berapa persen efektivitas bertahan dan berapa butir perlu penyesuaian? <em>Kunci singkat:</em> $80{,}0\%$ lulus; $2$ butir perlu penyesuaian.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup audit sertifikasi eksternal berkala.</p>
@@ -2482,7 +2482,7 @@
   <p>Batas akhir pelaporan Indonesia: $t_{batas} = t_{kejadian} + 48\text{ jam}$ ($2 \times 24$ jam).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kecelakaan terjadi Senin pukul $14{,}30$ WIB. Laporan tertulis wajib sudah disampaikan paling lambat Rabu pukul $14{,}30$ WIB.</p>
+  <p>Kecelakaan terjadi Senin pukul $14{,}30$ WIB. Laporan tertulis wajib sudah disampaikan paling lambat Rabu pukul $14{,}30$ WIB. <em>Latihan pembaca:</em> Kecelakaan kerja terjadi Jumat pukul $09{,}30$ WIB. Tentukan batas akhir pelaporan tertulis $2\times 24$ jam sesuai Permenaker 03/MEN/1998. <em>Kunci singkat:</em> Minggu pukul $09{,}30$ WIB ($48$ jam setelah kejadian).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembelaan hukum atau proses persidangan bila terjadi sengketa pidana.</p>
@@ -2514,7 +2514,7 @@
   <p>Ambang waktu OSHA: fatalitas $\le 8\text{ jam}$; rawat inap/amputasi/kehilangan mata $\le 24\text{ jam}$ sejak kejadian diketahui.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika amputasi jari akibat mesin pres diketahui pukul $08{,}00$, pemberitahuan wajib dilakukan paling lambat pukul $08{,}00$ keesokan harinya ($24$ jam).</p>
+  <p>Jika amputasi jari akibat mesin pres diketahui pukul $08{,}00$, pemberitahuan wajib dilakukan paling lambat pukul $08{,}00$ keesokan harinya ($24$ jam). <em>Latihan pembaca:</em> Kasus rawat inap pekerja diketahui pukul $16{,}00$. Kapan tenggat pelaporan cepat $24$ jam menurut acuan OSHA 29 CFR 1904.39? <em>Kunci singkat:</em> Keesokan hari pukul $16{,}00$ ($24$ jam).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku sebagai yurisdiksi AS atau acuan korporasi multinasional; tidak menggantikan regulasi Indonesia.</p>
@@ -2546,7 +2546,7 @@
   <p>Uji mutu 4 unsur: Apa yang terjadi, Di mana, Kapan, dan Apa tindakan pengamanan segera yang sudah diambil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Laporan awal mencantumkan luka sayat tangan kanan saat mengganti pisau pemotong pada Lini 2 pukul $09{,}15$, area telah diisolasi dan korban dirawat di klinik.</p>
+  <p>Laporan awal mencantumkan luka sayat tangan kanan saat mengganti pisau pemotong pada Lini 2 pukul $09{,}15$, area telah diisolasi dan korban dirawat di klinik. <em>Latihan pembaca:</em> Dari $4$ unsur wajib laporan awal, tim baru mengisi $3$ unsur. Berapa persen kelengkapan laporan? <em>Kunci singkat:</em> $(3/4)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memuat data diagnosis medis rahasia untuk distribusi luas.</p>
@@ -2578,7 +2578,7 @@
   <p>Indeks kelengkapan paket audit: $D_{siap} = N_{dokumen\,tersedia} / N_{dokumen\,wajib} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $10$ dokumen inti yang diminta pengawas, $10$ tersusun dalam satu map bernomor ($D_{siap} = 100\%$).</p>
+  <p>Dari $10$ dokumen inti yang diminta pengawas, $10$ tersusun dalam satu map bernomor ($D_{siap} = 100\%$). <em>Latihan pembaca:</em> Saat inspeksi, $9$ dari $12$ dokumen indeks tersedia rapi. Hitung indeks kesiapan $D_{siap}$. <em>Kunci singkat:</em> $D_{siap} = (9/12)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pendampingan litigasi oleh penasihat hukum.</p>
@@ -2610,7 +2610,7 @@
   <p>Dua tingkat dokumen: (1) Berkas master lengkap (akses terbatas K3/manajemen); (2) Lembar pelajaran 1 halaman (terbuka, tanpa nama).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Buletin bulanan menulis operator Lini 2 dan menampilkan foto posisi pengaman mesin tanpa memperlihatkan wajah atau nomor pegawai korban.</p>
+  <p>Buletin bulanan menulis operator Lini 2 dan menampilkan foto posisi pengaman mesin tanpa memperlihatkan wajah atau nomor pegawai korban. <em>Latihan pembaca:</em> Tiga laporan berstatus arsip terbatas dan $3$ lembar alert publik telah dianonimkan. Berapa persen rasio pemisahan dokumen? <em>Kunci singkat:</em> $(3/3)\times 100\% = 100{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan ketentuan hukum perlindungan data pribadi lintas negara secara mendalam.</p>
@@ -2650,7 +2650,7 @@
   <p>$\text{TRIR} = \frac{N_{tercatat} \times 200.000}{H_{kerja}}$; $\text{DART} = \frac{N_{DART} \times 200.000}{H_{kerja}}$; $\text{LTIFR} = \frac{N_{LTI} \times 1.000.000}{H_{kerja}}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pabrik mencatat $500.000$ jam kerja setahun, $6$ kasus tercatat, $3$ kasus DART, dan $2$ kasus LTI: $\text{TRIR} = (6 \times 200.000)/500.000 = 2{,}40$; $\text{DART} = 1{,}20$; $\text{LTIFR} = (2 \times 1.000.000)/500.000 = 4{,}00$.</p>
+  <p>Pabrik mencatat $500.000$ jam kerja setahun, $6$ kasus tercatat, $3$ kasus DART, dan $2$ kasus LTI: $\text{TRIR} = (6 \times 200.000)/500.000 = 2{,}40$; $\text{DART} = 1{,}20$; $\text{LTIFR} = (2 \times 1.000.000)/500.000 = 4{,}00$. <em>Latihan pembaca:</em> Pabrik bekerja $400.000$ jam dalam setahun dengan $4$ kasus tercatat dan $1$ kasus LTI. Hitung TRIR (basis $200.000$) dan LTIFR (basis $1.000.000$). <em>Kunci singkat:</em> TRIR $= (4\times 200.000)/400.000 = 2{,}00$; LTIFR $= (1\times 1.000.000)/400.000 = 2{,}50$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Definisi rinci jenis cedera yang masuk log mengacu pada regulasi setempat.</p>
@@ -2682,7 +2682,7 @@
   <p>Rasio tindak lanjut near-miss: $R_{NM} = N_{ditindak} / N_{dilaporkan} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika $45$ dari $50$ laporan near-miss telah ditindaklanjuti bulan ini, $R_{NM} = 90{,}0\%$.</p>
+  <p>Jika $45$ dari $50$ laporan near-miss telah ditindaklanjuti bulan ini, $R_{NM} = 90{,}0\%$. <em>Latihan pembaca:</em> Dari $64$ laporan near-miss bulan ini, $56$ sudah ditindaklanjuti. Hitung $R_{NM}$. <em>Kunci singkat:</em> $R_{NM} = (56/64)\times 100\% = 87{,}5\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang sistem insentif bonus finansial berbasis angka cedera nol.</p>
@@ -2714,7 +2714,7 @@
   <p>Persentase kontribusi kategori: $P_i = (n_i / \sum n_k) \times 100\%$, diurutkan menurun.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari $40$ temuan ICAM setahun, celah pengaman fisik $16$ kasus ($40\%$), prosedur tak mutakhir $12$ kasus ($30\%$), sisanya $12$ kasus ($30\%$); dua kategori teratas menyumbang $70\%$.</p>
+  <p>Dari $40$ temuan ICAM setahun, celah pengaman fisik $16$ kasus ($40\%$), prosedur tak mutakhir $12$ kasus ($30\%$), sisanya $12$ kasus ($30\%$); dua kategori teratas menyumbang $70\%$. <em>Latihan pembaca:</em> Terdapat $50$ temuan ICAM: $25$ pengaman fisik, $15$ prosedur, dan $10$ pelatihan. Hitung persentase kontribusi dua kategori teratas. <em>Kunci singkat:</em> $((25+15)/50)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji hipotesis statistik lanjutan atau regresi multivariat.</p>
@@ -2746,7 +2746,7 @@
   <p>Uji konsistensi sederhana: bandingkan rasio laporan P3K terhadap klaim medis dan kerusakan properti dari waktu ke waktu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila TRIR turun ke $0{,}0$ tetapi jumlah klaim P3K melonjak dari $10$ menjadi $28$ dalam kuartal yang sama, tim perlu memeriksa ketepatan klasifikasi dan iklim lapor.</p>
+  <p>Bila TRIR turun ke $0{,}0$ tetapi jumlah klaim P3K melonjak dari $10$ menjadi $28$ dalam kuartal yang sama, tim perlu memeriksa ketepatan klasifikasi dan iklim lapor. <em>Latihan pembaca:</em> TRIR turun dari $2{,}5$ menjadi $0{,}5$, sementara klaim kerusakan alat naik dari $6$ menjadi $18$. Hitung rasio kenaikan kerusakan alat. <em>Kunci singkat:</em> $18/6 = 3{,}0$ kali lipat (sinyal audit bias lapor).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interpretasi praktis pengelola K3.</p>
@@ -2778,7 +2778,7 @@
   <p>Batasi tampilan puncak ke $3\text{--}5$ indikator inti agar pimpinan tidak kehilangan fokus pada item berisiko tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu slide bulanan memadukan nilai TRIR ($2{,}40$), laju penutupan CAPA ($88\%$), dan daftar $2$ temuan HiPo yang butuh keputusan anggaran.</p>
+  <p>Satu slide bulanan memadukan nilai TRIR ($2{,}40$), laju penutupan CAPA ($88\%$), dan daftar $2$ temuan HiPo yang butuh keputusan anggaran. <em>Latihan pembaca:</em> Dasbor saat ini memuat $12$ grafik mentah dan akan disederhanakan ke $4$ indikator inti. Berapa persen pengurangan kepadatan informasi? <em>Kunci singkat:</em> $((12-4)/12)\times 100\% = 66{,}7\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemrograman alat visualisasi BI eksternal.</p>
@@ -2809,7 +2809,7 @@
   <p>Menyusun buletin pelajaran insiden yang jelas, visual, dan tak menyalahkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Lima blok wajib: apa yang terjadi, mengapa penting, gambar skema, kontrol kunci, pertanyaan diskusi</li><li>Bahasa lugas bebas istilah birokratis dan tanpa identitas pribadi korban</li><li>Distribusi merata ke seluruh shift termasuk kontraktor baru</li></ul>
+  <ul><li>Lima blok wajib: apa yang terjadi, mengapa penting, gambar skema, kontrol kunci, pertanyaan diskusi</li><li>Bahasa lugas bebas istilah birokratis dengan mengikuti kebijakan anonimisasi Bab 15E</li><li>Distribusi merata ke seluruh shift termasuk kontraktor baru</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Safety Alert</em> ialah ringkasan operasional satu halaman yang menerjemahkan hasil investigasi teknis menjadi kewaspadaan praktis bagi regu kerja.</p>
@@ -2818,7 +2818,7 @@
   <p>Target keterbacaan: maksimal $250\text{--}300$ kata disertai $1$ ilustrasi bersih yang menunjukkan kondisi bahaya dan posisi pengaman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Lembar alert tentang bahaya terjepit konveyor menampilkan panah jarak aman, status interlock, dan $3$ pertanyaan cek mandiri untuk briefing shift pagi.</p>
+  <p>Lembar alert tentang bahaya terjepit konveyor menampilkan panah jarak aman, status interlock, dan $3$ pertanyaan cek mandiri untuk briefing shift pagi. <em>Latihan pembaca:</em> Draf Safety Alert sepanjang $420$ kata dipangkas menjadi $270$ kata agar sesuai target $250\text{--}300$ kata. Hitung pengurangan kata. <em>Kunci singkat:</em> $420 - 270 = 150$ kata ($35{,}7\%$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memuat berita acara lengkap atau rincian medis korban.</p>
@@ -2850,7 +2850,7 @@
   <p>Alur $10$ menit: $2$ menit cerita fakta, $5$ menit tanya-jawab kondisi area sendiri, $3$ menit kesepakatan satu tindakan jaga hari ini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah membaca alert jatuh dari tangga lipat di Gudang A, regu Gudang B menemukan $1$ tangga mereka memiliki kaki karet aus dan langsung mengkarantinanya.</p>
+  <p>Setelah membaca alert jatuh dari tangga lipat di Gudang A, regu Gudang B menemukan $1$ tangga mereka memiliki kaki karet aus dan langsung mengkarantinanya. <em>Latihan pembaca:</em> Dalam sesi Toolbox Talk $10$ menit, $2$ menit cerita fakta, $5$ menit tanya-jawab, dan $3$ menit kesepakatan aksi. Berapa persen porsi diskusi aktif? <em>Kunci singkat:</em> $(5/10)\times 100\% = 50{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan pelatihan keterampilan teknis bersertifikat.</p>
@@ -2882,7 +2882,7 @@
   <p>Persentase cakupan replikasi: $H_{dep} = N_{unit\,terverifikasi} / N_{unit\,sejenis} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah katup bypass tanpa label memicu insiden di Line 1, inspeksi label dilakukan pada $8$ lini serupa dan mencapai $H_{dep} = 100\%$ dalam $14$ hari.</p>
+  <p>Setelah katup bypass tanpa label memicu insiden di Line 1, inspeksi label dilakukan pada $8$ lini serupa dan mencapai $H_{dep} = 100\%$ dalam $14$ hari. <em>Latihan pembaca:</em> Terdapat $10$ mesin sejenis di pabrik dan $7$ sudah diverifikasi dalam penyebaran horizontal. Hitung $H_{dep}$. <em>Kunci singkat:</em> $H_{dep} = (7/10)\times 100\% = 70{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup audit vendor eksternal di luar fasilitas perusahaan.</p>
@@ -2914,7 +2914,7 @@
   <p>Struktur indeks minimal: <code>[Tahun]</code> | <code>[Jenis Energi]</code> | <code>[Tugas]</code> | <code>[Akar Sistem]</code> | <code>[Kontrol Kunci]</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebelum merawat pompa uap, teknisi mencari tag <em>uap bertekanan</em> dan menemukan $2$ insiden serupa $3$ tahun lalu beserta daftar titik isolasi kritisnya.</p>
+  <p>Sebelum merawat pompa uap, teknisi mencari tag <em>uap bertekanan</em> dan menemukan $2$ insiden serupa $3$ tahun lalu beserta daftar titik isolasi kritisnya. <em>Latihan pembaca:</em> Dari $24$ laporan arsip, $18$ sudah diberi tag jenis energi dan akar sistem. Hitung persen keterindeksan basis data. <em>Kunci singkat:</em> $(18/24)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas arsitektur basis data TI skala enterprise.</p>
@@ -2946,7 +2946,7 @@
   <p>Skor retensi observasi: $S_{ret} = N_{pekerja\,paham\_kontrol} / N_{sampel\,uji} \times 100\%$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tiga bulan setelah alert isolasi listrik, wawancara singkat pada $10$ teknisi menunjukkan $9$ mampu menunjuk titik kunci benar ($S_{ret} = 90\%$).</p>
+  <p>Tiga bulan setelah alert isolasi listrik, wawancara singkat pada $10$ teknisi menunjukkan $9$ mampu menunjuk titik kunci benar ($S_{ret} = 90\%$). <em>Latihan pembaca:</em> Uji retensi acak kepada $15$ pekerja menunjukkan $12$ memahami kontrol kritis secara tepat. Hitung skor retensi $S_{ret}$. <em>Kunci singkat:</em> $S_{ret} = (12/15)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup siklus pembelajaran pekerja sebelum masuk ke tata kelola manajemen Bab 18.</p>
@@ -2986,7 +2986,7 @@
   <p>Checklist 6 kriteria lulus: Bebas menyalahkan, Berbukti, Kronologi valid, Akar sistemik jelas, CAPA SMART, dan Terlacak 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penelaah menolak draf yang menyimpulkan operator lalai tanpa data beban kerja, lalu mengembalikan ke tim untuk melengkapi kategori <em>Organisation</em>.</p>
+  <p>Penelaah menolak draf yang menyimpulkan operator lalai tanpa data beban kerja, lalu mengembalikan ke tim untuk melengkapi kategori <em>Organisation</em>. <em>Latihan pembaca:</em> Penelaah mutu memeriksa $6$ kriteria lulus dan $5$ sudah terpenuhi. Berapa persen kelengkapan mutu sebelum pengesahan? <em>Kunci singkat:</em> $(5/6)\times 100\% = 83{,}3\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup audit hukum eksternal.</p>
@@ -3018,13 +3018,13 @@
   <p>Format ringkasan pimpinan: (1) Risiko berulang teratas; (2) Dampak potensial; (3) Keputusan dana/kebijakan yang diminta; (4) Tenggat tinjauan ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menampilkan $4$ insiden serupa terkait ketiadaan interlock membuahkan persetujuan anggaran perbaikan serentak untuk seluruh lini pada kuartal berikutnya.</p>
+  <p>Menampilkan $4$ insiden serupa terkait ketiadaan interlock membuahkan persetujuan anggaran perbaikan serentak untuk seluruh lini pada kuartal berikutnya. <em>Latihan pembaca:</em> Dari $8$ rekomendasi beranggaran besar di tinjauan manajemen, $6$ disetujui untuk kuartal depan. Hitung tingkat persetujuan. <em>Kunci singkat:</em> $(6/8)\times 100\% = 75{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas strategi bisnis korporat di luar manajemen risiko K3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung ke pengembangan kompetensi tim penyelidik internal. <em>Sumber:</em> ISO 45001:2018, <em>Occupational health and safety management systems</em>, Klausul 10.2.</p>
+  <p>Menyambung ke pengembangan kompetensi tim penyelidik internal. <em>Sumber:</em> ISO 45001:2018, Klausul 9.3 (Tinjauan Manajemen).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membawa daftar masalah operasional kecil ke direktur tanpa mengangkat isu sistemik.</p>
@@ -3050,7 +3050,7 @@
   <p>Program kesiapan: minimal $1$ sesi praktik studi kasus per tahun bagi tiap penyelidik terdaftar agar keterampilan wawancara tetap tajam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua tim menganalisis ulang satu skenario near-miss yang sama lalu membandingkan pohon sebab untuk menyamakan standar titik henti.</p>
+  <p>Dua tim menganalisis ulang satu skenario near-miss yang sama lalu membandingkan pohon sebab untuk menyamakan standar titik henti. <em>Latihan pembaca:</em> Terdapat $10$ penyelidik internal terdaftar dan $8$ telah mengikuti sesi kalibrasi tahunan. Berapa persen tingkat kesiapan tim? <em>Kunci singkat:</em> $(8/10)\times 100\% = 80{,}0\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggantikan sertifikasi nasional ahli K3 dari regulator.</p>
@@ -3082,7 +3082,7 @@
   <p>Evaluasi waktu siklus rata-rata: $\bar{T}_{siklus} = (\sum T_{tutup,i}) / N_{kasus}$; bandingkan dengan target internal $14\text{--}30$ hari kerja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rata-rata penyelesaian laporan turun dari $42$ hari menjadi $19$ hari setelah tim memangkas dua lapisan persetujuan yang tumpang tindih.</p>
+  <p>Rata-rata penyelesaian laporan turun dari $42$ hari menjadi $19$ hari setelah tim memangkas dua lapisan persetujuan yang tumpang tindih. <em>Latihan pembaca:</em> Empat investigasi selesai dalam $16$, $20$, $24$, dan $28$ hari kerja. Hitung $\bar{T}_{siklus}$ dan bandingkan dengan target $14\text{--}30$ hari. <em>Kunci singkat:</em> $\bar{T}_{siklus} = 22{,}0$ hari kerja (memenuhi target).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perubahan perundang-undangan nasional di luar penyesuaian internal.</p>
@@ -3114,7 +3114,7 @@
   <p>Rantai utuh: Klasifikasi HiPo $\rightarrow$ Amankan bukti $\rightarrow$ PEEPO $5/5$ $\rightarrow$ Kronologi valid $\rightarrow$ Bagan ICAM $\rightarrow$ Pohon sebab $\rightarrow$ CAPA SMART $\rightarrow$ Verifikasi 60 hari.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tali bantu aus yang nyaris menjatuhkan beban $2$ ton berujung pada sistem kode warna inspeksi bulanan, penggantian stok terpusat, dan audit $6$ area angkat lain.</p>
+  <p>Tali bantu aus yang nyaris menjatuhkan beban $2$ ton berujung pada sistem kode warna inspeksi bulanan, penggantian stok terpusat, dan audit $6$ area angkat lain. <em>Latihan pembaca:</em> Dalam audit $6$ area angkat pasca near-miss crane, $5$ area lolos dan $1$ tali aus dikarantina. Hitung persentase kepatuhan awal. <em>Kunci singkat:</em> $(5/6)\times 100\% = 83{,}3\%$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis metalurgi kawat baja berada di ranah <strong>Buku 13</strong>; fokus studi ini pada sistem manusia dan proses.</p>
