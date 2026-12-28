@@ -43,7 +43,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi selektivitas: t_backup(I_f) − t_primary(I_f) ≥ CTI_min. Prosedur: (1) identifikasi semua jalur beban dari titik gangguan menuju sumber; (2) petakan pasangan gawai seri primer-cadangan; (3) uji margin waktu pada arus hubung singkat minimum dan maksimum.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada penyulang 20 kV dengan gangguan 3.128 A, relai penyulang trip t_p = 0,07 s dan relai incoming trafo trip t_b = 0,37 s sehingga selisih 0,30 s ≥ CTI_min 0,25 s (selektif). Latihan: Jika gangguan turun menjadi 1.450 A dengan t_p = 0,24 s dan t_b = 0,46 s, hitung selisih waktu dan tentukan apakah memenuhi CTI_min 0,30 s.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas konsep dasar selektivitas arus-waktu; tidak membahas skema proteksi diferensial 87T atau proteksi jarak 21 yang diulas pada Buku 42 dan 44.</p>
-  <h4>Keterkaitan</h4><p>Menjadi fondasi bagi Bab 2 (standar IEEE 242/IEC 60255) dan seluruh perhitungan kurva TCC pada Bab 4–10.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi bagi Bab 1.E (standar IEEE 242/IEC 60255) dan seluruh perhitungan kurva TCC pada Bab 4–10.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan keandalan tinggi dengan sensitivitas maksimum tanpa memperhitungkan risiko salah trip (false trip) saat arus beban puncak atau inrush.</p>
   </details>
   <details>
@@ -82,7 +82,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Alur kerja 6 langkah: (1) pengumpulan data lapangan terverifikasi; (2) validasi model hubung singkat; (3) penentuan titik batas peralatan (inrush, FLA, I²t); (4) penetapan pickup & dial dari hilir ke hulu; (5) audit CTI; (6) penerbitan setting sheet.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Studi pada pabrik kertas berdaya 10 MVA membutuhkan minimum data MVA_sc PLN (mis. 500 MVA, X/R = 10), impedansi 2 trafo 5 MVA (Z = 6,5%), dan 14 feeder kabel NYFGBY. Latihan: Susun daftar 5 data lapangan yang paling sering hilang saat memulai studi retrofit pabrik lama.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamis stabilitas transien generator sinkron maupun studi aliran harmonisa.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Bab 1 menuju Bab 3 (data hubung singkat) dan Bab 17 (otomasi perangkat lunak ETAP/SKM).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 1 menuju Bab 2 (pemodelan data dan hubung singkat) dan Bab 17 (otomasi perangkat lunak ETAP/SKM).</p>
   <h4>Kesalahan umum</h4><p>Menyalin setting relai langsung dari contoh buku atau proyek lain tanpa memperoleh data hubung singkat aktual dari utilitas.</p>
   </details>
   <details>
@@ -126,7 +126,7 @@
   <h4>Rumus &amp; prosedur</h4><p>I_k3'' = (c·U_n) / (√3·Z_k). I_k1 = (√3·c·U_n) / |Z_1 + Z_2 + Z_0 + 3·Z_f|. Prosedur: (1) hitung Z_grid dan Z_trafo pada tegangan dasar; (2) tambahkan Z_kabel; (3) evaluasi kondisi c_max dan c_min.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bus 20 kV memiliki Z_1 = 1,2 Ω, trafo 2 MVA 20/0,4 kV memiliki Z_t = 6% pada 2 MVA (Z_base = 0,08 Ω → Z_t = 0,0048 Ω di 0,4 kV). Dengan Z_grid di 0,4 kV = 0,00048 Ω dan c = 1,05, I_k3'' = (1,05×400)/(√3×0,00528) = 45,9 kA. Latihan: Hitung I_k3'' bila Z_kabel 50 m menambah reaktansi 0,0035 Ω.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada arus tunak/awal simetris untuk koordinasi waktu-arus; tidak membahas studi transient recovery voltage (TRV) pemutus.</p>
-  <h4>Keterkaitan</h4><p>Memberikan rentang sumbu arus (kiri ke kanan) untuk kurva TCC di Bab 4 dan pengujian CTI di Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Memberikan rentang sumbu arus (kiri ke kanan) untuk kurva TCC di Bab 3 dan pengujian CTI di Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan kontribusi arus gangguan dari motor induksi besar saat menghitung I_k3'' maksimum pada switchgear industri.</p>
   </details>
   <details>
@@ -139,7 +139,7 @@
   <h4>Rumus &amp; prosedur</h4><p>I_pri = I_sec × (V_sec / V_pri). Untuk gangguan 1 fasa-tanah di sisi Wye (trafo Dyn), arus maksimum pada salah satu fasa sisi Delta adalah 1/√3 kali arus gangguan sisi Wye dikalikan rasio tegangan saluran. Prosedur: pilih 1 tegangan referensi pada lembar TCC, lalu terapkan pengali pada setiap perangkat level lain.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Trafo 1.000 kVA 13,2 kV/480 V menerima gangguan 3 fasa 18,5 kA pada bus 480 V. Arus setara di sisi 13,2 kV = 18.500 × (480/13.200) = 673 A. Latihan: Jika gangguan 1 fasa-tanah pada bus 480 V sebesar 15,0 kA, hitung arus saluran maksimum yang dilihat relai fasa sisi 13,2 kV trafo Dyn11.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas matriks transformasi komponen simetris lengkap untuk jaringan transmisi bercabang banyak.</p>
-  <h4>Keterkaitan</h4><p>Prasyarat mutlak sebelum memplot gawai primer dan sekunder trafo pada Bab 4 dan Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat mutlak sebelum memplot gawai primer dan sekunder trafo pada Bab 3 dan Bab 13.</p>
   <h4>Kesalahan umum</h4><p>Memplot kurva MCCB 400 V langsung pada sumbu arus 20 kV tanpa mengalikan rasio tegangan transformator.</p>
   </details>
   <details>
@@ -152,7 +152,7 @@
   <h4>Rumus &amp; prosedur</h4><p>I_FLA = S / (√3·V). Titik inrush: (I = 10 × I_FLA, t = 0,1 s) sebagai batas minimal agar kurva relai primer berada di atas/kanan titik tersebut. Prosedur: tandai I_FLA, 1,25·I_FLA, titik inrush, dan LRC pada lembar TCC sebelum menarik kurva relai.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Trafo 1.000 kVA pada 13,2 kV memiliki I_FLA = 43,7 A. Titik inrush 12× I_FLA adalah 524 A pada 0,1 s, sehingga elemen instantaneous R2 disetel pada 900 A (jauh di atas 524 A dan 1,3× gangguan bus 480 V sebesar 673 A). Latihan: Hitung I_FLA dan titik inrush 10× pada trafo 1.600 kVA 20/0,4 kV.</p>
   <h4>Batas Cakupan</h4><p>Tidak memodelkan gelombang harmonisa ke-2 arus inrush secara transien untuk fungsi harmonic restraint 87T (dibahas pada Buku 44).</p>
-  <h4>Keterkaitan</h4><p>Membentuk batas kiri kurva koordinasi yang digunakan langsung pada Bab 7 (selektivitas beban) dan Bab 13 (proteksi trafo).</p>
+  <h4>Keterkaitan</h4><p>Membentuk batas kiri kurva koordinasi yang digunakan langsung pada Bab 6 (penyetelan berjenjang) dan Bab 13 (proteksi trafo).</p>
   <h4>Kesalahan umum</h4><p>Menyetel pickup elemen instantaneous di bawah titik 10× I_FLA trafo sehingga PMT selalu trip saat energisasi perdana.</p>
   </details>
   <details>
@@ -333,8 +333,8 @@
   <h4>Tujuan</h4><p>Menghitung waktu operasi relai IEC Standard Inverse secara eksak dan memahami sensitivitas perubahan TMS.</p>
   <h4>Poin bahasan</h4><p>1. Persamaan resmi IEC 60255-151:2009: t = TMS × [0,14 / (M^0,02 − 1)] dengan M = I/I_p (Sumber: IEC 60255-151:2009).<br/>2. Rentang efektif kurva dependen antara 2× hingga minimum 20× nilai setelan G_S (Sumber: IEC 60255-151:2009).<br/>3. Penggunaan utama SI pada penyulang distribusi yang variasi arus gangguannya antara sumber dan ujung tidak terlalu ekstrem (Sumber: RelayProtect, 2026).</p>
   <h4>Definisi &amp; notasi</h4><p>M = I/I_p (multiple of pickup); TMS (Time Multiplier Setting, tanpa satuan, ref 1,0); k = 0,14; α = 0,02.</p>
-  <h4>Rumus &amp; prosedur</h4><p>t = TMS × 0,14 / (M^0,02 − 1). Contoh perhitungan: pada M = 5, M^0,02 = 1,03272, sehingga t/TMS = 0,14/0,03272 = 4.280 s. Prosedur: hitung M, cari nilai dasar pada TMS = 1,0, lalu kalikan dengan TMS terpilih.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Relai penyulang 20 kV memakai IEC SI dengan I_p = 300 A dan TMS = 0,20. Pada gangguan I_f = 1.500 A (M = 5), waktu operasi t = 0,20 × 4.280 = 0.856 s. Latihan: Hitung waktu operasi relai tersebut jika arus gangguan naik menjadi 3.000 A (M = 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>t = TMS × 0,14 / (M^0,02 − 1). Contoh perhitungan: pada M = 5, M^0,02 = 1,03272, sehingga t/TMS = 0,14/0,03272 = 4,280 s. Prosedur: hitung M, cari nilai dasar pada TMS = 1,0, lalu kalikan dengan TMS terpilih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Relai penyulang 20 kV memakai IEC SI dengan I_p = 300 A dan TMS = 0,20. Pada gangguan I_f = 1.500 A (M = 5), waktu operasi t = 0,20 × 4.280 = 0,856 s. Latihan: Hitung waktu operasi relai tersebut jika arus gangguan naik menjadi 3.000 A (M = 10).</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas karakteristik matematis IEC SI; koordinasi multi-tingkat diuraikan pada Bab 6.</p>
   <h4>Keterkaitan</h4><p>Menjadi acuan perbandingan terhadap kurva VI dan EI di Bab 5.C–D.</p>
   <h4>Kesalahan umum</h4><p>Mencampur konstanta k = 0,14 (IEC SI) dengan rumus IEEE Moderately Inverse.</p>
@@ -347,7 +347,7 @@
   <h4>Poin bahasan</h4><p>1. Persamaan IEC Very Inverse: k = 13,5, α = 1,0 cocok untuk saluran di mana arus gangguan turun tajam akibat impedansi jalur (Sumber: IEC 60255-151:2009).<br/>2. Persamaan IEC Extremely Inverse: k = 80, α = 2,0 mendekati hukum termal I²t sehingga sangat serasi dengan sekring dan kabel (Sumber: IEC 60255-151:2009; RelayProtect, 2026).<br/>3. Risiko kehilangan selektivitas bila kurva EI dicampur sembarangan di bawah kurva SI pada gangguan rendah (Sumber: IEEE Std 242-2001).</p>
   <h4>Definisi &amp; notasi</h4><p>VI (k = 13,5; α = 1,0); EI (k = 80; α = 2,0); LTI Long Time Inverse (k = 120; α = 1,0).</p>
   <h4>Rumus &amp; prosedur</h4><p>t_VI = TMS × 13,5 / (M − 1). t_EI = TMS × 80 / (M² − 1). Prosedur: evaluasi apakah rasio I_f,max / I_f,min > 5; bila ya, pertimbangkan VI atau EI untuk mempercepat trip dekat sumber.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada M = 6 dan TMS = 0,30: t_SI = 1.151 s; t_VI = 0.810 s; t_EI = 0.686 s. Terlihat EI memutus paling cepat pada arus menengah-tinggi. Latihan: Hitung perbandingan waktu EI dan VI pada M = 10 untuk TMS = 0,25.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada M = 6 dan TMS = 0,30: t_SI = 1,151 s; t_VI = 0,810 s; t_EI = 0,686 s. Terlihat EI memutus paling cepat pada arus menengah-tinggi. Latihan: Hitung perbandingan waktu EI dan VI pada M = 10 untuk TMS = 0,25.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail koordinasi terhadap sekring kelas gG/K/T (dibahas penuh pada Bab 9–10).</p>
   <h4>Keterkaitan</h4><p>Membuka jalan bagi strategi pencampuran kurva dan koordinasi sekring pada Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Memasang relai EI di hulu relai SI yang menyebabkan kedua kurva saling memotong pada daerah arus gangguan menengah.</p>
@@ -360,7 +360,7 @@
   <h4>Poin bahasan</h4><p>1. Bentuk umum IEEE C37.112: t = TD × [A / (M^p − 1) + B] dengan konstanta offset waktu asimtotik B (Sumber: IEEE Std 242-2001; RelayProtect, 2026).<br/>2. Parameter resmi: MI (A = 0,0515; B = 0,114; p = 0,02), VI (A = 19,61; B = 0,491; p = 2,0), EI (A = 28,2; B = 0,1217; p = 2,0) (Sumber: IEEE Std 242-2001).<br/>3. Perbedaan rentang skala TD (umumnya 0,5–15) dibandingkan TMS IEC (0,05–1,0) (Sumber: Tiza Group, 2026).</p>
   <h4>Definisi &amp; notasi</h4><p>TD (Time Dial); A, B, p konstanta kurva IEEE; nilai B memberi batas minimum waktu asimtotik meski M sangat besar.</p>
   <h4>Rumus &amp; prosedur</h4><p>t = TD × (A / (M^p − 1) + B). Prosedur: hitung suku A/(M^p−1), tambahkan B, baru kalikan dengan TD.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Relai IEEE VI (A = 19,61, B = 0,491, p = 2) dengan TD = 2,0 pada M = 5: t = 2,0 × (19,61/24 + 0,491) = 2,0 × 1,308 = 2.616 s. Latihan: Hitung waktu operasi IEEE EI (A = 28,2, B = 0,1217, p = 2) untuk TD = 1,5 pada M = 8.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Relai IEEE VI (A = 19,61, B = 0,491, p = 2) dengan TD = 2,0 pada M = 5: t = 2,0 × (19,61/24 + 0,491) = 2,0 × 1,308 = 2,616 s. Latihan: Hitung waktu operasi IEEE EI (A = 28,2, B = 0,1217, p = 2) untuk TD = 1,5 pada M = 8.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas kurva waktu operasi; rumus reset IEEE C37.112 tidak dirinci di subbab ini.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan ketika membaca setting sheet pabrikan Amerika Utara (SEL/GE) pada studi kasus Bab 17–19.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan konstanta B pada rumus IEEE sehingga waktu operasi simulasi pada arus besar terlalu rendah.</p>
@@ -373,7 +373,7 @@
   <h4>Poin bahasan</h4><p>1. Rumus IEC LTI (k = 120, α = 1,0) yang memberikan penundaan panjang pada beban lebih moderat (Sumber: IEC 60255-151:2009).<br/>2. Aplikasi umum untuk proteksi beban lebih termal cadangan pada motor berinersia tinggi (t_start > 15 s) (Sumber: IEEE Std 242-2001).<br/>3. Perbedaan waktu trip LTI dibandingkan relay termal 49 dalam menjaga batas stator motor (Sumber: Blackburn & Domin, 2014).</p>
   <h4>Definisi &amp; notasi</h4><p>LTI (Long Time Inverse); k = 120, α = 1,0; t_start waktu akselerasi motor (s).</p>
   <h4>Rumus &amp; prosedur</h4><p>t_LTI = TMS × 120 / (M − 1). Prosedur: pastikan t_LTI(LRC) > t_start + margin 2 s namun < t_stall panas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor dengan I_FLA = 100 A, pickup 125 A, LRC = 600 A (M = 4,8), dan t_start = 16 s. Dengan LTI TMS = 0,60: t_LTI = 0,60 × 120 / 3,8 = 18.95 s (> 16 s, aman saat start). Latihan: Tentukan TMS minimum agar t_LTI = 20 s pada M = 5.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor dengan I_FLA = 100 A, pickup 125 A, LRC = 600 A (M = 4,8), dan t_start = 16 s. Dengan LTI TMS = 0,60: t_LTI = 0,60 × 120 / 3,8 = 18,95 s (> 16 s, aman saat start). Latihan: Tentukan TMS minimum agar t_LTI = 20 s pada M = 5.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas fungsi thermal overload image (49) berbasis model termal I²t eksponensial.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pemilihan kurva motor yang dibahas lebih mendalam pada Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan kurva SI biasa untuk motor berinersia tinggi sehingga motor selalu trip sebelum mencapai kecepatan penuh.</p>
@@ -417,7 +417,7 @@
   <h4>Poin bahasan</h4><p>1. Urutan mutlak dari gawai hilir menuju sumber sesuai rekomendasi IEEE Std 242-2001 Pasal 15.7 (Sumber: IEEE Std 242-2001).<br/>2. Penetapan TMS terendah pada penyulang ujung (tipikal 0,05–0,10 s pada kondisi gangguan maksimum atau batas minimum relai) (Sumber: Tiza Group, 2026).<br/>3. Perhitungan TMS hulu: t_target = t_hilir(I_f,max) + CTI, lalu selesaikan TMS = t_target × (M^α − 1) / k (Sumber: IEC 60255-151:2009).</p>
   <h4>Definisi &amp; notasi</h4><p>t_target waktu minimum relai hulu; TMS_hulu faktor pengali waktu; I_f,max arus gangguan maksimum di busbar hilir.</p>
   <h4>Rumus &amp; prosedur</h4><p>TMS_hulu = [t_hilir(I_f,max) + CTI] × (M_hulu^α − 1) / k. Prosedur: (1) hitung t_hilir di I_f,max; (2) tambahkan CTI; (3) hitung M_hulu = I_f,max / I_p,hulu; (4) hitung TMS_hulu dan bulatkan ke atas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: R_hilir (IEC SI, I_p = 200 A, TMS = 0,10) pada I_f,max = 2.000 A (M = 10) bekerja dalam t_1 = 0.297 s. Dengan CTI = 0,30 s, t_target = 0.597 s. Untuk R_hulu (I_p = 400 A, M = 5), faktor dasar = 4.280 s, maka TMS_hulu = 0.140 → dipilih 0,14. Latihan: Ulangi perhitungan TMS_hulu bila CTI yang disyaratkan adalah 0,25 s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: R_hilir (IEC SI, I_p = 200 A, TMS = 0,10) pada I_f,max = 2.000 A (M = 10) bekerja dalam t_1 = 0,297 s. Dengan CTI = 0,30 s, t_target = 0,597 s. Untuk R_hulu (I_p = 400 A, M = 5), faktor dasar = 4,280 s, maka TMS_hulu = 0,140 → dipilih 0,14. Latihan: Ulangi perhitungan TMS_hulu bila CTI yang disyaratkan adalah 0,25 s.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada dua tingkat berurutan dengan jenis kurva sama (IEC SI); koordinasi tingkat ketiga diperluas di Bab 6.C.</p>
   <h4>Keterkaitan</h4><p>Menyambung Bab 5 ke Bab 6.C (studi kasus penuh 3 tingkat).</p>
   <h4>Kesalahan umum</h4><p>Membulatkan TMS ke bawah (mis. 0,139 → 0,13) sehingga margin waktu aktual turun di bawah CTI minimum.</p>
@@ -430,7 +430,7 @@
   <h4>Poin bahasan</h4><p>1. Data sistem: GI 150/20 kV (30 MVA), Bus 20 kV (I_f,max = 10 kA), Penyulang A (I_load = 180 A, CT 300/5 A), Incoming 20 kV (I_load = 866 A, CT 1200/5 A), Sisi 150 kV (I_ref = 1.200 A) (Sumber: SPLN T5.002-1:2010).<br/>2. Penetapan kurva seragam IEC Standard Inverse dengan CTI = 0,30 s di seluruh titik uji (Sumber: IEC 60255-151:2009).<br/>3. Verifikasi tabel waktu trip di dua arus uji: 3.000 A (gangguan menengah penyulang) dan 10.000 A (gangguan busbar 20 kV) (Sumber: IEEE Std 242-2001).</p>
   <h4>Definisi &amp; notasi</h4><p>R_1 penyulang, R_2 incoming 20 kV, R_3 sisi 150 kV terkonversi ke 20 kV.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi: t_R2(I) − t_R1(I) ≥ 0,30 s dan t_R3(I) − t_R2(I) ≥ 0,30 s pada kedua arus uji.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: R_1 (I_p = 240 A, TMS = 0,12): pada 3 kA t = 0.324 s; pada 10 kA t = 0.217 s. R_2 (I_p = 1.050 A, TMS = 0,21): pada 3 kA t = 1.386 s (Δt = 1.061 s); pada 10 kA t = 0.638 s (Δt = 0.421 s). Latihan: Tentukan TMS minimum R_3 (I_p = 1.350 A ref 20 kV) agar berjarak ≥ 0,30 s dari R_2 pada 10 kA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: R_1 (I_p = 240 A, TMS = 0,12): pada 3 kA t = 0,324 s; pada 10 kA t = 0,217 s. R_2 (I_p = 1.050 A, TMS = 0,21): pada 3 kA t = 1,386 s (Δt = 1,061 s); pada 10 kA t = 0,638 s (Δt = 0,421 s). Latihan: Tentukan TMS minimum R_3 (I_p = 1.350 A ref 20 kV) agar berjarak ≥ 0,30 s dari R_2 pada 10 kA.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas koordinasi fasa 51; elemen instan 50 ditambahkan pada Bab 6.D.</p>
   <h4>Keterkaitan</h4><p>Menjadi kerangka numerik yang dapat direplikasi pada ETAP/SKM di Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Hanya menguji koordinasi di arus 3.000 A tanpa memeriksa bahwa di arus 10.000 A kedua kurva sudah terlalu dekat.</p>
@@ -476,7 +476,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Sensitivitas tanah: SF_G = I_k1,min / I_p,G ≥ 2,0. Prosedur: (1) pisahkan lembar TCC gangguan tanah dari fasa; (2) tetapkan pickup tanah lebih rendah (10%–25% I_n); (3) periksa bebas false trip akibat ketidakseimbangan beban.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Penyulang 20 kV ber-CT 400/5 A (I_p,fasa = 480 A) mengalami gangguan pohon menyentuh kawat dengan arus 140 A. Relai 51 fasa tidak melihatnya, sedangkan 51N dengan pickup 60 A (15% I_n) langsung mendeteksi (SF_G = 2,33). Latihan: Tentukan pickup minimum 51N agar kebal terhadap arus ketidakseimbangan beban sebesar 12 A (faktor aman 2,5×).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas proteksi gangguan tanah terbatas (64REF) yang telah dibahas mendalam pada Buku 44.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi koordinasi fasa (Bab 6) dan menjadi prasyarat sistem pembumian NGR (Bab 8).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi koordinasi fasa (Bab 6) dan menjadi prasyarat koordinasi NGR (Bab 7.D).</p>
   <h4>Kesalahan umum</h4><p>Menyetel pickup 51N sama tingginya dengan 51 fasa sehingga gangguan hubung tanah resistansi tinggi gagal diputus.</p>
   </details>
   <details>
