@@ -52,7 +52,7 @@
   <p>Hitung superposisi medan E = Σ(k_e·q_i/r_i²)·r̂_i; gunakan pendekatan rapat muatan kontinu ρ(r) ketika memodelkan lapisan muatan awan badai bervolume kilometer kubik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua pusat muatan awan masing-masing +40 C pada ketinggian 10 km dan −40 C pada 6 km di atas tanah menghasilkan medan vertikal lokal E_z(0) = 2·k_e·(40/(10⁴)² − 40/(6000)²) ≈ −12,8 kV/m tepat di permukaan bumi (arah ke bawah). Latihan: hitung besar medan di tanah tepat di bawah titik muatan −25 C pada ketinggian 5 km dengan metode bayangan.</p>
+  <p>Dua pusat muatan awan masing-masing +40 C pada ketinggian 10 km dan −40 C pada 6 km di atas tanah menghasilkan medan vertikal lokal E_z(0) = 2·k_e·(−40/(10⁴)² + 40/(6000)²) ≈ +12,8 kV/m tepat di permukaan bumi (arah ke atas). Latihan: hitung besar medan di tanah tepat di bawah titik muatan −25 C pada ketinggian 5 km dengan metode bayangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penurunan formal hukum Coulomb atau kalkulus vektor dasar yang sudah diuraikan di buku awal rumpun Elektrostatika.</p>
