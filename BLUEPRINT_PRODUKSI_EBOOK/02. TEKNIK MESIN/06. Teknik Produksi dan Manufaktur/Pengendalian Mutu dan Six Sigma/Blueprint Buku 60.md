@@ -1990,7 +1990,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Diagnosa cepat: petakan alur dari OEM → Tier 1 perakitan → Tier 2 stamping → pemasok gulungan baja. Tandai titik mana saja yang tidak memiliki verifikasi terukur (CoA, checksheet, dan batas <em>burr</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh data kasus: selama 3 bulan terakhir ditemukan 270 unit cacat dari 150.000 unit diterima ($	ext{PPM} = 1.800$), memicu 2 kali henti lini dan biaya sortir Rp18.000.000. Latihan: hitung proyeksi kerugian tahunan jika tren cacat ini tidak dihentikan.</p>
+  <p>Contoh data kasus: selama 3 bulan terakhir ditemukan 270 unit cacat dari 150.000 unit diterima ($\text{PPM} = 1.800$), memicu 2 kali henti lini dan biaya sortir Rp18.000.000. Latihan: hitung proyeksi kerugian tahunan jika tren cacat ini tidak dihentikan.</p>
   <h4>Batas Cakupan</h4>
   <p>Data studi kasus disusun sebagai simulasi edukatif berbasis pola umum industri otomotif nasional.</p>
   <h4>Keterkaitan</h4>
