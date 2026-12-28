@@ -2,5243 +2,2253 @@
 
 <h2>Daftar Bab Buku 62</h2>
 
-<p><strong>Batas Cakupan:</strong> Klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik Produksi dan Manufaktur); di sini pemilihan sistem dan konsekuensinya: jobbing (make-to-order), batch (make-to-stock), mass production, continuous process; fixed versus flexible manufacturing; pemilihan sistem per produk (volume, variasi, lifecycle); alur material dan informasi; perbandingan biaya per unit dan WIP; contoh industri Indonesia. TIDAK membahas penjadwalan detail job shop (milik Buku 07 (Teknik Produksi dan Manufaktur) di cabang ini), tidak membahas desain layout detail (milik Buku 06 (Teknik Produksi dan Manufaktur) di cabang ini), dan tidak membahas otomasi aliran penuh (milik Buku 68 (Teknik Produksi dan Manufaktur))</p>
+<p><strong>Batas Cakupan:</strong> Klasifikasi dan istilah dasar jenis produksi berada di Buku 01 (Teknik Produksi dan Manufaktur); buku ini berfokus pada <em>pemilihan sistem dan konsekuensi strategisnya</em>: perbandingan menyeluruh jobbing (<em>make-to-order</em>), batch (<em>make-to-stock</em>), produksi massal (lini aliran diskrit), dan proses kontinu; <em>fixed</em> versus <em>flexible manufacturing</em> (dedicated line vs FMS); pemilihan sistem per produk berbasis volume, variasi, dan siklus hidup melalui Matriks Hayes–Wheelwright; aliran material dan aliran informasi; hukum aliran Little's Law (WIP, throughput, lead time, dan <em>critical WIP</em>); analisis bottleneck serta keseimbangan lini; perbandingan biaya tetap/variabel dan volume titik impas (<em>crossover</em>); produksi seluler U dan transformasi bertahap dari batch ke aliran; sistem hibrida <em>plant-within-a-plant</em> (RRS); kesiapan menuju otomasi penuh; serta contoh industri manufaktur Indonesia. TIDAK membahas penjadwalan detail <em>job shop</em> (milik Buku 07 pada cabang ini), TIDAK membahas desain <em>layout</em> pabrik detail (milik Buku 06 pada cabang ini), serta TIDAK membahas otomasi aliran penuh dan robotika manufaktur (milik Buku 68 pada cabang ini).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</h2></summary>
+<summary><h2>Bab 1: Mengapa Pemilihan Sistem Produksi Bersifat Strategis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem WMS mencatat lokasi dan pergerakan persediaan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem prinsip penanganan: kurangi jarak dan angkat ulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab pembuka menegaskan bahwa memilih antara jobbing, batch, massal, atau kontinu adalah keputusan strategis yang mengunci struktur biaya, fleksibilitas, dan WIP pabrik.</p>
 
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Batas Cakupan dengan Buku 01 dan Arsitektur Aliran Pabrik</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan fokus pengambilan keputusan sistem produksi di sini dari definisi dasar jenis produksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memetakan apa yang menjadi tanggung jawab Buku 62 dan kapan harus merujuk ke Buku 01, 06, 07, atau 68.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Buku 01 memperkenalkan klasifikasi/istilah dasar; Buku 62 membahas <em>konsekuensi pilihan sistem</em> (biaya per unit, WIP, lead time, fleksibilitas, otomasi) dan strategi peralihan; Buku 06 (desain layout detail), Buku 07 (penjadwalan job shop), dan Buku 68 (otomasi aliran penuh).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Production system architecture</em>: rancangan strategis bagaimana manusia, mesin, material, dan informasi diatur untuk menghasilkan keluarga produk tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Peta rujukan: tetapkan tujuan volume, variasi, dan waktu kirim pelanggan terlebih dahulu sebelum memilih konfigurasi fisik lantai produksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem prinsip penanganan: kurangi jarak dan angkat ulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bengkel komponen yang awalnya menerima 10 jenis pesanan khusus beralih ke kontrak 100.000 unit/bulan wajib meninjau ulang arsitektur sistemnya, bukan sekadar menambah lembur. Latihan: sebutkan 3 perbedaan fokus antara memilih sistem produksi (Buku 62) dan menjadwalkan urutan kerja mesin (Buku 07).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang glosarium dasar Buku 01 dan tidak menggambar layout detail Buku 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dengan pakem AGV berjalur tetap; AMR bernavigasi mandiri; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi kompas ruang lingkup keseluruhan Bab 2–18. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membeli mesin baru mahal tanpa mengecek apakah struktur sistem produksi yang dipilih cocok dengan profil permintaan pasar.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem frekuensi x jarak angkut menimbang tata letak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Trade-Off Utama: Biaya per Unit, Fleksibilitas, Kecepatan, dan WIP</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa tidak ada satu sistem produksi yang unggul mutlak di semua dimensi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi.</p>
-
+  <p>Pembaca mampu membandingkan empat dimensi kinerja utama lintas sistem produksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Efisiensi biaya per unit (meningkat ke arah kontinu); fleksibilitas variasi produk (meningkat ke arah jobbing); lead time dan penumpukan WIP; investasi modal awal (CAPEX).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Competitive priority trade-off</em>: keharusan memilih sasaran utama yang paling bernilai bagi pelanggan karena mengoptimalkan satu dimensi sering mengorbankan dimensi lain.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji posisi cepat: beri bobot 100% pada (a) Harga murah, (b) Kustomisasi tinggi, (c) Waktu kirim cepat, (d) Keandalan kualitas — sistem yang dipilih harus mendukung prioritas bernilai bobot terbesar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem WMS mencatat lokasi dan pergerakan persediaan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik pakaian seragam massal menang di biaya rendah per potong tetapi lambat melayani pesanan kustom 5 buah; penjahit butik menang di fleksibilitas tetapi biaya per potong jauh lebih tinggi. Latihan: petakan prioritas utama untuk pabrik semen vs bengkel cetakan injeksi kustom.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi pemasaran atau penetapan harga jual korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan dasar pemetaan Matriks Hayes–Wheelwright di Bab 2. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konveyor palet menghubungkan produksi dan gudang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengejar pabrik yang sekaligus termurah per unit, paling fleksibel untuk ribuan varian, dan paling rendah investasi awalnya.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Hubungan Volume, Variasi, dan Siklus Hidup Produk</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan fase pertumbuhan pasar dengan kebutuhan perubahan sistem produksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memetakan pergeseran posisi produk dari fase pengenalan hingga kedewasaan (<em>maturity</em>).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Volume rendah–variasi tinggi (peluncuran/prototipe → jobbing); volume sedang–variasi sedang (pertumbuhan → batch/seluler); volume tinggi–variasi rendah (dewasa → lini massal/kontinu).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Product-Process alignment</em>: kesesuaian antara tahap siklus hidup produk di pasar dengan jenis proses manufaktur yang digunakan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah evaluasi tahunan: hitung rasio volume tahunan per SKU dan jumlah varian aktif; tandai setiap produk yang volumenya naik &gt; 2× atau turun &gt; 50% untuk tinjauan ulang sistem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi x jarak angkut menimbang tata letak diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: perusahaan makanan ringan lokal berawal dari produksi batch dapur rumah; saat 1 varian keripik mendominasi 70% penjualan nasional, varian itu wajib dipisahkan ke lini aliran kontinu tersendiri. Latihan: sebutkan risiko jika sebuah pabrik bertahan di sistem jobbing saat volume pasar melonjak 10× lipat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas peramalan permintaan statistik deret waktu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AGV berjalur tetap; AMR bernavigasi mandiri dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi pengantar langsung Bab 2 (Matriks Produk–Proses). Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membangun lini khusus mahal untuk produk yang tren pasarnya masih baru dan belum terbukti bertahan lama.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Aliran Material versus Aliran Informasi dalam Sistem Produksi</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa kelancaran fisik selalu bergantung pada ketepatan sinyal instruksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan alur fisik benda kerja dan alur informasi jadwal/pesanan di keempat jenis sistem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada jobbing: instruksi kerja unik per PO (<em>traveler/routing</em>); pada batch: perintah kerja per lot dan papan jadwal; pada lini massal: <em>takt time</em> dan sinyal tarik (kanban); pada kontinu: sistem kendali terdistribusi (DCS).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Information-material coupling</em>: keselarasan antara waktu pengiriman instruksi kerja dan pergerakan fisik material agar tidak terjadi tunggu atau produksi berlebih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Audit alur cepat: ikuti satu pesanan dari diterima tim penjualan hingga selesai dikemas; hitung berapa lama barang menunggu informasi (approval, gambar, jadwal) dibanding waktu pemrosesan mesin nyata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem AGV berjalur tetap; AMR bernavigasi mandiri sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di sebuah bengkel permesinan jobbing, benda kerja hanya berada di mesin CNC 4 jam, tetapi menunggu revisi gambar dan antrean jadwal 5 hari kerja. Latihan: sebutkan 1 sinyal informasi utama yang menggerakkan produksi di lini perakitan mobil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur teknis perangkat lunak ERP/MES.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan analisis waktu tunggu (Little's Law) di Bab 8. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti mesin produksi lebih cepat padahal penghambat utama lead time berasal dari lambatnya aliran informasi surat perintah kerja.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Contoh Konteks Industri Indonesia dari Bengkel hingga Kilang</h3></summary>
+  <p><strong>Catatan:</strong> Memberi gambaran nyata empat sistem produksi pada lanskap manufaktur nasional.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengklasifikasikan contoh nyata pabrik di Indonesia ke dalam jobbing, batch, massal, atau kontinu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Jobbing (bengkel pembuat mold/die Cikarang, fabrikasi kapal khusus Batam); Batch (pabrik furnitur ekspor Jepara, farmasi, komponen Tier 2); Massal (perakitan motor/mobil Karawang, elektronik); Kontinu (kilang minyak, pabrik semen, tepung terigu, kertas).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Hybrid plant</em>: pabrik nyata yang menggabungkan lebih dari satu sistem (misal komponen dicetak secara batch lalu dirakit pada lini aliran kontinu).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji lapangan: perhatikan apakah mesin dikelompokkan per jenis fungsi (bubut berkumpul dengan bubut) atau berjajar mengikuti urutan pembuatan satu produk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem AGV berjalur tetap; AMR bernavigasi mandiri diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pabrik komponen otomotif di Bekasi sering menjalankan sistem <em>batch</em> di area stamping (karena cetakan berganti-ganti) dan sistem <em>flow line</em> di area perakitan akhir. Latihan: berikan 2 contoh tambahan industri lokal yang bersifat hibrida.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas data statistik ekonomi makro industri nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem frekuensi x jarak angkut menimbang tata letak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup bab orientasi sebelum membedah Matriks Hayes–Wheelwright di Bab 2. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa seluruh gedung pabrik memakai satu label sistem tunggal padahal departemen pemrosesan dan perakitannya bekerja dengan pola berbeda.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 2: Salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing</h2></summary>
+<summary><h2>Bab 2: Matriks Produk–Proses Hayes dan Wheelwright (1979)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian di sini pemilihan sistem dan konsekuensinya: jobbing dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung di sini pemilihan sistem dan konsekuensinya: jobbing; Penerapan di sini pemilihan sistem dan konsekuensinya: jobbing pada kasus nyata; Salah tafsir yang lazim mengenai di sini pemilihan sistem dan konsekuensinya: jobbing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian di sini pemilihan sistem dan konsekuensinya: jobbing dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini pemilihan sistem dan konsekuensinya: jobbing secara tepat dalam rangkaian salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Pada akhir subbab, pembaca sanggup membedakan di sini pemilihan sistem dari konsekuensinya: jobbing dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian di sini pemilihan sistem dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing</li>
-    <li>Pokok konsekuensinya: jobbing pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; dimensi hitung terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini pemilihan sistem dan konsekuensinya: jobbing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Pembaca dikenalkan pada kosakata pokoknya — di sini pemilihan sistem; konsekuensinya: jobbing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini pemilihan sistem dan konsekuensinya: jobbing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing yang memuat di sini pemilihan sistem: diketahui dan ditanyakan ditulis lebih dulu, pakem konveyor palet menghubungkan produksi dan gudang diterapkan pada di sini pemilihan sistem dan konsekuensinya: jobbing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini pemilihan sistem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung di sini pemilihan sistem dan konsekuensinya: jobbing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, di sini pemilihan sistem dan konsekuensinya: jobbing meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung di sini pemilihan sistem dan konsekuensinya: jobbing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem prinsip penanganan: kurangi jarak dan angkat ulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membedah kerangka klasik Hayes dan Wheelwright sebagai alat diagnosis strategis keselarasan antara produk dan sistem produksi.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung di sini pemilihan sistem dan konsekuensinya: jobbing</h3></summary>
-
+  <summary><h3>A. Membaca Sumbu Horisontal (Produk) dan Sumbu Vertikal (Proses)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami cara memplot lini produk perusahaan di dalam matriks 2 dimensi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini pemilihan sistem dan konsekuensinya: jobbing secara tepat dalam rangkaian salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini pemilihan sistem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menempatkan portofolio produk ke dalam koordinat volume/standarisasi terhadap struktur aliran proses.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung di sini pemilihan sistem pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sumbu atas (Volume rendah &amp; unik → Volume sangat tinggi &amp; komoditas); Sumbu kiri (Job shop → Batch → Assembly line → Continuous flow); makna garis diagonal utama.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini pemilihan sistem dan konsekuensinya: jobbing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — di sini pemilihan sistem; konsekuensinya: jobbing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Product-Process Matrix</em>: peta strategis yang diperkenalkan Robert Hayes dan Steven Wheelwright (1979) untuk menyelaraskan siklus hidup produk dengan pilihan proses manufaktur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini pemilihan sistem dan konsekuensinya: jobbing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah pemetaan: (1) daftar semua keluarga produk utama beserta volume tahunan dan jumlah varian; (2) identifikasi struktur aliran aktual tiap produk; (3) plot titik pada matriks untuk melihat apakah berada di diagonal atau melenceng.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing yang memuat di sini pemilihan sistem: diketahui dan ditanyakan ditulis lebih dulu, pakem prinsip penanganan: kurangi jarak dan angkat ulang diterapkan pada di sini pemilihan sistem dan konsekuensinya: jobbing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini pemilihan sistem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: produsen minyak goreng curah berada di sudut kanan bawah (volume sangat tinggi, aliran kontinu), sedangkan pembuat mesin industri khusus berada di kiri atas (unik, job shop). Latihan: plot posisi sebuah pabrik percetakan buku digital <em>print-on-demand</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian di sini pemilihan sistem dan konsekuensinya: jobbing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan di sini pemilihan sistem dan konsekuensinya: jobbing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proyek konstruksi skala tunggal secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian di sini pemilihan sistem dan konsekuensinya: jobbing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, di sini pemilihan sistem dan konsekuensinya: jobbing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan di sini pemilihan sistem dan konsekuensinya: jobbing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AGV berjalur tetap; AMR bernavigasi mandiri dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan di sini pemilihan sistem dan konsekuensinya: jobbing pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini pemilihan sistem dan konsekuensinya: jobbing secara tepat dalam rangkaian salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok di sini pemilihan sistem tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan di sini pemilihan sistem dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing</li>
-    <li>Pokok konsekuensinya: jobbing pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini pemilihan sistem dan konsekuensinya: jobbing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: frekuensi x jarak angkut menimbang tata letak. Istilah penyusunnya — di sini pemilihan sistem; konsekuensinya: jobbing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini pemilihan sistem dan konsekuensinya: jobbing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing yang memuat di sini pemilihan sistem: diketahui dan ditanyakan ditulis lebih dulu, pakem konveyor palet menghubungkan produksi dan gudang diterapkan pada di sini pemilihan sistem dan konsekuensinya: jobbing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini pemilihan sistem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung di sini pemilihan sistem dan konsekuensinya: jobbing") dan subbab berikutnya ("Salah tafsir yang lazim mengenai di sini pemilihan sistem dan konsekuensinya: jobbing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung di sini pemilihan sistem dan konsekuensinya: jobbing" sebagai bekal masuk; tanpa bekal itu, di sini pemilihan sistem dan konsekuensinya: jobbing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai di sini pemilihan sistem dan konsekuensinya: jobbing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem tata letak proses lawan produk menentukan pola aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi alat diagnostik utama untuk Bab 3–6. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada di sini pemilihan sistem dan konsekuensinya: jobbing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (prinsip penanganan: kurangi jarak dan angkat ulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memperlakukan seluruh 50 produk perusahaan sebagai satu titik rata-rata alih-alih memplot setiap keluarga produk secara terpisah.</p>
   </details>
 
+
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai di sini pemilihan sistem dan konsekuensinya: jobbing</h3></summary>
-
+  <summary><h3>B. Konsekuensi Berada di Atas Diagonal (Proses Terlalu Fleksibel)</h3></summary>
+  <p><strong>Catatan:</strong> Mendiagnosis pemborosan biaya akibat memakai sistem fleksibel untuk barang standar bervolume tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini pemilihan sistem dan konsekuensinya: jobbing secara tepat dalam rangkaian salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini pemilihan sistem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan kerugian finansial ketika produk standar massal masih diproduksi dengan sistem job shop atau batch kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai di sini pemilihan sistem dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing</li>
-    <li>Pokok konsekuensinya: jobbing pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Biaya setup berulang tidak perlu; pemborosan pemindahan material antar-departemen; biaya tenaga kerja terampil tinggi untuk tugas repetitif; hilangnya skala ekonomi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: di sini pemilihan sistem dan konsekuensinya: jobbing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — AGV berjalur tetap; AMR bernavigasi mandiri. Istilah penyusunnya — di sini pemilihan sistem; konsekuensinya: jobbing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Above-the-diagonal mismatch</em>: kondisi ketika perusahaan membayar biaya fleksibilitas yang sebenarnya tidak lagi dibutuhkan oleh pasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada di sini pemilihan sistem dan konsekuensinya: jobbing bertumpu pada pakem kelompok ini: WMS mencatat lokasi dan pergerakan persediaan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal di sini pemilihan sistem dan konsekuensinya: jobbing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gejala terukur: frekuensi pergantian alat tinggi, ruang WIP sesak, harga jual kalah bersaing dengan kompetitor bervolume besar yang sudah menggunakan lini berdedikasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing diambil kasus yang memuat di sini pemilihan sistem, lalu di sini pemilihan sistem dan konsekuensinya: jobbing dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data di sini pemilihan sistem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga di sini pemilihan sistem dan konsekuensinya: jobbing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pabrik botol plastik tetap memproduksi 1 SKU air mineral paling laris memakai mesin batch manual yang harus disetel ulang tiap hari, sehingga biaya per botol 20% lebih mahal dibanding pesaing berjalur khusus. Latihan: sebutkan 2 tindakan koreksi bila sebuah produk melenceng ke atas diagonal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan di sini pemilihan sistem dan konsekuensinya: jobbing pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait di sini pemilihan sistem dan konsekuensinya: jobbing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis titik impas akuntansi rinci (dibahas di Bab 11).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan di sini pemilihan sistem dan konsekuensinya: jobbing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, di sini pemilihan sistem dan konsekuensinya: jobbing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait di sini pemilihan sistem dan konsekuensinya: jobbing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing dengan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan tanda bahaya dengan strategi peralihan ke lini aliran di Bab 5. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada di sini pemilihan sistem dan konsekuensinya: jobbing, kekeliruan khas pembaca adalah tertukar antara di sini pemilihan sistem dan konsekuensinya: jobbing, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira mempertahankan fleksibilitas tinggi selalu baik meskipun pelanggan hanya meminta 2 jenis produk standar sepanjang tahun.</p>
   </details>
 
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait di sini pemilihan sistem dan konsekuensinya: jobbing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini pemilihan sistem dan konsekuensinya: jobbing secara tepat dalam rangkaian salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai di sini pemilihan sistem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait di sini pemilihan sistem dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing</li>
-    <li>Pokok konsekuensinya: jobbing pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah di sini pemilihan sistem dan konsekuensinya: jobbing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Istilah penyusunnya — di sini pemilihan sistem; konsekuensinya: jobbing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks di sini pemilihan sistem dan konsekuensinya: jobbing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing yang memuat di sini pemilihan sistem: diketahui dan ditanyakan ditulis lebih dulu, pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil diterapkan pada di sini pemilihan sistem dan konsekuensinya: jobbing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada di sini pemilihan sistem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada di sini pemilihan sistem dan konsekuensinya: jobbing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai di sini pemilihan sistem dan konsekuensinya: jobbing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan di sini pemilihan sistem dan konsekuensinya: jobbing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai di sini pemilihan sistem dan konsekuensinya: jobbing" sebagai bekal masuk; tanpa bekal itu, di sini pemilihan sistem dan konsekuensinya: jobbing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan di sini pemilihan sistem dan konsekuensinya: jobbing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem tata letak proses lawan produk menentukan pola aliran dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan di sini pemilihan sistem dan konsekuensinya: jobbing</h3></summary>
-
+  <summary><h3>C. Konsekuensi Berada di Bawah Diagonal (Proses Terlalu Kaku)</h3></summary>
+  <p><strong>Catatan:</strong> Mendiagnosis risiko kehilangan pesanan dan biaya henti akibat mengotomasi terlalu dini.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan di sini pemilihan sistem dan konsekuensinya: jobbing secara tepat dalam rangkaian salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Pada akhir subbab, pembaca sanggup membedakan di sini pemilihan sistem dari konsekuensinya: jobbing dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing.</p>
-
+  <p>Pembaca mampu menjelaskan bahaya memproduksi barang bervariasi tinggi di atas lini kaku berkecepatan tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan di sini pemilihan sistem dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing</li>
-    <li>Pokok konsekuensinya: jobbing pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Waktu ganti model (changeover) sangat panjang; biaya investasi awal (CAPEX) tidak tertutupi volume aktual; pemborosan lembur dan scrap saat berpindah varian.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti di sini pemilihan sistem dan konsekuensinya: jobbing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Pembaca dikenalkan pada kosakata pokoknya — di sini pemilihan sistem; konsekuensinya: jobbing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Below-the-diagonal mismatch</em>: jebakan otomasi berlebih ketika sistem kehilangan kelincahan melayani perubahan variasi pasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur di sini pemilihan sistem dan konsekuensinya: jobbing diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi di sini pemilihan sistem dan konsekuensinya: jobbing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gejala terukur: utilisasi lini sangat rendah (&lt; 40%), waktu berhenti ganti model lebih lama dari waktu jalan produksi, dan tumpukan stok barang lambat laku akibat dipaksa produksi dalam lot raksasa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus di sini pemilihan sistem dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi x jarak angkut menimbang tata letak pada di sini pemilihan sistem dan konsekuensinya: jobbing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data di sini pemilihan sistem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang di sini pemilihan sistem dan konsekuensinya: jobbing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah perusahaan minuman memasang lini pengisian otomatis berkecepatan 30.000 botol/jam untuk melayani 15 varian rasa musiman bervolume kecil; alhasil 60% jam kerja habis untuk pencucian pipa dan ganti botol. Latihan: sebutkan 2 konsekuensi finansial jika pabrik terlanjur berada di bawah diagonal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait di sini pemilihan sistem dan konsekuensinya: jobbing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas keputusan likuidasi aset mesin bekas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait di sini pemilihan sistem dan konsekuensinya: jobbing" sebagai bekal masuk; tanpa bekal itu, di sini pemilihan sistem dan konsekuensinya: jobbing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing untuk dipakai pada bab berikutnya, "Bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil di sini pemilihan sistem dan konsekuensinya: jobbing sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan pembahasan FMS sebagai jalan tengah di Bab 7. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada di sini pemilihan sistem dan konsekuensinya: jobbing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang di sini pemilihan sistem dan konsekuensinya: jobbing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konveyor palet menghubungkan produksi dan gudang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membeli lini transfer otomatis penuh untuk produk rintisan yang desain dan volumenya masih berubah setiap kuartal.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Menghindari Jebakan Menggunakan Satu Sistem untuk Semua Produk</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal konsep 'plant-within-a-plant' guna melayani produk pada fase hidup berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang pemisahan zona produksi untuk varian volume tinggi (<em>runners</em>) dan varian pesanan khusus (<em>strangers</em>).</p>
+  <h4>Poin bahasan</h4>
+  <p>Analisis ABC/Pareto SKU (Runners/Repeaters/Strangers); pemisahan gedung atau zona mesin agar pesanan kecil kustom tidak mengacaukan aliran lini cepat.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Plant-within-a-plant (PWP)</em>: strategi membagi satu pabrik fisik menjadi sub-unit operasional berbeda yang masing-masing fokus pada kelompok volume/variasi homogen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pemisahan: urutkan SKU berdasarkan volume tahunan → alokasikan ~80% volume stabil (<em>runners</em>) ke lini aliran berdedikasi → arahkan sisa pesanan kecil tak rutin (<em>strangers</em>) ke area jobbing/batch fleksibel terpisah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pabrik komponen listrik menempatkan 3 varian stopkontak terlaris pada lini perakitan khusus berkecepatan tinggi, sementara pesanan warna khusus hotel ditangani terpisah di sel kecil fleksibel. Latihan: sebutkan 2 manfaat langsung memisahkan <em>runners</em> dari <em>strangers</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas desain arsitektur bangunan pabrik sipil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani matriks teoritis ke keputusan arsitektur hibrida di Bab 7 &amp; 14. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyelipkan pesanan darurat 10 unit kustom ke tengah lini perakitan massal yang sedang mengejar target ribuan unit.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Lima Kesalahan Umum Membaca Matriks Hayes–Wheelwright</h3></summary>
+  <p><strong>Catatan:</strong> Mendorong penggunaan matriks sebagai alat diskusi strategis yang luwes, bukan dogma kaku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengkritisi keterbatasan matriks klasik ketika berhadapan dengan teknologi manufaktur modern.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menganggap diagonal sebagai hukum mutlak; mengabaikan posisi produk di fase siklus hidup; over-automating terlalu awal; menerapkan matriks tunggal ke seluruh pabrik; mengabaikan peran otomasi fleksibel (CNC/FMS) yang menggeser batas trade-off.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Diagonal drift</em>: pergeseran bertahap teknologi modern (FMS, cetak 3D industri, SMED) yang memperlebar area operasi efisien di luar garis diagonal sempit 1979.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tinjau ulang: gunakan matriks sebagai <strong>peta pembuka diskusi</strong> bersama tim penjualan dan teknik, lalu lengkapi dengan perhitungan biaya nyata (Bab 11) serta analisis aliran WIP (Bab 8).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: teknologi mesin CNC 5-sumbu dan pengganti palet otomatis kini memungkinkan batch kecil diproduksi dengan biaya per unit mendekati produksi massal tanpa terjebak di atas diagonal. Latihan: jelaskan mengapa diagonal matriks sebaiknya dianggap sebagai kecenderungan, bukan hukum mati.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas historiografi akademik artikel asli 1979 secara panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kerangka pemetaan strategis sebelum membedah detail keempat sistem di Bab 3–6. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menolak investasi teknologi fleksibel hanya karena secara kaku mengira produk harus selalu tepat menempel di garis diagonal klasik.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</h2></summary>
+<summary><h2>Bab 3: Sistem Jobbing (Job Shop / Make-to-Order)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah; Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata; Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle); Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah karakteristik, kekuatan, titik rawan biaya, serta implikasi tenaga kerja dan WIP pada sistem produksi jobbing.</p>
 
   <details>
-  <summary><h3>A. Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Karakteristik Aliran Acak (Jumbled Flow) dan Tata Letak Proses</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana komponen unik bergerak berpindah-pindah antar-departemen fungsi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan sistem per produk (volume tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi ciri operasional dan pola perpindahan material di lingkungan <em>job shop</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemilihan sistem per produk (volume dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Volume kecil hingga menengah; pesanan unik (<em>make-to-order</em>); mesin dikelompokkan berdasarkan fungsi (bubut, frais, las, gerinda); alur bolak-balik tidak berpola tetap.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Jumbled flow</em>: pola pergerakan benda kerja yang tidak seragam karena setiap pesanan memiliki urutan operasi (<em>routing</em>) tersendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji identitas: gambar diagram spaghetti (jejak perjalanan 5 pesanan berbeda di peta lantai). Jika garis-garis saling bersilangan tajam membentuk jaring kusut, sistem tersebut bekerja sebagai job shop.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem AGV berjalur tetap; AMR bernavigasi mandiri sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bengkel pembuat cetakan injeksi (mold maker) memproses inti baja yang harus berpindah dari frais CNC → perlakuan panas → gerinda permukaan → EDM → poles manual dengan rute berbeda untuk tiap desain pelanggan. Latihan: sebutkan 2 industri jasa yang memiliki pola kerja mirip job shop.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab berikutnya ("Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma optimasi penjadwalan job shop (milik Buku 07).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan sistem per produk (volume, variasi, lifecycle) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Ke depan, hasilnya diteruskan ke "Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) dengan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membandingkan secara langsung dengan sistem batch di Bab 4. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan sistem per produk (volume, variasi, lifecycle), kekeliruan khas pembaca adalah tertukar antara pemilihan sistem per produk (volume dan variasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memaksa tata letak garis lurus tetap pada bengkel pesanan unik sehingga setengah mesin di baris selalu menganggur.</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Ketergantungan pada Mesin Serbaguna dan Operator Terampil</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa struktur biaya variabel job shop didominasi upah keahlian tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Pada akhir subbab, pembaca sanggup membedakan pemilihan sistem per produk (volume dari variasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-
+  <p>Pembaca mampu menganalisis implikasi kebutuhan kompetensi SDM terhadap kapasitas dan biaya job shop.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemilihan sistem per produk (volume dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Mesin serbaguna (CNC machining center, bubut manual, mesin las TIG); operator mampu membaca gambar teknik berbeda tiap hari dan melakukan penyetelan (<em>setup</em>) sendiri; kesulitan merekrut tenaga berpengalaman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>General-purpose equipment</em>: mesin yang dirancang fleksibel untuk mengerjakan berbagai geometri dan ukuran komponen berbeda dengan penyesuaian perkakas ringan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Struktur biaya: investasi mesin per jenis lebih rendah daripada lini khusus, tetapi biaya tenaga kerja langsung per unit tinggi karena rasio waktu penyetelan dan pemantauan manual besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem frekuensi x jarak angkut menimbang tata letak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: operator bengkel frais kustom memerlukan keahlian memprogram toolpath baru dan menyetel jig manual setiap kali PO berganti, berbeda dari operator lini massal yang cukup memuat komponen berulang kali. Latihan: jelaskan risiko utama bila seorang operator senior kunci di bengkel job shop mengundurkan diri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab sebelumnya ("Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kurikulum pelatihan vokasi permesinan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) dengan pakem AGV berjalur tetap; AMR bernavigasi mandiri; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempersiapkan analisis perbandingan biaya per unit di Bab 11. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan sistem per produk (volume, variasi, lifecycle), kekeliruan khas pembaca adalah tertukar antara pemilihan sistem per produk (volume dan variasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengganti operator terampil job shop dengan pekerja tanpa pelatihan demi memangkas gaji sehingga tingkat scrap dan waktu setup melonjak.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan sistem per produk (volume dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok kegagalan model pemilihan sistem per produk (volume pada subbab ini</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan sistem per produk (volume, variasi, lifecycle), dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) yang memuat pemilihan sistem per produk (volume: diketahui dan ditanyakan ditulis lebih dulu, pakem AGV berjalur tetap; AMR bernavigasi mandiri diterapkan pada pemilihan sistem per produk (volume, variasi, lifecycle) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan sistem per produk (volume diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem prinsip penanganan: kurangi jarak dan angkat ulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>C. Mengapa WIP Tinggi dan Lead Time Panjang Menjadi Risiko Bawaan</h3></summary>
+  <p><strong>Catatan:</strong> Mengungkap penyebab utama keterlambatan janji pengiriman pada lingkungan MTO.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan sistem per produk (volume dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memetakan bagaimana variasi rute dan waktu setup memicu antrean panjang di depan mesin.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan sistem per produk (volume dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Proporsi waktu kerja nilai tambah (sering &lt; 10%) vs waktu antre menunggu giliran mesin (&gt; 80%); penumpukan tumpukan baja di sebelah mesin frais; ketidakpastian janji kirim.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan sistem per produk (volume, variasi, lifecycle), dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Queue time dominance</em>: fenomena di mana sebagian besar lead time pesanan habis untuk menunggu di belakang pekerjaan lain, bukan saat dipotong mesin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AGV berjalur tetap; AMR bernavigasi mandiri. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Diagnosis cepat: pilih 5 PO yang baru selesai; bandingkan total jam proses mesin aktual di kartu kerja terhadap total hari kalender sejak bahan masuk hingga kirim.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) yang memuat pemilihan sistem per produk (volume: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi x jarak angkut menimbang tata letak diterapkan pada pemilihan sistem per produk (volume, variasi, lifecycle) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan sistem per produk (volume diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: satu komponen katup khusus membutuhkan waktu mesin total 6 jam, tetapi lead time aktual pelanggan mencapai 18 hari kerja karena mengantre di tiga departemen berbeda. Latihan: sebutkan 2 dampak langsung bila tumpukan PO yang dilepas ke bengkel dibiarkan tanpa batas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus kuantitatif Little's Law dibahas lengkap di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem prinsip penanganan: kurangi jarak dan angkat ulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan sistem per produk (volume dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemilihan sistem per produk (volume dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: AGV berjalur tetap; AMR bernavigasi mandiri. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem konveyor palet menghubungkan produksi dan gudang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Pada akhir subbab, pembaca sanggup membedakan pemilihan sistem per produk (volume dari variasi dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pemilihan sistem per produk (volume dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan sistem per produk (volume, variasi, lifecycle) sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan sistem per produk (volume, variasi, lifecycle) diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan sistem per produk (volume, variasi, lifecycle) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan sistem per produk (volume dari awal sampai akhir: rumusan soal, penerapan pakem AGV berjalur tetap; AMR bernavigasi mandiri pada pemilihan sistem per produk (volume, variasi, lifecycle), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan sistem per produk (volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan sistem per produk (volume, variasi, lifecycle) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem frekuensi x jarak angkut menimbang tata letak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan sistem per produk (volume, variasi, lifecycle) sebagai bahan mentahnya.</p>
-
+  <p>Mengarahkan pembaca pada alasan memilih sistem seluler atau batch terencana. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan sistem per produk (volume, variasi, lifecycle) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konveyor palet menghubungkan produksi dan gudang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melepas lebih banyak surat perintah kerja ke lantai bengkel dengan harapan 'pekerjaan lebih cepat selesai' — padahal justru memperpanjang antrean.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>D. Strategi Estimasi Biaya, Penawaran (Quoting), dan Penjadwalan Kasar</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana job shop menjaga margin laba saat setiap pesanan memiliki spesifikasi berbeda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan sistem per produk (volume — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menguraikan komponen utama estimasi harga dan janji kirim pada pesanan unik MTO.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Estimasi jam mesin &amp; jam setup; cadangan risiko desain baru/scrap; perhitungan kapasitas tersedia sebelum menjanjikan tanggal kirim; perbedaan janji berbasis kapasitas nyata vs tebakan penjualan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Job quoting</em>: perhitungan perkiraan biaya bahan, pemesinan, setup, dan risiko untuk menetapkan harga serta tenggat pesanan unik sebelum kontrak ditandatangani.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Formula ringkas: $\text{Harga Dasar} = C_{\text{bahan}} + (\text{Jam Mesin} + \text{Jam Setup}) \times \text{Tarif Jam} + C_{\text{subkontrak}} + \text{Margin Risiko}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem WMS mencatat lokasi dan pergerakan persediaan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bengkel CNC yang sering lupa memasukkan jam pemrograman CAM dan uji coba sampel pertama mengalami kerugian pada pesanan 1–2 unit meski mesin terus penuh. Latihan: sebutkan 2 komponen biaya tersembunyi yang wajib masuk saat menghitung penawaran pesanan MTO.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail algoritma penjadwalan mesin Buku 07.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai pemilihan sistem per produk (volume, variasi, lifecycle) dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan operasional jobbing dengan analisis biaya Bab 10. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memberi harga dan janji kirim tetap tanpa menanyakan beban antrean bottleneck yang sedang menumpuk di bengkel.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Kapan Jobbing Harus Dipertahankan vs Ditingkatkan ke Batch/Seluler?</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan titik pemicu kapan bengkel pesanan khusus perlu mulai memisahkan produk berulang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali gejala pesanan berulang yang sudah layak keluar dari lingkungan jobbing murni.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pesanan yang dipesan ulang ≥ 4× setahun; volume menembus batas efisien seluler; tekanan harga jual dari pelanggan yang mulai meminta potongan volume.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Graduation trigger</em>: ambang volume atau frekuensi ulang yang menandai sebuah produk siap dipindahkan dari job shop menuju sistem batch atau sel khusus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji cepat: tinjau 10 pesanan terbesar selama 12 bulan terakhir — jika satu keluarga komponen menyumbang &gt; 30% jam kerja bengkel, pertimbangkan kuat membuat sel semi-berdedikasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bengkel perkakas mulai memisahkan produksi 3 ukuran baut khusus langganan tetap ke sudut sel mandiri sehingga bengkel utama kembali fokus pada pesanan cetakan unik. Latihan: sebutkan 1 tanda pasar bahwa sebuah produk jobbing mulai memasuki fase kedewasaan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang pembahasan penuh transisi Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 3 secara mulus menuju sistem Batch di Bab 4. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tetap melayani pesanan berulang ribuan unit di jalur jobbing acak sehingga kalah harga saat ditender ulang pelanggan.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 4: Batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h2></summary>
+<summary><h2>Bab 4: Sistem Batch (Disconnected Line Flow)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik; Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik; Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik; Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung klasifikasi pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diringkas oleh pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi dari awal sampai akhir: rumusan soal, penerapan pakem AGV berjalur tetap; AMR bernavigasi mandiri pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem tata letak proses lawan produk menentukan pola aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas titik tengah paling umum di industri komponen menengah: memproduksi barang serupa secara berulang dalam kelompok lot.</p>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
+  <summary><h3>A. Karakteristik Aliran Terputus (Batch) dan Pengelompokan Pesanan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami logika menggabungkan kebutuhan produk sama untuk menekan beban pergantian setelan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan perbedaan operasional utama antara job shop dan sistem produksi batch.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai klasifikasi dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Produk berulang namun bervariasi (<em>make-to-stock</em> atau <em>assemble-to-order</em>); mesin tetap berpola fungsi atau semi-linier; perpindahan dilakukan satu lot/kotak sekaligus setelah seluruh isi lot selesai di satu stasiun.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Batch production</em>: metode manufaktur yang memproses sekelompok unit identik bersama-sama sebelum mesin disetel ulang untuk produk berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diringkas oleh pakem kelompok berikut: WMS mencatat lokasi dan pergerakan persediaan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pola ukuran lot: semakin panjang waktu ganti model (<em>setup/changeover time</em>), semakin besar dorongan manajemen untuk memperbesar ukuran batch agar porsi waktu setup per unit mengecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi dari awal sampai akhir: rumusan soal, penerapan pakem prinsip penanganan: kurangi jarak dan angkat ulang pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik stamping mencetak 5.000 pcs Braket A selama 1 shift, lalu mengganti cetakan selama 90 menit untuk mencetak 3.000 pcs Braket B; barang dipindah per palet penuh ke stasiun las. Latihan: sebutkan 2 keuntungan efisiensi batch dibanding jobbing.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus EOQ/EPQ persediaan gudang secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem frekuensi x jarak angkut menimbang tata letak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan ukuran batch dengan ledakan WIP di Bab 8. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem WMS mencatat lokasi dan pergerakan persediaan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyimpan stok barang jadi raksasa berminggu-minggu hanya untuk menutupi lamanya waktu ganti cetakan di mesin.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Pada akhir subbab, pembaca sanggup membedakan klasifikasi dari istilah jenis produksi ada di Buku 01 (Teknik dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang klasifikasi dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diringkas oleh pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus klasifikasi dari awal sampai akhir: rumusan soal, penerapan pakem AGV berjalur tetap; AMR bernavigasi mandiri pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data klasifikasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WMS mencatat lokasi dan pergerakan persediaan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagai bahan mentahnya.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
+  <summary><h3>B. Harga Tersembunyi dari Ukuran Batch Terlalu Besar</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan dampak negatif memaksa lot produksi raksasa terhadap kas, gudang, dan deteksi mutu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung konsekuensi ruang, modal kerja, dan risiko cacat massal akibat batch berlebih.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan klasifikasi dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Modal terikat pada WIP dan barang jadi; keterlambatan mendeteksi cacat (5.000 unit terlanjur dicetak salah sebelum stasiun berikutnya sempat mengecek); lead time panjang menunggu seluruh kotak penuh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Batch transfer delay</em>: waktu tunggu unit pertama yang sudah selesai di sebuah mesin sembari menunggu unit ke-500 selesai diproses sebelum seluruh keranjang boleh pindah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AGV berjalur tetap; AMR bernavigasi mandiri. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Perbandingan sederhana: memindahkan kotak berisi 100 unit dibanding kotak 1.000 unit memangkas waktu tunggu antar-stasiun hingga hampir 10× lipat jika jarak pindah singkat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik yang memuat klasifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi x jarak angkut menimbang tata letak diterapkan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: saat sebuah pabrik injeksi plastik mencetak lot bulanan 50.000 tutup botol sekaligus, ditemukan cacat penyusutan 3 hari kemudian sehingga 20.000 unit langsung menjadi limbah. Latihan: sebutkan 3 risiko tersembunyi dari membesarkan ukuran batch tanpa memperpendek waktu setup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik SMED langkah demi langkah secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem prinsip penanganan: kurangi jarak dan angkat ulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi alasan kuat untuk mempelajari transisi menuju aliran garis di Bab 5. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (AGV berjalur tetap; AMR bernavigasi mandiri); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengukur efisiensi operator hanya dari kecepatan potong mesin tanpa peduli apakah output batch tersebut menumpuk berdebu di lorong gudang.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
+  <summary><h3>C. Kapan Batch Tetap Menjadi Pilihan Terbaik</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga objektivitas bahwa tidak semua pabrik harus berubah menjadi aliran kontinu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali kondisi pasar dan teknis di mana produksi batch justru paling rasional dan menguntungkan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam klasifikasi dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Permintaan berulang namun musiman/menengah; proses memerlukan pembersihan/sterilisasi wajib antar-produk (farmasi, cat, makanan); ketiadaan volume cukup untuk membeli mesin khusus per SKU.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Rational batching</em>: keputusan sengaja mempertahankan sistem batch karena variasi produk dan kebutuhan teknis proses (seperti ketertelusuran lot steril) mewajibkannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji kelayakan: bila satu SKU hanya memakai &lt; 30% kapasitas satu mesin per minggu, menggabungkannya secara batch di atas mesin berbagi pakai biasanya lebih ekonomis dibanding membeli mesin khusus terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diambil kasus yang memuat klasifikasi, lalu klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pabrik farmasi wajib memproduksi obat secara batch demi verifikasi ketertelusuran nomor lot, pembersihan ruang steril (line clearance), dan pelepasan QC per lot. Latihan: berikan 2 contoh proses manufaktur selain farmasi yang secara alami tetap ideal dijalankan secara batch.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas regulasi CPOB/GMP farmasi secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang fixed versus flexible manufacturing". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi pemahaman seimbang sebelum memasuki sistem produksi massal di Bab 5. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sistem batch selalu 'ketinggalan zaman' dan harus dihapuskan tanpa memperhitungkan biaya sanitasi atau ketertelusuran lot.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Menyeimbangkan Ukuran Batch dengan Perbaikan Changeover</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan satu tuas utama untuk mengecilkan batch tanpa mengorbankan kapasitas mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan hubungan antara waktu ganti model (<em>changeover</em>) dan ukuran batch minimum yang sehat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Memisahkan kerja eksternal (disiapkan saat mesin jalan) dari kerja internal (saat mesin mati); efek langsung memperpendek waktu ganti model 90 menit → 20 menit terhadap fleksibilitas batch.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Internal vs External setup</em>: pembedaan aktivitas ganti alat yang memaksa mesin berhenti total dari aktivitas persiapan yang dapat dikerjakan lebih dulu saat mesin masih berproduksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Simulasi kapasitas: jika waktu jalan tersedia 400 menit/shift dan ada 4 kali ganti model @ 60 menit (total 240 menit hilang), kapasitas bersih tinggal 160 menit; memangkas ganti model ke 15 menit membebaskan 180 menit produksi baru.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bengkel cetak plastik memangkas ganti cetakan dari 2 jam ke 30 menit dengan memanaskan cetakan cadangan di luar mesin terlebih dahulu, memungkinkan pabrik melayani ukuran pesanan 4× lebih kecil tanpa kehilangan output. Latihan: hitung tambahan waktu produksi per hari jika 3 kali setup dipangkas masing-masing 25 menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perangkat keras quick-die-change hidrolik rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan perbandingan efisiensi terhadap lini massal di Bab 5. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba memotong ukuran batch menjadi setengahnya tanpa mengurangi waktu setup terlebih dahulu sehingga kapasitas mesin langsung habis terpakai setup.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Ringkasan Ciri Kunci Sistem Batch untuk Perbandingan Matriks</h3></summary>
+  <p><strong>Catatan:</strong> Memadatkan parameter operasional batch sebagai rujukan bab perbandingan biaya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan keunggulan dan batas kinerja batch terhadap jobbing dan assembly line.</p>
+  <h4>Poin bahasan</h4>
+  <p>Variasi sedang; volume sedang; aliran terputus; WIP tinggi-sedang; ketergantungan keterampilan operator sedang; biaya setup menjadi faktor penentu utama.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>System profile summary</em>: rangkuman cepat profil kinerja untuk memilih sistem di Bab 13.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Isi kartu profil 4 baris (Fleksibilitas, Biaya/unit, WIP, Sensitivitas setup) untuk dibandingkan langsung dengan Bab 3, 5, dan 6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pabrik komponen Tier 2 Indonesia rata-rata beroperasi pada titik ini — perlu fleksibel melayani beberapa model mobil namun harus menjaga biaya tetap ketat. Latihan: sebutkan 1 masalah operasional terbesar jika sistem batch tidak memiliki aturan ukuran lot yang disiplin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menambah perhitungan matematika baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 sebelum membahas lini perakitan massal Bab 5. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan pencatatan sisa waktu tunggu antar-departemen sehingga lead time batch terlihat singkat di kertas namun lama di kenyataan.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang fixed versus flexible manufacturing</h2></summary>
+<summary><h2>Bab 5: Sistem Produksi Massal (Assembly Line / Connected Line Flow)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fixed versus flexible manufacturing; Bukti, data, dan contoh pendukung fixed versus flexible manufacturing; Penerapan fixed versus flexible manufacturing pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang fixed versus flexible manufacturing sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian salah tafsir yang lazim tentang fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fixed versus flexible manufacturing dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; dimensi hitung terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fixed versus flexible manufacturing meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang fixed versus flexible manufacturing. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WMS mencatat lokasi dan pergerakan persediaan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membedah karakteristik lini aliran terhubung berkecepatan stabil yang mengoptimalkan volume tinggi dan biaya satuan rendah.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>A. Tata Letak Produk (Product Layout) dan Aliran Berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana mesin dan stasiun kerja disusun mengikuti urutan pembuatan satu produk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian salah tafsir yang lazim tentang fixed versus flexible manufacturing. Pada akhir subbab, pembaca sanggup membedakan fixed versus flexible manufacturing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing.</p>
-
+  <p>Pembaca mampu membedakan tata letak produk (lini) dari tata letak proses (job shop/batch).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing</li>
-    <li>Pokok hubungan dasar fixed versus flexible manufacturing pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Setiap stasiun mengerjakan satu langkah spesifik berulang; produk bergerak lancar melalui konveyor atau pemindahan tangan pendek (<em>one-piece flow</em>); WIP antar-stasiun sangat kecil.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fixed versus flexible manufacturing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — fixed versus flexible manufacturing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Connected line flow</em>: susunan fisik stasiun kerja yang terhubung berurutan mengikuti tahapan perakitan atau pemesinan sebuah produk standar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fixed versus flexible manufacturing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fixed versus flexible manufacturing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cek keseimbangan dasar: pastikan waktu kerja di setiap stasiun berurutan tidak melampaui <em>takt time</em> (laju permintaan pelanggan = waktu kerja tersedia ÷ volume permintaan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang fixed versus flexible manufacturing yang memuat fixed versus flexible manufacturing: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi x jarak angkut menimbang tata letak diterapkan pada fixed versus flexible manufacturing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fixed versus flexible manufacturing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fixed versus flexible manufacturing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jika lini perakitan sepeda motor bekerja 450 menit/shift untuk memenuhi permintaan 300 unit/shift, maka <em>takt time</em>-nya adalah $450 / 300 = 1{,}5\,\text{menit/unit}$ (90 detik). Latihan: hitung <em>takt time</em> bila permintaan naik menjadi 450 unit/shift.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma penyeimbangan lini COMSOAL/RPW kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AGV berjalur tetap; AMR bernavigasi mandiri dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan struktur lini dengan penurunan WIP di Bab 8. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fixed versus flexible manufacturing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tata letak proses lawan produk menentukan pola aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menaruh stasiun pengerjaan sangat cepat di sebelah stasiun sangat lambat tanpa batas buffer sehingga barang menumpuk tak terkendali.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian salah tafsir yang lazim tentang fixed versus flexible manufacturing. Pada akhir subbab, pembaca sanggup membedakan fixed versus flexible manufacturing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fixed versus flexible manufacturing pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fixed versus flexible manufacturing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fixed versus flexible manufacturing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fixed versus flexible manufacturing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang fixed versus flexible manufacturing yang memuat fixed versus flexible manufacturing: diketahui dan ditanyakan ditulis lebih dulu, pakem prinsip penanganan: kurangi jarak dan angkat ulang diterapkan pada fixed versus flexible manufacturing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fixed versus flexible manufacturing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fixed versus flexible manufacturing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fixed versus flexible manufacturing") dan subbab berikutnya ("Penerapan fixed versus flexible manufacturing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fixed versus flexible manufacturing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WMS mencatat lokasi dan pergerakan persediaan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Penerapan fixed versus flexible manufacturing pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Efisiensi Biaya Satuan Rendah dan Rentang Kendali Luas</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sumber penghematan dramatis per unit pada produksi massal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian salah tafsir yang lazim tentang fixed versus flexible manufacturing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fixed versus flexible manufacturing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa biaya per unit pada lini massal bisa jauh di bawah job shop dan batch.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fixed versus flexible manufacturing pada kasus nyata dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; dimensi hitung terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pembagian kerja terspesialisasi; investasi peralatan khusus terbayar oleh volume sangat besar; waktu pelatihan operator lebih singkat; penjadwalan dan kontrol aliran jauh lebih sederhana.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — AS/RS: stacker crane terkomputer menyimpan dan mengambil. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Economies of scale</em>: penurunan biaya tetap rata-rata per unit seiring meningkatnya jumlah output yang diproduksi pada lini berdedikasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: WMS mencatat lokasi dan pergerakan persediaan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ilustrasi alokasi biaya tetap: lini senilai Rp10 miliar yang memproduksi 100.000 unit membebankan Rp100.000/unit; jika memproduksi 1.000.000 unit, beban tetap per unit jatuh menjadi hanya Rp10.000/unit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem frekuensi x jarak angkut menimbang tata letak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: industri perakitan elektronik konsumen dan otomotif sanggup menjual produk rumit dengan harga terjangkau karena seluruh stasiun dirancang bekerja pada irama seragam untuk jutaan unit. Latihan: sebutkan 2 faktor yang membuat kebutuhan keterampilan operator individu pada lini massal lebih terfokus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fixed versus flexible manufacturing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan akuntansi penyusutan aset.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang fixed versus flexible manufacturing dengan pakem tata letak proses lawan produk menentukan pola aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan analisis titik impas volume di Bab 11. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fixed versus flexible manufacturing, kekeliruan khas pembaca adalah tertukar antara fixed versus flexible manufacturing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengasumsikan biaya per unit rendah akan otomatis terwujud meskipun volume pesanan aktual hanya setengah dari kapasitas lini.</p>
   </details>
 
+
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>C. Kerapuhan Utama: Ketergantungan Bottleneck dan Henti Lini</h3></summary>
+  <p><strong>Catatan:</strong> Memahami risiko besar ketika seluruh stasiun saling terhubung tanpa penyangga besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian salah tafsir yang lazim tentang fixed versus flexible manufacturing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fixed versus flexible manufacturing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan dampak penghentian satu stasiun tunggal terhadap output keseluruhan lini.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fixed versus flexible manufacturing dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Satu mesin macet di tengah lini dapat menghentikan seluruh stasiun depan dan belakang (<em>starving &amp; blocking</em>); pentingnya perawatan preventif (TPM) dan respons cepat Andon; kerentanan terhadap variasi desain.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — WMS mencatat lokasi dan pergerakan persediaan. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Starving &amp; blocking</em>: <em>starving</em> terjadi saat stasiun hilir kehabisan barang dari hulu; <em>blocking</em> terjadi saat stasiun hulu tak bisa melepas barang karena hilir penuh/macet.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Perhitungan dampak: apabila 1 lini bernilai 60 unit/jam mengalami kerusakan mesin 20 menit di stasiun pengencangan baut, seluruh output lini hilang sebesar 20 unit ($60 \times 20/60$) karena tak dapat dikejar stasiun lain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada lini perakitan mobil, kerusakan konveyor selama 10 menit langsung menghentikan seluruh 50 stasiun kerja sekaligus — karena itu pemeliharaan preventif menjadi prioritas mutlak. Latihan: sebutkan 2 cara mengurangi risiko <em>starving</em> pada stasiun pembatas (bottleneck).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan fixed versus flexible manufacturing pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi RCM lengkap (milik rumpun Manajemen Perawatan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fixed versus flexible manufacturing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang fixed versus flexible manufacturing dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan keandalan mesin dengan penerapan Little's Law Bab 8. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fixed versus flexible manufacturing, kekeliruan khas pembaca adalah tertukar antara fixed versus flexible manufacturing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menekan seluruh biaya pemeliharaan pada lini massal demi penghematan anggaran jangka pendek sehingga lini sering berhenti mendadak.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>D. Menjaga Kualitas dan Mencegah Monotoni Kerja</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas sisi manusiawi dan risiko cacat berulang pada pekerjaan repetitif tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian salah tafsir yang lazim tentang fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi risiko kelelahan/kebosanan operator dan solusinya pada lini aliran cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fixed versus flexible manufacturing dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; dimensi hitung terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rotasi pekerjaan antar-stasiun (<em>job rotation</em>); ergonomi ketinggian meja dan alat bantu; integrasi <em>poka-yoke</em> dan deteksi cacat otomatis agar cacat tidak lolos cepat ke ratusan unit.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — frekuensi x jarak angkut menimbang tata letak. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Multi-skilled rotation</em>: pergantian posisi operator secara berkala (misal tiap 2 jam) guna menjaga kewaspadaan, mengurangi cedera gerak berulang, dan menyiapkan cadangan staf.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan pencegahan: latih minimal 2 operator untuk setiap stasiun kunci (<em>skill matrix</em>) sehingga absennya satu pekerja tidak menghentikan atau menurunkan mutu lini.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem prinsip penanganan: kurangi jarak dan angkat ulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pabrik perakitan kipas angin merotasi 10 operator searah jarum jam setiap jeda istirahat, menurunkan keluhan nyeri bahu dan cacat pemasangan sekrup hingga 40%. Latihan: sebutkan 1 keuntungan menjaga <em>skill matrix</em> tetap hijau pada lini massal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis ergonomi biomekanik mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang fixed versus flexible manufacturing untuk dipakai pada bab berikutnya, "Model teoretis untuk perbandingan biaya per unit dan WIP". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang fixed versus flexible manufacturing dengan pakem konveyor palet menghubungkan produksi dan gudang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi tinjauan sistem dengan aspek sumber daya manusia. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa satu operator melakukan gerakan identik yang berat selama 8 jam penuh tanpa rotasi lalu kaget saat mutu menurun di jam ke-7.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Ringkasan Ciri Kunci Sistem Massal</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum batas atas dan bawah sistem lini perakitan sebelum memasuki proses kontinu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan dengan tegas lini massal diskrit (unit terpisah) dari proses kontinu (aliran massa/fluida).</p>
+  <h4>Poin bahasan</h4>
+  <p>Variasi rendah-menengah; volume tinggi; produk diskrit (mobil, TV, kulkas, motor); ketergantungan keseimbangan lini; risiko besar bila terjadi perubahan desain mendadak.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Discrete mass production</em>: produksi bervolume besar atas unit-unit terpisah yang masih dapat dihitung satu per satu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji pembeda: jika output berhenti, apakah barang di tengah lini bisa dibiarkan utuh dan dilanjutkan besok pagi? Jika ya (seperti merakit mobil), itu lini diskrit massal; jika tidak (seperti logam cair/reaktor), itu kontinu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lini perakitan kulkas dapat dimatikan pukul 17.00 dan dinyalakan ulang pukul 07.00 esok hari tanpa merusak barang di konveyor. Latihan: sebutkan 2 industri selain otomotif yang cocok memakai assembly line.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas otomasi industri robotik rinci (milik Buku 68).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan lini diskrit ke sistem kontinu pada Bab 6. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan istilah 'produksi massal diskrit' dengan 'proses kontinu' pada dokumen laporan perencanaan kapasitas.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 6: Model teoretis untuk perbandingan biaya per unit dan WIP</h2></summary>
+<summary><h2>Bab 6: Sistem Proses Kontinu (Continuous Process)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian perbandingan biaya per unit dan WIP dan kedudukannya dalam bab ini; Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP; Sejarah singkat pemahaman tentang perbandingan biaya per unit dan WIP; Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk perbandingan biaya per unit dan WIP sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian perbandingan biaya per unit dan WIP dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian model teoretis untuk perbandingan biaya per unit dan WIP. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan biaya per unit tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian perbandingan biaya per unit dalam model teoretis untuk perbandingan biaya per unit dan WIP</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan biaya per unit dan WIP, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: WMS mencatat lokasi dan pergerakan persediaan. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan biaya per unit dan WIP.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan biaya per unit dan WIP, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk perbandingan biaya per unit dan WIP yang memuat perbandingan biaya per unit: diketahui dan ditanyakan ditulis lebih dulu, pakem AGV berjalur tetap; AMR bernavigasi mandiri diterapkan pada perbandingan biaya per unit dan WIP baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan biaya per unit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan biaya per unit dan WIP, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk perbandingan biaya per unit dan WIP dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan biaya per unit dan WIP meletakkan bekal bagi seluruh rangkaian model teoretis untuk perbandingan biaya per unit dan WIP. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membedah sistem produksi berinvestasi modal raksasa yang berjalan 24/7 tanpa henti untuk menghasilkan komoditas sangat terstandar.</p>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP</h3></summary>
-
+  <summary><h3>A. Karakteristik Aliran Tanpa Henti dan Komoditas Terstandar</h3></summary>
+  <p><strong>Catatan:</strong> Memahami alasan industri energi, kimia, dan bahan dasar menggunakan proses kontinu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian model teoretis untuk perbandingan biaya per unit dan WIP. Pada akhir subbab, pembaca sanggup membedakan perbandingan biaya per unit dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk perbandingan biaya per unit dan WIP.</p>
-
+  <p>Pembaca mampu mengidentifikasi ciri teknis, jenis produk, dan struktur modal sistem kontinu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perbandingan biaya per unit dalam model teoretis untuk perbandingan biaya per unit dan WIP</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Produk komoditas mengalir (minyak, gas, semen, kertas, tepung, listrik, gula); variasi nyaris nol; operasi 24 jam sehari, 7 hari seminggu; rasio modal-ke-tenaga kerja sangat tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan biaya per unit dan WIP, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Continuous flow process</em>: sistem produksi berdedikasi penuh tempat bahan baku mengalami transformasi berurutan tanpa jeda untuk menghasilkan komoditas homogen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan biaya per unit dan WIP.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan biaya per unit dan WIP, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan ekonomi: karena biaya penyalaan dan penghentian proses (<em>start-up &amp; shutdown</em>) sangat mahal, target utama operasi adalah memaksimalkan waktu jalan stabil (<em>on-stream factor</em> &gt; 92–95%).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk perbandingan biaya per unit dan WIP yang memuat perbandingan biaya per unit: diketahui dan ditanyakan ditulis lebih dulu, pakem tata letak proses lawan produk menentukan pola aliran diterapkan pada perbandingan biaya per unit dan WIP baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan biaya per unit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan biaya per unit dan WIP, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: mematikan tanur semen (<em>rotary kiln</em>) lalu memanaskannya kembali memerlukan puluhan jam, biaya bahan bakar raksasa, dan risiko kerusakan bata tahan api. Latihan: sebutkan 3 industri proses kontinu besar yang beroperasi di Indonesia.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk perbandingan biaya per unit dan WIP. Ruang subbab sebelumnya ("Pengertian perbandingan biaya per unit dan WIP dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik proses kimia atau termodinamika reaktor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perbandingan biaya per unit dan WIP dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem frekuensi x jarak angkut menimbang tata letak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang perbandingan biaya per unit dan WIP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian model teoretis untuk perbandingan biaya per unit dan WIP. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbandingan biaya per unit — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perbandingan biaya per unit dalam model teoretis untuk perbandingan biaya per unit dan WIP</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan biaya per unit dan WIP sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan biaya per unit dan WIP diringkas oleh pakem kelompok berikut: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan biaya per unit dan WIP pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan biaya per unit dari awal sampai akhir: rumusan soal, penerapan pakem tata letak proses lawan produk menentukan pola aliran pada perbandingan biaya per unit dan WIP, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan biaya per unit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan biaya per unit dan WIP dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk perbandingan biaya per unit dan WIP dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem frekuensi x jarak angkut menimbang tata letak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan biaya per unit dan WIP sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian model teoretis untuk perbandingan biaya per unit dan WIP. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan biaya per unit tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbandingan biaya per unit dalam model teoretis untuk perbandingan biaya per unit dan WIP</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan biaya per unit dan WIP dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan biaya per unit dan WIP bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan biaya per unit dan WIP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk perbandingan biaya per unit dan WIP diambil kasus yang memuat perbandingan biaya per unit, lalu perbandingan biaya per unit dan WIP dikerjakan mengikuti pakem prinsip penanganan: kurangi jarak dan angkat ulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan biaya per unit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan biaya per unit dan WIP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk perbandingan biaya per unit dan WIP. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perbandingan biaya per unit dan WIP") dan subbab berikutnya ("Sintesis sementara mengenai perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perbandingan biaya per unit dan WIP" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk perbandingan biaya per unit dan WIP dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi spektrum paling kanan dari Matriks Hayes–Wheelwright. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perbandingan biaya per unit dan WIP, kekeliruan khas pembaca adalah tertukar antara perbandingan biaya per unit dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjalankan pabrik proses kontinu dengan pola kerja berhenti setiap akhir pekan layaknya bengkel permesinan biasa.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai perbandingan biaya per unit dan WIP</h3></summary>
-
+  <summary><h3>B. Peran Tenaga Kerja: Pemantauan Proses, Bukan Perakitan Fisik</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pergeseran peran SDM dari pekerja manual menjadi operator ruang kendali dan teknisi pemeliharaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian model teoretis untuk perbandingan biaya per unit dan WIP. Pada akhir subbab, pembaca sanggup membedakan perbandingan biaya per unit dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk perbandingan biaya per unit dan WIP.</p>
-
+  <p>Pembaca mampu membedakan profil kompetensi operator proses kontinu dari operator lini perakitan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perbandingan biaya per unit dalam model teoretis untuk perbandingan biaya per unit dan WIP</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pemantauan suhu, tekanan, laju alir, dan viskositas di ruang kendali (DCS/SCADA); respons cepat terhadap alarm; ketergantungan mutlak pada tim pemeliharaan dan keandalan instrumen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan biaya per unit dan WIP sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Control-room operation</em>: pengelolaan sistem produksi terotomatisasi penuh melalui instrumen sensor jarak jauh dan layar kendali terpusat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan biaya per unit dan WIP diringkas oleh pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan biaya per unit dan WIP pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kunci kinerja: sedikit pekerja langsung menghasilkan output raksasa; namun satu kesalahan keputusan operator ruang kendali dapat merusak ratusan ton produk atau memicu risiko keselamatan besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan biaya per unit dari awal sampai akhir: rumusan soal, penerapan pakem tata letak proses lawan produk menentukan pola aliran pada perbandingan biaya per unit dan WIP, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan biaya per unit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan biaya per unit dan WIP dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: satu shift kilang minyak dikendalikan segelintir operator ruang kendali yang mengawasi ratusan katup dan sensor otomatis 24 jam non-stop. Latihan: sebutkan 1 risiko keselamatan utama bila alarm proses kontinu diabaikan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk perbandingan biaya per unit dan WIP dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan instrumentasi SCADA/DCS.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk perbandingan biaya per unit dan WIP untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada contoh industri Indonesia". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan biaya per unit dan WIP sebagai bahan mentahnya.</p>
-
+  <p>Menunjukkan ekstrem kanan dari evolusi tenaga kerja Bab 3–6. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangi investasi pelatihan simulasi darurat operator ruang kendali saat tidak ada masalah yang sedang terjadi.</p>
   </details>
+
+
+  <details>
+  <summary><h3>C. Biaya Tetap Raksasa dan Ketergantungan Utilisasi Kapasitas</h3></summary>
+  <p><strong>Catatan:</strong> Memahami mengapa pabrik kontinu sangat sensitif terhadap penurunan permintaan pasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan dampak utilisasi rendah terhadap biaya per ton pada sistem kontinu.</p>
+  <h4>Poin bahasan</h4>
+  <p>Struktur biaya didominasi depresiasi modal, energi dasar, dan perawatan; biaya tetap sangat tinggi; margin tipis sehingga menuntut volume sangat besar agar impas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>High operating leverage</em>: kondisi di mana sebagian besar biaya perusahaan bersifat tetap sehingga penurunan output kecil sekalipun menekan keuntungan secara tajam.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perhitungan sederhana: jika biaya tetap pabrik Rp100 miliar/bulan dan output turun dari 100.000 ton menjadi 50.000 ton, beban biaya tetap per ton langsung melonjak dua kali lipat dari Rp1.000.000 ke Rp2.000.000/ton.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pabrik kertas atau semen yang kehilangan pangsa pasar tetap harus membayar bunga modal dan biaya penyalaan mesin besar sehingga mengalami kerugian cepat bila utilisasi jatuh di bawah 65–70%. Latihan: jelaskan mengapa pabrik kontinu tidak mudah 'beralih membuat barang lain' saat pasar komoditasnya lesu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis keuangan pasar komoditas global.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan perbandingan grafis kurva biaya lintas sistem di Bab 11. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membangun kapasitas pabrik kontinu terlalu optimis melebihi daya serap pasar realistis selama 5–10 tahun pertama.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>D. Perawatan Terjadwal Besar (Turnaround / Shutdown)</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola jeda pemeliharaan besar karena mesin tidak bisa diservis per unit saat beroperasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan tujuan dan tantangan logistik sebuah <em>turnaround maintenance</em>.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jadwal berhenti terencana setiap 1–4 tahun; koordinasi ratusan teknisi, suku cadang, dan inspeksi bejana tekan/pipa; dampak besar setiap hari keterlambatan terhadap kehilangan pendapatan.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Turnaround (TAR)</em>: penghentian terencana seluruh pabrik proses kontinu guna melaksanakan pemeliharaan besar, pembersihan, dan inspeksi yang mustahil dilakukan saat beroperasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perhitungan nilai waktu: bila margin kontribusi pabrik Rp2 miliar/hari, keterlambatan penyelesaian <em>turnaround</em> selama 3 hari saja berarti hilangnya potensi laba Rp6 miliar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebelum jadwal <em>turnaround</em> pabrik pupuk tiba, perusahaan membangun stok penyangga gudang agar pasokan ke petani tetap lancar selama 3 minggu pabrik berhenti total. Latihan: sebutkan 2 perbedaan merawat mesin CNC di job shop vs merawat boiler di pabrik kontinu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas manajemen proyek shutdown rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup spektrum empat sistem utama sebelum masuk ke solusi hibrida Bab 7. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunda jadwal perbaikan besar melampaui batas aman inspeksi demi mengejar target output satu kuartal tambahan.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Ringkasan Perbandingan Lengkap Jobbing vs Batch vs Massal vs Kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan tabel pemetaan komprehensif keempat sistem utama dalam satu rujukan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih sistem yang cocok dengan cepat berdasarkan 6 indikator kunci.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan atas: Volume, Variasi, Pola Aliran, WIP, Fleksibilitas, dan Biaya per Unit (serta investasi modal awal).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Four-archetype reference</em>: rangkuman tegas sebagai tolok ukur sebelum membahas manufaktur fleksibel (FMS) dan hibrida.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek silang: pastikan tidak ada kontradiksi antara pilihan di matriks Hayes–Wheelwright (Bab 2) dan realitas biaya/SDM di Bab 3–6.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ketika membandingkan bengkel las pesanan khusus vs pabrik pengalengan minuman, seluruh 6 indikator langsung memperlihatkan perbedaan tajam tanpa tumpang tindih. Latihan: lengkapi perbandingan 6 indikator untuk sebuah pabrik roti skala industri menengah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menambah subtopik baru di luar empat sistem dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani blok dasar menuju Fixed vs Flexible Manufacturing di Bab 7. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan istilah fleksibilitas produk (bisa membuat banyak varian) dengan fleksibilitas volume (bisa naik-turun kapasitas).</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada contoh industri Indonesia</h2></summary>
+<summary><h2>Bab 7: Fixed vs Flexible Manufacturing (Dedicated Line vs FMS)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian contoh industri Indonesia dan kedudukannya dalam bab ini; Mekanisme contoh industri Indonesia langkah demi langkah; Penerapan contoh industri Indonesia pada kasus nyata; Sejarah singkat pemahaman tentang contoh industri Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada contoh industri Indonesia sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian contoh industri Indonesia dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada contoh industri Indonesia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh industri Indonesia dalam besaran dan hubungan kunci pada contoh industri Indonesia</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh industri Indonesia, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: WMS mencatat lokasi dan pergerakan persediaan. Istilah penyusunnya — contoh industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada contoh industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh industri Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh industri Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada contoh industri Indonesia yang memuat contoh industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem tata letak proses lawan produk menentukan pola aliran diterapkan pada contoh industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada contoh industri Indonesia. Ruang subbab berikutnya ("Mekanisme contoh industri Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh industri Indonesia meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada contoh industri Indonesia. Ke depan, hasilnya diteruskan ke "Mekanisme contoh industri Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AGV berjalur tetap; AMR bernavigasi mandiri dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membedah pilihan strategis antara lini khusus berkecepatan tinggi dan sistem manufaktur fleksibel (FMS) berbasis otomasi terprogram.</p>
 
   <details>
-  <summary><h3>B. Mekanisme contoh industri Indonesia langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Lini Berdedikasi (Fixed Automation) vs FMS: Posisi Tengah</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana FMS menjembatani celah antara job shop manual dan lini kaku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan karakteristik, cakupan keluarga produk, dan struktur biaya <em>Dedicated Line</em> vs <em>FMS</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme contoh industri Indonesia langkah demi langkah dalam besaran dan hubungan kunci pada contoh industri Indonesia</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Dedicated line (1 produk atau varian sangat dekat, biaya awal lebih rendah/menengah untuk 1 desain, sangat cepat, sulit berubah); FMS (mesin CNC + penanganan material otomatis + komputer pusat, luwes dalam satu <em>part family</em>, biaya awal tinggi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh industri Indonesia dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — prinsip penanganan: kurangi jarak dan angkat ulang. Pembaca dikenalkan pada kosakata pokoknya — contoh industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada contoh industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Flexible Manufacturing System (FMS)</em>: sekumpulan mesin terkontrol komputer yang dihubungkan oleh sistem pemindahan material otomatis dan mampu berpindah antar-produk dalam satu keluarga komponen dengan perubahan fisik minimal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh industri Indonesia bertumpu pada pakem kelompok ini: frekuensi x jarak angkut menimbang tata letak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Empat uji fleksibilitas (perbandingan praktis): (1) apakah mampu memproses beberapa varian tanpa mode batch besar? (2) mudah menerima perubahan jadwal? (3) tahan saat 1 mesin rusak? (4) mudah menerima desain produk baru?</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada contoh industri Indonesia diambil kasus yang memuat contoh industri Indonesia, lalu contoh industri Indonesia dikerjakan mengikuti pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika sebuah pabrik hanya memproduksi satu jenis piston standar dalam jumlah jutaan, lini berdedikasi lebih murah dan cepat; jika memproduksi 12 ukuran blok mesin berbeda dengan volume menengah-tinggi, FMS lebih tepat. Latihan: sebutkan 2 syarat data sebelum manajemen menyetujui investasi FMS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada contoh industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian contoh industri Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan contoh industri Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur jaringan komputer sel FMS (milik Buku 68).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh industri Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan contoh industri Indonesia pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada contoh industri Indonesia dengan pakem AGV berjalur tetap; AMR bernavigasi mandiri; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperbarui trade-off matriks 1979 di Bab 2 dengan teknologi modern. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh industri Indonesia, kekeliruan khas pembaca adalah tertukar antara contoh industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira sebuah sistem FMS memiliki fleksibilitas tak terbatas sehingga sanggup membuat komponen elektronik sekaligus blok mesin besi.</p>
   </details>
 
+
   <details>
-  <summary><h3>C. Penerapan contoh industri Indonesia pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Konsep Keluarga Produk (Group Technology) sebagai Syarat FMS</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa fleksibilitas FMS hanya bekerja pada komponen yang berbagi kesamaan proses.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengelompokkan ratusan komponen menjadi keluarga kecil (<em>part families</em>) berdasarkan ukuran dan rute.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan contoh industri Indonesia pada kasus nyata dalam besaran dan hubungan kunci pada contoh industri Indonesia</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; dimensi hitung terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pengelompokan berdasarkan geometri dan urutan operasi; batas ukuran palet &amp; kapasitas alat potong; penghematan ruang lantai dan waktu setup saat seluruh keluarga berbagi sel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh industri Indonesia dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — AGV berjalur tetap; AMR bernavigasi mandiri. Pembaca dikenalkan pada kosakata pokoknya — contoh industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada contoh industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Part family</em>: kumpulan komponen berbeda yang cukup mirip dalam bentuk, ukuran, atau urutan pemesinan sehingga dapat diproduksi pada kelompok mesin yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh industri Indonesia bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah penyusunan: buat matriks (Baris = Nomor Part, Kolom = Mesin yang Dilewati) → kelompokkan baris yang memiliki pola centang mesin serupa menjadi satu keluarga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada contoh industri Indonesia diambil kasus yang memuat contoh industri Indonesia, lalu contoh industri Indonesia dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 40 varian poros pompa berbeda dikelompokkan menjadi 2 keluarga: poros pendek (&lt; 200 mm) dan poros panjang (200–500 mm), sehingga masing-masing bisa berjalan mulus pada sel FMS berbeda. Latihan: mengapa data BOM dan <em>routing</em> yang rapi wajib ada sebelum merancang FMS?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada contoh industri Indonesia. Ruang subbab sebelumnya ("Mekanisme contoh industri Indonesia langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma klasterisasi komputer lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme contoh industri Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada contoh industri Indonesia dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan sistem fleksibel dengan tata letak seluler di Bab 12. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh industri Indonesia, kekeliruan khas pembaca adalah tertukar antara contoh industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membeli sel FMS mahal tanpa lebih dulu mengelompokkan daftar komponen dan membuktikan volume gabungan per keluarga mencukupi.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh industri Indonesia</h3></summary>
-
+  <summary><h3>C. Kapan Investasi FMS Gagal (Titik Rawan Bisnis)?</h3></summary>
+  <p><strong>Catatan:</strong> Mengingatkan jebakan finansial dan teknis sebelum tergiur membeli otomasi fleksibel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengenali 4 alasan paling sering sebuah proyek FMS gagal mencapai balik modal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh industri Indonesia dalam besaran dan hubungan kunci pada contoh industri Indonesia</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Volume gabungan keluarga produk terlalu kecil; risiko keusangan kontrol perangkat lunak &amp; perkakas; mengabaikan biaya infrastruktur listrik/jaringan/lantai; kurangnya pelatihan ulang operator dan teknisi pemeliharaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh industri Indonesia sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Unsur istilah yang menyusunnya (contoh industri Indonesia) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada contoh industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Underutilized automation</em>: kondisi merugi ketika mesin otomatis berinvestasi tinggi hanya bekerja setengah kapasitas karena perencanaan data atau volume kurang matang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh industri Indonesia diringkas oleh pakem kelompok berikut: WMS mencatat lokasi dan pergerakan persediaan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji kelayakan 5 cek (TranZact 2026): (1) daftar semua produk &amp; rute; (2) kelompokkan keluarga proses; (3) verifikasi volume gabungan cukup; (4) pastikan stok komponen sanggup memasok sel; (5) rencanakan pelatihan operator sebelum peluncuran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada contoh industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: banyak UKM manufaktur mendapatkan manfaat lebih besar dan jauh lebih murah dengan memperbaiki visibilitas jadwal dan mempercepat setup manual terlebih dahulu dibanding melompat membeli FMS. Latihan: sebutkan 2 dampak jika biaya infrastruktur dan pelatihan diabaikan saat menyusun anggaran FMS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada contoh industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan contoh industri Indonesia pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemilihan merek controller CNC komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan contoh industri Indonesia pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh industri Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Menjadi peringatan praktis bagi analisis biaya modal Bab 11. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membeli mesin otomatis canggih untuk 'menutupi' masalah jadwal yang berantakan dan data stok yang tidak akurat.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam contoh industri Indonesia</h3></summary>
-
+  <summary><h3>D. Sequential FMS vs Random-Order FMS</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan dua tingkat keluwesan di dalam keluarga sistem manufaktur fleksibel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian besaran dan hubungan kunci pada contoh industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan FMS berurutan tetap (<em>dedicated/sequential</em>) dari FMS urutan acak (<em>random-order</em>).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh industri Indonesia dalam besaran dan hubungan kunci pada contoh industri Indonesia</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Sequential FMS (aliran hampir seperti transfer line tetapi bisa berpindah beberapa varian keluarga dengan cepat); Random-order FMS (benda kerja dapat melompat dalam urutan berbeda sesuai kebutuhan mesin yang kosong).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh industri Indonesia dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — prinsip penanganan: kurangi jarak dan angkat ulang. Pembaca dikenalkan pada kosakata pokoknya — contoh industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada contoh industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Random-order FMS</em>: konfigurasi paling fleksibel yang dapat menerima kedatangan berbagai varian dalam urutan acak, dengan konsekuensi kompleksitas perangkat lunak kontrol lebih tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh industri Indonesia bertumpu pada pakem kelompok ini: WMS mencatat lokasi dan pergerakan persediaan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Panduan pilih: gunakan <em>Sequential FMS</em> jika seluruh varian keluarga memiliki urutan operasi sama; pilih <em>Random-order</em> hanya jika rute berbeda dan ketidakpastian permintaan sangat ekstrem.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada contoh industri Indonesia diambil kasus yang memuat contoh industri Indonesia, lalu contoh industri Indonesia dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: lini pengecatan dan pemesinan beberapa model bodi katup serupa yang selalu melewati langkah 1–2–3–4 cocok memakai Sequential FMS agar biaya kontrol lebih sederhana. Latihan: sebutkan 1 konsekuensi kecepatan produksi pada Random-order FMS dibanding lini khusus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada contoh industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemrograman perangkat lunak penjadwalan dinamis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh industri Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada contoh industri Indonesia untuk dipakai pada bab berikutnya, "Alur material dan informasi". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada contoh industri Indonesia dengan pakem AGV berjalur tetap; AMR bernavigasi mandiri; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi pemahaman spektrum fleksibilitas sebelum analisis Hukum Little di Bab 8. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih sistem acak paling rumit padahal 90% komponen pabrik memiliki urutan proses linier yang seragam.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Strategi Peningkatan Bertahap (Modular Automation)</h3></summary>
+  <p><strong>Catatan:</strong> Menawarkan jalan tengah rendah risiko bagi perusahaan yang sedang bertumbuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang opsi ekspansi bertahap alih-alih langsung membeli lini raksasa sekali jadi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mulai dari sel mesin mandiri → hubungkan 2–3 mesin dengan penanganan sederhana → tingkatkan bertahap seiring pertumbuhan volume; menjaga risiko finansial tetap terkendali.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Incremental scaling</em>: strategi menambah kapasitas dan otomasi secara modular mengikuti bukti nyata pertumbuhan permintaan pasar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi keputusan: bandingkan biaya 1 lini besar menganggur 50% selama 3 tahun vs membangun 2 sel modular di mana sel ke-2 baru dibeli ketika utilisasi sel ke-1 konsisten melampaui 80%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: produsen kemasan di Surabaya membeli 2 mesin cetak modular bertahap saat penjualan naik 40%, menghindari beban utang berat di tahun awal ekspansi. Latihan: sebutkan 1 kelebihan strategis menambah sel modular dibanding membangun satu lini raksasa tunggal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas simulasi keuangan NPV multi-skenario.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok perbandingan sistem sebelum masuk ke matematika aliran Little's Law di Bab 8. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berpikir hitam-putih 'sepenuhnya manual atau sepenuhnya otomatis' sambil mengabaikan pilihan tengah yang jauh lebih aman.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 8: Alur material dan informasi</h2></summary>
+<summary><h2>Bab 8: Hukum Little: Mengendalikan WIP, Throughput, dan Lead Time</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian alur material dan informasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar alur material dan informasi; Bukti, data, dan contoh pendukung alur material dan informasi; Batas keabsahan dan kegagalan model alur material dan informasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan alur material dan informasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian alur material dan informasi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian alur material dan informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian alur material dalam alur material dan informasi</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur material dan informasi sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Istilah penyusunnya — alur material; informasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam alur material dan informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur material dan informasi diringkas oleh pakem kelompok berikut: AGV berjalur tetap; AMR bernavigasi mandiri. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur material dan informasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur material dari awal sampai akhir: rumusan soal, penerapan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil pada alur material dan informasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur material yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur material dan informasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam alur material dan informasi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alur material dan informasi meletakkan bekal bagi seluruh rangkaian alur material dan informasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem frekuensi x jarak angkut menimbang tata letak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur material dan informasi sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menyajikan rumus universal paling penting dalam tata kelola aliran produksi untuk membuktikan secara matematis mengapa WIP tinggi memperpanjang waktu kirim.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar alur material dan informasi</h3></summary>
-
+  <summary><h3>A. Persamaan Dasar Hukum Little dan Konsistensi Satuan</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan tiga besaran vital lantai pabrik dalam satu persamaan sederhana yang berlaku umum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian alur material dan informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung satu variabel dari dua variabel lain menggunakan Hukum Little dengan satuan dan batas sistem yang konsisten.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam alur material dan informasi</li>
-    <li>Pokok hubungan dasar alur material pada subbab ini</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Persamaan $\text{WIP} = \text{TH} \times \text{CT}$ (atau $\text{Lead Time} = \text{WIP} / \text{Throughput}$); syarat konsistensi batas masuk-keluar, periode waktu rata-rata stabil, dan kesamaan satuan barang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur material dan informasi dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — alur material; informasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di alur material dan informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Little's Law</em>: hubungan rata-rata jangka panjang pada sistem stabil antara jumlah barang dalam proses (WIP), laju keluaran (<em>throughput</em> / TH), dan waktu tinggal rata-rata di dalam sistem (<em>lead time / cycle time</em> / CT).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur material dan informasi bertumpu pada pakem kelompok ini: AGV berjalur tetap; AMR bernavigasi mandiri. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur material dan informasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Rumus: $\text{WIP} = \text{TH} \times \text{CT} \iff \text{CT} = \frac{\text{WIP}}{\text{TH}}$. Wajib gunakan jam kerja (bukan campur jam kalender) serta batas masuk/keluar yang persis sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi alur material dan informasi diambil kasus yang memuat alur material, lalu alur material dan informasi dikerjakan mengikuti pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur material dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur material dan informasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah sel pemesinan memiliki rata-rata $\text{WIP} = 120\,\text{unit}$ dan menyelesaikan rata-rata $\text{TH} = 30\,\text{unit/jam}$ → waktu tinggal rata-rata $\text{CT} = 120 / 30 = 4\,\text{jam kerja}$! Bila waktu pemesinan murni hanya 0,5 jam, berarti 3,5 jam habis untuk mengantre. Latihan: hitung rata-rata lead time jika WIP 240 unit dan throughput 80 unit/jam kerja.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini alur material dan informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian alur material dan informasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku pada lonjakan sementara jangka sangat pendek atau sistem yang antreannya terus meledak tak terkendali.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian alur material dan informasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan alur material dan informasi dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi alat kuantitatif untuk membandingkan WIP lintas sistem (jobbing, batch, aliran). Sumber: [S3] Fabrico (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada alur material dan informasi, kekeliruan khas pembaca adalah tertukar antara alur material dan informasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi total stok seluruh pabrik (termasuk gudang barang jadi) dengan output satu mesin saja sehingga menghasilkan angka tidak bermakna.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung alur material dan informasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian alur material dan informasi. Pada akhir subbab, pembaca sanggup membedakan alur material dari informasi dan memilih pendekatan yang tepat untuk masing-masing di dalam alur material dan informasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam alur material dan informasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung alur material pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur material dan informasi dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — AS/RS: stacker crane terkomputer menyimpan dan mengambil. Pembaca dikenalkan pada kosakata pokoknya — alur material; informasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di alur material dan informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur material dan informasi bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur material dan informasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi alur material dan informasi diambil kasus yang memuat alur material, lalu alur material dan informasi dikerjakan mengikuti pakem prinsip penanganan: kurangi jarak dan angkat ulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur material dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur material dan informasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini alur material dan informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar alur material dan informasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan alur material dan informasi dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model alur material dan informasi</h3></summary>
-
+  <summary><h3>B. Konsep Critical WIP ($W_0$) dan Jebakan Menumpuk Barang</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan batas di mana menambah WIP tidak lagi menaikkan output, melainkan hanya memperpanjang lead time.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian alur material dan informasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alur material — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung batas <em>Critical WIP</em> menggunakan laju bottleneck ($r_b$) dan waktu proses murni ($T_0$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam alur material dan informasi</li>
-    <li>Pokok kegagalan model alur material pada subbab ini</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Rumus $W_0 = r_b \times T_0$; di bawah $W_0$ output hilang karena mesin kekurangan bahan; di atas $W_0$ output mentok di kapasitas bottleneck sementara lead time membengkak linear.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur material dan informasi sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — alur material; informasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam alur material dan informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Critical WIP ($W_0$)</em>: jumlah minimum WIP dalam sistem ideal tanpa variasi agar mesin pembatas bekerja penuh tanpa menciptakan antrean berlebih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur material dan informasi diringkas oleh pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur material dan informasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rumus: $W_0 = r_b \times T_0$, dengan $r_b$ = laju kapasitas stasiun bottleneck (unit/jam) dan $T_0$ = total waktu proses murni tanpa tunggu (jam).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur material dari awal sampai akhir: rumusan soal, penerapan pakem AGV berjalur tetap; AMR bernavigasi mandiri pada alur material dan informasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur material yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur material dan informasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sebuah lini memiliki stasiun terpelan 20 unit/jam ($r_b$) dan total waktu kerja murni seluruh stasiun 1,5 jam ($T_0$) → $W_0 = 20 \times 1{,}5 = 30\,\text{unit}$. Menyimpan 150 unit di lini (5× $W_0$) tidak mempercepat keluaran, melainkan menambah waktu tunggu 6 jam! Latihan: hitung $W_0$ bila $r_b = 12\,\text{unit/jam}$ dan $T_0 = 2{,}5\,\text{jam}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam alur material dan informasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung alur material dan informasi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di dunia nyata dengan variasi acak, dibutuhkan sedikit penyangga di atas $W_0$ agar bottleneck tidak kelaparan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WMS mencatat lokasi dan pergerakan persediaan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur material dan informasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai alur material dan informasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian alur material dan informasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil alur material dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai alur material dalam alur material dan informasi</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur material dan informasi, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Pembaca dikenalkan pada kosakata pokoknya — alur material; informasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di alur material dan informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur material dan informasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur material dan informasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang alur material dan informasi yang memuat alur material: diketahui dan ditanyakan ditulis lebih dulu, pakem konveyor palet menghubungkan produksi dan gudang diterapkan pada alur material dan informasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur material diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur material dan informasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam alur material dan informasi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model alur material dan informasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjelaskan secara ilmiah mengapa lini aliran (Bab 5) mengalahkan job shop (Bab 3) dalam hal lead time. Sumber: [S4] Project Production Institute.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada alur material dan informasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi x jarak angkut menimbang tata letak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Percaya mitos lama bahwa 'mengisi lantai kerja sampai penuh membuat semua mesin sibuk dan memperbanyak produk jadi'.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang alur material dan informasi</h3></summary>
-
+  <summary><h3>C. Mengapa Memangkas WIP Harus Disertai Penurunan Variasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kehati-hatian agar pemotongan WIP tidak justru menjatuhkan throughput pabrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian alur material dan informasi. Pada akhir subbab, pembaca sanggup membedakan alur material dari informasi dan memilih pendekatan yang tepat untuk masing-masing di dalam alur material dan informasi.</p>
-
+  <p>Pembaca mampu menjelaskan kapan pemangkasan WIP aman dan kapan dapat menyebabkan mesin bottleneck menganggur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang alur material dalam alur material dan informasi</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Jika variasi (kerusakan mesin, cacat, setup lama) masih tinggi dan WIP dipotong nekat tanpa perbaikan, output ikut jatuh; sinergi pengurangan WIP + pemeliharaan preventif + kualitas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur material dan informasi dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — WMS mencatat lokasi dan pergerakan persediaan. Pembaca dikenalkan pada kosakata pokoknya — alur material; informasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di alur material dan informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Safe WIP reduction</em>: penurunan bertahap batas antrean sambil terus menstabilkan sumber variasi yang menyebabkan berhentinya mesin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur material dan informasi bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur material dan informasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutan aman: (1) ukur rata-rata WIP dan TH aktual (<em>time-weighted average</em>); (2) stabilkan bottleneck; (3) turunkan batas WIP (<em>WIP cap</em>) sedikit demi sedikit (misal 10–15% tiap siklus) sambil mengawasi agar TH tidak merosot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi alur material dan informasi diambil kasus yang memuat alur material, lalu alur material dan informasi dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur material dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur material dan informasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah lini memangkas WIP dari 240 menjadi 160 unit; skenario aritmetika menjanjikan lead time turun dari 3 jam ke 2 jam, tetapi bila penyangga terlalu kecil membuat output jatuh ke 60 unit/jam, lead time justru menjadi $160/60 = 2{,}67\,\text{jam}$ dengan output hilang! Latihan: sebutkan 2 penyebab variasi yang wajib diredam sebelum memotong WIP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam alur material dan informasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus antrean Kingman (G/G/1) secara kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal alur material dan informasi untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan alur material dan informasi dengan pakem AGV berjalur tetap; AMR bernavigasi mandiri; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan perbaikan mutu Buku 61 dengan kelancaran aliran produksi Buku 62. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan target pemangkasan WIP 50% secara tiba-tiba dalam satu minggu tanpa menyiapkan cadangan keandalan mesin.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Menghitung Rata-Rata Berbobot Waktu (Time-Weighted WIP)</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari bias pengukuran akibat hanya melihat tumpukan barang satu kali di akhir jam kerja.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rata-rata WIP yang akurat dari pengamatan berinterval.</p>
+  <h4>Poin bahasan</h4>
+  <p>Bahaya mengambil 'potret sesaat' (snapshot); perhitungan rata-rata berbobot durasi; pemisahan unit cacat/rework yang keluar dari batas sistem.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Time-weighted mean WIP</em>: nilai rata-rata jumlah unit di dalam sistem yang memperhitungkan berapa lama masing-masing tingkat antrean bertahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rumus: $\overline{\text{WIP}} = \frac{\sum (\text{WIP}_i \times \Delta t_i)}{\sum \Delta t_i}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: antrean bertahan di 200 unit selama 2 jam pertama, lalu naik ke 280 unit selama 2 jam berikutnya → rata-rata sebenarnya adalah $(200 \times 2 + 280 \times 2) / 4 = 240\,\text{unit}$ (bukan 280!). Latihan: hitung rata-rata WIP bila stok 100 unit selama 1 jam dan 220 unit selama 3 jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengamatan singkat beberapa jam tidak mewakili stabilitas musiman tahunan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memastikan perhitungan lead time di Bab 9 akurat dan bebas bias. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hanya angka antrean paling tinggi pada hari paling sibuk sebagai rata-rata kinerja bulanan.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Membandingkan Profil WIP Keempat Sistem Produksi</h3></summary>
+  <p><strong>Catatan:</strong> Mengikat Hukum Little kembali ke pilihan antara jobbing, batch, massal, dan kontinu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa profil WIP menurun drastis dari kiri ke kanan spektrum sistem.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jobbing (variasi &amp; rute acak → WIP sangat tinggi relatif terhadap output); Batch (tumpukan menunggu lot penuh → WIP tinggi); Lini massal (transfer kecil berurutan → WIP rendah); Kontinu (pipa/tangki konstan → WIP terkendali tetap).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>WIP turnover ratio</em>: rasio perbandingan laju keluaran terhadap total persediaan lantai pabrik untuk menilai kesehatan aliran.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Audit perbandingan: hitung $\text{Lead Time} = \text{WIP} / \text{TH}$ pada setiap departemen pabrik; tandai departemen berasio tertinggi sebagai prioritas penataan ulang sistem.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: area permesinan batch memiliki 10 hari WIP sedangkan area perakitan aliran hanya memiliki 0,5 hari WIP — jelas terlihat di mana uang modal kerja pabrik paling banyak terparkir. Latihan: sebutkan 1 efek positif penurunan WIP terhadap kecepatan menemukan cacat mutu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas akuntansi biaya penyimpanan gudang rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok fondasi aliran sebelum masuk ke analisis biaya dan titik impas di Bab 9–11. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang lantai yang luas adalah masalah 'kekurangan gedung' padahal penyebab sebenarnya adalah WIP berlebih yang tak pernah dikendalikan.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 9: Perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)</h2></summary>
+<summary><h2>Bab 9: Analisis Bottleneck dan Kapasitas Efektif Sistem</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle); Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah; Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata; Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membantu mengidentifikasi satu stasiun pembatas yang menentukan kapasitas maksimal keseluruhan pabrik di semua jenis sistem produksi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>A. Menemukan Stasiun Pembatas (Bottleneck)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa kapasitas keseluruhan sistem ditentukan oleh satu mata rantai terpelan, bukan rata-rata semua mesin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Pada akhir subbab, pembaca sanggup membedakan pemilihan sistem per produk (volume dari variasi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-
+  <p>Pembaca mampu menentukan lokasi stasiun pembatas dari data waktu siklus dan utilisasi masing-masing proses.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok hubungan dasar pemilihan sistem per produk (volume pada subbab ini</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Perhitungan kapasitas efektif tiap stasiun (mesin/operator); identifikasi tumpukan antrean tertinggi sebelum stasiun; perbedaan antara bottleneck tetap (lini) dan bottleneck berpindah-pindah (<em>wandering bottleneck</em> pada job shop).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — pemilihan sistem per produk (volume; variasi; lifecycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Bottleneck (constraint)</em>: sumber daya atau stasiun kerja yang kapasitasnya paling rendah dibandingkan kebutuhan permintaan sehingga membatasi throughput seluruh sistem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: frekuensi x jarak angkut menimbang tata letak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah identifikasi: hitung $\text{Kapasitas Stasiun}_i = \frac{\text{Waktu Kerja Bersih} \times \text{OEE}_i}{\text{Waktu Siklus}_i}$. Stasiun dengan angka terkecil adalah bottleneck utama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem AGV berjalur tetap; AMR bernavigasi mandiri sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Stasiun A (60 unit/jam), B (45 unit/jam), C (70 unit/jam) → maka output maksimum lini ini hanya <strong>45 unit/jam</strong> (dibatasi B). Mempercepat Stasiun A menjadi 90 unit/jam hanya menumpuk antrean di depan B! Latihan: sebutkan 1 tanda visual paling mudah dikenali saat mencari bottleneck di lantai pabrik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab berikutnya ("Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metode drum-buffer-rope rinci (milik manajemen penjadwalan).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan sistem per produk (volume, variasi, lifecycle) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Ke depan, hasilnya diteruskan ke "Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) dengan pakem prinsip penanganan: kurangi jarak dan angkat ulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi penentu angka $r_b$ pada perhitungan $W_0$ di Bab 8. Sumber: [S4] Project Production Institute.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan sistem per produk (volume, variasi, lifecycle), kekeliruan khas pembaca adalah tertukar antara pemilihan sistem per produk (volume dan variasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengeluarkan uang investasi untuk mempercepat mesin yang bukan bottleneck karena tergiur harga mesin tersebut murah.</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Dampak Waktu Setup dan Downtime terhadap Kapasitas Bersih</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan perbedaan besar antara kapasitas brosur mesin dan kapasitas aktual lantai pabrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan sistem per produk (volume tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung kehilangan kapasitas akibat pergantian model dan kerusakan tak terduga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme pemilihan sistem per produk (volume dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Waktu kerja tersedia vs waktu setup/changeover vs gangguan mikro vs downtime besar; perbandingan dampak downtime di bottleneck (kehilangan output seluruh pabrik!) vs di stasiun non-bottleneck.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — pemilihan sistem per produk (volume; variasi; lifecycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Effective capacity</em>: jumlah maksimum unit baik yang benar-benar mampu dihasilkan sebuah stasiun dalam kondisi operasi realistis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan emas: satu jam waktu terbuang di stasiun <strong>bottleneck</strong> adalah satu jam output hilang bagi seluruh pabrik — tidak dapat dikembalikan. Satu jam terbuang di stasiun non-bottleneck biasanya masih tertutup oleh kelonggaran kapasitasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem konveyor palet menghubungkan produksi dan gudang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pabrik menaruh operator paling junior dan penundaan perawatan pada mesin heat treatment yang ternyata menjadi bottleneck satu-satunya bagi 4 lini perakitan. Latihan: hitung kapasitas efektif harian jika mesin berkecepatan 30 unit/jam beroperasi 7 jam bersih dengan 2 kali setup @ 30 menit dan OEE 85%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang rumus lengkap perhitungan OEE (milik rumpun Manajemen Perawatan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan perbaikan setup Bab 4 dengan kapasitas total pabrik. Sumber: [S3] Fabrico (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan sistem per produk (volume, variasi, lifecycle), kekeliruan khas pembaca adalah tertukar antara pemilihan sistem per produk (volume dan variasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Merencanakan jadwal pengiriman 100% berdasarkan kapasitas teoretis brosur mesin tanpa cadangan setup atau istirahat.</p>
   </details>
 
+
   <details>
-  <summary><h3>C. Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Menggeser dan Melindungi Bottleneck (Exploit &amp; Elevate)</h3></summary>
+  <p><strong>Catatan:</strong> Memaksimalkan keluaran dari kapasitas terbatas sebelum terburu-buru membeli mesin baru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan sistem per produk (volume — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun urutan aksi murah untuk menaikkan keluaran bottleneck.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pemilihan sistem per produk (volume dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Jangan biarkan bottleneck menganggur saat istirahat makan (rotasi operator); lakukan inspeksi mutu <strong>sebelum</strong> barang masuk bottleneck agar bottleneck tidak membuang waktu memproses barang cacat; pangkas setup di bottleneck; baru tambah mesin jika permintaan tetap melampaui kapasitas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan sistem per produk (volume, variasi, lifecycle) sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — pemilihan sistem per produk (volume; variasi; lifecycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Exploiting the constraint</em>: memeras pemanfaatan penuh atas stasiun pembatas menggunakan perbaikan murah sebelum mengeluarkan belanja modal besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan sistem per produk (volume, variasi, lifecycle) diringkas oleh pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan sistem per produk (volume, variasi, lifecycle) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Checklist 4 langkah sebelum membeli mesin baru: (1) pindahkan cek kualitas ke hulu bottleneck; (2) pangkas waktu setup dengan SMED; (3) pastikan perawatan preventif diprioritaskan di stasiun ini; (4) jaga agar bahan baku tidak pernah telat memasoknya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan sistem per produk (volume dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada pemilihan sistem per produk (volume, variasi, lifecycle), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan sistem per produk (volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan sistem per produk (volume, variasi, lifecycle) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: dengan menempatkan cek kualitas awal sebelum proses pelapisan listrik (bottleneck), pabrik menghindari memproses 5% barang cacat — langsung menambah kapasitas efektif sebesar 5% secara gratis! Latihan: sebutkan 2 tindakan cepat tanpa modal besar untuk menaikkan output bottleneck.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan pembiayaan kredit mesin baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pemilihan sistem per produk (volume, variasi, lifecycle) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan sistem per produk (volume, variasi, lifecycle) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi fondasi sebelum membandingkan struktur biaya di Bab 11. Sumber: [S4] Project Production Institute.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan sistem per produk (volume, variasi, lifecycle) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem prinsip penanganan: kurangi jarak dan angkat ulang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung membeli mesin tambahan bernilai miliaran rupiah sebelum memverifikasi mengapa mesin yang ada hanya berjalan efektif 55% waktu.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>D. Menyeimbangkan Lini Perakitan Secara Praktis</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi waktu tunggu tersembunyi antar-stasiun pada sistem lini aliran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan sistem per produk (volume tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membaca diagram <em>Yamazumi</em> sederhana untuk membagi ulang elemen kerja.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan sistem per produk (volume dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Diagram batang bertumpuk waktu kerja per stasiun (<em>Operator Balance Chart / Yamazumi</em>); garis horizontal <em>takt time</em>; penggabungan tugas kecil untuk mengurangi jumlah stasiun atau meratakan beban.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (pemilihan sistem per produk (volume; variasi; lifecycle)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Line balancing efficiency</em>: persentase perbandingan total waktu kerja murni terhadap total waktu tersedia (jumlah stasiun × waktu siklus terbesar).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Rumus: $\text{Efisiensi}(\%) = \frac{\sum t_i}{n \times C} \times 100\%$, dengan $n$ = jumlah stasiun dan $C$ = waktu siklus stasiun terlama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem AGV berjalur tetap; AMR bernavigasi mandiri sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 4 stasiun memiliki waktu 40, 60, 45, dan 35 detik ($\sum t_i = 180$, $C = 60$) → efisiensi = $180 / (4 \times 60) = 75\%$. Memindah 10 detik tugas dari Stasiun 2 ke Stasiun 4 menurunkan $C$ ke 50 detik, menaikkan output 20% dan efisiensi menjadi 90%! Latihan: hitung efisiensi lini 3 stasiun dengan waktu kerja 30, 50, dan 40 detik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas optimasi matematis heuristik komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pemilihan sistem per produk (volume, variasi, lifecycle) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) dengan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menajamkan desain sistem lini massal Bab 5. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memecah tugas perakitan secara simetris menurut ruang fisik tanpa mengukur detik nyata masing-masing gerakan operator.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>E. Ringkasan Implikasi Kapasitas terhadap Pemilihan Sistem</h3></summary>
+  <p><strong>Catatan:</strong> Mengikat pemahaman bottleneck kembali ke keputusan sistem produksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan sistem per produk (volume dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan perbedaan cara menangani bottleneck di jobbing vs lini massal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemilihan sistem per produk (volume dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pada jobbing/batch (fleksibilitas penugasan ulang mesin serupa/subkontrak); pada massal/kontinu (prioritas tertinggi pada keandalan &amp; kecepatan stasiun tunggal di dalam rantai).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan sistem per produk (volume, variasi, lifecycle) sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Constraint strategy</em>: penyesuaian metode perlindungan kapasitas berdasarkan tipe sistem yang dipakai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan sistem per produk (volume, variasi, lifecycle) diringkas oleh pakem kelompok berikut: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan sistem per produk (volume, variasi, lifecycle) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tinjauan keputusan: pastikan desain sistem baru menyisakan sedikit kelonggaran (misal utilisasi rencana 80–85%, bukan 100%) untuk menyerap fluktuasi permintaan nyata.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan sistem per produk (volume dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi x jarak angkut menimbang tata letak pada pemilihan sistem per produk (volume, variasi, lifecycle), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan sistem per produk (volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan sistem per produk (volume, variasi, lifecycle) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik barang konsumen merencanakan lini aliran pada utilisasi 82% untuk memberi ruang lembur saat musim libur tanpa memicu kelelahan mesin terus-menerus. Latihan: sebutkan 1 risiko jika sebuah pabrik menargetkan utilisasi 99% sepanjang tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Sintesis sementara mengenai pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas simulasi Monte Carlo kapasitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan sistem per produk (volume, variasi, lifecycle) sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan pembahasan titik impas biaya di Bab 10–11. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meremehkan efek variasi alami sehingga mengira lini berkapasitas tepat sama dengan rata-rata permintaan akan sanggup mengirim tepat waktu setiap hari.</p>
   </details>
 
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Pada akhir subbab, pembaca sanggup membedakan pemilihan sistem per produk (volume dari variasi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pemilihan sistem per produk (volume dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle)</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan sistem per produk (volume, variasi, lifecycle), dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — pemilihan sistem per produk (volume; variasi; lifecycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AGV berjalur tetap; AMR bernavigasi mandiri. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) yang memuat pemilihan sistem per produk (volume: diketahui dan ditanyakan ditulis lebih dulu, pakem WMS mencatat lokasi dan pergerakan persediaan diterapkan pada pemilihan sistem per produk (volume, variasi, lifecycle) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan sistem per produk (volume diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami pemilihan sistem per produk (volume, variasi, lifecycle) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem konveyor palet menghubungkan produksi dan gudang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 10: Sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</h2></summary>
+<summary><h2>Bab 10: Perbandingan Biaya per Unit dan Analisis Titik Impas (Break-Even)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui bukti, data, dan contoh pendukung fixed versus flexible manufacturing; Penerapan fixed versus flexible manufacturing pada kasus nyata; Batas keabsahan dan kegagalan model fixed versus flexible manufacturing; Salah tafsir yang lazim mengenai fixed versus flexible manufacturing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fixed versus flexible manufacturing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fixed versus flexible manufacturing pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem konveyor palet menghubungkan produksi dan gudang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Ruang subbab berikutnya ("Penerapan fixed versus flexible manufacturing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fixed versus flexible manufacturing meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Ke depan, hasilnya diteruskan ke "Penerapan fixed versus flexible manufacturing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menyediakan metode perhitungan objektif untuk menentukan di angka volume berapa sebuah sistem berubah menjadi lebih murah dari sistem lainnya.</p>
 
   <details>
-  <summary><h3>B. Penerapan fixed versus flexible manufacturing pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Membedah Struktur Biaya Tetap (FC) dan Biaya Variabel (VC)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana masing-masing sistem membagi beban biaya antara investasi mesin dan biaya per unit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Pada akhir subbab, pembaca sanggup membedakan fixed versus flexible manufacturing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing.</p>
-
+  <p>Pembaca mampu menyusun estimasi biaya tetap tahunan dan biaya variabel per unit untuk membandingkan jobbing, batch, dan lini aliran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fixed versus flexible manufacturing pada kasus nyata dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; dimensi hitung terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Fixed Cost (depresiasi mesin/cetakan khusus, sistem kontrol, sewa ruang tetap); Variable Cost (bahan baku, tenaga kerja langsung per unit, energi per unit, ongkos setup/rework).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Total Cost curve</em>: $TC(Q) = FC + VC \times Q$, menunjukkan total biaya tahunan pada tingkat volume output $Q$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rumus biaya per unit: $AC(Q) = \frac{FC}{Q} + VC$. Perhatikan bagaimana semakin tinggi volume $Q$, sistem dengan $FC$ tinggi namun $VC$ rendah semakin unggul.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Job shop ($FC=$ Rp100 juta, $VC=$ Rp50.000/unit) vs Batch ($FC=$ Rp400 juta, $VC=$ Rp35.000/unit) vs Lini khusus ($FC=$ Rp1,5 miliar, $VC=$ Rp20.000/unit). Latihan: hitung biaya total per unit ketiga sistem tersebut pada volume $Q = 10.000$ dan $Q = 100.000$ unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fixed versus flexible manufacturing") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pajak penghasilan badan atau penyusutan fiskal khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AGV berjalur tetap; AMR bernavigasi mandiri; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
+  <p>Menjadi rumus penentu pada titik perpotongan crossover di Subbab B. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fixed versus flexible manufacturing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membandingkan dua sistem hanya dari harga beli mesin ($FC$) tanpa memperhitungkan penghematan upah dan scrap per unit ($VC$).</p>
   </details>
 
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fixed versus flexible manufacturing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</li>
-    <li>Pokok kegagalan model fixed versus flexible manufacturing pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: frekuensi x jarak angkut menimbang tata letak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Penerapan fixed versus flexible manufacturing pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fixed versus flexible manufacturing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing dengan pakem konveyor palet menghubungkan produksi dan gudang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>B. Menghitung Volume Titik Perpotongan (Crossover Volume)</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan secara persis ambang jumlah produksi saat berpindah dari satu sistem ke sistem berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fixed versus flexible manufacturing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung volume <em>indifference / crossover</em> antara dua alternatif sistem produksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fixed versus flexible manufacturing dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Persamaan $FC_1 + VC_1 Q = FC_2 + VC_2 Q \implies Q^* = \frac{FC_2 - FC_1}{VC_1 - VC_2}$; interpretasi rentang optimal masing-masing sistem.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Crossover volume ($Q^*$)</em>: jumlah output tahunan tempat dua alternatif sistem produksi memiliki total biaya yang persis sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung dengan data Subbab A: Job shop vs Batch → $Q^* = \frac{400\,\text{jt} - 100\,\text{jt}}{50.000 - 35.000} = 20.000\,\text{unit/thn}$. Batch vs Lini khusus → $Q^* = \frac{1.500\,\text{jt} - 400\,\text{jt}}{35.000 - 20.000} \approx 73.333\,\text{unit/thn}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh hasil: di bawah 20.000 unit pilih Job shop; antara 20.000–73.333 unit pilih Batch; di atas 73.333 unit pilih Lini khusus! Latihan: berapa $Q^*$ baru jika biaya tenaga kerja langsung job shop naik menjadi Rp60.000/unit?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fixed versus flexible manufacturing") dan subbab berikutnya ("Pertanyaan terbuka terkait fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi volume stabil dan dapat diserap pasar; wajib diuji sensitivitas terhadap penurunan permintaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
+  <p>Memberi angka tegas bagi diskusi matriks Hayes–Wheelwright Bab 2. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fixed versus flexible manufacturing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tata letak proses lawan produk menentukan pola aliran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memilih lini khusus mahal pada volume 30.000 unit hanya karena 'per unit terlihat murah' tanpa mengecek batas $Q^* = 73.333$ unit.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>C. Uji Sensitivitas: Bagaimana Jika Volume Turun 30%?</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi perusahaan dari optimisme berlebihan saat menghitung kelayakan investasi lini baru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Pada akhir subbab, pembaca sanggup membedakan fixed versus flexible manufacturing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing.</p>
-
+  <p>Pembaca mampu menguji ketangguhan pilihan sistem pada skenario pesimis, dasar, dan optimis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fixed versus flexible manufacturing dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Dampak penurunan permintaan terhadap biaya tetap per unit; perbandingan risiko kerugian antara sistem fleksibel (bisa digunakan untuk produk lain) vs lini khusus (terkunci 1 produk).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Downside resilience</em>: kemampuan suatu sistem produksi untuk tetap tidak merugi parah ketika volume penjualan meleset di bawah rencana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji tiga skenario: hitung total biaya dan keuntungan pada 70% (pesimis), 100% (dasar), dan 120% (optimis) dari volume rencana; periksa apakah lini khusus masih aman pada skenario 70%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi x jarak angkut menimbang tata letak pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jika volume rencana 80.000 unit (sedikit di atas $Q^* = 73.333$), penurunan permintaan 25% menjadi 60.000 unit langsung membuat sistem lini khusus menjadi <strong>lebih mahal</strong> dibanding batch! Latihan: sebutkan 1 pertimbangan strategis mengapa manajemen memilih sistem fleksibel saat ketidakpastian pasar tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fixed versus flexible manufacturing") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan opsi riil keuangan lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi analisis risiko FMS di Bab 7. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyajikan satu angka perkiraan penjualan optimis ke manajemen saat mengajukan pembelian lini produksi khusus.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>D. Memasukkan Biaya Tersembunyi: WIP, Scrap, dan Keterlambatan</h3></summary>
+  <p><strong>Catatan:</strong> Menjadikan perbandingan biaya realistis dengan memperhitungkan kerugian mutu dan modal kerja.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fixed versus flexible manufacturing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memperluas perbandingan $FC + VC$ dengan biaya modal WIP dan risiko scrap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fixed versus flexible manufacturing dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Biaya modal terikat (<em>carrying cost</em> WIP biasanya 15–25%/tahun dari nilai barang); biaya ruang lantai tambahan untuk sistem batch besar; biaya kehilangan pelanggan akibat lead time lambat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: WMS mencatat lokasi dan pergerakan persediaan. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Total landed manufacturing cost</em>: penjumlahan biaya produksi langsung dengan biaya penyimpan WIP, limbah mutu, dan risiko keterlambatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Koreksi sederhana: hitung $\text{Biaya WIP Tahunan} = \text{Rata-rata Nilai WIP} \times \text{Tingkat Biaya Modal}(\%)$ dan tambahkan ke sisi $FC$ atau biaya operasional tahunan masing-masing opsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi x jarak angkut menimbang tata letak pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik batch yang menahan WIP senilai Rp2 miliar menanggung biaya modal Rp400 juta/tahun (pada 20%/thn) yang sering terlupakan saat dibandingkan dengan lini aliran yang hanya menahan WIP Rp200 juta. Latihan: sebutkan 2 biaya tersembunyi akibat gudang WIP penuh sesak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fixed versus flexible manufacturing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perpajakan persediaan barang dalam proses.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
+  <p>Mengikat Hukum Little (Bab 8) langsung ke neraca biaya perusahaan. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap persediaan setengah jadi di lantai produksi 'tidak memakan biaya' karena sudah telanjur dibeli.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>E. Merangkum Pilihan Sistem Berbasis Ekonomi dan Risiko</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan format presentasi keputusan satu halaman bagi manajemen pabrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Pada akhir subbab, pembaca sanggup membedakan fixed versus flexible manufacturing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing.</p>
-
+  <p>Pembaca mampu menyajikan tabel perbandingan 3 alternatif sistem secara jelas dan terukur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ringkasan angka: FC, VC, $Q^*$, perkiraan WIP/lead time, fleksibilitas varian, dan rekomendasi akhir berdasarkan skenario permintaan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — frekuensi x jarak angkut menimbang tata letak. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Decision-ready business case</em>: format ringkas yang menyatukan perhitungan biaya, aliran, dan risiko strategis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Saran keputusan: bila proyeksi volume berada sangat dekat dengan garis $Q^*$, condongkan pilihan ke sistem yang <strong>lebih fleksibel</strong> (atau modular) sampai kepastian volume terbukti.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem AGV berjalur tetap; AMR bernavigasi mandiri sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: alih-alih membangun lini penuh di volume 75.000 unit, tim merekomendasikan peningkatan sistem batch + pengurangan setup cepat dahulu, lalu meninjau ulang saat volume stabil menembus 100.000 unit. Latihan: susun 3 kriteria non-biaya yang tetap harus dinilai sebelum memilih sistem.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan tinjauan direktur keuangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami alur material dan informasi". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang fixed versus flexible manufacturing dengan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup blok kuantitatif sebelum memasuki alur keputusan dan transformasi di Bab 11–18. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mendasarkan investasi produksi bernilai miliaran semata pada satu angka perkiraan penjualan tanpa uji sensitivitas.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 11: Perbandingan pendekatan dalam memahami alur material dan informasi</h2></summary>
+<summary><h2>Bab 11: Memilih Sistem Produksi untuk Produk Baru (Langkah demi Langkah)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian alur material dan informasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar alur material dan informasi; Mekanisme alur material dan informasi langkah demi langkah; Bukti, data, dan contoh pendukung alur material dan informasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami alur material dan informasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian alur material dan informasi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian alur material dalam perbandingan pendekatan dalam memahami alur material dan informasi</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur material dan informasi, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Unsur istilah yang menyusunnya (alur material; informasi) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami alur material dan informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur material dan informasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur material dan informasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami alur material dan informasi yang memuat alur material: diketahui dan ditanyakan ditulis lebih dulu, pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil diterapkan pada alur material dan informasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur material diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur material dan informasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami alur material dan informasi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, alur material dan informasi meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WMS mencatat lokasi dan pergerakan persediaan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini merangkum seluruh teori ke dalam panduan praktis 6 langkah ketika perusahaan akan meluncurkan produk atau pabrik baru.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar alur material dan informasi</h3></summary>
-
+  <summary><h3>A. Langkah 1–2: Profiling Permintaan dan Klasifikasi Varian</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan fakta pasar yang jujur sebelum menyentuh pilihan mesin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Pada akhir subbab, pembaca sanggup membedakan alur material dari informasi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami alur material dan informasi.</p>
-
+  <p>Pembaca mampu menyusun lembar profil produk yang memetakan volume, variasi, dan stabilitas permintaan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami alur material dan informasi</li>
-    <li>Pokok hubungan dasar alur material pada subbab ini</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; dimensi hitung terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Volume rata-rata &amp; puncak; musiman; jumlah SKU dan rencana varian masa depan; ekspektasi lead time pelanggan; tingkat kepastian desain produk.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur material dan informasi dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — AS/RS: stacker crane terkomputer menyimpan dan mengambil. Istilah penyusunnya — alur material; informasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami alur material dan informasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Demand profile sheet</em>: tabel input wajib sebelum insinyur industri mulai merancang sistem produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur material dan informasi bertumpu pada pakem kelompok ini: WMS mencatat lokasi dan pergerakan persediaan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur material dan informasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cek data 3 dimensi: (1) rata-rata volume per tahun; (2) rasio variasi (jumlah SKU aktif); (3) koefisien variasi musiman (seberapa liar lonjakan bulanan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami alur material dan informasi diambil kasus yang memuat alur material, lalu alur material dan informasi dikerjakan mengikuti pakem konveyor palet menghubungkan produksi dan gudang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur material dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur material dan informasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: permintaan 1 produk komponen motor sebesar 200.000 unit/thn dengan 1 desain matang jelas mengarah ke lini berdedikasi; permintaan 80 desain furnitur kustom @ 50 unit/thn mengarah ke jobbing/sel fleksibel. Latihan: sebutkan 3 pertanyaan yang wajib diajukan ke tim penjualan sebelum menentukan sistem produksi baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami alur material dan informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian alur material dan informasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme alur material dan informasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metodologi survei pasar pelanggan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian alur material dan informasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme alur material dan informasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami alur material dan informasi dengan pakem AGV berjalur tetap; AMR bernavigasi mandiri; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan langsung sumbu produk Matriks Bab 2. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada alur material dan informasi, kekeliruan khas pembaca adalah tertukar antara alur material dan informasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Meminta departemen teknik merancang sistem produksi ketika tim penjualan hanya memberi jawaban 'pokoknya bisa buat sebanyak mungkin'.</p>
   </details>
 
+
   <details>
-  <summary><h3>C. Mekanisme alur material dan informasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Langkah 3–4: Menilai Kebutuhan Fleksibilitas dan Analisis Make-vs-Buy</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan bagian mana yang dikerjakan sendiri dan bagian mana yang lebih efisien disubkontrakkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyaring proses khusus yang volumenya terlalu kecil untuk dibeli mesinnya sendiri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme alur material dalam perbandingan pendekatan dalam memahami alur material dan informasi</li>
-    <li>Pokok informasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Evaluasi <em>core competence</em>; bandingkan biaya beli mesin penuh (utilisasi rendah) vs subkontrak ke bengkel spesialis (misal <em>heat treatment</em>, pelapisan krom); risiko ketergantungan pemasok.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur material dan informasi sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Pembaca dikenalkan pada kosakata pokoknya — alur material; informasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami alur material dan informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Make-vs-buy filter</em>: keputusan strategis memproduksi komponen secara internal atau menyerahkannya kepada pemasok spesialis eksternal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur material dan informasi diringkas oleh pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur material dan informasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kriteria cepat: bila sebuah proses berinvestasi mahal hanya akan dipakai &lt; 25% waktu kerja dan tidak menyangkut rahasia desain inti, pertimbangkan kuat opsi <em>Buy</em> (dengan tata kelola mutu seperti Buku 60).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur material dari awal sampai akhir: rumusan soal, penerapan pakem tata letak proses lawan produk menentukan pola aliran pada alur material dan informasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur material yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur material dan informasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik mesin pertanian tidak membeli tungku <em>heat treatment</em> sendiri untuk 200 roda gigi/bulan, melainkan memfokuskan modalnya pada permesinan CNC dan menyerahkan pengerasan ke vendor khusus. Latihan: sebutkan 1 risiko mutu jika proses kritis disubkontrakkan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami alur material dan informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar alur material dan informasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail negosiasi kontrak pengadaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AGV berjalur tetap; AMR bernavigasi mandiri; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur material dan informasi sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan keputusan internal Buku 62 dengan rantai pasok Buku 60. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada alur material dan informasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami alur material dan informasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi x jarak angkut menimbang tata letak, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membeli seluruh mesin khusus untuk setiap langkah proses kecil hanya karena ingin pabrik terlihat 'serba punya'.</p>
   </details>
 
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung alur material dan informasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami alur material dan informasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung alur material pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: alur material dan informasi dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (alur material; informasi) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami alur material dan informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada alur material dan informasi bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal alur material dan informasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami alur material dan informasi diambil kasus yang memuat alur material, lalu alur material dan informasi dikerjakan mengikuti pakem WMS mencatat lokasi dan pergerakan persediaan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data alur material dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga alur material dan informasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami alur material dan informasi. Ruang subbab sebelumnya ("Mekanisme alur material dan informasi langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme alur material dan informasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami alur material dan informasi dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait alur material dan informasi</h3></summary>
-
+  <summary><h3>C. Langkah 5: Skoring Multi-Kriteria dan Uji Titik Impas</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan analisis biaya kuantitatif ($Q^*$) dengan pertimbangan strategis kualitatif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Pada akhir subbab, pembaca sanggup membedakan alur material dari informasi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami alur material dan informasi.</p>
-
+  <p>Pembaca mampu menggunakan matriks skoring berbobot untuk membandingkan 2–3 kandidat arsitektur sistem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait alur material dalam perbandingan pendekatan dalam memahami alur material dan informasi</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kriteria umum: Biaya per unit (30%), Fleksibilitas varian (20%), Lead time/WIP (20%), Investasi &amp; risiko pasar (20%), Ketersediaan SDM/teknisi lokal (10%).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti alur material dan informasi sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: WMS mencatat lokasi dan pergerakan persediaan. Unsur istilah yang menyusunnya (alur material; informasi) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami alur material dan informasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Weighted decision matrix</em>: tabel pemeringkatan transparan yang mendokumentasikan alasan pemilihan agar tidak bias selera pribadi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur alur material dan informasi diringkas oleh pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi alur material dan informasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rumus skor: $\text{Skor} = \sum (w_i \times s_i)$ dengan skala $s_i = 1–5$ dan $\sum w_i = 1{,}00$. Pastikan setiap angka skor didukung fakta (misal angka $Q^*$, lead time estimasi, dan kesiapan teknisi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus alur material dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada alur material dan informasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data alur material yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang alur material dan informasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: meskipun Lini Khusus unggul di biaya unit (skor 5), rendahnya skor fleksibilitas (1) dan tingginya risiko investasi (2) membuat Sistem Sel Modular keluar sebagai pemenang dengan skor total tertinggi. Latihan: sesuaikan bobot kriteria untuk sebuah pabrik baru pembuat komponen keselamatan kendaraan listrik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami alur material dan informasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung alur material dan informasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metode AHP matematis lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil alur material dan informasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang alur material dan informasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok alur material tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang alur material dalam perbandingan pendekatan dalam memahami alur material dan informasi</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur material dan informasi, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — alur material; informasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami alur material dan informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur material dan informasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur material dan informasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami alur material dan informasi yang memuat alur material: diketahui dan ditanyakan ditulis lebih dulu, pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil diterapkan pada alur material dan informasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur material diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur material dan informasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami alur material dan informasi. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait alur material dan informasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan alur material dan informasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WMS mencatat lokasi dan pergerakan persediaan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan alur material dan informasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan alur material dan informasi secara tepat dalam rangkaian perbandingan pendekatan dalam memahami alur material dan informasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai alur material — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan alur material dalam perbandingan pendekatan dalam memahami alur material dan informasi</li>
-    <li>Pokok informasi pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah alur material dan informasi, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — alur material; informasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami alur material dan informasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks alur material dan informasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada alur material dan informasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami alur material dan informasi yang memuat alur material: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi x jarak angkut menimbang tata letak diterapkan pada alur material dan informasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada alur material diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada alur material dan informasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami alur material dan informasi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang alur material dan informasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang alur material dan informasi" sebagai bekal masuk; tanpa bekal itu, alur material dan informasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami alur material dan informasi untuk dipakai pada bab berikutnya, "Bukti dan data mengenai fixed versus flexible manufacturing". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WMS mencatat lokasi dan pergerakan persediaan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan seluruh evaluasi Bab 2, 7, 8, dan 10. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada alur material dan informasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (prinsip penanganan: kurangi jarak dan angkat ulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengubah-ubah angka bobot tabel setelah melihat hasilnya demi membenarkan mesin favorit seorang manajer.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Langkah 6: Menyiapkan Peta Transisi Menuju Fase Berikutnya</h3></summary>
+  <p><strong>Catatan:</strong> Merancang lantai produksi agar tetap mudah berkembang saat volume naik di tahun ke-3 dan ke-5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengantisipasi titik pertumbuhan kapasitas tanpa harus membongkar seluruh gedung.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menyediakan ruang kosong cadangan untuk sel/mesin ke-2; jalur listrik dan udara tekan terukur; merencanakan titik pemicu kapan pabrik harus beralih dari batch → seluler → lini aliran.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Growth-ready architecture</em>: perencanaan yang mempermudah ekspansi fisik dan pembaruan aliran seiring matangnya siklus hidup produk.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pemicu tertulis: tetapkan sejak awal, 'Ketika permintaan produk X stabil melampaui 75.000 unit/tahun selama 2 kuartal berturut-turut, kita aktifkan konversi ke lini berdedikasi.'</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebuah pabrik makanan menyisakan satu lajur kosong sepanjang 25 meter di sebelah lini batch sehingga ketika ekspor meningkat 2× lipat, lini aliran otomatis langsung dipasang dalam 2 minggu tanpa menghentikan produksi lama. Latihan: sebutkan 2 fasilitas utilitas yang sering lupa disiapkan untuk ekspansi masa depan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas gambar denah CAD arsitektur pabrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembahasan transformasi sistem di Bab 13–14. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaruh semua mesin rapat memblokir satu sama lain hingga saat harus menambah satu mesin baru, seluruh pabrik terpaksa dihentikan dan dibongkar.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Ringkasan Daftar Periksa Keputusan Sebelum Investasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjadi gerbang pemeriksaan akhir sebelum tanda tangan pembelian mesin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi 5 pertanyaan akhir penjamin kelayakan pilihan sistem.</p>
+  <h4>Poin bahasan</h4>
+  <p>Cek: (1) sudah ada profil volume/variasi realistis? (2) sudah dipetakan di Matriks Hayes–Wheelwright? (3) sudah dihitung $Q^*$ dan uji turun 30%? (4) sudah jelas rencana aliran WIP &amp; bottleneck? (5) sudah tersedia rencana SDM/pemeliharaan?</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Investment readiness gate</em>: lima syarat wajib untuk mencegah salah investasi aset produksi berjangka panjang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jangan menandatangani PO mesin utama apabila masih ada 1 pertanyaan inti di atas yang jawabannya masih berupa tebakan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu pertanyaan sederhana mengenai rencana cadangan SDM teknisi menyelamatkan pabrik di daerah dari membeli lini robotik yang tidak ada teknisi perawatnya. Latihan: tambahkan 1 pertanyaan cek khusus terkait kesiapan bahan baku lokal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan studi kelayakan perbankan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup panduan pemilihan produk baru sebelum masuk ke konsep seluler dan transformasi di Bab 12–14. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menandatangani pembelian mesin besar tergesa-gesa menjelang akhir tahun anggaran semata agar kuota belanja modal tidak hangus.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 12: Bukti dan data mengenai fixed versus flexible manufacturing</h2></summary>
+<summary><h2>Bab 12: Produksi Seluler (Cellular Manufacturing) sebagai Jembatan Strategis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fixed versus flexible manufacturing; Penerapan fixed versus flexible manufacturing pada kasus nyata; Salah tafsir yang lazim mengenai fixed versus flexible manufacturing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai fixed versus flexible manufacturing sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fixed versus flexible manufacturing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fixed versus flexible manufacturing dalam bukti dan data mengenai fixed versus flexible manufacturing</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: WMS mencatat lokasi dan pergerakan persediaan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fixed versus flexible manufacturing meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengulas bagaimana manufaktur seluler berbentuk U menggabungkan fleksibilitas job shop dengan kecepatan dan WIP rendah milik lini aliran.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>A. Konsep Sel Manufaktur Berbentuk U dan Aliran Satu-per-Satu</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bagaimana mengelompokkan mesin berbeda dalam satu sel kecil memotong jarak pindah drastis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan perbedaan mendasar sel manufaktur dari tata letak fungsional (jobbing/batch).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai fixed versus flexible manufacturing</li>
-    <li>Pokok hubungan dasar fixed versus flexible manufacturing pada subbab ini</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Satu sel memuat seluruh mesin berurutan yang diperlukan satu keluarga produk (misal potong → bubut → frais → inspeksi); bentuk U memperpendek jarak jalan operator; memudahkan satu operator memegang beberapa mesin (<em>multi-process handling</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: frekuensi x jarak angkut menimbang tata letak. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Cellular manufacturing</em>: pengelompokan mesin berbeda jenis yang didedikasikan untuk menyelesaikan satu keluarga komponen dari awal hingga akhir di satu area kompak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji perbandingan jarak: ukur jarak jalan total satu produk pada tata letak fungsional (sering ratusan meter bolak-balik antar-ruang) dibanding di dalam sel U (biasanya hanya 5–10 meter).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem WMS mencatat lokasi dan pergerakan persediaan pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik komponen katup memindahkan 1 mesin bubut, 1 frais, 1 bor, dan 1 gerinda membentuk huruf U; jarak perpindahan komponen turun dari 180 meter menjadi 6 meter dan lead time turun dari 5 hari menjadi 3 jam! Latihan: sebutkan 2 keuntungan bentuk U dibanding garis lurus panjang bagi operator tunggal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan fixed versus flexible manufacturing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan ergonomi detail atau gambar layout skala penuh (milik Buku 06).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fixed versus flexible manufacturing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
+  <p>Mengaplikasikan prinsip <em>part family</em> Bab 7 dalam bentuk fisik yang lebih terjangkau dari FMS. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada fixed versus flexible manufacturing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai fixed versus flexible manufacturing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem konveyor palet menghubungkan produksi dan gudang, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menumpuk 500 unit barang di antara dua mesin di dalam sel sehingga keunggulan aliran cepat sel U langsung hilang.</p>
   </details>
 
+
   <details>
-  <summary><h3>C. Penerapan fixed versus flexible manufacturing pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Fleksibilitas Kapasitas dengan Menambah/Mengurangi Operator</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan keunggulan unik sel U dalam menyerap naik-turun permintaan pasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung bagaimana jumlah operator di dalam sel dapat disesuaikan mengikuti perubahan volume.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fixed versus flexible manufacturing pada kasus nyata dalam bukti dan data mengenai fixed versus flexible manufacturing</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mode permintaan sepi (1 operator berjalan mengelilingi seluruh sel); mode normal (2 operator berbagi setengah lintasan); mode puncak (3 operator); tanpa perlu membeli atau membongkar mesin.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Shojinka (volume flexibility)</em>: kemampuan menyesuaikan jumlah operator pada sebuah sel guna menjaga produktivitas per orang tetap tinggi pada berbagai tingkat permintaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan desain pintu masuk-keluar: pastikan pintu masuk bahan baku dan pintu keluar barang jadi berdekatan di ujung terbuka huruf U agar 1 operator tunggal dapat sekaligus memuat bahan dan mengeluarkan barang jadi tanpa berjalan jauh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem WMS mencatat lokasi dan pergerakan persediaan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ketika permintaan turun 40%, sel perakitan tetap efisien dengan mengurangi operator dari 3 menjadi 2 orang tanpa memperlambat waktu kerja per orang. Latihan: sebutkan syarat keterampilan operator agar sistem <em>multi-operator</em> ini berhasil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fixed versus flexible manufacturing") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas hukum ketenagakerjaan pemindahan tugas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fixed versus flexible manufacturing dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan fleksibilitas volume dengan perlindungan risiko Bab 10. Sumber: [S2] Wikipedia.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fixed versus flexible manufacturing, kekeliruan khas pembaca adalah tertukar antara fixed versus flexible manufacturing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menciptakan sel yang terputus dinding atau kabel di tengah sehingga operator tidak bebas berpindah mesin saat beban berubah.</p>
   </details>
 
+
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>C. Mengatur Perubahan Cepat untuk Berbagai Varian Keluarga Produk</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga sel tetap lincah melayani banyak pesanan kecil dalam satu hari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Pada akhir subbab, pembaca sanggup membedakan fixed versus flexible manufacturing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai fixed versus flexible manufacturing.</p>
-
+  <p>Pembaca mampu menerapkan perkakas standar dan fixture cepat guna memotong waktu pergantian varian di dalam sel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fixed versus flexible manufacturing dalam bukti dan data mengenai fixed versus flexible manufacturing</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Peralatan dan pin pemegang cepat (<em>quick-change fixture</em>); keranjang alat khusus per varian; target waktu ganti varian &lt; 5–10 menit agar sel dapat memproduksi beberapa varian per shift.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — frekuensi x jarak angkut menimbang tata letak. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Mixed-model cell</em>: sel manufaktur yang mampu menjalankan urutan varian berbeda dalam satu keluarga produk tanpa jeda penyiapan panjang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah persiapan: pisahkan setup di meja kerja sebelum mesin selesai → pakai dudukan baut seragam → verifikasi 1 unit pertama lalu lanjutkan aliran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah sel pemesinan poros memproduksi 4 panjang poros berbeda dalam satu hari dengan waktu ganti jig hanya 4 menit, memangkas stok barang jadi di gudang sebesar 60%. Latihan: sebutkan 1 hambatan bila satu komponen 'asing' di luar keluarga dipaksa masuk ke dalam sel U.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Penerapan fixed versus flexible manufacturing pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik SMED tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fixed versus flexible manufacturing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fixed versus flexible manufacturing dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi jembatan ideal dari sistem batch menuju aliran ramping (<em>lean flow</em>). Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fixed versus flexible manufacturing, kekeliruan khas pembaca adalah tertukar antara fixed versus flexible manufacturing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengisi sel khusus keluarga produk dengan berbagai pesanan kustom acak sehingga sel kembali berubah menjadi job shop yang semrawut.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>D. Peran Penanganan Material Ringan di Dalam Sel</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga komponen berpindah mulus tanpa forklift atau tumpukan palet besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih alat pindah sederhana (gravity rack, roller chute, troli kecil) untuk mendukung aliran seluler.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fixed versus flexible manufacturing dalam bukti dan data mengenai fixed versus flexible manufacturing</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Penggunaan rak gravitasi beroda (FIFO flow rack) untuk pemasokan komponen kecil dari luar sel (<em>water spider / mizusumashi</em>); kotak ukuran standar kecil; melarang forklift masuk ke dalam area operator sel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Point-of-use feeding</em>: sistem pemasokan material langsung ke samping stasiun kerja dari sisi luar sel sehingga operator tidak pernah meninggalkan mesin untuk mencari bahan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Audit pergerakan: pantau operator selama 30 menit — jika ia harus berjalan lebih dari 3 langkah keluar sel untuk mengambil kotak bahan atau sekrup, tata ulang rak pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem tata letak proses lawan produk menentukan pola aliran pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pemisahan jalur pasok bahan di belakang sel dengan troli dorong manual memangkas waktu jalan operator sebesar 18% dan meningkatkan keselamatan kerja. Latihan: sebutkan 1 risiko keselamatan bila forklift bebas keluar-masuk di tengah sel perakitan manual.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fixed versus flexible manufacturing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan AGV/AMR otomatis penuh (milik buku lanjutan penanganan material).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan sistem produksi dengan prinsip penanganan material bersih. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membangun sel U yang kompak namun tetap menaruh bahan baku utamanya di gudang berjarak 50 meter.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>E. Kapan Seluler Mengalahkan FMS dan Lini Kaku?</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan manufaktur seluler secara jujur di tengah spektrum pilihan biaya dan volume.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fixed versus flexible manufacturing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa sel manufaktur manual/semi-otomatis sering menjadi pilihan paling menguntungkan bagi industri menengah Indonesia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing dalam bukti dan data mengenai fixed versus flexible manufacturing</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Modal awal jauh lebih kecil dari FMS penuh; mudah diubah/dipindah seiring perubahan produk; cepat diterapkan (minggu/bulan, bukan tahun); cocok untuk upah tenaga kerja menengah dan volume menengah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: frekuensi x jarak angkut menimbang tata letak. Istilah penyusunnya — fixed versus flexible manufacturing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai fixed versus flexible manufacturing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Cost-effective agility</em>: pencapaian fleksibilitas tinggi dan WIP rendah dengan biaya investasi jauh di bawah otomasi komputer penuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: AGV berjalur tetap; AMR bernavigasi mandiri. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi tiga arah: sebelum membeli FMS mahal, selalu uji dulu apakah target lead time dan biaya per unit sudah bisa dicapai lewat sel U dengan fixture cepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik komponen listrik menengah menghemat investasi Rp4 miliar dengan membangun 3 sel U berbiaya Rp600 juta yang berhasil memangkas lead time 70% sama efektifnya. Latihan: sebutkan 2 alasan seluler lebih mudah diadopsi UKM dibanding FMS penuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fixed versus flexible manufacturing") dan subbab berikutnya ("Sintesis sementara mengenai fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail harga mesin perkakas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WMS mencatat lokasi dan pergerakan persediaan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan langkah transformasi dari batch ke aliran di Bab 13. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan solusi sederhana sel U hanya karena kurang terlihat canggih dibandingkan lini robot otomatis.</p>
   </details>
 
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian bukti dan data mengenai fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fixed versus flexible manufacturing dalam bukti dan data mengenai fixed versus flexible manufacturing</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — WMS mencatat lokasi dan pergerakan persediaan. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem prinsip penanganan: kurangi jarak dan angkat ulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai fixed versus flexible manufacturing untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai fixed versus flexible manufacturing dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h2></summary>
+<summary><h2>Bab 13: Transformasi Sistem: Pindah dari Batch ke Aliran (Case Roadmap)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik; Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik; Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian klasifikasi dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik bertumpu pada pakem kelompok ini: frekuensi x jarak angkut menimbang tata letak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diambil kasus yang memuat klasifikasi, lalu klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dikerjakan mengikuti pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memandu langkah praktis memindahkan lini yang sudah telanjur terjebak dalam sistem batch berat menuju aliran ramping tanpa menghentikan pengiriman pelanggan.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
+  <summary><h3>A. Tahap Persiapan: Memilih Keluarga Produk Percontohan (Pilot)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan proyek transformasi pertama aman, terukur, dan cepat memberi bukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyeleksi satu keluarga produk yang volumenya cukup stabil dan berdampak besar untuk dijadikan proyek <em>pilot</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok hubungan dasar klasifikasi pada subbab ini</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Gunakan analisis <em>Product-Quantity (PQ)</em>; pilih produk yang mewakili 30–50% pendapatan/volume namun sering telat kirim; bentuk tim kecil lintas fungsi (Produksi, Teknik, Mutu, Logistik).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Pilot line transformation</em>: perombakan terbatas pada satu lini terpilih untuk menguji desain aliran baru dan melatih tim sebelum diperluas ke seluruh pabrik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan awal: catat kondisi baseline (lead time aktual, jarak tempuh meter, total unit WIP, luas lantai terpakai, dan output per orang-jam) sebelum menggeser satu mesin pun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik yang memuat klasifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem AGV berjalur tetap; AMR bernavigasi mandiri diterapkan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dari 150 SKU pabrik peralatan dapur, dipilih keluarga 8 ukuran panci yang menyumbang 45% volume sebagai pilot pertama perombakan aliran. Latihan: sebutkan 3 angka baseline wajib yang harus diukur sebelum menggeser mesin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas restrukturisasi korporat besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaplikasikan metode <em>plant-within-a-plant</em> Bab 2 ke lapangan nyata. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tata letak proses lawan produk menentukan pola aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membongkar seluruh mesin di pabrik secara serentak pada satu akhir pekan sehingga pengiriman ke pelanggan macet berminggu-minggu.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung klasifikasi pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik yang memuat klasifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem prinsip penanganan: kurangi jarak dan angkat ulang diterapkan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") dan subbab berikutnya ("Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
+  <summary><h3>B. Simulasi Kertas &amp; Kardus (Mock-Up Layout) Sebelum Memindah Mesin</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan cacat desain tata letak sel baru secara murah sebelum mengeluarkan biaya sewa crane.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjalankan uji jalan simulasi menggunakan kotak kardus dan lakban lantai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai klasifikasi dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Menandai posisi mesin dengan lakban warna di ruang kosong; mensimulasikan operator berjalan mengikuti urutan perakitan; menguji akses perawatan, pintu darurat, dan jalur troli material.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Cardboard mock-up</em>: pengujian fisik berbiaya sangat rendah atas posisi kerja dan aliran sel baru bersama operator langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AGV berjalur tetap; AMR bernavigasi mandiri. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah cepat 2 jam: susun meja kerja sementara → minta operator memeragakan pembuatan 3 unit produk nyata → catat titik sempit, benturan siku, atau langkah balik tak perlu → perbaiki posisi lakban seketika.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik yang memuat klasifikasi: diketahui dan ditanyakan ditulis lebih dulu, pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil diterapkan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada klasifikasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: simulasi kardus mengungkap bahwa arah pintu lemari listrik menghalangi jalur operator ke mesin ketiga — diperbaiki dalam 5 menit di atas lakban alih-alih membongkar ulang fondasi beton. Latihan: sebutkan 2 manfaat melibatkan operator dalam sesi <em>mock-up</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") dan subbab berikutnya ("Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perangkat lunak simulasi 3D pabrik digital.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem frekuensi x jarak angkut menimbang tata letak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghindari kesalahan tata letak mahal sebelum eksekusi fisik. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (AGV berjalur tetap; AMR bernavigasi mandiri); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuat desain aliran baru sendirian di layar komputer lalu langsung menyuruh teknisi memindahkan mesin berat tanpa uji bersama operator.</p>
   </details>
 
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok klasifikasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang klasifikasi dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik bertumpu pada pakem kelompok ini: AGV berjalur tetap; AMR bernavigasi mandiri. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diambil kasus yang memuat klasifikasi, lalu klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dikerjakan mengikuti pakem frekuensi x jarak angkut menimbang tata letak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
+  <summary><h3>C. Membangun Penyangga Transisi (Safety Bank) Selama Pemindahan</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi pelanggan dari gangguan pasokan selama akhir pekan pergeseran mesin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil klasifikasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung ukuran stok sementara yang dibutuhkan untuk menjembatani waktu pemindahan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan klasifikasi dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Membangun stok jadi 1–2 minggu sebelum hari pemindahan; menyiapkan jadwal kerja teknisi listrik/angin/mekanik; uji jalan produksi (<em>dry run</em>) sebelum masuk jam kerja Senin pagi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Transition safety bank</em>: cadangan produk sementara guna memastikan pengiriman pelanggan tetap mulus 100% selama lini sedang dirakit ulang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik bertumpu pada pakem kelompok ini: WMS mencatat lokasi dan pergerakan persediaan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Perhitungan sederhana: $\text{Stok Transisi} = \text{Laju Kirim Harian} \times (\text{Hari Pindah} + \text{Hari Uji Coba/Cadangan})$. Tambahkan margin aman minimal 20%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diambil kasus yang memuat klasifikasi, lalu klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dikerjakan mengikuti pakem frekuensi x jarak angkut menimbang tata letak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bila pengiriman 500 unit/hari dan perombakan dijadwalkan Jumat–Minggu (2 hari kerja terdampak + 1 hari uji coba = 3 hari), siapkan stok penyangga minimal $500 \times 3 \times 1{,}2 = 1.800\,\text{unit}$. Latihan: hitung stok penyangga bila laju kirim 800 unit/hari dan pergeseran memakan 4 hari.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas asuransi risiko konstruksi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga kepercayaan pelanggan seperti pada transisi pemasok di Buku 60. Sumber: [S3] Fabrico (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, kekeliruan khas pembaca adalah tertukar antara klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memulai pembongkaran mesin tanpa membangun stok penyangga karena terlalu percaya jadwal teknisi pasti selesai tepat waktu.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</h3></summary>
-
+  <summary><h3>D. Menjalankan Sistem Tarik Sederhana (WIP Cap / Kanban) di Jalur Baru</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah lini baru kembali penuh dengan tumpukan barang lama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik secara tepat dalam rangkaian contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai klasifikasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menetapkan batas maksimum kotak WIP di antara stasiun kerja (<em>CONWIP / Kanban</em>).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam klasifikasi dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik</li>
-    <li>Pokok istilah jenis produksi ada di Buku 01 (Teknik pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Menetapkan kotak persegi bertanda pita lantai (maksimum 1 atau 2 unit/kotak di antara mesin); aturan 'jika kotak penuh, stasiun hulu <strong>berhenti</strong> dan bantu atau tunggu' — mencegah penumpukan berlebih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (klasifikasi; istilah jenis produksi ada di Buku 01 (Teknik) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>WIP cap (Constant WIP)</em>: batas fisik tegas atas jumlah maksimum barang setengah jadi yang diizinkan berada di dalam suatu sistem aliran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik bertumpu pada pakem kelompok ini: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hubungkan dengan Little's Law (Bab 8): bila throughput target 30 unit/jam dan lead time yang diinginkan 1 jam, kunci jumlah total kartu/kotak di dalam jalur maksimal tepat 30 unit (ditambah margin kecil sesuai variasi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik diambil kasus yang memuat klasifikasi, lalu klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dikerjakan mengikuti pakem WMS mencatat lokasi dan pergerakan persediaan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data klasifikasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: satu tanda persegi biru di lantai bertuliskan 'MAKS 1 KERANJANG' langsung melatih mata seluruh operator dan supervisor untuk mengendalikan WIP tanpa perlu menghitung ulang spreadsheet. Latihan: jelaskan mengapa stasiun hulu harus berhenti saat kotak penyangga di depannya sudah penuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan kartu e-Kanban digital kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik" sebagai bekal masuk; tanpa bekal itu, klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik untuk dipakai pada bab berikutnya, "Studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan klasifikasi dan istilah jenis produksi ada di Buku 01 (Teknik dengan pakem tata letak proses lawan produk menentukan pola aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengoperasikan secara nyata rumus Hukum Little dari Bab 8. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memindahkan mesin ke bentuk seluler namun tetap membiarkan operator menumpuk 10 palet di setiap celah mesin sehingga WIP tetap sama besar.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Evaluasi 30–60 Hari Pasca-Transformasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur hasil nyata dan menyempurnakan hambatan kecil di lini baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan pencapaian sebelum-sesudah secara jujur menggunakan 5 metrik inti.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan: Lead time (turun), Total WIP (turun), Jarak tempuh (turun), Produktivitas (unit/jam-orang naik), dan Keluhan cacat mutu (turun karena cepat terdeteksi).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Post-implementation review</em>: pemeriksaan formal guna memastikan sel baru benar-benar bekerja lebih baik dan mengidentifikasi kebutuhan penyesuaian halus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat papan perbandingan 'Sebelum vs Sesudah' tepat di samping sel pilot — perlihatkan keberhasilan nyata tersebut untuk membangun antusiasme sebelum memulai gelombang transformasi ke-2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 45 hari pasca-transformasi, lead time turun dari 6 hari ke 6 jam, WIP turun 72%, jarak pindah turun 92%, dan cacat terdeteksi dalam hitungan menit bukan hari. Latihan: sebutkan 1 hambatan sosial yang sering muncul pada minggu pertama beroperasinya sel aliran baru.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menambah kalkulasi baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup panduan transformasi praktis menuju topik sistem hibrida dan fleksibilitas di Bab 14–15. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengevaluasi keberhasilan transformasi hanya dari tampilan rapi cat lantai tanpa mengukur penurunan lead time dan WIP aktual.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 14: Studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</h2></summary>
+<summary><h2>Bab 14: Menata Sistem Hibrida dan Pabrik Multi-Produk (Plant-within-a-Plant)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle); Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle); Salah tafsir yang lazim mengenai pemilihan sistem per produk (volume, variasi, lifecycle); Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah realitas bahwa mayoritas pabrik besar tidak memakai satu sistem murni, melainkan merangkai sistem berbeda secara harmonis.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>A. Contoh Hibrida Populer: Batch di Hulu, Aliran di Hilir</h3></summary>
+  <p><strong>Catatan:</strong> Memahami arsitektur dua tahap yang paling banyak digunakan pabrik komponen di Indonesia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan sistem per produk (volume tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang titik pemisah (<em>decoupling point</em>) antara area proses batch dan lini perakitan aliran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</li>
-    <li>Pokok hubungan dasar pemilihan sistem per produk (volume pada subbab ini</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Area stamping/injeksi/bubut berjalan batch (karena waktu ganti cetakan) → supermarket komponen terkendali (<em>decoupling buffer</em>) → lini perakitan akhir berjalan aliran satu-per-satu mengikuti pesanan pelanggan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan sistem per produk (volume, variasi, lifecycle) sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Customer Order Decoupling Point (CODP)</em>: titik persediaan penyangga tempat proses hulu yang dipicu ramalan (batch) bertemu dengan proses hilir yang dipicu pesanan aktual pelanggan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan sistem per produk (volume, variasi, lifecycle) diringkas oleh pakem kelompok berikut: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan sistem per produk (volume, variasi, lifecycle) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan desain supermarket: isi supermarket hanya oleh komponen standar berulang (<em>runners</em>); batasi ruang fisik agar tidak berubah menjadi gudang raksasa tak terkendali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan sistem per produk (volume dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi x jarak angkut menimbang tata letak pada pemilihan sistem per produk (volume, variasi, lifecycle), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan sistem per produk (volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan sistem per produk (volume, variasi, lifecycle) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik elektronik memproduksi berbagai PCB secara batch besar lalu menyimpannya di rak supermarket sebelum dirakit akhir mengikuti warna dan bahasa permintaan pesanan pelanggan. Latihan: sebutkan 1 alasan kuat meletakkan supermarket di antara area stamping dan perakitan akhir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus optimasi safety stock multi-eselon penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan sistem per produk (volume, variasi, lifecycle) meletakkan bekal bagi seluruh rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem konveyor palet menghubungkan produksi dan gudang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan sistem per produk (volume, variasi, lifecycle) sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 4 (batch) dan Bab 5 (massal) menjadi satu desain pabrik utuh. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemilihan sistem per produk (volume, variasi, lifecycle) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membiarkan kedua area mendorong barang secepat mungkin tanpa titik pemisah terkendali sehingga rak supermarket meluap.</p>
   </details>
 
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan sistem per produk (volume — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</li>
-    <li>Pokok kegagalan model pemilihan sistem per produk (volume pada subbab ini</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — pemilihan sistem per produk (volume; variasi; lifecycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem WMS mencatat lokasi dan pergerakan persediaan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata dengan pakem prinsip penanganan: kurangi jarak dan angkat ulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>B. Memisahkan Jalur Runners, Repeaters, dan Strangers (RRS)</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi kelancaran lini produk unggulan dari gangguan pesanan kecil tak rutin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pemilihan sistem per produk (volume dari variasi dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata.</p>
-
+  <p>Pembaca mampu mengklasifikasikan SKU pabrik ke dalam kelompok RRS untuk diarahkan ke sistem yang cocok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pemilihan sistem per produk (volume dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Runners (frekuensi sangat rutin, volume tinggi → lini aliran khusus/sel khusus); Repeaters (berulang teratur mingguan/bulanan → sel fleksibel/batch terkendali); Strangers (jarang/pesanan khusus → bengkel jobbing/make-to-order).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan sistem per produk (volume, variasi, lifecycle) dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — pemilihan sistem per produk (volume; variasi; lifecycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>RRS segmentation</em>: pengelompokan produk berdasarkan keteraturan frekuensi permintaan agar setiap kelompok mendapat perlakuan sistem paling pas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan sistem per produk (volume, variasi, lifecycle) bertumpu pada pakem kelompok ini: AGV berjalur tetap; AMR bernavigasi mandiri. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan sistem per produk (volume, variasi, lifecycle) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah analisis: hitung frekuensi kemunculan pesanan tiap SKU selama 52 minggu terakhir; produk yang dipesan &gt; 40 minggu/tahun masuk <em>Runners</em>, 10–40 minggu masuk <em>Repeaters</em>, &lt; 10 minggu masuk <em>Strangers</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata diambil kasus yang memuat pemilihan sistem per produk (volume, lalu pemilihan sistem per produk (volume, variasi, lifecycle) dikerjakan mengikuti pakem prinsip penanganan: kurangi jarak dan angkat ulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan sistem per produk (volume dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan sistem per produk (volume, variasi, lifecycle) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dari 120 jenis pegas yang diproduksi pabrik, hanya 12 SKU merupakan <em>Runners</em> (65% volume). Mengalihkan 12 SKU itu ke jalur tersendiri membuat sisa bengkel jauh lebih tenang dan cepat melayani pesanan khusus. Latihan: tentukan kategori RRS untuk produk edisi terbatas yang dipesan 2 kali setahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kebijakan penjualan/diskon penghapusan SKU lama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan pemisahan sistem dengan Matriks Hayes–Wheelwright Bab 2. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan sistem per produk (volume, variasi, lifecycle), kekeliruan khas pembaca adalah tertukar antara pemilihan sistem per produk (volume dan variasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan produk 'strangers' ke dalam lini cepat karena alasan 'mesinnya sedang dekat' hingga merusak irama seluruh pesanan besar.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>C. Mengelola Perubahan Campuran Produk (Product Mix Shift)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga arsitektur hibrida tetap cocok seiring berubahnya tren selera pelanggan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pemilihan sistem per produk (volume dari variasi dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata.</p>
-
+  <p>Pembaca mampu menjalankan tinjauan ulang portofolio RRS tahunan guna memindahkan SKU naik/turun kelas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait pemilihan sistem per produk (volume dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Produk baru yang awalnya <em>stranger</em> dapat berkembang menjadi <em>runner</em>; produk tua menurun dari lini khusus kembali ke batch kecil; pentingnya fleksibilitas batas zona.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan sistem per produk (volume, variasi, lifecycle) sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (pemilihan sistem per produk (volume; variasi; lifecycle)) diurai lebih dulu, sebab kekeliruan pada studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Annual portfolio rebalancing</em>: penyesuaian berkala pengelompokan lini agar tata letak pabrik tidak tertinggal dari realitas pasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan sistem per produk (volume, variasi, lifecycle) diringkas oleh pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan sistem per produk (volume, variasi, lifecycle) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur tahunan: jalankan ulang analisis PQ &amp; RRS tiap akhir tahun → tandai SKU yang melintasi ambang volume → jadwalkan relokasi bertahap pada liburan produksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan sistem per produk (volume dari awal sampai akhir: rumusan soal, penerapan pakem WMS mencatat lokasi dan pergerakan persediaan pada pemilihan sistem per produk (volume, variasi, lifecycle), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan sistem per produk (volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan sistem per produk (volume, variasi, lifecycle) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: varian warna putih yang dulu terlaris turun drastis sementara varian abu-abu melonjak 3× lipat; penyesuaian tahunan memindahkan varian abu-abu ke sel berdedikasi utama. Latihan: sebutkan 1 dampak jika pengelompokan RRS tidak pernah ditinjau ulang selama 5 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis tren pemasaran digital.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AGV berjalur tetap; AMR bernavigasi mandiri; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan sistem per produk (volume, variasi, lifecycle) sebagai bahan mentahnya.</p>
-
+  <p>Menjaga keselarasan siklus hidup produk sepanjang waktu. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan lini berdedikasi mahal tetap dikuasai oleh produk lama yang penjualannya tinggal seperempat dari masa kejayaannya.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>D. Menjaga Aliran Informasi Bersih Antar-Sub-Sistem</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kekacauan jadwal di batas pertemuan area batch dan lini aliran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan sistem per produk (volume dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelaraskan aturan pelepasan pesanan antara area hulu dan hilir pabrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pemilihan sistem per produk (volume dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Hanya jadwalkan lini perakitan akhir (<em>pacemaker process</em>); gunakan sinyal tarik (kanban) dari supermarket untuk memberi tahu area batch hulu kapan harus memproduksi lagi; larang penjadwalan terpisah yang saling bertabrakan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan sistem per produk (volume, variasi, lifecycle) sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (pemilihan sistem per produk (volume; variasi; lifecycle)) diurai lebih dulu, sebab kekeliruan pada studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Pacemaker process</em>: satu titik tunggal dalam aliran produksi yang menerima jadwal langsung dari pesanan pelanggan dan menjadi pengatur irama seluruh sistem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan sistem per produk (volume, variasi, lifecycle) diringkas oleh pakem kelompok berikut: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan sistem per produk (volume, variasi, lifecycle) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan emas: hindari menjadwalkan 5 departemen berbeda sekaligus di spreadsheet terpisah; pusatkan jadwal utama di hilir dan tarik hulu secara proporsional.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan sistem per produk (volume dari awal sampai akhir: rumusan soal, penerapan pakem WMS mencatat lokasi dan pergerakan persediaan pada pemilihan sistem per produk (volume, variasi, lifecycle), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan sistem per produk (volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan sistem per produk (volume, variasi, lifecycle) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ketika lini perakitan akhir menarik 1 kotak braket, sinyal elektronik/kartu langsung memberi tanda ke area stamping untuk mencetak 1 lot pengganti sehingga stok tetap stabil. Latihan: sebutkan 1 masalah klasik bila stamping dan perakitan diberi jadwal bulanan yang tidak sinkron.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan software MRP/ERP penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan sistem per produk (volume, variasi, lifecycle) sebagai bahan mentahnya.</p>
-
+  <p>Mengikat kembali konsep aliran informasi dari Bab 1. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadwalkan area hulu melebihi kemampuan serap lini hilir hanya agar angka utilisasi mesin hulu terlihat tinggi di laporan mingguan.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
+  <summary><h3>E. Ringkasan Desain Hibrida yang Sehat</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan integrasi beberapa sistem di bawah satu atap tetap mudah dikelola manusia.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan sistem per produk (volume — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa kejelasan batas tanggung jawab dan indikator kinerja tiap sub-sistem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Indikator berbeda per zona (lini aliran diukur <em>takt adherence &amp; output/jam</em>; area jobbing diukur <em>on-time delivery &amp; lead time</em>; area batch diukur <em>setup time &amp; kepatuhan supermarket</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan sistem per produk (volume, variasi, lifecycle), dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — pemilihan sistem per produk (volume; variasi; lifecycle) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Differentiated KPI</em>: penetapan metrik kinerja yang sesuai dengan karakter masing-masing zona agar tidak memicu perilaku salah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan sistem per produk (volume, variasi, lifecycle).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Audit metrik: pastikan area jobbing tidak dihukum dengan KPI kecepatan unit massal, dan area lini massal tidak dipaksa menerima pesanan kustom mendadak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata yang memuat pemilihan sistem per produk (volume: diketahui dan ditanyakan ditulis lebih dulu, pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil diterapkan pada pemilihan sistem per produk (volume, variasi, lifecycle) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan sistem per produk (volume diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan sistem per produk (volume, variasi, lifecycle), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: manajer pabrik membagi papan kinerja menjadi dua: zona Lini Cepat (fokus OEE &amp; output) dan zona Bengkel Kustom (fokus ketepatan janji kirim &amp; responsivitas). Latihan: sebutkan 1 risiko jika semua zona pabrik dipaksa mengejar satu KPI 'tonase output terbesar'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)") dan subbab berikutnya ("Sintesis sementara mengenai pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sistem penilaian bonus karyawan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pemilihan sistem per produk (volume, variasi, lifecycle)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem konveyor palet menghubungkan produksi dan gudang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup aspek desain hibrida sebelum memasuki topik transisi digital dan otomasi di Bab 15–16. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat pembagian sub-pabrik yang terlalu terpecah (silo) sehingga kedua tim enggan berbagi alat atau membantu saat darurat.</p>
   </details>
 
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pemilihan sistem per produk (volume, variasi, lifecycle)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan sistem per produk (volume, variasi, lifecycle) secara tepat dalam rangkaian studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan pemilihan sistem per produk (volume dari variasi dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pemilihan sistem per produk (volume dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata</li>
-    <li>Pokok variasi pada subbab ini</li>
-    <li>Pokok lifecycle) pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan sistem per produk (volume, variasi, lifecycle) sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Pembaca dikenalkan pada kosakata pokoknya — pemilihan sistem per produk (volume; variasi; lifecycle) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan sistem per produk (volume, variasi, lifecycle) diringkas oleh pakem kelompok berikut: WMS mencatat lokasi dan pergerakan persediaan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan sistem per produk (volume, variasi, lifecycle) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan sistem per produk (volume dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada pemilihan sistem per produk (volume, variasi, lifecycle), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan sistem per produk (volume yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan sistem per produk (volume, variasi, lifecycle) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pemilihan sistem per produk (volume, variasi, lifecycle)" sebagai bekal masuk; tanpa bekal itu, pemilihan sistem per produk (volume, variasi, lifecycle) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: pemilihan sistem per produk (volume, variasi, lifecycle) pada sistem nyata untuk dipakai pada bab berikutnya, "Bukti dan data mengenai contoh industri Indonesia". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem frekuensi x jarak angkut menimbang tata letak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan sistem per produk (volume, variasi, lifecycle) sebagai bahan mentahnya.</p>
-
-  </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 15: Bukti dan data mengenai contoh industri Indonesia</h2></summary>
+<summary><h2>Bab 15: Kesiapan Menuju Otomasi Aliran dan Industri 4.0</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui batas keabsahan dan kegagalan model contoh industri Indonesia; Salah tafsir yang lazim mengenai contoh industri Indonesia; Pertanyaan terbuka terkait contoh industri Indonesia; Sejarah singkat pemahaman tentang contoh industri Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai contoh industri Indonesia sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model contoh industri Indonesia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai contoh industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai contoh industri Indonesia</li>
-    <li>Pokok kegagalan model contoh industri Indonesia pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh industri Indonesia sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Unsur istilah yang menyusunnya (contoh industri Indonesia) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh industri Indonesia diringkas oleh pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem konveyor palet menghubungkan produksi dan gudang pada contoh industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh industri Indonesia. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh industri Indonesia meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai contoh industri Indonesia. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh industri Indonesia sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menjadi jembatan terukur dari penataan sistem produksi fisik (Buku 62) menuju otomasi aliran penuh (Buku 68).</p>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai contoh industri Indonesia</h3></summary>
-
+  <summary><h3>A. Otomasi Setelah Proses Stabil, Bukan Sebelumnya</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah pemborosan investasi besar untuk mengotomatisasi pemborosan yang masih kacau.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai contoh industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memverifikasi urutan kematangan sebelum merekomendasikan robot, konveyor otomatis, atau AGV.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh industri Indonesia dalam bukti dan data mengenai contoh industri Indonesia</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Urutan wajib: (1) Pilih sistem &amp; tata aliran fisik bersih; (2) Pangkas WIP &amp; stabilkan mutu; (3) Standarkan kerja operator; (4) Baru otomatisasi gerakan berulang bernilai tambah rendah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh industri Indonesia, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — contoh industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Automate-after-stabilize</em>: prinsip rekayasa bahwa otomasi mempercepat sistem yang sudah ada — jika sistemnya kacau, otomasi hanya menghasilkan produk cacat lebih cepat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: prinsip penanganan: kurangi jarak dan angkat ulang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh industri Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh industri Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji kesiapan: pastikan sel atau lini yang akan diotomasi sudah mencapai tingkat cacat rendah (&lt; 1%) dan prosedur pergantian varian sudah terdokumentasi rapi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai contoh industri Indonesia yang memuat contoh industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem AGV berjalur tetap; AMR bernavigasi mandiri diterapkan pada contoh industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah pabrik mengotomasi stasiun perakitan sebelum memperbaiki cacat komponen pemasok; alhasil lengan robot terus macet setiap 15 menit karena komponen tidak pas. Latihan: sebutkan 2 langkah persiapan wajib sebelum mengganti troli dorong manual dengan robot pemindah (AGV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh industri Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh industri Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemrograman robotika atau perangkat keras otomasi (milik Buku 68).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh industri Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem konveyor palet menghubungkan produksi dan gudang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Buku 62 dengan kesiapan mutu Buku 60–61 dan otomasi Buku 68. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (prinsip penanganan: kurangi jarak dan angkat ulang); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membeli lengan robot mahal untuk menutupi ketidakjelasan aliran material dan lamanya waktu tunggu informasi.</p>
   </details>
+
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh industri Indonesia</h3></summary>
-
+  <summary><h3>B. Digitalisasi Pelacakan WIP dan Status Aliran Real-Time</h3></summary>
+  <p><strong>Catatan:</strong> Mempercepat ketepatan data untuk perhitungan Hukum Little dan deteksi bottleneck.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai contoh industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memetakan manfaat sensor hitung sederhana atau pemindaian barcode pada batas masuk/keluar sel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh industri Indonesia dalam bukti dan data mengenai contoh industri Indonesia</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; dimensi hitung terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pemindaian barcode/RFID saat masuk &amp; keluar stasiun; perhitungan WIP, Throughput, dan Lead Time otomatis; peringatan dini saat antrean bottleneck melampaui ambang batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh industri Indonesia dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — frekuensi x jarak angkut menimbang tata letak. Unsur istilah yang menyusunnya (contoh industri Indonesia) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai contoh industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Real-time flow visibility</em>: ketersediaan data posisi dan jumlah antrean secara langsung guna menggantikan hitungan tangan harian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh industri Indonesia bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah bertahap murah: mulai dari pemindai barcode USB sederhana di titik awal dan akhir lini (menggantikan catatan kertas), sebelum berinvestasi pada sistem sensor IoT penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh industri Indonesia diambil kasus yang memuat contoh industri Indonesia, lalu contoh industri Indonesia dikerjakan mengikuti pakem prinsip penanganan: kurangi jarak dan angkat ulang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dengan memindai kartu PO saat masuk dan keluar bengkel CNC, manajer langsung melihat jumlah WIP aktual dan mengidentifikasi antrean menumpuk 2 hari lebih cepat. Latihan: sebutkan 2 manfaat langsung pelacakan real-time terhadap akurasi janji kirim ke pelanggan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai contoh industri Indonesia. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh industri Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur basis data cloud atau keamanan siber pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh industri Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh industri Indonesia dengan pakem tata letak proses lawan produk menentukan pola aliran; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat pemantauan kuantitatif Bab 8 dan 9. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang sensor mahal di seluruh 50 mesin tanpa pernah menggunakan datanya untuk mengatur batas WIP.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh industri Indonesia</h3></summary>
-
+  <summary><h3>C. Mengenali Batas Otomasi Kaku pada Pasar yang Berubah Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kewaspadaan strategis agar pabrik tidak kehilangan kelincahan di masa depan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai contoh industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan ketahanan investasi otomasi kaku vs sistem modular fleksibel ketika umur produk makin pendek.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh industri Indonesia dalam bukti dan data mengenai contoh industri Indonesia</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Siklus hidup produk elektronik dan otomotif yang makin singkat (2–4 tahun); risiko investasi lini khusus belum balik modal saat model sudah berganti; nilai strategis sel fleksibel &amp; kolaboratif (cobot).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh industri Indonesia dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — AS/RS: stacker crane terkomputer menyimpan dan mengambil. Pembaca dikenalkan pada kosakata pokoknya — contoh industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai contoh industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Product-cycle mismatch risk</em>: ancaman finansial ketika umur ekonomis mesin lebih panjang daripada umur komersial produk yang dibuatnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh industri Indonesia bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan aman: hitung apakah masa balik modal otomasi khusus jauh lebih pendek (misal &le; 50%) dibanding proyeksi sisa umur produk di pasar; bila tidak, utamakan peralatan fleksibel yang dapat dipakai ulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai contoh industri Indonesia diambil kasus yang memuat contoh industri Indonesia, lalu contoh industri Indonesia dikerjakan mengikuti pakem AGV berjalur tetap; AMR bernavigasi mandiri sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: lini perakitan yang fleksibel menggunakan meja modular dan cobot ringan dapat diatur ulang hanya dalam 1 minggu saat model produk berganti generasi. Latihan: sebutkan 1 alasan mengapa pabrik komponen kendaraan listrik cenderung menghindari otomasi transfer kaku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh industri Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh industri Indonesia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas spesifikasi teknis cobot komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh industri Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai contoh industri Indonesia dengan pakem prinsip penanganan: kurangi jarak dan angkat ulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan analisis risiko Bab 7 dan 10. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membangun lini khusus berumur 10 tahun untuk memproduksi aksesori tren musiman yang hanya bertahan 18 bulan.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam contoh industri Indonesia</h3></summary>
-
+  <summary><h3>D. Menyiapkan Keterampilan SDM Mendampingi Sistem Otomatis</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan investasi sistem modern tidak mangkrak karena kurangnya kemampuan operator dan teknisi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai contoh industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun rencana pengembangan keterampilan paralel sebelum transisi sistem berjalan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh industri Indonesia dalam bukti dan data mengenai contoh industri Indonesia</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pergeseran kompetensi dari kerja otot menuju pemantauan proses, penanganan gangguan cepat, dan analisis data aliran; risiko ketergantungan penuh pada vendor luar jika teknisi internal tidak dilatih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh industri Indonesia sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Istilah penyusunnya — contoh industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai contoh industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Workforce readiness</em>: kesiapan teknis dan mental pekerja lantai produksi untuk mengoperasikan dan merawat sistem baru dengan percaya diri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh industri Indonesia diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alokasi waktu: sisihkan minimal 10% anggaran investasi sistem baru khusus untuk pelatihan langsung dan pendampingan teknis selama 3 bulan pertama pasca-go-live.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem WMS mencatat lokasi dan pergerakan persediaan pada contoh industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik komponen plastik yang melatih 4 teknisi pemeliharaannya selama masa perakitan sel baru berhasil memangkas waktu perbaikan gangguan hingga 80% tanpa menunggu teknisi vendor luar kota. Latihan: sebutkan 2 ketakutan umum operator saat mendengar rencana otomasi dan cara menjawabnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai contoh industri Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kebijakan manajemen SDM korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh industri Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai contoh industri Indonesia untuk dipakai pada bab berikutnya, "Pendalaman: perbandingan biaya per unit dan WIP". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AGV berjalur tetap; AMR bernavigasi mandiri; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh industri Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi faktor manusia dari Bab 5 dan 6. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira membeli mesin otomatis berarti tidak lagi membutuhkan teknisi berkeahlian tinggi di pabrik.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Jembatan Menuju Buku 68 (Otomasi Aliran Penuh)</h3></summary>
+  <p><strong>Catatan:</strong> Menandai batas akhir cakupan penataan sistem produksi di Buku 62.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkum prasyarat yang harus terpenuhi sebelum masuk ke kajian otomasi penuh di Buku 68.</p>
+  <h4>Poin bahasan</h4>
+  <p>Daftar prasyarat lulus Buku 62: peta RRS jelas, bottleneck terkendali, WIP cap berjalan, lead time stabil, dan uji biaya/sensitivitas lulus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Automation handover checklist</em>: gerbang verifikasi sebelum melangkah dari tata kelola aliran menuju rekayasa otomasi terintegrasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan peta seri: selesaikan penataan fisik dan sistem aliran (Buku 62), dalami layout detail (Buku 06) dan penjadwalan (Buku 07) bila perlu, lalu lanjutkan ke otomasi penuh (Buku 68).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pabrik yang lolos kelima prasyarat di atas terbukti mencapai ROI proyek otomasi jauh lebih cepat dibanding pabrik yang melompat langsung. Latihan: sebutkan 3 buku pasangan yang melengkapi Buku 62 di cabang Teknik Produksi dan Manufaktur.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas isi teknis Buku 68.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga ketegasan batas cakupan seri. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan buku tata kelola sistem produksi ini untuk menggantikan buku panduan desain PLC atau robotika industri.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 16: Pendalaman: perbandingan biaya per unit dan WIP</h2></summary>
+<summary><h2>Bab 16: Studi Kasus Terpadu: Penataan Ulang Pabrik Komponen Menengah</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui besaran penentu dan hubungan dasar perbandingan biaya per unit dan WIP; Mekanisme perbandingan biaya per unit dan WIP langkah demi langkah; Bukti, data, dan contoh pendukung perbandingan biaya per unit dan WIP; Batas keabsahan dan kegagalan model perbandingan biaya per unit dan WIP. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: perbandingan biaya per unit dan WIP sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menampilkan satu perjalanan lengkap penerapan seluruh konsep Buku 62 pada pabrik komponen logam lokal di Indonesia.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar perbandingan biaya per unit dan WIP</h3></summary>
-
+  <summary><h3>A. Profil Pabrik Awal: Terjebak Sistem Batch Kacau</h3></summary>
+  <p><strong>Catatan:</strong> Menggambarkan gejala klasik pabrik bertumbuh cepat yang tata letaknya tidak lagi sesuai volume.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian pendalaman: perbandingan biaya per unit dan WIP. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan biaya per unit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali tanda-tanda ketidakcocokan sistem produksi dari data operasional pabrik kasus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: perbandingan biaya per unit dan WIP</li>
-    <li>Pokok hubungan dasar perbandingan biaya per unit pada subbab ini</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pabrik memproduksi 60 SKU braket &amp; fitting; tata letak fungsional (area potong, tekan, las, poles terpisah jauh); lead time membengkak 15 hari kerja; WIP menggunung Rp1,8 miliar; sering lembur namun pengiriman tetap terlambat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan biaya per unit dan WIP dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — WMS mencatat lokasi dan pergerakan persediaan. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Growing pains diagnosis</em>: kondisi umum pabrik menengah yang masih memakai pola bengkel kecil saat omzetnya sudah melonjak berkali-kali lipat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan biaya per unit dan WIP bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan biaya per unit dan WIP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi awal: (1) lakukan analisis Pareto PQ &amp; RRS; (2) ukur rata-rata WIP dan TH untuk menghitung lead time Hukum Little; (3) plot keluarga produk pada Matriks Hayes–Wheelwright.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: perbandingan biaya per unit dan WIP diambil kasus yang memuat perbandingan biaya per unit, lalu perbandingan biaya per unit dan WIP dikerjakan mengikuti pakem AGV berjalur tetap; AMR bernavigasi mandiri sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan biaya per unit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan biaya per unit dan WIP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh temuan awal: 10 SKU teratas menyumbang 68% total volume tahunan (<em>Runners</em>), tetapi masih diproduksi bercampur aduk dengan 50 pesanan kecil lainnya dalam ukuran batch raksasa. Latihan: di posisi mana pabrik ini berada pada Matriks Hayes–Wheelwright?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: perbandingan biaya per unit dan WIP dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme perbandingan biaya per unit dan WIP langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Data kasus bersifat simulasi edukatif berbasis pola nyata industri manufaktur nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbandingan biaya per unit dan WIP meletakkan bekal bagi seluruh rangkaian pendalaman: perbandingan biaya per unit dan WIP. Ke depan, hasilnya diteruskan ke "Mekanisme perbandingan biaya per unit dan WIP langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: perbandingan biaya per unit dan WIP dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengintegrasikan Bab 1, 2, 4, dan 8 dalam satu skenario nyata. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perbandingan biaya per unit dan WIP, kekeliruan khas pembaca adalah tertukar antara perbandingan biaya per unit dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan pabrik 'kekurangan luas gedung' dan menyewa gudang tambahan sebelum membersihkan penumpukan WIP.</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Mekanisme perbandingan biaya per unit dan WIP langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Diagnosis Kuantitatif: Hukum Little dan Bottleneck</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan dengan angka mengapa waktu kirim selalu meleset meski mesin terlihat sibuk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian pendalaman: perbandingan biaya per unit dan WIP. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbandingan biaya per unit tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membaca angka WIP, throughput, dan kapasitas stasiun untuk menemukan akar kelambatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme perbandingan biaya per unit dalam pendalaman: perbandingan biaya per unit dan WIP</li>
-    <li>Pokok WIP langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; kerangka kerja terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Area las ditemukan sebagai bottleneck (kapasitas 320 unit/hari vs kebutuhan 360 unit/hari karena waktu setup lama 45 menit/model); rata-rata WIP di lantai = 4.800 unit; throughput rata-rata = 320 unit/hari → lead time = $4.800 / 320 = 15\,\text{hari kerja}$!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbandingan biaya per unit dan WIP sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Quantitative diagnosis</em>: pembuktian matematis yang langsung menunjuk titik perbaikan dengan dampak terbesar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbandingan biaya per unit dan WIP diringkas oleh pakem kelompok berikut: AS/RS: stacker crane terkomputer menyimpan dan mengambil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbandingan biaya per unit dan WIP pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Target awal: pisahkan 10 SKU Runners → bentuk 1 sel U terpadu → pangkas setup las dari 45 menit ke 10 menit → kunci WIP cap sel menjadi 960 unit (target lead time 3 hari kerja!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan biaya per unit dari awal sampai akhir: rumusan soal, penerapan pakem WMS mencatat lokasi dan pergerakan persediaan pada perbandingan biaya per unit dan WIP, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbandingan biaya per unit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbandingan biaya per unit dan WIP dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: perhitungan sederhana Hukum Little meyakinkan manajemen bahwa mengurangi tumpukan WIP adalah kunci memangkas waktu kirim dari 15 hari menjadi 3 hari tanpa kehilangan output. Latihan: berapa throughput harian baru bila kapasitas bottleneck las berhasil dinaikkan menjadi 400 unit/hari?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: perbandingan biaya per unit dan WIP. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perbandingan biaya per unit dan WIP") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penjadwalan shift individu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perbandingan biaya per unit dan WIP" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbandingan biaya per unit dan WIP sebagai bahan mentahnya.</p>
-
+  <p>Mengaplikasikan langsung Bab 8 dan Bab 9. Sumber: [S3] Fabrico (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbandingan biaya per unit dan WIP rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: perbandingan biaya per unit dan WIP. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menambah jam lembur di area potong (hulu) padahal bottleneck sebenarnya berada di area las (tengah).</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perbandingan biaya per unit dan WIP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian pendalaman: perbandingan biaya per unit dan WIP. Pada akhir subbab, pembaca sanggup membedakan perbandingan biaya per unit dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: perbandingan biaya per unit dan WIP.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: perbandingan biaya per unit dan WIP</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perbandingan biaya per unit pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; dimensi hitung terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan biaya per unit dan WIP, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: prinsip penanganan: kurangi jarak dan angkat ulang. Unsur istilah yang menyusunnya (perbandingan biaya per unit) diurai lebih dulu, sebab kekeliruan pada pendalaman: perbandingan biaya per unit dan WIP umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbandingan biaya per unit dan WIP.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbandingan biaya per unit dan WIP, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: perbandingan biaya per unit dan WIP yang memuat perbandingan biaya per unit: diketahui dan ditanyakan ditulis lebih dulu, pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil diterapkan pada perbandingan biaya per unit dan WIP baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbandingan biaya per unit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbandingan biaya per unit dan WIP, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: perbandingan biaya per unit dan WIP. Ruang subbab sebelumnya ("Mekanisme perbandingan biaya per unit dan WIP langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme perbandingan biaya per unit dan WIP langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WMS mencatat lokasi dan pergerakan persediaan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model perbandingan biaya per unit dan WIP</h3></summary>
-
+  <summary><h3>C. Desain Arsitektur Baru: PWP Hibrida (1 Sel Runners + 1 Area Fleksibel)</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan solusi terukur tanpa investasi FMS miliaran rupiah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian pendalaman: perbandingan biaya per unit dan WIP. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan biaya per unit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan alasan pemilihan arsitektur hibrida modular dibanding membeli satu lini khusus kaku.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: perbandingan biaya per unit dan WIP</li>
-    <li>Pokok kegagalan model perbandingan biaya per unit pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>10 SKU Runners (volume tinggi, rutin) dipindah ke 1 sel aliran U (potong → tekan → las → cek) dengan <em>WIP cap</em> ketat; 50 SKU Repeaters/Strangers tetap dikerjakan di area batch terpisah dengan penjadwalan berbasis janji kirim.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan biaya per unit dan WIP dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — perbandingan biaya per unit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: perbandingan biaya per unit dan WIP. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Pragmatic PWP solution</em>: solusi menengah berbiaya wajar yang memulihkan kecepatan dan ruang lantai tanpa mengambil risiko modal besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan biaya per unit dan WIP bertumpu pada pakem kelompok ini: prinsip penanganan: kurangi jarak dan angkat ulang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan biaya per unit dan WIP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji biaya $Q^*$: volume gabungan 10 SKU Runners (90.000 unit/thn) sudah melewati titik impas sel U (40.000 unit/thn) dengan biaya modal hanya Rp350 juta (jauh lebih aman daripada FMS Rp4 miliar).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: perbandingan biaya per unit dan WIP diambil kasus yang memuat perbandingan biaya per unit, lalu perbandingan biaya per unit dan WIP dikerjakan mengikuti pakem frekuensi x jarak angkut menimbang tata letak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan biaya per unit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan biaya per unit dan WIP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dengan memisahkan dua aliran kerja, keluhan jadwal saling potong antar-pesanan besar dan pesanan kecil langsung hilang total. Latihan: sebutkan 1 keuntungan membiarkan 50 SKU kecil tetap di area batch terpisah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: perbandingan biaya per unit dan WIP dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perbandingan biaya per unit dan WIP") dan subbab berikutnya ("Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rancangan mekanis fixture las rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perbandingan biaya per unit dan WIP" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: perbandingan biaya per unit dan WIP dengan pakem WMS mencatat lokasi dan pergerakan persediaan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian pendalaman: perbandingan biaya per unit dan WIP. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan biaya per unit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait perbandingan biaya per unit dalam pendalaman: perbandingan biaya per unit dan WIP</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; dimensi hitung terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan biaya per unit dan WIP dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — AGV berjalur tetap; AMR bernavigasi mandiri. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan biaya per unit dan WIP bertumpu pada pakem kelompok ini: WMS mencatat lokasi dan pergerakan persediaan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan biaya per unit dan WIP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: perbandingan biaya per unit dan WIP diambil kasus yang memuat perbandingan biaya per unit, lalu perbandingan biaya per unit dan WIP dikerjakan mengikuti pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan biaya per unit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan biaya per unit dan WIP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: perbandingan biaya per unit dan WIP dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbandingan biaya per unit dan WIP") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbandingan biaya per unit dan WIP" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: perbandingan biaya per unit dan WIP dengan pakem prinsip penanganan: kurangi jarak dan angkat ulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan perbandingan biaya per unit dan WIP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbandingan biaya per unit dan WIP secara tepat dalam rangkaian pendalaman: perbandingan biaya per unit dan WIP. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbandingan biaya per unit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbandingan biaya per unit dalam pendalaman: perbandingan biaya per unit dan WIP</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan biaya per unit dan WIP dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — WMS mencatat lokasi dan pergerakan persediaan. Pembaca dikenalkan pada kosakata pokoknya — perbandingan biaya per unit — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: perbandingan biaya per unit dan WIP, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbandingan biaya per unit dan WIP bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbandingan biaya per unit dan WIP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: perbandingan biaya per unit dan WIP diambil kasus yang memuat perbandingan biaya per unit, lalu perbandingan biaya per unit dan WIP dikerjakan mengikuti pakem konveyor palet menghubungkan produksi dan gudang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbandingan biaya per unit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbandingan biaya per unit dan WIP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: perbandingan biaya per unit dan WIP. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perbandingan biaya per unit dan WIP" sebagai bekal masuk; tanpa bekal itu, perbandingan biaya per unit dan WIP kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: perbandingan biaya per unit dan WIP untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada fixed versus flexible manufacturing". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: perbandingan biaya per unit dan WIP dengan pakem AGV berjalur tetap; AMR bernavigasi mandiri; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menggabungkan prinsip Bab 10, 12, dan 14. Sumber: [S5] TranZact (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada perbandingan biaya per unit dan WIP, kekeliruan khas pembaca adalah tertukar antara perbandingan biaya per unit dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memaksa seluruh 60 SKU masuk ke dalam satu sel aliran sehingga waktu ganti model terus mengganggu produksi utama.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Eksekusi Transformasi Akhir Pekan dan Pemulihan 60 Hari</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan urutan aman pergeseran mesin dan penegakan batas WIP baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi keberhasilan transisi berdasarkan perbandingan metrik sebelum-sesudah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Stok penyangga transisi 4 hari dibangun → simulasi kardus selesai → mesin digeser saat libur akhir pekan → WIP cap lakban lantai diterapkan → dipantau 60 hari penuh.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Verified turnaround</em>: bukti perbaikan operasional yang terukur konsisten selama dua bulan penuh setelah perubahan fisik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hasil akhir terukur: Lead time rata-rata turun <strong>15 hari → 3,2 hari</strong> (−79%); Nilai WIP turun <strong>Rp1,8 miliar → Rp450 juta</strong> (membebaskan kas Rp1,35 miliar!); OTD pelanggan naik <strong>72% → 97%</strong>; jarak pindah barang turun 85%.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kas sebesar Rp1,35 miliar yang berhasil dibebaskan dari pengurangan WIP langsung menutup biaya investasi sel U (Rp350 juta) hampir 4 kali lipat! Latihan: hitung rasio perbandingan kas WIP yang bebas terhadap biaya investasi perombakan sel.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Angka simulasi harus selalu diverifikasi ulang oleh Finance pada proyek nyata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup perjalanan kasus dengan bukti finansial kuat seperti Bab 10. Sumber: [S3] Fabrico (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan kas yang baru dibebaskan dari WIP untuk kembali menimbun stok bahan baku berlebih yang tidak dibutuhkan.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Pelajaran Utama dan Replikasi ke Gelombang 2</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpulkan apa yang paling menentukan keberhasilan transformasi sistem produksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan 3 pelajaran terpenting dari kasus pabrik komponen menengah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemisahan Runners vs Strangers paling berdampak; perbaikan setup di bottleneck lebih murah daripada beli mesin baru; mengunci WIP cap fisik menjaga lead time tidak kembali membengkak.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Systemic takeaway</em>: prinsip sederhana namun tangguh yang dapat direplikasi di pabrik komponen maupun perakitan lain.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah lanjutan gelombang 2: setelah sel U Runners stabil 90 hari, gunakan tim yang sudah terlatih untuk menertibkan 20 SKU Repeaters terbesar berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pabrik tersebut sukses mempertahankan lead time 3 hari selama 2 tahun berturut-turut dan memenangkan kontrak ekspor baru berkat keandalan pengiriman 97%. Latihan: pilih 1 pelajaran kasus yang paling relevan dengan kondisi lingkungan kerja Anda saat ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menambah teori baru.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan ringkasan daftar periksa diagnostik di Bab 17–18. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hasil luar biasa tersebut hanya mungkin dicapai dengan membeli perangkat lunak ERP atau robot baru.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 17: Besaran dan hubungan kunci pada fixed versus flexible manufacturing</h2></summary>
+<summary><h2>Bab 17: Tujuh Kesalahan Fatal dalam Menata Sistem Produksi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini; Mekanisme fixed versus flexible manufacturing langkah demi langkah; Bukti, data, dan contoh pendukung fixed versus flexible manufacturing; Batas keabsahan dan kegagalan model fixed versus flexible manufacturing. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada fixed versus flexible manufacturing sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fixed versus flexible manufacturing dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi x jarak angkut menimbang tata letak; dimensi hitung terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem prinsip penanganan: kurangi jarak dan angkat ulang pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Ruang subbab berikutnya ("Mekanisme fixed versus flexible manufacturing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fixed versus flexible manufacturing meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Ke depan, hasilnya diteruskan ke "Mekanisme fixed versus flexible manufacturing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem tata letak proses lawan produk menentukan pola aliran; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini merangkum jebakan keputusan klasik yang sering menghabiskan miliaran rupiah modal pabrik tanpa memperbaiki kinerja pengiriman.</p>
 
   <details>
-  <summary><h3>B. Mekanisme fixed versus flexible manufacturing langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Salah Diagnosis: Membeli Mesin Baru Sebelum Memahami Bottleneck</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari belanja modal sia-sia pada stasiun yang sebenarnya memiliki kapasitas longgar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengenali gejala belanja mesin yang didorong keluhan lokal, bukan data kapasitas sistem.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fixed versus flexible manufacturing langkah demi langkah dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing</li>
-    <li>Kerangka: AS/RS: stacker crane terkomputer menyimpan dan mengambil; dimensi hitung terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Contoh mempercepat mesin potong padahal antrean menumpuk di las; perhitungan kapasitas efektif wajib sebelum pengajuan investasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fixed versus flexible manufacturing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Pembaca dikenalkan pada kosakata pokoknya — fixed versus flexible manufacturing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada fixed versus flexible manufacturing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>False bottleneck spending</em>: pemborosan modal akibat meningkatkan kapasitas stasiun non-pembatas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fixed versus flexible manufacturing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fixed versus flexible manufacturing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan rem: sebelum menyetujui PO mesin baru, wajib lampirkan data kapasitas efektif seluruh stasiun dan bukti posisi antrean terpanjang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada fixed versus flexible manufacturing yang memuat fixed versus flexible manufacturing: diketahui dan ditanyakan ditulis lebih dulu, pakem konveyor palet menghubungkan produksi dan gudang diterapkan pada fixed versus flexible manufacturing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fixed versus flexible manufacturing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fixed versus flexible manufacturing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pabrik menyelamatkan anggaran Rp1,2 miliar dengan membatalkan pembelian mesin potong baru setelah bukti menunjukkan bottleneck sebenarnya adalah waktu ganti model di mesin tekuk. Latihan: sebutkan 1 tanda bahwa sebuah usulan mesin baru belum melewati analisis bottleneck.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur persetujuan pengadaan perusahaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fixed versus flexible manufacturing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WMS mencatat lokasi dan pergerakan persediaan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan pelajaran Bab 9. Sumber: [S4] Project Production Institute.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fixed versus flexible manufacturing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi x jarak angkut menimbang tata letak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyetujui permintaan mesin tambahan hanya karena kepala departemen bersuara paling keras di rapat.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fixed versus flexible manufacturing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fixed versus flexible manufacturing pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: WMS mencatat lokasi dan pergerakan persediaan. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: frekuensi x jarak angkut menimbang tata letak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem AGV berjalur tetap; AMR bernavigasi mandiri pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Mekanisme fixed versus flexible manufacturing langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fixed versus flexible manufacturing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem prinsip penanganan: kurangi jarak dan angkat ulang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model fixed versus flexible manufacturing</h3></summary>
-
+  <summary><h3>B. Menumpuk WIP untuk 'Menjaga Semua Orang Tetap Sibuk'</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar kebiasaan keliru mengejar utilisasi lokal tinggi di atas kelancaran pengiriman total.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan kerugian finansial dan waktu kirim akibat memaksimalkan kesibukan mesin non-bottleneck.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing</li>
-    <li>Pokok kegagalan model fixed versus flexible manufacturing pada subbab ini</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; kerangka kerja terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Semakin tinggi WIP → semakin panjang lead time (Little's Law); makin lambat mendeteksi cacat mutu; makin sesak lantai kerja dan makin sering barang hilang.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — fixed versus flexible manufacturing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Local efficiency trap</em>: jebakan mengejar angka efisiensi 100% di setiap stasiun terpisah sambil mengorbankan kecepatan keseluruhan pabrik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: WMS mencatat lokasi dan pergerakan persediaan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah cara ukur: beri penghargaan atas kelancaran aliran dan kecepatan waktu kirim (OTD) — bukan atas tumpukan output setengah jadi yang belum terjual.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem tata letak proses lawan produk menentukan pola aliran sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: operator mesin bubut yang terus mencetak komponen yang belum dibutuhkan perakitan hanya memakan listrik, modal bahan baku, dan ruang lantai. Latihan: jelaskan mengapa menghentikan sementara stasiun hulu yang sudah memenuhi <em>WIP cap</em> adalah keputusan yang benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fixed versus flexible manufacturing") dan subbab berikutnya ("Pertanyaan terbuka terkait fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori antrean matematis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada fixed versus flexible manufacturing dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fixed versus flexible manufacturing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fixed versus flexible manufacturing dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing</li>
-    <li>Kerangka: AGV berjalur tetap; AMR bernavigasi mandiri; dimensi hitung terkait: konveyor palet menghubungkan produksi dan gudang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fixed versus flexible manufacturing sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: AGV berjalur tetap; AMR bernavigasi mandiri. Istilah penyusunnya — fixed versus flexible manufacturing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fixed versus flexible manufacturing diringkas oleh pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fixed versus flexible manufacturing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fixed versus flexible manufacturing dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi x jarak angkut menimbang tata letak pada fixed versus flexible manufacturing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fixed versus flexible manufacturing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fixed versus flexible manufacturing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fixed versus flexible manufacturing") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem konveyor palet menghubungkan produksi dan gudang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fixed versus flexible manufacturing sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fixed versus flexible manufacturing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fixed versus flexible manufacturing dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: AGV berjalur tetap; AMR bernavigasi mandiri</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fixed versus flexible manufacturing, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (fixed versus flexible manufacturing) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada fixed versus flexible manufacturing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: AGV berjalur tetap; AMR bernavigasi mandiri. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fixed versus flexible manufacturing.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fixed versus flexible manufacturing, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada fixed versus flexible manufacturing yang memuat fixed versus flexible manufacturing: diketahui dan ditanyakan ditulis lebih dulu, pakem tata letak proses lawan produk menentukan pola aliran diterapkan pada fixed versus flexible manufacturing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fixed versus flexible manufacturing diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fixed versus flexible manufacturing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fixed versus flexible manufacturing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem WMS mencatat lokasi dan pergerakan persediaan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan fixed versus flexible manufacturing</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fixed versus flexible manufacturing secara tepat dalam rangkaian besaran dan hubungan kunci pada fixed versus flexible manufacturing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fixed versus flexible manufacturing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fixed versus flexible manufacturing dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fixed versus flexible manufacturing dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — frekuensi x jarak angkut menimbang tata letak. Istilah penyusunnya — fixed versus flexible manufacturing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada fixed versus flexible manufacturing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fixed versus flexible manufacturing bertumpu pada pakem kelompok ini: konveyor palet menghubungkan produksi dan gudang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fixed versus flexible manufacturing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada fixed versus flexible manufacturing diambil kasus yang memuat fixed versus flexible manufacturing, lalu fixed versus flexible manufacturing dikerjakan mengikuti pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fixed versus flexible manufacturing dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fixed versus flexible manufacturing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada fixed versus flexible manufacturing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fixed versus flexible manufacturing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fixed versus flexible manufacturing" sebagai bekal masuk; tanpa bekal itu, fixed versus flexible manufacturing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada fixed versus flexible manufacturing untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada fixed versus flexible manufacturing dengan pakem prinsip penanganan: kurangi jarak dan angkat ulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan prinsip Hukum Little Bab 8. Sumber: [S3] Fabrico (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada fixed versus flexible manufacturing, kekeliruan khas pembaca adalah tertukar antara fixed versus flexible manufacturing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memarahi operator hulu yang sedang menunggu instruksi tarik padahal kotak penyangga di depannya sudah penuh.</p>
   </details>
+
+
+  <details>
+  <summary><h3>C. Otomasi Dini pada Produk yang Belum Stabil (Below Diagonal)</h3></summary>
+  <p><strong>Catatan:</strong> Mengingatkan kembali bahaya mengunci modal ke lini kaku sebelum pasar terbukti matang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali risiko investasi lini khusus ketika desain atau volume masih berfluktuasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Referensi kembali Matriks Hayes–Wheelwright (bawah diagonal); kerugian ganti desain mendadak; alternatif bertahap menggunakan sel fleksibel modular.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Premature rigidity</em>: kehilangan kelincahan bersaing akibat terlalu cepat mengunci proses ke peralatan khusus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tes kehati-hatian: apakah volume aktual sudah konsisten di atas titik impas $Q^*$ selama minimal 1 tahun penuh dan desain sudah terkunci (tidak ada ECN besar)?</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebuah produsen kemasan terburu-buru membeli lini cetak berdedikasi untuk satu pelanggan besar; saat pelanggan tersebut mengganti desain tutup tahun berikutnya, lini mahal tersebut mangkrak. Latihan: sebutkan 1 strategi pengaman saat volume pasar belum pasti.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas hukum pembatalan kontrak pelanggan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan pelajaran Bab 2, 7, dan 10. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terpukau oleh pameran teknologi otomasi tanpa menghitung titik impas kapasitas aktual pabrik sendiri.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>D. Mencampur Produk Runners dan Strangers dalam Satu Jalur</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga disiplin pemisahan agar pesanan darurat tidak menghancurkan jadwal besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan kerugian waktu ganti model akibat memotong jalur produk unggulan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Efek bola salju keterlambatan akibat menyisipkan pesanan khusus 10 unit; pemisahan fisik atau slot waktu khusus bagi pesanan tidak rutin.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Schedule thrashing</em>: kerugian efisiensi berantai karena jalur produksi terus-menerus dihentikan untuk berganti varian secara tak terencana.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pagar: tentukan kuota slot waktu (misal khusus hari Jumat sore) atau sel terpisah bagi pesanan kecil sehingga jalur utama berjalan tenang sepanjang Senin–Kamis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu pesanan darurat 50 unit yang dipaksa menyela lini cepat memakan waktu setup 3 jam pulang-pergi dan menunda pengiriman 2.000 unit pelanggan utama. Latihan: sebutkan 1 cara adil melayani pesanan kecil tanpa merusak jadwal lini utama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aturan penalti pesanan darurat tim penjualan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan konsep PWP dan RRS di Bab 14. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima seluruh permintaan sisipan mendadak di lantai pabrik tanpa mengecek biaya kehilangan output pelanggan reguler.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Mengabaikan Pemeliharaan &amp; Mutu pada Lini Aliran Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa lini massal dan kontinu tidak tahan terhadap gangguan kecil berulang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan mengapa keunggulan biaya lini aliran bisa langsung hilang akibat keandalan rendah.</p>
+  <h4>Poin bahasan</h4>
+  <p>Satu kerusakan mesin menghentikan seluruh lini (<em>starving &amp; blocking</em>); satu cacat berulang langsung menghasilkan ratusan scrap dalam hitungan menit.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Fragility of lean flow</em>: semakin rapat dan cepat sebuah aliran (makin kecil WIP), semakin tinggi tuntutan terhadap stabilitas mesin dan mutu bahan baku.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sinergi wajib: jangan menurunkan penyangga WIP ke titik ekstrem sebelum program pemeliharaan preventif dan pengendalian mutu pemasok (Buku 60) berjalan baik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada lini pengisian minuman 20.000 botol/jam, penyumbatan kecil 10 menit pada nozzle melahap output 3.333 botol yang tidak tergantikan. Latihan: sebutkan 2 pilar pendukung wajib agar lini aliran ramping dapat beroperasi mulus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang teknis pemeliharaan RCM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Buku 62 dengan Buku 60–61 dan rumpun Keandalan. Sumber: [S2] Wikipedia.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meniru tata letak lini ramping perusahaan kelas dunia tanpa membangun disiplin perawatan mesin dan kualitas yang setara.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</h2></summary>
+<summary><h2>Bab 18: Daftar Periksa Diagnostik &amp; Peta Jalan Seri Produksi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pekerjaan, Batch, atau Aliran: Menata Sistem Produksi" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Sistem Produksi dan Penanganan Material). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: konveyor palet menghubungkan produksi dan gudang; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem frekuensi x jarak angkut menimbang tata letak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dengan pakem prinsip penanganan: kurangi jarak dan angkat ulang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab penutup memberi alat evaluasi mandiri cepat bagi pembaca untuk menilai kondisi sistem produksinya sendiri dan melangkah ke buku lanjutan yang tepat.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>A. Daftar Periksa Diagnostik Sistem Produksi (10 Pertanyaan)</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca mendeteksi dalam 15 menit apakah sistem pabriknya sedang sehat atau melenceng.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu melakukan audit mandiri atas kesesuaian produk, aliran, bottleneck, dan WIP di tempat kerjanya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; dimensi hitung terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sepuluh poin cek ya/tidak: (1) pemetaan PQ/RRS ada? (2) selaras dengan Matriks Hayes–Wheelwright? (3) bottleneck teridentifikasi? (4) setup di bottleneck dikendalikan? (5) WIP cap fisik terpasang? (6) lead time diukur pakai Little's Law? (7) Runners dipisah dari Strangers? (8) titik impas $Q^*$ dihitung sebelum beli mesin? (9) KPI sesuai karakter zona? (10) aliran informasi jadwal terpusat?</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>System health scorecard</em>: uji cepat sepuluh titik untuk menemukan celah perbaikan terbesar yang belum digarap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan prioritas: skor &lt; 5 berarti pabrik butuh penataan fondasi dasar (PWP, RRS, WIP cap); skor 5–8 siap menuju optimasi seluler dan reduksi setup; skor 9–10 siap melangkah ke otomasi penuh (Buku 68).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem WMS mencatat lokasi dan pergerakan persediaan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sebuah bengkel komponen memperoleh skor 4/10 dan segera menjadikan pemisahan Runners serta pemasangan <em>WIP cap</em> sebagai target kuartal depan. Latihan: nilai secara jujur sistem produksi di lingkungan kerja atau studi kasus pilihan Anda memakai 10 poin ini.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan studi konsultan teknik industri penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem prinsip penanganan: kurangi jarak dan angkat ulang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyimpulkan inti praktis seluruh Bab 1–17. Sumber: [S1] Dotwork (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tata letak proses lawan produk menentukan pola aliran); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencari solusi perangkat lunak mahal padahal skor diagnostik dasar aliran fisik masih di bawah 5.</p>
   </details>
 
+
   <details>
-  <summary><h3>C. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Peta Aksi 30-60-90 Hari Menata Sistem Produksi</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah wawasan membaca menjadi langkah konkret bertahap tanpa menghentikan operasi harian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi.</p>
-
+  <p>Pembaca mampu menyusun urutan kerja 3 bulan untuk memulihkan kejelasan aliran pabrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; kerangka kerja terkait: AS/RS: stacker crane terkomputer menyimpan dan mengambil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Hari 1–30 (Ukur &amp; Petakan: PQ/RRS, hitung WIP/TH/Lead Time Hukum Little, temukan bottleneck, plot matriks); Hari 31–60 (Uji &amp; Rapikan: pangkas setup bottleneck, simulasi kardus 1 sel pilot, bangun stok transisi); Hari 61–90 (Eksekusi &amp; Kunci: pindah pilot akhir pekan, pasang WIP cap fisik, pantau tren 30 hari &amp; laporkan penghematan kas).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sistem Produksi dan Penanganan Material — konveyor palet menghubungkan produksi dan gudang. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Phased improvement cadence</em>: disiplin menyelesaikan satu langkah fondasi tuntas per bulan sebelum melangkah ke perluasan pabrik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: tata letak proses lawan produk menentukan pola aliran. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan keberhasilan: bentuk satu tim kecil (maks 5 orang) dan tinjau angka lead time serta WIP setiap Jumat pagi selama 15 menit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: peta jalan 90 hari memungkinkan manajer produksi menunjukkan hasil pengurangan WIP dan perbaikan OTD nyata dalam satu kuartal saja tanpa meminta belanja modal raksasa. Latihan: tentukan siapa 3 anggota inti yang ideal untuk proyek Hari 1–30 di pabrik Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas proyek pembangunan gedung pabrik baru.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dengan pakem frekuensi x jarak angkut menimbang tata letak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberi pegangan aksi langsung bagi praktisi. Sumber: [S3] Fabrico (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencoba merombak lima area sekaligus dalam satu bulan hingga tim kelelahan dan tidak ada satu pun yang selesai.</p>
   </details>
 
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: frekuensi x jarak angkut menimbang tata letak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: tata letak proses lawan produk menentukan pola aliran. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: konveyor palet menghubungkan produksi dan gudang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem prinsip penanganan: kurangi jarak dan angkat ulang pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WMS mencatat lokasi dan pergerakan persediaan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
 
   <details>
-  <summary><h3>E. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Ringkasan Formula dan Kerangka Keputusan Inti Buku 62</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh rumus praktis dalam satu daftar referensi cepat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memanggil kembali rumus dan kerangka utama tanpa harus membolak-balik semua bab.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: tata letak proses lawan produk menentukan pola aliran; dimensi hitung terkait: WMS mencatat lokasi dan pergerakan persediaan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Matriks Hayes–Wheelwright (kesesuaian volume–variasi); Hukum Little ($\text{WIP} = \text{TH} \times \text{CT}$); Critical WIP ($W_0 = r_b \times T_0$); Titik Impas ($Q^* = (FC_2 - FC_1)/(VC_1 - VC_2)$); Efisiensi keseimbangan lini ($\sum t_i / (n \times C)$); <em>Takt Time</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Quick reference cheat sheet</em>: ringkasan persamaan dasar yang paling sering dipakai insinyur produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Verifikasi satuan: sebelum memakai rumus mana pun, pastikan seluruh satuan waktu (detik/menit/jam/hari kerja) dan satuan unit (pcs/ton/kit) benar-benar seragam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: membandingkan $Q^*$ bersama nilai $W_0$ langsung mengungkap baik kelayakan biaya tahunan maupun batas antrean sehat di lantai pabrik. Latihan: tuliskan 3 satuan yang paling sering tertukar saat memakai Hukum Little.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menambah formula teoretis baru di bab penutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WMS mencatat lokasi dan pergerakan persediaan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <p>Memadatkan Bab 2, 5, 8, 9, dan 10. Sumber: [S3] Fabrico (2026); [S4] Project Production Institute.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tata letak proses lawan produk menentukan pola aliran, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghitung rumus tanpa mencocokkan apakah yang digunakan jam kerja efektif atau jam kalender 24 jam.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>D. Rujukan Silang Menuju Buku Pasangan di Cabang Teknik Produksi</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kejelasan batas cakupan antar-buku dalam seri yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih buku lanjutan sesuai kebutuhan teknis spesifiknya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: WMS mencatat lokasi dan pergerakan persediaan; kerangka kerja terkait: prinsip penanganan: kurangi jarak dan angkat ulang</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Buku 01 (klasifikasi &amp; istilah dasar jenis produksi); Buku 06 (perancangan layout pabrik detail); Buku 07 (penjadwalan detail job shop); Buku 60–61 (mutu pemasok &amp; penurunan cacat terpadu); Buku 68 (otomasi aliran penuh &amp; robotika manufaktur).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Scope handoff</em>: penyerahan eksplisit topik lanjutan kepada buku pasangan guna menghindari pengulangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rute baca yang disarankan: kuasai sistem produksi (Buku 62) → terapkan penanganan material &amp; keseimbangan lini lanjutan (Buku 63–67) → selaraskan menuju otomasi aliran penuh (Buku 68).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem WMS mencatat lokasi dan pergerakan persediaan pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pembaca yang membutuhkan algoritma urutan penjadwalan 20 mesin di job shop langsung dirujuk ke Buku 07, bukan memperlebar Buku 62. Latihan: sebutkan buku pasangan tepat untuk merancang denah ruang dan gang forklift pabrik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ulang isi buku pasangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem AS/RS: stacker crane terkomputer menyimpan dan mengambil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menutup arsitektur kurikulum cabang Teknik Produksi dan Manufaktur. Sumber: [S5] TranZact (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan satu buku tata kelola sistem produksi memuat seluruh detail teknis CAD layout, PLC otomasi, sekaligus algoritma penjadwalan.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Penutup: Sistem yang Tepat Mengalahkan Kerja Keras Tanpa Arah</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan kembali pesan inti Buku 62 bagi pemimpin manufaktur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membawa pulang pemahaman praktis bahwa arsitektur aliran menentukan batas kecepatan, biaya, dan ketenangan operasi pabrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: prinsip penanganan: kurangi jarak dan angkat ulang; kerangka kerja terkait: tata letak proses lawan produk menentukan pola aliran</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menyelesaikan akar struktural (pilihan sistem &amp; WIP) jauh lebih berkelanjutan daripada terus memacu lembur; keselarasan antara produk, manusia, mesin, dan informasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sistem Produksi dan Penanganan Material: konveyor palet menghubungkan produksi dan gudang. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Structural leverage</em>: daya ungkit terbesar dalam manufaktur berasal dari menata struktur aliran yang tepat sebelum menambah kecepatan kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: tata letak proses lawan produk menentukan pola aliran. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pesan akhir: sebelum menyuruh orang bekerja lebih cepat atau membeli mesin lebih mahal, pastikan sistem produksinya terlebih dahulu benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi x jarak angkut menimbang tata letak pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pabrik komponen menengah dalam studi kasus Bab 16 tidak meminta operator bekerja lebih keras — cukup menata ulang aliran sel U dan membatasi WIP hingga waktu kirim membaik 79%. Latihan: tuliskan 1 perbaikan struktural kecil yang paling berdampak untuk memulai perubahan minggu depan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: pekerjaan, Batch, atau Aliran: Menata Sistem Produksi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak ada materi teknis baru di subbab penutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sistem Produksi dan Penanganan Material. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem WMS mencatat lokasi dan pergerakan persediaan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menutup penuh Buku 62 dalam rumpun Sistem Produksi dan Penanganan Material. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terus memadamkan api keterlambatan harian dengan lembur akhir pekan tanpa pernah meninjau ulang kesesuaian sistem produksi.</p>
   </details>
 
+
+  <details>
+  <summary><h3>F. Daftar Periksa Audit Keselarasan Tahunan Lintas Departemen</h3></summary>
+  <p><strong>Catatan:</strong> Membantu manajemen meninjau konsistensi sistem produksi bersama penjualan, teknik, dan keuangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelenggarakan tinjauan tahunan 60 menit untuk memastikan sistem pabrik tidak tertinggal dari perubahan pasar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tinjauan ulang tren volume/variasi (Sales); evaluasi posisi matriks &amp; kebutuhan ruang (Engineering); audit tren lead time, WIP, dan bottleneck (Produksi); tinjauan biaya modal WIP &amp; kelayakan investasi (Finance).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Annual system alignment review</em>: forum lintas fungsi tahunan guna menyinkronkan strategi pasar dengan arsitektur fisik lantai produksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Agenda singkat: 15 menit data penjualan/RRS → 15 menit metrik Hukum Little &amp; bottleneck → 15 menit biaya/investasi → 15 menit penetapan 1–2 proyek penataan tahun depan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: satu rapat tahunan 60 menit ini berhasil mendeteksi pergeseran 2 produk unggulan sebelum keterlambatan pengiriman sempat muncul di kuartal sibuk. Latihan: sebutkan 1 data wajib yang harus dibawa masing-masing dari 4 departemen ke rapat tahunan tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan rapat perencanaan penjualan &amp; operasi bulanan (S&amp;OP).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian Buku 62 secara strategis dan berkelanjutan. Sumber: [S1] Dotwork (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu krisis keterlambatan pelanggan memuncak baru meninjau ulang kesesuaian sistem produksi pabrik.</p>
+  </details>
+
+
+</details>
+
+
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Seluruh sumber di bawah ini mendukung konsep Matriks Produk–Proses Hayes–Wheelwright, Hukum Little, dan perbandingan Dedicated Line vs FMS pada Bab 1–18.</p>
+<ol>
+<li><strong>[S1]</strong> Dotwork. (2026, 18 Desember). <em>Product Process Matrix: Definition, Examples &amp; Uses (Hayes &amp; Wheelwright, 1979)</em>. <a href="https://dotwork.com/glossary/product-operations/product-process-matrix">https://dotwork.com/glossary/product-operations/product-process-matrix</a></li>
+<li><strong>[S2]</strong> Wikipedia. <em>Hayes–Wheelwright Matrix</em>. <a href="https://en.wikipedia.org/wiki/Hayes-Wheelwright_matrix">https://en.wikipedia.org/wiki/Hayes-Wheelwright_matrix</a></li>
+<li><strong>[S3]</strong> Fabrico. (2026, 4 Juli). <em>Little's Law in Manufacturing: WIP, Throughput, Lead Time</em>. <a href="https://www.fabrico.io/blog/littles-law/">https://www.fabrico.io/blog/littles-law/</a></li>
+<li><strong>[S4]</strong> Choo, H. J. J. Project Production Institute. <em>Little's Law — A Practical Approach to Understanding Production System Performance</em>. <a href="https://projectproduction.org/journal/littles-law-a-practical-approach-to-understanding-production-system-performance/">https://projectproduction.org/journal/littles-law-a-practical-approach-to-understanding-production-system-performance/</a></li>
+<li><strong>[S5]</strong> TranZact. (2026, 8 September). <em>Flexible Manufacturing System (FMS): How It Works (Dedicated Line vs FMS)</em>. <a href="https://letstranzact.ai/blogs/flexible-manufacturing-system">https://letstranzact.ai/blogs/flexible-manufacturing-system</a></li>
+</ol>
 </details>
