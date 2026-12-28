@@ -463,7 +463,7 @@
   <h4>Poin bahasan</h4><p>Medan magnet azimutal $B_\theta(r)$; peran bersamaan tekanan dan tegangan kelengkungan magnetik; integrasi keseimbangan radial dengan *integration by parts* untuk memperoleh arus Bennett.</p>
   <h4>Definisi &amp; notasi</h4><p>Arus aksial total $I_z$ (A), kerapatan partikel per satuan panjang $N = \int_0^a 2\pi r n(r)\,dr$ ($\text{m}^{-1}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Keseimbangan radial: $\frac{dp}{dr} + \frac{B_\theta}{\mu_0 r}\frac{d(rB_\theta)}{dr} = 0$, yang terintegrasi menjadi Relasi Bennett $\frac{\mu_0 I_z^2}{8\pi} = \int_0^a 2\pi r p(r)\,dr = N k_B (T_e + T_i)$ [S-3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: plasma Z-pinch seragam dengan $N = 10^{19}\text{ m}^{-1}$ dan $T_e = T_i = 1\text{ keV}$ membutuhkan arus aksial tepat $I_z = 358{,}0\text{ kA}$. Latihan: buktikan bahwa untuk Z-pinch dengan rapat arus seragam $J_0$, profil tekanan berbentuk parabola $p(r) = \frac{\mu_0 I_z^2}{4\pi^2 a^2}(1 - r^2/a^2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: plasma Z-pinch seragam dengan $N = 10^{19}\text{ m}^{-1}$ dan $T_e = T_i = 1\text{ keV}$ membutuhkan arus aksial tepat $I_z = 253{,}1\text{ kA}$. Latihan: buktikan bahwa untuk Z-pinch dengan rapat arus seragam $J_0$, profil tekanan berbentuk parabola $p(r) = \frac{\mu_0 I_z^2}{4\pi^2 a^2}(1 - r^2/a^2)$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas secara rinci dinamika *Z-pinch* cepat atau target fusi inersia (milik Buku 29).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dasar fisik bagi ketidakstabilan *sausage* dan *kink* yang menghancurkan Z-pinch (Bab 9).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan suku tegangan kelengkungan $B_\theta^2/(\mu_0 r)$ sehingga gagal memperoleh faktor $8\pi$ eksak pada relasi Bennett [S-2].</p>
@@ -546,7 +546,7 @@
   <h4>Poin bahasan</h4><p>Kompresi permukaan fluks magnetik di sisi luar ($R > R_0$) oleh gaya ekspansi tekanan; peningkatan kerapatan garis medan poloidal di sisi luar; definisi $\beta$ toroidal vs poloidal.</p>
   <h4>Definisi &amp; notasi</h4><p>Pergeseran Shafranov $\Delta_S$, beta poloidal $\beta_p = \frac{2\mu_0\langle p\rangle}{B_\theta(a)^2}$, induktansi internal $l_i$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Estimasi orde pertama: $\frac{\Delta_S}{a} \approx \frac{a}{2R_0}\left(\beta_p + \frac{l_i}{2} - \frac{1}{2}\right)$ [S-3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $a/R_0 = 0{,}30$, $\beta_p = 1{,}0$, dan $l_i = 1{,}0$, pergeseran pusat magnetik mencapai $\Delta_S/a \approx 0{,}225$ (sekitar $22\%$ dari jari-jari minor plasma). Latihan: jelaskan batas *equilibrium beta limit* ketika $\Delta_S$ memicu munculnya titik-X di sisi dalam torus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika $a/R_0 = 0{,}30$, $\beta_p = 1{,}0$, dan $l_i = 1{,}0$, pergeseran pusat magnetik mencapai $\Delta_S/a \approx 0{,}15$ (sekitar $15\%$ dari jari-jari minor plasma). Latihan: jelaskan batas *equilibrium beta limit* ketika $\Delta_S$ memicu munculnya titik-X di sisi dalam torus.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan aproksimasi rasio aspek besar ($a/R_0 \ll 1$) untuk intuisi fisis.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan mengapa profil suhu dan kerapatan tokamak tidak tepat simetris terhadap pusat geometris bejana.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan pergeseran Shafranov saat membaca profil diagnostik *Thomson scattering* di sepanjang jari-jari mayor.</p>
@@ -1148,7 +1148,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung jari-jari Larmor ion $r_{Li}$ dan menjelaskan stabilisasi FLR pada ketidakstabilan panjang gelombang pendek.</p>
   <h4>Poin bahasan</h4><p>Definisi jari-jari Larmor ion termal $r_{Li} = v_{ti}/\omega_{ci}$; parameter $k_\perp r_{Li}$; perata-rataan medan listrik oleh orbit siklotron ion; perbedaan antara model MHD dan *drift/gyrokinetic*.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jari-jari Larmor ion $r_{Li}$, kecepatan termal ion $v_{ti} = \sqrt{k_B T_i / m_i}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari Larmor ion $r_{Li}$, kecepatan termal ion $v_{ti} = \sqrt{2 k_B T_i / m_i}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Syarat fluida MHD valid untuk gangguan gelombang dengan $k_\perp r_{Li} \ll 1$; saat $k_\perp r_{Li} \sim 1$, efek FLR meredam ketidakstabilan *interchange* skala kecil secara alami [S-2].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada inti tokamak DT ($B=5\text{ T}, T_i=10\text{ keV}$), $r_{Li} \approx 4{,}6\text{ mm}$ — sangat kecil dibanding radius minor $a = 2\text{ m}$, namun sebanding dengan skala turbulensi mikro ITG. Latihan: hitung nilai $r_{Li}$ untuk angin surya ($B=5\text{ nT}, T_i=10\text{ eV}$).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penurunan persamaan girokinetik maupun tensor viskositas Braginskii lengkap.</p>
