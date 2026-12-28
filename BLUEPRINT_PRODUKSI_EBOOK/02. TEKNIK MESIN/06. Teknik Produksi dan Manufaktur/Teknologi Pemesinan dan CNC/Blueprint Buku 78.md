@@ -649,7 +649,7 @@
 
 <details>
 <summary><h2>Bab 10: Dasar Pemrograman CNC Turning (Bubut)</h2></summary>
-<p><strong>Catatan:</strong> Lihat rincian teknis pada panduan pemesinan CNC terkait.</p>
+<p><strong>Catatan:</strong> Bab ini membahas dasar pemrograman mesin bubut CNC dua sumbu (X diameter dan Z memanjang), kendali kecepatan potong konstan (G96/G50), siklus G70/G71/G76, serta kompensasi radius nose pahat, tanpa membahas pemesinan turn-mill multi-sumbu (Buku 80).</p>
   <details>
   <summary><h3>A. Sumbu X (diameter) dan Z (memanjang) pada mesin bubut CNC</h3></summary>
   <p><strong>Catatan:</strong> Fokus pada pembacaan koordinat X sebagai diameter dan Z sebagai posisi sepanjang sumbu spindel pada bubut CNC yang memakai pemrograman diameter.</p>
@@ -1243,7 +1243,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu membedakan tiga sumbu putar A, B, dan C berdasarkan sumbu linear yang menjadi acuannya.</p>
   <h4>Poin bahasan</h4><p>Sumbu A berputar mengitari sumbu X, sumbu B mengitari Y, dan sumbu C mengitari Z menurut konvensi penamaan mesin CNC. Perintah sudut harus dibaca bersama konfigurasi mesin, arah positif, titik pusat putar, dan mode satuan sudut yang berlaku (Smid, 2007, Ch. 5).</p>
   <h4>Definisi &amp; notasi</h4><p>Sumbu putar adalah koordinat gerak sudut; A, B, dan C menyatakan putaran terhadap X, Y, dan Z, dengan sudut lazimnya dinyatakan dalam derajat (°) atau radian (rad).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Konversi sudut: θ(rad) = θ(°) × π/180. Langkah 1: kalikan nilai derajat dengan π. Langkah 2: bagi hasilnya dengan 180 untuk memperoleh radian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi sudut: Δx = L sin(θ) untuk pergeseran ujung pahat akibat kemiringan sudut θ; N = 360° / Δθ untuk jumlah posisi indeksasi. Langkah 1: kalikan nilai derajat dengan π. Langkah 2: bagi hasilnya dengan 180 untuk memperoleh radian.</p>
   <h4>Contoh &amp; latihan</h4><p>Perintah putar 90° setara dengan 90 × π/180 = π/2 rad ≈ 1,571 rad. Latihan: ubah 180° ke radian (Jawaban: π rad ≈ 3,142 rad).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini hanya mengenalkan nama dan satuan sumbu putar; kinematika, pemilihan konfigurasi, serta pemrograman 5-sumbu menjadi cakupan Buku 80.</p>
   <h4>Keterkaitan</h4><p>Subbab C mengembangkan pemeriksaan kode pada subbab B dan mendahului peta kompetensi pada subbab D.</p>
