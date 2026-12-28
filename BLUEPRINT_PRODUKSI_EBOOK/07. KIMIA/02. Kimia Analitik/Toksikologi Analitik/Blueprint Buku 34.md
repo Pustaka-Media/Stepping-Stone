@@ -69,7 +69,7 @@
 <p>Rasio polaritas dan pilihan awal platform: <code>log P < 3</code> dan termolabil -> <code>LC-MS/MS</code>; amina volatil/derivatisasi -> <code>GC-MS</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Metamfetamina (<code>Mr 149,2</code>) mudah dianalisis lewat <code>GC-MS</code> setelah derivatisasi HFBA/TFAA maupun langsung via <code>LC-MS/MS</code> ESI positif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Metamfetamina (Mr 149,2) dan morfin (Mr 285,3) menunjukkan selisih massa molekul 136,1 Da sehingga terpisah jauh pada MS. Latihan: hitung selisih Mr antara kodein (Mr 299,4) dan morfin (Mr 285,3).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme farmakologi klinis atau terapi kecanduan (Bidang 05 Kedokteran dan Ilmu Kesehatan, rumpun Farmakologi Dasar dan Farmakokinetik).</p>
@@ -105,7 +105,7 @@
 <p>Keputusan biner uji tempat kerja: <code>C_terukur >= cut-off</code> -> Positif terkonfirmasi; <code>C_terukur < cut-off</code> -> Negatif.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada urin skrining tempat kerja SAMHSA, ambang konfirmasi metamfetamina adalah <code>250 ng/mL</code> disertai syarat adanya amfetamina <code>>= 100 ng/mL</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada skrining tempat kerja SAMHSA, ambang konfirmasi metamfetamina adalah 250 ng/mL disertai amfetamina &gt;= 100 ng/mL. Sampel dengan metamfetamina 320 ng/mL dan amfetamina 120 ng/mL lolos positif. Latihan: tentukan status bila metamfetamina 310 ng/mL dan amfetamina 60 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas hukum acara pidana persidangan secara mendalam.</p>
@@ -177,7 +177,7 @@
 <p>Estimasi waktu dari panjang rambut (pertumbuhan rata-rata <code>1,0 cm/bulan</code>): <code>t_paparan (bulan) ≈ Panjang_segmen (cm)</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Segmen rambut proksimal <code>0–3 cm</code> menggambarkan riwayat paparan narkoba selama kurang lebih 3 bulan terakhir. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Dengan laju tumbuh rambut 1 cm/bulan, segmen proksimal 0–3 cm mewakili riwayat paparan sekitar 3 bulan terakhir. Latihan: tentukan perkiraan bulan paparan untuk segmen 2,5–4,5 cm.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemodelan farmakokinetika populasi medis multi-kompartemen (Bidang 05).</p>
@@ -256,7 +256,7 @@
 <p>Persamaan Henderson-Hasselbalch pada <code>pH 12,0</code>: <code>log([B]/[BH+]) = 12,0 - 9,9 = 2,1</code>, sehingga <code>>99%</code> analit berada dalam bentuk basa netral terekstrak.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika ekstrak metamfetamina basa bebas dikeringkan pada 60 C tanpa setetes asam metanolik, kehilangan dapat melampaui <code>50%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pengeringan ekstrak metamfetamina basa bebas pada 60 °C tanpa asam metanolik dapat kehilangan 55% analit; dari 400 ng awal tersisa hanya 180 ng. Latihan: hitung sisa analit bila kehilangan mencapai 40% dari 500 ng.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme pelepasan dopamin di celah sinaps (ranah Farmakologi Bidang 05).</p>
@@ -292,7 +292,7 @@
 <p>Perhitungan persentase isomer: <code>%d = (C_d / (C_d + C_l)) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin positif metamfetamina <code>600 ng/mL</code> dianalisis kiral menunjukkan <code>l = 570 ng/mL</code> dan <code>d = 30 ng/mL</code> (<code>%d = 5%</code>), konsisten dengan penggunaan dekongestan inhaler legal. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Urin positif metamfetamina 600 ng/mL hasil uji kiral menunjukkan l-isomer 570 ng/mL dan d-isomer 30 ng/mL (%d = 5%), konsisten dengan inhaler legal. Latihan: hitung %d-isomer jika d = 420 ng/mL dan l = 80 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sintesis asimetris prekursor kimia organik.</p>
@@ -328,7 +328,7 @@
 <p>Pada urin positif metamfetamina, proporsi tipikal: <code>C_AMF / (C_MET + C_AMF)</code> berkisar antara <code>0,05</code> hingga <code>0,35</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin dengan <code>MET = 800 ng/mL</code> dan <code>AMF = 160 ng/mL</code> (<code>rasio = 0,17</code>) konsisten dengan konsumsi metamfetamina aktif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Urin dengan MET = 800 ng/mL dan AMF = 160 ng/mL memberi rasio AMF/(MET+AMF) = 0,17 (konsisten dengan konsumsi metamfetamina). Latihan: hitung rasio bila MET = 600 ng/mL dan AMF = 200 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas interaksi metabolik enzim hati secara klinis (Bidang 05).</p>
@@ -364,7 +364,7 @@
 <p>Kemiripan dua sampel barang bukti sering dihitung menggunakan koefisien korelasi Pearson atau jarak kosinus dari puncak-puncak pengotor terukur.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika dua sampel kristal sabu sitaan sama-sama mengandung rasio <code>d-isomer >98%</code> serta puncak pengotor sisa efedrin yang serupa, keduanya kemungkinan berasal dari jalur produksi yang sama. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Dua sampel sabu sitaan menunjukkan d-isomer 98,5% dan 98,2% (selisih hanya 0,3%) dengan puncak pengotor efedrin serupa, mendukung asal jalur sintesis yang sama. Latihan: hitung selisih %d-isomer bila sampel kedua bernilai 91,0%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak memaparkan instruksi langkah sintesis atau cara ekstraksi prekursor terlarang.</p>
@@ -400,7 +400,7 @@
 <p>Ion penanda tipikal derivat HFBA metamfetamina: <code>m/z 254</code> (kuantifikasi), <code>210</code>, dan <code>118</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan derivatisasi HFBA, batas kuantifikasi (<code>LOQ</code>) metamfetamina pada GC-MS mode SIM mudah mencapai <code>5–10 ng/mL</code> dalam urin maupun darah. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Derivatisasi HFBA (mekanisme reaksi lengkap di Bab 11.D) menghasilkan ion diagnostik metamfetamina-HFB m/z 254 dengan LOQ 5 ng/mL dan sinyal/derau 12:1. Latihan: hitung estimasi LOD pada rasio sinyal/derau 3:1.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik sintesis pereaksi fluorokimia organik.</p>
@@ -443,7 +443,7 @@
 <p>Perhitungan rasio metabolit urin MDMA: <code>R_MDA = C_MDA / (C_MDMA + C_MDA)</code> (umumnya <code>0,05–0,25</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin menunjukkan <code>MDMA = 1.200 ng/mL</code> dan <code>MDA = 150 ng/mL</code> (<code>R_MDA = 0,11</code>), konsisten dengan konsumsi MDMA murni. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Urin menunjukkan MDMA = 1.200 ng/mL dan MDA = 150 ng/mL, sehingga rasio R_MDA = 150 / (1.200 + 150) = 0,11 (khas konsumsi MDMA). Latihan: hitung R_MDA jika MDMA = 900 ng/mL dan MDA = 100 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas efek psikologi empatogenik atau terapi psikiatri klinis (Bidang 05).</p>
@@ -479,7 +479,7 @@
 <p>Fraksi MDMA utuh diekskresikan lewat urin mencapai sekitar <code>15–25%</code> dari dosis awal pada pH urin normal.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk uji konfirmasi rutin tempat kerja, pengukuran <code>MDMA</code> dan <code>MDA</code> bebas sudah cukup akurat tanpa wajib hidrolisis enzimatik. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Sampel urin menunjukkan HMMA bebas = 45 ng/mL dan setelah hidrolisis beta-glukuronidase meningkat menjadi HMMA total = 850 ng/mL, sehingga fraksi terkonjugasi = (850 - 45) / 850 x 100% = 94,7%. Latihan: hitung fraksi terkonjugasi jika HMMA bebas = 60 ng/mL dan total = 600 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas interaksi obat SSRI secara farmakologis (Bidang 05).</p>
@@ -515,7 +515,7 @@
 <p>Perhitungan kemurnian tablet: <code>%MDMA = (Massa_MDMA_terukur / Massa_tablet_total) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Satu tablet berbobot <code>300 mg</code> mengandung <code>120 mg</code> MDMA basa (<code>40%</code>), sehingga berisiko tinggi memicu overdosis dibanding tablet lama berkadar 60 mg. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Tablet ekstasi berbobot 300 mg mengandung 120 mg MDMA basa (40%), dua kali lipat tablet lama 60 mg (20%). Latihan: hitung kadar persen bila tablet 250 mg mengandung 75 mg MDMA.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas operasi penindakan penyelundupan narkotika.</p>
@@ -551,7 +551,7 @@
 <p>Mekanisme perhitungan persentase reaktivitas silang (<code>%CR</code>) dibahas terpusat pada Subbab 12.C; pada Bab 3 ini cukup dicatat apakah antibodi memenuhi sensitivitas terhadap MDMA/MDA.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika kit amfetamina (<code>cut-off 500 ng/mL</code>) baru bereaksi positif terhadap MDMA pada <code>2.500 ng/mL</code>, maka <code>%CR = (500 / 2.500) x 100% = 20%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika kit amfetamina (cut-off 500 ng/mL) bereaksi positif terhadap MDMA pada 2.500 ng/mL, maka %CR = (500 / 2.500) x 100% = 20%. Latihan: hitung %CR bila reaksi positif terjadi pada 1.000 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas rekayasa biokimia produksi antibodi monoklonal.</p>
@@ -587,7 +587,7 @@
 <p>Rasio ion konfirmasi: <code>I(105) / I(163)</code> harus berada dalam toleransi <code>±20%</code> (ANSI/ASB) terhadap standar kalibrasi.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan volume sampel <code>100 uL</code> urin yang diencerkan, <code>LC-MS/MS</code> mudah mencapai <code>LOQ = 10 ng/mL</code> untuk MDMA dan MDA. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pengenceran 100 uL urin dengan 900 uL fase gerak menghasilkan faktor pengenceran 10x; bila terbaca 15 ng/mL pada kurva, kadar asli urin 150 ng/mL. Latihan: hitung kadar asli bila terbaca 24 ng/mL pada pengenceran 1:5.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perancangan perangkat keras spektrometer massa.</p>
@@ -630,7 +630,7 @@
 <p>Titik netralitas maksimum morfin: <code>pI = (pKa_amina + pKa_fenol) / 2 ≈ (8,0 + 9,9) / 2 = 8,95</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika ekstraksi cair-cair morfin dilakukan pada <code>pH 12</code>, perolehan kembali dapat anjlok di bawah <code>10%</code>, sedangkan pada <code>pH 9,0</code> mencapai <code>>85%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Ekstraksi cair-cair morfin pada pH 9,0 memberi recovery 86% dibanding pH 12 hanya 8%, sehingga pH optimum menaikkan hasil 10,8 kali lipat. Latihan: hitung selisih persen recovery antara pH 9,0 (86%) dan pH 11,5 (14%).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sintesis total morfin di laboratorium kimia organik.</p>
@@ -666,7 +666,7 @@
 <p>Proporsi konjugasi urin: <code>%Terkonjugasi = ((C_total - C_bebas) / C_total) x 100%</code>. Langkah teknis enzim, suhu, dan durasi inkubasi dibahas rinci pada Subbab 11.C.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel urin yang hanya menunjukkan <code>morfin bebas = 120 ng/mL</code> dapat melonjak menjadi <code>1.450 ng/mL</code> setelah inkubasi beta-glukuronidase. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Morfin bebas = 120 ng/mL melonjak menjadi morfin total = 1.450 ng/mL setelah hidrolisis beta-glukuronidase; rasio total/bebas = 12,1 dan fraksi konjugat = 91,7%. Latihan: hitung fraksi konjugat bila bebas = 100 ng/mL dan total = 1.000 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas aktivitas biologis analgesik M6G secara klinis (Bidang 05).</p>
@@ -702,7 +702,7 @@
 <p>Indikator arah: <code>C_morfin / C_kodein > 1</code> (dan <code>morfin > 2.000 ng/mL</code>) mengarah kuat ke morfin/heroin; <code>< 1</code> mengarah ke kodein.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin dengan <code>kodein = 3.500 ng/mL</code> dan <code>morfin = 450 ng/mL</code> (<code>M/C = 0,13</code>) sesuai dengan penggunaan obat batuk resep kodein. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Urin dengan kodein = 3.500 ng/mL dan morfin = 450 ng/mL memberi rasio M/C = 0,13 (konsisten dengan obat batuk kodein). Latihan: hitung rasio M/C jika morfin = 1.800 ng/mL dan kodein = 300 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penentuan dosis obat antitusif klinis (Bidang 05).</p>
@@ -774,7 +774,7 @@
 <p>Pertambahan massa setiap gugus TMS adalah <code>+72 Da</code>: morfin (<code>Mr 285</code>) + <code>2 x 72</code> = <code>morfin-diTMS</code> (<code>Mr 429</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Reaksi pada <code>70 C</code> selama <code>20 menit</code> mengonversi morfin, kodein (<code>m/z 371</code>), dan <code>6-MAM</code> (<code>m/z 399</code>) secara simultan untuk injeksi GC-MS. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Derivatisasi sililasi BSTFA (syarat anhidrat di Bab 11.D) membentuk morfin-diTMS (m/z 429), kodein-TMS (m/z 371), dan 6-MAM-TMS (m/z 399). Pertambahan massa morfin dari 285 menjadi 429 adalah +144 Da (dua gugus TMS). Latihan: hitung pertambahan massa kodein dari Mr 299 menjadi m/z 371.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik sintesis pereaksi organosilikon.</p>
@@ -817,7 +817,7 @@
 <p>Skema hidrolisis bertahap: <code>Heroin (t1/2 ~ 3 menit) -> 6-MAM (t1/2 ~ 30 menit) -> Morfin</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada darah korban yang disimpan tanpa <code>NaF</code> di suhu ruang selama 24 jam, seluruh sisa heroin dan sebagian besar <code>6-MAM</code> akan berubah menjadi morfin. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada darah tanpa NaF suhu ruang selama 24 jam, jika kadar awal 6-MAM 50 ng/mL turun menjadi 10 ng/mL, laju kehilangan mencapai 80%. Latihan: hitung sisa 6-MAM bila kehilangan 60% dari awal 40 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas gejala depresi pernapasan klinis pasien overdosis (Bidang 05).</p>
@@ -853,7 +853,7 @@
 <p>Pada kasus dugaan heroin, jika <code>6-MAM >= 10 ng/mL</code> dan <code>morfin >= 2.000 ng/mL</code>, kesimpulan konfirmasi adalah **positif heroin**.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika cairan vitreus menunjukkan <code>6-MAM = 15 ng/mL</code> sementara darah jantung sudah negatif, bukti cairan vitreus tetap sah mengonfirmasi heroin. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Cairan vitreus mencatat 6-MAM = 15 ng/mL (melebihi batas konfirmasi 10 ng/mL, rasio 1,5x) meski darah jantung negatif. Latihan: hitung rasio terhadap cut-off 10 ng/mL jika vitreus mencatat 28 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik otopsi medis forensik (dibahas sekilas di Buku 31).</p>
@@ -925,7 +925,7 @@
 <p>Perbandingan ambang fatal tipikal: morfin darah <code>~200–1.000 ng/mL</code> versus fentanil darah <code>~3–30 ng/mL</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel darah overdosis yang hanya menunjukkan morfin <code>80 ng/mL</code> (tampak rendah) dapat ternyata menyimpan fentanil <code>12 ng/mL</code> yang menjadi penyebab fatal utama. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada darah overdosis dengan morfin 80 ng/mL dan fentanil 12 ng/mL, bila potensi relatif fentanil 80x morfin, kontribusi ekuivalen morfin dari fentanil mencapai 960 ng/mL. Latihan: hitung ekuivalen morfin untuk fentanil 5 ng/mL (potensi 80x).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak menguraikan mekanisme depresi pernapasan reseptor mu-opioid (Bidang 05).</p>
@@ -961,7 +961,7 @@
 <p>Batas konfirmasi <code>LOQ <= 2–5 ng/mL</code> wajib divalidasi untuk menjamin keandalan keputusan di dekat cut-off <code>10 ng/mL</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan injeksi langsung urin terencerkan atau SPE basa ringan, <code>LC-MS/MS</code> mencapai <code>LOQ = 1,0 ng/mL</code> untuk <code>6-MAM</code> dalam <5 menit. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Dengan injeksi langsung urin terencerkan 1:2, LOQ 6-MAM di LC-MS/MS mencapai 1,0 ng/mL dan LOD (S/N 3:1 vs 10:1) sekitar 0,3 ng/mL. Latihan: hitung estimasi LOQ bila LOD instrumen adalah 0,45 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik desain mekanis autosampler LC.</p>
@@ -1004,7 +1004,7 @@
 <p>Pada <code>LC-MS/MS</code> ESI+: fentanil (<code>m/z 337 -> 188</code>, <code>105</code>) dan norfentanil (<code>m/z 233 -> 84</code>, <code>150</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Rasio urin <code>norfentanil/fentanil</code> lazim berada di atas <code>1,0</code> pada pemakaian berjam-jam sebelum pengambilan sampel. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Sampel urin menunjukkan norfentanil 18 ng/mL dan fentanil 6 ng/mL sehingga rasio metabolit/induk = 3,0 (paparan beberapa jam sebelumnya). Latihan: hitung rasio bila norfentanil 12 ng/mL dan fentanil 15 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas farmakodinamika klinis fentanil anestesi (Bidang 05).</p>
@@ -1076,7 +1076,7 @@
 <p>Pada <code>LC-MS/MS</code> ESI+: tramadol (<code>m/z 264 -> 58</code>, <code>246</code>) dan ODT (<code>m/z 250 -> 58</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Rasio <code>ODT/tramadol</code> yang sangat rendah pada sampel darah dapat mengindikasikan konsumsi overdosis akut baru beberapa saat sebelum kematian. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Kadar ODT 20 ng/mL dan tramadol 1.600 ng/mL menghasilkan rasio ODT/tramadol = 0,0125 (indikasi overdosis akut baru terjadi). Latihan: hitung rasio jika ODT = 150 ng/mL dan tramadol = 600 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pedoman peresepan analgesik tramadol klinis (Bidang 05).</p>
@@ -1112,7 +1112,7 @@
 <p>Persentase reaksi silang oksikodon pada strip opiat klasik kerap berada di bawah <code><10–25%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin berkadar oksikodon <code>600 ng/mL</code> bisa lolos negatif pada strip opiat klasik <code>300 ng/mL</code>, tetapi terdeteksi jelas pada panel oksikodon khusus. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Urin berkadar oksikodon 600 ng/mL gagal memicu strip opiat klasik 300 ng/mL jika reaksi silang hanya 25% (setara 150 ng/mL morfin). Latihan: hitung sinyal setara morfin bila oksikodon 1.600 ng/mL dengan %CR 25%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas manajemen nyeri kronis ortopedi (Bidang 05).</p>
@@ -1148,7 +1148,7 @@
 <p>Pelepasan analit: <code>R-SO3-...NH3+-Opioid + NH4OH -> R-SO3-NH4+ + Opioid(netral) + H2O</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dibandingkan ekstraksi protein precipitation biasa, <code>MCX</code> mampu menekan supresi ion ESI fentanil dan oksikodon dari <code>-45%</code> menjadi <code><10%</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Penggunaan SPE mixed-mode MCX menurunkan supresi ion fentanil dari -45% menjadi -12%, sehingga perbaikan matriks mencapai 33 poin persen. Latihan: hitung perbaikan poin persen bila supresi turun dari -50% menjadi -10%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas manufaktur silika resin penukar ion.</p>
@@ -1191,7 +1191,7 @@
 <p>Kesetimbangan pH: <code>GHB (pH asam) <-> GBL + H2O</code>; <code>GBL + OH- -> GHB-</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika sampel minuman atau urin ber-pH 1 disimpan pada suhu panas, fraksi <code>GHB</code> akan berubah sebagian menjadi <code>GBL</code> sehingga pengukuran GHB tunggal menjadi bias rendah. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika larutan mengandung 100 mg/L GHB pada pH 1 mengalami siklisasi 30% menjadi GBL, kadar GHB tersisa hanya 70 mg/L (bias negatif -30%). Latihan: hitung bias persen jika 25 mg/L berubah menjadi GBL dari awal 100 mg/L.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penggunaan medis natrium oksibat pada gangguan tidur narkolepsi (Bidang 05).</p>
@@ -1227,7 +1227,7 @@
 <p>Perbandingan matriks: <code>GHB_urin >= 10 mg/L</code> mendukung paparan eksogen apabila pengambilan <code><12 jam</code> pasca-kejadian.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel darah postmortem tanpa NaF menunjukkan <code>22 mg/L</code> GHB sementara cairan vitreus <code><2 mg/L</code>, mengindikasikan pembentukan artefak pascakematian. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Darah postmortem tanpa NaF mencatat GHB 22 mg/L sementara cairan vitreus hanya 4 mg/L; selisih 18 mg/L menandakan pembentukan artefak pascakematian. Latihan: hitung rasio darah terhadap vitreus pada kasus tersebut.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tatalaksana rawat inap pasien koma GHB (Bidang 05).</p>
@@ -1263,7 +1263,7 @@
 <p>Kinetika penurunan: jika puncak darah <code>60 mg/L</code> dengan <code>t1/2 = 45 menit</code>, dalam <code>4 jam</code> (5,3 waktu paruh) kadar turun menjadi <code>~1,5 mg/L</code> (di bawah cut-off).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Korban yang melapor 18 jam pasca-kejadian kemungkinan besar menghasilkan nilai urin GHB negatif meskipun benar-benar terpapar. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Dengan waktu paruh eliminasi GHB ~0,8 jam, setelah 4 jam (5 waktu paruh) kadar awal 100 mg/L turun menjadi sekitar 3,1 mg/L. Latihan: hitung sisa kadar setelah 2,4 jam (3 waktu paruh) dari awal 80 mg/L.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas aspek konseling psikologis korban kekerasan seksual.</p>
@@ -1299,7 +1299,7 @@
 <p>Penggunaan standar internal <code>GHB-d6</code> wajib untuk menjamin ketepatan rasio kuantifikasi terhadap gangguan latar bermassa rendah (<code>m/z 103</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada <code>GC-MS</code>, derivatisasi <code>GHB-diTMS</code> menghasilkan puncak tajam jauh dari area kebisingan pelarut serta mampu memisahkan GHB dari isomer beta-hidroksibutirat (<code>BHB</code>). Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada GC-MS, derivatisasi GHB-diTMS menambah dua gugus TMS (+144 Da) sehingga massa molekul naik dari 104 menjadi 248 Da. Latihan: hitung massa GHB-monoTMS (+72 Da) dari Mr 104 Da.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas desain teknis sensor kimia kolorimetri minuman komersial.</p>
@@ -1335,7 +1335,7 @@
 <p>Resolusi puncak wajib <code>Rs >= 1,5</code> antara <code>GHB</code> dan <code>BHB</code> pada uji validasi selektivitas.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Bila <code>GHB</code> keluar pada <code>2,8 min</code> dan <code>BHB</code> pada <code>3,5 min</code> (<code>w = 0,25 min</code>), maka <code>Rs = 2,8</code> (terpisah aman bebas gangguan). Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Bila GHB terelusi pada 2,8 menit dan BHB pada 3,5 menit dengan lebar puncak rata-rata 0,25 menit, resolusi Rs = (3,5 - 2,8) / 0,25 = 2,8. Latihan: hitung nilai Rs jika selisih waktu retensi menyempit menjadi 0,40 menit dengan lebar puncak 0,20 menit.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tata laksana medis ketoasidosis diabetik (Bidang 05).</p>
@@ -1378,7 +1378,7 @@
 <p>Transisi <code>LC-MS/MS</code> ESI+: ketamina (<code>m/z 238 -> 125</code>, <code>207</code>) dan norketamina (<code>m/z 224 -> 125</code>, <code>207</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Urin positif mengandung <code>ketamina = 250 ng/mL</code> dan <code>norketamina = 480 ng/mL</code>, mengonfirmasi metabolisme aktif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Urin positif mengandung ketamina = 250 ng/mL dan norketamina = 480 ng/mL; rasio norketamina/ketamina = 1,92 menunjukkan metabolisme aktif. Latihan: hitung rasio bila ketamina = 150 ng/mL dan norketamina = 450 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas indikasi anestesi veteriner atau psikiatri depresi klinis (Bidang 05).</p>
@@ -1414,7 +1414,7 @@
 <p>Hidrolisis enzimatik melepaskan bentuk bebas dari konjugat glukuronida untuk meningkatkan sensitivitas deteksi urin.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan <code>LOQ = 1,0 ng/mL</code>, <code>LC-MS/MS</code> dapat melacak jejak <code>7-aminoflunitrazepam</code> hingga beberapa hari pasca-kejadian DFC. Hitungan: rasio norketamina/ketamina <code>180 / 60 = 3,0</code> menunjukkan metabolisme aktif. Latihan: hitung rasio bila ketamina <code>45 ng/mL</code> dan norketamina <code>135 ng/mL</code>.</p>
+<p>Dengan LOQ = 1,0 ng/mL, LC-MS/MS mendeteksi 7-aminoflunitrazepam hingga beberapa hari pasca-kejadian DFC. Contoh hidrolisis: kadar alprazolam urin bebas = 15 ng/mL meningkat menjadi total = 120 ng/mL pasca-beta-glukuronidase (fraksi terkonjugasi = 87,5%). Latihan: hitung fraksi terkonjugasi bila 7-aminoflunitrazepam bebas = 8 ng/mL dan total = 40 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas terapi penarikan kecanduan benzodiazepin rumah sakit (Bidang 05).</p>
@@ -1450,7 +1450,7 @@
 <p>Pada <code>LC-MS/MS</code> ESI+: zolpidem (<code>m/z 308 -> 235</code>, <code>263</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada darah kasus kecelakaan pagi hari, kadar zolpidem <code>85 ng/mL</code> sudah mampu mengganggu kewaspadaan koordinasi motorik pengemudi. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Konsentrasi zolpidem darah 85 ng/mL dibanding ambang gangguan mengemudi 50 ng/mL memberi rasio 1,7x. Latihan: hitung rasio bila kadar zolpidem terukur 125 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas terapi gangguan insomnia klinis (Bidang 05).</p>
@@ -1486,7 +1486,7 @@
 <p>Pada <code>pH 4,0</code>, rasio <code>[HA]/[A-]</code> fenobarbital (<code>pKa 7,3</code>) mencapai <code>>1.900</code>, sehingga >99,9% berada dalam bentuk netral larut eter/kloroform.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika sampel diekstrak pada <code>pH 9,5</code> seperti amfetamina, barbiturat terionisasi larut air dan tidak terekstrak. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Barbiturat (pKa ~7,4) pada pH ekstraksi 9,5 memiliki rasio ionisasi ~126:1 sehingga hampir seluruhnya tertinggal di fase air; sebaliknya pada pH 4,0 rasio tak terionisasi sangat dominan. Latihan: hitung fraksi tak terionisasi pada pH = pKa (selisih 0).</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tata laksana epilepsi klinis (Bidang 05).</p>
@@ -1522,7 +1522,7 @@
 <p>Total beban toksik tidak dihitung dari satu nilai <code>C_maks</code> tertinggi, melainkan dari interaksi seluruh depresan aktif yang terukur.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Darah mengandung morfin <code>120 ng/mL</code>, alprazolam <code>60 ng/mL</code>, dan etanol <code>0,12 g/dL</code> secara bersama-sama memiliki risiko fatal jauh di atas paparan tunggal masing-masing. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada kombinasi morfin 120 ng/mL, alprazolam 60 ng/mL, dan etanol 0,12 g/dL, tiap zat berada di rentang sedang namun efek sinergisnya meningkatkan risiko depresi napas fatal. Latihan: hitung kadar etanol dalam satuan mg/dL dari 0,12 g/dL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perhitungan Widmark alkohol secara penuh (dibahas di Buku 31).</p>
@@ -1601,7 +1601,7 @@
 <p>Kadar aktif barang bukti cairan atau tembakau sintetik kerap tidak merata (*hot-spot*), menuntut homogenisasi penuh sebelum penimbangan.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Ekstraksi metanol dari 50 mg daun tembakau sinte diikuti <code>LC-HRMS</code> mampu mengidentifikasi <code>MDMB-4en-PINACA</code> berdasarkan massa eksak <code>[M+H]+</code> dan fragmen MS/MS. Hitungan: transisi <code>178 &rarr; 160</code> menunjukkan kehilangan <code>H2O</code> (18 Da). Latihan: berapa kehilangan massa untuk <code>178 &rarr; 146</code>?</p>
+<p>Ekstraksi metanol 50 mg daun tembakau sinte diikuti LC-HRMS mendeteksi MDMB-4en-PINACA pada [M+H]+ m/z 358 dengan ion fragmen m/z 213 (kehilangan 145 Da). Uji homogenitas dua sub-sampel memberi 12,0 mg/g dan 13,2 mg/g (rata-rata 12,6 mg/g; RPD = 9,5%). Latihan: hitung RPD bila dua sub-sampel memberi 10,0 mg/g dan 12,0 mg/g.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas ekologi budidaya tanaman ganja alami.</p>
@@ -1637,7 +1637,7 @@
 <p>Galat massa relatif: <code>ppm = ((m_ukur - m_teori) / m_teori) x 10^6</code> (batas aman <code><5 ppm</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika ion prekursor terukur <code>358,2132</code> dibandingkan teori <code>358,2125</code>, galat <code>+1,95 ppm</code> mengonfirmasi kecocokan rumus molekul yang tepat. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika ion prekursor terukur 358,2132 dibanding massa teoretis 358,2125, maka galat massa = (+0,0007 / 358,2125) x 10^6 = +1,95 ppm (lolos ambang ±5 ppm). Latihan: hitung galat massa dalam ppm jika massa terukur 358,2107.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pengembangan algoritma komputasi pembelajaran mesin spektra massa.</p>
@@ -1673,7 +1673,7 @@
 <p>Kepatuhan identifikasi isomer menuntut kecocokan simultan: <code>tR_sampel = tR_standar (±0,1 min)</code> DAN pola rasio fragmen identik.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada barang bukti serbuk putih, konfirmasi gabungan <code>GC-MS</code> dan <code>FT-IR</code> membedakan secara tegas antara <code>4-MMC</code> dan <code>3-MMC</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada isomer posisi 4-MMC vs 3-MMC, perbedaan waktu retensi GC hanya 0,18 menit (11,42 vs 11,60 menit), sehingga memerlukan kolom polar dan konfirmasi FT-IR. Latihan: hitung selisih persen waktu retensi terhadap 11,42 menit.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penentuan struktur kristalografi sinar-X penuh.</p>
@@ -1709,7 +1709,7 @@
 <p>Verifikasi cepat penambahan analit baru meliputi minimum pengujian <code>LOQ</code>, selektivitas blanko, dan kesesuaian rasio ion.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Ketika jenis katinon baru terdeteksi di bandara, BNN menambahkannya ke perpustakaan skrining nasional dalam hitungan minggu setelah standar murni diperoleh. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika waktu pembaruan pustaka skrining BNN memakan 14 hari dari penerimaan standar CRM hingga validasi rutin, jeda respons berkurang 77% dibanding proses lama 60 hari. Latihan: hitung persen percepatan bila waktu baru turun menjadi 12 hari.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme legislasi DPR untuk pengesahan undang-undang.</p>
@@ -1788,7 +1788,7 @@
 <p>Konsentrasi pengawet ideal pada tabung abu-abu forensik: <code>1–2% b/v NaF</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penggunaan tabung tanpa NaF menyebabkan kadar <code>6-MAM</code> menurun drastis dan kadar <code>GHB</code> meningkat palsu selama penyimpanan ruang. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Tabung tanpa NaF menyebabkan penurunan 6-MAM dari 20 ng/mL menjadi 6 ng/mL (-70%) dalam 48 jam di suhu ruang. Latihan: hitung penurunan persen jika kadar awal 30 ng/mL tersisa 18 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik flebotomi klinis medis rumah sakit.</p>
@@ -1824,7 +1824,7 @@
 <p>Perkiraan teoretis difusi basa lemah: <code>S/P = (1 + 10^(pKa - pH_saliva)) / (1 + 10^(pKa - pH_plasma))</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk metamfetamina (<code>pKa 9,9</code>) dengan <code>pH_saliva = 6,4</code> dan <code>pH_plasma = 7,4</code>, nilai <code>S/P</code> teoretis bisa mencapai <code>~10</code>, membuat konsentrasi di air liur sangat tinggi. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Untuk metamfetamina (pKa 9,9), pH air liur 6,4 dan pH plasma 7,4 memberi rasio S/P teoretis ~10; bila plasma 50 ng/mL, estimasi air liur mencapai ~500 ng/mL. Latihan: hitung estimasi kadar air liur jika plasma 30 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas fisiologi kelenjar ludah medis.</p>
@@ -1860,7 +1860,7 @@
 <p>Pedoman evaluasi pencucian *wash-to-hair ratio*: jika rasio pencucian akhir masih tinggi, risiko kontaminasi eksternal wajib dilaporkan.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pemotongan segmen <code>0–1 cm</code> (bulan 1), <code>1–2 cm</code> (bulan 2), dan <code>2–3 cm</code> (bulan 3) membantu membuktikan apakah konsumsi terjadi baru-baru ini atau sudah lama berhenti. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pemotongan segmen rambut 0–1 cm (bulan 1), 1–2 cm (bulan 2), dan 2–3 cm (bulan 3) memberi resolusi bulanan; panjang total 3 cm mencakup sekitar 90 hari. Latihan: tentukan jumlah segmen 1 cm untuk memetakan riwayat 6 bulan.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perawatan kosmetika rambut.</p>
@@ -1896,7 +1896,7 @@
 <p>Rasio konsentrasi darah terhadap vitreus membantu menilai apakah obat dikonsumsi sesaat sebelum kematian atau telah terakumulasi.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada jasad dengan pembusukan darah sedang, penemuan <code>6-MAM</code> dalam cairan vitreus tetap sah mengonfirmasi paparan heroin. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Cairan vitreus mempertahankan kadar 6-MAM 12 ng/mL saat darah jantung telah terdegradasi menjadi &lt;1 ng/mL (minimal 12x lebih tinggi). Latihan: hitung rasio bila vitreus 18 ng/mL dan darah 2 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas prosedur pembedahan autopsi forensik (Buku 31).</p>
@@ -1932,7 +1932,7 @@
 <p>Aturan tanpa celah: setiap bukaan segel untuk alikuot wajib disegel kembali dengan tanggal dan paraf analis yang memproses.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Satu celah waktu serah terima tanpa tanda tangan penerima dapat membuat hasil LC-MS/MS paling akurat sekalipun ditolak oleh majelis hakim. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika 45 sampel diterima pukul 08.00 dan serah terima ke analis tercatat pukul 08.35, waktu jeda custodi adalah 35 menit (masih sesuai SOP maksimal 60 menit). Latihan: hitung total waktu penyimpanan dingin bila analisis dimulai pukul 11.20.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas hukum acara pidana nasional secara rinci.</p>
@@ -2119,7 +2119,7 @@
 <p>Faktor pengenceran: <code>DF = V_akhir / V_sampel</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pengenceran urin <code>1:10</code> dengan standar internal deuterasi memungkinkan kuantifikasi simultan 40 analit opioid dan stimulan. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pengenceran urin 1:10 (100 uL urin + 900 uL dapar/IS) menghasilkan konsentrasi baca 25 ng/mL sehingga kadar asli urin adalah 250 ng/mL. Latihan: hitung kadar asli jika pengenceran 1:5 terbaca 42 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas validasi robotika cair secara rinci.</p>
@@ -2457,7 +2457,7 @@
 <p>Deviasi rasio ion: <code>%Dev = ((IR_sampel - IR_kal) / IR_kal) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika <code>IR_kal</code> sebesar <code>45%</code>, sampel hanya diterima bila berada di rentang <code>36%</code> hingga <code>54%</code> (toleransi <code>±20%</code>). Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika rasio ion kalibrator (IR_kal) sebesar 45% dengan toleransi ±20%, rentang keberterimaan sampel adalah 36% hingga 54%. Latihan: tentukan rentang lolos ±20% bila IR_kal bernilai 60%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sanksi etik penyimpangan data.</p>
@@ -2680,7 +2680,7 @@
 <p>Persen carryover: <code>%CO = (Area_blanko_setelah_ULOQ / Area_LLOQ) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika sampel darah mengandung <code>5.000 ng/mL</code> metamfetamina, laboratorium wajib menyuntik ulang blanko dan sampel berikutnya bila dicurigai carryover. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika sampel darah berkadar 5.000 ng/mL memicu puncak 15 ng/mL pada injeksi blanko berikutnya, carryover = (15 / 5.000) x 100% = 0,30% (di bawah batas LLOQ 20 ng/mL). Latihan: hitung % carryover jika blanko menunjukkan 25 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perbaikan perangkat keras autosampler.</p>
@@ -2723,7 +2723,7 @@
 <p>Galat residu relatif: <code>%RE = ((C_hitung - C_nominal) / C_nominal) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penggunaan model kuadratik terbobot <code>1/x^2</code> sering diperlukan untuk kurva ELISA maupun beberapa transisi ESI LC-MS/MS. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada kurva kalibrasi terbobot 1/x^2, bila standar 20 ng/mL terbaca balik 21,6 ng/mL, maka galat relatif (%RE) = ((21,6 - 20) / 20) x 100% = +8,0% (lolos ±15%). Latihan: hitung %RE bila standar 50 ng/mL terbaca balik 46,0 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas desain eksperimen multivariat kompleks.</p>
@@ -2759,7 +2759,7 @@
 <p>Bias persen: <code>%Bias = ((Rata2_ukur - C_nominal) / C_nominal) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Bila Mid QC <code>100 ng/mL</code> menghasilkan rata-rata <code>108 ng/mL</code> dengan <code>%CV 7%</code>, metode memenuhi syarat akurasi dan presisi. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Sampel Mid QC 100 ng/mL memberi rata-rata 108 ng/mL (bias +8%) dengan simpangan baku 7,56 ng/mL (%CV = 7,0%), memenuhi syarat akurasi dan presisi. Latihan: hitung %bias dan %CV jika rata-rata 94 ng/mL dan simpangan baku 4,7 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas uji antar-laboratorium penuh.</p>
@@ -2795,7 +2795,7 @@
 <p>Ionisasi matriks: <code>%ME = (Area_B / Area_A) x 100%</code> (<code><100%</code> supresi, <code>>100%</code> penguatan).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika <code>%ME</code> fentanil <code>68%</code> (supresi <code>32%</code>) tetapi <code>%ME</code> ternormalisasi <code>d5-fentanil</code> mencapai <code>99%</code>, koreksi isotop berhasil. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Jika %ME fentanil mentah adalah 68% (supresi 32%) namun setelah normalisasi d5-fentanil menjadi 99%, selisih terhadap kondisi ideal 100% tinggal -1%. Latihan: hitung %ME ternormalisasi bila %ME analit 72% dan %ME IS 75%.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas fisika pembentukan tetesan Rayleigh.</p>
@@ -2831,7 +2831,7 @@
 <p>Batas kuantifikasi wajib lebih kecil atau sama dengan nilai cut-off administratif (umumnya <code><= 0,5 x cut-off</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk ambang konfirmasi morfin <code>300 ng/mL</code>, LLOQ ideal berada di <code><= 50 ng/mL</code> guna memberi margin keputusan kuat. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Untuk ambang konfirmasi morfin 300 ng/mL, target LLOQ ideal berada pada 20% cut-off yakni 60 ng/mL agar margin keputusan kuat. Latihan: hitung LLOQ ideal (20% cut-off) untuk ambang fentanil 5 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pengujian sensitivitas biologis.</p>
@@ -2867,7 +2867,7 @@
 <p>Ketidakpastian diperluas: <code>U = k x u_c</code> (umumnya <code>k = 2</code>).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika konsentrasi amfetamina darah <code>210 ng/mL ± 25 ng/mL</code>, batas bawahnya (<code>185 ng/mL</code>) masih di bawah cut-off <code>200 ng/mL</code>. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Bila amfetamina darah terukur 210 ± 25 ng/mL, rentang keputusannya 185–235 ng/mL yang masih memotong cut-off 200 ng/mL (zona abu-abu). Latihan: tentukan rentang keputusan bila hasil 240 ± 25 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kalkulasi statistik Bayesian kompleks.</p>
@@ -2982,7 +2982,7 @@
 <p>Rasio jendela deteksi: darah (<code><8 jam</code>) < urin (<code><12 jam</code>) < rambut (mingguan/bulanan).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Korban melapor <code>36 jam</code> pascakejadian dengan dugaan minuman dicampur sedatif. Karena sampel urin awal melewati jendela optimal zat eliminasi cepat, penyidik tetap mengamankan urin LC-MS/MS ultra-sensitif sekaligus menjadwalkan pengambilan rambut <code>4 minggu</code> kemudian. Latihan: hitung panjang segmen rambut proksimal (laju tumbuh <code>1 cm/bulan</code>) yang mewakili periode kejadian 4 minggu lalu.</p>
+<p>Korban melapor 36 jam pascakejadian dugaan DFC multi-obat (GHB, zolpidem, flunitrazepam, ketamina); karena jendela GHB telah terlewati (rujuk Bab 7.C), tim mengamankan urin untuk sedatif lebih panjang serta menjadwalkan rambut 4 minggu kemudian. Dengan laju tumbuh 1 cm/bulan, kejadian berada di segmen proksimal 0–1 cm. Latihan: hitung posisi segmen rambut bila pengambilan ditunda menjadi 8 minggu pascakejadian.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas konseling psikologis korban.</p>
@@ -3097,7 +3097,7 @@
 <p>Keputusan: positif terkonfirmasi hanya bila skrining >= cut-off AND konfirmasi >= cut-off.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Hasil skrining opiat positif yang mengandung morfin <code>800 ng/mL</code> pada program ambang <code>2.000 ng/mL</code> dilaporkan negatif. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Pada program uji tempat kerja ambang opiat 2.000 ng/mL, sampel berisi morfin 800 ng/mL hanya mencapai 40% ambang sehingga dilaporkan negatif. Latihan: hitung persen terhadap ambang 2.000 ng/mL bila morfin 1.500 ng/mL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kebijakan HRD tentang sanksi karyawan.</p>
@@ -3133,7 +3133,7 @@
 <p>Kriteria encer: <code>2 <= Cr < 20 mg/dL</code> AND <code>1,0010 < SG < 1,0030</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Sampel bersuhu <code>28 C</code> dengan kreatinin <code>0,8 mg/dL</code> diidentifikasi sebagai dugaan substitusi cairan eksternal. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Sampel urin bersuhu 28 °C (rentang normal 32–38 °C) dan kreatinin 0,8 mg/dL (normal >= 20 mg/dL) hanya 4% dari batas bawah sehingga terindikasi substitusi. Latihan: hitung selisih suhu terhadap batas bawah normal 32 °C.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas prosedur hukum pemecatan pekerja.</p>
@@ -3169,7 +3169,7 @@
 <p>Indikator nitrit abnormal umumnya <code>>= 500 mcg/mL</code> pada pedoman validitas spesimen.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Penambahan pemutih membuat pH melonjak di atas <code>11</code> dan dapat menurunkan respons uji immunoassay secara drastis. Latihan: ulangi perhitungan kasus di atas jika konsentrasi sampel meningkat 10%.</p>
+<p>Penambahan pemutih menaikkan pH urin dari 6,0 menjadi 11,5 (selisih +5,5 unit pH, atau penurunan konsentrasi ion H+ sekitar 316.000 kali). Latihan: hitung selisih unit pH jika urin berubah dari pH 6,5 ke pH 10,5.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas teknik kimia analitik air limbah.</p>
@@ -3917,7 +3917,7 @@
 <p>Siklus jaminan mutu: validasi -> verifikasi QC batch -> uji profisiensi -> audit internal.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Asesor akreditasi selalu menelusuri jejak kalibrasi mikropipet dan sertifikat CRM pada setiap metode kuantitatif yang diaudit. Hitungan: semua neraca, pipet, dan MS wajib memiliki kalibrasi tertelusur sebelum asesmen KAN. Latihan: sebutkan standar produsen CRM.</p>
+<p>Asesor akreditasi menelusuri kalibrasi mikropipet dan CRM setiap metode kuantitatif. Contoh: verifikasi mikropipet 100 uL dengan air suling memberi massa rata-rata 99,2 mg (99,2 uL), sehingga penyimpangan sistematis = -0,8% (lolos toleransi ±1,0%). Latihan: hitung penyimpangan persen bila rata-rata volume terukur 98,4 uL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas penyusunan dokumen manual mutu lengkap.</p>
