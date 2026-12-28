@@ -1798,7 +1798,7 @@
   <h4>Keterkaitan</h4>
   <p>Dasar penentuan rezim.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengambil akar kuadrat sebelum mengalikan 7.430.</p>
+  <p>Lupa mengambil akar kuadrat sebelum mengalikan 743.</p>
   </details>
   <details>
   <summary><h3>B. Latihan 2: Tegangan Nyala Tabung Glow dengan Ballast</h3></summary>
