@@ -2,5471 +2,2252 @@
 
 <h2>Daftar Bab Buku 60</h2>
 
-<p><strong>Batas Cakupan:</strong> Manajemen mutu pemasok: penilaian dan pengembangan supplier (scorecard); PPM dan trend incoming; quality agreement dan spesifikasi; incoming inspection (sampling ANSI/ASQ Z1.4); PPAP dan APQP; tindakan terhadap supplier bermasalah; contoh program supplier di industri otomotif Indonesia. TIDAK membahas manajemen pengadaan dan negosiasi penuh (di luar cakupan seri ini), tidak membahas teknik sampling statistik mendalam (milik bidang 01 MATEMATIKA — rumpun Statistika), dan tidak membahas logistik dan transportasi (milik rumpun Sistem Produksi dan Penanganan Material di cabang ini)</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas manajemen mutu pemasok dan pemeriksaan barang datang secara menyeluruh: dampak bisnis kegagalan pemasok dan segmentasi risiko, seleksi/kualifikasi serta tangga pengembangan SMM IATF 16949 klausul 8.4.2.3, perjanjian mutu tertulis (SQA), karakteristik khusus (SC/CC), perubahan 4M/PCN, ketertelusuran lot dan CoA, metrik PPM/OTD dan <em>supplier scorecard</em>, APQP Edisi ke-3 (2024), <em>Control Plan</em> mandiri dan <em>Safe Launch</em>, PPAP Edisi ke-4, alur kerja pos IQC, sampling penerimaan atribut ANSI/ASQ Z1.4 dan ISO 2859-1:2026 beserta <em>switching rules</em>, alternatif $c=0$/<em>skip-lot</em>/<em>ship-to-stock</em>, integritas data, disposisi NCR/RTV/konsesi/CS1-CS2/<em>chargeback</em>, SCAR/8D, audit proses pihak kedua, program pengembangan pemasok dan kontrol Tier 2, studi kasus lokal komponen otomotif Indonesia, serta peta jalan digitalisasi 90 hari. TIDAK membahas manajemen pengadaan dan negosiasi komersial penuh (di luar cakupan seri ini), TIDAK membahas penurunan matematis teori sampling statistik mendalam (milik Bidang 01 MATEMATIKA — rumpun Statistika), TIDAK membahas audit sertifikasi pihak ketiga ISO 9001 dan IATF 16949 penuh (milik Buku 59), serta TIDAK membahas manajemen logistik, pergudangan, dan transportasi penuh (milik rumpun Sistem Produksi dan Penanganan Material).</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection</h2></summary>
+<summary><h2>Bab 1: Peran Strategis Mutu Rantai Pasok dan Lanskap Pemasok</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka memetakan mengapa mutu produk akhir ditentukan oleh kualitas bahan baku dan komponen dari pemasok eksternal serta posisi kontrol pemasok dalam rantai nilai manufaktur.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Biaya Kegagalan Pemasok dan Efek Bola Salju ke Lini Perakitan</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan dampak finansial dan operasional ketika komponen cacat lolos ke lini produksi internal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection.</p>
-
+  <p>Pembaca mampu memetakan jalur eskalasi biaya ketika satu lot komponen pemasok yang cacat baru terdeteksi di stasiun perakitan akhir atau pelanggan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Aturan 1-10-100 biaya mutu; efek penghentian lini (<em>line stop</em>); biaya sortir darurat (<em>containment</em>), pengerjaan ulang, dan klaim garansi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Line-stop cost</em>: total kerugian finansial per menit akibat lini perakitan berhenti karena kekurangan komponen baik. <em>Containment</em>: aktivitas isolasi dan sortir 100% terhadap stok berisiko di gudang maupun transit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: DMAIC: Define, Measure, Analyze, Improve, Control. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah analisis dampak: (1) identifikasi jumlah unit terpengaruh di gudang, WIP, dan pelanggan; (2) hitung biaya inspeksi darurat dan waktu henti lini; (3) jumlahkan dengan ongkos penggantian dan klaim denda pelanggan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem SIPOC dan CTQ membuka tahap Define sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: komponen braket dari pemasok Tier 2 mengalami retak 3% dan menghentikan lini stamping 45 menit (biaya Rp2.500.000/menit), menimbulkan kerugian henti Rp112.500.000 sebelum biaya sortir. Latihan: hitung total kerugian bila lini berhenti 30 menit ditambah biaya sortir 2.000 unit @ Rp3.500/unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas akuntansi biaya pabrik penuh atau negosiasi penalti hukum pengadaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection dengan pakem Cpk sama dengan Cp hanya bila proses terpusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membuka kerangka urgensi manajemen mutu pemasok sebelum masuk ke segmentasi pemasok. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menilai mutu pemasok hanya dari harga satuan termurah di dokumen penawaran tanpa memperhitungkan risiko cacat.</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Perbedaan Deteksi (Incoming Inspection) versus Pencegahan (Supplier Development)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan fungsi gerbang pemeriksaan barang datang dengan pembinaan kapabilitas proses pemasok.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan tujuan jangka pendek inspeksi barang datang dan tujuan jangka panjang pengembangan sistem mutu pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p><em>Incoming inspection</em> sebagai jaring pengaman sementara; keterbatasan inspeksi atribut 100%; pergeseran menuju <em>zero incoming inspection</em> melalui kapabilitas proses pemasok.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Incoming Quality Control (IQC)</em>: verifikasi mutu lot barang masuk sebelum dirilis ke stok produksi. <em>Ship-to-stock</em>: status pemasok terverifikasi yang kirimannya langsung masuk produksi tanpa inspeksi rutin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Peta kematangan: (1) Inspeksi 100% → (2) Sampling AQL ANSI/ASQ Z1.4 → (3) Verifikasi CoA dan audit berkala → (4) <em>Ship-to-stock</em> berbasis bukti SPC pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem SIPOC dan CTQ membuka tahap Define sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pemasok baut berkemampuan $C_{pk} = 1{,}67$ selama 12 bulan berturut-turut dialihkan dari sampling normal ke inspeksi tereduksi atau verifikasi sertifikat lot. Latihan: sebutkan 3 bukti yang wajib ada sebelum mencabut inspeksi barang datang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pendalaman statistik $C_{pk}$ dan bagan kendali SPC tidak diulang di buku ini (dirujuk ke rumpun SPC/Statistika).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection dengan pakem 3,4 DPMO setara tingkat sigma enam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi benang merah keseluruhan Buku 60 antara Bab 2–7 (pencegahan/pengembangan) dan Bab 8–12 (inspeksi penerimaan). Sumber: [S1] Plast Plastics (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira inspeksi barang datang yang ketat mampu memperbaiki proses produksi pemasok yang tidak stabil.</p>
   </details>
+
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Segmentasi Pemasok Berdasarkan Risiko dan Kekritisan Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan intensitas pengendalian berdasarkan dampak komponen terhadap keselamatan, fungsi, dan kelangsungan pasokan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengelompokkan pemasok ke dalam matriks risiko kritis, strategis, standar, dan non-kritis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kriteria kekritisan produk (keselamatan, regulasi, fungsi utama); volume dan ketersediaan pemasok alternatif; tingkat pengendalian proporsional.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Critical-to-Quality (CTQ) supplier</em>: pemasok yang memasok komponen berkarakteristik khusus keselamatan atau regulasi. <em>Single-source risk</em>: ketergantungan mutlak pada satu pemasok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Matriks 2×2 (Dampak Mutu × Risiko Pasokan): hitung skor risiko $R = \text{Dampak} \times \text{Kemungkinan}$ (skala 1–5); prioritaskan audit proses dan PPAP penuh untuk kuadran skor $R \ge 15$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pemasok <em>wiring harness</em> sistem rem (Dampak 5, Risiko 4 → skor 20) wajib sertifikasi IATF 16949 dan audit tahunan, sedangkan pemasok kardus polos (skor 4) cukup verifikasi visual berkala. Latihan: kategorikan 4 komponen (baut roda, stiker kemasan, kampas rem, pelumas umum).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas strategi pembelian global atau manajemen kontrak komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection dengan pakem SIPOC dan CTQ membuka tahap Define; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar prioritas seleksi pemasok di Bab 2 dan frekuensi audit di Bab 15. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan standar audit dan dokumen PPAP yang sama beratnya kepada seluruh pemasok tanpa memandang risiko komponen.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Ekosistem Rantai Pasok Otomotif dan Manufaktur di Indonesia</h3></summary>
+  <p><strong>Catatan:</strong> Mengontekstualisasikan struktur Tier 1, Tier 2, dan Tier 3 beserta tantangan rantai pasok lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjelaskan peran dan alur tanggung jawab mutu antara OEM, Tier 1, Tier 2, dan sub-pemasok lokal di Indonesia.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Struktur piramida OEM–Tier 1–Tier 2–Tier 3; fenomena <em>flow-down requirements</em>; karakteristik industri komponen lokal (stamping, plastik injeksi, karet, permesinan) dan tantangan SDM/laboratorium.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Flow-down requirement</em>: kewajiban menurunkan spesifikasi pelanggan dan syarat standar mutu dari OEM ke seluruh rantai sub-pemasok. <em>OEM</em>: Original Equipment Manufacturer.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: SIPOC dan CTQ membuka tahap Define. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Alur tanggung jawab: OEM menetapkan syarat khusus pelanggan (CSR) → Tier 1 menerjemahkan ke <em>Supplier Quality Manual</em> → Tier 2 membuktikan melalui PPAP dan CoA → Tier 3 memasok material dasar bersertifikat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem proses capable umumnya Cpk &amp;gt;= 1,33 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: perakitan mobil di Karawang/Cikarang mewajibkan Tier 1 merakit kursi dengan persyaratan uji bakar; Tier 1 menurunkan uji tersebut ke Tier 2 pemasok busa dan kain. Latihan: gambar rantai alur dokumen mutu dari OEM ke pemasok resin plastik lokal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kebijakan perdagangan impor, tarif kepabeanan, atau logistik pelabuhan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection dengan pakem DMAIC: Define, Measure, Analyze, Improve, Control; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberi konteks nyata untuk studi kasus lokal di Bab 17. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan pemasok Tier 2 atas ketidaksesuaian ketika Tier 1 sendiri gagal meneruskan spesifikasi tertulis terbaru.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Peran Engineer Mutu Pemasok (SQE) dalam Organisasi</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan kompetensi inti, kewenangan, dan antarmuka kerja seorang Supplier Quality Engineer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection.</p>
-
+  <p>Pembaca mampu merinci tanggung jawab SQE dari fase pemilihan pemasok hingga penanganan keluhan di produksi massal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tugas SQE (evaluasi awal, APQP/PPAP, audit proses, manajemen 8D/SCAR, <em>scorecard</em>); antarmuka dengan Purchasing, Engineering, Produksi, dan IQC.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>SQE (Supplier Quality Engineer)</em>: insinyur yang bertanggung jawab memastikan produk/jasa dari pemasok eksternal memenuhi spesifikasi teknis dan sistem mutu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: SIPOC dan CTQ membuka tahap Define. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pembagian peran RACI ringkas: Purchasing memimpin komersial/negosiasi; Engineering memegang spesifikasi gambar; SQE memegang otoritas teknis persetujuan mutu pemasok dan eskalasi SCAR; IQC mengeksekusi inspeksi lot masuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Cpk sama dengan Cp hanya bila proses terpusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: saat terjadi lonjakan cacat dimensi pada rumah pompa impor, SQE memimpin investigasi 8D dan pembekuan lot sementara Purchasing mengelola klaim biaya dengan vendor. Latihan: buat matriks RACI untuk keputusan penahanan lot pemasok.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas struktur organisasi HR atau skema remunerasi karyawan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: mutu di Rantai Pasok: Supplier dan Incoming Inspection dengan pakem 3,4 DPMO setara tingkat sigma enam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup bab orientasi dan menyiapkan kerangka seleksi pemasok di Bab 2. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan target efisiensi biaya pembelian dan kewenangan penolakan mutu di satu orang yang sama tanpa pemisahan kepentingan.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 2: Sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</h2></summary>
+<summary><h2>Bab 2: Seleksi, Kualifikasi, dan Pengembangan Sistem Mutu Pemasok</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui besaran penentu dan hubungan dasar quality agreement dan spesifikasi; Mekanisme quality agreement dan spesifikasi langkah demi langkah; Bukti, data, dan contoh pendukung quality agreement dan spesifikasi; Salah tafsir yang lazim mengenai quality agreement dan spesifikasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas gerbang penyaringan pemasok baru, persyaratan sistem mutu IATF 16949 klausul 8.4.2.3, serta audit kapabilitas awal.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>A. Kriteria Kualifikasi Awal Pemasok Baru (Supplier Assessment)</h3></summary>
+  <p><strong>Catatan:</strong> Menilai kesiapan teknis, kualitas, kapasitas, dan keuangan sebelum kontrak diberikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quality agreement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun daftar periksa evaluasi awal pemasok baru berbasis risiko teknis dan kapasitas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</li>
-    <li>Pokok hubungan dasar quality agreement pada subbab ini</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; dimensi hitung terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Validasi legalitas & sertifikasi; kapabilitas mesin/tooling; ketersediaan alat ukur terkalibrasi; kapasitas produksi puncak; kesiapan rencana kontinjensi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quality agreement dan spesifikasi, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Self-assessment questionnaire (SAQ)</em>: kuesioner penilaian mandiri yang diisi calon pemasok sebelum audit langsung. <em>Go/No-Go gate</em>: syarat mutlak yang tidak dapat ditawar untuk lolos tahap seleksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cpk sama dengan Cp hanya bila proses terpusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quality agreement dan spesifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quality agreement dan spesifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur seleksi: (1) kirim SAQ dan kumpulkan sertifikat ISO 9001/IATF 16949; (2) verifikasi kecocokan ruang lingkup sertifikat dengan proses; (3) lakukan audit lokasi awal (<em>on-site assessment</em>); (4) terbitkan keputusan <em>Approved</em>, <em>Conditional</em>, atau <em>Rejected</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi yang memuat quality agreement: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada quality agreement dan spesifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quality agreement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quality agreement dan spesifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: calon pemasok <em>die casting</em> memiliki mesin 400 ton yang sesuai, tetapi tidak memiliki alat ukur CMM atau laboratorium kalibrasi terakreditasi; status ditetapkan <em>Conditional</em> sampai uji luar disepakati. Latihan: susun 5 kriteria <em>Go/No-Go</em> untuk pemasok komponen presisi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Ruang subbab berikutnya ("Mekanisme quality agreement dan spesifikasi langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas analisis laporan keuangan korporat mendalam atau hukum kontrak pengadaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, quality agreement dan spesifikasi meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Ke depan, hasilnya diteruskan ke "Mekanisme quality agreement dan spesifikasi langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan segmentasi Bab 1 dengan progres pengembangan sistem mutu di Subbab B. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada quality agreement dan spesifikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cpk sama dengan Cp hanya bila proses terpusat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Meluluskan calon pemasok hanya karena presentasi penjualan rapi tanpa verifikasi langsung mesin dan alat ukur di lantai produksi.</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Mekanisme quality agreement dan spesifikasi langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Tahapan Pengembangan SMM Pemasok (IATF 16949 Klausul 8.4.2.3)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan tangga wajib peningkatan kematangan sistem manajemen mutu pemasok otomotif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Pada akhir subbab, pembaca sanggup membedakan quality agreement dari spesifikasi dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi.</p>
-
+  <p>Pembaca mampu menjelaskan urutan progres pengembangan SMM pemasok sesuai IATF 16949 klausul 8.4.2.3.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme quality agreement dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kepatuhan ISO 9001 melalui audit pihak kedua; sertifikasi ISO 9001 pihak ketiga; sertifikasi IATF 16949 untuk pemasok strategis; pengecualian tertulis dari pelanggan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quality agreement dan spesifikasi sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — quality agreement; spesifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>QMS development progression</em>: tahapan sistematis memajukan pemasok dari kepatuhan dasar ISO 9001 menuju sertifikasi penuh IATF 16949.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quality agreement dan spesifikasi diringkas oleh pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quality agreement dan spesifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan wajib (kecuali ditentukan lain oleh pelanggan): (a) kepatuhan ISO 9001 melalui audit pihak kedua → (b) sertifikasi ISO 9001 pihak ketiga oleh lembaga terakreditasi → (c) pengembangan menuju sertifikasi IATF 16949 bagi organisasi yang memenuhi syarat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quality agreement dari awal sampai akhir: rumusan soal, penerapan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma pada quality agreement dan spesifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quality agreement yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quality agreement dan spesifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bengkel permesinan CNC lokal skala kecil yang baru masuk rantai pasok Tier 2 menjalani audit pihak kedua oleh Tier 1, diberi tenggat 12 bulan untuk meraih sertifikasi ISO 9001:2015. Latihan: tentukan jalur pengembangan untuk pemasok logam lembaran baru yang belum bersertifikat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar quality agreement dan spesifikasi") dan subbab berikutnya ("Bukti, data, dan contoh pendukung quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail audit sertifikasi pihak ketiga ISO 9001 (milik Buku 59).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem 3,4 DPMO setara tingkat sigma enam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quality agreement dan spesifikasi sebagai bahan mentahnya.</p>
-
+  <p>Mengaitkan langsung syarat eksternal dengan perjanjian mutu di Bab 3. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada quality agreement dan spesifikasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem DMAIC: Define, Measure, Analyze, Improve, Control, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamaratakan syarat sertifikasi IATF 16949 pada pemasok bahan habis pakai non-produk (MRO) yang tidak relevan.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung quality agreement dan spesifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Pada akhir subbab, pembaca sanggup membedakan quality agreement dari spesifikasi dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung quality agreement pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quality agreement dan spesifikasi dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — quality agreement; spesifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quality agreement dan spesifikasi bertumpu pada pakem kelompok ini: DMAIC: Define, Measure, Analyze, Improve, Control. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quality agreement dan spesifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi diambil kasus yang memuat quality agreement, lalu quality agreement dan spesifikasi dikerjakan mengikuti pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quality agreement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quality agreement dan spesifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme quality agreement dan spesifikasi langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme quality agreement dan spesifikasi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi dengan pakem proses capable umumnya Cpk &amp;gt;= 1,33; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>C. Daftar Pemasok yang Disetujui (Approved Supplier List / ASL)</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola daftar pemasok resmi secara terkendali agar pembelian tidak memakai pemasok liar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quality agreement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu merancang struktur data ASL dan prosedur pemutakhiran serta pembekuan pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai quality agreement dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Atribut wajib ASL (nama, lokasi pabrik, ruang lingkup komponen, status, masa berlaku sertifikat); status <em>Approved</em>, <em>Conditional</em>, <em>Probation</em>, dan <em>Blocked/Inactive</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quality agreement dan spesifikasi, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>ASL (Approved Supplier List)</em>: registri terkendali yang memuat pemasok yang telah melewati kualifikasi resmi untuk memasok material/proses tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quality agreement dan spesifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quality agreement dan spesifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan kendali ASL: setiap penerbitan PO wajib merujuk nomor vendor aktif di ASL; sistem ERP mengunci otomatis pemasok yang sertifikatnya kedaluwarsa lebih dari 30 hari atau berstatus <em>Blocked</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi yang memuat quality agreement: diketahui dan ditanyakan ditulis lebih dulu, pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma diterapkan pada quality agreement dan spesifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quality agreement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quality agreement dan spesifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pemasok pelapisan nikel memiliki dua pabrik (Bekasi dan Surabaya); persetujuan ASL hanya berlaku untuk pabrik Bekasi sehingga pesanan ke pabrik Surabaya wajib melalui kualifikasi ulang. Latihan: sebutkan 6 kolom wajib dalam tabel ASL.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung quality agreement dan spesifikasi") dan subbab berikutnya ("Sejarah singkat pemahaman tentang quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas implementasi teknis perangkat lunak ERP/SAP.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi rujukan operasional pembelian dan IQC di Bab 8. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada quality agreement dan spesifikasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (3,4 DPMO setara tingkat sigma enam); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyetujui pemasok di tingkat nama perusahaan tanpa mengunci lokasi pabrik spesifik tempat proses dilakukan.</p>
   </details>
 
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang quality agreement dan spesifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quality agreement tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang quality agreement dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quality agreement dan spesifikasi sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quality agreement dan spesifikasi diringkas oleh pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quality agreement dan spesifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quality agreement dari awal sampai akhir: rumusan soal, penerapan pakem DMAIC: Define, Measure, Analyze, Improve, Control pada quality agreement dan spesifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quality agreement yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quality agreement dan spesifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai quality agreement dan spesifikasi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem proses capable umumnya Cpk &amp;gt;= 1,33; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quality agreement dan spesifikasi sebagai bahan mentahnya.</p>
-
-  </details>
 
   <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>D. Verifikasi Kapasitas dan Rencana Kontinjensi Pemasok</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pemasok sanggup memenuhi lonjakan permintaan dan memulihkan operasi saat darurat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quality agreement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengevaluasi klaim kapasitas efektif pemasok serta kelengkapan rencana kontinjensi gangguan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan quality agreement dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uji kapasitas (<em>run-at-rate</em>); cadangan cetakan/tooling kritis; rencana kontinjensi listrik, kegagalan mesin utama, bencana alam, dan kelangkaan bahan baku.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quality agreement dan spesifikasi dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Run-at-Rate (R@R)</em>: uji produksi berkelanjutan pada kecepatan penuh untuk membuktikan kapasitas dan kualitas aktual pemasok. <em>Contingency plan</em>: rencana pemulihan darurat guna menjaga kontinuitas pasokan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quality agreement dan spesifikasi bertumpu pada pakem kelompok ini: DMAIC: Define, Measure, Analyze, Improve, Control. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quality agreement dan spesifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Verifikasi: $\text{Kapasitas Efektif} = \text{Output per Jam} \times \text{Jam Operasi Bersih} \times \text{OEE}$. Pastikan kapasitas efektif $\ge 1{,}15 \times \text{Peak Weekly Demand}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi diambil kasus yang memuat quality agreement, lalu quality agreement dan spesifikasi dikerjakan mengikuti pakem SIPOC dan CTQ membuka tahap Define sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quality agreement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quality agreement dan spesifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: mesin injeksi menghasilkan 120 pcs/jam, beroperasi 20 jam/hari × 5 hari dengan OEE 0,80 → kapasitas 9.600 pcs/minggu; memadai untuk permintaan puncak 8.000 pcs/minggu ($1{,}20\times$). Latihan: uji kelayakan kapasitas bila OEE turun ke 0,65.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang quality agreement dan spesifikasi") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan rinci OEE (milik rumpun Manajemen Perawatan dan RCM).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi dengan pakem Cpk sama dengan Cp hanya bila proses terpusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan fase validasi peluncuran produksi di Bab 6 (APQP/PPAP). Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada quality agreement dan spesifikasi, kekeliruan khas pembaca adalah tertukar antara quality agreement dan spesifikasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerima angka kapasitas teoretis brosur mesin tanpa mengalikan dengan efisiensi aktual (OEE) dan waktu pergantian cetakan.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Kualifikasi Laboratorium Eksternal Pemasok</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan hasil uji material dan kalibrasi yang diserahkan pemasok dapat dipercaya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quality agreement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memverifikasi kelayakan laboratorium pengujian/kalibrasi yang digunakan pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam quality agreement dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Persyaratan ISO/IEC 17025; kecocokan ruang lingkup akreditasi dengan parameter uji; sertifikat uji material (MTC) dan ketertelusuran kalibrasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quality agreement dan spesifikasi, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — quality agreement; spesifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>ISO/IEC 17025</em>: standar kompetensi laboratorium pengujian dan kalibrasi. <em>MTC (Mill Test Certificate)</em>: dokumen resmi hasil uji komposisi kimia dan sifat mekanis bahan baku dari pabrik pembuat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quality agreement dan spesifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quality agreement dan spesifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur verifikasi lab: (1) minta sertifikat akreditasi KAN/ILAC yang masih berlaku; (2) pastikan parameter uji (misal tarik, kekerasan, spektrometer) tertulis di lampiran ruang lingkup; (3) bila belum terakreditasi, wajibkan persetujuan tertulis pelanggan atau audit lab pihak kedua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi yang memuat quality agreement: diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada quality agreement dan spesifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quality agreement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quality agreement dan spesifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pemasok baja mengklaim labnya terakreditasi ISO/IEC 17025, tetapi saat diperiksa ruang lingkupnya hanya uji kekerasan Rockwell, bukan uji tarik; maka hasil uji tarik harus dialihkan ke lab terakreditasi penuh. Latihan: sebutkan 3 informasi wajib di dalam sertifikat MTC baja.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur perhitungan ketidakpastian pengukuran GUM (milik rumpun Metrologi).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang quality agreement dan spesifikasi untuk dipakai pada bab berikutnya, "Bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi prasyarat keandalan data sebelum masuk ke perjanjian mutu Bab 3. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima sertifikat ISO 9001 umum sebagai pengganti akreditasi kompetensi teknis laboratorium ISO/IEC 17025.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 3: Bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</h2></summary>
+<summary><h2>Bab 3: Supplier Quality Agreement (SQA) dan Pengendalian Spesifikasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian manajemen mutu pemasok: penilaian dan pengembangan supplier dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier; Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier; Salah tafsir yang lazim mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian manajemen mutu pemasok: penilaian dan pengembangan supplier dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen mutu pemasok: penilaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian manajemen mutu pemasok: penilaian dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: manajemen mutu pemasok: penilaian dan pengembangan supplier dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — DMAIC: Define, Measure, Analyze, Improve, Control. Istilah penyusunnya — manajemen mutu pemasok: penilaian; pengembangan supplier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada manajemen mutu pemasok: penilaian dan pengembangan supplier bertumpu pada pakem kelompok ini: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal manajemen mutu pemasok: penilaian dan pengembangan supplier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier diambil kasus yang memuat manajemen mutu pemasok: penilaian, lalu manajemen mutu pemasok: penilaian dan pengembangan supplier dikerjakan mengikuti pakem SIPOC dan CTQ membuka tahap Define sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data manajemen mutu pemasok: penilaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga manajemen mutu pemasok: penilaian dan pengembangan supplier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, manajemen mutu pemasok: penilaian dan pengembangan supplier meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier dengan pakem Cpk sama dengan Cp hanya bila proses terpusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menguraikan komponen teknis perjanjian mutu pemasok, matriks karakteristik khusus, serta aturan pengendalian perubahan (ECN/PCN).</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>A. Anatomi Dokumen Supplier Quality Agreement (SQA)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun kesepakatan tertulis yang mengikat standar mutu operasional di luar kontrak harga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen mutu pemasok: penilaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengidentifikasi klausul teknis inti yang wajib tercantum di dalam SQA.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok hubungan dasar manajemen mutu pemasok: penilaian pada subbab ini</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Ruang lingkup komponen; target PPM dan OTD; kewajiban audit dan akses lokasi; persyaratan APQP/PPAP; aturan manajemen cacat (8D/SCAR); retensi rekaman mutu dan ketertelusuran lot.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen mutu pemasok: penilaian dan pengembangan supplier sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: DMAIC: Define, Measure, Analyze, Improve, Control. Pembaca dikenalkan pada kosakata pokoknya — manajemen mutu pemasok: penilaian; pengembangan supplier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>SQA (Supplier Quality Agreement)</em>: kontrak teknis yang menetapkan hak, kewajiban, metrik kinerja, dan prosedur eskalasi mutu antara pembeli dan pemasok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen mutu pemasok: penilaian dan pengembangan supplier diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen mutu pemasok: penilaian dan pengembangan supplier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Checklist 8 klausul minimum: (1) definisi standar & gambar; (2) target PPM & denda administratif; (3) metode sampling & AQL; (4) kewajiban pemberitahuan perubahan (PCN); (5) waktu respons 8D (24 jam/5 hari/14 hari); (6) hak audit mendadak; (7) tanggung jawab biaya sortir; (8) masa simpan arsip mutu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen mutu pemasok: penilaian dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada manajemen mutu pemasok: penilaian dan pengembangan supplier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen mutu pemasok: penilaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen mutu pemasok: penilaian dan pengembangan supplier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: SQA menetapkan batas respons penahanan lot (<em>containment</em>) maksimal 24 jam sejak notifikasi cacat dikirim dan laporan akar masalah 8D dalam 10 hari kerja. Latihan: rancang klausul waktu retensi dokumen untuk komponen otomotif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab sebelumnya ("Pengertian manajemen mutu pemasok: penilaian dan pengembangan supplier dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan tinjauan penasihat hukum untuk klausul ganti rugi perdata atau arbitrase.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian manajemen mutu pemasok: penilaian dan pengembangan supplier dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem 3,4 DPMO setara tingkat sigma enam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen mutu pemasok: penilaian dan pengembangan supplier sebagai bahan mentahnya.</p>
-
+  <p>Menjadi payung hukum teknis bagi indikator PPM (Bab 4) dan eskalasi SCAR (Bab 14). Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada manajemen mutu pemasok: penilaian dan pengembangan supplier rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memulai pesanan produksi massal tanpa SQA tertandatangani karena terburu-buru mengejar jadwal peluncuran.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen mutu pemasok: penilaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung manajemen mutu pemasok: penilaian pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — manajemen mutu pemasok: penilaian; pengembangan supplier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Salah tafsir yang lazim mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem 3,4 DPMO setara tingkat sigma enam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>B. Penurunan Spesifikasi Teknis dan Karakteristik Khusus (SC/CC)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan cara menerjemahkan gambar teknik dan simbol karakteristik khusus ke instruksi inspeksi pemasok.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen mutu pemasok: penilaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan karakteristik kritis keselamatan (CC) dan karakteristik signifikan (SC) pada dokumen teknis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai manajemen mutu pemasok: penilaian dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Definisi SC (<em>Significant Characteristic</em>) dan CC (<em>Critical Characteristic</em>); konsistensi antara gambar teknik, DFMEA/PFMEA, <em>Control Plan</em>, dan instruksi IQC.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Pembaca dikenalkan pada kosakata pokoknya — manajemen mutu pemasok: penilaian; pengembangan supplier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Special Characteristic</em>: karakteristik produk atau parameter proses yang variasinya memengaruhi keselamatan, kepatuhan regulasi, atau fungsi utama sehingga memerlukan kendali khusus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur penyelarasan: tandai simbol SC/CC pada gambar → petakan ke baris PFMEA dengan <em>Severity</em> tinggi → tetapkan inspeksi SPC ($C_{pk} \ge 1{,}33$ atau $1{,}67$) di <em>Control Plan</em> pemasok → masukkan ke checksheet IQC.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: diameter lubang baut dudukan mesin berstatus SC ($\pm 0{,}05\,\text{mm}$) wajib diukur memakai <em>air gauge</em> dengan pemantauan SPC, bukan hanya jangka sorong biasa. Latihan: jelaskan risiko jika simbol SC tercantum di gambar tetapi tidak muncul di <em>Control Plan</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aturan penulisan toleransi geometrik GD&amp;T makro (milik rumpun Metrologi).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem DMAIC: Define, Measure, Analyze, Improve, Control dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan dasar pemilihan tabel AQL di Bab 8–9 dan tinjauan PPAP di Bab 7. Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada manajemen mutu pemasok: penilaian dan pengembangan supplier ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta kendali Shewhart: UCL dan LCL pada ±3 sigma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membiarkan pemasok mengabaikan simbol khusus pelanggan dengan alasan tidak tertera di lembar Purchase Order.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>C. Prosedur Pemberitahuan Perubahan Produk dan Proses (PCN / 4M Change)</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah cacat tersembunyi akibat perubahan sepihak oleh pemasok.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen mutu pemasok: penilaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menetapkan alur pengajuan, evaluasi, dan persetujuan perubahan 4M (Man, Machine, Material, Method) dari pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kategori perubahan wajib lapor (lokasi pabrik, sub-pemasok, bahan baku, cetakan/mesin baru, metode inspeksi); jendela waktu pengajuan sebelum kirim; kewajiban resubmisi PPAP.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — manajemen mutu pemasok: penilaian; pengembangan supplier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>PCN (Process Change Notification)</em>: pemberitahuan tertulis formal dari pemasok sebelum melakukan perubahan yang dapat memengaruhi mutu, keandalan, atau dimensi produk. <em>4M Change</em>: perubahan pada manusia, mesin, material, atau metode.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur persetujuan: (1) pemasok kirim formulir PCN 60–90 hari sebelum eksekusi; (2) SQE menilai tingkat risiko & kebutuhan uji ulang; (3) jika kritis, wajib PPAP ulang dan persetujuan pelanggan; (4) kirim batch pertama dengan label khusus <em>Change Point Identification</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pemasok plastik mengganti resin virgin ke resin merek alternatif tanpa melapor (<em>silent change</em>), menyebabkan getas di lapangan 3 bulan kemudian. Latihan: tentukan kategori risiko dan waktu tunggu PCN untuk pemindahan mesin cetak ke gedung baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perubahan desain rekayasa internal oleh pemilik merek (ECN).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan kepatuhan perubahan dengan kewajiban PPAP Level 3 di Bab 7. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima pengiriman komponen pasca-perubahan material sebelum sampel uji validasi disetujui secara tertulis.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>D. Ketertelusuran Lot dan Sistem Pelabelan Kemasan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan setiap produk cacat dapat dilacak cepat hingga ke batch bahan baku dan tanggal produksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Pada akhir subbab, pembaca sanggup membedakan manajemen mutu pemasok: penilaian dari pengembangan supplier dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-
+  <p>Pembaca mampu merancang persyaratan identitas lot (<em>lot traceability</em>) yang membatasi lingkup penarikan produk (<em>recall containment</em>).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Elemen label wajib (kode barang, nomor PO, nomor lot/heat, tanggal produksi, kuantitas, status inspeksi); aturan FIFO di pemasok dan gudang penerima; pemindaian barcode/QR.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Istilah penyusunnya — manajemen mutu pemasok: penilaian; pengembangan supplier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Lot traceability</em>: kemampuan melacak riwayat, bahan baku, mesin, dan operator suatu produk melalui kode identitas unik per lot.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prinsip pembatasan lot: definisikan satu lot produksi maksimum satu shift, satu mesin, dan satu batch bahan baku; pastikan nomor lot di kemasan terhubung langsung ke laporan uji CoA dan MTC.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cp 0,96 berarti proses belum memenuhi spesifikasi diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: saat ditemukan 1 baut retak di lini perakitan, nomor lot pada karton memungkinkan isolasi tepat pada 5.000 unit dari satu heat baja alih-alih menahan 100.000 unit stok bulanan. Latihan: susun daftar 7 elemen wajib pada label pengiriman pemasok.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perangkat keras printer barcode atau integrasi WMS gudang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai manajemen mutu pemasok: penilaian dan pengembangan supplier untuk dipakai pada bab berikutnya, "Pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memudahkan pelaksanaan isolasi darurat di Bab 13 dan investigasi 8D di Bab 14. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengizinkan pemasok mencampur sisa produksi dari dua batch berbeda di dalam satu kotak tanpa pemisah label.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Sertifikat Analisis (CoA) dan Dokumen Pengiriman Wajib</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan kelengkapan bukti mutu tertulis yang harus menyertai setiap kedatangan barang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi validitas CoA/CoC sebelum barang diterima secara fisik di dermaga bongkar.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan CoC (<em>Certificate of Conformance</em>) dan CoA (<em>Certificate of Analysis</em>); pemeriksaan kesesuaian nomor lot fisik terhadap CoA; aturan penolakan otomatis tanpa dokumen.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>CoA</em>: laporan berisi data hasil pengukuran kuantitatif aktual dari lot yang dikirim. <em>CoC</em>: pernyataan tertulis pemasok bahwa lot memenuhi seluruh persyaratan spesifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gerbang penerimaan dokumen: cocokkan (1) nomor PO & part number; (2) nomor lot fisik = nomor lot di CoA; (3) setiap angka uji aktual berada di dalam batas toleransi gambar; (4) tanda tangan pengesah mutu pemasok.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: truk bahan baku kimia tiba tanpa CoA nomor batch terbaru; petugas gudang menaruh barang di area karantina kuning dan dilarang membongkar ke tangki utama sebelum CoA tervalidasi. Latihan: sebutkan perbedaan bukti hukum teknis antara CoC dan CoA.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas dokumen ekspor-impor bea cukai (packing list, bill of lading).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi langkah pertama prosedur inspeksi penerimaan di Bab 8. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetujui CoA bertuliskan kata generik 'OK' atau 'PASS' tanpa mencantumkan angka hasil uji aktual pada parameter kritis.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 4: Pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</h2></summary>
+<summary><h2>Bab 4: Metrik Kinerja Pemasok: PPM, OTD, dan Supplier Scorecard</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4); Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah; Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok incoming inspection (sampling ANSI/ASQ Z1.4) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah incoming inspection (sampling ANSI/ASQ Z1.4), dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cpk sama dengan Cp hanya bila proses terpusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) yang memuat incoming inspection (sampling ANSI/ASQ Z1.4): diketahui dan ditanyakan ditulis lebih dulu, pakem proses capable umumnya Cpk &amp;gt;= 1,33 diterapkan pada incoming inspection (sampling ANSI/ASQ Z1.4) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada incoming inspection (sampling ANSI/ASQ Z1.4) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, incoming inspection (sampling ANSI/ASQ Z1.4) meletakkan bekal bagi seluruh rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas cara menghitung indikator kuantitatif kinerja pemasok secara adil, menganalisis tren bulanan, dan menerjemahkannya ke peringkat scorecard.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>A. Perhitungan PPM (Parts Per Million) dan Aturan Penghitungan Cacat</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur tingkat cacat pemasok dalam skala sejuta unit secara seragam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil incoming inspection (sampling ANSI/ASQ Z1.4) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung PPM bulanan dan membedakan PPM penerima (incoming) dengan PPM lini produksi/pelanggan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Pokok hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4) pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Rumus PPM; penanganan unit yang disortir di gudang vs ditolak penuh; perbedaan cacat unit (<em>defective</em>) vs jumlah ketidaksesuaian (<em>defect</em>); target PPM industri.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah incoming inspection (sampling ANSI/ASQ Z1.4), dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>PPM (Parts Per Million)</em>: jumlah unit cacat yang ditemukan dari setiap satu juta unit yang diterima atau dipasok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Rumus: $\text{PPM} = \left(\frac{\text{Total Unit Cacat}}{\text{Total Unit Diterima}}\right) \times 1.000.000$. Catatan konsistensi: sepakati di SQA apakah satu lot ditolak dihitung berdasarkan sampel cacat atau seluruh isi lot yang dikembalikan (<em>full lot rejection</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) yang memuat incoming inspection (sampling ANSI/ASQ Z1.4): diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada incoming inspection (sampling ANSI/ASQ Z1.4) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada incoming inspection (sampling ANSI/ASQ Z1.4) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dalam sebulan diterima 250.000 unit konektor dan ditemukan 15 unit cacat fungsi → $\text{PPM} = (15 / 250.000) \times 1.000.000 = 60\,\text{PPM}$. Latihan: hitung PPM bila dari 80.000 unit baut terdapat 12 unit berulir rusak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan DPMO Six Sigma multi-peluang cacat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi indikator mutu utama di dalam Supplier Scorecard Subbab D. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada incoming inspection (sampling ANSI/ASQ Z1.4) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (proses capable umumnya Cpk &amp;gt;= 1,33); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencampur cara hitung PPM antar-pemasok sehingga pemasok dengan volume kirim kecil tampak ekstrem hanya karena 1 cacat.</p>
   </details>
 
+
   <details>
-  <summary><h3>C. Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Indikator Ketepatan Pengiriman (OTD) dan Kepatuhan Kuantitas</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur keandalan logistik pemasok agar mutu tidak rusak akibat percepatan produksi darurat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung On-Time Delivery (OTD) dan In-Full Delivery serta memetakan korelasinya terhadap risiko mutu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rumus OTD dan OTIF (<em>On-Time In-Full</em>); jendela toleransi pengiriman (misal $-1$ hingga $0$ hari); risiko mutu dari keterlambatan dan <em>expedited freight</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — 3,4 DPMO setara tingkat sigma enam. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>OTIF</em>: persentase pesanan yang tiba tepat waktu dan tepat jumlah tanpa kekurangan maupun kelebihan di luar toleransi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: Cpk sama dengan Cp hanya bila proses terpusat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Rumus: $\text{OTD}(\%) = \left(\frac{\text{Jumlah Baris PO Tepat Waktu}}{\text{Total Baris PO Jatuh Tempo}}\right) \times 100\%$. Evaluasi juga rasio <em>premium freight</em> akibat kesalahan pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dari 40 jadwal pengiriman bulanan, 36 tiba sesuai tanggal kesepakatan, 2 terlambat 2 hari, dan 2 dikirim kurang jumlahnya → $\text{OTD} = 36/40 = 90\%$. Latihan: hitung OTD jika pengiriman terlalu awal 5 hari dihitung melanggar jendela.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas optimasi rute transportasi atau perhitungan safety stock gudang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi dimensi mutu di tabel scorecard Subbab D. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada incoming inspection (sampling ANSI/ASQ Z1.4), kekeliruan khas pembaca adalah tertukar antara incoming inspection (sampling ANSI/ASQ Z1.4) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membiarkan pemasok mengirim barang lebih awal tanpa izin lalu memaksa area bongkar menumpuk stok tanpa inspeksi.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>C. Tren PPM, Analisis Pareto Pemasok, dan Indikator Responsivitas</h3></summary>
+  <p><strong>Catatan:</strong> Membaca pergerakan kinerja lintas bulan dan memprioritaskan pembinaan pemasok terburuk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil incoming inspection (sampling ANSI/ASQ Z1.4) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun grafik tren PPM 12 bulan serta diagram Pareto kontribusi cacat lintas pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4) pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tren <em>rolling 3-month</em> vs tahunan; Pareto 80/20 pemasok penyumbang cacat terbesar; metrik ketepatan waktu penutupan SCAR/8D (<em>On-Time 8D</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Pareto pemasok</em>: pemeringkatan pemasok dari kontribusi cacat tertinggi ke terendah untuk memfokuskan sumber daya SQE.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah analisis bulanan: (1) rekap seluruh tiket NCR/SCAR per pemasok; (2) urutkan total unit cacat dan biaya sortir; (3) fokuskan kunjungan pembinaan pada 20% pemasok yang menyumbang ~80% masalah mutu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem Cp 0,96 berarti proses belum memenuhi spesifikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dari 45 pemasok aktif, hanya 3 pemasok (pengecoran, pelapisan, dan karet seal) menyumbang 78% dari seluruh kejadian <em>line stop</em> triwulan ini. Latihan: susun urutan prioritas kunjungan dari data 5 pemasok dengan jumlah NCR dan biaya sortir berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas peramalan statistik deret waktu lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem DMAIC: Define, Measure, Analyze, Improve, Control; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menentukan target program pengembangan pemasok di Bab 15–16. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melihat angka rata-rata PPM satu kuartal yang terlihat rendah padahal bulan terakhir sedang melonjak tajam.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>D. Merancang Sistem Bobot Supplier Scorecard yang Objektif</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan metrik mutu, pengiriman, responsivitas, dan komersial ke satu skor bulanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok incoming inspection (sampling ANSI/ASQ Z1.4) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merancang formula bobot <em>supplier scorecard</em> dan ambang peringkat A/B/C/D.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Pokok kegagalan model incoming inspection (sampling ANSI/ASQ Z1.4) pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Komponen bobot umum (Mutu 40–50%, Pengiriman/OTD 25–30%, Responsivitas/8D 15%, Sistem/Audit 10–15%); ambang warna hijau/kuning/merah.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti incoming inspection (sampling ANSI/ASQ Z1.4) sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Supplier Scorecard</em>: kartu rapor kinerja berkala yang menjadi dasar evaluasi bisnis, alokasi volume baru, dan sanksi pembinaan pemasok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur incoming inspection (sampling ANSI/ASQ Z1.4) diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi incoming inspection (sampling ANSI/ASQ Z1.4) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Formula skor komposit: $\text{Skor Total} = \sum_{i} (w_i \times s_i)$ dengan $\sum w_i = 1{,}00$ dan $s_i \in [0, 100]$. Kelas A $\ge 90$ (layak bisnis baru); B $80–89$ (pemantauan); C $70–79$ (wajib rencana perbaikan); D $< 70$ (<em>probation/de-sourcing</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus incoming inspection (sampling ANSI/ASQ Z1.4) dari awal sampai akhir: rumusan soal, penerapan pakem 3,4 DPMO setara tingkat sigma enam pada incoming inspection (sampling ANSI/ASQ Z1.4), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data incoming inspection (sampling ANSI/ASQ Z1.4) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang incoming inspection (sampling ANSI/ASQ Z1.4) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pemasok memperoleh Mutu 80 (bobot 0,45), OTD 95 (0,30), 8D 90 (0,15), Audit 85 (0,10) → $36 + 28{,}5 + 13{,}5 + 8{,}5 = 86{,}5$ (Kelas B). Latihan: hitung skor total jika mutu turun menjadi 50 akibat satu <em>line stop</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rumus evaluasi harga pembelian oleh departemen finansial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil incoming inspection (sampling ANSI/ASQ Z1.4) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi input utama tinjauan bisnis triwulanan (QBR) di Subbab E. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah formula bobot penilaian di tengah tahun tanpa pemberitahuan resmi kepada pemasok.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>E. Tinjauan Kinerja Triwulanan (QBR) dan Umpan Balik Tertulis</h3></summary>
+  <p><strong>Catatan:</strong> Mengkomunikasikan hasil scorecard secara transparan dan mengubah data menjadi komitmen perbaikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Pada akhir subbab, pembaca sanggup membedakan incoming inspection (sampling ANSI/ASQ Z1.4) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-
+  <p>Pembaca mampu menyelenggarakan rapat evaluasi pemasok (QBR) yang menghasilkan rencana aksi terukur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4) dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Agenda QBR 60 menit; penyajian tren 3 bulan vs target; tinjauan SCAR terbuka; kesepakatan batas waktu dan penanggung jawab; konsekuensi alokasi volume (<em>new business hold</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cpk sama dengan Cp hanya bila proses terpusat. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>QBR (Quarterly Business Review)</em>: pertemuan formal pembeli dan pemasok untuk meninjau scorecard, risiko rantai pasok, dan strategi perbaikan bersama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Struktur risalah QBR: catat setiap indikator merah, akar masalah yang disepakati, aksi korektif spesifik, tanggal jatuh tempo, dan kriteria verifikasi penutupan pada pertemuan berikutnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pemasok Kelas C mendapat peringatan tertulis <em>New Business Hold</em> selama 90 hari sampai PPM turun di bawah 100 PPM dan dua SCAR lama tertutup efektif. Latihan: susun agenda QBR untuk pemasok strategis yang skor mutunya turun dua kuartal beruntun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teknik negosiasi harga kontrak tahunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem 3,4 DPMO setara tingkat sigma enam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup blok tata kelola metrik sebelum masuk ke APQP di Bab 5. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengirim PDF scorecard lewat email tanpa diskusi tindak lanjut sehingga angka merah berulang tanpa tindakan nyata.</p>
   </details>
 
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil incoming inspection (sampling ANSI/ASQ Z1.4) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4) dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan quality agreement dan spesifikasi". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pendalaman: incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem Cpk sama dengan Cp hanya bila proses terpusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 5: Contoh penerapan gagasan quality agreement dan spesifikasi</h2></summary>
+<summary><h2>Bab 5: Perencanaan Mutu Produk Lanjutan (APQP Edisi ke-3, 2024)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian quality agreement dan spesifikasi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar quality agreement dan spesifikasi; Bukti, data, dan contoh pendukung quality agreement dan spesifikasi; Penerapan quality agreement dan spesifikasi pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan quality agreement dan spesifikasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian quality agreement dan spesifikasi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quality agreement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian quality agreement dalam contoh penerapan gagasan quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quality agreement dan spesifikasi dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quality agreement dan spesifikasi bertumpu pada pakem kelompok ini: SIPOC dan CTQ membuka tahap Define. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quality agreement dan spesifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan quality agreement dan spesifikasi diambil kasus yang memuat quality agreement, lalu quality agreement dan spesifikasi dikerjakan mengikuti pakem Cpk sama dengan Cp hanya bila proses terpusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quality agreement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quality agreement dan spesifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan quality agreement dan spesifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, quality agreement dan spesifikasi meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan quality agreement dan spesifikasi dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membedah 5 fase APQP sesuai edisi ke-3 AIAG (efektif Maret 2024) yang memisahkan Control Plan menjadi manual tersendiri.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>A. Pembaruan Utama APQP Edisi ke-3 (Maret 2024)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan evolusi standar APQP terkini dan pemisahan manual Control Plan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil quality agreement dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyebutkan perubahan kunci antara APQP Edisi ke-2 (2008) dan APQP Edisi ke-3 (2024).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan quality agreement dan spesifikasi</li>
-    <li>Pokok hubungan dasar quality agreement pada subbab ini</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pemisahan <em>Control Plan</em> menjadi manual mandiri edisi ke-1; penambahan fokus <em>part traceability</em>; penguatan <em>due diligence</em> risiko; penambahan konsep <em>Safe Launch</em> di tahap produksi awal; kesiapan elektrifikasi dan otomasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quality agreement dan spesifikasi dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>APQP (Advanced Product Quality Planning)</em>: kerangka kerja terstruktur 5 fase untuk memastikan produk baru memenuhi kebutuhan pelanggan tepat waktu dan bebas cacat. <em>Safe Launch</em>: pengendalian tambahan pada masa peluncuran awal produksi massal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quality agreement dan spesifikasi bertumpu pada pakem kelompok ini: Cpk sama dengan Cp hanya bila proses terpusat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quality agreement dan spesifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pemetaan transisi: periksa manual lama perusahaan yang masih merujuk satu buku gabungan APQP/CP 2008; perbarui daftar periksa gerbang (<em>gate review</em>) dan templat <em>Control Plan</em> sesuai rujukan Maret 2024.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan quality agreement dan spesifikasi diambil kasus yang memuat quality agreement, lalu quality agreement dan spesifikasi dikerjakan mengikuti pakem 3,4 DPMO setara tingkat sigma enam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quality agreement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quality agreement dan spesifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada proyek komponen baterai kendaraan listrik baru, pemasok diwajibkan menyertakan rencana <em>Safe Launch</em> selama 90 hari pertama atau 3 batch awal di dalam dokumen <em>Production Control Plan</em>. Latihan: sebutkan 3 perbedaan utama APQP-3 dibanding APQP-2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan quality agreement dan spesifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian quality agreement dan spesifikasi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas isi lengkap setiap halaman manual hak cipta AIAG; merujuk prinsip operasional resmi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian quality agreement dan spesifikasi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan quality agreement dan spesifikasi dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi landasan perencanaan peluncuran di Bab 6 dan pengesahan PPAP di Bab 7. Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada quality agreement dan spesifikasi, kekeliruan khas pembaca adalah tertukar antara quality agreement dan spesifikasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan formulir dan daftar periksa APQP edisi lama ketika kontrak pelanggan secara eksplisit mensyaratkan Edisi ke-3.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung quality agreement dan spesifikasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quality agreement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan quality agreement dan spesifikasi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung quality agreement pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quality agreement dan spesifikasi dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cp 0,96 berarti proses belum memenuhi spesifikasi. Unsur istilah yang menyusunnya (quality agreement; spesifikasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan quality agreement dan spesifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quality agreement dan spesifikasi bertumpu pada pakem kelompok ini: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quality agreement dan spesifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan quality agreement dan spesifikasi diambil kasus yang memuat quality agreement, lalu quality agreement dan spesifikasi dikerjakan mengikuti pakem Cpk sama dengan Cp hanya bila proses terpusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quality agreement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quality agreement dan spesifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan quality agreement dan spesifikasi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar quality agreement dan spesifikasi") dan subbab berikutnya ("Penerapan quality agreement dan spesifikasi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan quality agreement dan spesifikasi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan quality agreement dan spesifikasi dengan pakem DMAIC: Define, Measure, Analyze, Improve, Control; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Penerapan quality agreement dan spesifikasi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Fase 1–2: Perencanaan Program dan Desain Produk</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan suara pelanggan (VoC) menjadi spesifikasi teknis dan DFMEA.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai quality agreement — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memetakan keluaran utama Fase 1 (<em>Plan and Define</em>) dan Fase 2 (<em>Product Design and Development</em>).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan quality agreement dalam contoh penerapan gagasan quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>VoC dan target mutu/biaya/jadwal; <em>Design Goals</em>; <em>DFMEA</em>; <em>Design for Manufacturing (DFM)</em>; daftar awal karakteristik khusus dan BOM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: quality agreement dan spesifikasi dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>DFMEA (Design Failure Mode and Effects Analysis)</em>: analisis sistematis potensi kegagalan desain produk dan dampaknya sebelum cetakan/tooling dibuat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada quality agreement dan spesifikasi bertumpu pada pakem kelompok ini: Cpk sama dengan Cp hanya bila proses terpusat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal quality agreement dan spesifikasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Alur gerbang Fase 1–2: (1) kunci spesifikasi dan target keandalan; (2) tinjau desain bersama pemasok (<em>feasibility commitment</em>); (3) tandatangani <em>Team Feasibility Commitment</em> setelah seluruh risiko geometri kritis terselesaikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan quality agreement dan spesifikasi diambil kasus yang memuat quality agreement, lalu quality agreement dan spesifikasi dikerjakan mengikuti pakem 3,4 DPMO setara tingkat sigma enam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data quality agreement dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga quality agreement dan spesifikasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sudut tajam pada desain dinding tipis rumah plastik dideteksi pemasok saat tinjauan DFM dan direvisi menjadi radius $R1{,}5\,\text{mm}$ guna mencegah retak tegangan. Latihan: sebutkan 4 keluaran wajib sebelum menutup gerbang Fase 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan quality agreement dan spesifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung quality agreement dan spesifikasi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan CAD 3D atau simulasi elemen hingga FEA.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan quality agreement dan spesifikasi dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi masukan langsung untuk desain proses manufaktur di Subbab C. Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada quality agreement dan spesifikasi, kekeliruan khas pembaca adalah tertukar antara quality agreement dan spesifikasi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menandatangani kelayakan produksi (<em>feasibility</em>) tanpa melibatkan tim produksi dan mutu pemasok.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>C. Fase 3: Desain dan Pengembangan Proses Manufaktur</h3></summary>
+  <p><strong>Catatan:</strong> Merancang alur proses, PFMEA, tata letak lantai produksi, dan standar pengemasan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quality agreement tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memverifikasi keterkaitan berantai antara <em>Process Flow Diagram</em>, <em>PFMEA</em>, dan <em>Control Plan</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan quality agreement dan spesifikasi</li>
-    <li>Pokok kegagalan model quality agreement pada subbab ini</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Diagram alir proses (PFD); PFMEA (referensi AIAG &amp; VDA); standar pengemasan dan transportasi; instruksi kerja operator; spesifikasi alat ukur awal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti quality agreement dan spesifikasi sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Unsur istilah yang menyusunnya (quality agreement; spesifikasi) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan quality agreement dan spesifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Process Flow Diagram (PFD)</em>: peta visual urutan langkah manufaktur, transportasi, penyimpanan, dan inspeksi dari bahan masuk hingga barang kirim.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur quality agreement dan spesifikasi diringkas oleh pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi quality agreement dan spesifikasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan benang merah (<em>linkage rule</em>): setiap nomor langkah proses di PFD harus muncul berurutan di PFMEA dan memiliki metode pengendalian yang cocok di <em>Control Plan</em>; tidak boleh ada langkah inspeksi yatim.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus quality agreement dari awal sampai akhir: rumusan soal, penerapan pakem SIPOC dan CTQ membuka tahap Define pada quality agreement dan spesifikasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data quality agreement yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang quality agreement dan spesifikasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: langkah 040 (Pengelasan Spot) pada PFD harus terhubung ke risiko las kurang penetrasi di PFMEA langkah 040 dan uji pukul/uji kupas berkala di <em>Control Plan</em> langkah 040. Latihan: periksa satu kesenjangan jika proses perlakuan panas ada di PFD tetapi hilang dari PFMEA.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan quality agreement dan spesifikasi. Ruang subbab sebelumnya ("Penerapan quality agreement dan spesifikasi pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan tata letak pabrik secara menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan quality agreement dan spesifikasi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil quality agreement dan spesifikasi sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan fase validasi produk dan proses di Subbab D. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun PFMEA dan Control Plan secara terpisah hanya untuk formalitas dokumen setelah mesin sudah terpasang.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>D. Fase 4–5: Validasi Produk/Proses dan Umpan Balik Berkelanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kesiapan proses sebelum produksi massal dan mengelola pelajaran yang dipetik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok quality agreement tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun daftar periksa validasi Fase 4 (<em>Product and Process Validation</em>) serta tinjauan Fase 5.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait quality agreement dalam contoh penerapan gagasan quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p><em>Significant Production Run</em>; studi MSA dan kapabilitas awal ($P_{pk}$); pengujian validasi produksi; persetujuan PPAP; pengurangan variasi berkelanjutan dan <em>lessons learned</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quality agreement dan spesifikasi, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Istilah penyusunnya — quality agreement; spesifikasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan quality agreement dan spesifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Significant Production Run</em>: uji jalan produksi dengan peralatan, operator, lini, dan siklus waktu produksi massal sesungguhnya (bukan sampel prototipe lab).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quality agreement dan spesifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quality agreement dan spesifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah gerbang Fase 4: (1) lakukan <em>production trial run</em> minimal 1–8 jam sesuai kesepakatan; (2) jalankan MSA dan hitung $P_{pk}$ awal; (3) uji kemasan dengan simulasi pengiriman; (4) serahkan paket PPAP untuk disetujui.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan quality agreement dan spesifikasi yang memuat quality agreement: diketahui dan ditanyakan ditulis lebih dulu, pakem DMAIC: Define, Measure, Analyze, Improve, Control diterapkan pada quality agreement dan spesifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quality agreement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quality agreement dan spesifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 300 unit pertama dari cetakan produksi akhir diuji dimensinya, menghasilkan $P_{pk} = 1{,}72$ pada dimensi SC sebelum gerbang peluncuran dibuka. Latihan: sebutkan 3 alasan sampel prototipe mesin CNC tidak boleh dipakai sebagai dasar PPAP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan quality agreement dan spesifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model quality agreement dan spesifikasi") dan subbab berikutnya ("Sintesis sementara mengenai quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang rumus derivasi statistik MSA atau $P_{pk}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai quality agreement dan spesifikasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjembatani langsung ke manual Control Plan Bab 6 dan paket PPAP Bab 7. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menutup buku APQP pada hari peluncuran tanpa mendokumentasikan <em>lessons learned</em> untuk proyek produk berikutnya.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai quality agreement dan spesifikasi</h3></summary>
-
+  <summary><h3>E. Manajemen Jadwal, Gerbang (Gate Review), dan Risiko Peluncuran</h3></summary>
+  <p><strong>Catatan:</strong> Mengawal keterlambatan proyek pemasok lebih dini dengan indikator status gerbang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan quality agreement dan spesifikasi secara tepat dalam rangkaian contoh penerapan gagasan quality agreement dan spesifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil quality agreement dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memimpin tinjauan status proyek pemasok berbasis sistem lampu merah-kuning-hijau (R-Y-G).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai quality agreement dalam contoh penerapan gagasan quality agreement dan spesifikasi</li>
-    <li>Pokok spesifikasi pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Matriks pemantauan tenggat APQP; kriteria eskalasi status Merah (<em>late/critical risk</em>); rapat status mingguan menjelang SOP (<em>Start of Production</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah quality agreement dan spesifikasi, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — quality agreement; spesifikasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan quality agreement dan spesifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Open Issues List</em>: daftar masalah terbuka beserta penanggung jawab, rencana mitigasi, dan tanggal target penyelesaian yang dipantau di setiap <em>gate review</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks quality agreement dan spesifikasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada quality agreement dan spesifikasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan eskalasi: setiap item kritis yang terlambat $> 7$ hari dari jadwal utama otomatis berstatus Merah dan wajib menampilkan rencana pemulihan (<em>recovery plan</em>) kepada manajemen puncak pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan quality agreement dan spesifikasi yang memuat quality agreement: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada quality agreement dan spesifikasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada quality agreement diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada quality agreement dan spesifikasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pembuatan cetakan baja tertunda 10 hari akibat revisi dimensi; SQE menandai status Merah pada Gerbang 3 dan menuntut jadwal kerja lembur serta uji sementara agar tanggal PPAP tidak meleset. Latihan: susun 4 kategori risiko jadwal yang wajib dipantau di Fase 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan quality agreement dan spesifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait quality agreement dan spesifikasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perangkat lunak manajemen proyek MS Project atau Primavera.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait quality agreement dan spesifikasi" sebagai bekal masuk; tanpa bekal itu, quality agreement dan spesifikasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan quality agreement dan spesifikasi untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem DMAIC: Define, Measure, Analyze, Improve, Control dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan keteraturan eksekusi menuju Bab 6 (Control Plan). Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menunggu sampai seminggu sebelum tanggal pengiriman massal untuk menyadari bahwa alat ukur pemasok belum selesai dikalibrasi.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 6: Batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia</h2></summary>
+<summary><h2>Bab 6: Control Plan Mandiri (Edisi ke-1, 2024) dan Safe Launch</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia; Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah; Penerapan contoh program supplier di industri otomotif Indonesia pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh program supplier di industri otomotif Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh program supplier di industri otomotif Indonesia dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh program supplier di industri otomotif Indonesia, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Unsur istilah yang menyusunnya (contoh program supplier di industri otomotif Indonesia) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh program supplier di industri otomotif Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia yang memuat contoh program supplier di industri otomotif Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada contoh program supplier di industri otomotif Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh program supplier di industri otomotif Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh program supplier di industri otomotif Indonesia meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem DMAIC: Define, Measure, Analyze, Improve, Control dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menjelaskan struktur Control Plan mandiri terbaru AIAG (2024), keterkaitan dengan PFMEA, serta penerapan Safe Launch untuk menekan cacat awal.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>A. Tiga Tahap Control Plan: Prototype, Pre-Launch, dan Production</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kedalaman dan frekuensi pemeriksaan sesuai kematangan proses.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh program supplier di industri otomotif Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan isi dan fungsi <em>Prototype</em>, <em>Pre-Launch</em>, dan <em>Production Control Plan</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia</li>
-    <li>Pokok hubungan dasar contoh program supplier di industri otomotif Indonesia pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kapan masing-masing tahap digunakan; peningkatan ukuran sampel dan frekuensi saat <em>Pre-Launch</em>; transisi terkendali menuju <em>Production Control Plan</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh program supplier di industri otomotif Indonesia, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Unsur istilah yang menyusunnya (contoh program supplier di industri otomotif Indonesia) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Control Plan</em>: dokumen ringkas terstruktur yang merangkum metode pengendalian karakteristik produk dan proses beserta rencana reaksi saat terjadi penyimpangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cpk sama dengan Cp hanya bila proses terpusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh program supplier di industri otomotif Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Progres frekuensi: <em>Prototype</em> (inspeksi 100% sesuai gambar) → <em>Pre-Launch</em> (frekuensi tinggi/100% tambahan di area rawan) → <em>Production</em> (frekuensi stabil berbasis bukti kapabilitas SPC/sampling).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia yang memuat contoh program supplier di industri otomotif Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem proses capable umumnya Cpk &amp;gt;= 1,33 diterapkan pada contoh program supplier di industri otomotif Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh program supplier di industri otomotif Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dimensi jarak lubang pada <em>Pre-Launch</em> diukur 100% pada 500 unit awal; setelah stabil 30 hari tanpa cacat, diturunkan ke 5 unit setiap 2 jam pada <em>Production Control Plan</em>. Latihan: tentukan dokumen Control Plan yang berlaku untuk uji coba cetakan pertama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penulisan instruksi kerja operator (SOP/WIS) secara visual rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi pemahaman APQP-3 Bab 5 sebelum masuk paket PPAP Bab 7. Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh program supplier di industri otomotif Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cpk sama dengan Cp hanya bila proses terpusat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai dokumen <em>Production Control Plan</em> secara prematur sebelum validasi <em>Pre-Launch</em> tuntas.</p>
   </details>
 
+
   <details>
-  <summary><h3>C. Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Anatomi Kolom Control Plan dan Rencana Reaksi yang Operasional</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan operator lantai produksi tahu persis apa yang harus dilakukan ketika hasil ukur keluar batas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia.</p>
-
+  <p>Pembaca mampu menyusun kolom metode pengendalian dan <em>Reaction Plan</em> yang spesifik dan bebas kata kabur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Nomor proses; nama mesin/alat; karakteristik produk/proses & simbol SC/CC; spesifikasi toleransi; teknik evaluasi/alat ukur; ukuran sampel & frekuensi; metode kontrol; rencana reaksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh program supplier di industri otomotif Indonesia sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Istilah penyusunnya — contoh program supplier di industri otomotif Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Reaction Plan</em>: instruksi tindakan korektif segera (hentikan mesin, tahan produk sejak cek terakhir yang baik, lapor supervisor) saat terjadi penyimpangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh program supplier di industri otomotif Indonesia diringkas oleh pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh program supplier di industri otomotif Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji kualitas Reaction Plan: larang kalimat kabur seperti 'lapor bos' atau 'perbaiki'. Gunakan pola aksi 3 langkah: (1) Hentikan/sesuaikan proses; (2) Karantina seluruh unit sejak pemeriksaan baik terakhir; (3) Eskalasi ke penanggung jawab dan verifikasi ulang sebelum jalan kembali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh program supplier di industri otomotif Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada contoh program supplier di industri otomotif Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh program supplier di industri otomotif Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh program supplier di industri otomotif Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jika tekanan injeksi keluar dari $85 \pm 5\,\text{bar}$, operator menghentikan siklus otomatis, memisahkan seluruh shot sejak pengecekan 1 jam sebelumnya ke kotak merah, dan memanggil teknisi proses. Latihan: perbaiki rencana reaksi kabur 'atur ulang mesin jika dimensi salah'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia") dan subbab berikutnya ("Penerapan contoh program supplier di industri otomotif Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan manual hak cipta AIAG Control Plan 1st Edition secara utuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan contoh program supplier di industri otomotif Indonesia pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh program supplier di industri otomotif Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Menjadi acuan langsung saat audit proses di lantai produksi pemasok (Bab 15). Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh program supplier di industri otomotif Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem DMAIC: Define, Measure, Analyze, Improve, Control, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menuliskan alat ukur generik 'alat ukur standar' alih-alih nama dan resolusi spesifik seperti 'mikrometer digital 0,001 mm'.</p>
   </details>
 
+
   <details>
-  <summary><h3>D. Penerapan contoh program supplier di industri otomotif Indonesia pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Mengendalikan Parameter Proses (Input) bukan Hanya Dimensi (Output)</h3></summary>
+  <p><strong>Catatan:</strong> Mendorong kontrol preventif pada variabel proses yang memicu cacat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh program supplier di industri otomotif Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan karakteristik produk (Y) dengan karakteristik proses (X) di dalam <em>Control Plan</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan contoh program supplier di industri otomotif Indonesia pada kasus nyata dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Parameter input kritis (suhu, tekanan, kecepatan, waktu tahan, torsi, arus las); hubungan sebab-akibat $Y = f(X)$; keunggulan pencegahan real-time.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh program supplier di industri otomotif Indonesia dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Unsur istilah yang menyusunnya (contoh program supplier di industri otomotif Indonesia) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Process characteristic</em>: variabel operasi mesin/proses yang dapat dikendalikan langsung untuk menjamin karakteristik produk akhir tetap di dalam toleransi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh program supplier di industri otomotif Indonesia bertumpu pada pakem kelompok ini: proses capable umumnya Cpk &amp;gt;= 1,33. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh program supplier di industri otomotif Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan keseimbangan: untuk setiap karakteristik produk kritis (misal kekuatan las), wajib cantumkan minimal satu parameter proses pengendali utamanya (misal arus las, durasi siklus, dan tekanan elektroda).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia diambil kasus yang memuat contoh program supplier di industri otomotif Indonesia, lalu contoh program supplier di industri otomotif Indonesia dikerjakan mengikuti pakem 3,4 DPMO setara tingkat sigma enam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh program supplier di industri otomotif Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh program supplier di industri otomotif Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada pengecoran tekan aluminium, suhu logam cair ($680 \pm 10\,^\circ\text{C}$) dan waktu pendinginan dikendalikan per siklus agar porositas produk tidak terjadi. Latihan: sebutkan 2 parameter proses pengendali untuk proses pelapisan cat oven.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan PID controller atau otomasi PLC mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia dengan pakem Cpk sama dengan Cp hanya bila proses terpusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat efektivitas PFMEA dan audit proses Bab 15. Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh program supplier di industri otomotif Indonesia, kekeliruan khas pembaca adalah tertukar antara contoh program supplier di industri otomotif Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengisi Control Plan hanya dengan daftar dimensi barang jadi tanpa mengendalikan suhu, tekanan, atau waktu proses pembuatnya.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>D. Implementasi Safe Launch pada Masa Awal Produksi Massal</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi pelanggan dari lonjakan cacat pada fase transisi peluncuran (ramp-up).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia.</p>
-
+  <p>Pembaca mampu merancang kriteria masuk, inspeksi tambahan, dan kriteria keluar (<em>exit criteria</em>) program <em>Safe Launch</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Latar belakang penambahan <em>Safe Launch</em> di APQP-3; inspeksi penyaringan berlapis (GP-12 / Early Production Containment); lokasi stasiun inspeksi terpisah; kriteria keluar kuantitatif.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh program supplier di industri otomotif Indonesia sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (contoh program supplier di industri otomotif Indonesia) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Safe Launch</em>: mekanisme pemeriksaan perlindungan tambahan sementara (misal 100% visual/dimensi kritis) selama volume awal produksi untuk menangkap cacat tak terduga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh program supplier di industri otomotif Indonesia diringkas oleh pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh program supplier di industri otomotif Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan keluar (<em>Exit Criteria</em>): pemasok baru boleh menghentikan <em>Safe Launch</em> setelah memenuhi durasi minimum (misal 30 hari atau 3 batch pengiriman) dengan **0 cacat kritis** dan izin tertulis dari SQE pelanggan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh program supplier di industri otomotif Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem SIPOC dan CTQ membuka tahap Define pada contoh program supplier di industri otomotif Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh program supplier di industri otomotif Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh program supplier di industri otomotif Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pemasok bumper plastik menjalankan stasiun <em>Safe Launch</em> terpisah di akhir lini dengan pengecekan celah klip dan warna selama 1.500 unit pertama; 4 cacat awal tertangkap sebelum terkirim ke OEM. Latihan: susun 3 syarat tertulis untuk mengakhiri <em>Safe Launch</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan contoh program supplier di industri otomotif Indonesia pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas negosiasi biaya tenaga kerja tambahan inspeksi awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan contoh program supplier di industri otomotif Indonesia pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem 3,4 DPMO setara tingkat sigma enam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh program supplier di industri otomotif Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan gerbang produksi baru dengan inspeksi penerimaan awal di Bab 8. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan program <em>Safe Launch</em> otomatis setelah 30 hari kalender meskipun masih ditemukan cacat pada minggu keempat.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>E. Audit Kepatuhan Control Plan dan Pemutakhiran Berbasis Data</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan dokumen di kantor sama persis dengan praktik operator di lantai pabrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia.</p>
-
+  <p>Pembaca mampu melakukan <em>layered audit</em> kecocokan <em>Control Plan</em> terhadap praktik aktual serta memicu revisi pasca-keluhan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pemicu revisi Control Plan (pasca-8D/SCAR, perubahan 4M, temuan audit); verifikasi alat ukur di stasiun kerja; keterlibatan operator.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh program supplier di industri otomotif Indonesia, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Living document</em>: dokumen yang wajib diperbarui setiap kali terjadi perubahan proses, bahan baku, atau ditemukannya modus kegagalan baru.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh program supplier di industri otomotif Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah audit cepat: (1) bawa <em>Control Plan</em> terbaru ke mesin; (2) cocokkan nomor revisi dengan instruksi kerja terpasang; (3) amati apakah operator benar-benar mengukur dengan alat dan frekuensi sesuai tabel; (4) cek catatan hasil pengukuran 3 shift terakhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia yang memuat contoh program supplier di industri otomotif Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem DMAIC: Define, Measure, Analyze, Improve, Control diterapkan pada contoh program supplier di industri otomotif Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh program supplier di industri otomotif Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: setelah ditemukan cacat goresan akibat keranjang kotor, Control Plan diperbarui untuk menambahkan pemeriksaan kebersihan keranjang setiap awal shift. Latihan: sebutkan 3 kejadian yang wajib memicu pembaruan Control Plan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas audit sistem mutu ISO 9001 menyeluruh (milik Buku 59).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang contoh program supplier di industri otomotif Indonesia untuk dipakai pada bab berikutnya, "Manajemen mutu pemasok: penilaian dan pengembangan supplier". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem 3,4 DPMO setara tingkat sigma enam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup bab perencanaan kontrol sebelum menyusun berkas pengesahan PPAP di Bab 7. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan Control Plan rapi di lemari manajer mutu sehingga operator tidak pernah mengetahui adanya pembaruan frekuensi inspeksi.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 7: Manajemen mutu pemasok: penilaian dan pengembangan supplier</h2></summary>
+<summary><h2>Bab 7: Production Part Approval Process (PPAP Edisi ke-4)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier; Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier; Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier; Sejarah singkat pemahaman tentang manajemen mutu pemasok: penilaian dan pengembangan supplier. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan manajemen mutu pemasok: penilaian dan pengembangan supplier sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian manajemen mutu pemasok: penilaian dan pengembangan supplier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen mutu pemasok: penilaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung manajemen mutu pemasok: penilaian pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — manajemen mutu pemasok: penilaian; pengembangan supplier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manajemen mutu pemasok: penilaian dan pengembangan supplier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem SIPOC dan CTQ membuka tahap Define diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, manajemen mutu pemasok: penilaian dan pengembangan supplier meletakkan bekal bagi seluruh rangkaian manajemen mutu pemasok: penilaian dan pengembangan supplier. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memandu penyiapan, peninjauan, dan persetujuan dokumen PPAP sebagai bukti kontraktual bahwa pemasok mampu memproduksi komponen sesuai spesifikasi.</p>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>A. Tujuan PPAP dan Lima Level Pengajuan (Level 1–5)</h3></summary>
+  <p><strong>Catatan:</strong> Memilih tingkat kedalaman bukti pengajuan PPAP sesuai risiko komponen dan kebutuhan pelanggan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian manajemen mutu pemasok: penilaian dan pengembangan supplier. Pada akhir subbab, pembaca sanggup membedakan manajemen mutu pemasok: penilaian dari pengembangan supplier dan memilih pendekatan yang tepat untuk masing-masing di dalam manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-
+  <p>Pembaca mampu menjelaskan perbedaan isi kewajiban pengajuan antara PPAP Level 1 hingga Level 5.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok kegagalan model manajemen mutu pemasok: penilaian pada subbab ini</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kontrak teknis PPAP; default **Level 3** di industri otomotif; kapan Level 1 (PSW saja) atau Level 4–5 digunakan; kewajiban menyimpan 18 elemen di lokasi pemasok.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (manajemen mutu pemasok: penilaian; pengembangan supplier) diurai lebih dulu, sebab kekeliruan pada manajemen mutu pemasok: penilaian dan pengembangan supplier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>PPAP (Production Part Approval Process)</em>: proses standar AIAG untuk memastikan seluruh persyaratan gambar teknik dan spesifikasi pelanggan dipahami dan mampu dipenuhi secara konsisten pada laju produksi aktual.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ringkasan level: Level 1 = PSW saja; Level 2 = PSW + sampel & data pendukung terbatas; **Level 3** = PSW + sampel + paket data lengkap (default); Level 4 = sesuai ketetapan pelanggan; Level 5 = lengkap + tinjauan langsung di lokasi pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem DMAIC: Define, Measure, Analyze, Improve, Control diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: komponen braket suspensi baru diajukan pada PPAP Level 3, sedangkan perubahan alamat email penanggung jawab cukup PSW atau konfirmasi administratif. Latihan: tentukan level pengajuan untuk komponen plastik baru berkode keselamatan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan manual hak cipta AIAG PPAP 4th Edition.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi muara seluruh aktivitas APQP Bab 5 dan Control Plan Bab 6. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pengajuan PPAP Level 1 membebaskan pemasok dari kewajiban menyusun dan menyimpan 18 elemen PPAP di pabriknya.</p>
   </details>
+
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>B. Membedah 18 Elemen Inti Paket PPAP</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi fungsi setiap elemen dari catatan desain hingga Part Submission Warrant (PSW).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian manajemen mutu pemasok: penilaian dan pengembangan supplier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen mutu pemasok: penilaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa kelengkapan 18 elemen PPAP Level 3 tanpa melewatkan bukti teknis krusial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pengelompokan 18 elemen: Desain & Rekayasa (1–3, 4); Risiko & Kontrol (5–7); Pengukuran & Kemampuan (8–11); Laboratorium & Material (12–14); Dokumentasi Akhir & Sampel (15–18).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen mutu pemasok: penilaian dan pengembangan supplier sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — manajemen mutu pemasok: penilaian; pengembangan supplier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manajemen mutu pemasok: penilaian dan pengembangan supplier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>PSW (Part Submission Warrant)</em>: dokumen ringkasan resmi yang ditandatangani pemasok dan disetujui pelanggan sebagai akta persetujuan produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen mutu pemasok: penilaian dan pengembangan supplier diringkas oleh pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen mutu pemasok: penilaian dan pengembangan supplier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutan cek cepat SQE: (1) pastikan tanda tangan dan bobot aktual komponen di PSW; (2) cocokkan nomor revisi gambar (Elemen 1) dengan laporan dimensi balon (Elemen 9); (3) cek konsistensi PFD–PFMEA–Control Plan (5–7); (4) verifikasi MSA (8) dan $P_{pk}$ (11).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen mutu pemasok: penilaian dari awal sampai akhir: rumusan soal, penerapan pakem DMAIC: Define, Measure, Analyze, Improve, Control pada manajemen mutu pemasok: penilaian dan pengembangan supplier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen mutu pemasok: penilaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen mutu pemasok: penilaian dan pengembangan supplier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: paket PPAP ditolak karena nomor revisi gambar di PSW tertulis Rev.C sementara laporan hasil ukur dimensi masih memakai Rev.B. Latihan: kelompokkan elemen PPAP nomor 8, 9, 10, dan 11 beserta bukti wajibnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Sejarah singkat pemahaman tentang manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas contoh lengkap seluruh formulir kosong 18 elemen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SIPOC dan CTQ membuka tahap Define; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen mutu pemasok: penilaian dan pengembangan supplier sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat kompetensi peninjauan dokumen mutu sebelum rilis produksi massal. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetujui PPAP berdasarkan kelengkapan jumlah tab folder saja tanpa memverifikasi kesesuaian angka hasil uji di dalamnya.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>C. Laporan Dimensi Penuh (Ballooned Drawing) dan Bukti Material</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi setiap dimensi gambar teknik tanpa terkecuali pada sampel PPAP.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian manajemen mutu pemasok: penilaian dan pengembangan supplier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen mutu pemasok: penilaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa kesesuaian <em>ballooned drawing</em> terhadap tabel hasil ukur dimensi dan uji material.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang manajemen mutu pemasok: penilaian dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penomoran balon semua dimensi dan catatan gambar; pelaporan hasil aktual untuk multi-cavity (misal 4 rongga cetakan); uji material (komposisi, kekerasan, kekuatan tarik) dan uji kinerja.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen mutu pemasok: penilaian dan pengembangan supplier sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (manajemen mutu pemasok: penilaian; pengembangan supplier) diurai lebih dulu, sebab kekeliruan pada manajemen mutu pemasok: penilaian dan pengembangan supplier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Ballooned drawing</em>: salinan gambar teknik yang setiap dimensi, toleransi, dan catatannya diberi nomor urut lingkaran guna ditautkan 1-ke-1 ke tabel inspeksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen mutu pemasok: penilaian dan pengembangan supplier diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen mutu pemasok: penilaian dan pengembangan supplier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan multi-cavity: untuk cetakan injeksi/die casting multi-rongga, wajib ukur dan laporkan hasil dimensi dari **setiap rongga secara terpisah** (bukan dicampur dalam satu kolom rata-rata).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen mutu pemasok: penilaian dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada manajemen mutu pemasok: penilaian dan pengembangan supplier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen mutu pemasok: penilaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen mutu pemasok: penilaian dan pengembangan supplier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cetakan 4-cavity dilaporkan memiliki dimensi rata-rata $20{,}01\,\text{mm}$, tetapi pemeriksaan per rongga mengungkap rongga #3 menyimpang ke $20{,}18\,\text{mm}$ (di luar toleransi $20{,}00 \pm 0{,}10\,\text{mm}$). Latihan: sebutkan 3 informasi wajib di kepala tabel hasil dimensi PPAP.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penggunaan mesin CMM secara teknis (milik rumpun Metrologi).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem 3,4 DPMO setara tingkat sigma enam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen mutu pemasok: penilaian dan pengembangan supplier sebagai bahan mentahnya.</p>
-
+  <p>Memverifikasi keakuratan dimensi dasar sebelum menilai kapabilitas proses di Subbab D. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur hanya dimensi bertanda toleransi ketat sambil melewatkan dimensi referensi, sudut, dan catatan perlakuan permukaan.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>D. Verifikasi Awal MSA dan Kapabilitas Proses Awal ($P_{pk}$)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan sistem ukur pemasok layak dan prosesnya sanggup memenuhi toleransi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian manajemen mutu pemasok: penilaian dan pengembangan supplier. Pada akhir subbab, pembaca sanggup membedakan manajemen mutu pemasok: penilaian dari pengembangan supplier dan memilih pendekatan yang tepat untuk masing-masing di dalam manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-
+  <p>Pembaca mampu menafsirkan ambang persetujuan Gage R&amp;R dan indeks kapabilitas awal $P_{pk}$ pada dokumen PPAP.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Ambang penerimaan %GRR ($< 10\%$ baik, $10–30\%$ kondisional, $> 30\%$ ditolak); kriteria awal $P_{pk} \ge 1{,}67$ untuk karakteristik khusus dan tindakan bila $1{,}33 \le P_{pk} < 1{,}67$.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Unsur istilah yang menyusunnya (manajemen mutu pemasok: penilaian; pengembangan supplier) diurai lebih dulu, sebab kekeliruan pada manajemen mutu pemasok: penilaian dan pengembangan supplier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Initial Process Study ($P_{pk}$)</em>: evaluasi kapabilitas jangka pendek pada sampel uji produksi awal (biasanya 100 unit atau minimal 25 subgrup) untuk memastikan variasi awal terkendali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cpk sama dengan Cp hanya bila proses terpusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Keputusan PPAP berbasis $P_{pk}$: jika $P_{pk} \ge 1{,}67$ → lulus; jika $1{,}33 \le P_{pk} < 1{,}67$ → dapat disetujui sementara dengan catatan peningkatan inspeksi/rencana aksi; jika $P_{pk} < 1{,}33$ → tidak memenuhi syarat, wajib perbaikan proses dan inspeksi 100%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cp 0,96 berarti proses belum memenuhi spesifikasi diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: diameter poros SC menunjukkan $P_{pk} = 1{,}18$ karena penyetelan pahat belum terpusat; SQE menolak rilis penuh dan mewajibkan 100% sortir otomatis sampai proses terpusat mencapai $P_{pk} \ge 1{,}67$. Latihan: tentukan keputusan untuk proses dengan %GRR = 18% dan $P_{pk} = 1{,}82$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan rumus ANOVA Gage R&amp;R (milik buku MSA di rumpun ini).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal manajemen mutu pemasok: penilaian dan pengembangan supplier untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem 3,4 DPMO setara tingkat sigma enam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan gerbang PPAP dengan keputusan pelepasan produksi massal di Subbab E. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima laporan $P_{pk}$ yang dihitung dari hanya 10 buah sampel buatan tangan tanpa uji normalitas atau stabilitas.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Keputusan Status PPAP: Approved, Interim Approval, dan Rejected</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola persetujuan akhir serta batasan waktu persetujuan sementara.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih status keputusan PSW yang tepat dan mengendalikan risiko <em>Interim Approval</em>.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kriteria <em>Full Approval</em>; syarat ketat <em>Interim Approval</em> (alasan terdokumentasi, batas waktu/kuantitas, rencana <em>containment</em>); pemicu <em>Rejected</em> dan resubmisi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Interim Approval</em>: izin pengiriman terbatas dalam jumlah dan/atau waktu tertentu bagi komponen yang memiliki ketidaksesuaian minor non-keselamatan sambil menunggu perbaikan final.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kendali Interim: cantumkan tanggal kedaluwarsa jelas (misal 60 hari) dan jumlah maksimum unit; aktifkan inspeksi tambahan 100% atas biaya pemasok; blokir otomatis penerimaan barang bila masa berlaku habis tanpa persetujuan perpanjangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: warna tekstur plastik sedikit berbeda dari master warna akibat pigmen sementara; diberikan <em>Interim Approval</em> untuk 1.000 unit pertama dengan syarat pengiriman berikutnya memakai master pigmen final. Latihan: sebutkan 3 risiko jika <em>Interim Approval</em> dibiarkan tanpa tanggal kedaluwarsa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas hukum kontrak penerimaan barang secara perdata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok perencanaan pemasok sebelum masuk ke eksekusi Incoming Inspection di Bab 8. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan komponen berjalan bertahun-tahun dengan status <em>Interim Approval</em> karena lupa menagih penutupan tindakan perbaikan.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 8: Besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</h2></summary>
+<summary><h2>Bab 8: Dasar-Dasar Incoming Inspection dan Pengambilan Sampel Acak</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier; Mekanisme manajemen mutu pemasok: penilaian dan pengembangan supplier langkah demi langkah; Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier; Penerapan manajemen mutu pemasok: penilaian dan pengembangan supplier pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membuka blok operasional pemeriksaan barang datang dengan menekankan representativitas sampel, alur kerja gudang penerima, dan penggolongan cacat.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>A. Alur Kerja Fisik dan Area Karantina di Gudang Penerimaan</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah barang belum terinspeksi tercampur ke lini produksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Pada akhir subbab, pembaca sanggup membedakan manajemen mutu pemasok: penilaian dari pengembangan supplier dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-
+  <p>Pembaca mampu merancang alur pergerakan fisik barang masuk menggunakan status zona merah-kuning-hijau.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok hubungan dasar manajemen mutu pemasok: penilaian pada subbab ini</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Penerimaan & pemeriksaan dokumen (PO, surat jalan, CoA); zona karantina menunggu inspeksi (kuning); zona lulus siap pakai (hijau); zona tolak/NCR (merah).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: manajemen mutu pemasok: penilaian dan pengembangan supplier dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — manajemen mutu pemasok: penilaian; pengembangan supplier — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Receiving hold / Quarantine</em>: pemisahan fisik dan sistem terhadap lot barang datang agar tidak dapat diambil operator produksi sebelum dirilis resmi oleh IQC.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada manajemen mutu pemasok: penilaian dan pengembangan supplier bertumpu pada pakem kelompok ini: proses capable umumnya Cpk &amp;gt;= 1,33. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal manajemen mutu pemasok: penilaian dan pengembangan supplier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur 5 langkah: (1) periksa kemasan luar & segel kendaraan; (2) cocokkan PO/CoA/nomor lot; (3) tempel label 'HOLD — MENUNGGU INSPEKSI' dan letakkan di zona kuning; (4) ambil sampel & uji; (5) ubah label menjadi 'OK' (zona hijau) atau 'REJECT' (zona merah).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier diambil kasus yang memuat manajemen mutu pemasok: penilaian, lalu manajemen mutu pemasok: penilaian dan pengembangan supplier dikerjakan mengikuti pakem 3,4 DPMO setara tingkat sigma enam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data manajemen mutu pemasok: penilaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga manajemen mutu pemasok: penilaian dan pengembangan supplier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 2 palet lembaran baja datang tanpa stiker status dan langsung diambil operator stamping karena stok menipis, mengakibatkan 800 panel retak. Latihan: buat tata letak zona hijau/kuning/merah sederhana untuk gudang penerimaan komponen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme manajemen mutu pemasok: penilaian dan pengembangan supplier langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain rak gudang atau manajemen forklift (milik rumpun Sistem Produksi).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, manajemen mutu pemasok: penilaian dan pengembangan supplier meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Ke depan, hasilnya diteruskan ke "Mekanisme manajemen mutu pemasok: penilaian dan pengembangan supplier langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier dengan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi kerangka fisik sebelum menerapkan rencana sampling di Bab 9. Sumber: [S1] Plast Plastics (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada manajemen mutu pemasok: penilaian dan pengembangan supplier, kekeliruan khas pembaca adalah tertukar antara manajemen mutu pemasok: penilaian dan pengembangan supplier, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengandalkan hanya label kuning kertas kecil tanpa mengunci status stok di sistem inventaris (ERP/WMS).</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Mekanisme manajemen mutu pemasok: penilaian dan pengembangan supplier langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Prinsip Pengambilan Sampel Acak yang Representatif</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari bias inspeksi akibat mengambil barang hanya dari bagian paling atas kotak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Pada akhir subbab, pembaca sanggup membedakan manajemen mutu pemasok: penilaian dari pengembangan supplier dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-
+  <p>Pembaca mampu menerapkan metode <em>stratified random sampling</em> pada lot berpalet banyak atau berkotak banyak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme manajemen mutu pemasok: penilaian dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Mengapa sampel bias menggagalkan statistik AQL; cara mengambil sampel merata lintas palet, lapisan atas-tengah-bawah, dan rongga cetakan; larangan <em>convenience sampling</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Unsur istilah yang menyusunnya (manajemen mutu pemasok: penilaian; pengembangan supplier) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Random sampling</em>: metode pemilihan sampel sehingga setiap unit di dalam satu lot memiliki peluang yang sama untuk terpilih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah praktis: jika lot berjumlah 4.000 pcs dalam 20 kotak dan ukuran sampel $n = 200$, ambil tepat $200/20 = 10$ pcs dari **setiap kotak** secara acak dari posisi atas, tengah, dan dasar kotak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cp 0,96 berarti proses belum memenuhi spesifikasi diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: inspektur mengambil 80 sampel seluruhnya dari kotak pertama yang sudah terbuka di tepi pintu palet, sehingga gagal mendeteksi cacat penyok di 10 kotak bagian belakang yang jatuh saat pengiriman. Latihan: rancang rencana pengambilan $n = 125$ unit dari 5 palet @ 10 kotak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pembuktian matematis distribusi hipergeometrik (milik Bidang 01 Statistika).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjamin keabsahan angka keputusan Ac/Re di Bab 9–10. Sumber: [S2] AAR / ANSI Z1.4 (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada manajemen mutu pemasok: penilaian dan pengembangan supplier ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DMAIC: Define, Measure, Analyze, Improve, Control); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengambil sampel hanya dari satu kotak paling mudah dijangkau untuk menghemat waktu bongkar palet.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai manajemen mutu pemasok: penilaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung manajemen mutu pemasok: penilaian pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (manajemen mutu pemasok: penilaian; pengembangan supplier) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cp 0,96 berarti proses belum memenuhi spesifikasi diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab sebelumnya ("Mekanisme manajemen mutu pemasok: penilaian dan pengembangan supplier langkah demi langkah") dan subbab berikutnya ("Penerapan manajemen mutu pemasok: penilaian dan pengembangan supplier pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme manajemen mutu pemasok: penilaian dan pengembangan supplier langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan manajemen mutu pemasok: penilaian dan pengembangan supplier pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem 3,4 DPMO setara tingkat sigma enam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Penerapan manajemen mutu pemasok: penilaian dan pengembangan supplier pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Klasifikasi Cacat: Critical, Major, dan Minor</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan tingkat keparahan ketidaksesuaian agar nilai AQL proporsional terhadap risiko.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok manajemen mutu pemasok: penilaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengelompokkan jenis cacat produk ke dalam kategori Critical, Major, dan Minor dengan nilai AQL yang lazim.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan manajemen mutu pemasok: penilaian dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Definisi Critical (keselamatan/hukum, lazimnya AQL 0 / 0,065), Major (fungsi/perakitan gagal, lazimnya AQL 0,65–1,5), Minor (kosmetik ringan, lazimnya AQL 2,5–4,0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: DMAIC: Define, Measure, Analyze, Improve, Control. Pembaca dikenalkan pada kosakata pokoknya — manajemen mutu pemasok: penilaian; pengembangan supplier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Critical defect</em>: cacat yang berpotensi membahayakan keselamatan pengguna atau melanggar regulasi. <em>Major defect</em>: cacat yang mengurangi fungsi atau kegunaan produk secara berarti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan baku: satu jenis barang dapat memiliki beberapa nilai AQL sekaligus dalam lembar inspeksi (misal Critical: 0, Major: 1,0, Minor: 2,5). Nilai AQL selalu ditentukan berdasarkan kesepakatan gambar/SQA, bukan dipilih sepihak oleh inspektur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada botol kemasan farmasi, serpihan kaca di dalam botol = Critical ($AQL = 0$); ulir tutup dol sehingga bocor = Major ($AQL = 0{,}65$); sedikit goresan label luar = Minor ($AQL = 2{,}5$). Latihan: klasifikasikan 3 cacat pada soket listrik rumah tangga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur uji medis atau regulasi BPOM.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem 3,4 DPMO setara tingkat sigma enam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi input langsung penentuan Ac/Re di tabel ANSI/ASQ Z1.4 Bab 9. Sumber: [S1] Plast Plastics (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada manajemen mutu pemasok: penilaian dan pengembangan supplier ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cp 0,96 berarti proses belum memenuhi spesifikasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggabungkan cacat keselamatan dan cacat gores kosmetik ke dalam satu kolom AQL yang sama.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>D. Inspeksi Atribut versus Inspeksi Variabel di Pos IQC</h3></summary>
+  <p><strong>Catatan:</strong> Memilih metode pengukuran yang tepat antara lulus/gagal cepat dan pembacaan angka kontinu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok manajemen mutu pemasok: penilaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menentukan kapan menggunakan instrumen go/no-go (atribut) vs alat ukur kontinu (variabel).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok kegagalan model manajemen mutu pemasok: penilaian pada subbab ini</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kelebihan/kelemahan inspeksi atribut (cepat, murah, butuh sampel besar) vs inspeksi variabel (sampel kecil, memberi informasi jarak ke batas toleransi).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti manajemen mutu pemasok: penilaian dan pengembangan supplier sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Unsur istilah yang menyusunnya (manajemen mutu pemasok: penilaian; pengembangan supplier) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Attribute inspection</em>: penilaian biner (OK/NG, ada/tidak ada, go/no-go). <em>Variable inspection</em>: pengukuran nilai numerik kontinu pada skala alat ukur (mm, N, $\Omega$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur manajemen mutu pemasok: penilaian dan pengembangan supplier diringkas oleh pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi manajemen mutu pemasok: penilaian dan pengembangan supplier pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Panduan pemilihan: gunakan atribut untuk cacat visual, kelengkapan komponen, dan pengecekan cepat ulir (<em>go/no-go plug gauge</em>); gunakan variabel untuk karakteristik SC/CC yang harus dipantau tren pergeseran rata-rata dan standar deviasinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus manajemen mutu pemasok: penilaian dari awal sampai akhir: rumusan soal, penerapan pakem Cpk sama dengan Cp hanya bila proses terpusat pada manajemen mutu pemasok: penilaian dan pengembangan supplier, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data manajemen mutu pemasok: penilaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang manajemen mutu pemasok: penilaian dan pengembangan supplier dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada lubang poros presisi, pengecekan <em>go/no-go pin gauge</em> cepat memisahkan barang buruk, tetapi pengukuran mikrometer/<em>bore gauge</em> memberi sinyal awal keausan pahat sebelum barang menjadi cacat. Latihan: pilih atribut atau variabel untuk 4 pemeriksaan (warna cat, diameter bantalan, adanya baut pengunci, gaya tarik las).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan manajemen mutu pemasok: penilaian dan pengembangan supplier pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rencana sampling variabel ANSI/ASQ Z1.9 secara rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan manajemen mutu pemasok: penilaian dan pengembangan supplier pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem proses capable umumnya Cpk &amp;gt;= 1,33; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil manajemen mutu pemasok: penilaian dan pengembangan supplier sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan pembahasan detail sistem atribut ANSI/ASQ Z1.4 dan ISO 2859-1 di Bab 9. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah data hasil ukur variabel yang sudah mahal-mahal diukur hanya menjadi tanda centang 'OK' sehingga kehilangan informasi tren.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
+  <summary><h3>E. Standardisasi Instruksi Inspeksi dan Checksheet IQC</h3></summary>
+  <p><strong>Catatan:</strong> Menghilangkan perbedaan persepsi antar-inspektur menggunakan standar visual dan lembar periksa baku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen mutu pemasok: penilaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun <em>Incoming Inspection Standard (IIS)</em> yang mudah diikuti oleh inspektur baru.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Elemen IIS (nomor part, revisi gambar, titik ukur bernomor, alat ukur & resolusi, jumlah sampel/AQL, gambar batas cacat <em>boundary sample</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: manajemen mutu pemasok: penilaian dan pengembangan supplier dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (manajemen mutu pemasok: penilaian; pengembangan supplier) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Boundary sample (limit sample)</em>: contoh fisik atau foto teresah yang menunjukkan batas paling ekstrem yang masih boleh diterima versus mulai ditolak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada manajemen mutu pemasok: penilaian dan pengembangan supplier bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal manajemen mutu pemasok: penilaian dan pengembangan supplier dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Verifikasi kejelasan: uji instruksi pada inspektur baru tanpa penjelasan lisan; jika masih ada pertanyaan 'seberapa dalam goresan dianggap reject', tambahkan foto pembanding ukuran skala milimeter.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier diambil kasus yang memuat manajemen mutu pemasok: penilaian, lalu manajemen mutu pemasok: penilaian dan pengembangan supplier dikerjakan mengikuti pakem 3,4 DPMO setara tingkat sigma enam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data manajemen mutu pemasok: penilaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga manajemen mutu pemasok: penilaian dan pengembangan supplier harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: inspektur shift pagi meloloskan goresan 0,5 mm sedangkan shift malam menolaknya; masalah tuntas setelah <em>limit sample</em> dipasang tepat di atas meja inspeksi dengan pencahayaan standar. Latihan: sebutkan 6 elemen wajib pada satu halaman lembar IIS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalibrasi alat ukur (milik rumpun Metrologi).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup bab fondasi IQC sebelum pendalaman tabel sampling Bab 9. Sumber: [S2] AAR / ANSI Z1.4 (2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan inspektur memeriksa komponen hanya dengan membaca gambar teknik utuh tanpa menandai prioritas titik pemeriksaan.</p>
   </details>
 
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dan pengembangan supplier</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan manajemen mutu pemasok: penilaian dan pengembangan supplier secara tepat dalam rangkaian besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil manajemen mutu pemasok: penilaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam manajemen mutu pemasok: penilaian dalam besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier</li>
-    <li>Pokok pengembangan supplier pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah manajemen mutu pemasok: penilaian dan pengembangan supplier, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Pembaca dikenalkan pada kosakata pokoknya — manajemen mutu pemasok: penilaian; pengembangan supplier — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks manajemen mutu pemasok: penilaian dan pengembangan supplier.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier yang memuat manajemen mutu pemasok: penilaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cp 0,96 berarti proses belum memenuhi spesifikasi diterapkan pada manajemen mutu pemasok: penilaian dan pengembangan supplier baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada manajemen mutu pemasok: penilaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada manajemen mutu pemasok: penilaian dan pengembangan supplier, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait manajemen mutu pemasok: penilaian dan pengembangan supplier" sebagai bekal masuk; tanpa bekal itu, manajemen mutu pemasok: penilaian dan pengembangan supplier kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada manajemen mutu pemasok: penilaian dan pengembangan supplier untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
 </details>
 
+
 <details>
-<summary><h2>Bab 9: Contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia</h2></summary>
+<summary><h2>Bab 9: Sampling Penerimaan: ANSI/ASQ Z1.4 dan ISO 2859-1:2026</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung contoh program supplier di industri otomotif Indonesia; Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia; Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh program supplier di industri otomotif Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian contoh program supplier di industri otomotif Indonesia dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; dimensi hitung terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh program supplier di industri otomotif Indonesia, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh program supplier di industri otomotif Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia yang memuat contoh program supplier di industri otomotif Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem Cp 0,96 berarti proses belum memenuhi spesifikasi diterapkan pada contoh program supplier di industri otomotif Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh program supplier di industri otomotif Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh program supplier di industri otomotif Indonesia meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membedah secara operasional standar sampling penerimaan atribut utama di industri manufaktur beserta perbandingan edisi ISO 2859-1:2026.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>A. Konsep AQL dan Salah Tafsir Probabilitas Lot</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan pemahaman tentang Acceptance Quality Limit agar tidak salah diartikan sebagai batas nol cacat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh program supplier di industri otomotif Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan definisi teknis AQL dan mengapa lot dengan cacat sedikit tetap memiliki probabilitas diterima maupun ditolak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung contoh program supplier di industri otomotif Indonesia pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Definisi resmi AQL sebagai indeks pemilihan skema sampling; sifat probabilistik penerimaan; kurva OC (<em>Operating Characteristic</em>) secara konseptual; risiko produsen ($\alpha$) dan risiko konsumen ($\beta$).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh program supplier di industri otomotif Indonesia dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — proses capable umumnya Cpk &amp;gt;= 1,33. Istilah penyusunnya — contoh program supplier di industri otomotif Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>AQL (Acceptance Quality Limit)</em>: persentase cacat maksimum (atau cacat per 100 unit) yang untuk keperluan pemeriksaan sampling dianggap memuaskan sebagai rata-rata proses.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh program supplier di industri otomotif Indonesia bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh program supplier di industri otomotif Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tujuh langkah standar ANSI/ASQ Z1.4: (1) tentukan AQL; (2) pilih level inspeksi; (3) catat ukuran lot ($N$); (4) cari huruf kode ukuran sampel (Tabel I); (5) pilih jenis rencana (Single/Double/Multiple); (6) baca $n$, $Ac$, $Re$ (Tabel II/III/IV); (7) terapkan <em>switching rules</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia diambil kasus yang memuat contoh program supplier di industri otomotif Indonesia, lalu contoh program supplier di industri otomotif Indonesia dikerjakan mengikuti pakem Cp 0,96 berarti proses belum memenuhi spesifikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh program supplier di industri otomotif Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh program supplier di industri otomotif Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: menetapkan $AQL = 1{,}0$ **tidak berarti** pelanggan mengizinkan 1% cacat pada setiap lot yang diterima, melainkan menentukan skema tabel yang akan menolak sebagian besar lot bila rata-rata proses pemasok memburuk di atas 1%. Latihan: jelaskan mengapa lot kecil bisa lolos meski mengandung 2% cacat pada rencana sampling longgar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penurunan integral distribusi kurva OC secara kalkulus (milik Bidang 01 Statistika).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian contoh program supplier di industri otomotif Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Meluruskan salah kaprah terbesar sebelum membaca tabel sampel di Subbab B–C. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim 'lot ini dijamin 100% bebas cacat karena lulus inspeksi AQL'.</p>
   </details>
+
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>B. Memilih Level Inspeksi: General (G-I, G-II, G-III) dan Special (S-1 s.d. S-4)</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan ukuran sampel terhadap risiko biaya dan sifat destruktif pengujian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia.</p>
-
+  <p>Pembaca mampu memilih level inspeksi yang tepat antara level standar G-II, ketat G-III, dan khusus S-1 s.d. S-4.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Default industri G-II; penggunaan G-I untuk risiko rendah/proses stabil; G-III untuk komponen berisiko tinggi atau pemasok baru; penggunaan S-1 hingga S-4 untuk pengujian merusak (<em>destructive test</em>) atau sangat mahal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh program supplier di industri otomotif Indonesia dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cpk sama dengan Cp hanya bila proses terpusat. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Inspection level</em>: parameter yang menentukan hubungan antara ukuran lot ($N$) dengan ukuran sampel ($n$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh program supplier di industri otomotif Indonesia bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh program supplier di industri otomotif Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Panduan pemilihan cepat: mulai dari G-II kecuali ada ketentuan kontrak lain; gunakan G-III saat peluncuran produk baru atau pemasok bermasalah; gunakan S-2/S-3 khusus untuk uji tarik, uji potong, atau uji kebocoran destruktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia diambil kasus yang memuat contoh program supplier di industri otomotif Indonesia, lalu contoh program supplier di industri otomotif Indonesia dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh program supplier di industri otomotif Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh program supplier di industri otomotif Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pengujian gaya cabut terminal kabel bersifat merusak sampel sehingga dipilih level S-3 ($n = 8$ atau $13$), sedangkan pemeriksaan visual luarnya memakai G-II ($n = 125$ atau $200$). Latihan: pilih level inspeksi untuk pengujian semprot garam (<em>salt spray</em>) yang memakan waktu 96 jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung contoh program supplier di industri otomotif Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas desain eksperimen DOE.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia dengan pakem SIPOC dan CTQ membuka tahap Define; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi langkah awal membaca kode huruf sampel di Subbab C. Sumber: [S2] AAR / ANSI Z1.4 (2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan level khusus S-1 hanya untuk mempercepat pekerjaan gudang pada inspeksi visual non-destruktif komponen penting.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>C. Membaca Rencana Single Sampling (Tabel II-A Normal) dan Panah</h3></summary>
+  <p><strong>Catatan:</strong> Melatih akurasi membaca huruf kode ukuran sampel serta aturan panah atas/bawah di tabel master.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh program supplier di industri otomotif Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menentukan $n$, $Ac$, dan $Re$ secara tepat untuk berbagai kombinasi lot dan AQL termasuk kasus panah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Membaca Tabel I (ukuran lot → huruf kode A–R); membaca Tabel II-A untuk menemukan $n$, angka terima ($Ac$), dan angka tolak ($Re$); arti panah mengarah ke bawah dan ke atas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh program supplier di industri otomotif Indonesia dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (contoh program supplier di industri otomotif Indonesia) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Ac (Acceptance Number)</em>: jumlah maksimum unit cacat dalam sampel untuk meluluskan lot. <em>Re (Rejection Number)</em>: jumlah minimum unit cacat dalam sampel untuk menolak lot.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh program supplier di industri otomotif Indonesia bertumpu pada pakem kelompok ini: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh program supplier di industri otomotif Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan panah: jika pertemuan kode huruf dan kolom AQL menunjukkan panah (↓ atau ↑), ikuti arah panah hingga menemukan pasangan angka $Ac/Re$ pertama, lalu **gunakan ukuran sampel ($n$) dari baris tempat angka $Ac/Re$ tersebut berada** (bukan baris huruf awal).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia diambil kasus yang memuat contoh program supplier di industri otomotif Indonesia, lalu contoh program supplier di industri otomotif Indonesia dikerjakan mengikuti pakem proses capable umumnya Cpk &amp;gt;= 1,33 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh program supplier di industri otomotif Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh program supplier di industri otomotif Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika kode huruf menghasilkan panah ke bawah menuju angka $Ac=0, Re=1$ pada baris berukuran sampel $n=125$, maka inspektur wajib menarik 125 unit sampel (dan jika $n > N$, periksa 100% seluruh lot). Latihan: jelaskan tindakan yang benar saat ukuran sampel hasil panah melebihi ukuran lot.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menyalin ulang seluruh matriks tabel berhak cipta ANSI/ASQ secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia dengan pakem DMAIC: Define, Measure, Analyze, Improve, Control; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar penggunaan <em>switching rules</em> di Bab 10. Sumber: [S2] AAR / ANSI Z1.4 (2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengikuti panah untuk mengambil angka $Ac/Re$ baru tetapi tetap menggunakan angka ukuran sampel ($n$) dari baris lama.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>D. Single, Double, dan Multiple Sampling Plan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan efisiensi inspeksi dan kemudahan operasional ketiga jenis rencana sampling.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia.</p>
-
+  <p>Pembaca mampu membandingkan kapan lebih menguntungkan memakai <em>Single Sampling</em> vs <em>Double Sampling</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Struktur keputusan Single (1 tahap), Double (tahap 1 lalu opsi tahap 2 jika hasil di zona abu-abu), dan Multiple; rata-rata ukuran sampel (ASN) yang lebih rendah pada Double/Multiple vs kerumitan administrasi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh program supplier di industri otomotif Indonesia sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Istilah penyusunnya — contoh program supplier di industri otomotif Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>ASN (Average Sample Number)</em>: rata-rata jumlah unit yang harus diperiksa sebelum keputusan terima/tolak tercapai pada suatu tingkat cacat tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh program supplier di industri otomotif Indonesia diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh program supplier di industri otomotif Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Logika Double Sampling: ambil $n_1$; terima jika cacat $\le Ac_1$; tolak jika cacat $\ge Re_1$; jika $Ac_1 < \text{cacat} < Re_1$, ambil sampel kedua $n_2$ dan putuskan berdasarkan total cacat gabungan terhadap $Ac_2 / Re_2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh program supplier di industri otomotif Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma pada contoh program supplier di industri otomotif Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh program supplier di industri otomotif Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh program supplier di industri otomotif Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada pabrik dengan lot sangat baik (hampir selalu 0 cacat), Double Sampling sering berhenti di sampel pertama $n_1$ yang lebih kecil daripada $n$ Single Sampling sehingga menghemat waktu inspeksi 20–30%. Latihan: sebutkan alasan sebagian besar pabrik padat karya tetap memilih Single Sampling.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kurva ASN matematis rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh program supplier di industri otomotif Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi pilihan rencana sebelum mempelajari aturan perpindahan di Bab 10. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil sampel kedua $n_2$ secara diam-diam saat jumlah cacat tahap pertama sudah mencapai atau melampaui $Re_1$.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>E. Perbandingan ANSI/ASQ Z1.4 vs ISO 2859-1:2026</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tidak terjadi kesalahan substitusi standar ketika kontrak pelanggan menyebut edisi tertentu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh program supplier di industri otomotif Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi persamaan struktural serta kewajiban kehati-hatian edisi antara ANSI/ASQ Z1.4 dan ISO 2859-1:2026.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh program supplier di industri otomotif Indonesia dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Kesamaan prinsip (lot size, inspection level, AQL, normal/tightened/reduced, switching rules); pembaruan ISO 2859-1:2026 termasuk prosedur <em>skip-lot</em> dan panduan strategi sampling; larangan substitusi sepihak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh program supplier di industri otomotif Indonesia sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: DMAIC: Define, Measure, Analyze, Improve, Control. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>ISO 2859-1:2026</em>: edisi terbaru standar internasional skema sampling penerimaan berbasis AQL untuk inspeksi atribut lot demi lot.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh program supplier di industri otomotif Indonesia diringkas oleh pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh program supplier di industri otomotif Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan kepatuhan kontrak: periksa teks gambar, SQA, atau PO. Jika tertulis eksplisit 'ISO 2859-1', rujuk edisi yang berlaku dan jangan otomatis menggantinya dengan tabel ANSI/ASQ Z1.4 tanpa persetujuan tertulis pelanggan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh program supplier di industri otomotif Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem 3,4 DPMO setara tingkat sigma enam pada contoh program supplier di industri otomotif Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh program supplier di industri otomotif Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh program supplier di industri otomotif Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pelanggan Eropa mencantumkan 'ISO 2859-1:2026' sementara prosedur internal pabrik masih mengutip 'MIL-STD-105E (dicabut 1995)'; SQE wajib memperbarui rujukan prosedur dan mengkonfirmasi kesesuaian tabel. Latihan: sebutkan 2 hal yang perlu diperiksa saat meninjau rujukan standar sampling di SQA.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menguraikan perbandingan sel-demi-sel seluruh lampiran berhak cipta ISO 2859-1:2026.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan contoh program supplier di industri otomotif Indonesia untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada PPM dan trend incoming". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SIPOC dan CTQ membuka tahap Define; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh program supplier di industri otomotif Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Menutup bab inti tabel sampling sebelum masuk ke switching rules di Bab 10. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'AQL 1,0' di dokumen PO tanpa mencantumkan standar rujukan (ANSI/ASQ Z1.4 atau ISO 2859-1) dan level inspeksinya.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 10: Parameter penentu dan sensitivitasnya pada PPM dan trend incoming</h2></summary>
+<summary><h2>Bab 10: Aturan Pengalihan (Switching Rules): Normal, Tightened, dan Reduced</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui mekanisme PPM dan trend incoming langkah demi langkah; Bukti, data, dan contoh pendukung PPM dan trend incoming; Batas keabsahan dan kegagalan model PPM dan trend incoming; Pertanyaan terbuka terkait PPM dan trend incoming. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada PPM dan trend incoming sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mekanisme dinamis yang membuat sistem sampling penerimaan bereaksi otomatis terhadap riwayat kualitas pemasok.</p>
 
   <details>
-  <summary><h3>A. Mekanisme PPM dan trend incoming langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Mengapa Switching Rules Wajib dalam Sistem ANSI/ASQ Z1.4</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa tabel sampling saja tanpa aturan pengalihan bukan sistem ANSI/ASQ Z1.4 yang utuh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil trend incoming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan fungsi perlindungan konsumen dan penghematan biaya dari <em>switching rules</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme PPM dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming</li>
-    <li>Pokok trend incoming langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Tiga tingkat keparahan inspeksi: <em>Normal</em> (Tabel II-A), <em>Tightened</em> (Tabel II-B), <em>Reduced</em> (Tabel II-C); mengapa banyak pabrik gagal memanfaatkan <em>switching rules</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPM dan trend incoming dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Switching rules</em>: aturan transisi berbasis riwayat penerimaan/penolakan lot berurutan yang otomatis memperketat atau melonggarkan inspeksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPM dan trend incoming bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPM dan trend incoming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prinsip inti: inspeksi selalu dimulai di tingkat <strong>Normal</strong>; beralih ke <strong>Tightened</strong> saat kualitas memburuk untuk melindungi konsumen; beralih ke <strong>Reduced</strong> saat kualitas terbukti sangat stabil untuk menekan biaya inspeksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada PPM dan trend incoming diambil kasus yang memuat trend incoming, lalu PPM dan trend incoming dikerjakan mengikuti pakem Cp 0,96 berarti proses belum memenuhi spesifikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data trend incoming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPM dan trend incoming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pabrik terus memeriksa pemasok baut yang sudah 50 lot berturut-turut nol cacat dengan ukuran sampel Normal penuh, membuang 3 jam kerja inspeksi per minggu yang seharusnya dapat dialihkan ke inspeksi Reduced. Latihan: jelaskan risiko utama jika pemasok yang gagal 3 lot berurutan tetap diperiksa pada level Normal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perhitungan biaya tenaga kerja IQC secara mendetail.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PPM dan trend incoming meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada PPM dan trend incoming dengan pakem proses capable umumnya Cpk &amp;gt;= 1,33; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melanjutkan langsung prosedur langkah 7 Bab 9. Sumber: [S2] AAR / ANSI Z1.4 (2023).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada PPM dan trend incoming, kekeliruan khas pembaca adalah tertukar antara trend incoming dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan satu tabel Normal (II-A) statis sepanjang tahun tanpa mencatat riwayat lot untuk memicu perubahan status.</p>
   </details>
+
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung PPM dan trend incoming</h3></summary>
-
+  <summary><h3>B. Normal ke Tightened dan Penghentian Inspeksi (Discontinuation)</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi lini produksi dari rangkaian lot berkualitas buruk yang dikirim pemasok.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Pada akhir subbab, pembaca sanggup membedakan trend incoming dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming.</p>
-
+  <p>Pembaca mampu menerapkan aturan perpindahan Normal → Tightened dan aturan penghentian penerimaan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PPM pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pemicu **Normal → Tightened**: 2 dari 5 lot berturut-turut (atau lebih sedikit, misal 2 dari 2/3/4) ditolak; pemicu **Discontinuation**: 5 lot berturut-turut ditolak pada inspeksi Tightened.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Discontinuation of inspection</em>: penghentian sementara penerimaan barang dengan skema sampling sampai pemasok membuktikan tindakan perbaikan proses yang efektif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah eksekusi: catat urutan status Lulus/Tolak (P/F) di kartu riwayat pemasok; begitu muncul pola seperti <code>P-F-P-P-F</code> (2 gagal dalam 5 lot), ubah status lot berikutnya menjadi Tightened (Tabel II-B) dan kirim notifikasi peringatan ke pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem proses capable umumnya Cpk &amp;gt;= 1,33 diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pemasok paking karet menunjukkan urutan <code>Lulus, Tolak, Lulus, Lulus, Tolak</code> → wajib masuk Tightened. Jika tetap gagal 5 lot berturut-turut, penerimaan sampling dihentikan dan wajib sortir 100% di lokasi pemasok. Latihan: evaluasi urutan <code>P-P-F-P-P-P-F</code> apakah memicu Tightened.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada PPM dan trend incoming dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme PPM dan trend incoming langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur hukum pemutusan kontrak pemasok.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme PPM dan trend incoming langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan penurunan kualitas langsung dengan eskalasi SCAR di Bab 14. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung ulang urutan dari nol setiap pergantian bulan kalender sehingga pola 2 gagal dalam 5 lot terlewat.</p>
   </details>
+
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model PPM dan trend incoming</h3></summary>
-
+  <summary><h3>C. Tightened Kembali ke Normal</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan syarat pembuktian pemulihan kualitas sebelum melonggarkan inspeksi ketat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Pada akhir subbab, pembaca sanggup membedakan trend incoming dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming.</p>
-
+  <p>Pembaca mampu menetapkan syarat pemulihan status dari Tightened kembali ke Normal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming</li>
-    <li>Pokok kegagalan model PPM pada subbab ini</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Aturan baku: **5 lot berturut-turut diterima** selama berada pada inspeksi Tightened; kewajiban memverifikasi konsistensi tanpa ada 1 pun lot gagal di tengahnya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPM dan trend incoming dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Unsur istilah yang menyusunnya (trend incoming) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada PPM dan trend incoming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Recovery proof</em>: bukti berturut-turut bahwa tindakan perbaikan proses pemasok benar-benar telah menstabilkan mutu di lapangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPM dan trend incoming bertumpu pada pakem kelompok ini: proses capable umumnya Cpk &amp;gt;= 1,33. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPM dan trend incoming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan hitung: jika lot 1–4 pada Tightened diterima tetapi lot ke-5 ditolak, penghitung kembali ke **0** dan pemasok harus memulai kembali dari lot berikutnya hingga mencapai 5 lot berturut-turut lulus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada PPM dan trend incoming diambil kasus yang memuat trend incoming, lalu PPM dan trend incoming dikerjakan mengikuti pakem 3,4 DPMO setara tingkat sigma enam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data trend incoming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPM dan trend incoming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: setelah perbaikan cetakan, pemasok berhasil meloloskan 5 pengiriman beruntun pada skema Tightened; status di sistem dikembalikan ke Normal mulai pengiriman ke-6. Latihan: berapa lot lulus tambahan yang diperlukan jika pemasok gagal di lot ke-4?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") dan subbab berikutnya ("Pertanyaan terbuka terkait PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas peninjauan laporan 8D secara detail (dibahas di Bab 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada PPM dan trend incoming dengan pakem SIPOC dan CTQ membuka tahap Define; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi siklus kendali ke arah atas dan bawah di Subbab D. Sumber: [S2] AAR / ANSI Z1.4 (2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengembalikan pemasok ke Normal hanya setelah 2 lot pertama lulus karena tidak sabar dengan antrean inspeksi.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait PPM dan trend incoming</h3></summary>
-
+  <summary><h3>D. Normal ke Reduced dan Kembali ke Normal</h3></summary>
+  <p><strong>Catatan:</strong> Menghemat sumber daya inspeksi bagi pemasok berkinerja unggul secara aman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok trend incoming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memeriksa keempat syarat wajib sebelum mengizinkan transisi ke inspeksi Reduced.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait PPM dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>4 syarat wajib (ANSI/ASQ Z1.4): (1) 10 lot berturut-turut diterima di Normal; (2) total cacat 10 lot $\le$ <em>Limit Number</em> (Tabel VIII); (3) produksi stabil/teratur; (4) disetujui otoritas bertanggung jawab.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (trend incoming) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada PPM dan trend incoming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Reduced inspection</em>: inspeksi dengan ukuran sampel lebih kecil (~40% dari Normal) untuk pemasok dengan rekam jejak sangat konsisten.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan kembali dari Reduced → Normal: segera kembali ke Normal jika (a) 1 lot ditolak; (b) hasil berada di antara $Ac$ dan $Re$ (lot diterima tetapi tidak memuaskan); (c) produksi menjadi tidak teratur/terhenti lama; atau (d) muncul risiko lain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pemasok pelat seng lulus 10 lot beruntun dengan total 0 cacat (jauh di bawah batas Tabel VIII) dan produksi rutin mingguan → disetujui masuk Reduced. Pada lot ke-14 ditemukan 1 cacat melampaui $Ac$ namun masih di bawah $Re$ → lot diterima tetapi lot ke-15 wajib kembali ke Normal. Latihan: sebutkan 4 syarat untuk masuk Reduced.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada PPM dan trend incoming dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PPM dan trend incoming") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas skip-lot ISO 2859-3 secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SIPOC dan CTQ membuka tahap Define; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan rekam jejak baik dengan efisiensi biaya QC di Bab 17. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melonggarkan inspeksi ke Reduced otomatis tanpa mengecek syarat batas total cacat pada Tabel VIII.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang PPM dan trend incoming</h3></summary>
-
+  <summary><h3>E. Merancang Kartu Riwayat Status Sampling per Komponen</h3></summary>
+  <p><strong>Catatan:</strong> Mendigitalisasi pencatatan riwayat lot agar switching rules benar-benar berjalan di lantai pabrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Pada akhir subbab, pembaca sanggup membedakan trend incoming dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming.</p>
-
+  <p>Pembaca mampu membuat format log sederhana (spreadsheet/ERP) yang memicu status Normal/Tightened/Reduced secara otomatis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang PPM dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kolom log wajib (tanggal, nomor lot, ukuran lot, status aktif N/T/R, $n$, jumlah cacat, putusan P/F, penghitung beruntun); integrasi peringatan visual bagi inspektur.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: DMAIC: Define, Measure, Analyze, Improve, Control. Unsur istilah yang menyusunnya (trend incoming) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada PPM dan trend incoming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Lot history card</em>: catatan berurutan per pasangan (Pemasok + Nomor Part) yang mengendalikan transisi status inspeksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prinsip pemisahan: pencatatan riwayat wajib dipisahkan per **nomor part dan pemasok**. Jika satu pemasok memasok 3 nomor part berbeda, masing-masing nomor part memiliki penghitung switching rules sendiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada spreadsheet IQC, kolom rumus mengecek 5 baris terakhir setiap nomor part; sel berubah warna merah otomatis dengan teks 'SWITCH TO TIGHTENED' ketika syarat 2 dari 5 gagal terpenuhi. Latihan: sebutkan 5 kolom minimum log riwayat switching rules.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada PPM dan trend incoming. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penulisan skrip makro VBA atau pemrograman ERP.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada PPM dan trend incoming untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada PPM dan trend incoming". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup blok teknis ANSI/ASQ Z1.4 sebelum membahas alternatif khusus di Bab 11. Sumber: [S2] AAR / ANSI Z1.4 (2023).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan riwayat lulus/gagal semua komponen berbeda dari pemasok yang sama ke dalam satu penghitung.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 11: Besaran dan hubungan kunci pada PPM dan trend incoming</h2></summary>
+<summary><h2>Bab 11: Alternatif Sampling: Zero-Defect (c=0) dan Skip-Lot Testing</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian PPM dan trend incoming dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar PPM dan trend incoming; Bukti, data, dan contoh pendukung PPM dan trend incoming; Batas keabsahan dan kegagalan model PPM dan trend incoming. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada PPM dan trend incoming sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian PPM dan trend incoming dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian besaran dan hubungan kunci pada PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian PPM dalam besaran dan hubungan kunci pada PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: DMAIC: Define, Measure, Analyze, Improve, Control. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem SIPOC dan CTQ membuka tahap Define diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada PPM dan trend incoming dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PPM dan trend incoming meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada PPM dan trend incoming. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cp 0,96 berarti proses belum memenuhi spesifikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas pendekatan alternatif selain ANSI/ASQ Z1.4 ketika toleransi terhadap cacat sangat rendah atau pemasok telah sangat matang.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar PPM dan trend incoming</h3></summary>
-
+  <summary><h3>A. Sampling Rencana c=0 (Zero Acceptance Number)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan keunggulan dan ketegasan rencana terima 0 cacat (Squeglia c=0).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian besaran dan hubungan kunci pada PPM dan trend incoming. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil trend incoming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjelaskan kapan rencana sampling $Ac = 0, Re = 1$ dipilih dan konsekuensinya bagi pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada PPM dan trend incoming</li>
-    <li>Pokok hubungan dasar PPM pada subbab ini</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Konsep Squeglia $c=0$ dibanding AQL tradisional; ukuran sampel umumnya lebih kecil untuk indeks sama namun sangat tegas (1 cacat langsung tolak lot); adopsi luas di otomotif dan alat kesehatan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (trend incoming) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada PPM dan trend incoming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Zero acceptance number plan (c=0)</em>: skema sampling yang menetapkan angka penerimaan $Ac = 0$ dan penolakan $Re = 1$ untuk setiap ukuran lot.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Kaidah operasional: jika dari seluruh sampel $n$ ditemukan $\ge 1$ unit cacat, lot **wajib ditolak**. Tidak ada toleransi cacat di dalam sampel yang diperbolehkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem SIPOC dan CTQ membuka tahap Define pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada pengikatan baut keselamatan, inspektur tidak boleh mengatakan 'cuma 1 yang dol dari 50 sampel, masih boleh diterima'. Rencana $c=0$ menolak lot seketika dan memicu pemeriksaan akar masalah. Latihan: sebutkan 1 keunggulan dan 1 kelemahan rencana $c=0$ bagi pemasok kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada PPM dan trend incoming dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian PPM dan trend incoming dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mereproduksi tabel indeks Squeglia berhak cipta.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PPM dan trend incoming dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
+  <p>Memberi alternatif lebih ketat dibanding rencana Normal Bab 9. Sumber: [S1] Plast Plastics (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada PPM dan trend incoming rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada PPM dan trend incoming. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proses capable umumnya Cpk &amp;gt;= 1,33, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerapkan rencana $c=0$ pada cacat kosmetik minor berisiko rendah sehingga memicu penolakan lot berlebih.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung PPM dan trend incoming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian besaran dan hubungan kunci pada PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada PPM dan trend incoming</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PPM pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada PPM dan trend incoming. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PPM dan trend incoming") dan subbab berikutnya ("Batas keabsahan dan kegagalan model PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model PPM dan trend incoming</h3></summary>
-
+  <summary><h3>B. Konsep Skip-Lot Sampling untuk Pemasok Matang</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi beban inspeksi penerimaan dengan melewati beberapa pengiriman berturut-turut secara terukur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian besaran dan hubungan kunci pada PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan prinsip <em>skip-lot sampling</em> dan syarat kelayakan pemasok (berkaitan dengan pembaruan ISO 2859-1:2026).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada PPM dan trend incoming</li>
-    <li>Pokok kegagalan model PPM pada subbab ini</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Penghematan inspeksi 1 dari setiap $k$ lot (misal 1 dari 3, 1 dari 5); perbedaan antara <em>Reduced</em> (tetap periksa tiap lot dengan sampel kecil) vs <em>Skip-Lot</em> (beberapa lot tidak diperiksa sama sekali).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Skip-lot sampling</em>: strategi pemeriksaan penerimaan yang hanya menginspeksi sebagian lot dari aliran pengiriman berkelanjutan suatu pemasok berkualitas tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Syarat dasar: proses produksi stabil jangka panjang, sistem mutu pemasok efektif (misal tersertifikasi ISO 9001/IATF), tidak ada perubahan 4M signifikan, dan persetujuan tertulis kualitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pemasok pelat aluminium memenuhi 25 lot berturut-turut tanpa cacat; pabrik beralih ke skip-lot 1 dari 4 pengiriman, sementara 3 pengiriman sisanya masuk produksi hanya bermodalkan verifikasi CoA. Latihan: jelaskan tindakan otomatis jika 1 lot yang diperiksa pada skema skip-lot ternyata gagal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada PPM dan trend incoming. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur statistik penuh ISO 2859-3.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SIPOC dan CTQ membuka tahap Define; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai PPM dan trend incoming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian besaran dan hubungan kunci pada PPM dan trend incoming. Pada akhir subbab, pembaca sanggup membedakan trend incoming dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada PPM dan trend incoming.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PPM dalam besaran dan hubungan kunci pada PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada PPM dan trend incoming. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model PPM dan trend incoming") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan kematangan pemasok dari Bab 10 dengan efisiensi IQC. Sumber: [S1] Plast Plastics (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PPM dan trend incoming ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SIPOC dan CTQ membuka tahap Define); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghentikan inspeksi sama sekali tanpa tetap memeriksa secara acak berkala sehingga perubahan mutu mendadak lolos berminggu-minggu.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang PPM dan trend incoming</h3></summary>
-
+  <summary><h3>C. Inspeksi 100% dan Penyaringan (Containment / Sorting)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami keterbatasan manusia pada inspeksi 100% serta kapan ia tetap wajib digunakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian besaran dan hubungan kunci pada PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengidentifikasi situasi darurat yang mewajibkan penyaringan 100% serta cara mengurangi kelelahan inspektur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang PPM dalam besaran dan hubungan kunci pada PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Situasi wajib 100% (lot ditolak, cacat keselamatan kritis, awal peluncuran/<em>Safe Launch</em>); realitas efektivitas inspeksi visual manusia (~80–90% akibat kelelahan); peran mesin sortir otomatis/<em>vision camera</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Sorting / 100% inspection</em>: pemeriksaan seluruh unit di dalam satu lot untuk memisahkan produk baik dari produk cacat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengendalian efektivitas sortir: terapkan rotasi inspektur tiap 2 jam, pencahayaan memadai, standar batas jelas, serta lakukan audit silang (<em>over-inspection</em>) pada sebagian kotak yang telah dinyatakan lolos.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saat sortir 100% mur berkarat dilakukan tanpa jeda selama 8 jam, kelelahan mata menyebabkan ~12% barang cacat tetap lolos ke lini perakitan. Latihan: sebutkan 3 langkah untuk meningkatkan akurasi sortir manual pada situasi darurat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada PPM dan trend incoming. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan perangkat keras visi komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada PPM dan trend incoming untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang PPM dan trend incoming". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem Cp 0,96 berarti proses belum memenuhi spesifikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan penanganan lot ditolak dengan manajemen NCR di Bab 13. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan inspeksi 100% sebagai solusi permanen tahunan alih-alih memperbaiki akar masalah di proses pemasok.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Verifikasi Berbasis Sertifikat (Ship-to-Stock / Dock-to-Stock)</h3></summary>
+  <p><strong>Catatan:</strong> Mengalihkan sumber daya inspeksi menuju pemantauan data proses langsung dari pemasok.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun syarat kualifikasi dan audit acak tahunan bagi pemasok berstatus <em>ship-to-stock</em>.</p>
+  <h4>Poin bahasan</h4>
+  <p>Manfaat reduksi lead time gudang; syarat mutlak (CoA akurat, SPC stabil, nol keluhan 12 bulan); audit kejutan berkala untuk memastikan integritas pemasok.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Ship-to-stock (STS)</em>: pengaturan kemitraan di mana kiriman dari pemasok tertentu langsung ditempatkan di area stok produksi tanpa pemeriksaan fisik di pos IQC.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mekanisme pengaman: meskipun berstatus STS, wajib jadwalkan verifikasi audit lot acak (misal 1 kali per kuartal atau 1 dari 20 lot) untuk memastikan tidak ada penyimpangan bertahap atau pemalsuan data CoA.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pemasok pegas presisi yang menyerahkan bagan SPC digital per lot dan memiliki 0 NCR selama 18 bulan masuk program STS sehingga memangkas waktu bongkar-ke-lini dari 2 hari menjadi 2 jam. Latihan: sebutkan 3 kejadian yang otomatis mencabut status STS pemasok.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas integrasi EDI digital antar-perusahaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan puncak kematangan hubungan pembeli–pemasok di rantai pasok modern. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memberikan status STS atas dasar lama bekerja sama atau kedekatan personal tanpa bukti statistik kapabilitas proses.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Matriks Keputusan Pemilihan Strategi Inspeksi Pemasok</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh pilihan strategi inspeksi dari 100% hingga Ship-to-Stock dalam satu panduan praktis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih strategi inspeksi optimal berdasarkan kombinasi kekritisan produk dan tingkat kematangan pemasok.</p>
+  <h4>Poin bahasan</h4>
+  <p>Matriks 4 kuadran (Risiko Komponen × Kematangan Pemasok); pemetaan transisi bertahap yang terdokumentasi di <em>Control Plan</em> IQC.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Dynamic inspection strategy</em>: kebijakan inspeksi yang terus menyesuaikan alokasi usaha QC seiring berubahnya kinerja aktual pemasok.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan peta: Risiko Tinggi + Pemasok Baru → 100% / <em>Safe Launch</em> + $c=0$; Risiko Sedang + Pemasok Standar → ANSI/ASQ Z1.4 + <em>switching rules</em>; Risiko Rendah/Sedang + Pemasok Matang → Reduced / Skip-Lot / STS.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: komponen baru yang mulai stabil berpindah dari <em>Safe Launch</em> 100% → ANSI Normal (3 bulan) → Reduced (setelah 10 lot bersih) → Skip-Lot. Latihan: petakan strategi inspeksi yang sesuai untuk 4 skenario komponen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan persyaratan khusus pelanggan tertulis (CSR).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok strategi sampling sebelum masuk ke penanganan ketidaksesuaian di Bab 12–13. Sumber: [S1] Plast Plastics (2026).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan satu kebijakan inspeksi seragam untuk seluruh pemasok tanpa memandang risiko maupun sejarah kinerja.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 12: Salah tafsir yang lazim tentang PPM dan trend incoming</h2></summary>
+<summary><h2>Bab 12: Pelaksanaan Inspeksi di Pos IQC dan Integritas Data</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui besaran penentu dan hubungan dasar PPM dan trend incoming; Bukti, data, dan contoh pendukung PPM dan trend incoming; Penerapan PPM dan trend incoming pada kasus nyata; Salah tafsir yang lazim mengenai PPM dan trend incoming. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang PPM dan trend incoming sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas disiplin eksekusi pemeriksaan harian oleh inspektur, manajemen alat ukur IQC, dan pencegahan manipulasi data inspeksi.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar PPM dan trend incoming</h3></summary>
-
+  <summary><h3>A. Pengaturan Ruang, Pencahayaan, dan Alat Ukur di Pos IQC</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan lingkungan kerja standar agar hasil pengukuran akurat dan berulang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian salah tafsir yang lazim tentang PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa kelayakan lingkungan kerja serta status kalibrasi alat ukur di meja inspeksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang PPM dan trend incoming</li>
-    <li>Pokok hubungan dasar PPM pada subbab ini</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pencahayaan minimum inspeksi visual; kebersihan meja dan perlindungan komponen sensitif (ESD untuk elektronik); verifikasi label kalibrasi aktif dan pengecekan harian (<em>daily verification check</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPM dan trend incoming dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — 3,4 DPMO setara tingkat sigma enam. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Daily verification check</em>: pemeriksaan cepat menggunakan balok ukur atau sampel master pada awal shift untuk memastikan alat ukur tidak mengalami pergeseran (<em>drift</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPM dan trend incoming bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPM dan trend incoming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur awal shift: (1) bersihkan rahang alat ukur; (2) cek tanggal jatuh tempo stiker kalibrasi; (3) nolkan (<em>zero check</em>) atau ukur sampel master; (4) jika menyimpang, hentikan pemakaian dan beri tanda rusak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang PPM dan trend incoming diambil kasus yang memuat trend incoming, lalu PPM dan trend incoming dikerjakan mengikuti pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data trend incoming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPM dan trend incoming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: mikrometer digital yang terjatuh di meja produksi masih menampilkan angka normal tetapi bergeser $+0{,}04\,\text{mm}$; verifikasi harian dengan balok ukur menangkap penyimpangan tersebut sebelum puluhan lot keliru ditolak. Latihan: sebutkan 4 item daftar periksa pembukaan pos IQC tiap pagi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang PPM dan trend incoming dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur kalibrasi internal laboratorium ISO/IEC 17025 (milik rumpun Metrologi).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PPM dan trend incoming meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang PPM dan trend incoming. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang PPM dan trend incoming dengan pakem Cpk sama dengan Cp hanya bila proses terpusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjamin validitas angka inspeksi sebelum keputusan lot di Bab 13. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada PPM dan trend incoming, kekeliruan khas pembaca adalah tertukar antara trend incoming dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengizinkan inspektur memakai jangka sorong yang stiker kalibrasinya sudah habis masa berlakunya selama 'terasa masih bagus'.</p>
   </details>
 
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung PPM dan trend incoming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian salah tafsir yang lazim tentang PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang PPM dan trend incoming</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PPM pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPM dan trend incoming dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — proses capable umumnya Cpk &amp;gt;= 1,33. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPM dan trend incoming bertumpu pada pakem kelompok ini: Cp 0,96 berarti proses belum memenuhi spesifikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPM dan trend incoming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang PPM dan trend incoming diambil kasus yang memuat trend incoming, lalu PPM dan trend incoming dikerjakan mengikuti pakem Cpk sama dengan Cp hanya bila proses terpusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data trend incoming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPM dan trend incoming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang PPM dan trend incoming. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PPM dan trend incoming") dan subbab berikutnya ("Penerapan PPM dan trend incoming pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan PPM dan trend incoming pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang PPM dan trend incoming dengan pakem SIPOC dan CTQ membuka tahap Define; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>C. Penerapan PPM dan trend incoming pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Mencegah Pencatatan Palsu dan Bias Inspeksi (Data Integrity)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kejujuran rekaman mutu agar keputusan rilis lot benar-benar berbasis fakta terukur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian salah tafsir yang lazim tentang PPM dan trend incoming. Pada akhir subbab, pembaca sanggup membedakan trend incoming dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang PPM dan trend incoming.</p>
-
+  <p>Pembaca mampu mengenali pola indikasi data inspeksi yang direkayasa dan menerapkan pencegahan operasional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan PPM dalam salah tafsir yang lazim tentang PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pola angka mencurigakan (semua identik, pembulatan ekstrem tepat di tengah nominal, pengisian di akhir shift sekaligus); pengawasan acak; pencatatan langsung (<em>contemporaneous</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Data integrity (ALCOA+)</em>: prinsip bahwa rekaman data harus dapat diatribusi, terbaca, tepat waktu, asli, dan akurat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Audit integritas cepat: bandingkan sebaran angka hasil ukur antar-shift; jika satu inspektur selalu mencatat angka tepat sama (misal semua 10,00 mm) sementara alat memiliki resolusi 0,01 mm dan inspektur lain merekam variasi normal, lakukan pengamatan langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: ditemukan 20 lembar laporan IQC minggu lalu diisi dengan bolpoin dan pola angka berulang identik tanpa perubahan sedikit pun; pimpinan mutu segera melatih ulang staf dan mewajibkan perekaman otomatis dari alat ukur digital. Latihan: sebutkan 3 ciri fisik laporan manual yang berisiko direkayasa.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang PPM dan trend incoming. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perangkat lunak LIMS atau forensik TI.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
+  <p>Memastikan data yang masuk ke indikator PPM Bab 4 bebas bias. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada PPM dan trend incoming rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang PPM dan trend incoming. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SIPOC dan CTQ membuka tahap Define, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memaksa inspektur menyelesaikan terlalu banyak lot per jam sehingga mendorong mereka menyalin angka CoA pemasok tanpa mengukur fisik.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai PPM dan trend incoming</h3></summary>
-
+  <summary><h3>C. Mengelola Inspeksi Barang Sensitif, Kimia, dan Kemasan Rusak</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan teknik pemeriksaan ketika barang tidak dapat dibuka sembarangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian salah tafsir yang lazim tentang PPM dan trend incoming. Pada akhir subbab, pembaca sanggup membedakan trend incoming dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang PPM dan trend incoming.</p>
-
+  <p>Pembaca mampu menangani inspeksi awal terhadap bahan cair/kimia, komponen ESD, dan kemasan yang mengalami kerusakan transit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PPM dalam salah tafsir yang lazim tentang PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengambilan sampel zat cair/bubuk sesuai prosedur K3; inspeksi tanpa merusak segel steril/kelembapan; dokumentasi foto kerusakan palet sebelum bongkar muat sebagai bukti klaim ekspedisi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Transit damage documentation</em>: perekaman foto bertanggal atas kondisi kemasan luar, segel truk, dan sudut benturan sebelum barang dipindahkan dari kendaraan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah penerimaan kemasan rusak: (1) foto kondisi di dalam bak truk; (2) catat kerusakan pada surat jalan yang ditandatangani pengemudi; (3) pisahkan barang ke zona karantina untuk verifikasi apakah kerusakan memengaruhi fungsi produk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem DMAIC: Define, Measure, Analyze, Improve, Control pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 3 gulung lembaran baja tipis basah terkena hujan di truk tanpa terpal utuh; foto langsung dikirim ke pemasok dan ekspedisi sebelum gulungan dipindahkan ke dalam gudang. Latihan: sebutkan 3 hal yang wajib didokumentasikan pada kerusakan kemasan transit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang PPM dan trend incoming. Ruang subbab sebelumnya ("Penerapan PPM dan trend incoming pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas hukum klaim asuransi maritim/pengangkutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan PPM dan trend incoming pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem proses capable umumnya Cpk &amp;gt;= 1,33; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi alur penerimaan barang dari Bab 8. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada PPM dan trend incoming rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang PPM dan trend incoming. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membongkar seluruh palet rusak dan membuang kardus penyok sebelum memotret bukti untuk klaim pemasok.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan PPM dan trend incoming</h3></summary>
-
+  <summary><h3>D. Dokumentasi Foto Cacat dan Bukti Penolakan yang Jelas</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari perdebatan berkepanjangan dengan pemasok karena bukti cacat yang kabur.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian salah tafsir yang lazim tentang PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengambil foto bukti cacat yang layak teknis dan terukur sebagai lampiran laporan penolakan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan PPM dalam salah tafsir yang lazim tentang PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Penggunaan penggaris/skala referensi; pencahayaan bebas silau; foto makro dan foto lokasi keseluruhan komponen; pencantuman nomor lot dan identitas pengambil foto.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Istilah penyusunnya — trend incoming — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang PPM dan trend incoming. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Evidence-based rejection</em>: penolakan lot yang disertai bukti visual, angka hasil ukur, alat ukur terkalibrasi, dan perbandingan langsung terhadap batas toleransi spesifikasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Standar 3 foto wajib per kasus: (1) foto label lot & surat jalan; (2) foto tampilan penuh komponen untuk menunjukkan lokasi cacat; (3) foto jarak dekat cacat dengan penggaris milimeter atau hasil layar alat ukur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: email keluhan bertuliskan 'barang berkarat parah' dibantah pemasok; setelah disertai 3 foto makro berdampingan dengan penggaris dan nomor lot kemasan, pemasok langsung menyetujui penarikan kembali lot. Latihan: sebutkan 4 informasi wajib di dalam lampiran laporan NCR.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang PPM dan trend incoming. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fotografi studio komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang PPM dan trend incoming untuk dipakai pada bab berikutnya, "Model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempercepat respons penahanan lot di Bab 13 dan 8D di Bab 14. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PPM dan trend incoming ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta kendali Shewhart: UCL dan LCL pada ±3 sigma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengirim foto buram dari jarak jauh tanpa skala sehingga pemasok sulit membedakan cacat fisik dengan debu permukaan.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Koordinasi Harian antara IQC, PPIC, dan Lini Produksi</h3></summary>
+  <p><strong>Catatan:</strong> Mengelola prioritas inspeksi saat kebutuhan lini produksi mendesak tanpa mengorbankan standar mutu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan mekanisme <em>priority queue</em> inspeksi secara transparan dan aman.</p>
+  <h4>Poin bahasan</h4>
+  <p>Aturan FIFO vs antrean darurat; SLA waktu inspeksi standar (misal 24 jam kerja); penolakan tekanan 'paksa lulus' dari lini produksi; prosedur eskalasi resmi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>SLA IQC</em>: batas waktu layanan yang disepakati sejak barang fisik masuk zona kuning hingga status OK/REJECT diterbitkan di sistem.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan eskalasi mendesak: jika stok produksi kritis dan membutuhkan barang cepat, PPIC memindahkan antrean ke prioritas 1 — **bukan** melewatkan inspeksi. Keputusan menggunakan barang menyimpang hanya boleh melalui mekanisme izin konsesi resmi di Bab 13.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: komponen motor listrik tiba pukul 10.00 saat lini akan habis pukul 15.00; PPIC mengajukan tiket prioritas 1 sehingga IQC memeriksa lot tersebut lebih dahulu dan merilis hasil sah pukul 12.30. Latihan: sebutkan risiko jika operator produksi diizinkan mengambil barang langsung dari zona kuning.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penjadwalan mesin produksi (milik rumpun Sistem Produksi).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab eksekusi harian IQC sebelum manajemen lot ditolak di Bab 13. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerah pada desakan target output pabrik dengan mengizinkan barang belum terinspeksi masuk lini tanpa persetujuan tertulis.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 13: Model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</h2></summary>
+<summary><h2>Bab 13: Penanganan Lot Ditolak: NCR, Karantina, RTV, dan Konsesi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah; Salah tafsir yang lazim mengenai incoming inspection (sampling ANSI/ASQ Z1.4); Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4); Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan proses terkendali setelah lot dinyatakan gagal inspeksi: isolasi barang, pilihan disposisi teknis, dan pembebanan biaya.</p>
 
   <details>
-  <summary><h3>A. Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Penerbitan Non-Conformance Report (NCR) dan Isolasi Fisik</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan lot cacat terkunci rapat dan terdokumentasi resmi sejak detik penolakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerbitkan dokumen NCR yang akurat serta mencegah barang ditolak kembali tercampur ke stok baik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Isi wajib NCR (nomor tiket, tanggal, pemasok, part/revisi, nomor lot, kuantitas lot & sampel cacat, spesifikasi vs aktual, foto bukti); pelabelan merah dan kunci sistem ERP.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti incoming inspection (sampling ANSI/ASQ Z1.4) sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>NCR (Non-Conformance Report)</em>: catatan resmi yang mendokumentasikan penyimpangan produk/bahan baku terhadap persyaratan spesifikasi yang telah ditetapkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur incoming inspection (sampling ANSI/ASQ Z1.4) diringkas oleh pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi incoming inspection (sampling ANSI/ASQ Z1.4) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur penolakan cepat: (1) hentikan bongkar/rilis; (2) pasang stiker merah 'REJECT — NCR#XXX'; (3) pindahkan fisik ke kandang karantina terkunci; (4) ubah status sistem menjadi <em>Blocked</em>; (5) kirim notifikasi NCR ke pemasok dalam 1 hari kerja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus incoming inspection (sampling ANSI/ASQ Z1.4) dari awal sampai akhir: rumusan soal, penerapan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi pada incoming inspection (sampling ANSI/ASQ Z1.4), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data incoming inspection (sampling ANSI/ASQ Z1.4) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang incoming inspection (sampling ANSI/ASQ Z1.4) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 1 lot rumah saklar gagal uji celah tutup; stiker merah dipasang di seluruh 8 kotak lot terkait (bukan hanya 3 unit sampel cacat) sehingga tidak ada kotak tersisa yang terpakai tidak sengaja. Latihan: sebutkan 3 perbedaan antara menandai sampel cacat saja vs mengkarantina seluruh lot.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas fitur konfigurasi software QMS komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, incoming inspection (sampling ANSI/ASQ Z1.4) meletakkan bekal bagi seluruh rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SIPOC dan CTQ membuka tahap Define; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil incoming inspection (sampling ANSI/ASQ Z1.4) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi pemicu resmi alur disposisi Subbab B dan penerbitan SCAR Bab 14. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada incoming inspection (sampling ANSI/ASQ Z1.4) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membiarkan lot yang sudah ditolak tetap terparkir di lorong umum gudang tanpa pembatas atau penanda merah yang jelas.</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>B. Empat Opsi Disposisi: RTV, Sortir 100%, Rework, dan Use-As-Is</h3></summary>
+  <p><strong>Catatan:</strong> Memilih jalan keluar paling aman, legal, dan ekonomis untuk lot yang ditolak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menentukan kriteria dan kewenangan persetujuan bagi keempat jenis disposisi ketidaksesuaian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai incoming inspection (sampling ANSI/ASQ Z1.4) dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p><em>Return to Vendor (RTV)</em>; <em>Sort/100% inspection</em> (internal atau pihak ketiga atas biaya pemasok); <em>Rework</em> sesuai instruksi resmi; <em>Use-As-Is / Concession</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — DMAIC: Define, Measure, Analyze, Improve, Control. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>MRB (Material Review Board)</em>: tim lintas fungsi (Engineering, Quality, PPIC/Purchasing) yang berwenang menetapkan keputusan disposisi atas barang tidak sesuai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Aturan kewenangan: RTV dan Sortir dapat disetujui SQE/Quality Manager; **Rework** wajib memiliki instruksi kerja terdokumentasi dan inspeksi ulang penuh; **Use-As-Is** pada karakteristik khusus atau perubahan desain wajib mendapat izin tertulis pelanggan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem Cpk sama dengan Cp hanya bila proses terpusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: cacat warna ringan pada sisi dalam yang tertutup penuh komponen lain dapat diajukan <em>concession</em> satu kali untuk 500 unit agar lini tidak berhenti, sementara cacat retak pada titik beban mutlak RTV. Latihan: tentukan disposisi tepat untuk lot baut dengan 2% panjang kurang 1 mm pada bagian kritis.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur hukum arbitrase pengembalian barang impor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga ketegasan batas konsesi pelanggan sesuai IATF 16949. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada incoming inspection (sampling ANSI/ASQ Z1.4), kekeliruan khas pembaca adalah tertukar antara incoming inspection (sampling ANSI/ASQ Z1.4) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyetujui pemakaian barang cacat (<em>Use-As-Is</em>) hanya oleh supervisor produksi tanpa tinjauan Engineering atau izin pelanggan.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Pada akhir subbab, pembaca sanggup membedakan incoming inspection (sampling ANSI/ASQ Z1.4) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4) dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem proses capable umumnya Cpk &amp;gt;= 1,33 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem SIPOC dan CTQ membuka tahap Define; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>C. Mengendalikan Izin Penyimpangan Sementara (Concession / Deviation Permit)</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah konsesi darurat berubah menjadi penurunan standar mutu permanen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil incoming inspection (sampling ANSI/ASQ Z1.4) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengelola batasan kuantitas, batas waktu, dan identifikasi lot pada setiap izin konsesi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4) dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Elemen wajib formulir konsesi (alasan, analisis risiko, batas jumlah pcs, batas tanggal, tanda tangan Engineering & Pelanggan, rencana perbaikan permanen); label khusus identifikasi lot konsesi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — DMAIC: Define, Measure, Analyze, Improve, Control. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Concession (Deviation Permit)</em>: otorisasi tertulis terbatas untuk menggunakan atau melepas produk yang tidak sepenuhnya memenuhi persyaratan yang ditetapkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: Cpk sama dengan Cp hanya bila proses terpusat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Empat pagar pengaman: (1) tidak boleh menyentuh aspek keselamatan/regulasi; (2) tetapkan batas keras jumlah atau tanggal; (3) pisahkan fisik dengan label warna berbeda; (4) laporkan konsesi ke catatan scorecard pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem 3,4 DPMO setara tingkat sigma enam sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pelanggan mengizinkan celah karet gasket melonggar $+0{,}05\,\text{mm}$ khusus untuk 200 unit batch <code>L-2026-11</code> setelah uji kebocoran dinyatakan lulus. Batch berikutnya wajib kembali ke gambar asli. Latihan: sebutkan 2 dampak buruk jika izin konsesi diberikan 'berlaku seterusnya sampai pemberitahuan lebih lanjut'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas prosedur pengajuan ECN permanen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4) dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti incoming inspection (sampling ANSI/ASQ Z1.4) sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur incoming inspection (sampling ANSI/ASQ Z1.4) diringkas oleh pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi incoming inspection (sampling ANSI/ASQ Z1.4) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus incoming inspection (sampling ANSI/ASQ Z1.4) dari awal sampai akhir: rumusan soal, penerapan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma pada incoming inspection (sampling ANSI/ASQ Z1.4), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data incoming inspection (sampling ANSI/ASQ Z1.4) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang incoming inspection (sampling ANSI/ASQ Z1.4) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SIPOC dan CTQ membuka tahap Define; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil incoming inspection (sampling ANSI/ASQ Z1.4) sebagai bahan mentahnya.</p>
-
+  <p>Menjamin kepatuhan klausul otorisasi pelanggan di IATF 16949. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada incoming inspection (sampling ANSI/ASQ Z1.4) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem 3,4 DPMO setara tingkat sigma enam, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan konsesi tertulis untuk satu batch sebagai alasan mengabaikan standar mutu pada batch-batch pengiriman selanjutnya.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>D. Mekanisme Containment Pihak Ketiga (Controlled Shipping Level 1 & 2)</h3></summary>
+  <p><strong>Catatan:</strong> Melindungi lini produksi ketika pemasok gagal menahan barang cacat berulang kali.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok incoming inspection (sampling ANSI/ASQ Z1.4) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membedakan penerapan <em>Controlled Shipping Level 1 (CS1)</em> dan <em>Level 2 (CS2)</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam incoming inspection (sampling ANSI/ASQ Z1.4) dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>CS1 (inspeksi tambahan 100% di lokasi pemasok oleh staf pemasok sendiri di luar lini rutin); CS2 (inspeksi tambahan 100% oleh pihak ketiga independen atas biaya pemasok); tanda verifikasi hijau pada setiap kotak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah incoming inspection (sampling ANSI/ASQ Z1.4), dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>CS2 (Controlled Shipping Level 2)</em>: mekanisme eskalasi penyaringan darurat oleh organisasi inspeksi independen saat CS1 terbukti gagal menahan lolosnya cacat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Syarat keluar CS1/CS2: tetapkan target misalnya 30 hari berturut-turut atau 3 pengiriman penuh dengan **0 cacat** di stasiun penyaringan, ditambah verifikasi langsung perbaikan akar masalah oleh SQE di pabrik pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) yang memuat incoming inspection (sampling ANSI/ASQ Z1.4): diketahui dan ditanyakan ditulis lebih dulu, pakem Cp 0,96 berarti proses belum memenuhi spesifikasi diterapkan pada incoming inspection (sampling ANSI/ASQ Z1.4) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada incoming inspection (sampling ANSI/ASQ Z1.4) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: setelah 2 kali mengirim baut berulir cacat meski sudah berjanji sortir mandiri (CS1), pemasok diwajibkan menyewa tim sortir pihak ketiga (CS2) selama 6 minggu sebelum diizinkan kembali ke jalur normal. Latihan: sebutkan perbedaan penanggung jawab dan penanggung biaya antara CS1 dan CS2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas detail kontrak penyedia jasa sortir pihak ketiga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan kegagalan berulang dengan eskalasi 8D di Bab 14. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencabut status CS2 begitu pemasok menyerahkan laporan PDF perbaikan tanpa membuktikan nihil cacat di data penyaringan.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
+  <summary><h3>E. Pembebanan Kembali Biaya Mutu Pemasok (Chargeback / Cost Recovery)</h3></summary>
+  <p><strong>Catatan:</strong> Mendorong akuntabilitas pemasok atas kerugian langsung yang ditimbulkan oleh cacat komponennya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung dan mendokumentasikan komponen biaya <em>chargeback</em> secara adil dan berbasis bukti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; dimensi hitung terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Komponen biaya terukur (tenaga kerja sortir, biaya pengiriman pulang-pergi/ekspedisi kilat, biaya uji tambahan, biaya administrasi NCR, biaya henti lini yang terbuktikan); transparansi bukti pendukung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: incoming inspection (sampling ANSI/ASQ Z1.4) dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — DMAIC: Define, Measure, Analyze, Improve, Control. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Chargeback</em>: penagihan kembali biaya langsung yang timbul akibat ketidaksesuaian mutu pemasok berdasarkan kesepakatan tertulis di dalam SQA.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada incoming inspection (sampling ANSI/ASQ Z1.4) bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal incoming inspection (sampling ANSI/ASQ Z1.4) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Formula dasar: $\text{Total Chargeback} = (\text{Jam Sortir} \times \text{Tarif/Jam}) + \text{Biaya Kirim/Scrap} + \text{Biaya Administrasi NCR}$. Lampirkan absen lembur sortir, foto, dan faktur pihak ketiga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) diambil kasus yang memuat incoming inspection (sampling ANSI/ASQ Z1.4), lalu incoming inspection (sampling ANSI/ASQ Z1.4) dikerjakan mengikuti pakem SIPOC dan CTQ membuka tahap Define sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data incoming inspection (sampling ANSI/ASQ Z1.4) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga incoming inspection (sampling ANSI/ASQ Z1.4) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sortir 5.000 unit braket memakan waktu 25 jam kerja @ Rp50.000/jam (Rp1.250.000) ditambah biaya administrasi NCR Rp500.000 dan ongkos kirim balik Rp750.000 → total tagihan Rp2.500.000. Latihan: hitung total chargeback jika 150 pcs harus dibongkar ulang dari unit rakitan @ Rp12.000/pcs.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pajak PPN atau pembukuan akuntansi piutang usaha.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar PPM dan trend incoming". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan model teoretis untuk incoming inspection (sampling ANSI/ASQ Z1.4) dengan pakem proses capable umumnya Cpk &amp;gt;= 1,33; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengikat konsekuensi finansial dengan klausul SQA di Bab 3. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengirim tagihan penalti bulat tanpa rincian bukti jam kerja atau tanpa klausul yang disepakati terlebih dahulu di SQA.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 14: Pertanyaan terbuka seputar PPM dan trend incoming</h2></summary>
+<summary><h2>Bab 14: Tindakan Korektif Pemasok: SCAR dan Investigasi 8D</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian PPM dan trend incoming dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar PPM dan trend incoming; Bukti, data, dan contoh pendukung PPM dan trend incoming; Salah tafsir yang lazim mengenai PPM dan trend incoming. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar PPM dan trend incoming sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian PPM dan trend incoming dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok trend incoming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian PPM dalam pertanyaan terbuka seputar PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar PPM dan trend incoming. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PPM dan trend incoming meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memandu pengelolaan Supplier Corrective Action Request (SCAR) dengan metode Eight Disciplines (8D) guna memastikan akar masalah tuntas dan tidak terulang.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar PPM dan trend incoming</h3></summary>
-
+  <summary><h3>A. Kapan SCAR Diterbitkan dan Standar SLA Respons 8D</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kejadian minor satu kali dengan masalah berisiko yang mewajibkan investigasi 8D penuh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menetapkan pemicu penerbitan SCAR serta batas waktu respons 24 jam, 5 hari, dan 14–30 hari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar PPM dan trend incoming</li>
-    <li>Pokok hubungan dasar PPM pada subbab ini</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pemicu wajib SCAR (cacat keselamatan/kritis, penghentian lini, kegagalan berulang, lonjakan PPM); jadwal standar respons (D3 containment 24 jam; D4–D5 akar masalah & aksi korektif 7–10 hari; D6–D8 verifikasi & penutupan 30 hari).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>SCAR (Supplier Corrective Action Request)</em>: permintaan formal tertulis kepada pemasok untuk melakukan isolasi segera, menemukan akar masalah sistemik, dan mencegah terulangnya ketidaksesuaian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Aturan respons bertahap: jangan menunggu laporan D8 selesai untuk bertindak! Wajib terima laporan D3 (isolasi stok di pemasok, transit, dan gudang pembeli) maksimal dalam **24 jam** sejak notifikasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: komponen poros mengalami retak saat perakitan (mengancam keselamatan); SCAR diterbitkan hari Senin pukul 10.00 dengan tenggat D3 Selasa 10.00 dan penutupan penuh D8 dalam 30 hari. Latihan: tentukan apakah satu goresan kosmetik ringan yang belum pernah terjadi wajib memicu 8D penuh atau notifikasi tren bulanan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PPM dan trend incoming. Ruang subbab sebelumnya ("Pengertian PPM dan trend incoming dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas software ticketing CRM pelanggan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PPM dan trend incoming dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem 3,4 DPMO setara tingkat sigma enam; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
+  <p>Menindaklanjuti dokumen NCR yang dibuka di Bab 13. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada PPM dan trend incoming rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar PPM dan trend incoming. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menutup SCAR hanya karena pemasok mengirim balasan email berisi permintaan maaf dan janji 'akan lebih hati-hati'.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung PPM dan trend incoming</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok trend incoming tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar PPM dan trend incoming</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PPM pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: proses capable umumnya Cpk &amp;gt;= 1,33. Unsur istilah yang menyusunnya (trend incoming) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar PPM dan trend incoming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem DMAIC: Define, Measure, Analyze, Improve, Control diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar PPM dan trend incoming. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PPM dan trend incoming") dan subbab berikutnya ("Salah tafsir yang lazim mengenai PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem 3,4 DPMO setara tingkat sigma enam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai PPM dan trend incoming</h3></summary>
-
+  <summary><h3>B. Meninjau D1–D3: Tim, Definisi Masalah (5W2H), dan Containment</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pemasok mengerti masalah secara tepat dan segera menghentikan aliran barang cacat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil trend incoming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengevaluasi kualitas penulisan D2 (<em>Is/Is-Not</em> &amp; 5W2H) serta kelengkapan penyaringan D3.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai PPM dalam pertanyaan terbuka seputar PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Tim lintas fungsi (D1); pernyataan masalah spesifik tanpa menebak solusi (D2); jangkauan D3: gudang bahan baku, WIP lini, barang jadi, dalam perjalanan (<em>in-transit</em>), dan stok pelanggan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPM dan trend incoming dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Unsur istilah yang menyusunnya (trend incoming) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar PPM dan trend incoming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Containment (D3)</em>: tindakan darurat sementara guna melindungi pelanggan dari ketidaksesuaian hingga tindakan korektif permanen diterapkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPM dan trend incoming bertumpu pada pakem kelompok ini: DMAIC: Define, Measure, Analyze, Improve, Control. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPM dan trend incoming dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Checklist audit D3: periksa apakah pemasok mencantumkan **angka eksak** (misal: diperiksa 4.200 unit di gudang, ditemukan 18 cacat, nomor lot bersih pertama yang dikirim adalah <code>LOT-089</code> bertanda titik hijau di sudut kotak).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar PPM dan trend incoming diambil kasus yang memuat trend incoming, lalu PPM dan trend incoming dikerjakan mengikuti pakem Cpk sama dengan Cp hanya bila proses terpusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data trend incoming dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPM dan trend incoming harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pemasok melaporkan 'kami sudah mengecek gudang dan hasilnya aman' tanpa jumlah angka → D3 ditolak. Setelah diperiksa ulang, terungkap 600 unit dalam truk transit belum tersortir. Latihan: periksa 4 pertanyaan 5W2H yang wajib terjawab di D2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar PPM dan trend incoming. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PPM dan trend incoming") dan subbab berikutnya ("Pertanyaan terbuka terkait PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metode statistika pemecahan masalah tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar PPM dan trend incoming dengan pakem proses capable umumnya Cpk &amp;gt;= 1,33; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi fondasi sebelum menggali akar masalah D4 di Subbab C. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada PPM dan trend incoming, kekeliruan khas pembaca adalah tertukar antara trend incoming dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerima laporan D3 tanpa menyertakan identitas nomor lot bersih pertama (<em>clean point / break point</em>).</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait PPM dan trend incoming</h3></summary>
-
+  <summary><h3>C. Meninjau D4: Membedakan Akar Masalah Terjadinya vs Lolosnya (3-Legged 5 Why)</h3></summary>
+  <p><strong>Catatan:</strong> Mencari alasan teknis mengapa cacat terjadi dan mengapa sistem QC pemasok gagal menangkapnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memeriksa validitas analisis <em>5-Why</em> ganda (occurrence &amp; escape) berbasis bukti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait PPM dalam pertanyaan terbuka seputar PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p><em>Occurrence root cause</em> (mengapa proses membuat cacat?); <em>Escape root cause</em> (mengapa inspeksi/poka-yoke tidak mendeteksi?); <em>Systemic root cause</em>; uji logika 'sebab → maka' terbalik.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Unsur istilah yang menyusunnya (trend incoming) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar PPM dan trend incoming umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>3-Legged 5-Why</em>: teknik penelusuran akar masalah tiga jalur — terjadinya cacat, lolosnya deteksi, dan lemahnya sistem manajemen yang memungkinkannya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji validitas D4: tolak jawaban berhenti pada 'human error' atau 'operator kurang teliti'. Teruskan pertanyaan 'mengapa sistem mengizinkan kesalahan tersebut terjadi?' hingga menemukan celah prosedur, alat, atau desain jig.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: (Occurrence) sensor posisi jig kendor sehingga lubang meleset; (Escape) pengukur lubang hanya memeriksa 5 pcs/shift tanpa penahan otomatis; (Systemic) tidak ada jadwal pengecekan kekencangan baut jig di daftar perawatan harian. Latihan: teruskan satu rantai 5-Why yang berhenti di 'operator lupa memasang ring'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar PPM dan trend incoming. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai PPM dan trend incoming") dan subbab berikutnya ("Sejarah singkat pemahaman tentang PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas uji hipotesis statistik DOE (dibahas di Buku 61).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memastikan tindakan perbaikan di D5 benar-benar menyentuh akar, bukan gejala. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima daftar panjang kemungkinan di diagram tulang ikan (Fishbone) tanpa membuktikan satu penyebab utama dengan data atau reproduksi cacat.</p>
   </details>
+
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang PPM dan trend incoming</h3></summary>
-
+  <summary><h3>D. Meninjau D5–D7: Aksi Korektif Permanen, Verifikasi, dan Pencegahan</h3></summary>
+  <p><strong>Catatan:</strong> Mengutamakan solusi anti-salah (poka-yoke) serta perluasan perbaikan ke proses serupa (horizontal deployment).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai trend incoming — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan tindakan koreksi lemah (retraining saja) dari perbaikan permanen tangguh (D5/D7).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang PPM dalam pertanyaan terbuka seputar PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Hierarki efektivitas perbaikan (desain/poka-yoke &gt; perubahan mesin/alat &gt; pembaruan PFMEA/Control Plan &gt; briefing/training); bukti verifikasi 30 hari/3 lot (D6); <em>horizontal deployment</em> (D7).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPM dan trend incoming sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Horizontal deployment (yokoten)</em>: penerapan ulang perbaikan yang terbukti berhasil pada satu komponen ke seluruh lini, mesin, atau komponen lain yang memiliki proses serupa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPM dan trend incoming diringkas oleh pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPM dan trend incoming pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gerbang penutupan D6–D7: (1) pastikan foto bukti perbaikan fisik terpasang; (2) periksa pembaruan dokumen PFMEA, Control Plan, dan instruksi kerja; (3) periksa apakah lini/part sejenis ikut diperbarui; (4) pantau data 3 pengiriman berturut-turut pasca-perbaikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus trend incoming dari awal sampai akhir: rumusan soal, penerapan pakem 3,4 DPMO setara tingkat sigma enam pada PPM dan trend incoming, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data trend incoming yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPM dan trend incoming dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: alih-alih sekadar menempel stiker 'pasang ring dengan benar', pemasok memasang sensor optik pada jig yang mengunci mesin pres jika ring belum terpasang (<em>poka-yoke</em>), lalu menerapkannya ke 4 lini sejenis lainnya. Latihan: susun satu contoh <em>poka-yoke</em> sederhana untuk mencegah komponen terbalik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar PPM dan trend incoming dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait PPM dan trend incoming") dan subbab berikutnya ("Sintesis sementara mengenai PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perancangan rangkaian elektronik sensor otomasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PPM dan trend incoming", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem SIPOC dan CTQ membuka tahap Define; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPM dan trend incoming sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan perbaikan dengan pembaruan Control Plan Bab 6. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap revisi dokumen 8D selesai ketika tanda tangan disetujui tanpa menuntut bukti fisik pembaruan PFMEA dan Control Plan.</p>
   </details>
+
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai PPM dan trend incoming</h3></summary>
-
+  <summary><h3>E. Meninjau D8: Verifikasi Efektivitas dan Penutupan SCAR</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan masalah benar-benar tuntas sebelum menghapus tiket dari daftar pantau terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPM dan trend incoming secara tepat dalam rangkaian pertanyaan terbuka seputar PPM dan trend incoming. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil trend incoming dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu melakukan audit penutupan SCAR berbasis bukti lapangan dan menutup siklus pembelajaran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai PPM dalam pertanyaan terbuka seputar PPM dan trend incoming</li>
-    <li>Pokok trend incoming pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Verifikasi efektivitas berbasis data tren pasca-implementasi; kunjungan verifikasi untuk SCAR berisiko tinggi; pengakuan tim (D8); pembaruan pustaka <em>lessons learned</em> untuk proyek APQP baru.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPM dan trend incoming, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: DMAIC: Define, Measure, Analyze, Improve, Control. Pembaca dikenalkan pada kosakata pokoknya — trend incoming — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar PPM dan trend incoming, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>SCAR effectiveness verification</em>: pengujian bukti bahwa tindakan korektif benar-benar menghilangkan modus kegagalan dalam kondisi produksi aktual selama periode tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPM dan trend incoming.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPM dan trend incoming, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Kriteria tutup resmi: (1) seluruh item D1–D7 lengkap dan terverifikasi bukti; (2) minimal 3 lot berturut-turut atau 30 hari produksi bebas cacat yang sama; (3) revisi Control Plan terverifikasi saat audit; (4) tiket ditutup dan dicatat di skor responsivitas pemasok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar PPM dan trend incoming yang memuat trend incoming: diketahui dan ditanyakan ditulis lebih dulu, pakem proses capable umumnya Cpk &amp;gt;= 1,33 diterapkan pada PPM dan trend incoming baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada trend incoming diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPM dan trend incoming, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: SCAR kebocoran tangki tidak ditutup saat dokumen dikirim tanggal 10, melainkan diberi status 'Pending Verification' hingga 3 pengiriman bulan berikutnya menunjukkan 0 kebocoran dan audit lapangan mengkonfirmasi alat uji baru bekerja. Latihan: sebutkan 3 alasan utama SQE menolak menutup laporan 8D.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar PPM dan trend incoming. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang PPM dan trend incoming") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pelaporan regulator keselamatan konsumen nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang PPM dan trend incoming" sebagai bekal masuk; tanpa bekal itu, PPM dan trend incoming kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar PPM dan trend incoming untuk dipakai pada bab berikutnya, "PPAP dan APQP". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem 3,4 DPMO setara tingkat sigma enam dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup blok tindakan korektif sebelum masuk ke audit proses pemasok di Bab 15. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menutup SCAR sebelum tenggat hanya demi mempercantik grafik persentase ketepatan waktu di rapat manajemen.</p>
   </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 15: PPAP dan APQP</h2></summary>
+<summary><h2>Bab 15: Audit Proses Pemasok (Second-Party Audit)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian PPAP dan APQP dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar PPAP dan APQP; Bukti, data, dan contoh pendukung PPAP dan APQP; Penerapan PPAP dan APQP pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan PPAP dan APQP sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian PPAP dan APQP dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPAP dan APQP secara tepat dalam rangkaian PPAP dan APQP. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai PPAP — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian PPAP dalam PPAP dan APQP</li>
-    <li>Pokok APQP pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPAP dan APQP dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (PPAP; APQP) diurai lebih dulu, sebab kekeliruan pada PPAP dan APQP umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPAP dan APQP bertumpu pada pakem kelompok ini: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPAP dan APQP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi PPAP dan APQP diambil kasus yang memuat PPAP, lalu PPAP dan APQP dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PPAP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPAP dan APQP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam PPAP dan APQP. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar PPAP dan APQP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, PPAP dan APQP meletakkan bekal bagi seluruh rangkaian PPAP dan APQP. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar PPAP dan APQP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan PPAP dan APQP dengan pakem 3,4 DPMO setara tingkat sigma enam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas cara merencanakan, mengeksekusi, dan menindaklanjuti audit langsung di lantai produksi pemasok dengan pendekatan proses.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar PPAP dan APQP</h3></summary>
-
+  <summary><h3>A. Program Audit Tahunan Pemasok Berbasis Risiko</h3></summary>
+  <p><strong>Catatan:</strong> Memprioritaskan waktu kunjungan SQE kepada pemasok dengan risiko tertinggi dan kinerja terendah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPAP dan APQP secara tepat dalam rangkaian PPAP dan APQP. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PPAP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun kalender audit tahunan pemasok menggunakan skor risiko dan hasil scorecard.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam PPAP dan APQP</li>
-    <li>Pokok hubungan dasar PPAP pada subbab ini</li>
-    <li>Pokok APQP pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Perbedaan audit sistem (ISO 9001), audit proses (VDA 6.3 / alur manufaktur), dan audit produk; frekuensi audit berdasarkan peringkat (A: 2–3 tahun/remote, B: tahunan, C/D: semesteran atau pasca-SCAR).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah PPAP dan APQP, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Unsur istilah yang menyusunnya (PPAP; APQP) diurai lebih dulu, sebab kekeliruan pada PPAP dan APQP umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Second-party audit</em>: audit yang dilakukan oleh perusahaan pembeli (atau pihak yang ditunjuknya) terhadap sistem atau proses pemasoknya sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks PPAP dan APQP.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada PPAP dan APQP, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prioritas penjadwalan: urutkan pemasok berdasarkan gabungan (a) status komponen kritis SC/CC; (b) skor scorecard $< 80$; (c) riwayat SCAR berulang; (d) belum pernah diaudit $> 24$ bulan; (e) perubahan 4M besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang PPAP dan APQP yang memuat PPAP: diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada PPAP dan APQP baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada PPAP diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada PPAP dan APQP, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dengan 2 SQE dan 60 pemasok aktif, program tahunan menjadwalkan 12 audit proses mendalam untuk pemasok Kelas C/kritis dan tinjauan dokumen jarak jauh bagi pemasok Kelas A. Latihan: tentukan prioritas audit dari 4 profil pemasok berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam PPAP dan APQP. Ruang subbab sebelumnya ("Pengertian PPAP dan APQP dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung PPAP dan APQP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas audit sertifikasi pihak ketiga ISO 9001 (milik Buku 59).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian PPAP dan APQP dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, PPAP dan APQP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung PPAP dan APQP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan data scorecard Bab 4 dengan kunjungan fisik lapangan. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada PPAP dan APQP ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta kendali Shewhart: UCL dan LCL pada ±3 sigma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengaudit pemasok terdekat dan paling ramah secara berulang sementara pemasok kritis berkinerja buruk tidak pernah dikunjungi.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung PPAP dan APQP</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPAP dan APQP secara tepat dalam rangkaian PPAP dan APQP. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PPAP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam PPAP dan APQP</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung PPAP pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPAP dan APQP dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cp 0,96 berarti proses belum memenuhi spesifikasi. Unsur istilah yang menyusunnya (PPAP; APQP) diurai lebih dulu, sebab kekeliruan pada PPAP dan APQP umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPAP dan APQP bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPAP dan APQP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi PPAP dan APQP diambil kasus yang memuat PPAP, lalu PPAP dan APQP dikerjakan mengikuti pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PPAP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPAP dan APQP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini PPAP dan APQP dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar PPAP dan APQP") dan subbab berikutnya ("Penerapan PPAP dan APQP pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar PPAP dan APQP" sebagai bekal masuk; tanpa bekal itu, PPAP dan APQP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan PPAP dan APQP pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan PPAP dan APQP dengan pakem SIPOC dan CTQ membuka tahap Define; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Penerapan PPAP dan APQP pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Menyiapkan Rencana Audit dan Daftar Periksa Berbasis Proses</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga kunjungan audit fokus pada bukti fisik berisiko tinggi, bukan dokumen seremonial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPAP dan APQP secara tepat dalam rangkaian PPAP dan APQP. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PPAP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun rencana audit (<em>audit plan</em>) satu hari dan daftar periksa terarah sesuai proses spesifik pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan PPAP dalam PPAP dan APQP</li>
-    <li>Pokok APQP pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Penelusuran pra-audit (scorecard, SCAR terbuka, riwayat PPAP, keluhan lama); fokus proses (<em>turtle diagram</em>: input, peralatan, kompetensi, metode, metrik); alokasi waktu 70% lantai pabrik vs 30% ruang rapat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti PPAP dan APQP sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Unsur istilah yang menyusunnya (PPAP; APQP) diurai lebih dulu, sebab kekeliruan pada PPAP dan APQP umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Process trail audit</em>: teknik audit yang mengikuti aliran satu komponen fisik dari gudang bahan baku hingga dermaga pengiriman untuk menguji konsistensi seluruh pengendalian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur PPAP dan APQP diringkas oleh pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi PPAP dan APQP pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Struktur rencana 1 hari: 09.00 Pembukaan; 09.30 Tinjauan tren mutu & SCAR terbuka; 10.30–14.30 Telusur lantai produksi (penerimaan, proses inti, alat ukur, karantina, pengiriman); 15.00 Konfirmasi bukti; 16.00 Penutupan & rangkuman temuan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus PPAP dari awal sampai akhir: rumusan soal, penerapan pakem Cpk sama dengan Cp hanya bila proses terpusat pada PPAP dan APQP, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data PPAP yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang PPAP dan APQP dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saat mengaudit pemasok <em>heat treatment</em>, daftar periksa memprioritaskan verifikasi kalibrasi termokopel tungku, catatan kurva suhu-waktu, dan pemisahan keranjang <em>before/after heat treat</em>. Latihan: susun 5 pertanyaan audit khusus untuk proses injeksi plastik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam PPAP dan APQP. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung PPAP dan APQP") dan subbab berikutnya ("Sintesis sementara mengenai PPAP dan APQP") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menguraikan buku penuh standar VDA 6.3 berhak cipta.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung PPAP dan APQP" sebagai bekal masuk; tanpa bekal itu, PPAP dan APQP kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai PPAP dan APQP", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil PPAP dan APQP sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan teknik pelaksanaan wawancara di Subbab C. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada PPAP dan APQP rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam PPAP dan APQP. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SIPOC dan CTQ membuka tahap Define, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghabiskan 6 jam di ruang rapat hanya memeriksa tanda tangan dokumen manual mutu tanpa menyentuh lantai produksi.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai PPAP dan APQP</h3></summary>
-
+  <summary><h3>C. Teknik Bukti Objektif dan Telusur Mundur (Traceability Drill)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji keaslian sistem mutu melalui latihan pelacakan waktu nyata di lapangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan PPAP dan APQP secara tepat dalam rangkaian PPAP dan APQP. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok PPAP tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjalankan <em>traceability drill</em> (uji telusur maju/mundur) untuk memverifikasi ketangguhan rekaman lot pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai PPAP dalam PPAP dan APQP</li>
-    <li>Pokok APQP pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Prinsip 'tunjukkan buktinya' (<em>show me</em>); memilih sampel acak sendiri di lini (bukan yang disiapkan pemasok); menguji pelacakan mundur dari satu unit barang jadi hingga MTC baja dan operator shift.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: PPAP dan APQP dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — proses capable umumnya Cpk &amp;gt;= 1,33. Istilah penyusunnya — PPAP; APQP — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam PPAP dan APQP. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Objective evidence</em>: data, catatan, pengamatan fisik, atau hasil pengukuran terverifikasi yang mendukung kebenaran atau kegagalan suatu persyaratan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada PPAP dan APQP bertumpu pada pakem kelompok ini: Cpk sama dengan Cp hanya bila proses terpusat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal PPAP dan APQP dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah latihan telusur: (1) pilih 1 kotak acak siap kirim di dermaga; (2) catat nomor lot kemasan; (3) minta pemasok menunjukkan catatan inspeksi akhir, log proses mesin, hasil uji lab, dan sertifikat MTC bahan baku dalam target waktu (misal $< 30$ menit).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi PPAP dan APQP diambil kasus yang memuat PPAP, lalu PPAP dan APQP dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data PPAP dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga PPAP dan APQP harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pemasok mengklaim ketertelusuran penuh, tetapi saat diuji telusur mundur mereka gagal menemukan catatan suhu oven untuk batch 2 minggu lalu karena log kertas hilang. Latihan: sebutkan 4 dokumen yang wajib terhubung saat <em>traceability drill</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini PPAP dan APQP dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan PPAP dan APQP pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penulisan laporan audit ISO 19011 penuh (milik Buku 59).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan PPAP dan APQP pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, PPAP dan APQP kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal PPAP dan APQP untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan PPAP dan APQP dengan pakem SIPOC dan CTQ membuka tahap Define; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguji klaim ketertelusuran Bab 3 dan integritas data Bab 12 secara nyata. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan tim pemasok yang memilihkan satu folder sampel terbaik yang sudah mereka siapkan semalam sebelumnya.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Menulis Temuan Audit yang Jelas, Adil, dan Dapat Ditindaklanjuti</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari temuan kabur yang memicu perdebatan dan sulit ditutup.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merumuskan pernyataan ketidaksesuaian (NC) audit dengan formula persyaratan–bukti–kesenjangan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kategori temuan (Major NC, Minor NC, OFI/Observasi); formula P-B-K (Persyaratan yang dilanggar, Bukti objektif spesifik, Kesenjangan yang ditemukan); larangan menulis asumsi atau opini pribadi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Major Non-Conformity</em>: kegagalan sistemik atau tidak adanya pengendalian yang dapat menyebabkan pengiriman produk cacat ke pelanggan atau melanggar syarat keselamatan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Formula penulisan: '[Persyaratan] Control Plan rev.2 mensyaratkan verifikasi mikrometer tiap awal shift. [Bukti] Pada mesin CNC-04 tanggal 12 Nov pukul 10.00, ditemukan mikrometer M-12 tanpa catatan cek harian selama 4 hari berturut-turut. [Kesenjangan] Kontrol alat ukur tidak dijalankan.'</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: temuan buruk berbunyi 'gudang berantakan'; temuan baik merinci 'ditemukan 3 kotak tanpa stiker status (OK/HOLD) berada di area stok siap pakai dekat jalur perakitan'. Latihan: ubah pernyataan kabur 'operator tidak kompeten' menjadi pernyataan P-B-K yang objektif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penilaian skor numerik spesifik merek OEM.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempermudah verifikasi penutupan temuan pada Subbab E. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur opini pribadi atau saran cara memperbaiki yang memaksa ke dalam pernyataan temuan ketidaksesuaian.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Tindak Lanjut Penutupan Temuan Audit dan Verifikasi Efektivitas</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan hasil kunjungan lapangan menghasilkan peningkatan nyata di pabrik pemasok.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengelola tenggat penutupan rencana tindakan korektif (CAP) hasil audit beserta verifikasi buktinya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Batas waktu pengajuan rencana aksi (misal 14 hari) dan bukti penutupan (30–60 hari); perbedaan bukti dokumen vs verifikasi kunjungan ulang; pemutakhiran skor audit di scorecard.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>CAP (Corrective Action Plan)</em>: jadwal tertulis berisi akar masalah, tindakan perbaikan, penanggung jawab, dan target penyelesaian atas setiap temuan audit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gerbang tutup temuan: audit belum dianggap tuntas pada hari penutupan kunjungan; status tetap terbuka sampai SQE memvalidasi foto, dokumen revisi, dan data operasional bukti penutupan seluruh temuan Major dan Minor.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: temuan Major berupa ketiadaan pembatas area karantina wajib ditutup dengan foto pemasangan pagar/garis merah, prosedur tertulis revisi, dan bukti audit ulang 30 hari berikutnya. Latihan: tentukan batas waktu penutupan wajar bagi temuan Major vs OFI.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pencabutan sertifikasi resmi oleh lembaga sertifikasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus audit menuju program pengembangan pemasok di Bab 16. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan follow-up laporan audit setelah pulang sehingga temuan sama persis ditemukan kembali satu tahun kemudian.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 16: Perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah</h2></summary>
+<summary><h2>Bab 16: Program Pengembangan Pemasok (Supplier Development)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian tindakan terhadap supplier bermasalah dan kedudukannya dalam bab ini; Mekanisme tindakan terhadap supplier bermasalah langkah demi langkah; Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah; Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian tindakan terhadap supplier bermasalah dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tindakan terhadap supplier bermasalah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian tindakan terhadap supplier bermasalah dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tindakan terhadap supplier bermasalah dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — SIPOC dan CTQ membuka tahap Define. Istilah penyusunnya — tindakan terhadap supplier bermasalah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tindakan terhadap supplier bermasalah bertumpu pada pakem kelompok ini: proses capable umumnya Cpk &amp;gt;= 1,33. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tindakan terhadap supplier bermasalah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah diambil kasus yang memuat tindakan terhadap supplier bermasalah, lalu tindakan terhadap supplier bermasalah dikerjakan mengikuti pakem Cp 0,96 berarti proses belum memenuhi spesifikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tindakan terhadap supplier bermasalah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tindakan terhadap supplier bermasalah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme tindakan terhadap supplier bermasalah langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tindakan terhadap supplier bermasalah meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Ke depan, hasilnya diteruskan ke "Mekanisme tindakan terhadap supplier bermasalah langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah dengan pakem 3,4 DPMO setara tingkat sigma enam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini beralih dari sekadar menilai dan menolak menjadi membangun kemampuan teknis serta kemandirian kualitas pemasok jangka panjang.</p>
 
   <details>
-  <summary><h3>B. Mekanisme tindakan terhadap supplier bermasalah langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Memilih Pemasok Sasaran Pengembangan (Pareto &amp; Strategis)</h3></summary>
+  <p><strong>Catatan:</strong> Memfokuskan investasi pembinaan SQE pada pemasok yang memberi dampak perbaikan terbesar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tindakan terhadap supplier bermasalah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyeleksi kandidat program pengembangan pemasok berbasis potensi bisnis dan tingkat keparahan masalah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme tindakan terhadap supplier bermasalah langkah demi langkah dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Beda <em>supplier corrective action</em> (reaktif) vs <em>supplier development</em> (proaktif membangun sistem); kriteria pemilihan (berulang di 5 besar Pareto cacat, komponen strategis tanpa alternatif mudah, komitmen pimpinan pemasok).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tindakan terhadap supplier bermasalah dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — tindakan terhadap supplier bermasalah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Supplier development</em>: kolaborasi terstruktur pembeli dan pemasok untuk meningkatkan kapabilitas proses, kompetensi SDM, dan daya saing mutu/biaya pemasok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tindakan terhadap supplier bermasalah bertumpu pada pakem kelompok ini: Cpk sama dengan Cp hanya bila proses terpusat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tindakan terhadap supplier bermasalah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gerbang komitmen awal: pastikan pimpinan puncak pemasok menandatangani piagam proyek bersama dan menyediakan tim internal yang berdedikasi — jangan melakukan proyek sepihak bila pemilik pabrik tidak peduli.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah diambil kasus yang memuat tindakan terhadap supplier bermasalah, lalu tindakan terhadap supplier bermasalah dikerjakan mengikuti pakem DMAIC: Define, Measure, Analyze, Improve, Control sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tindakan terhadap supplier bermasalah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tindakan terhadap supplier bermasalah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pemasok komponen plastik lokal strategis mengalami cacat sink mark 2,5% tetapi memiliki harga kompetitif dan pemilik yang kooperatif; dipilih untuk proyek pembinaan 6 bulan bersama SQE. Latihan: sebutkan 3 tanda bahwa pemasok belum siap dibina (lebih baik diganti).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Ruang subbab sebelumnya ("Pengertian tindakan terhadap supplier bermasalah dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas skema pendanaan modal kerja atau pinjaman pembelian mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian tindakan terhadap supplier bermasalah dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah dengan pakem 3,4 DPMO setara tingkat sigma enam; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengubah temuan scorecard Bab 4 dan audit Bab 15 menjadi rencana aksi bersama. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada tindakan terhadap supplier bermasalah, kekeliruan khas pembaca adalah tertukar antara tindakan terhadap supplier bermasalah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghabiskan berbulan-bulan membina pemasok yang tidak mau mengalokasikan waktu stafnya sendiri untuk belajar.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Pada akhir subbab, pembaca sanggup membedakan tindakan terhadap supplier bermasalah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah</li>
-    <li>Pokok kegagalan model tindakan terhadap supplier bermasalah pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tindakan terhadap supplier bermasalah dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (tindakan terhadap supplier bermasalah) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tindakan terhadap supplier bermasalah bertumpu pada pakem kelompok ini: DMAIC: Define, Measure, Analyze, Improve, Control. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tindakan terhadap supplier bermasalah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah diambil kasus yang memuat tindakan terhadap supplier bermasalah, lalu tindakan terhadap supplier bermasalah dikerjakan mengikuti pakem SIPOC dan CTQ membuka tahap Define sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tindakan terhadap supplier bermasalah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tindakan terhadap supplier bermasalah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Ruang subbab sebelumnya ("Mekanisme tindakan terhadap supplier bermasalah langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme tindakan terhadap supplier bermasalah langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah</h3></summary>
-
+  <summary><h3>B. Workshop Bersama: PFMEA, Control Plan, MSA, dan Dasar SPC</h3></summary>
+  <p><strong>Catatan:</strong> Mentransfer kompetensi Core Tools kepada tim produksi dan mutu pemasok lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tindakan terhadap supplier bermasalah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu merancang modul pelatihan praktis satu hari di lokasi pemasok berbasis komponen nyata.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Mengajar pakai contoh part asli pemasok (bukan teori abstrak); lokakarya pemetaan PFMEA ulang; latihan Gage R&amp;R langsung dengan alat ukur pemasok; pengenalan bagan kendali sederhana.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tindakan terhadap supplier bermasalah, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — tindakan terhadap supplier bermasalah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>On-the-job coaching</em>: metode pelatihan langsung di lantai produksi menggunakan mesin, produk, dan alat ukur nyata milik pemasok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tindakan terhadap supplier bermasalah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tindakan terhadap supplier bermasalah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutan 4 sesi praktis: (1) pahami cacat utama & PFD; (2) perbaiki deteksi & risiko di PFMEA; (3) uji kelayakan alat ukur lewat MSA sederhana; (4) terapkan pemantauan SPC/checksheet langsung di mesin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah yang memuat tindakan terhadap supplier bermasalah: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada tindakan terhadap supplier bermasalah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tindakan terhadap supplier bermasalah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tindakan terhadap supplier bermasalah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: tim SQE mendampingi operator bengkel bubut menghitung sendiri rata-rata dan rentang (X-bar/R) dari 25 buah poros nyata sehingga mereka memahami batas peringatan sebelum barang menjadi scrap. Latihan: susun agenda pelatihan 4 jam paling efektif untuk pemasok Tier 2 berskala UKM.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas silabus sertifikasi instruktur profesional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang tindakan terhadap supplier bermasalah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan kompetensi pemasok dengan standar APQP/Control Plan Bab 5–6. Sumber: [S3] AIAG APQP-3 (2024).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tindakan terhadap supplier bermasalah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DMAIC: Define, Measure, Analyze, Improve, Control); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memberikan presentasi slide teori 150 halaman berbahasa asing kepada operator dan supervisor yang butuh panduan kerja sederhana.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang tindakan terhadap supplier bermasalah</h3></summary>
-
+  <summary><h3>C. Proyek Perbaikan Kapabilitas Bersama (Kaizen / QCC Pemasok)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan PPM secara nyata melalui proyek perbaikan terukur 90–180 hari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tindakan terhadap supplier bermasalah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menetapkan sasaran proyek perbaikan mutu bersama dengan target angka awal dan akhir.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang tindakan terhadap supplier bermasalah dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Definisi masalah & baseline PPM; pengumpulan data stratifikasi (mesin, shift, bahan, rongga); eksperimen perbaikan bertahap; standardisasi hasil ke instruksi kerja.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tindakan terhadap supplier bermasalah dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — proses capable umumnya Cpk &amp;gt;= 1,33. Pembaca dikenalkan pada kosakata pokoknya — tindakan terhadap supplier bermasalah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Baseline vs Target</em>: perbandingan kuantitatif kondisi sebelum proyek dimulai terhadap tujuan akhir yang terukur dalam rentang waktu tertentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tindakan terhadap supplier bermasalah bertumpu pada pakem kelompok ini: SIPOC dan CTQ membuka tahap Define. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tindakan terhadap supplier bermasalah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Format evaluasi proyek: pantau perkembangan mingguan dengan grafik sederhana — misalnya penurunan persentase cacat dari 4,2% menjadi &lt; 0,5% dan peningkatan $C_{pk}$ dari 0,85 ke &gt; 1,33 dalam 12 minggu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah diambil kasus yang memuat tindakan terhadap supplier bermasalah, lalu tindakan terhadap supplier bermasalah dikerjakan mengikuti pakem Cp 0,96 berarti proses belum memenuhi spesifikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tindakan terhadap supplier bermasalah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tindakan terhadap supplier bermasalah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: proyek bersama di pemasok stamping memperbaiki sudut penjepit die dan pelumasan sehingga cacat sobek turun dari 3,8% menjadi 0,3% dan menghemat biaya scrap Rp35.000.000/bulan. Latihan: rumuskan sasaran SMART untuk proyek perbaikan dimensi pada mesin injeksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang studi kasus terpadu penuh lintas DOE (milik Buku 61).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia". Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami tindakan terhadap supplier bermasalah dengan pakem Cpk sama dengan Cp hanya bila proses terpusat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan hasil praktis pembinaan sebelum memasuki sub-pemasok di Subbab D. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memulai proyek perbaikan bersama tanpa mencatat angka baseline awal sehingga keberhasilan akhir tidak dapat dibuktikan.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Mengelola Risiko Sub-Pemasok (Tier 2 &amp; Tier 3 Management)</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas pengawasan mutu melewati pemasok langsung hingga ke sumber bahan baku/proses khusus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang persyaratan kontrol yang harus dijalankan pemasok Tier 1 terhadap sub-pemasok khususnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Risiko proses khusus (<em>heat treatment</em>, <em>electroplating</em>, pengecatan, pengecoran) yang sering disubkontrakkan; kewajiban persetujuan sub-pemasok; hak audit berlapis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Sub-tier supplier</em>: pemasok tingkat kedua atau ketiga yang menjual bahan baku, komponen, atau proses khusus kepada pemasok langsung (Tier 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pengendalian 3 lapis: (1) minta daftar seluruh sub-pemasok komponen kritis di paket PPAP; (2) larang pemindahan subkontrak tanpa izin PCN; (3) audit proses khusus berkala oleh SQE Tier 1 atau bersama OEM.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: masalah pengelupasan krom pada gagang pintu ternyata berasal dari bengkel pelapisan Tier 3 baru yang dipakai diam-diam oleh Tier 1; solusi permanen dilakukan dengan mengunci daftar sub-pemasok resmi. Latihan: sebutkan 3 proses khusus yang wajib dipantau hingga tingkat Tier 2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas manajemen rantai pasok komoditas tambang internasional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan konsep <em>flow-down</em> Bab 1 dengan kontrol PCN Bab 3. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan bahwa audit terhadap pemasok Tier 1 otomatis menjamin mutu proses yang disubkontrakkan keluar pabrik.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Strategi Dual-Sourcing dan De-Sourcing Terkendali</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan jalan keluar aman bila pembinaan pemasok gagal memulihkan kinerja.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang transisi pemindahan pesanan (<em>de-sourcing</em>) tanpa memutus pasokan produksi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kapan beralih ke pemasok kedua (<em>dual-source</em>); membangun stok penyangga transisi (<em>safety bank</em>); kualifikasi & PPAP pemasok pengganti sebelum memutus pemasok lama; penarikan kembali cetakan/tooling milik pembeli.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Safety bank / transition stock</em>: persediaan pengaman sementara yang dibangun guna menjembatani waktu tunggu saat pemindahan cetakan atau perpindahan pemasok.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutan transisi aman: (1) kualifikasi dan luluskan PPAP pemasok baru; (2) bangun stok penyangga 4–8 minggu di gudang; (3) alihkan pesanan bertahap (misal 25% → 50% → 100%); (4) tarik aset tooling dan dokumentasi teknis secara resmi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebelum memutus pemasok cetakan karet yang terus gagal PPM selama 4 kuartal, perusahaan meluluskan pemasok pengganti dan menimbun stok 6 minggu sehingga lini perakitan tetap berjalan mulus tanpa henti satu menit pun. Latihan: sebutkan 2 risiko fatal jika cetakan ditarik sebelum PPAP pemasok baru disetujui.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sengketa kepemilikan aset tooling secara hukum perdata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus hidup pemasok secara utuh sebelum masuk studi kasus lokal Bab 17. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan kontrak pemasok lama secara emosional sebelum pemasok baru siap memproduksi pada kapasitas dan mutu penuh.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 17: Perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia</h2></summary>
+<summary><h2>Bab 17: Studi Kasus Rantai Pasok Industri Manufaktur Indonesia</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia; Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah; Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia; Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan seluruh prinsip Buku 60 ke dalam skenario realistis industri komponen otomotif dan manufaktur lokal di Indonesia.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>A. Profil Kasus: Komponen Braket Stamping dari Pemasok Tier 2 Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan konteks masalah berulang pada pemasok komponen logam lokal bervolume menengah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh program supplier di industri otomotif Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menganalisis konteks data baseline, struktur rantai pasok, dan keluhan mutu pada studi kasus.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia</li>
-    <li>Pokok hubungan dasar contoh program supplier di industri otomotif Indonesia pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Data volume kirim 50.000 pcs/bulan; keluhan dimensi lubang bergeser & tepi tajam (<em>burr</em>); PPM awal 1.800 PPM; ketiadaan inspeksi akhir sistematis di Tier 2; target penurunan menjadi &lt; 100 PPM.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh program supplier di industri otomotif Indonesia, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Case baseline</em>: potret kuantitatif awal (PPM, OTD, tingkat keluhan, dan biaya sortir) sebelum intervensi manajemen mutu dijalankan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh program supplier di industri otomotif Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Diagnosa cepat: petakan alur dari OEM → Tier 1 perakitan → Tier 2 stamping → pemasok gulungan baja. Tandai titik mana saja yang tidak memiliki verifikasi terukur (CoA, checksheet, dan batas <em>burr</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia yang memuat contoh program supplier di industri otomotif Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada contoh program supplier di industri otomotif Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh program supplier di industri otomotif Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh data kasus: selama 3 bulan terakhir ditemukan 270 unit cacat dari 150.000 unit diterima ($	ext{PPM} = 1.800$), memicu 2 kali henti lini dan biaya sortir Rp18.000.000. Latihan: hitung proyeksi kerugian tahunan jika tren cacat ini tidak dihentikan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Ruang subbab berikutnya ("Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Data studi kasus disusun sebagai simulasi edukatif berbasis pola umum industri otomotif nasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh program supplier di industri otomotif Indonesia meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Ke depan, hasilnya diteruskan ke "Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengintegrasikan Bab 1, Bab 4, dan Bab 8 dalam satu skenario nyata. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh program supplier di industri otomotif Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SIPOC dan CTQ membuka tahap Define); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung menyimpulkan pemasok 'tidak mampu' tanpa memeriksa terlebih dahulu apakah gambar dan batas toleransi <em>burr</em> sudah jelas di SQA.</p>
   </details>
 
+
   <details>
-  <summary><h3>B. Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Penyelarasan SQA, Standar Sampling, dan Peningkatan Gerbang IQC</h3></summary>
+  <p><strong>Catatan:</strong> Membangun perlindungan cepat di lini penerima sembari menertibkan perjanjian mutu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh program supplier di industri otomotif Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan skema ANSI/ASQ Z1.4 Tightened dan instrumen ukur tepat untuk menghentikan lolosnya cacat ke perakitan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Revisi batas teknis <em>burr</em> di gambar/IIS; penerapan <em>switching rule</em> ke Tightened (lot $N=10.000$, G-II, kode L, $AQL=0{,}65$); penambahan CoA nomor coil baja per pengiriman.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh program supplier di industri otomotif Indonesia sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Stabilization phase</em>: fase awal 30 hari pertama yang fokus menahan arus barang cacat sambil menyiapkan investigasi akar masalah di lokasi pemasok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh program supplier di industri otomotif Indonesia diringkas oleh pakem kelompok berikut: Cpk sama dengan Cp hanya bila proses terpusat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh program supplier di industri otomotif Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur transisi: aktifkan pemberitahuan NCR dan pasang aturan Tightened di log IQC; lakukan peninjauan <em>boundary sample</em> batas maksimum <em>burr</em> yang disepakati bersama antara inspektur Tier 1 dan supervisor Tier 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh program supplier di industri otomotif Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem DMAIC: Define, Measure, Analyze, Improve, Control pada contoh program supplier di industri otomotif Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh program supplier di industri otomotif Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh program supplier di industri otomotif Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: setelah batas <em>burr</em> $0{,}10\,\text{mm}$ disepakati dengan foto makro dan verifikasi awal coil baja diwajibkan, persentase cacat yang lolos ke lini perakitan langsung turun 90% dalam 2 minggu pertama. Latihan: jelaskan mengapa <em>boundary sample</em> wajib ditandatangani kedua pihak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas negosiasi perubahan harga komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem proses capable umumnya Cpk &amp;gt;= 1,33; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh program supplier di industri otomotif Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan prinsip Bab 3, Bab 9, dan Bab 10. Sumber: [S1] Plast Plastics (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh program supplier di industri otomotif Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cpk sama dengan Cp hanya bila proses terpusat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Meningkatkan pemeriksaan IQC secara permanen tanpa menetapkan target pemulihan ke proses produksi Tier 2.</p>
   </details>
 
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh program supplier di industri otomotif Indonesia, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Cpk sama dengan Cp hanya bila proses terpusat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh program supplier di industri otomotif Indonesia.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia yang memuat contoh program supplier di industri otomotif Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada contoh program supplier di industri otomotif Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh program supplier di industri otomotif Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh program supplier di industri otomotif Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme contoh program supplier di industri otomotif Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem DMAIC: Define, Measure, Analyze, Improve, Control dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia</h3></summary>
-
+  <summary><h3>C. Audit Proses Bersama dan Penemuan Akar Masalah di Lantai Stamping</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan kunjungan audit terarah dan teknik 5-Why di pabrik Tier 2.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia.</p>
-
+  <p>Pembaca mampu mengenali keterkaitan temuan lapangan (keausan die, pemeliharaan molor, tanpa verifikasi coil) dengan angka PPM tinggi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; dimensi hitung terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Temuan kunci: jadwal pengasahan <em>punch/die</em> tidak berbasis jumlah pukulan (<em>stroke count</em>); tidak ada <em>coil straightener check</em>; ukuran lubang diukur memakai penggaris baja kasar alih-alih <em>pin gauge</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh program supplier di industri otomotif Indonesia dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — SIPOC dan CTQ membuka tahap Define. Pembaca dikenalkan pada kosakata pokoknya — contoh program supplier di industri otomotif Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Gap finding</em>: perbedaan nyata antara proses yang diasumsikan berjalan dengan praktik operasional aktual di lantai produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh program supplier di industri otomotif Indonesia bertumpu pada pakem kelompok ini: proses capable umumnya Cpk &amp;gt;= 1,33. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh program supplier di industri otomotif Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Rantai 5-Why lapangan: (1) tepi tajam terjadi karena celah pisau die membesar; (2) die aus melewati batas karena diasah hanya 'kalau sudah kelihatan tajam'; (3) tidak ada penghitung <em>stroke</em> atau jadwal preventif; (4) alat ukur di mesin tidak memadai untuk deteksi awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia diambil kasus yang memuat contoh program supplier di industri otomotif Indonesia, lalu contoh program supplier di industri otomotif Indonesia dikerjakan mengikuti pakem Cp 0,96 berarti proses belum memenuhi spesifikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh program supplier di industri otomotif Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh program supplier di industri otomotif Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: inspektur Tier 2 sebelumnya hanya mengecek dimensi awal shift dan tidak pernah mengecek ulang saat pergantian gulungan baja baru; audit mengidentifikasi celah tersebut di baris PFMEA. Latihan: tulis satu temuan audit P-B-K untuk ketiadaan jadwal pengasahan die.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kalkulasi desain geometri cetakan progresif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan contoh program supplier di industri otomotif Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia dengan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan contoh program supplier di industri otomotif Indonesia</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh program supplier di industri otomotif Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Pada akhir subbab, pembaca sanggup membedakan contoh program supplier di industri otomotif Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan contoh program supplier di industri otomotif Indonesia dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh program supplier di industri otomotif Indonesia sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (contoh program supplier di industri otomotif Indonesia) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh program supplier di industri otomotif Indonesia diringkas oleh pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh program supplier di industri otomotif Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh program supplier di industri otomotif Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma pada contoh program supplier di industri otomotif Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh program supplier di industri otomotif Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh program supplier di industri otomotif Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang contoh program supplier di industri otomotif Indonesia" sebagai bekal masuk; tanpa bekal itu, contoh program supplier di industri otomotif Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah". Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem proses capable umumnya Cpk &amp;gt;= 1,33; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh program supplier di industri otomotif Indonesia sebagai bahan mentahnya.</p>
-
+  <p>Menggabungkan metode investigasi Bab 14 dan audit proses Bab 15. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh program supplier di industri otomotif Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami contoh program supplier di industri otomotif Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem DMAIC: Define, Measure, Analyze, Improve, Control, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyalahkan operator tekan atas terjadinya <em>burr</em> padahal mata pisau die sudah melewati batas masa pakai.</p>
   </details>
+
+
+  <details>
+  <summary><h3>D. Implementasi Perbaikan, Revisi Control Plan, dan Uji Pemulihan</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan perbaikan sistematis dan membuktikan hasil melalui tren penurunan PPM.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi keberhasilan paket perbaikan (jadwal <em>stroke</em> die, <em>pin gauge</em>, SPC sederhana, dan verifikasi 5 lot).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemasangan penghitung <em>stroke</em> otomatis (servis tiap 25.000 pukulan); pengadaan <em>go/no-go pin gauge</em> terkalibrasi; pembaruan <em>Control Plan</em> &amp; instruksi awal shift; monitoring 5 lot Tightened.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Sustainment proof</em>: konsistensi hasil mutu yang melampaui periode uji coba awal berkat perubahan permanen pada sistem pemeliharaan dan kontrol proses.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji pemulihan: pantau 5 lot pengiriman beruntun pada skema Tightened; catat jumlah cacat aktual (0 cacat kritis, PPM turun dari 1.800 ke 40 PPM) lalu kembalikan ke inspeksi Normal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dalam 4 bulan pasca-perbaikan, OTD naik dari 82% menjadi 96%, PPM turun menjadi 40 PPM, dan total biaya sortir/henti lini turun dari Rp18.000.000 menjadi nol. Latihan: hitung persentase penurunan PPM dari 1.800 menjadi 40 PPM.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas integrasi data sensor IoT pabrik pintar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan sinergi Bab 6, Bab 10, dan Bab 16 dalam praktik nyata. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pelatihan ulang operator pengganti saat personel lama pindah shift sehingga praktik cek awal hilang lagi.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>E. Pelajaran yang Dipetik (Lessons Learned) dan Replikasi Sistemik</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah satu kasus sukses menjadi standar baku bagi seluruh pemasok serupa.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun rangkuman <em>lessons learned</em> yang dapat direplikasi ke pemasok stamping maupun plastik lainnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pola masalah umum pemasok lokal (ketergantungan individu, alat ukur kurang, jadwal servis reaktif); 3 aturan pencegahan yang dimasukkan ke checklist kualifikasi pemasok baru.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Horizontal replication</em>: memanfaatkan pembelajaran satu proyek untuk mencegah masalah serupa muncul di pemasok baru lainnya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pembaruan standar: (1) tambahkan cek keberadaan penghitung <em>stroke</em> ke SAQ Bab 2; (2) wajibkan <em>boundary sample</em> visual sejak tahap PPAP; (3) masukkan pemantauan revisi Control Plan ke agenda QBR triwulanan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: setelah pelajaran kasus braket dimasukkan ke formulir kualifikasi pemasok baru, 2 calon pemasok stamping lain langsung meningkatkan kontrol pemeliharaan die sebelum produksi perdana dimulai. Latihan: rumuskan 3 poin pelajaran terpenting dari studi kasus Bab 17.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas publikasi ilmiah eksternal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan ringkasan komprehensif implementasi pada bab penutup Bab 18. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan laporan penutupan kasus di arsip folder lama tanpa pernah memperbarui formulir kualifikasi pemasok baru.</p>
+  </details>
+
 
 </details>
 
+
 <details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah</h2></summary>
+<summary><h2>Bab 18: Digitalisasi Mutu Pemasok dan Peta Jalan Implementasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui penerapan tindakan terhadap supplier bermasalah pada kasus nyata; Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah; Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah; Pertanyaan terbuka terkait tindakan terhadap supplier bermasalah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup membahas pemanfaatan portal pemasok digital untuk mempercepat aliran data, plus peta jalan 90 hari membangun sistem mutu pemasok dari nol.</p>
 
   <details>
-  <summary><h3>A. Penerapan tindakan terhadap supplier bermasalah pada kasus nyata</h3></summary>
-
+  <summary><h3>A. Arsitektur Dasar Portal Pemasok dan Aliran Data Digital</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi kesalahan salin manual dan keterlambatan email melalui satu sumber data bersama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tindakan terhadap supplier bermasalah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengidentifikasi modul inti sistem manajemen mutu pemasok digital (SQM portal).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan tindakan terhadap supplier bermasalah pada kasus nyata dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; dimensi hitung terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Modul utama: repositori sertifikat/ASL dengan pengingat kedaluwarsa otomatis; pengunggahan CoA/PPAP digital; alur tiket NCR/SCAR/8D terpantau; dasbor scorecard real-time.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tindakan terhadap supplier bermasalah sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Pembaca dikenalkan pada kosakata pokoknya — tindakan terhadap supplier bermasalah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Supplier Quality Management (SQM) Portal</em>: platform terpusat tempat pembeli dan pemasok bertukar dokumen mutu, data inspeksi, dan status tindakan korektif secara daring.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tindakan terhadap supplier bermasalah diringkas oleh pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tindakan terhadap supplier bermasalah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi kesiapan digitalisasi: pastikan proses manual (formulir SQA, nomor lot, dan aturan switching rules) **sudah rapi dan konsisten** terlebih dahulu sebelum mengotomasi ke perangkat lunak agar tidak mempercepat kekacauan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tindakan terhadap supplier bermasalah dari awal sampai akhir: rumusan soal, penerapan pakem Cpk sama dengan Cp hanya bila proses terpusat pada tindakan terhadap supplier bermasalah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tindakan terhadap supplier bermasalah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tindakan terhadap supplier bermasalah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pengingat otomatis H-30 hari sebelum sertifikat ISO 9001 pemasok habis mencegah pembelian tidak sengaja dari pemasok tidak patuh tanpa harus mengecek spreadsheet satu per satu. Latihan: pilih 3 modul SQM yang paling mendesak bagi pabrik berkapasitas 50 pemasok.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mempromosikan merek vendor perangkat lunak komersial tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tindakan terhadap supplier bermasalah meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tindakan terhadap supplier bermasalah sebagai bahan mentahnya.</p>
-
+  <p>Mengintegrasikan seluruh alur dokumen Bab 2–15 dalam satu arsitektur. Sumber: [S4] IATF 16949:2016.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tindakan terhadap supplier bermasalah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem proses capable umumnya Cpk &amp;gt;= 1,33, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membeli perangkat lunak SQM mahal padahal definisi PPM, alur NCR, dan batas wewenang disposisi belum disepakati di internal pabrik.</p>
   </details>
 
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tindakan terhadap supplier bermasalah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah</li>
-    <li>Pokok kegagalan model tindakan terhadap supplier bermasalah pada subbab ini</li>
-    <li>Kerangka: DMAIC: Define, Measure, Analyze, Improve, Control; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tindakan terhadap supplier bermasalah dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — 3,4 DPMO setara tingkat sigma enam. Pembaca dikenalkan pada kosakata pokoknya — tindakan terhadap supplier bermasalah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tindakan terhadap supplier bermasalah bertumpu pada pakem kelompok ini: SIPOC dan CTQ membuka tahap Define. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tindakan terhadap supplier bermasalah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah diambil kasus yang memuat tindakan terhadap supplier bermasalah, lalu tindakan terhadap supplier bermasalah dikerjakan mengikuti pakem Cpk sama dengan Cp hanya bila proses terpusat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tindakan terhadap supplier bermasalah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tindakan terhadap supplier bermasalah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Ruang subbab sebelumnya ("Penerapan tindakan terhadap supplier bermasalah pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan tindakan terhadap supplier bermasalah pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah dengan pakem DMAIC: Define, Measure, Analyze, Improve, Control; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah</h3></summary>
-
+  <summary><h3>B. Digitalisasi Data IQC dan Integrasi Pengukuran Langsung</h3></summary>
+  <p><strong>Catatan:</strong> Mempercepat perekaman data inspeksi dan mengurangi risiko salah ketik manual.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Pada akhir subbab, pembaca sanggup membedakan tindakan terhadap supplier bermasalah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah.</p>
-
+  <p>Pembaca mampu merancang alur integrasi sederhana dari alat ukur digital menuju log inspeksi terpusat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Koneksi mikrometer/kaliper USB/Bluetooth; pemindaian barcode label lot; perhitungan otomatis pass/fail terhadap batas toleransi; peringatan otomatis <em>switching rules</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tindakan terhadap supplier bermasalah sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Pembaca dikenalkan pada kosakata pokoknya — tindakan terhadap supplier bermasalah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>Paperless IQC</em>: pelaksanaan pemeriksaan barang masuk menggunakan tablet atau komputer terhubung ke alat ukur tanpa formulir kertas bertumpuk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tindakan terhadap supplier bermasalah diringkas oleh pakem kelompok berikut: DMAIC: Define, Measure, Analyze, Improve, Control. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tindakan terhadap supplier bermasalah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tahapan bertahap: (1) mulai dari formulir tablet/spreadsheet terkunci dengan validasi batas angka; (2) tambahkan pembaca barcode nomor lot; (3) integrasikan keluaran alat ukur langsung ke kolom data untuk parameter SC/CC.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tindakan terhadap supplier bermasalah dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada tindakan terhadap supplier bermasalah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tindakan terhadap supplier bermasalah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tindakan terhadap supplier bermasalah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: saat inspektur menekan tombol kirim pada kaliper digital, angka langsung terisi di sel; jika di luar toleransi, sel menyala merah dan otomatis membuka draf tiket NCR tanpa perlu mengetik ulang. Latihan: sebutkan 2 manfaat langsung <em>paperless IQC</em> terhadap integritas data Bab 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah") dan subbab berikutnya ("Pertanyaan terbuka terkait tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas arsitektur basis data SQL atau pengembangan aplikasi seluler.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model tindakan terhadap supplier bermasalah" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait tindakan terhadap supplier bermasalah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tindakan terhadap supplier bermasalah sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat kepastian data real-time untuk Bab 4 dan Bab 10. Sumber: [S1] Plast Plastics (2026).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada tindakan terhadap supplier bermasalah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem DMAIC: Define, Measure, Analyze, Improve, Control, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengganti formulir kertas dengan spreadsheet tanpa mengunci rumus batas toleransi sehingga mudah tertimpa secara tidak sengaja.</p>
   </details>
+
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait tindakan terhadap supplier bermasalah</h3></summary>
-
+  <summary><h3>C. Menggunakan Data Mutu Pemasok untuk Prediksi Risiko</h3></summary>
+  <p><strong>Catatan:</strong> Beralih dari reaktif setelah barang cacat menjadi deteksi dini berbasis tren pergeseran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tindakan terhadap supplier bermasalah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mengidentifikasi 4 indikator peringatan dini (<em>leading indicators</em>) kegagalan mutu pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait tindakan terhadap supplier bermasalah dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pergeseran bertahap nilai rata-rata CoA; peningkatan frekuensi revisi/keterlambatan pengiriman; pergantian staf mutu pemasok; pengajuan PCN mendadak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tindakan terhadap supplier bermasalah sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — tindakan terhadap supplier bermasalah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>Leading indicator</em>: sinyal awal yang memberi tahu adanya peningkatan risiko cacat sebelum unit cacat benar-benar membanjiri lini produksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tindakan terhadap supplier bermasalah diringkas oleh pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tindakan terhadap supplier bermasalah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tinjauan bulanan proaktif: pantau pemasok yang nilai PPM-nya masih 0 tetapi memiliki **2 sinyal dini sekaligus** (misal keterlambatan OTD turun drastis + manajer mutu lama mengundurkan diri); jadwalkan komunikasi preventif atau audit singkat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tindakan terhadap supplier bermasalah dari awal sampai akhir: rumusan soal, penerapan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi pada tindakan terhadap supplier bermasalah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tindakan terhadap supplier bermasalah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tindakan terhadap supplier bermasalah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: data CoA kekerasan poros dari pemasok perlahan bergeser mendekati batas bawah selama 4 batch berturut-turut meski belum keluar spesifikasi; SQE menghubungi pemasok untuk kalibrasi tungku sebelum cacat terjadi. Latihan: sebutkan 3 sinyal dini selain PPM yang wajib diawasi SQE.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pemodelan machine learning kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai tindakan terhadap supplier bermasalah" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam tindakan terhadap supplier bermasalah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem Cpk sama dengan Cp hanya bila proses terpusat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tindakan terhadap supplier bermasalah sebagai bahan mentahnya.</p>
-
+  <p>Menutup celah antara pengawasan reaktif dan pencegahan proaktif. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memantau <em>lagging indicator</em> (jumlah keluhan dan line stop) saat kerugian besar sudah terlanjur terjadi.</p>
   </details>
+
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam tindakan terhadap supplier bermasalah</h3></summary>
-
+  <summary><h3>D. Peta Jalan 90 Hari Membangun Sistem Mutu Pemasok dari Nol</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan rencana aksi praktis terstruktur bagi pabrik yang belum memiliki sistem SQM formal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tindakan terhadap supplier bermasalah secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tindakan terhadap supplier bermasalah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun urutan prioritas implementasi 30-60-90 hari untuk menertibkan mutu pemasok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam tindakan terhadap supplier bermasalah dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Hari 1–30 (Fondasi: ASL, segmentasi risiko, zona karantina kuning/hijau/merah, lembar NCR); Hari 31–60 (Operasional: standar IIS, tabel AQL + switching rules, pelacakan PPM & OTD); Hari 61–90 (Pencegahan: SQA resmi, SLA 8D, audit awal 5 pemasok kritis).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tindakan terhadap supplier bermasalah, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — tindakan terhadap supplier bermasalah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><em>90-day implementation roadmap</em>: jadwal bertahap terukur yang memprioritaskan stabilitas pengendalian cepat sebelum sistem pencegahan jangka panjang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: proses capable umumnya Cpk &amp;gt;= 1,33. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tindakan terhadap supplier bermasalah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tindakan terhadap supplier bermasalah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Aturan keberhasilan: tetapkan satu pemilik tugas (SQE/Quality Lead) dan tinjauan kemajuan setiap Jumat; fokus selesaikan 5 pemasok penyumbang risiko terbesar terlebih dahulu daripada seluruh 100 pemasok sekaligus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah yang memuat tindakan terhadap supplier bermasalah: diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada tindakan terhadap supplier bermasalah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tindakan terhadap supplier bermasalah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tindakan terhadap supplier bermasalah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pabrik komponen baru yang menerapkan peta jalan 90 hari berhasil menata zona karantina, menerbitkan SQA ke 10 pemasok inti, dan menurunkan keluhan barang datang sebesar 45% pada bulan ketiga. Latihan: sesuaikan prioritas Hari 1–30 untuk pabrik perakitan elektronik kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait tindakan terhadap supplier bermasalah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rencana anggaran belanja modal tahunan (CAPEX).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait tindakan terhadap supplier bermasalah" sebagai bekal masuk; tanpa bekal itu, tindakan terhadap supplier bermasalah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada tindakan terhadap supplier bermasalah untuk dipakai pada bab berikutnya, "Mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan seluruh langkah praktis dari Bab 1 hingga Bab 17. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengaktifkan seluruh program (PPAP penuh, skip-lot, portal digital, audit besar) serentak di minggu pertama hingga tim kewalahan.</p>
   </details>
+
+
+  <details>
+  <summary><h3>E. Daftar Periksa Kematangan Mutu Pemasok Tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan alat evaluasi diri untuk mengukur kemajuan tata kelola mutu rantai pasok.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai tingkat kematangan manajemen mutu pemasok organisasinya dalam skala 1–4.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima pilar penilaian: (1) Seleksi & SQA; (2) APQP/PPAP & Control Plan; (3) IQC & Switching Rules; (4) NCR/SCAR & Chargeback; (5) Audit & Pengembangan Pemasok.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Maturity matrix</em>: tabel evaluasi berjenjang dari tingkat Reaktif (Level 1), Terkelola (Level 2), Proaktif (Level 3), hingga Kemitraan Unggul (Level 4).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pengukuran tahunan: beri skor 1–4 pada masing-masing pilar berdasarkan bukti nyata di lapangan (bukan asumsi); prioritaskan investasi sumber daya tahun depan pada pilar dengan skor terendah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pabrik meraih skor 3 pada IQC/AQL tetapi masih skor 1 pada APQP/PPAP dan skor 1 pada audit Tier 2; rencana tahun depan difokuskan membangun gerbang APQP-3 dan program audit pemasok kritis. Latihan: lakukan penilaian mandiri jujur 1–4 untuk 5 pilar di tempat kerja atau studi kasus Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan audit eksternal sertifikasi ISO 9001 atau IATF 16949.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 60 dan mengarahkan pembaca ke studi kasus terpadu Buku 61. Sumber: [S4] IATF 16949:2016.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menilai tingkat kematangan sendiri tinggi (Level 4) hanya karena seluruh formulir tersedia di komputer meski jarang dijalankan di lapangan.</p>
+  </details>
+
+
+  <details>
+  <summary><h3>F. Rujukan Silang Menuju Studi Kasus Terpadu dan Rumpun Tetangga</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan batas akhir Buku 60 secara tegas dalam peta kurikulum seri Teknik Produksi dan Manufaktur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan topik lanjutan yang dirujuk ke buku tetangga tanpa tumpang tindih.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jembatan menuju Buku 61 (studi kasus terpadu penurunan cacat 8% ke &lt;1%: SPC + DOE + supplier + audit Tier 2); rujukan ke Buku 59 (audit sertifikasi ISO 9001 &amp; IATF 16949 penuh), rumpun Metrologi (kalibrasi/GUM), dan rumpun Sistem Produksi (logistik &amp; penanganan material).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Scope handoff</em>: penyerahan eksplisit pembahasan lanjutan ke buku pasangan guna menjaga fokus dan mencegah duplikasi materi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan peta baca: setelah menguasai pengendalian pemasok di Buku 60, lanjutkan ke studi kasus penurunan cacat menyeluruh di Buku 61 untuk melihat interaksi langsung antara pemasok, SPC, dan DOE.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pembaca yang membutuhkan prosedur audit sertifikasi pihak ketiga ISO 9001 langsung diarahkan ke Buku 59, bukan mengulang di Buku 60. Latihan: sebutkan buku pasangan yang tepat untuk topik ketidakpastian kalibrasi dan topik tata letak gudang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ulang isi detail buku tetangga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas cakupan global seri Pengendalian Mutu dan Six Sigma. Sumber: [S3] AIAG APQP-3 (2024).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur pembahasan penuh teknik logistik gudang dan negosiasi pengadaan ke dalam lingkup manajemen mutu pemasok.</p>
+  </details>
+
 
 </details>
 
-<details>
-<summary><h2>Bab 19: Mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4); Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah; Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Pada akhir subbab, pembaca sanggup membedakan incoming inspection (sampling ANSI/ASQ Z1.4) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti incoming inspection (sampling ANSI/ASQ Z1.4) sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: Cp 0,96 berarti proses belum memenuhi spesifikasi. Unsur istilah yang menyusunnya (incoming inspection (sampling ANSI/ASQ Z1.4)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur incoming inspection (sampling ANSI/ASQ Z1.4) diringkas oleh pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi incoming inspection (sampling ANSI/ASQ Z1.4) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus incoming inspection (sampling ANSI/ASQ Z1.4) dari awal sampai akhir: rumusan soal, penerapan pakem DMAIC: Define, Measure, Analyze, Improve, Control pada incoming inspection (sampling ANSI/ASQ Z1.4), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data incoming inspection (sampling ANSI/ASQ Z1.4) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang incoming inspection (sampling ANSI/ASQ Z1.4) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, incoming inspection (sampling ANSI/ASQ Z1.4) meletakkan bekal bagi seluruh rangkaian mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem Cpk sama dengan Cp hanya bila proses terpusat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil incoming inspection (sampling ANSI/ASQ Z1.4) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok incoming inspection (sampling ANSI/ASQ Z1.4) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Pokok hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4) pada subbab ini</li>
-    <li>Kerangka: Cpk sama dengan Cp hanya bila proses terpusat; kerangka kerja terkait: 3,4 DPMO setara tingkat sigma enam</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti incoming inspection (sampling ANSI/ASQ Z1.4) sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur incoming inspection (sampling ANSI/ASQ Z1.4) diringkas oleh pakem kelompok berikut: Cpk sama dengan Cp hanya bila proses terpusat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi incoming inspection (sampling ANSI/ASQ Z1.4) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus incoming inspection (sampling ANSI/ASQ Z1.4) dari awal sampai akhir: rumusan soal, penerapan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi pada incoming inspection (sampling ANSI/ASQ Z1.4), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data incoming inspection (sampling ANSI/ASQ Z1.4) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang incoming inspection (sampling ANSI/ASQ Z1.4) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian incoming inspection (sampling ANSI/ASQ Z1.4) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil incoming inspection (sampling ANSI/ASQ Z1.4) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada incoming inspection (sampling ANSI/ASQ Z1.4) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cpk sama dengan Cp hanya bila proses terpusat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok incoming inspection (sampling ANSI/ASQ Z1.4) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah incoming inspection (sampling ANSI/ASQ Z1.4), dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Istilah penyusunnya — incoming inspection (sampling ANSI/ASQ Z1.4) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) yang memuat incoming inspection (sampling ANSI/ASQ Z1.4): diketahui dan ditanyakan ditulis lebih dulu, pakem 3,4 DPMO setara tingkat sigma enam diterapkan pada incoming inspection (sampling ANSI/ASQ Z1.4) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada incoming inspection (sampling ANSI/ASQ Z1.4) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem Cpk sama dengan Cp hanya bila proses terpusat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada incoming inspection (sampling ANSI/ASQ Z1.4) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta kendali Shewhart: UCL dan LCL pada ±3 sigma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Pada akhir subbab, pembaca sanggup membedakan incoming inspection (sampling ANSI/ASQ Z1.4) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4) pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; kerangka kerja terkait: peta kendali Shewhart: UCL dan LCL pada ±3 sigma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah incoming inspection (sampling ANSI/ASQ Z1.4), dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: Cpk sama dengan Cp hanya bila proses terpusat. Istilah penyusunnya — incoming inspection (sampling ANSI/ASQ Z1.4) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) yang memuat incoming inspection (sampling ANSI/ASQ Z1.4): diketahui dan ditanyakan ditulis lebih dulu, pakem DMAIC: Define, Measure, Analyze, Improve, Control diterapkan pada incoming inspection (sampling ANSI/ASQ Z1.4) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada incoming inspection (sampling ANSI/ASQ Z1.4) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme incoming inspection (sampling ANSI/ASQ Z1.4) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem SIPOC dan CTQ membuka tahap Define dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4) dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah incoming inspection (sampling ANSI/ASQ Z1.4), dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) yang memuat incoming inspection (sampling ANSI/ASQ Z1.4): diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada incoming inspection (sampling ANSI/ASQ Z1.4) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada incoming inspection (sampling ANSI/ASQ Z1.4) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)") dan subbab berikutnya ("Sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada incoming inspection (sampling ANSI/ASQ Z1.4) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta kendali Shewhart: UCL dan LCL pada ±3 sigma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan incoming inspection (sampling ANSI/ASQ Z1.4) secara tepat dalam rangkaian mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil incoming inspection (sampling ANSI/ASQ Z1.4) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai incoming inspection (sampling ANSI/ASQ Z1.4) dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4)</li>
-    <li>Kerangka: proses capable umumnya Cpk &gt;= 1,33; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah incoming inspection (sampling ANSI/ASQ Z1.4), dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Pembaca dikenalkan pada kosakata pokoknya — incoming inspection (sampling ANSI/ASQ Z1.4) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks incoming inspection (sampling ANSI/ASQ Z1.4).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) yang memuat incoming inspection (sampling ANSI/ASQ Z1.4): diketahui dan ditanyakan ditulis lebih dulu, pakem Cpk sama dengan Cp hanya bila proses terpusat diterapkan pada incoming inspection (sampling ANSI/ASQ Z1.4) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada incoming inspection (sampling ANSI/ASQ Z1.4) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada incoming inspection (sampling ANSI/ASQ Z1.4), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan incoming inspection (sampling ANSI/ASQ Z1.4)" sebagai bekal masuk; tanpa bekal itu, incoming inspection (sampling ANSI/ASQ Z1.4) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik incoming inspection (sampling ANSI/ASQ Z1.4) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection". Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem proses capable umumnya Cpk &amp;gt;= 1,33 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
 
 <details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Mutu di Rantai Pasok: Supplier dan Incoming Inspection" (Bidang Teknik Mesin, cabang Teknik Produksi dan Manufaktur, kelompok Pengendalian Mutu dan Six Sigma). Isi bab bergerak melalui bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: proses capable umumnya Cpk &gt;= 1,33</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem DMAIC: Define, Measure, Analyze, Improve, Control diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teknik Produksi dan Manufaktur, pokok ini bertumpu pada pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: SIPOC dan CTQ membuka tahap Define; dimensi hitung terkait: Cp 0,96 berarti proses belum memenuhi spesifikasi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: SIPOC dan CTQ membuka tahap Define. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: 3,4 DPMO setara tingkat sigma enam; dimensi hitung terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: 3,4 DPMO setara tingkat sigma enam. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: SIPOC dan CTQ membuka tahap Define. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Cpk sama dengan Cp hanya bila proses terpusat pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; dimensi hitung terkait: DMAIC: Define, Measure, Analyze, Improve, Control</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Cp 0,96 berarti proses belum memenuhi spesifikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem proses capable umumnya Cpk &amp;gt;= 1,33 pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem DMAIC: Define, Measure, Analyze, Improve, Control; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cp 0,96 berarti proses belum memenuhi spesifikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: Cp 0,96 berarti proses belum memenuhi spesifikasi; kerangka kerja terkait: Cpk sama dengan Cp hanya bila proses terpusat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Pengendalian Mutu dan Six Sigma — Cpk sama dengan Cp hanya bila proses terpusat. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: 3,4 DPMO setara tingkat sigma enam. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem SIPOC dan CTQ membuka tahap Define sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teknik Produksi dan Manufaktur, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection dengan pakem DMAIC: Define, Measure, Analyze, Improve, Control; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: peta kendali Shewhart: UCL dan LCL pada ±3 sigma; kerangka kerja terkait: SIPOC dan CTQ membuka tahap Define</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Pengendalian Mutu dan Six Sigma: peta kendali Shewhart: UCL dan LCL pada ±3 sigma. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: 3,4 DPMO setara tingkat sigma enam. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem Cpk sama dengan Cp hanya bila proses terpusat pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: mutu di Rantai Pasok: Supplier dan Incoming Inspection. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Pengendalian Mutu dan Six Sigma. Kedudukan subbab ini pada cabang Teknik Produksi dan Manufaktur ditopang oleh pakem Cp 0,96 berarti proses belum memenuhi spesifikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Seluruh sumber di bawah ini dapat ditelusuri langsung dan mendukung isi Brief pada Bab 1–18.</p>
+<ol>
+<li><strong>[S1]</strong> Plast Plastics Editorial. (2026, 18 Oktober). <em>ANSI/ASQ Z1.4 vs ISO 2859-1: Sampling Explained</em>. <a href="https://plastplastics.com/insights/ansi-asq-z1-4-vs-iso-2859-1-what-manufacturers-need-to-know-about-sampling">https://plastplastics.com/insights/ansi-asq-z1-4-vs-iso-2859-1-what-manufacturers-need-to-know-about-sampling</a></li>
+<li><strong>[S2]</strong> Geneva, S. (2023). <em>ANSI/ASQ Z1.4-2003 (R2018): Sampling Procedures and Tables for Inspection by Attributes</em>. Association of American Railroads (AAR) QA Conference Presentation. <a href="https://aar.com/standards/pdfs/2023QAConferencePresentations/6%20-%20ANSI%20Z1.4%20Sample%20Methodology%20-%20Steve%20Geneva.pdf">https://aar.com/standards/pdfs/2023QAConferencePresentations/6%20-%20ANSI%20Z1.4%20Sample%20Methodology%20-%20Steve%20Geneva.pdf</a></li>
+<li><strong>[S3]</strong> Automotive Industry Action Group (AIAG). (2024, Maret). <em>Advanced Product Quality Planning (APQP), 3rd Edition &amp; Control Plan, 1st Edition</em>. <a href="https://www.aiag.org/training-and-resources/manuals/details/APQP-3">https://www.aiag.org/training-and-resources/manuals/details/APQP-3</a></li>
+<li><strong>[S4]</strong> International Automotive Task Force (IATF). (2020). <em>IATF 16949:2016 — Sanctioned Interpretations (Clause 8.4.2.3 Supplier Quality Management System Development &amp; External Laboratories)</em>. <a href="https://www.iatfglobaloversight.org/wp/wp-content/uploads/2020/08/IATF-16949-SIs-Aug-2020.pdf">https://www.iatfglobaloversight.org/wp/wp-content/uploads/2020/08/IATF-16949-SIs-Aug-2020.pdf</a></li>
+</ol>
 </details>
