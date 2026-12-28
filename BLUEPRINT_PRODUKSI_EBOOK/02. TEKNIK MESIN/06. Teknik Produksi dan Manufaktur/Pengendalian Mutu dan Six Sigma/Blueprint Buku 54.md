@@ -746,8 +746,8 @@
   <p><strong>Catatan:</strong> Memperluas aturan Western Electric dengan empat pola tambahan untuk tren, osilasi, stratifikasi, dan campuran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan keempat aturan Nelson pertama dari empat aturan tambahan (N-5 hingga N-8).</p>
-  <h4>Poin bahasan</h4><p>Perbedaan utama Nelson vs WE: N-4 memakai 9 titik satu sisi (bukan 8); N-5: 6 titik terus naik atau turun (tren); N-6: 14 titik bergantian naik-turun (osilasi gergaji); N-7: 15 titik di dalam Zona C (stratifikasi); N-8: 8 titik di luar Zona C di kedua sisi (campuran/bimodal).</p>
-  <h4>Definisi &amp; notasi</h4><p>Nelson Rules (8 aturan): N-1 (1lebih dari 3σ), N-2 (9 satu sisi), N-3 (6 tren), N-4 (14 naik-turun), N-5 (2/3 di Zona A+), N-6 (4/5 di Zona B+), N-7 (15 di Zona C), N-8 (8 di luar Zona C).</p>
+  <h4>Poin bahasan</h4><p>Perbedaan utama Nelson vs WE: N-2 memakai 9 titik satu sisi (bukan 8); N-3: 6 titik terus naik atau turun (tren); N-4: 14 titik bergantian naik-turun (osilasi gergaji); N-5 dan N-6: 2 dari 3 titik di Zona A+ dan 4 dari 5 titik di Zona B+ (padanan WE-2 dan WE-3); N-7: 15 titik di dalam Zona C (stratifikasi); N-8: 8 titik di luar Zona C di kedua sisi (campuran/bimodal).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nelson Rules (8 aturan): N-1 (1 titik di luar ±3σ), N-2 (9 satu sisi), N-3 (6 tren), N-4 (14 naik-turun), N-5 (2/3 di Zona A+), N-6 (4/5 di Zona B+), N-7 (15 di Zona C), N-8 (8 di luar Zona C).</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gunakan aturan dasar N-1 s.d. N-2 serta N-5/N-6 sebagai standar utama pendeteksi pergeseran. 2. Gunakan N-3 (tren) untuk menangkap keausan pahat atau pemanasan mesin. 3. Gunakan N-4, N-7, dan N-8 hanya bila ada alasan fisik untuk mencurigai osilasi, pencampuran populasi, atau batas salah hitung.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: 6 titik subgrup berturut-turut tercatat 20,001 → 20,004 → 20,007 → 20,011 → 20,015 → 20,019 mm (semua masih di dalam batas UCL = 20,030). Aturan tren 6 titik terus naik memberi peringatan dini keausan pahat sebelum muncul scrap. Latihan: apa beda ambang jumlah titik satu sisi pada Western Electric dibanding Nelson? (Kunci: Western Electric memakai 8 titik; Nelson memakai 9 titik). (Sumber: NIST/SEMATECH e-Handbook of Statistical Methods (pembaruan 2022), Ch. 6: Process or Product Monitoring and Control).</p>
   <h4>Batas Cakupan</h4><p>Aktifkan aturan tambahan secara selektif sesuai risiko agar tidak membanjiri operator dengan alarm palsu.</p>
@@ -785,7 +785,7 @@
   <p><strong>Catatan:</strong> Menyediakan rekomendasi praktis aturan aktif untuk proses kritis, standar, dan pengawasan ringan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun kebijakan aturan peta kendali yang konsisten di satu pabrik.</p>
-  <h4>Poin bahasan</h4><p>Proses standar (1lebih dari 3σ + 8/9 satu sisi + 6 tren); proses kritis/keselamatan (+ 2/3 Zona A + 4/5 Zona B); fase diagnostik insinyur (+ aturan stratifikasi &amp; campuran).</p>
+  <h4>Poin bahasan</h4><p>Proses standar (1 titik di luar ±3σ + 8/9 satu sisi + 6 tren); proses kritis/keselamatan (+ 2/3 Zona A + 4/5 Zona B); fase diagnostik insinyur (+ aturan stratifikasi &amp; campuran).</p>
   <h4>Definisi &amp; notasi</h4><p>Kebijakan aturan SPC tertulis pada SOP lini produksi.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Klasifikasikan parameter menurut dampak kegagalannya (kritis, mayor, minor). 2. Tetapkan paket aturan yang sesuai pada dokumen kontrol rencana (control plan). 3. Pastikan perangkat lunak dan lembar manual menggunakan definisi aturan yang sama persis.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dimensi rem otomotif memakai paket kritis (WE-1 sampai WE-4 + tren 6 titik), sedangkan suhu ruang gudang umum cukup memakai aturan dasar (1 titik luar 3σ dan 8 titik satu sisi). Latihan: siapa yang perlu memahami arti keempat aturan inti tersebut? (Kunci: operator, teknisi proses, dan insinyur mutu yang terlibat langsung). (Sumber: ISO 7870-2:2023, Control charts — Part 2: Shewhart control charts).</p>
@@ -895,7 +895,7 @@
   <h4>Kesalahan umum</h4><p>Memberi sanksi tiap kali satu metrik berada di sisi merah target padahal masih berada di dalam kebisingan alami sistem.</p>
   </details>
   <details>
-  <summary><h3>C. Menggunakan Aturan Tiga Sigmal Sederhana pada XmR</h3></summary>
+  <summary><h3>C. Menggunakan Aturan Tiga Sigma Sederhana pada XmR</h3></summary>
   <p><strong>Catatan:</strong> Mempertahankan kesederhanaan agar grafik tetap mudah dipakai oleh manajer maupun supervisor.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas deteksi minimal yang praktis untuk pemantauan KPI manajerial.</p>
