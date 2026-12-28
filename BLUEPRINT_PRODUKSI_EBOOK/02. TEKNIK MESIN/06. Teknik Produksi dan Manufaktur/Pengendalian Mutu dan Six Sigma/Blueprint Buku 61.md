@@ -22,7 +22,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah orientasi kasus: (1) catat volume keluaran bulanan dan harga pokok produksi per unit; (2) petakan keluhan pelanggan 6 bulan terakhir; (3) identifikasi batas toleransi kritis pada gambar teknik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh data awal: dari 100.000 unit yang dipres setiap bulan, rata-rata 8.000 unit gagal lolos inspeksi akhir ($	ext{defect rate} = 8{,}0\%$). Latihan: sebutkan 3 risiko bisnis di luar biaya bahan baku akibat cacat 8% pada pemasok otomotif.</p>
+  <p>Contoh data awal: dari 100.000 unit yang dipres setiap bulan, rata-rata 8.000 unit gagal lolos inspeksi akhir ($\text{defect rate} = 8{,}0\%$). Latihan: sebutkan 3 risiko bisnis di luar biaya bahan baku akibat cacat 8% pada pemasok otomotif.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka kasus adalah simulasi edukatif realistis yang merepresentasikan masalah umum industri komponen logam.</p>
   <h4>Keterkaitan</h4>
@@ -49,7 +49,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembukuan pajak PPN atau akuntansi biaya overhead pabrik penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar perhitungan ROI pada Bab 15. Sumber: [S1] ASQ Cost of Quality; [S2] Axion (2026).</p>
+  <p>Menjadi dasar perhitungan ROI pada Bab 12. Sumber: [S1] ASQ Cost of Quality; [S2] Axion (2026).</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur biaya gaji tim QC rutin (<em>appraisal cost</em>) ke dalam kerugian COPQ sehingga estimasi penghematan menjadi bias.</p>
   </details>
@@ -118,7 +118,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas struktur penggajian SDM pabrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi benang merah kolaborasi lintas peran yang diperdalam kembali pada Bab 17. Sumber: [S3] ASQ 8D.</p>
+  <p>Menjadi benang merah kolaborasi lintas peran yang diperdalam kembali pada Bab 15. Sumber: [S3] ASQ 8D.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengubah fungsi Quality Engineer menjadi sekadar petugas sortir darurat ketika terjadi keluhan pelanggan.</p>
   </details>
@@ -1571,7 +1571,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas implementasi sistem manajemen pengetahuan korporat.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup aspek keberlanjutan organisasi sebelum membahas peran profesi di Bab 14. Sumber: [S3] ASQ 8D.</p>
+  <p>Menutup aspek keberlanjutan organisasi sebelum membahas hambatan nyata di lapangan pada Bab 14 dan peran profesi di Bab 15. Sumber: [S3] ASQ 8D.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpan ratusan file mentah proyek di komputer pribadi satu orang sehingga hilang total saat karyawan tersebut mengundurkan diri.</p>
   </details>
