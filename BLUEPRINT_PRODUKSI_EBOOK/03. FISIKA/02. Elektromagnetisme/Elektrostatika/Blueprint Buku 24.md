@@ -13,6 +13,10 @@
 
   <li>IEC. (2024). <em>IEC 62305-1:2024 — Protection against lightning — Part 1: General principles</em> (3rd ed., 12 September 2024; bersama seri IEC 62305-2/3/4:2024). <a href="https://webstore.iec.ch/en/publication/27136">webstore.iec.ch</a></li>
 
+  <li>IEC. (2024). <em>IEC 61340-5-1:2024 — Electrostatics — Part 5-1: Protection of electronic devices from electrostatic phenomena — General requirements</em> (3rd ed., 21 Mei 2024). <a href="https://webstore.iec.ch/en/publication/74748">webstore.iec.ch</a></li>
+
+  <li>EOS/ESD Association. (2021). <em>ANSI/ESD S20.20-2021 — For the Development of an Electrostatic Discharge Control Program for Protection of Electrical and Electronic Parts, Assemblies and Equipment</em>.</li>
+
 </ul>
 
 <details>
@@ -48,7 +52,7 @@
   <p>Hitung superposisi medan E = Σ(k_e·q_i/r_i²)·r̂_i; gunakan pendekatan rapat muatan kontinu ρ(r) ketika memodelkan lapisan muatan awan badai bervolume kilometer kubik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua pusat muatan awan masing-masing +40 C pada ketinggian 10 km dan −40 C pada 6 km di atas tanah menghasilkan medan vertikal lokal puluhan kV/m tepat di permukaan bumi. Latihan: hitung besar medan di tanah tepat di bawah titik muatan −25 C pada ketinggian 5 km dengan metode bayangan.</p>
+  <p>Dua pusat muatan awan masing-masing +40 C pada ketinggian 10 km dan −40 C pada 6 km di atas tanah menghasilkan medan vertikal lokal E_z(0) = 2·k_e·(40/(10⁴)² − 40/(6000)²) ≈ −12,8 kV/m tepat di permukaan bumi (arah ke bawah). Latihan: hitung besar medan di tanah tepat di bawah titik muatan −25 C pada ketinggian 5 km dengan metode bayangan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penurunan formal hukum Coulomb atau kalkulus vektor dasar yang sudah diuraikan di buku awal rumpun Elektrostatika.</p>
@@ -560,7 +564,7 @@
   <p>Aplikasi korona pada mesin fotokopi dan presipitator elektrostatis dibahas pada Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan efek ujung tajam Bab 1A dengan mekanisme penangkap petir Bab 6A. <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
+  <p>Menghubungkan efek ujung tajam Bab 1D dengan mekanisme penangkap petir Bab 6A. <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap korona sama berbahayanya dengan busur tembus penuh padahal korona adalah lucutan parsial terbatas ruang.</p>
@@ -926,7 +930,7 @@
 
     <li>Konsep dan besaran kunci: Integral aksi J = ∫i² dt (A²·s); kalor jenis c; massa jenis ρ.</li>
 
-    <li>Metode analisis dan verifikasi: Pastikan luas penampang konduktor (A) mencukupi agar kenaikan suhu ΔT tetap jauh di bawah titik lebur tembaga (1085 °C).</li>
+    <li>Metode analisis dan verifikasi: Hitung kenaikan suhu adiabatik ΔT = (η_e · J) / (ρ · c · A²) dengan J = ∫i² dt (A²·s) dan pastikan ΔT jauh di bawah titik lebur tembaga (1085 °C).</li>
 
   </ul>
 
@@ -934,7 +938,7 @@
   <p>Integral aksi J = ∫i² dt (A²·s); kalor jenis c; massa jenis ρ; resistivitas η_e; gaya per panjang F/L = μ₀·I₁·I₂/(2πd).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan luas penampang konduktor (A) mencukupi agar kenaikan suhu ΔT tetap jauh di bawah titik lebur tembaga (1085 °C); perkuat klem mekanis terhadap gaya kejut.</p>
+  <p>Hitung kenaikan suhu adiabatik ΔT = (η_e · J) / (ρ · c · A²) dengan J = ∫i² dt (A²·s) dan pastikan ΔT jauh di bawah titik lebur tembaga (1085 °C); perkuat klem mekanis terhadap gaya kejut F/L = μ₀I₁I₂/(2πd).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Dua konduktor sejajar berjarak d = 0,1 m yang dilalui arus paralel sama besar I = 50 kA mengalami gaya sesaat F/L = (4π×10⁻⁷ × 2,5×10⁹)/(2π × 0,1) = 5000 N/m! Latihan: hitung ΔT bila energi spesifik 2,5×10⁶ A²·s melewati tembaga 50 mm².</p>
@@ -1025,7 +1029,7 @@
   <p>Kimia eksitasi molekul N₂ di mesosfer hanya disinggung sekilas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perspektif fisika atmosfer dari Bab 2A menurut Rakov &amp; Uman (2003). <strong>Sumber:</strong> IEC 62305-1:2024 (Protection against lightning — General principles, edisi ke-3).</p>
+  <p>Melengkapi perspektif fisika atmosfer dari Bab 2A menurut Rakov &amp; Uman (2003). <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira lucutan atmosfer atas berasal dari luar angkasa dan tidak berkaitan dengan badai petir di bawahnya.</p>
@@ -1108,7 +1112,7 @@
   <p>Pastikan ketinggian dan posisi ujung penangkap mampu meluncurkan upward connecting leader lebih cepat dibandingkan bagian atap bangunan yang dilindungi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Eksperimen lapangan klasik menunjukkan batang Franklin berfungsi menyediakan titik sambaran terkontrol sehingga arus puluhan kA dialirkan di luar dinding bangunan, bukan menghilangkan badai di atasnya. Latihan: uraikan bukti eksperimen yang menolak klaim &#x27;mencegah petir total&#x27;.</p>
+  <p>Eksperimen lapangan klasik menunjukkan batang Franklin berfungsi menyediakan titik sambaran terkontrol sehingga arus puluhan kA dialirkan di luar dinding bangunan, bukan menghilangkan badai di atasnya. Latihan: uraikan bukti eksperimen yang menolak klaim 'mencegah petir total'.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Instalasi mekanis baut atap dan spesifikasi produk komersial tidak dibahas.</p>
@@ -1155,7 +1159,7 @@
   <p>Standar produk komersial spesifik masing-masing negara dapat menetapkan rentang geometri tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan lucutan korona Bab 3C. <strong>Sumber:</strong> IEC 62305-1:2024 (Protection against lightning — General principles, edisi ke-3).</p>
+  <p>Melengkapi pembahasan lucutan korona Bab 3C. <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan makin runcing seperti jarum otomatis makin kuat menarik dan menyalurkan sambaran petir.</p>
@@ -1320,7 +1324,7 @@
   <p>Lakukan pengukuran lapangan menggunakan metode 4-titik Wenner untuk mengetahui profil ρ tanah; gunakan beberapa batang paralel atau elektroda cincin (ring earth) guna menekan nilai R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Batang tembaga sepanjang L = 3 m, jari-jari a = 0,008 m pada tanah liat lembap ρ = 100 Ω·m menghasilkan R ≈ (100 / 18,85) × [ln(1500) − 1] ≈ 33,5 Ω. Latihan: hitung berapa batang paralel yang dibutuhkan untuk mencapai R &lt; 10 Ω (dengan asumsi faktor interaksi).</p>
+  <p>Batang tembaga sepanjang L = 3 m, jari-jari a = 0,008 m pada tanah liat lembap ρ = 100 Ω·m menghasilkan R ≈ (100 / 18,85) × [ln(1500) − 1] ≈ 33,5 Ω. Latihan: hitung berapa batang paralel yang dibutuhkan untuk mencapai R < 10 Ω (dengan asumsi faktor interaksi).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Desain jaringan grid gardu induk tegangan ekstra tinggi mengacu pada IEEE Std 80 di bidang 04 KELISTRIKAN.</p>
@@ -1655,7 +1659,7 @@
   <p>Hitung jarak aman badai menggunakan selang waktu kilat dan suara guntur d ≈ v_suara · Δt ≈ 340 m/s × Δt; cari perlindungan di dalam bangunan permanen atau kendaraan logam tertutup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika guntur terdengar 6 detik setelah kilatan terlihat, badai berada hanya pada jarak ~2 km dan sudah berada dalam jangkauan sambaran langsung berikutnya (bisa melompat &gt; 10 km dari inti hujan). Latihan: evaluasi keamanan 4 lokasi di lapangan terbuka saat badai.</p>
+  <p>Jika guntur terdengar 6 detik setelah kilatan terlihat, badai berada hanya pada jarak ~2 km dan sudah berada dalam jangkauan sambaran langsung berikutnya (bisa melompat > 10 km dari inti hujan). Latihan: evaluasi keamanan 4 lokasi di lapangan terbuka saat badai.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukan panduan keselamatan kerja kelistrikan industri di bidang 04 KELISTRIKAN.</p>
@@ -1750,7 +1754,7 @@
   <p>Teori transfer muatan kuantum permukaan polimer lanjutan dibahas di Fisika Benda Padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi landasan analisis bahaya ESD pada Bab 10A. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menjadi landasan analisis bahaya ESD pada Bab 10A. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap gesekan keras selalu menjadi penyebab utama; faktanya pemisahan kontak cepat dan kelembapan rendah adalah pendorong paling kuat.</p>
@@ -1791,7 +1795,7 @@
   <p>Mekanisme pelepasan cepat dibahas pada model HBM/CDM Bab 10B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggunakan prinsip konduktor kesetimbangan Bab 1D dari Griffiths (2024). <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menggunakan prinsip konduktor kesetimbangan Bab 1D dari Griffiths (2024). <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira isolator tidak bisa memicu bahaya besar karena tidak berarus; padahal isolator bermuatan menginduksi muatan kuat pada benda logam di dekatnya.</p>
@@ -1832,7 +1836,7 @@
   <p>Desain instalasi pipa kimia tahan ledak (ATEX/IECEx) berada di ranah Teknik Kimia/Kelistrikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori relaksasi muatan dielektrik Bab 1E dengan keselamatan industri nyata. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menghubungkan teori relaksasi muatan dielektrik Bab 1E dengan keselamatan industri nyata. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan pipa atau selang plastik non-konduktif untuk menyalurkan bahan bakar berkecepatan tinggi.</p>
@@ -1867,13 +1871,13 @@
   <p>Pantau kelembapan ruang perakitan elektronik atau penanganan serbuk halus; kombinasi kontrol RH moderat dan bahan disipatif menekan puncak tegangan statis secara dramatis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menurunkan kelembapan ruang kerja dari 55% RH ke 20% RH dapat melonjakkan tegangan puncak elektrostatis berjalan di atas lantai vinyl dari &lt; 250 V menjadi &gt; 12.000 V. Latihan: jelaskan keterbatasan kontrol kelembapan murni pada polimer sangat hidrofobik seperti PTFE.</p>
+  <p>Menurunkan kelembapan ruang kerja dari 55% RH ke 20% RH dapat melonjakkan tegangan puncak elektrostatis berjalan di atas lantai vinyl dari < 250 V menjadi > 12.000 V. Latihan: jelaskan keterbatasan kontrol kelembapan murni pada polimer sangat hidrofobik seperti PTFE.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sistem tata udara HVAC industri dibahas pada disiplin Termofluida.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan faktor kelembapan terhadap kekuatan tembus udara Bab 3E. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Melengkapi pembahasan faktor kelembapan terhadap kekuatan tembus udara Bab 3E. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap penyejuk udara (AC) ruang bersih otomatis aman bagi ESD padahal AC justru mengeringkan udara hingga kelembapan jatuh di bawah 30%.</p>
@@ -1914,7 +1918,7 @@
   <p>Kalibrasi instrumen laboratorium metrologi listrik dibahas terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan menyiapkan langkah proteksi ESD pada Bab 10. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menutup Bab 9 dan menyiapkan langkah proteksi ESD pada Bab 10. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menempelkan ujung probe logam langsung ke permukaan plastik bermuatan yang justru mendistorsi medan dan tidak membaca seluruh muatan isolator.</p>
@@ -1962,7 +1966,7 @@
   <p>Desain rangkaian dioda proteksi TVS internal chip berada di ranah Teknik Elektronika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan tegangan tembus dielektrik Bab 1E dengan industri semikonduktor. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menghubungkan tegangan tembus dielektrik Bab 1E dengan industri semikonduktor. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira karena pekerja tidak pernah merasa &#x27;kesetrum&#x27; maka ruangan kerja sudah bebas dari bahaya kerusakan ESD.</p>
@@ -2003,7 +2007,7 @@
   <p>Prosedur rinci pengujian komponen standar JEDEC/ESDA diulas pada literatur pengujian semikonduktor.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi analisis induksi muatan pada Bab 9B. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Melengkapi analisis induksi muatan pada Bab 9B. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya menguji ketahanan produk dengan model HBM padahal lini perakitan pick-and-place otomatis paling banyak menghasilkan kegagalan CDM.</p>
@@ -2038,13 +2042,13 @@
   <p>Pilih material disipatif untuk permukaan meja kerja dan wadah komponen agar muatan mengalir keluar dalam hitungan milidetik hingga detik tanpa lonjakan arus CDM merusak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mengganti kotak plastik insulatif biasa (10¹⁴ Ω/sq) dengan baki polikarbonat disipatif (10⁷ Ω/sq) memangkas puncak arus pelepasan dari 15 A menjadi &lt; 0,05 A yang sepenuhnya aman bagi IC sensitif. Latihan: mengapa bahan terlalu konduktif tidak selalu ideal untuk meja perakitan?</p>
+  <p>Mengganti kotak plastik insulatif biasa (10¹⁴ Ω/sq) dengan baki polikarbonat disipatif (10⁷ Ω/sq) memangkas puncak arus pelepasan dari 15 A menjadi < 0,05 A yang sepenuhnya aman bagi IC sensitif. Latihan: mengapa bahan terlalu konduktif tidak selalu ideal untuk meja perakitan?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Standar uji resistansi material merujuk ANSI/ESD S20.20 dan IEC 61340-5-1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari desain area kerja EPA pada Bab 10D. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Mendasari desain area kerja EPA pada Bab 10D. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap plastik merah muda &#x27;anti-statis&#x27; (hanya berlapis zat pelumas sementara) mampu melindungi komponen selamanya dari medan luar.</p>
@@ -2085,7 +2089,7 @@
   <p>Prosedur keselamatan kelistrikan tegangan tinggi AC pabrik berada di bidang 04 KELISTRIKAN.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan prinsip ikatan ekipotensial Bab 7E pada skala meja kerja. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Mengintegrasikan prinsip ikatan ekipotensial Bab 7E pada skala meja kerja. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasang kawat logam langsung tanpa resistor 1 MΩ sebagai gelang tangan yang menciptakan risiko sengatan listrik fatal.</p>
@@ -2120,13 +2124,13 @@
   <p>Wajibkan penggunaan shielding bag tertutup rapat setiap kali memindahkan komponen sensitif ke luar area EPA; verifikasi keutuhan lapisan logam dari lipatan robek atau bekas tusukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pengujian menunjukkan komponen di dalam kantong plastik biasa merah muda langsung rusak saat didekati medan luar 5 kV, sedangkan komponen di dalam kantong metallized shielding bag tetap terlindung penuh (tegangan dalam &lt; 5 V). Latihan: gambarkan distribusi muatan pada permukaan luar shielding bag.</p>
+  <p>Pengujian menunjukkan komponen di dalam kantong plastik biasa merah muda langsung rusak saat didekati medan luar 5 kV, sedangkan komponen di dalam kantong metallized shielding bag tetap terlindung penuh (tegangan dalam < 5 V). Latihan: gambarkan distribusi muatan pada permukaan luar shielding bag.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis proteksi interferensi frekuensi radio (EMI) frekuensi GHz.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 dan kembali membuktikan kekuatan sangkar Faraday Bab 1D dan 8B. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menutup Bab 10 dan kembali membuktikan kekuatan sangkar Faraday Bab 1D dan 8B. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Meletakkan papan sirkuit (PCB) di atas permukaan luar kantong shielding yang justru bersifat konduktif/semi-konduktif dan memicu lucutan cepat.</p>
@@ -2462,7 +2466,7 @@
   <p>Evaluasi kelengkungan garis potensial di puncak menara silinder/bola: makin tinggi dan makin ramping struktur, makin besar nilai β yang mempercepat inisiasi streamer penjemput.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bola atau kubah bulat kecil di puncak tiang ramping setinggi 20 m di medan seragam 10 kV/m mengalami penguatan medan puncak lokal β &gt; 10–50 kali sehingga mendekati ambang ionisasi udara lebih cepat dari tanah datar. Latihan: sketsakan garis ekipotensial di atas atap datar vs menara lancip.</p>
+  <p>Bola atau kubah bulat kecil di puncak tiang ramping setinggi 20 m di medan seragam 10 kV/m mengalami penguatan medan puncak lokal β > 10–50 kali sehingga mendekati ambang ionisasi udara lebih cepat dari tanah datar. Latihan: sketsakan garis ekipotensial di atas atap datar vs menara lancip.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhitungan numerik elemen hingga penuh dibahas pada Bab 12D.</p>
@@ -2506,7 +2510,7 @@
   <p>Pada kisi sederhana 5×5 dengan batas atas V = 100 V dan sisi lain 0 V, hanya diperlukan beberapa puluh iterasi relaksasi untuk memperoleh peta kontur potensial dan gradien medan akurat. Latihan: rancang pseudo-kode Python sederhana untuk mensimulasikan menara di bawah awan datar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Perangkat lunak Finite Element Method (FEM) komersial tingkat lanjut tidak diwajibkan.</p>
+  <p>Fokus pada formulasi algoritma beda hingga dan uji konvergensi pada domain pelat sederhana; analisis singularitas ujung batang tajam dibahas khusus pada Bab 12E.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 12 dan menyediakan alat verifikasi kuantitatif bagi studi kasus proyek Bab 18. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
@@ -2547,7 +2551,7 @@
   <p>Simulasi kisi 2D menunjukkan medan lokal tepat di atas ujung batang tinggi 4×–6× lebih kuat dibanding di tepi atap datar di sekitarnya. Latihan: amati perubahan faktor penguatan saat batang dipertinggi dua kali lipat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Optimasi bentuk elektroda 3D berorientasi komersial dibahas pada perangkat lunak simulasi khusus.</p>
+  <p>Fokus pada analisis singularitas ujung tajam dan faktor penguatan medan β terhadap variasi rasio aspek batang; tidak mengulang formulasi algoritma relaksasi dasar Bab 12D.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi penerapan metode beda hingga (Bab 12D) pada analisis geometri penangkap petir Bab 6A. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
@@ -2598,7 +2602,7 @@
   <p>Penanganan limbah padat abu terbang berada di ranah Ilmu Lingkungan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memanfaatkan prinsip korona Bab 3C secara positif di industri energi. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Memanfaatkan prinsip korona Bab 3C secara positif di industri energi. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan debu sangat resistif menumpuk tebal di pelat pengumpul yang memicu fenomena back-corona dan menjatuhkan efisiensi.</p>
@@ -2639,7 +2643,7 @@
   <p>Kimia polimer cat bubuk dan oven curing berada di ranah Teknik Material.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan efek induksi dan pembumian Bab 7E dan 9B. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menerapkan efek induksi dan pembumian Bab 7E dan 9B. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melupakan pembersihan lapisan cat kering di kait penggantung yang menghambat pembumian komponen.</p>
@@ -2674,13 +2678,13 @@
   <p>Evaluasi keseimbangan antara kerapatan jaring serat dan kekuatan muatan permukaan agar penurunan tekanan tetap rendah untuk pemakaian ruang bersih dan masker.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Masker N95 modern menggabungkan serat mekanis dengan lapisan melt-blown elektret yang menangkap &gt; 95% partikel aerosol 0,3 μm tanpa membuat pemakainya sesak napas. Latihan: jelaskan mengapa mencuci masker elektret dengan sabun menurunkan efisiensinya.</p>
+  <p>Masker N95 modern menggabungkan serat mekanis dengan lapisan melt-blown elektret yang menangkap > 95% partikel aerosol 0,3 μm tanpa membuat pemakainya sesak napas. Latihan: jelaskan mengapa mencuci masker elektret dengan sabun menurunkan efisiensinya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis virologi dan kesehatan pernapasan berada di bidang Kedokteran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan polarisasi dielektrik Bab 1E dengan teknologi kesehatan masyarakat. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menghubungkan polarisasi dielektrik Bab 1E dengan teknologi kesehatan masyarakat. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyemprotkan cairan alkohol ke media filter elektret yang melucuti muatan statis serat dan memangkas daya saringnya secara drastis.</p>
@@ -2721,7 +2725,7 @@
   <p>Rincian elektronik pemroses data raster (RIP) berada di Ilmu Komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan aplikasi harian presisi tinggi hukum tarik-tolak muatan elektrostatis. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menunjukkan aplikasi harian presisi tinggi hukum tarik-tolak muatan elektrostatis. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuka drum fotokonduktor di bawah cahaya matahari langsung terlalu lama yang merusak sensitivitas lapisan semi-konduktor.</p>
@@ -2762,7 +2766,7 @@
   <p>Sertifikasi area berbahaya ledak (ATEX/NEC Class I Div 1) diulas pada disiplin K3/Teknik Kimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dan mengaitkan risiko pengisian aliran Bab 9C dengan perhitungan energi Bab 1C. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menutup Bab 13 dan mengaitkan risiko pengisian aliran Bab 9C dengan perhitungan energi Bab 1C. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap hanya bahan bakar cair yang rawan meledak akibat listrik statis dan mengabaikan bahaya ledakan debu organik kering.</p>
@@ -2803,7 +2807,7 @@
   <p>Aturan GMP kebersihan farmasi berada di luar cakupan fisika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi kajian energi nyala minimum (MIE) pada Bab 13E. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Melengkapi kajian energi nyala minimum (MIE) pada Bab 13E. <strong>Sumber:</strong> IEC 61340-5-1:2024 (prinsip elektrostatika terapan) &amp; ANSI/ESD S20.20-2021.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan kantong Tipe C di ruangan mudah meledak tanpa memastikan kabel grounding-nya terpasang kuat.</p>
@@ -2933,7 +2937,7 @@
   <p>Anatomi reseptor saraf serangga dibahas pada bidang 06 BIOLOGI.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memberikan contoh unik tarik-menarik muatan mikroskopis di alam bebas. <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
+  <p>Memberikan contoh unik tarik-menarik muatan mikroskopis di alam bebas. <strong>Sumber:</strong> Prinsip gaya Coulomb dasar — Griffiths (2024), Ch. 2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira interaksi listrik di alam hanya terjadi dalam bentuk percikan dan petir destruktif.</p>
@@ -3057,7 +3061,7 @@
   <p>Gunakan inspeksi visual mikroskopik untuk membedakan kerusakan akibat sambaran langsung (jejak peleburan logam dan lubang) dari kerusakan induksi LEMP (komponen IC hangus internal tanpa jejak atap).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Analisis forensik menara menunjukkan lubang lebur berdiameter 4 mm pada pelat penutup aluminium, mengonfirmasi sambaran arus langsung bermuatan tinggi (Q &gt; 50 C). Latihan: bedakan gejala visual sambaran langsung vs lonjakan induksi.</p>
+  <p>Analisis forensik menara menunjukkan lubang lebur berdiameter 4 mm pada pelat penutup aluminium, mengonfirmasi sambaran arus langsung bermuatan tinggi (Q > 50 C). Latihan: bedakan gejala visual sambaran langsung vs lonjakan induksi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tanda medis luka bakar pada manusia dibahas di bidang Kedokteran Forensik.</p>
@@ -3145,7 +3149,7 @@
   <p>Prosedur kimia etsa pembukaan epoksi chip dilakukan di laboratorium khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti konsep kerusakan laten dan model HBM/CDM Bab 10A–10B. <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
+  <p>Menindaklanjuti konsep kerusakan laten dan model HBM/CDM Bab 10A–10B. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua komponen mati dengan bau gosong sebagai akibat ESD padahal umumnya disebabkan arus berlebih berkepanjangan (EOS).</p>
@@ -3183,10 +3187,10 @@
   <p>Audit tahunan menemukan resistansi pembumian menara naik dari 4 Ω (musim hujan) menjadi 19 Ω (kemarau panjang), memicu rekomendasi penambahan elektroda dalam. Latihan: urutkan 5 item utama dalam laporan audit proteksi petir dan ESD.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Tindakan perbaikan jaringan kabel tegangan tinggi dilakukan oleh personel bersertifikat bidang 04.</p>
+  <p>Fokus pada metodologi teknis pengukuran lapangan (uji 3-titik fall-of-potential, uji megohmmeter lantai EPA); manajemen tren data historis dan CAR diserahkan ke Bab 15E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan menyiapkan langkah integrasi studi kasus Bab 16–18. <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
+  <p>Menutup Bab 15 dan menyiapkan langkah integrasi studi kasus Bab 16–18. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melakukan pengujian pembumian hanya di puncak musim hujan saat resistivitas tanah sementara berada di titik terendah.</p>
@@ -3224,10 +3228,10 @@
   <p>Pencatatan grafik tahunan resistansi pembumian selama 5 tahun mempermudah deteksi degradasi korosi batang tanah jauh sebelum sambaran petir merusak sistem. Latihan: susun templat log uji triwulanan 1 halaman.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Persyaratan akreditasi badan inspeksi negara di luar cakupan buku.</p>
+  <p>Fokus pada manajemen tren data historis, analisis degradasi, dan Register Tindakan Korektif (CAR); prosedur teknis alat ukur di lapangan telah dibahas pada Bab 15D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan mendukung keberlanjutan audit pada studi kasus Bab 16–17. <strong>Sumber:</strong> Rakov &amp; Uman (2003), Lightning: Physics and Effects, Cambridge University Press.</p>
+  <p>Menutup Bab 15 dan mendukung keberlanjutan audit pada studi kasus Bab 16–17. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya menyimpan kertas hasil uji terakhir tanpa riwayat perbandingan tahun sebelumnya sehingga tren kenaikan hambatan tak terlihat.</p>
@@ -3487,7 +3491,7 @@
   <p>Tata letak alur material Lean Manufacturing dibahas pada Teknik Industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan metode pengukuran Bab 9E dan Bab 9A–9D. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menerapkan metode pengukuran Bab 9E dan Bab 9A–9D. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya mengecek gelang tangan operator sambil mengabaikan kemasan plastik bermuatan yang diletakkan langsung di atas meja kerja.</p>
@@ -3528,7 +3532,7 @@
   <p>Perawatan instalasi listrik gedung milik bidang 04 KELISTRIKAN.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 10C–10D. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Mengintegrasikan Bab 10C–10D. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengepel lantai disipatif memakai cairan pembersih pengilap berbasis lilin yang membentuk lapisan isolator tipis di atas permukaan.</p>
@@ -3563,13 +3567,13 @@
   <p>Uji keseimbangan ionizer secara berkala memakai charged plate monitor; pastikan aliran ion tidak terhalang monitor atau lampu meja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penempatan overhead ionizer di atas stasiun perakitan casing plastik berhasil memangkas waktu peluruhan muatan dari &gt; 60 detik menjadi 1,8 detik. Latihan: sebutkan dua tanda ionizer yang jarum emitornya sudah kotor berdebu.</p>
+  <p>Penempatan overhead ionizer di atas stasiun perakitan casing plastik berhasil memangkas waktu peluruhan muatan dari > 60 detik menjadi 1,8 detik. Latihan: sebutkan dua tanda ionizer yang jarum emitornya sudah kotor berdebu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rincian desain rangkaian catu daya AC/DC ionizer tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyokong pencegahan CDM Bab 10B dan shielding Bab 10E. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menyokong pencegahan CDM Bab 10B dan shielding Bab 10E. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan semprotan angin kompresor biasa untuk meniup debu dari PCB yang justru membangkitkan ribuan volt akibat gesekan.</p>
@@ -3610,7 +3614,7 @@
   <p>Analisis statistik Six Sigma penuh berada di Pengendalian Mutu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 dan menghubungkan teori elektrostatika dengan hasil bisnis terukur. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menutup Bab 17 dan menghubungkan teori elektrostatika dengan hasil bisnis terukur. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghentikan pemeriksaan rutin harian karena menganggap tingkat cacat sudah rendah sehingga disiplin perlahan mengendor.</p>
@@ -3651,7 +3655,7 @@
   <p>Manajemen sumber daya manusia umum di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi siklus lengkap studi kasus ESD sebelum bab rangkuman cabang. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Melengkapi siklus lengkap studi kasus ESD sebelum bab rangkuman cabang. <strong>Sumber:</strong> IEC 61340-5-1:2024 &amp; ANSI/ESD S20.20-2021 (ESD Control Standards).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyampaikan aturan ESD hanya dalam bentuk dokumen tebal tanpa demonstrasi nyata menggunakan fieldmeter.</p>
@@ -3857,13 +3861,13 @@
   <p>Rangkum batas peralihan: selama muatan terisolasi di udara isolator berlaku elektrostatika; begitu jutaan pasangan elektron-ion terbentuk stabil membentuk kanal konduktif, perangkat fisika plasma mulai berlaku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kanal return stroke bersuhu ~30.000 K dengan rapat elektron ~10²³ m⁻³ merupakan plasma padat kolisional alami yang mengantar langsung pada bahasan Buku 25 (*Plasma: Keadaan Materi Keempat*) dan Buku 26 (*Osilasi Plasma dan Gelombang Langmuir*). Latihan: identifikasi tiga contoh plasma alami dan laboratorium di sekitar kita.</p>
+  <p>Kanal return stroke bersuhu ~30.000 K dengan rapat elektron ~10²³ m⁻³ merupakan plasma padat kolisional alami yang mengantar langsung pada bahasan Buku 25 (<em>Plasma: Keadaan Materi Keempat</em>) dan Buku 26 (<em>Osilasi Plasma dan Gelombang Langmuir</em>). Latihan: identifikasi tiga contoh plasma alami dan laboratorium di sekitar kita.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Derivasi panjang Debye dan frekuensi plasma ω_p dibahas tuntas pada Blueprint Buku 25 dan 26.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian 18 bab (91 subbab) Blueprint Buku 24 sebagai penutup rumpun Elektrostatika. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
+  <p>Menutup rangkaian 18 bab (92 subbab) Blueprint Buku 24 sebagai penutup rumpun Elektrostatika. <strong>Sumber:</strong> Griffiths (2024), Introduction to Electrodynamics (5th ed.), Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memperlakukan plasma panas berkonduktivitas tinggi sebagai gas netral berhambatan listrik konstan.</p>
@@ -3904,7 +3908,7 @@
   <p>Tata letak grafis dan proses cetak penerbit berada di luar lingkup blueprint.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian 18 bab (91 subbab) Blueprint Buku 24 berdasarkan Griffiths (2024), Rakov &amp; Uman (2003), dan IEC 62305-1:2024. <strong>Sumber:</strong> IEC 62305-1:2024 (Protection against lightning — General principles, edisi ke-3).</p>
+  <p>Menutup seluruh rangkaian 18 bab (92 subbab) Blueprint Buku 24 berdasarkan Griffiths (2024), Rakov &amp; Uman (2003), dan IEC 62305-1:2024. <strong>Sumber:</strong> IEC 62305-1:2024 (Protection against lightning — General principles, edisi ke-3).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyalin nilai ambang dari edisi lama IEC 62305:2010 tanpa memeriksa pembaruan teknis pada edisi ke-3 tahun 2024.</p>
