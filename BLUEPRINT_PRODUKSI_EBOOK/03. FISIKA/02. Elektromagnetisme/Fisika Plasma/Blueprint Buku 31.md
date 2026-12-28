@@ -2,5617 +2,1996 @@
 
 <h2>Daftar Bab Buku 31</h2>
 
-<p><strong>Batas Cakupan:</strong> Studi integrasi: keseimbangan hidrostatik dan tekanan; peran gravitasi dan tekanan gas; mengapa bintang tidak meledak (radius versus tekanan); ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama; ringkasan cabang Plasma. TIDAK membahas fusi nuklear mendetail (milik Buku 03 di cabang Astrofisika, Kosmologi, dan Relativitas), tidak membahas elektrodinamika relativistik (milik Buku 07 (Elektromagnetisme))</p>
+<p><strong>Identitas Buku:</strong> Bidang 03. FISIKA — Cabang 02. Elektromagnetisme — Rumpun Fisika Plasma — Buku 31.</p>
+<p><strong>Batas Cakupan:</strong> Studi integrasi plasma dan astrofisika dasar: keseimbangan hidrostatik dan tekanan; peran gravitasi dan tekanan gas plasma; mengapa bintang tidak meledak maupun runtuh (radius versus tekanan); sintesis bagaimana plasma, medan magnet, dan gravitasi bekerja bersama; penutup dan ringkasan rumpun Fisika Plasma. TIDAK membahas fusi nuklir mendetail (milik Buku 03 di cabang Astrofisika, Kosmologi, dan Relativitas) dan tidak membahas elektrodinamika relativistik (milik Buku 07 di cabang Elektromagnetisme).</p>
+
+<p><strong>Pustaka Acuan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> Chen, F. F. (2016). <em>Introduction to Plasma Physics and Controlled Fusion</em> (3rd ed.). Springer, ISBN <code>978-3-319-22308-7</code> (tekanan plasma, kesetimbangan magnetohidrodinamika dasar, konfinemen, dan aplikasi plasma).</li>
+  <li><strong>[S2]</strong> Griffiths, D. J. (2023). <em>Introduction to Electrodynamics</em> (5th ed.). Cambridge University Press, ISBN <code>978-1-009-39775-9</code> (gaya Lorentz, tekanan magnetik, dan rapat energi medan elektromagnetik).</li>
+  <li><strong>[S3]</strong> Jackson, J. D. (1998). <em>Classical Electrodynamics</em> (3rd ed.). John Wiley &amp; Sons, ISBN <code>978-0-471-30932-1</code> (persamaan MHD ideal, tegangan Maxwell, dan dinamika plasma bermagnet).</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Teka-Teki Terbesar: Mengapa Matahari Tidak Meledak atau Runtuh</h2></summary>
+<p><strong>Catatan:</strong> Membuka studi integrasi dengan pertanyaan fisika paling mendasar tentang bintang.</p>
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Dua Kekuatan Raksasa yang Bertarung di Dalam Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Gravitasi tarik ke dalam vs tekanan termal plasma dorong ke luar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan secara intuitif mengapa bintang deret utama tampak tenang selama miliaran tahun.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Massa Matahari $M_\odot \approx 1{,}99\times 10^{30}$ kg dan radius $R_\odot \approx 6{,}96\times 10^8$ m; tanpa tekanan luar, keruntuhan bebas berlangsung hanya ~30 menit [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Free-fall time $t_{ff} = \sqrt{\frac{3\pi}{32 G \rho}}$ dengan $G = 6{,}674\times 10^{-11}\ \text{N}\cdot\text{m}^2/\text{kg}^2$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Hitung kerapatan rata-rata Matahari $\bar{\rho}$. 2) Evaluasi $t_{ff}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $\bar{\rho} = M_\odot / (\frac{4}{3}\pi R_\odot^3) \approx 1.408\ \text{kg/m}^3$ → $t_{ff} \approx 1.770$ s $\approx 29{,}5$ menit [S1]. Latihan: hitung kerapatan rata-rata jika radius mengembang $2\times$ pada massa tetap (jawaban: turun $8\times$, $\approx 176\ \text{kg/m}^3$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan laju reaksi proton–proton (milik cabang Astrofisika).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pembuka seluruh Bab 2–18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira Matahari stabil karena berbentuk bola padat seperti batu.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Mengapa Matahari Adalah Plasma, Bukan Gas Netral Biasa</h3></summary>
+  <p><strong>Catatan:</strong> Suhu jutaan kelvin melepaskan elektron dari atom hidrogen dan helium.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung derajat ionisasi dan energi termal rata-rata di fotosfer vs inti.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Fotosfer ($T \approx 5.778$ K $\approx 0{,}5$ eV, ionisasi parsial); inti ($T_c \approx 1{,}5\times 10^7$ K $\approx 1{,}3$ keV, terionisasi penuh) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$k_B T$ (eV) $= T(\text{K}) / 11.605$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Ubah suhu kelvin ke eV. 2) Bandingkan terhadap energi ionisasi hidrogen (13,6 eV) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di inti Matahari, $k_B T_c \approx 1{,}5\times 10^7 / 11.605 \approx 1.293$ eV ($\approx 1{,}29$ keV $\gg 13{,}6$ eV) sehingga 100% terionisasi [S1]. Latihan: hitung $k_B T$ di korona Matahari bersuhu $10^6$ K (jawaban: $\approx 86{,}2$ eV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Energi fusi inti dibahas di cabang Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Jembatan dari Buku 30 ke Buku 31.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rumus Larmor bagi radiasi muatan yang dipercepat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap seluruh bagian Matahari berwujud gas atom netral.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Skala Perbandingan: Matahari vs Plasma Laboratorium (Buku 30)</h3></summary>
+  <p><strong>Catatan:</strong> Meloncat 16 orde magnitudo dari tabung kaca ke bintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil.</p>
-
+  <p>Membandingkan $n$, $T$, $L$, dan gaya pengikat utama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Glow lab: dikurung dinding kaca/magnet ($10^{-1}$ m); Tokamak: dikurung medan magnet (~2 m); Matahari: dikurung gravitasi diri ($7\times 10^8$ m) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Confinement mechanism: dinding fisik vs medan magnet vs gravitasi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Identifikasi gaya pengikat utama. 2) Bandingkan nilai $\beta$ plasma (tekanan gas vs tekanan magnetik) [S1][S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: tekanan inti Matahari $\sim 2{,}5\times 10^{16}$ Pa, sedangkan glow lab $\sim 10$ Pa — selisih lebih dari 15 orde magnitudo [S1]. Latihan: sebutkan gaya pengikat utama yang menahan Matahari tetap utuh (jawaban: gravitasi diri).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Integrasi langsung dengan Buku 30.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Konteks skala Bab 1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membayangkan dinding kaca bisa menahan plasma bersuhu inti bintang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Batas Cakupan Buku 31 terhadap Astrofisika dan Relativitas</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga fokus pada keseimbangan plasma, tekanan, dan medan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memisahkan ruang lingkup Buku 31 dari Buku 03 Astrofisika dan Buku 07 Elektromagnetisme.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Tidak menurunkan cabang reaksi nuklir proton–proton/CNO secara mendalam dan tidak memakai persamaan Maxwell kovarian relativistik [S2][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Scope discipline: memakai daya keluaran bintang sebagai kondisi batas energi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Perlakukan sumber panas inti sebagai pemanas terjaga. 2) Fokuskan analisis pada keseimbangan gaya dan stabilitas termal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: analisis tekanan hidrostatik $dP/dr = -\rho g$ berada penuh di Buku 31; rantai reaksi nuklir detail dirujuk ke cabang Astrofisika [S1]. Latihan: buku mana yang membahas elektrodinamika relativistik (jawaban: Buku 07 cabang Elektromagnetisme).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menghormati batas cakupan seri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: studi Kasus Plasma: Mengapa Matahari Stabil untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menjaga kerapian cabang 02.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan seluruh fisika nuklir kuantum ke dalam bab keseimbangan plasma.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Peran Medan Magnet sebagai Pelengkap Gravitasi</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa angin surya, bintik matahari, dan korona tetap hidup.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan wilayah dominasi gravitasi (interior) dari dominasi magnetik (atmosfer/korona).</p>
+  <h4>Poin bahasan</h4>
+  <p>Di dalam inti, tekanan gas jauh melampaui tekanan magnetik ($\beta \gg 1$); di loop korona luar, medan magnet mengatur bentuk plasma ($\beta \ll 1$) [S1][S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\beta = \frac{p_{\text{gas}}}{B^2 / (2\mu_0)}$ [S1][S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Hitung $p_{\text{gas}}$ dan $p_{\text{mag}} = B^2/(2\mu_0)$. 2) Evaluasi rasio $\beta$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di bintik matahari $B \approx 0{,}2$ T → $p_{\text{mag}} = (0{,}04)/(2\times 4\pi\times 10^{-7}) \approx 1{,}59\times 10^4$ Pa [S2]. Latihan: hitung $p_{\text{mag}}$ jika $B = 0{,}1$ T (jawaban: $\approx 3{,}98\times 10^3$ Pa).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Fisika badai geomagnetik penuh di luar cakupan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penghubung ke Bab 8–10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh interior Matahari ditopang oleh gaya magnetik, bukan tekanan termal.</p>
+  </details>
+  <details>
+  <summary><h3>F. Peta Jalan 18 Bab Buku 31</h3></summary>
+  <p><strong>Catatan:</strong> Alur studi integrasi dari gaya gravitasi hingga ringkasan rumpun Plasma.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memahami urutan bab sepanjang Buku 31.</p>
+  <h4>Poin bahasan</h4>
+  <p>Blok 1 (Bab 2–4): gravitasi &amp; keseimbangan hidrostatik; Blok 2 (Bab 5–7): tekanan plasma &amp; kestabilan radius; Blok 3 (Bab 8–10): peran medan magnet &amp; MHD; Blok 4 (Bab 11–18): perbandingan bintang, sintesis rumpun Plasma, latihan, dan penutup [S1][S2][S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Integration mindset: menyatukan mekanika, termodinamika, dan elektromagnetisme [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ikuti alur dari persamaan dasar ke estimasi orde magnitudo Matahari nyata [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: angka estimasi tekanan inti Bab 3 dipakai ulang saat menguji stabilitas adiabatik Bab 6 [S1]. Latihan: blok bab mana yang membahas tekanan magnetik dan beta plasma (jawaban: Blok 3, Bab 8–10).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ringkasan struktur buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Peta navigasi Bab 2–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghafal angka $T_c$ tanpa memahami asalnya dari keseimbangan tekanan.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 2: Sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan); Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan); Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan); Sejarah singkat pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Gravitasi Diri dan Percepatan di Dalam Bola Gas</h2></summary>
+<p><strong>Catatan:</strong> Menghitung bagaimana berat lapisan atas menekan lapisan di bawahnya.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>A. Teorema Kulit Bola (Shell Theorem) untuk Gravitasi Interior</h3></summary>
+  <p><strong>Catatan:</strong> Hanya massa di dalam jari-jari $r$ yang menarik lapisan pada radius $r$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa bintang tidak meledak (radius versus tekanan) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung percepatan gravitasi lokal $g(r) = G M(r) / r^2$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Pokok hubungan dasar mengapa bintang tidak meledak (radius versus tekanan) pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Lapisan luar yang simetris sferis saling meniadakan gaya gravitasinya di bagian dalam [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — mengapa bintang tidak meledak (radius versus tekanan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$M(r) = \int_0^r 4\pi r'^2 \rho(r')\,dr'$ dan $g(r) = G M(r) / r^2$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Untuk model kerapatan seragam, $M(r) = M(r/R)^3$. 2) Evaluasi $g(r)$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di permukaan Matahari, $g(R_\odot) = 6{,}674\times 10^{-11}(1{,}99\times 10^{30})/(6{,}96\times 10^8)^2 \approx 274\ \text{m/s}^2$ ($\approx 28\,g_{\text{Bumi}}$!) [S1]. Latihan: pada model kerapatan seragam, berapa $g$ di setengah jari-jari $r = 0{,}5\,R_\odot$ (jawaban: setengah dari permukaan, $\approx 137\ \text{m/s}^2$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan perhitungan relativitas umum (ruang-waktu melengkung).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa bintang tidak meledak (radius versus tekanan) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar persamaan hidrostatik Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengapa bintang tidak meledak (radius versus tekanan), kekeliruan khas pembaca adalah tertukar antara mengapa bintang tidak meledak (radius versus tekanan) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap gravitasi di tepat pusat bintang bernilai tak hingga.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>B. Mengapa Berat Gas di Inti Meningkat Tajam</h3></summary>
+  <p><strong>Catatan:</strong> Model kerapatan seragam vs bintang nyata yang memadat di pusat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa bintang tidak meledak (radius versus tekanan) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan kerapatan rata-rata Matahari terhadap kerapatan intinya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Pokok kegagalan model mengapa bintang tidak meledak (radius versus tekanan) pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Inti Matahari berkerapatan $\sim 1{,}5\times 10^5\ \text{kg/m}^3$ ($100\times$ lebih padat dari rata-rata, $&gt; 13\times$ lebih padat dari timbal!) namun tetap berwujud plasma karena suhu ekstrem [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa bintang tidak meledak (radius versus tekanan), dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Central concentration factor: $\rho_c / \bar{\rho}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa bintang tidak meledak (radius versus tekanan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Bandingkan $\rho_c$ terhadap $\bar{\rho}$. 2) Catat mengapa model konstan hanya memberi batas bawah tekanan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) yang memuat mengapa bintang tidak meledak (radius versus tekanan): diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada mengapa bintang tidak meledak (radius versus tekanan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa bintang tidak meledak (radius versus tekanan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $\rho_c / \bar{\rho} \approx 1{,}5\times 10^5 / 1{,}41\times 10^3 \approx 106$ [S1]. Latihan: berapa kg massa 1 liter ($10^{-3}\ \text{m}^3$) plasma inti Matahari (jawaban: $\approx 150$ kg).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kurva kerapatan presisi didapat dari model surya standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa bintang tidak meledak (radius versus tekanan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan) dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
+  <p>Meningkatkan intuisi skala.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa bintang tidak meledak (radius versus tekanan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rumus Larmor bagi radiasi muatan yang dipercepat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membayangkan zat berkerapatan 150 kg/L pasti berbentuk padatan keras.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>C. Energi Potensial Gravitasi Bola Bintang</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir simpanan energi gravitasi raksasa Matahari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Pada akhir subbab, pembaca sanggup membedakan mengapa bintang tidak meledak (radius versus tekanan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan).</p>
-
+  <p>Menghitung $U_g = -\frac{3}{5} \frac{G M^2}{R}$ untuk bola kerapatan seragam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Energi negatif berarti sistem terikat; makin kecil radius $R$, makin dalam sumur potensial [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$U_g \approx -\frac{3}{5}\frac{GM^2}{R}$ (simpul orde magnitudo) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Masukkan $G$, $M_\odot$, $R_\odot$ dalam SI. 2) Hitung orde $10^{41}$ J [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $|U_g| \approx 0{,}6 \times 6{,}674\times 10^{-11} \times (1{,}99\times 10^{30})^2 / (6{,}96\times 10^8) \approx 2{,}28\times 10^{41}$ J [S1]. Latihan: berapa kali $|U_g|$ membesar jika radius menyusut ke setengahnya (jawaban: membesar $2\times$ lipat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menyiapkan Teorema Virial di Bab 6.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Pada akhir subbab, pembaca sanggup membedakan mengapa bintang tidak meledak (radius versus tekanan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan mengapa bintang tidak meledak (radius versus tekanan) dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — mengapa bintang tidak meledak (radius versus tekanan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
+  <p>Kunci stabilitas termal.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa bintang tidak meledak (radius versus tekanan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa tanda negatif pada energi ikat gravitasi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>D. Waktu Keluar Gelombang Suara vs Waktu Runtuh Bebas</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa Matahari dapat segera menyesuaikan diri saat tertekan sedikit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Pada akhir subbab, pembaca sanggup membedakan mengapa bintang tidak meledak (radius versus tekanan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan).</p>
-
+  <p>Membandingkan kecepatan suara plasma $c_s$ dengan kecepatan lepas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan) dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Jika tekanan sedikit berkurang, sinyal bunyi merambat melintasi bintang dalam hitungan ~jam untuk memulihkan keseimbangan [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa bintang tidak meledak (radius versus tekanan), dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$t_s \approx R / c_s$; untuk gas ideal, $c_s = \sqrt{\gamma P / \rho}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa bintang tidak meledak (radius versus tekanan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Estimasi $c_s$ dari suhu rata-rata. 2) Hitung waktu tempuh melintasi $R_\odot$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) yang memuat mengapa bintang tidak meledak (radius versus tekanan): diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada mengapa bintang tidak meledak (radius versus tekanan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa bintang tidak meledak (radius versus tekanan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dengan $c_s$ rata-rata $\sim 3\times 10^5$ m/s, $t_s \approx 6{,}96\times 10^8 / 3\times 10^5 \approx 2.320$ s ($\approx 39$ menit) [S1]. Latihan: hitung $t_s$ jika $c_s = 2\times 10^5$ m/s (jawaban: $\approx 3.480$ s = 58 menit).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dinamika gelombang seismik helioseismologi dirujuk ke Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar penyesuaian tekanan Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Matahari butuh jutaan tahun untuk merespons perubahan tekanan.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>E. Skala Waktu Kelvin–Helmholtz (Batas Tanpa Sumber Panas)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa gravitasi saja tidak cukup menghidupkan Matahari miliaran tahun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa bintang tidak meledak (radius versus tekanan) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung $t_{KH} = |U_g| / L_\odot$ dan membandingkannya dengan usia Bumi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan) dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Jika hanya mengerut perlahan oleh gravitasi tanpa pemanas inti, Matahari hanya bersinar ~20–30 juta tahun [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$L_\odot \approx 3{,}83\times 10^{26}$ W (daya pancar total Matahari) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Bagi energi gravitasi $|U_g|$ dengan luminositas $L_\odot$. 2) Konversi detik ke tahun ($1\text{ thn} \approx 3{,}156\times 10^7$ s) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $t_{KH} \approx 2{,}28\times 10^{41} / 3{,}83\times 10^{26} \approx 5{,}95\times 10^{14}$ s $\approx 18{,}9$ juta tahun [S1]. Latihan: mengapa angka ~19 juta tahun membuktikan Matahari wajib punya sumber energi internal lain (jawaban: usia geologis Bumi/Tata Surya ~4,6 miliar tahun jauh lebih tua).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanpa merinci reaksi nuklir, hanya menegaskan perlunya pasokan daya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang mengapa bintang tidak meledak (radius versus tekanan) untuk dipakai pada bab berikutnya, "Model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan)". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
+  <p>Penutup Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka pengerutan gravitasi adalah sumber energi utama bintang saat ini.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 3: Model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui mekanisme mengapa bintang tidak meledak (radius versus tekanan) langkah demi langkah; Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan); Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata; Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Keseimbangan Hidrostatik — Persamaan Penjaga Bintang</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan secara sederhana syarat seimbangnya setiap kulit tipis gas di dalam Matahari.</p>
   <details>
-  <summary><h3>A. Mekanisme mengapa bintang tidak meledak (radius versus tekanan) langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Menyeimbangkan Gaya Berat dan Beda Tekanan pada Kulit Tipis</h3></summary>
+  <p><strong>Catatan:</strong> Model paling jernih untuk memahami struktur dalam bintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Pada akhir subbab, pembaca sanggup membedakan mengapa bintang tidak meledak (radius versus tekanan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan).</p>
-
+  <p>Menuliskan persamaan keseimbangan hidrostatik $\frac{dP}{dr} = -\rho(r)\,g(r)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme mengapa bintang tidak meledak (radius versus tekanan) langkah demi langkah dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tanda negatif artinya tekanan **wajib meningkat** makin dalam menuju pusat agar mampu menopang berat lapisan di atasnya [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\frac{dP}{dr} = -\frac{G M(r) \rho(r)}{r^2}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Ambil elemen luas $A$ tebal $dr$. 2) Samakan gaya naik $(P(r)-P(r+dr))A$ dengan berat $\rho A\,dr\,g$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di lapisan dengan $\rho = 1.000\ \text{kg/m}^3$ dan $g = 274\ \text{m/s}^2$, gradien tekanan $|dP/dr| = 2{,}74\times 10^5$ Pa/m [S1]. Latihan: hitung beda tekanan $\Delta P$ sepanjang kedalaman 100 m pada lapisan tersebut (jawaban: $2{,}74\times 10^7$ Pa $\approx 270$ atm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Abaikan rotasi cepat dan gaya pasang surut luar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa bintang tidak meledak (radius versus tekanan) meletakkan bekal bagi seluruh rangkaian model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Persamaan inti seluruh Buku 31.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengapa bintang tidak meledak (radius versus tekanan), kekeliruan khas pembaca adalah tertukar antara mengapa bintang tidak meledak (radius versus tekanan) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap tekanan seragam konstan dari permukaan hingga pusat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>B. Estimasi Cepat Tekanan Pusat Matahari ($P_c$)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung orde tekanan inti hanya dari massa dan radius.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa bintang tidak meledak (radius versus tekanan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung batas bawah $P_c$ memakai model kerapatan konstan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan) pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Integrasi hidrostatik pada $\rho$ konstan memberi $P_c = \frac{3}{8\pi} \frac{G M^2}{R^4}$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — mengapa bintang tidak meledak (radius versus tekanan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$P_c \approx 0{,}119 \frac{GM^2}{R^4}$ (model seragam) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Masukkan $G$, $M_\odot$, $R_\odot$. 2) Bandingkan dengan model nyata ($\sim 2{,}5\times 10^{16}$ Pa) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: model seragam memberi $P_c \approx 0{,}119 \times 6{,}674\times 10^{-11}(1{,}99\times 10^{30})^2/(6{,}96\times 10^8)^4 \approx 1{,}34\times 10^{14}$ Pa (~1,3 miliar atm; nyata 100× lebih besar karena pemadatan pusat!) [S1]. Latihan: jika massa bintang $2\times$ pada radius tetap, berapa kali lipat $P_c$ model seragam naik (jawaban: $2^2 = 4\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme mengapa bintang tidak meledak (radius versus tekanan) langkah demi langkah") dan subbab berikutnya ("Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model polotropik lanjut ada di buku astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme mengapa bintang tidak meledak (radius versus tekanan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa bintang tidak meledak (radius versus tekanan) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
+  <p>Bukti kekuatan estimasi orde magnitudo.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa bintang tidak meledak (radius versus tekanan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai model konstan sebagai nilai presisi inti, bukan batas bawah.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>C. Menaksir Suhu Pusat dari Persamaan Gas Ideal Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa inti bintang pasti bersuhu belasan juta kelvin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa bintang tidak meledak (radius versus tekanan) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung $T_c$ dari $P_c = \frac{\rho k_B T}{\mu m_p}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Pokok kegagalan model mengapa bintang tidak meledak (radius versus tekanan) pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Plasma hidrogen terionisasi penuh terdiri dari 2 partikel bebas (1 proton + 1 elektron) sehingga massa rata-rata per partikel $\mu \approx 0{,}5$ (atau $\approx 0{,}6$ dengan helium) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — mengapa bintang tidak meledak (radius versus tekanan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$T_c \approx \frac{\mu m_p}{k_B} \frac{P_c}{\rho_c}$ dengan $m_p = 1{,}673\times 10^{-27}$ kg [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Masukkan $\mu \approx 0{,}6$. 2) Substitusi $P_c$ dan $\rho_c$ dalam SI [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: dari $P_c = 2{,}5\times 10^{16}$ Pa dan $\rho_c = 1{,}5\times 10^5\ \text{kg/m}^3$, $T_c \approx (0{,}6\times 1{,}673\times 10^{-27}/1{,}381\times 10^{-23})(1{,}67\times 10^{11}) \approx 1{,}21\times 10^7$ K (sangat dekat nilai model standar $1{,}5\times 10^7$ K!) [S1]. Latihan: berapa $\mu$ untuk hidrogen murni terionisasi penuh (jawaban: $0{,}5$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tekanan radiasi kecil di Matahari (penting di bintang sangat masif).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Pada akhir subbab, pembaca sanggup membedakan mengapa bintang tidak meledak (radius versus tekanan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan) dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan) untuk dipakai pada bab berikutnya, "Model teoretis untuk ringkasan cabang Plasma". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
+  <p>Integrasi fisika plasma + termodinamika.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa bintang tidak meledak (radius versus tekanan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk mengapa bintang tidak meledak (radius versus tekanan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa memasukkan elektron bebas sehingga $\mu$ dipakai 1,0 bukan ~0,5–0,6.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Perbandingan Tekanan Gas vs Tekanan Radiasi di Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Kapan cahaya sendiri mulai mendorong lapisan bintang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung $P_{\text{rad}} = \frac{1}{3} a T^4$ dan membandingkannya dengan $P_{\text{gas}}$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Di Matahari, tekanan radiasi sangat kecil ($&lt; 0{,}1\%$); namun pada bintang super-masif, tekanan radiasi mendominasi dan menggoyangkan stabilitas [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$a = 7{,}566\times 10^{-16}\ \text{J}\cdot\text{m}^{-3}\cdot\text{K}^{-4}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Evaluasi $P_{\text{rad}}$ pada $T_c = 1{,}5\times 10^7$ K. 2) Bagi dengan $P_c$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $P_{\text{rad}} = \frac{1}{3}(7{,}566\times 10^{-16})(1{,}5\times 10^7)^4 \approx 1{,}28\times 10^{13}$ Pa ($\approx 0{,}05\%$ dari $P_c = 2{,}5\times 10^{16}$ Pa) [S1]. Latihan: jika suhu naik $2\times$, berapa kali lipat $P_{\text{rad}}$ meningkat (jawaban: $2^4 = 16\times$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjelaskan batas massa bintang Eddington secara kualitatif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pelengkap Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tekanan cahaya menopang sebagian besar berat Matahari.</p>
+  </details>
+  <details>
+  <summary><h3>E. Apa yang Terjadi Jika Keseimbangan Hidrostatik Terganggu</h3></summary>
+  <p><strong>Catatan:</strong> Mekanisme umpan balik cepat pemulih bentuk bola.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menelusuri efek jika radius tiba-tiba memampat 1% atau mengembang 1%.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mampat → kerapatan &amp; suhu naik → tekanan naik lebih cepat dari gravitasi → memantul kembali mengembang [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Restoring force: gaya pemulih yang selalu menarik sistem kembali ke radius setimbang [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan laju kenaikan tekanan ($\propto R^{-3\gamma}$) vs gravitasi ($\propto R^{-4}$) [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk gas monoatomik/plasma ideal ($\gamma = 5/3$), tekanan naik sebagai $R^{-5}$, jauh lebih tajam daripada gravitasi $R^{-4}$ → **STABIL!** [S1]. Latihan: apakah bintang dengan $\gamma = 4/3$ tepat memiliki selisih pemulih kuat (jawaban: marginal / batas stabilitas, $3\gamma = 4$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dikupas lebih dalam pada Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kunci judul 'Mengapa Matahari Stabil'.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sedikit gangguan luar langsung membuat bintang runtuh.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 4: Model teoretis untuk ringkasan cabang Plasma</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ringkasan cabang Plasma; Bukti, data, dan contoh pendukung ringkasan cabang Plasma; Sejarah singkat pemahaman tentang ringkasan cabang Plasma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk ringkasan cabang Plasma sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Tekanan Plasma dan Sifat Gas Bermuatan Padat</h2></summary>
+<p><strong>Catatan:</strong> Mengaitkan gerak termal acak ion dan elektron dengan gaya dorong makroskopik.</p>
   <details>
-  <summary><h3>A. Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tekanan Total Plasma: Kontribusi Elektron + Ion</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa setiap proton yang melepaskan elektron menggandakan tekanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian model teoretis untuk ringkasan cabang Plasma. Pada akhir subbab, pembaca sanggup membedakan ringkasan cabang Plasma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk ringkasan cabang Plasma.</p>
-
+  <p>Menghitung $P = (n_e + n_i) k_B T$ pada kesetimbangan termal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ringkasan cabang Plasma dalam model teoretis untuk ringkasan cabang Plasma</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Quasi-netralitas ($n_e = n_i$ untuk hidrogen) membuat $P = 2 n_e k_B T$; helium menyumbang 2 elektron per inti [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan cabang Plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ringkasan cabang Plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$P_{\text{tot}} = P_e + P_i = n_e k_B T_e + n_i k_B T_i$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Hitung kerapatan total partikel bebas. 2) Kalikan $k_B T$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: plasma hidrogen padat $n_e = n_i = 5\times 10^{31}\ \text{m}^{-3}$ pada $T = 1{,}5\times 10^7$ K menghasilkan $P = 10^{32}(1{,}381\times 10^{-23})(1{,}5\times 10^7) \approx 2{,}07\times 10^{16}$ Pa [S1]. Latihan: jika suhu turun setengahnya pada kerapatan tetap, berapa tekanannya (jawaban: $\approx 1{,}04\times 10^{16}$ Pa).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Abaikan degenerasi kuantum (baru dominan di katai putih).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ringkasan cabang Plasma meletakkan bekal bagi seluruh rangkaian model teoretis untuk ringkasan cabang Plasma. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ringkasan cabang Plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian model teoretis untuk ringkasan cabang Plasma. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ringkasan cabang Plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk ringkasan cabang Plasma</li>
-    <li>Pokok hubungan dasar ringkasan cabang Plasma pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan cabang Plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan cabang Plasma diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan cabang Plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan cabang Plasma dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada ringkasan cabang Plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan cabang Plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan cabang Plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk ringkasan cabang Plasma. Ruang subbab sebelumnya ("Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan cabang Plasma sebagai bahan mentahnya.</p>
-
+  <p>Kaitan langsung ke Bab 1 &amp; 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ringkasan cabang Plasma rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk ringkasan cabang Plasma. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fotolistrik Einstein E=hf dan pergeseran Compton, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa menghitung jumlah elektron bebas terpisah dari ion.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>B. Mengapa Inti Matahari Tidak Mengalami Degenerasi Kuantum</h3></summary>
+  <p><strong>Catatan:</strong> Cek batas gas klasik vs gas elektron degenerat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian model teoretis untuk ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan cara Matahari stabil dari cara katai putih bertahan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk ringkasan cabang Plasma</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ringkasan cabang Plasma pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Di Matahari, tekanan termal ($P \propto T$) dominan; di katai putih, tekanan degenerasi elektron ($P \propto \rho^{5/3}$, bebas suhu) menahan gravitasi [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan cabang Plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Thermal dominance: bintang deret utama bertumpu pada suhu tinggi, bukan hukum larangan Pauli [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan cabang Plasma bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan cabang Plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Bandingkan kerapatan Matahari ($1{,}5\times 10^5\ \text{kg/m}^3$) dengan katai putih ($\sim 10^9\ \text{kg/m}^3$) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk ringkasan cabang Plasma diambil kasus yang memuat ringkasan cabang Plasma, lalu ringkasan cabang Plasma dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan cabang Plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan cabang Plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kerapatan katai putih kira-kira $6.000$–$10.000\times$ lebih padat dari inti Matahari [S1]. Latihan: apa yang terjadi jika gas terdegenerasi dipanaskan — apakah langsung mengembang kuat seperti Matahari (jawaban: tidak, tekanan degenerasi hampir tidak bergantung suhu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk ringkasan cabang Plasma. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ringkasan cabang Plasma") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Statistik Fermi–Dirac rinci dibahas di Fisika Statistik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk ringkasan cabang Plasma dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang ringkasan cabang Plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian model teoretis untuk ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ringkasan cabang Plasma dalam model teoretis untuk ringkasan cabang Plasma</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ringkasan cabang Plasma. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ringkasan cabang Plasma") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan ringkasan cabang Plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian model teoretis untuk ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ringkasan cabang Plasma dalam model teoretis untuk ringkasan cabang Plasma</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan cabang Plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan cabang Plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk ringkasan cabang Plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan cabang Plasma bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan cabang Plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk ringkasan cabang Plasma diambil kasus yang memuat ringkasan cabang Plasma, lalu ringkasan cabang Plasma dikerjakan mengikuti pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan cabang Plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan cabang Plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ringkasan cabang Plasma") dan subbab berikutnya ("Sintesis sementara mengenai ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk ringkasan cabang Plasma dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pembanding dengan Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ringkasan cabang Plasma, kekeliruan khas pembaca adalah tertukar antara ringkasan cabang Plasma dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap semua bintang kecil/padat stabil karena tekanan termal.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>C. Indeks Adiabatik ($\gamma$) Plasma Ideal</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa nilai $\gamma = 5/3$ begitu menentukan kestabilan bintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian model teoretis untuk ringkasan cabang Plasma. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan cabang Plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghubungkan derajat kebebasan gerak ($f = 3$) dengan $\gamma = (f+2)/f$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ringkasan cabang Plasma dalam model teoretis untuk ringkasan cabang Plasma</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Ion dan elektron tunggal bergerak translasi 3 arah (tanpa rotasi/vibrasi molekul) → $f = 3 \implies \gamma = 5/3$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (ringkasan cabang Plasma) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk ringkasan cabang Plasma umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$\gamma = \frac{f + 2}{f} = \frac{5}{3} \approx 1{,}667$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan $\gamma = 5/3$ untuk uji pemampatan adiabatik $P V^\gamma = \text{konstan}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bila volume gas $\gamma = 5/3$ dipampatkan menjadi setengah ($V_2/V_1 = 0{,}5$), tekanan naik $(2)^{5/3} \approx 3{,}17\times$ [S1]. Latihan: hitung rasio kenaikan tekanan jika gas radiasi ($\gamma = 4/3$) dipampatkan setengah volume (jawaban: $2^{4/3} \approx 2{,}52\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk ringkasan cabang Plasma. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Di zona ionisasi parsial dekat permukaan, $\gamma$ bisa turun di bawah 4/3 sementara.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk ringkasan cabang Plasma untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan ringkasan cabang Plasma". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar langsung Bab 6.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $\gamma = 1{,}4$ (udara diatomik) untuk plasma monoatomik terionisasi penuh.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Peran Panjang Debye di Dalam Inti Bintang</h3></summary>
+  <p><strong>Catatan:</strong> Apakah plasma sepadat timbal tetap bersifat quasi-netral?</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung $\lambda_D$ pada inti Matahari dan memeriksa jumlah partikel per bola Debye.</p>
+  <h4>Poin bahasan</h4>
+  <p>Meskipun sangat padat, suhu sangat tinggi menjaga plasma inti Matahari tetap quasi-netral pada skala makroskopis [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\lambda_D = \sqrt{\varepsilon_0 k_B T / (n_e e^2)}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Hitung $\lambda_D$ inti Matahari. 2) Bandingkan dengan $R_\odot$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $T = 1{,}5\times 10^7$ K ($1.293$ eV), $n_e = 6\times 10^{25}\ \text{cm}^{-3}$ → $\lambda_D \approx 7430\sqrt{1293 / 6\times 10^{25}} \approx 3{,}4\times 10^{-11}$ m ($\approx 0{,}34$ Å, jauh lebih kecil dari $R_\odot$!) [S1]. Latihan: bandingkan $\lambda_D$ inti Matahari ($\sim 0{,}34$ Å) terhadap glow lab ($\sim 0{,}1$ mm) (jawaban: lebih pendek sekitar 3 juta kali).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Korelasi pasangan ion kuat mulai perlu dicatat sebagai koreksi kecil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Integrasi langsung Buku 30 Bab 1.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kepadatan tinggi membatalkan sifat quasi-netral plasma.</p>
+  </details>
+  <details>
+  <summary><h3>E. Konduktivitas Listrik Tinggi Plasma Bintang</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa medan listrik statis besar tak bertahan lama di dalam Matahari.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan suhu tinggi dengan rendahnya resistivitas (konduktivitas Spitzer).</p>
+  <h4>Poin bahasan</h4>
+  <p>Resistivitas plasma berbanding terbalik dengan $T_e^{3/2}$ sehingga interior Matahari jauh lebih konduktif daripada tembaga suhu ruang [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\eta \propto T_e^{-3/2}$ (skala Spitzer) [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Bandingkan kenaikan suhu $T_e$. 2) Evaluasi penurunan resistivitas $\eta$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika $T_e$ naik $100\times$, resistivitas plasma turun $100^{3/2} = 1.000\times$ [S1]. Latihan: berapa kali lipat $\eta$ turun jika $T_e$ naik $4\times$ (jawaban: $4^{3/2} = 8\times$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk koefisien logaritma Coulomb rinci ada di [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar konsep 'frozen-in field' Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira arus listrik besar membutuhkan baterai eksternal untuk bertahan di bintang.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 5: Contoh penerapan gagasan ringkasan cabang Plasma</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar ringkasan cabang Plasma; Batas keabsahan dan kegagalan model ringkasan cabang Plasma; Pertanyaan terbuka terkait ringkasan cabang Plasma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan ringkasan cabang Plasma sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Transportasi Energi: Radiasi dan Konveksi</h2></summary>
+<p><strong>Catatan:</strong> Bagaimana panas yang lahir di inti keluar ke permukaan tanpa memanaskan bintang hingga meledak.</p>
   <details>
-  <summary><h3>A. Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tiga Zona Internal: Inti, Zona Radiatif, dan Zona Konvektif</h3></summary>
+  <p><strong>Catatan:</strong> Struktur berlapis yang mengatur aliran daya $3{,}83\times 10^{26}$ W.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian contoh penerapan gagasan ringkasan cabang Plasma. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ringkasan cabang Plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memetakan batas jari-jari tiap zona di dalam Matahari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ringkasan cabang Plasma dalam contoh penerapan gagasan ringkasan cabang Plasma</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Inti (0–0,25 $R_\odot$); Zona Radiatif (0,25–0,71 $R_\odot$); Zona Konvektif (0,71–1,0 $R_\odot$) tempat plasma mendidih naik-turun [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan cabang Plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (ringkasan cabang Plasma) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan ringkasan cabang Plasma umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Radiative vs convective transport: perpindahan energi lewat foton vs gerak massa plasma panas [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan cabang Plasma diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan cabang Plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Bandingkan ketebalan tiap zona. 2) Catat di mana medan magnet dinamo diperkuat (tachocline ~0,71 $R_\odot$) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan cabang Plasma dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada ringkasan cabang Plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan cabang Plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan cabang Plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: zona konvektif mencakup sekitar 29% jari-jari luar ($\approx 200.000$ km tebalnya!) [S1]. Latihan: berapa persen jari-jari ditempati zona radiatif (0,25–0,71 $R_\odot$) (jawaban: 46% jari-jari).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ringkasan cabang Plasma. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanpa membahas reaksi nuklir inti.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ringkasan cabang Plasma meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan ringkasan cabang Plasma. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan cabang Plasma sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar ringkasan cabang Plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian contoh penerapan gagasan ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan ringkasan cabang Plasma</li>
-    <li>Pokok hubungan dasar ringkasan cabang Plasma pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan cabang Plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan cabang Plasma bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan cabang Plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan ringkasan cabang Plasma diambil kasus yang memuat ringkasan cabang Plasma, lalu ringkasan cabang Plasma dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan cabang Plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan cabang Plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan ringkasan cabang Plasma dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan ke Bab 8 (dinamo magnetik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ringkasan cabang Plasma, kekeliruan khas pembaca adalah tertukar antara ringkasan cabang Plasma dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira seluruh tubuh Matahari berupa satu sel konveksi tunggal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>B. Perjalanan Acak (Random Walk) Foton dari Inti ke Permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa cahaya dari inti membutuhkan puluhan–ratusan ribu tahun untuk lolos.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian contoh penerapan gagasan ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung orde jumlah langkah hamburan $N \approx (R / \ell)^2$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan ringkasan cabang Plasma</li>
-    <li>Pokok kegagalan model ringkasan cabang Plasma pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Plasma padat sangat buram bagi foton sehingga foton selalu terserap dan dipancarkan ulang ke arah acak [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan cabang Plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan cabang Plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan ringkasan cabang Plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mean free path foton $\ell$; jarak bersih setelah $N$ langkah acak $d \approx \ell\sqrt{N}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan cabang Plasma diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan cabang Plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Taksir $\ell$ rata-rata (orde mm–cm). 2) Hitung $t \approx R^2 / (c \ell)$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan cabang Plasma dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada ringkasan cabang Plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan cabang Plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan cabang Plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: dengan $\ell \approx 1$ cm ($10^{-2}$ m) dan $R \approx 5\times 10^8$ m, $t \approx (2{,}5\times 10^{17}) / (3\times 10^8 \times 10^{-2}) \approx 8{,}3\times 10^{10}$ s $\approx 2.600$ thn (lebih pendek dari estimasi rinci ~100.000 thn karena $\ell$ di inti lebih kecil dari 1 cm!) [S1]. Latihan: jika $\ell$ mengecil $10\times$ menjadi 1 mm, bagaimana waktu tempuh berubah (jawaban: naik $10\times$ lipat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ringkasan cabang Plasma. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar ringkasan cabang Plasma") dan subbab berikutnya ("Pertanyaan terbuka terkait ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimasi orde magnitudo edukatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan cabang Plasma sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan peredaman fluktuasi panas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira foton meluncur lurus dari inti ke permukaan dalam 2,3 detik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>C. Fluks Energi Pancaran Permukaan (Hukum Stefan–Boltzmann)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan radius, suhu permukaan, dan daya pancar bintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian contoh penerapan gagasan ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung luminositas Matahari $L = 4\pi R^2 \sigma T^4$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ringkasan cabang Plasma dalam contoh penerapan gagasan ringkasan cabang Plasma</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Fluks konstan di permukaan sebanding dengan $T^4$; bila bintang terlalu panas, daya keluar melonjak dan mendinginkannya kembali [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\sigma = 5{,}670\times 10^{-8}\ \text{W}\cdot\text{m}^{-2}\cdot\text{K}^{-4}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Hitung luas permukaan $4\pi R_\odot^2$. 2) Kalikan $\sigma T_{\text{eff}}^4$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $L_\odot = 4\pi (6{,}96\times 10^8)^2 (5{,}67\times 10^{-8})(5778)^4 \approx 3{,}85\times 10^{26}$ W [S1]. Latihan: jika $T_{\text{eff}}$ naik 10% ($1{,}1\times$) pada radius tetap, berapa persen kenaikan luminositas (jawaban: $1{,}1^4 - 1 = 46{,}4\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan ringkasan cabang Plasma. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ringkasan cabang Plasma") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas atmosfer garis Fraunhofer detail.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pengukur keseimbangan energi global.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $T_c$ inti pada rumus Stefan–Boltzmann permukaan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>D. Kapan Konveksi Mengambil Alih (Kriteria Schwarzschild)</h3></summary>
+  <p><strong>Catatan:</strong> Plasma naik bila lebih panas dan lebih ringan daripada lingkungan sekitarnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian contoh penerapan gagasan ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan secara kualitatif mengapa gradien suhu terlalu curam memicu gelembung naik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ringkasan cabang Plasma dalam contoh penerapan gagasan ringkasan cabang Plasma</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Di lapisan luar yang makin sejuk, opasitas naik drastis sehingga foton terhambat dan konveksi menjadi pengangkut panas lebih efisien [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Convective instability: gradien suhu aktual lebih curam daripada gradien adiabatik [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Cek kapan radiasi tak lagi mampu membuang fluks. 2) Amati sel granulasi sebagai bukti puncak konveksi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: satu butir granulasi di permukaan Matahari berdiameter ~1.000 km dan berumur sekitar 8–20 menit [S1]. Latihan: sebutkan penyebab utama plasma panas naik ke permukaan pada konveksi (jawaban: mengembang sehingga kerapatannya lebih rendah dan terangkat gaya apung).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ringkasan cabang Plasma") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori mixing-length penuh dibahas di Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung ke penggerak medan magnet Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira granulasi adalah ledakan nuklir mini di permukaan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>E. Keseimbangan Termal: Daya Masuk = Daya Keluar</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa Matahari tidak memanas tanpa batas seperti bom.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian contoh penerapan gagasan ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan fluks keluar permukaan dengan produksi daya total.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma dalam contoh penerapan gagasan ringkasan cabang Plasma</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Bila pasokan panas sedikit naik → mengembang → mendingin → pasokan kembali turun (termostat alami!) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Negative thermal feedback: mekanisme pengatur otomatis bintang deret utama [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Pastikan $L_{\text{inti}} = L_{\text{permukaan}}$ dalam keadaan stabil. 2) Analisis respons saat salah satu berubah [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jika daya inti tiba-tiba naik 5%, bintang mengembang sedikit sehingga suhu inti turun dan laju reaksi kembali ke titik setimbang [S1]. Latihan: mengapa sebuah bom meledak tak terkendali sementara Matahari tidak (jawaban: bom tidak memiliki selimut gravitasi masif yang mengembang mendinginkan dirinya secara terkontrol).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan ringkasan cabang Plasma. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail ketergantungan suhu reaksi nuklir dirujuk ke Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan ringkasan cabang Plasma untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Inti Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bintang terus menjadi makin panas setiap hari selama hidupnya.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 6: Pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini; Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata; Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan; Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Stabilitas Radius vs Tekanan (Teorema Virial)</h2></summary>
+<p><strong>Catatan:</strong> Bukti konseptual dan matematis paling elegan mengapa bintang berada di titik seimbang yang stabil.</p>
   <details>
-  <summary><h3>A. Pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Teorema Virial untuk Bintang Ideal</h3></summary>
+  <p><strong>Catatan:</strong> Hubungan pasti antara energi kinetik termal ($K$) dan energi gravitasi ($U_g$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
+  <p>Menunjukkan bahwa $2K + U_g = 0$ pada keseimbangan hidrostatik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian studi integrasi: keseimbangan hidrostatik dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Tepat setengah dari energi ikat gravitasi tersimpan sebagai energi termal plasma ($K = -\frac{1}{2} U_g$) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi integrasi: keseimbangan hidrostatik dan tekanan sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Total energy $E_{\text{tot}} = K + U_g = \frac{1}{2} U_g = -K &lt; 0$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi integrasi: keseimbangan hidrostatik dan tekanan diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi integrasi: keseimbangan hidrostatik dan tekanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Hitung $|U_g|$ dari Bab 2.C. 2) Bagi dua untuk memperoleh estimasi $K$ total [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi integrasi: keseimbangan hidrostatik dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada studi integrasi: keseimbangan hidrostatik dan tekanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi integrasi: keseimbangan hidrostatik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi integrasi: keseimbangan hidrostatik dan tekanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: untuk Matahari $|U_g| \approx 2{,}28\times 10^{41}$ J → energi termal total $K \approx 1{,}14\times 10^{41}$ J [S1]. Latihan: jika bintang kehilangan energi total lewat radiasi ($E_{\text{tot}}$ makin negatif), apa yang terjadi pada energi kinetik/suhu termalnya menurut Teorema Virial (jawaban: $K = -E_{\text{tot}}$ justru **naik** saat bintang mengerut — kapasitas panas negatif!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab berikutnya ("Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku untuk gas ideal non-relativistik ($\gamma = 5/3$).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi integrasi: keseimbangan hidrostatik dan tekanan meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Ke depan, hasilnya diteruskan ke "Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi integrasi: keseimbangan hidrostatik dan tekanan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan studi integrasi: keseimbangan hidrostatik dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Puncak teori Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada studi integrasi: keseimbangan hidrostatik dan tekanan, kekeliruan khas pembaca adalah tertukar antara studi integrasi: keseimbangan hidrostatik dan tekanan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira bintang yang kehilangan energi selalu langsung menjadi dingin.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>B. Kapasitas Panas Negatif — Paradoks Paling Menarik Bintang</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa mengerutkan bintang malah membuatnya makin panas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan secara logis paradoks $C = dE_{\text{tot}} / dT &lt; 0$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok kegagalan model studi integrasi: keseimbangan hidrostatik pada subbab ini</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Saat radiasi membuang 1 J energi, bintang mengerut melepas 2 J gravitasi: 1 J keluar ke ruang angkasa dan 1 J lagi memanaskan inti [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi integrasi: keseimbangan hidrostatik dan tekanan sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Negative heat capacity: sifat khas sistem terikat gravitasi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi integrasi: keseimbangan hidrostatik dan tekanan diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi integrasi: keseimbangan hidrostatik dan tekanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Telusuri aliran 2 J gravitasi → 1 J radiasi + 1 J termal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi integrasi: keseimbangan hidrostatik dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada studi integrasi: keseimbangan hidrostatik dan tekanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi integrasi: keseimbangan hidrostatik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi integrasi: keseimbangan hidrostatik dan tekanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bila Matahari membuang $\Delta E = -10^{35}$ J, maka $\Delta U_g = -2\times 10^{35}$ J dan energi termal justru bertambah $\Delta K = +10^{35}$ J [S1]. Latihan: apakah gas di dalam tabung kaca laboratorium punya kapasitas panas negatif (jawaban: tidak, tabung tidak dikurung gravitasi diri).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kunci mengapa bintang selalu 'terkontrol sendiri'.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi integrasi: keseimbangan hidrostatik dan tekanan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pembanding langsung dengan Bab 3.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi integrasi: keseimbangan hidrostatik dan tekanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gauge Lorenz memisahkan persamaan gelombang potensial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerapkan intuisi cangkir kopi panas ke dalam fisika bintang.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>C. Uji Gangguan Adiabatik: Kriteria $\gamma &gt; 4/3$</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung syarat dinamis agar bintang memantul saat ditekan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan eksponen kenaikan tekanan vs gaya gravitasi saat $R$ menyusut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Untuk bola ditekan secara adiabatik ($PV^\gamma = \text{konstan}$), $P \propto R^{-3\gamma}$, sedangkan tekanan yang dibutuhkan gravitasi $P_{\text{req}} \propto R^{-4}$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Syarat stabilitas dinamis: $3\gamma &gt; 4 \iff \gamma &gt; 4/3 \approx 1{,}333$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Bandingkan $\gamma$ plasma terhadap $4/3$. 2) Evaluasi arah gaya bersih saat $R$ turun [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk plasma ideal $\gamma = 5/3 = 1{,}667 &gt; 1{,}333$, saat $R$ turun 10%, $P$ naik $(1/0{,}9)^5 \approx 1{,}69\times$ sedangkan $P_{\text{req}}$ hanya naik $(1/0{,}9)^4 \approx 1{,}52\times$ → **gaya dorong menang!** [S1]. Latihan: berapa rasio $P/P_{\text{req}}$ bila $\gamma = 4/3$ tepat (jawaban: $1{,}00$, tidak ada gaya pemulih bersih).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Koreksi relativistik umum sedikit menaikkan ambang di atas 4/3.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bukti langsung judul buku.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira syarat stabilitas bintang sama untuk segala jenis partikel.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>D. Mengapa Bintang Tidak Berdenyut Liar</h3></summary>
+  <p><strong>Catatan:</strong> Peredaman osilasi mekanis oleh gesekan termal dan pemindahan energi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
+  <p>Membedakan bintang tenang (Matahari) dari bintang variabel berdenyut (Cepheid).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Di Matahari, energi osilasi kecil cepat teredam; hanya pada kondisi tertentu (mekanisme $\kappa$ di zona ionisasi helium) denyut bisa bertahan [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hydrostatic equilibrium vs pulsation [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Bandingkan amplitudo getaran permukaan Matahari (meter–km) terhadap $R_\odot$ ($7\times 10^8$ m) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: osilasi 5 menit Matahari hanya beramplitudo sangat kecil ($\sim 100$ m), yaitu $\approx 10^{-7}\,R_\odot$ — praktis diam total [S1]. Latihan: hitung rasio 700 m terhadap $R_\odot = 7\times 10^8$ m (jawaban: $10^{-6}$ = satu persejuta).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis bintang Cepheid di cabang Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar studi integrasi: keseimbangan hidrostatik dan tekanan untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penutup Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh bintang mengalami getaran besar tak stabil.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Ringkasan Dua Jenis Stabilitas: Dinamis vs Termal</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan pemulihan detik–jam dari pemulihan jutaan tahun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan skala waktu masing-masing mekanisme penjaga.</p>
+  <h4>Poin bahasan</h4>
+  <p>Stabilitas dinamis ($\gamma &gt; 4/3$, skala jam): menjaga radius dari keruntuhan; Stabilitas termal (termostat umpan balik negatif, skala jutaan tahun): menjaga suhu [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dual-timescale stability [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis pasangan 'skala waktu + pemicu + pemulih' untuk kedua stabilitas [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: ganggu radius → pulih dalam ~30–40 menit (dinamis); ganggu laju panas → pulih perlahan dalam skala Kelvin–Helmholtz [S1]. Latihan: stabilitas mana yang paling cepat bereaksi ketika Matahari tertekan mendadak (jawaban: stabilitas dinamis / tekanan adiabatik).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke perbandingan massa bintang Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan waktu pulih mekanis 40 menit dengan waktu termal jutaan tahun.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 7: Pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan); Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan); Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Perbandingan Skala: Planet Gas, Katai Cokelat, dan Bintang</h2></summary>
+<p><strong>Catatan:</strong> Menunjukkan mengapa massa menentukan apakah bola gas menjadi Jupiter, Matahari, atau bintang raksasa.</p>
   <details>
-  <summary><h3>A. Pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mengapa Jupiter Tidak Menjadi Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Kurangnya massa berarti tekanan dan suhu inti terlalu rendah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Pada akhir subbab, pembaca sanggup membedakan mengapa bintang tidak meledak (radius versus tekanan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan).</p>
-
+  <p>Membandingkan $M$, $R$, dan $T_c$ Jupiter terhadap Matahari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian mengapa bintang tidak meledak (radius versus tekanan) dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Massa Matahari $\approx 1.047\,M_{\text{Jupiter}}$; suhu inti Jupiter hanya ~20.000 K (jauh di bawah belasan juta K) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — mengapa bintang tidak meledak (radius versus tekanan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$P_c \propto M^2 / R^4$; karena radius planet gas mirip, $P_c$ sangat kecil dibanding bintang [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Bandingkan massa kedua benda. 2) Cek orde suhu inti [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $M_\odot / M_J = 1{,}99\times 10^{30} / 1{,}90\times 10^{27} \approx 1.047$ [S1]. Latihan: jika radius sama, berapa kali lipat tekanan pusat meningkat bila massa naik $10\times$ (jawaban: $100\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada keseimbangan tekanan, bukan fusi detail.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa bintang tidak meledak (radius versus tekanan) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa bintang tidak meledak (radius versus tekanan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Pokok hubungan dasar mengapa bintang tidak meledak (radius versus tekanan) pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa bintang tidak meledak (radius versus tekanan), dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa bintang tidak meledak (radius versus tekanan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) yang memuat mengapa bintang tidak meledak (radius versus tekanan): diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada mengapa bintang tidak meledak (radius versus tekanan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa bintang tidak meledak (radius versus tekanan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menegaskan keunikan massa Matahari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengapa bintang tidak meledak (radius versus tekanan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira Jupiter hampir cukup besar untuk menyala seperti bintang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>B. Katai Cokelat: Jembatan Antara Planet dan Bintang</h3></summary>
+  <p><strong>Catatan:</strong> Benda bermassa 13–80 $M_J$ yang bertumpu pada tekanan degenerasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa bintang tidak meledak (radius versus tekanan) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali batas massa ~0,08 $M_\odot$ untuk bintang deret utama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan) pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Di bawah $\sim 0{,}08\,M_\odot$, inti terdegenerasi sebelum mencapai suhu penyalaan hidrogen berkelanjutan sehingga terus meredup perlahan [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Lower main-sequence limit $\approx 0{,}08\,M_\odot \approx 80\,M_J$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan massa benda terhadap ambang 0,08 $M_\odot$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sebuah objek bermassa $0{,}05\,M_\odot$ ($\approx 52\,M_J$) termasuk katai cokelat, bukan bintang deret utama [S1]. Latihan: berapa kira-kira massa minimum (dalam $M_J$) untuk menjadi bintang deret utama (jawaban: $\approx 80\,M_J$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi spektral L/T/Y dirujuk ke Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa bintang tidak meledak (radius versus tekanan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
+  <p>Konteks massa bintang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa bintang tidak meledak (radius versus tekanan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode bayangan: muatan cermin pada konduktor ter-ground, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyebut katai cokelat sebagai bintang yang meledak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>C. Bintang Bermassa Rendah vs Tinggi: Hubungan Massa–Radius</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana kestabilan berubah dari 0,1 $M_\odot$ hingga 50 $M_\odot$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa bintang tidak meledak (radius versus tekanan) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung kasar skala luminositas terhadap massa ($L \propto M^{3{,}5}$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan) dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Bintang lebih masif memiliki tekanan &amp; suhu inti lebih tinggi sehingga memancarkan energi jauh lebih boros dan hidup lebih singkat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Main-sequence lifetime $t_{\text{MS}} \propto M / L \propto M^{-2{,}5}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Gunakan $L \propto M^{3{,}5}$. 2) Hitung perbandingan umur terhadap Matahari (~10 miliar tahun) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bintang $10\,M_\odot$ memancarkan $\approx 10^{3{,}5} \approx 3.162\,L_\odot$ → umur $\approx 10^{10} / 10^{2{,}5} \approx 32$ juta tahun saja! [S1]. Latihan: berapa perkiraan umur relatif bintang bermassa $4\,M_\odot$ dibanding Matahari (jawaban: $1/4^{2{,}5} = 1/32$ umur Matahari $\approx 312$ juta tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Eksponen bervariasi tipis di ujung massa ekstrem.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
+  <p>Integrasi ke Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengapa bintang tidak meledak (radius versus tekanan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fotolistrik Einstein E=hf dan pergeseran Compton, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira bintang lebih besar punya bahan bakar lebih banyak sehingga hidup lebih lama.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>D. Batas Atas: Tekanan Radiasi dan Batas Eddington</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa tidak ada bintang stabil bermassa ribuan kali Matahari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa bintang tidak meledak (radius versus tekanan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami gaya dorong foton keluar yang sanggup mengalahkan gravitasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan) dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pada bintang sangat masif, $P_{\text{rad}}$ naik sebagai $T^4$ hingga menyamai/melebihi gaya gravitasi dan meniup lapisan luar pergi [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Eddington limit: luminositas maksimum agar gravitasi masih sanggup menahan atmosfer luar [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Bandingkan tren $P_{\text{rad}}$ terhadap $P_{\text{gas}}$. 2) Catat ketidakstabilan $\gamma \to 4/3$ saat radiasi dominan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada batas Eddington, keseimbangan hidrostatik lapisan luar terganggu dan massa hilang lewat angin bintang kuat [S1]. Latihan: mengapa $\gamma \to 4/3$ membahayakan kestabilan dinamis (jawaban: margin gaya pemulih di atas ambang $4/3$ menghilang).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Turunan rumus luminositas Eddington ada di Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penghubung kembali ke Bab 3.D dan 6.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bintang tak memiliki batas massa maksimum.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>E. Mengapa Matahari Berada di 'Zona Nyaman' Stabilitas</h3></summary>
+  <p><strong>Catatan:</strong> Keseimbangan ideal: cukup masif untuk panas, cukup ringan untuk awet.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Pada akhir subbab, pembaca sanggup membedakan mengapa bintang tidak meledak (radius versus tekanan) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan).</p>
-
+  <p>Merangkum posisi istimewa $1\,M_\odot$ dalam spektrum benda langit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan) dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan)</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Matahari cukup berat untuk menjadi plasma stabil namun cukup ringan sehingga didominasi tekanan gas ($\gamma \approx 5/3$) dan hidup ~10 miliar tahun [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa bintang tidak meledak (radius versus tekanan), dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Stellar sweet spot: stabil dinamis, stabil termal, dan berumur panjang [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa bintang tidak meledak (radius versus tekanan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan ketiga indikator ($\gamma$, $P_{\text{rad}}/P_c$, umur) terhadap bintang 0,05 $M_\odot$ dan 50 $M_\odot$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) yang memuat mengapa bintang tidak meledak (radius versus tekanan): diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada mengapa bintang tidak meledak (radius versus tekanan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa bintang tidak meledak (radius versus tekanan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Matahari kini berusia ~4,6 miliar tahun — baru menempuh ~46% masa stabil deret utamanya [S1]. Latihan: berapa sisa umur kira-kira fase stabil Matahari (jawaban: ~5,4 miliar tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar mengapa bintang tidak meledak (radius versus tekanan) untuk dipakai pada bab berikutnya, "Keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Jembatan ke medan magnet Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Matahari akan segera kehabisan energi dalam jutaan tahun.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 8: Keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini; Mekanisme peran gravitasi dan tekanan gas langkah demi langkah; Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas; Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Medan Magnet, Aliran Plasma, dan Konsep MHD Dasar</h2></summary>
+<p><strong>Catatan:</strong> Menggabungkan plasma konduktif dengan hukum Faraday dan gaya Lorentz.</p>
   <details>
-  <summary><h3>A. Pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tekanan Magnetik dan Tegangan Garis Medan</h3></summary>
+  <p><strong>Catatan:</strong> Medan magnet bukan sekadar garis gambar, melainkan memiliki energi dan tekanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung rapat energi magnetik $u_B = B^2 / (2\mu_0)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peran gravitasi dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Dalam bahasa gaya Maxwell, medan magnet menekan tegak lurus garis medan ($p_B = B^2/(2\mu_0)$) dan menarik sepanjang garis medan (tegangan karet) [S2][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran gravitasi dan tekanan gas sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\mu_0 = 4\pi\times 10^{-7}\ \text{T}\cdot\text{m/A}$; $p_B = \frac{B^2}{2\mu_0}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran gravitasi dan tekanan gas diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran gravitasi dan tekanan gas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Pastikan $B$ dalam tesla (1 T = $10^4$ Gauss). 2) Evaluasi $B^2/(2\mu_0)$ dalam pascal [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran gravitasi dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada peran gravitasi dan tekanan gas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran gravitasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran gravitasi dan tekanan gas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: medan rata-rata permukaan Matahari $B = 10^{-4}$ T (1 G) memberi $p_B \approx 4\times 10^{-3}$ Pa, sedangkan di bintik matahari $B = 0{,}3$ T (3.000 G) memberi $p_B \approx 3{,}58\times 10^4$ Pa [S2]. Latihan: hitung $p_B$ bila $B = 0{,}2$ T (jawaban: $\approx 1{,}59\times 10^4$ Pa).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme peran gravitasi dan tekanan gas langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Notasi tensor tegangan Maxwell penuh dirujuk ke [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peran gravitasi dan tekanan gas meletakkan bekal bagi seluruh rangkaian keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme peran gravitasi dan tekanan gas langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran gravitasi dan tekanan gas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme peran gravitasi dan tekanan gas langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peran gravitasi dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini</li>
-    <li>Pokok tekanan gas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar Bab 8–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peran gravitasi dan tekanan gas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mengonversi Gauss ke Tesla (faktor $10^{-4}$).</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>B. Teorema 'Frozen-In' (Medan Magnet Membeku dalam Plasma)</h3></summary>
+  <p><strong>Catatan:</strong> Pada plasma super-konduktif, medan magnet dan gerak gas saling mengunci.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran gravitasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan secara intuitif mengapa plasma surya membentuk loop lengkung rapi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model peran gravitasi pada subbab ini</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Karena resistivitas plasma bintang sangat kecil ($\eta \to 0$), fluks magnetik $\Phi_B$ yang menembus potongan fluida plasma tidak berubah saat gas bergerak [S1][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — peran gravitasi; tekanan gas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Magnetic Reynolds number $R_m = \mu_0 v L / \eta$; bila $R_m \gg 1$, medan membeku pada plasma [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Cek besarnya skala panjang $L$ bintang. 2) Simpulkan bahwa $R_m$ sangat besar sehingga difusi medan lambat [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ukuran $L \sim 10^7$ m dan konduktivitas tinggi membuat waktu difusi magnetik di Matahari mencapai miliaran tahun [S3]. Latihan: apa yang terjadi jika $R_m \ll 1$ (plasma resistif) (jawaban: medan magnet mudah meluncur lepas / berdifusi menembus gas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme peran gravitasi dan tekanan gas langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penjabaran rekoneksi magnetik rinci ada di Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peran gravitasi dan tekanan gas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran gravitasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peran gravitasi dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Inti MHD ideal [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peran gravitasi dan tekanan gas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membayangkan garis medan magnet lepas bebas dari gerakan plasma panas di korona.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>C. Bilangan Beta Plasma ($\beta$) dari Inti hingga Korona</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan siapa penguasa dinamika: gas atau medan magnet.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran gravitasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung $\beta = p_{\text{gas}} / p_{\text{mag}}$ di tiga lapisan Matahari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peran gravitasi dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Interior &amp; zona konveksi ($\beta \gg 1$: gas menyeret medan magnet); Bintik matahari ($\beta \sim 1$); Korona atas ($\beta \ll 1$: medan magnet mengurung plasma) [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran gravitasi dan tekanan gas sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\beta = \frac{p_{\text{gas}}}{B^2 / (2\mu_0)}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran gravitasi dan tekanan gas diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran gravitasi dan tekanan gas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Hitung $p_{\text{gas}}$ dan $p_{\text{mag}}$. 2) Interpretasikan nilai $\beta$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran gravitasi dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada peran gravitasi dan tekanan gas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran gravitasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran gravitasi dan tekanan gas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di bintik matahari $p_{\text{gas}} \approx 10^4$ Pa dan $B = 0{,}2$ T ($p_{\text{mag}} \approx 1{,}6\times 10^4$ Pa) → $\beta \approx 0{,}63$ (keduanya seimbang!) [S1]. Latihan: di zona mana plasma sepenuhnya dikendalikan lengkungan medan magnet (jawaban: korona atas, tempat $\beta \ll 1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjawab tuntas peran relatif gravitasi/gas/magnet.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran gravitasi dan tekanan gas sebagai bahan mentahnya.</p>
-
+  <p>Kaitan langsung ke Bab 1.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan satu nilai $\beta$ berlaku seragam dari inti sampai korona.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>D. Asal Medan Magnet: Dinamo Surya Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa medan magnet Matahari terus hidup dan berbalik tiap 11 tahun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan sinergi rotasi diferensial + konveksi (efek $\Omega$ dan $\alpha$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peran gravitasi dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Ekuator Matahari berputar lebih cepat (~25 hari) daripada kutub (~35 hari), melilit garis medan kutub menjadi medan toroidal kuat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran gravitasi dan tekanan gas sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Differential rotation: variasi kecepatan sudut rotasi terhadap lintang surya [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran gravitasi dan tekanan gas diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran gravitasi dan tekanan gas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Lilitan rotasi mengubah medan poloidal → toroidal. 2) Konveksi berputar mengembalikan sebagian menjadi poloidal baru [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran gravitasi dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada peran gravitasi dan tekanan gas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran gravitasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran gravitasi dan tekanan gas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: selisih periode rotasi ekuator (25 hari) vs kutub (35 hari) adalah 10 hari sehingga garis medan makin tergulung tiap bulan [S1]. Latihan: berapa tahun kira-kira satu siklus puncak ke puncak aktivitas bintik matahari (jawaban: ~11 tahun; siklus polaritas magnet penuh ~22 tahun).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Simulasi dinamo 3D penuh di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan peran gravitasi dan tekanan gas dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran gravitasi dan tekanan gas sebagai bahan mentahnya.</p>
-
+  <p>Penghubung ke Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Matahari memiliki magnet batang besi permanen di tengahnya.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Gelombang Alfvén dalam Plasma Bermagnet</h3></summary>
+  <p><strong>Catatan:</strong> Getaran yang merambat sepanjang garis medan magnet seperti senar gitar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung kecepatan Alfvén $v_A = B / \sqrt{\mu_0 \rho}$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tegangan magnetik berfungsi sebagai gaya pemulih dan massa jenis plasma berfungsi sebagai inersia [S1][S3].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$v_A = \frac{B}{\sqrt{\mu_0 \rho}}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Masukkan $B$ (T), $\mu_0$, dan $\rho$ ($\text{kg/m}^3$). 2) Hitung $v_A$ (m/s) [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di korona tipis ($B = 10^{-3}$ T, $\rho = 10^{-12}\ \text{kg/m}^3$) → $v_A = 10^{-3}/\sqrt{1{,}257\times 10^{-18}} \approx 892$ km/s [S1]. Latihan: jika $B$ digandakan menjadi $2\times 10^{-3}$ T pada $\rho$ sama, berapa $v_A$ (jawaban: naik $2\times$, $\approx 1.784$ km/s).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Turunan dispersi gelombang plasma lengkap ada di [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gelombang suara biasa sama cepatnya dengan gelombang Alfvén di korona.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui mekanisme ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama langkah demi langkah; Penerapan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada kasus nyata; Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama; Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Dinamika Atmosfer Surya: Bintik, Flare, dan Angin Surya</h2></summary>
+<p><strong>Catatan:</strong> Melihat bagaimana medan magnet yang kuat menciptakan fenomena lokal tanpa mengganggu kestabilan inti.</p>
   <details>
-  <summary><h3>A. Mekanisme ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Bintik Matahari (Sunspots): Dingin Karena Medan Magnet Kuat</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa bintik tampak hitam walau suhunya masih ~4.000 K.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pada akhir subbab, pembaca sanggup membedakan ringkasan bagaimana plasma dari medan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-
+  <p>Menjelaskan penghambatan konveksi oleh tekanan magnetik vertikal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ringkasan bagaimana plasma dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Medan magnet 0,1–0,3 T menahan arus naik plasma panas di zona konveksi sehingga suhu lokal turun dari 5.778 K ke ~3.800–4.500 K [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Flux contrast: rasio kecerahan $(T_{\text{spot}} / T_{\text{quiet}})^4$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Gunakan hukum Stefan–Boltzmann untuk membandingkan kecerahan bintik vs sekitarnya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diambil kasus yang memuat ringkasan bagaimana plasma, lalu ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan bagaimana plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $(4000 / 5778)^4 \approx (0{,}692)^4 \approx 0{,}23$ — bintik memancarkan hanya 23% cahaya area normal sehingga tampak gelap kontras [S1]. Latihan: hitung rasio kecerahan bila $T_{\text{spot}} = 4.500$ K (jawaban: $(4500/5778)^4 \approx 0{,}37$ = 37%).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab berikutnya ("Penerapan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memprediksi siklus surya masa depan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ke depan, hasilnya diteruskan ke "Penerapan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi Bab 8.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, kekeliruan khas pembaca adalah tertukar antara ringkasan bagaimana plasma dan medan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira bintik matahari benar-benar dingin beku tanpa cahaya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Rekoneksi Magnetik dan Ledakan Solar Flare</h3></summary>
+  <p><strong>Catatan:</strong> Pelepasan tiba-tiba energi medan magnet yang terpelintir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pada akhir subbab, pembaca sanggup membedakan ringkasan bagaimana plasma dari medan dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-
+  <p>Memahami mengapa solar flare meledak di korona namun tidak mengguncang inti bintang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ringkasan bagaimana plasma dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Ketika dua garis medan berlawanan arah tertekan rapat, kondisi frozen-in patah lokal dan energi magnetik berubah cepat menjadi panas dan percepatan partikel [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Magnetic energy release $\Delta E_B \approx \frac{B^2}{2\mu_0} \cdot V$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Hitung rapat energi $u_B$. 2) Kalikan volume daerah aktif $V$ [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama yang memuat ringkasan bagaimana plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan bagaimana plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $B = 0{,}01$ T ($u_B \approx 40\ \text{J/m}^3$) pada volume $(10^7\text{ m})^3 = 10^{21}\ \text{m}^3$ menyimpan energi $\sim 4\times 10^{22}$ J (masih jauh di bawah energi ikat Matahari $10^{41}$ J!) [S2]. Latihan: berapa orde perbedaan antara flare $10^{25}$ J dan energi ikat Matahari $10^{41}$ J (jawaban: 16 orde magnitudo).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Mekanisme ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori rekoneksi Sweet–Parker/Petschek rinci di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menegaskan kestabilan global.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira solar flare terbesar mampu meledakkan seluruh Matahari.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
+  <summary><h3>C. Korona Panas dan Lapisan Transisi</h3></summary>
+  <p><strong>Catatan:</strong> Paradoks suhu: makin jauh dari fotosfer justru melonjak ke jutaan kelvin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan bagaimana plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengenali peran gelombang Alfvén dan nanoflare magnetik sebagai pemanas korona.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok kegagalan model ringkasan bagaimana plasma pada subbab ini</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Suhu fotosfer ~5.800 K turun sedikit di kromosfer lalu melonjak ke $1$–$2\times 10^6$ K di korona yang sangat tipis [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Corona heating problem: salah satu pertanyaan aktif astrofisika surya modern [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Catat bahwa kerapatan korona sangat rendah sehingga total kandungan panasnya kecil [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan bagaimana plasma dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan bagaimana plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: meski $T_{\text{korona}} \approx 10^6$ K ($200\times$ fotosfer), kerapatannya $10^8\times$ lebih tipis sehingga tekanan tetap kecil dibanding fotosfer [S1]. Latihan: sebutkan dua kandidat utama sumber pemanas korona (jawaban: disipasi gelombang Alfvén dan rekoneksi magnetik / nanoflare).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Penerapan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Status riset tetap terbuka.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan bagaimana plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ringkasan bagaimana plasma dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan bagaimana plasma dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan bagaimana plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") dan subbab berikutnya ("Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagai bahan mentahnya.</p>
-
+  <p>Kejujuran ilmiah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyebut suhu korona tinggi berarti korona memancarkan energi lebih besar daripada fotosfer.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
+  <summary><h3>D. Angin Surya dan Pelarian Plasma Ringan</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa aliran partikel konstan lepas ke Tata Surya tanpa menguras Matahari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ringkasan bagaimana plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung kehilangan massa tahunan Matahari akibat angin surya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ringkasan bagaimana plasma dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Ekspansi termal korona panas mengatasi gravitasi luar sehingga proton dan elektron mengalir ~400 km/s [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mass loss rate $\dot{M} \sim 10^{-14}\,M_\odot/\text{tahun}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Bandingkan massa hilang selama 5 miliar tahun terhadap massa total $M_\odot$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama yang memuat ringkasan bagaimana plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan bagaimana plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: selama $5\times 10^9$ tahun, kehilangan massa hanya $5\times 10^9 \times 10^{-14} = 5\times 10^{-5}\,M_\odot$ (0,005% massa Matahari!) [S1]. Latihan: hitung fraksi massa hilang bila laju rata-rata $2\times 10^{-14}\,M_\odot$/thn selama $10^{10}$ thn (jawaban: $2\times 10^{-4} = 0{,}02\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Interaksi angin surya dengan magnetosfer Bumi di luar cakupan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan bagaimana plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ringkasan bagaimana plasma dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diambil kasus yang memuat ringkasan bagaimana plasma, lalu ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan bagaimana plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bukti kekokohan Matahari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, kekeliruan khas pembaca adalah tertukar antara ringkasan bagaimana plasma dan medan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira angin surya akan segera mengosongkan massa Matahari.</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
+  <summary><h3>E. Coronal Mass Ejection (CME) vs Kestabilan Global</h3></summary>
+  <p><strong>Catatan:</strong> Perbedaan skala ledakan lokal atmosfer terhadap struktur bintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan bagaimana plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan massa CME dengan massa total Matahari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Satu CME besar melontarkan $\sim 10^{12}$ kg plasma — berbahaya bagi satelit Bumi, tetapi sangat kecil bagi Matahari [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Mass fraction = $M_{\text{CME}} / M_\odot$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bagi massa CME terhadap $M_\odot = 1{,}99\times 10^{30}$ kg [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diambil kasus yang memuat ringkasan bagaimana plasma, lalu ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan bagaimana plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $10^{12} / 1{,}99\times 10^{30} \approx 5\times 10^{-19}$ dari massa Matahari (hampir nol!) [S1]. Latihan: sebutkan dampak utama CME terhadap Bumi dibanding terhadap Matahari sendiri (jawaban: gangguan satelit, komunikasi radio, dan jaringan listrik di Bumi, sementara Matahari tetap stabil).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Integrasi ke Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira CME mampu mengubah orbit atau ukuran Matahari.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 10: Batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan; Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan; Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Sintesis Besar: Plasma, Medan Magnet, dan Gravitasi</h2></summary>
+<p><strong>Catatan:</strong> Merangkum tuntas bagaimana ketiga pilar fisika bekerja serempak dalam satu bintang.</p>
   <details>
-  <summary><h3>A. Pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tiga Pilar Gaya dalam Satu Neraca</h3></summary>
+  <p><strong>Catatan:</strong> Gravitasi, tekanan termal plasma, dan gaya Lorentz ($\mathbf{J} \times \mathbf{B}$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menuliskan persamaan momentum MHD hidrostatik bermagnet.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian studi integrasi: keseimbangan hidrostatik dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>$0 = -\nabla P + \mathbf{J} \times \mathbf{B} + \rho \mathbf{g}$ (setimbang saat percepatan nol) [S1][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Magnetohydrostatic balance: perluasan persamaan Bab 3 dengan memasukkan gaya magnetik [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Di inti: $\mathbf{J}\times\mathbf{B}$ dapat diabaikan → tekanan gas vs gravitasi. 2) Di korona: $\rho\mathbf{g}$ kecil → tekanan gas vs gaya magnet [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jika seluruh medan magnet permukaan hilang seketika, radius dan tekanan inti Matahari praktis tidak berubah [S3]. Latihan: suku mana yang menjadi penahan utama beban di interior Matahari (jawaban: $-\nabla P$ / gradien tekanan termal plasma).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penjabaran vektor MHD penuh dirujuk ke [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi integrasi: keseimbangan hidrostatik dan tekanan meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung studi integrasi: keseimbangan hidrostatik pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi integrasi: keseimbangan hidrostatik dan tekanan sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi integrasi: keseimbangan hidrostatik dan tekanan diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi integrasi: keseimbangan hidrostatik dan tekanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi integrasi: keseimbangan hidrostatik dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada studi integrasi: keseimbangan hidrostatik dan tekanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi integrasi: keseimbangan hidrostatik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi integrasi: keseimbangan hidrostatik dan tekanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian studi integrasi: keseimbangan hidrostatik dan tekanan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi integrasi: keseimbangan hidrostatik dan tekanan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok kegagalan model studi integrasi: keseimbangan hidrostatik pada subbab ini</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Puncak teoretis Buku 31.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi integrasi: keseimbangan hidrostatik dan tekanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fotolistrik Einstein E=hf dan pergeseran Compton); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap ketiga gaya selalu sama besar di semua kedalaman.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>B. Mengapa Tidak Bisa Meniru Matahari Persis di Laboratorium</h3></summary>
+  <p><strong>Catatan:</strong> Perbedaan kunci antara pengurungan gravitasi (bintang) dan magnetik (tokamak).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
+  <p>Membandingkan syarat Lawson secara kualitatif tanpa masuk rekayasa reaktor fusi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Di Bumi kita tidak punya massa sebesar bintang untuk menciptakan gravitasi diri; oleh sebab itu lab memakai medan magnet sangat kuat ($5$–$12$ T) pada kerapatan jauh lebih rendah [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi integrasi: keseimbangan hidrostatik dan tekanan sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Magnetic confinement pressure: $p_B = B^2/(2\mu_0)$ menggantikan tugas gravitasi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi integrasi: keseimbangan hidrostatik dan tekanan diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi integrasi: keseimbangan hidrostatik dan tekanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Hitung $p_B$ untuk magnet tokamak $B = 5$ T. 2) Bandingkan dengan $P_c$ Matahari [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi integrasi: keseimbangan hidrostatik dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada studi integrasi: keseimbangan hidrostatik dan tekanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi integrasi: keseimbangan hidrostatik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi integrasi: keseimbangan hidrostatik dan tekanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada $B = 5$ T, $p_B = 25 / (2\times 4\pi\times 10^{-7}) \approx 9{,}95\times 10^6$ Pa (~100 atm, jauh di bawah $2{,}5\times 10^{16}$ Pa inti Matahari!) [S1]. Latihan: hitung $p_B$ jika magnet ditingkatkan ke $B = 10$ T (jawaban: $\approx 3{,}98\times 10^7$ Pa ~393 atm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain tokamak/stellarator berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi integrasi: keseimbangan hidrostatik dan tekanan sebagai bahan mentahnya.</p>
-
+  <p>Penghubung Buku 30 ↔ Buku 31.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi integrasi: keseimbangan hidrostatik dan tekanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira lab fusi hanya perlu memanaskan gas agar langsung terkunci sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>C. Diagram Rezim $n_e$ vs $T_e$ untuk Seluruh Rumpun Fisika Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Satu peta besar yang menyatukan seluruh isi rumpun Fisika Plasma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
+  <p>Menempatkan glow, arc, ICP, tokamak, korona, angin surya, dan inti Matahari pada peta log-log.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dalam batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sumbu mendatar $n_e$ ($10^0$ hingga $10^{26}\ \text{cm}^{-3}$); sumbu tegak $T_e$ ($0{,}1$ eV hingga $10^5$ eV) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Parameter space map: cara tercepat melihat kesamaan fisika lintas fenomena [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Tempatkan titik glow ($10^{10}, 2$ eV), arc ($10^{17}, 1$ eV), dan inti Matahari ($10^{26}, 1.300$ eV). 2) Amati rentang $\lambda_D$ tetap kecil dibanding skala objek [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: garis angin surya ($n \sim 5\ \text{cm}^{-3}$, $T \sim 10$ eV) dan inti Matahari sama-sama patuh pada hukum plasma meski berbeda 25 orde magnitudo kerapatan! [S1]. Latihan: berapa orde beda kerapatan antara angin surya ($10^1\ \text{cm}^{-3}$) dan glow lab ($10^{10}\ \text{cm}^{-3}$) (jawaban: 9 orde magnitudo).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ringkasan akhir rumpun Plasma.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang studi integrasi: keseimbangan hidrostatik dan tekanan untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penghubung ke Buku 30.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira rumus plasma berubah total saat berpindah skala.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Lima Pelajaran Emas dari Studi Keseimbangan Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Menyintesis intisari Buku 31 dalam lima prinsip mudah diingat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengulang rantai sebab-akibat inti secara padat.</p>
+  <h4>Poin bahasan</h4>
+  <p>1) Matahari adalah plasma terionisasi penuh; 2) Gravitasi menyeimbangkan tekanan gas (hidrostatik); 3) $\gamma = 5/3 &gt; 4/3$ menjamin stabilitas dinamis; 4) Kapasitas panas negatif mengatur suhu otomatis; 5) Medan magnet menghiasi atmosfer tanpa merusak inti [S1][S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Core synthesis: lima kalimat pengunci seluruh buku [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji diri: jelaskan tiap poin tanpa melihat catatan [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika ditanya 'mengapa Matahari tidak meledak?', jawaban terbaik memadukan poin 2, 3, dan 4 [S1]. Latihan: poin mana yang secara spesifik menjelaskan mengapa bintang tidak langsung runtuh saat tertekan sedikit (jawaban: poin 3, kriteria adiabatik $\gamma &gt; 4/3$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sintesis ringkas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pegangan sebelum latihan Bab 11–17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab 'karena grafitasi saja' tanpa menyebut tekanan termal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Penutup Rumpun Fisika Plasma dan Transisi ke Gelombang EM</h3></summary>
+  <p><strong>Catatan:</strong> Menutup seluruh seri Fisika Plasma dan membuka pintu Buku 32.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana plasma bintang memancarkan gelombang elektromagnetik yang dipelajari di Buku 32.</p>
+  <h4>Poin bahasan</h4>
+  <p>Gelombang EM (cahaya tampak, UV, radio, sinar-X) adalah satu-satunya utusan informasi dari Matahari ke Bumi — jembatan alami menuju Buku 32 (*Persamaan Gelombang EM*) [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>EM messenger: cahaya membawa info $T$, $B$, dan komposisi plasma melintasi ruang hampa [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lanjutkan ke Buku 32 untuk memahami bagaimana medan $\mathbf{E}$ dan $\mathbf{B}$ merambat sebagai gelombang cahaya [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cahaya Matahari menempuh jarak $1{,}5\times 10^{11}$ m ke Bumi dengan kecepatan $c \approx 3\times 10^8$ m/s dalam waktu $\approx 500$ s (8 menit 20 detik) [S2]. Latihan: berapa menit cahaya menempuh jarak 2 AU ($3\times 10^{11}$ m) (jawaban: 1.000 s $\approx 16{,}7$ menit).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Transisi resmi ke rumpun berikutnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Estafet langsung ke Buku 32.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gelombang cahaya membutuhkan gas medium seperti bunyi.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 11: Parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas; Penerapan peran gravitasi dan tekanan gas pada kasus nyata; Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Pertanyaan Konseptual Terbimbing (Kasus Pemikiran)</h2></summary>
+<p><strong>Catatan:</strong> Mengasah intuisi fisika dengan lima eksperimen pikiran 'bagaimana jika'.</p>
   <details>
-  <summary><h3>A. Pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Bagaimana Jika Gravitasi Tiba-Tiba Dimatikan?</h3></summary>
+  <p><strong>Catatan:</strong> Memperkirakan kecepatan meledaknya bola plasma bertekanan tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran gravitasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung skala waktu hancurnya Matahari tanpa gravitasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peran gravitasi dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Tekanan inti segera mendorong gas keluar dengan kecepatan suara rata-rata (~300 km/s) sehingga Matahari tercerai-berai dalam waktu kurang dari satu jam [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Pembaca dikenalkan pada kosakata pokoknya — peran gravitasi; tekanan gas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Disassembly timescale $\approx R_\odot / c_s$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Gunakan $c_s$ rata-rata Bab 2.D. 2) Bandingkan terhadap $t_{ff}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $6{,}96\times 10^8 / 3\times 10^5 \approx 2.320$ s ($\approx 39$ menit) [S1]. Latihan: bila tekanan tiba-tiba dimatikan (bukan gravitasi), berapa lama Matahari runtuh (jawaban: $t_{ff} \approx 29{,}5$ menit).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Eksperimen pikiran murni.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peran gravitasi dan tekanan gas meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peran gravitasi pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — peran gravitasi; tekanan gas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan peran gravitasi dan tekanan gas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peran gravitasi dan tekanan gas dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peran gravitasi dan tekanan gas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan peran gravitasi dan tekanan gas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran gravitasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peran gravitasi dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran gravitasi dan tekanan gas sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran gravitasi dan tekanan gas diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran gravitasi dan tekanan gas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran gravitasi dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada peran gravitasi dan tekanan gas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran gravitasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran gravitasi dan tekanan gas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran gravitasi dan tekanan gas sebagai bahan mentahnya.</p>
-
+  <p>Menguji Bab 2 dan 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peran gravitasi dan tekanan gas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira butuh jutaan tahun agar bintang memudar tanpa gravitasi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>B. Bagaimana Jika Matahari Berisi Gas Atom Netral Saja?</h3></summary>
+  <p><strong>Catatan:</strong> Melihat dampak penggantian $\mu = 0{,}6$ menjadi $\mu = 1{,}0$ terhadap suhu inti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran gravitasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung perubahan suhu inti yang dibutuhkan untuk menahan tekanan sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peran gravitasi dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Lebih sedikit partikel bebas berarti tiap partikel harus bergerak lebih panas untuk menghasilkan tekanan hidrostatik yang sama [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — peran gravitasi; tekanan gas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$T_c \propto \mu$ pada $P_c$ dan $\rho_c$ tetap [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung rasio $\mu_{\text{baru}} / \mu_{\text{lama}}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: naik dari $\mu = 0{,}6$ ke $\mu = 1{,}0$ memaksa suhu naik $1{,}0/0{,}6 = 1{,}67\times$ lipat [S1]. Latihan: jika suhu awal $1{,}5\times 10^7$ K, berapa suhu barunya (jawaban: $\approx 2{,}5\times 10^7$ K).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Penerapan peran gravitasi dan tekanan gas pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menguatkan Bab 3.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peran gravitasi dan tekanan gas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Eksperimen pikiran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peran gravitasi dan tekanan gas, kekeliruan khas pembaca adalah tertukar antara peran gravitasi dan tekanan gas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira ionisasi menurunkan tekanan gas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>C. Bagaimana Jika Opasitas Plasma Naik Dua Kali Lipat?</h3></summary>
+  <p><strong>Catatan:</strong> Menilai dampak melambatnya keluarnya cahaya dari inti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran gravitasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung perubahan luminositas dan waktu random walk foton.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peran gravitasi dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Foton terperangkap lebih lama sehingga energi keluar tertahan; gradien radiasi makin curam dan mendorong munculnya konveksi lebih dalam [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$t_{\text{walk}} \propto 1 / \ell \propto \kappa$ (opasitas) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Analisis arah perubahan $t_{\text{walk}}$ dan zona konvektif [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: menggandakan opasitas memperlambat jalan foton $2\times$ lebih lama [S1]. Latihan: zona transportasi mana yang cenderung meluas bila radiasi makin terhambat (jawaban: zona konvektif).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menguatkan Bab 5.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Eksperimen pikiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira opasitas tinggi mempercepat aliran cahaya keluar.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>D. Bagaimana Jika Matahari Tidak Berputar Sama Sekali?</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan peran rotasi terhadap keseimbangan inti vs medan magnet.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan bagian mana yang berubah drastis dan mana yang tetap stabil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peran gravitasi dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Keseimbangan hidrostatik inti hampir tidak berubah, namun dinamo surya melemah drastis sehingga bintik matahari dan flare nyaris lenyap [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran gravitasi dan tekanan gas sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Core independence: stabilitas global bintang tak bergantung pada medan magnet dinamo [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran gravitasi dan tekanan gas diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran gravitasi dan tekanan gas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pisahkan dampak ke interior (kecil) vs atmosfer (besar) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran gravitasi dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada peran gravitasi dan tekanan gas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran gravitasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran gravitasi dan tekanan gas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: gaya sentrifugal di ekuator Matahari jauh di bawah $0{,}01\%$ gaya gravitasi sehingga bentuk tetap hampir bulat sempurna [S1]. Latihan: fenomena atmosfer mana yang paling terpukul jika rotasi berhenti (jawaban: siklus dinamo medan magnet 11 tahun dan bintik matahari).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menguatkan Bab 8–9.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada peran gravitasi dan tekanan gas untuk dipakai pada bab berikutnya, "Pendalaman: peran gravitasi dan tekanan gas". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran gravitasi dan tekanan gas sebagai bahan mentahnya.</p>
-
+  <p>Eksperimen pikiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bintang diam tanpa rotasi pasti runtuh.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Bagaimana Jika $\gamma$ Plasma Turun ke $1{,}2$ Secara Global?</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau konsekuensi langsung pelanggaran kriteria stabilitas Bab 6.C.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan mengapa bintang akan langsung mengembang/runtuh tak terkendali.</p>
+  <h4>Poin bahasan</h4>
+  <p>Karena $3\gamma = 3{,}6 &lt; 4$, tekanan tidak lagi sanggup membalas kenaikan gravitasi saat tertekan sedikit [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dynamical instability threshold: $\gamma &lt; 4/3$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan eksponen $R^{-3{,}6}$ vs $R^{-4}$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada kompresi 10% ($R/R_0 = 0{,}9$), $P$ naik $1{,}46\times$ sedangkan $P_{\text{req}}$ naik $1{,}52\times$ → gravitasi menang dan memicu keruntuhan terus-menerus! [S1]. Latihan: berapa nilai $\gamma$ batas agar keduanya tepat sama (jawaban: $4/3 \approx 1{,}333$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menguatkan Bab 6.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Eksperimen pikiran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua gas apa pun selalu stabil melawan gravitasi.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 12: Pendalaman: peran gravitasi dan tekanan gas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui mekanisme peran gravitasi dan tekanan gas langkah demi langkah; Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas; Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas; Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: peran gravitasi dan tekanan gas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Pemodelan Numerik Sederhana Hidrostatik (Konsep)</h2></summary>
+<p><strong>Catatan:</strong> Menunjukkan bagaimana komputer menyelesaikan dua persamaan diferensial bintang selapis demi selapis.</p>
   <details>
-  <summary><h3>A. Mekanisme peran gravitasi dan tekanan gas langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Diskretisasi Bintang Menjadi Kulit-Kulit Konsentris</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah kalkulus kontinu menjadi penjumlahan langkah kecil $\Delta r$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian pendalaman: peran gravitasi dan tekanan gas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menulis dua persamaan pembaruan Euler sederhana dari pusat ke permukaan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peran gravitasi dalam pendalaman: peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Mulai dari $r=0$: perbarui massa $\Delta M = 4\pi r^2 \rho\,\Delta r$ dan tekanan $\Delta P = -(G M \rho / r^2)\Delta r$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran gravitasi dan tekanan gas sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada pendalaman: peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Finite difference step: membagi radius bintang menjadi $N$ lapisan setebal $\Delta r = R/N$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran gravitasi dan tekanan gas diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran gravitasi dan tekanan gas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Bagi $R_\odot$ menjadi mis. 100 kulit. 2) Hitung massa dan tekanan berurutan ke luar [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran gravitasi dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada peran gravitasi dan tekanan gas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran gravitasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran gravitasi dan tekanan gas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada kulit tebal $\Delta r = 10^7$ m di $r = 10^8$ m dengan $\rho = 10^4\ \text{kg/m}^3$, tambahan massa $\Delta M \approx 4\pi(10^{16})(10^4)(10^7) \approx 1{,}26\times 10^{28}$ kg [S1]. Latihan: hitung $\Delta M$ bila $\Delta r$ diperkecil setengahnya (jawaban: $\approx 6{,}28\times 10^{27}$ kg).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: peran gravitasi dan tekanan gas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanpa coding khusus; fokus konsep numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peran gravitasi dan tekanan gas meletakkan bekal bagi seluruh rangkaian pendalaman: peran gravitasi dan tekanan gas. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran gravitasi dan tekanan gas sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan teori ke praktik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peran gravitasi dan tekanan gas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: peran gravitasi dan tekanan gas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira hanya komputer super yang mampu memperkirakan profil tekanan bintang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>B. Syarat Batas di Pusat ($r = 0$) dan Permukaan ($r = R$)</h3></summary>
+  <p><strong>Catatan:</strong> Dua aturan penjaga agar integrasi tidak menghasilkan angka tak fisik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian pendalaman: peran gravitasi dan tekanan gas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran gravitasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menetapkan $M(0) = 0$ dan $P(R) \approx 0$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: peran gravitasi dan tekanan gas</li>
-    <li>Pokok kegagalan model peran gravitasi pada subbab ini</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Bila tekanan masih jauh di atas nol di luar radius atau jatuh negatif sebelum sampai permukaan, tebakan awal $P_c$ perlu disesuaikan [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: peran gravitasi dan tekanan gas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Boundary condition matching (shooting method): menyesuaikan $P_c$ hingga $P(R) \to 0$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Tebak $P_c$. 2) Integrasikan keluar. 3) Koreksi $P_c$ bila tekanan meleset di permukaan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika $P$ sudah mencapai nol di $r = 0{,}6\,R_\odot$, artinya tebakan $P_c$ terlalu kecil (naikkan $P_c$!) [S1]. Latihan: apa yang terjadi bila $P$ masih tinggi saat melewati $r = R_\odot$ (jawaban: tebakan $P_c$ terlalu besar, perlu diturunkan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: peran gravitasi dan tekanan gas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme peran gravitasi dan tekanan gas langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konsep metode shooting intuitif.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peran gravitasi dan tekanan gas langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: peran gravitasi dan tekanan gas dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian pendalaman: peran gravitasi dan tekanan gas. Pada akhir subbab, pembaca sanggup membedakan peran gravitasi dari tekanan gas dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: peran gravitasi dan tekanan gas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peran gravitasi dalam pendalaman: peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada pendalaman: peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: peran gravitasi dan tekanan gas yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian pendalaman: peran gravitasi dan tekanan gas. Pada akhir subbab, pembaca sanggup membedakan peran gravitasi dari tekanan gas dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: peran gravitasi dan tekanan gas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peran gravitasi dalam pendalaman: peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peran gravitasi dan tekanan gas sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada pendalaman: peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peran gravitasi dan tekanan gas diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peran gravitasi dan tekanan gas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peran gravitasi dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada peran gravitasi dan tekanan gas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peran gravitasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peran gravitasi dan tekanan gas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: peran gravitasi dan tekanan gas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas") dan subbab berikutnya ("Sintesis sementara mengenai peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peran gravitasi dan tekanan gas sebagai bahan mentahnya.</p>
-
+  <p>Mendukung Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peran gravitasi dan tekanan gas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: peran gravitasi dan tekanan gas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membagi langsung dengan $r=0$ pada langkah pertama (hindari dengan mulai dari $\Delta r$).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>C. Membaca Profil $M(r)$, $\rho(r)$, $P(r)$, dan $T(r)$ Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Menafsirkan grafik hasil model surya standar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian pendalaman: peran gravitasi dan tekanan gas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran gravitasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengenali ciri khas setiap kurva dari $r/R_\odot = 0$ hingga $1{,}0$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peran gravitasi dalam pendalaman: peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Sebagian besar massa terkumpul di separuh radius dalam; tekanan dan kerapatan turun sangat curam; suhu turun bertahap ke ~5.778 K [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada pendalaman: peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Half-mass radius: jari-jari tempat 50% massa bintang berada di dalamnya [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Baca nilai di $r/R_\odot = 0{,}25$ dan $0{,}5$. 2) Bandingkan terhadap model seragam [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: peran gravitasi dan tekanan gas yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada bola seragam, $50\%$ massa ada di $r = 0{,}5^{1/3} R \approx 0{,}79\,R$; di Matahari nyata, $50\%$ massa sudah terkumpul di dalam $r \approx 0{,}25\,R_\odot$! [S1]. Latihan: apakah inti Matahari lebih padat atau lebih renggang dibanding model seragam (jawaban: jauh lebih padat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Grafik model standar hanya diringkas konseptual.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: peran gravitasi dan tekanan gas untuk dipakai pada bab berikutnya, "Ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Umpan balik ke Bab 2.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setengah massa Matahari berada di luar $0{,}5\,R_\odot$.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Memeriksa Akurasi Langkah dengan Hukum Kekekalan</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin hasil perhitungan bertahap tidak menyimpang akibat $\Delta r$ terlalu kasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji konvergensi dengan mengecilkan $\Delta r$ menjadi setengahnya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jika hasil $M_{\text{total}}$ berubah kurang dari 1% saat jumlah lapisan digandakan, langkah sudah cukup halus [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grid convergence check: memastikan hasil fisika bebas dari artefak ukuran langkah [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Jalankan dengan $N=100$. 2) Ulangi dengan $N=200$. 3) Bandingkan selisih persen [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $N=100$ memberi $M = 1{,}95\times 10^{30}$ kg dan $N=200$ memberi $1{,}98\times 10^{30}$ kg (selisih ~1,5% — makin dekat ke $1{,}99\times 10^{30}$) [S1]. Latihan: hitung selisih persen antara $1{,}98$ dan $1{,}99$ (jawaban: $\approx 0{,}5\%$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan analisis numerik Runge–Kutta penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kebiasaan ilmiah baik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai 5 lapis kasar untuk menggambarkan bintang nyata.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kaitan Simulasi Numerik Bintang dengan Pengukuran Helioseismologi</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana ilmuwan 'melihat' ke dalam Matahari yang tak tembus cahaya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengetahui bahwa gelombang bunyi permukaan memvalidasi profil model.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jutaan mode getaran permukaan bergantung pada profil kecepatan suara $c_s(r)$, sehingga teori Bab 3 dan 4 diuji langsung lewat pengamatan [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Helioseismology: metode 'USG bintang' memakai getaran gelombang suara [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Prediksi $c_s(r)$ dari model. 2) Bandingkan terhadap data getaran surya [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kesesuaian profil $c_s(r)$ model surya standar terhadap data helioseismologi mencapai akurasi di bawah 1% pada sebagian besar jari-jari [S1]. Latihan: mengapa cahaya biasa tidak bisa langsung dipakai melihat inti Matahari (jawaban: plasma padat sangat buram / mean free path foton sangat pendek).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan ke Bab 5.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh model dalam Matahari hanya dugaan tanpa bukti pengamatan.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 13: Ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama; Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama; Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Glosarium Ringkas dan Konstanta Inti Buku 31</h2></summary>
+<p><strong>Catatan:</strong> Menghimpun persamaan, konstanta astrofisika dasar, dan istilah baku keseimbangan plasma bintang.</p>
   <details>
-  <summary><h3>A. Pengertian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Ringkasan Rumus Hitung Cepat</h3></summary>
+  <p><strong>Catatan:</strong> Satu halaman untuk gravitasi, hidrostatik, virial, tekanan, dan MHD.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan bagaimana plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memverifikasi satuan SI sebelum menghitung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ringkasan bagaimana plasma dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>$t_{ff}$, $g(r)$, $dP/dr = -\rho g$, $P_c$ seragam, $T_c$, $P_{\text{rad}}$, $U_g$, $2K+U_g=0$, $\gamma &gt; 4/3$, $L=4\pi R^2\sigma T^4$, $p_B = B^2/(2\mu_0)$, $\beta$, dan $v_A$ [S1][S2][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Unit discipline: massa kg, jarak m, suhu K, medan T, tekanan Pa [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Pilih rumus. 2) Konversi seluruh input ke SI. 3) Cek orde magnitudo [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan bagaimana plasma dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan bagaimana plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: cek cepat $p_B$ untuk $B = 1$ T memberi $1/(8\pi\times 10^{-7}) \approx 3{,}98\times 10^5$ Pa ($\approx 3{,}93$ atm) [S2]. Latihan: hitung $p_B$ untuk $B = 0{,}5$ T (jawaban: $\approx 9{,}95\times 10^4$ Pa $\approx 1$ atm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pegangan seluruh bab.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama meletakkan bekal bagi seluruh rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan bagaimana plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok kegagalan model ringkasan bagaimana plasma pada subbab ini</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama yang memuat ringkasan bagaimana plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan bagaimana plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Pengertian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan bagaimana plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ringkasan bagaimana plasma dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diambil kasus yang memuat ringkasan bagaimana plasma, lalu ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan bagaimana plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") dan subbab berikutnya ("Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Referensi cepat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, kekeliruan khas pembaca adalah tertukar antara ringkasan bagaimana plasma dan medan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai Gauss langsung di rumus $B^2/(2\mu_0)$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
+  <summary><h3>B. Nilai Referensi Matahari untuk Latihan</h3></summary>
+  <p><strong>Catatan:</strong> Daftar angka standar Matahari agar seluruh bab konsisten.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ringkasan bagaimana plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyimpan nilai acuan $M_\odot$, $R_\odot$, $L_\odot$, $T_{\text{eff}}$, $T_c$, $\rho_c$, dan $P_c$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ringkasan bagaimana plasma dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>$M_\odot = 1{,}99\times 10^{30}$ kg, $R_\odot = 6{,}96\times 10^8$ m, $L_\odot = 3{,}83\times 10^{26}$ W, $T_{\text{eff}} = 5.778$ K, $T_c \approx 1{,}5\times 10^7$ K, $\rho_c \approx 1{,}5\times 10^5\ \text{kg/m}^3$, $P_c \approx 2{,}5\times 10^{16}$ Pa [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Solar baseline constants [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan angka ini saat mengerjakan soal Bab 14–16 [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama yang memuat ringkasan bagaimana plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan bagaimana plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: cek cepat daya pancar per satuan massa rata-rata Matahari $= L_\odot/M_\odot \approx 1{,}9\times 10^{-4}$ W/kg (jauh lebih kecil dari metabolisme tubuh manusia!) [S1]. Latihan: berapa kali lipat kepadatan daya rata-rata tubuh manusia (~1 W/kg) lebih besar daripada rata-rata Matahari (jawaban: sekitar $5.000\times$ lebih besar!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai dibulatkan untuk estimasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan bagaimana plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ringkasan bagaimana plasma dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diambil kasus yang memuat ringkasan bagaimana plasma, lalu ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan bagaimana plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penuh kejutan intuitif.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, kekeliruan khas pembaca adalah tertukar antara ringkasan bagaimana plasma dan medan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira setiap kilogram Matahari memancarkan daya seperti bom terus-menerus.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
+  <summary><h3>C. Padanan Istilah Plasma Astrofisika &amp; MHD</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan istilah Indonesia dan Inggris buku teks.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Pada akhir subbab, pembaca sanggup membedakan ringkasan bagaimana plasma dari medan dan memilih pendekatan yang tepat untuk masing-masing di dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-
+  <p>Memahami kata kunci standar internasional.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Hydrostatic equilibrium, virial theorem, free-fall time, Kelvin–Helmholtz timescale, adiabatic index, radiation pressure, frozen-in field, plasma beta, Alfvén wave, tachocline, solar flare, CME [S1][S2][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Standard terminology [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan istilah konsisten dalam penulisan ilmiah [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama yang memuat ringkasan bagaimana plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan bagaimana plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: membedakan hydrostatic equilibrium (gaya seimbang) dari thermal equilibrium (panas masuk = keluar) [S1]. Latihan: apa padanan Inggris untuk 'teorema yang mengaitkan $2K + U_g = 0$' (jawaban: Virial theorem).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") dan subbab berikutnya ("Sintesis sementara mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Glosarium ringkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Referensi Bab 1–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar menyebut tekanan radiasi sebagai tekanan magnetik.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</h3></summary>
-
+  <summary><h3>D. Perbedaan Cepat: Buku 31 vs Astrofisika vs Elektromagnetisme</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan peta navigasi cabang 01–02.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama secara tepat dalam rangkaian ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ringkasan bagaimana plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengetahui buku lanjutan tepat sesuai minat pembaca.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai ringkasan bagaimana plasma dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama</li>
-    <li>Pokok medan pada subbab ini</li>
-    <li>Pokok dan gravitasi bekerja bersama pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Fisika plasma &amp; stabilitas bintang = Buku 31; Fusi nuklir &amp; evolusi bintang = cabang Astrofisika; Persamaan gelombang EM = Buku 32; Relativitas EM = Buku 07 [S2][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (ringkasan bagaimana plasma; medan; dan gravitasi bekerja bersama) diurai lebih dulu, sebab kekeliruan pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cross-branch map [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih buku berikutnya sesuai topik yang ingin diperdalam [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama diambil kasus yang memuat ringkasan bagaimana plasma, lalu ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan bagaimana plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ingin tahu detail rantai proton–proton → cabang Astrofisika; ingin tahu cara gelombang cahaya merambat → Buku 32 [S2]. Latihan: di buku mana plasma glow dan probe Langmuir dipelajari (jawaban: Buku 30).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjaga batas seri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama" sebagai bekal masuk; tanpa bekal itu, ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama untuk dipakai pada bab berikutnya, "Bukti dan data mengenai ringkasan cabang Plasma". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan ringkasan bagaimana plasma, medan, dan gravitasi bekerja bersama dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Peta cabang 02.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari penurunan kovarian relativistik di Buku 31.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Lima Kesalahpahaman Umum tentang Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Mengkoreksi mitos populer memakai angka fisika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjawab pertanyaan awam secara tegas dan tepat.</p>
+  <h4>Poin bahasan</h4>
+  <p>1) Matahari terbakar seperti api kimia; 2) Bintang stabil karena tidak punya gravitasi; 3) Cahaya dari inti langsung keluar dalam 2 detik; 4) Bintik matahari dingin seperti es; 5) Flare dapat meledakkan Matahari [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Myth vs physics check [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca ulang koreksi singkat untuk setiap mitos [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: koreksi mitos 1 — api kimia tak mungkin mempertahankan $L_\odot$ selama jutaan tahun; Matahari adalah plasma panas [S1]. Latihan: koreksi singkat mitos 4 (jawaban: bintik matahari masih bersuhu ~4.000 K dan hanya tampak gelap karena lebih redup dari area 5.778 K di sekitarnya).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Komunikasi sains populer.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan metafora 'bola api terbakar' tanpa menjelaskan bedanya dengan plasma.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 14: Bukti dan data mengenai ringkasan cabang Plasma</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini; Mekanisme ringkasan cabang Plasma langkah demi langkah; Bukti, data, dan contoh pendukung ringkasan cabang Plasma; Salah tafsir yang lazim mengenai ringkasan cabang Plasma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai ringkasan cabang Plasma sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Latihan Hitung Integratif Stabilitas Bintang</h2></summary>
+<p><strong>Catatan:</strong> Lima soal pendek untuk menguji penguasaan keseimbangan gaya, energi, dan magnetisme Matahari.</p>
   <details>
-  <summary><h3>A. Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Latihan 1: Waktu Runtuh Bebas Bintang Lain</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $t_{ff}$ untuk bintang raksasa berkerapatan rendah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian bukti dan data mengenai ringkasan cabang Plasma. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan cabang Plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan mengapa bintang besar merespons lebih lambat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian ringkasan cabang Plasma dalam bukti dan data mengenai ringkasan cabang Plasma</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Bintang berkerapatan rata-rata $\bar{\rho} = 1{,}41\ \text{kg/m}^3$ (1.000× lebih renggang dari Matahari) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ringkasan cabang Plasma dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan cabang Plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ringkasan cabang Plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$t_{ff} \propto 1 / \sqrt{\bar{\rho}}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ringkasan cabang Plasma bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ringkasan cabang Plasma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan rasio kerapatan terhadap $t_{ff,\odot} \approx 29{,}5$ menit [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai ringkasan cabang Plasma diambil kasus yang memuat ringkasan cabang Plasma, lalu ringkasan cabang Plasma dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ringkasan cabang Plasma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ringkasan cabang Plasma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika $\bar{\rho}$ turun $100\times$, $t_{ff}$ naik $10\times$. Latihan: hitung $t_{ff}$ saat $\bar{\rho}$ turun $1.000\times$ (jawaban: $29{,}5 \times \sqrt{1000} \approx 933$ menit $\approx 15{,}5$ jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme ringkasan cabang Plasma langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 1.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ringkasan cabang Plasma meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai ringkasan cabang Plasma. Ke depan, hasilnya diteruskan ke "Mekanisme ringkasan cabang Plasma langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai ringkasan cabang Plasma dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme ringkasan cabang Plasma langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian bukti dan data mengenai ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme ringkasan cabang Plasma langkah demi langkah dalam bukti dan data mengenai ringkasan cabang Plasma</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (ringkasan cabang Plasma) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai ringkasan cabang Plasma umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ringkasan cabang Plasma. Ruang subbab sebelumnya ("Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ringkasan cabang Plasma dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Perbandingan bintang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ringkasan cabang Plasma ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membagi langsung dengan 1.000 tanpa akar kuadrat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>B. Latihan 2: Gradien Tekanan Hidrostatik di Zona Luar</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lonjakan tekanan pada kedalaman 1.000 m.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian bukti dan data mengenai ringkasan cabang Plasma. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ringkasan cabang Plasma tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerapkan $dP/dr = -\rho g$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai ringkasan cabang Plasma</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ringkasan cabang Plasma pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Lapisan dengan $\rho = 50\ \text{kg/m}^3$ dan $g = 274\ \text{m/s}^2$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan cabang Plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai ringkasan cabang Plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\Delta P = \rho g \Delta h$ (untuk $\rho, g$ hampir konstan) [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusi seluruh angka SI dalam pascal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $|dP/dr| = 50 \times 274 = 13.700$ Pa/m. Latihan: hitung $\Delta P$ untuk kedalaman 1.000 m (jawaban: $1{,}37\times 10^7$ Pa $\approx 135$ atm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme ringkasan cabang Plasma langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 3.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme ringkasan cabang Plasma langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai ringkasan cabang Plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian bukti dan data mengenai ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ringkasan cabang Plasma dalam bukti dan data mengenai ringkasan cabang Plasma</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan cabang Plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan cabang Plasma diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan cabang Plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan cabang Plasma dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada ringkasan cabang Plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan cabang Plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan cabang Plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ringkasan cabang Plasma") dan subbab berikutnya ("Pertanyaan terbuka terkait ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan cabang Plasma sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi langsung hidrostatik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ringkasan cabang Plasma rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai ringkasan cabang Plasma. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengalikan percepatan gravitasi $g$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>C. Latihan 3: Uji Kestabilan Adiabatik Dua Nilai $\gamma$</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan $\gamma = 5/3$ dan $\gamma = 4/3$ pada kompresi 5%.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian bukti dan data mengenai ringkasan cabang Plasma. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan cabang Plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan mana yang menghasilkan gaya pemulih positif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ringkasan cabang Plasma dalam bukti dan data mengenai ringkasan cabang Plasma</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Radius menyusut dari $R_0$ ke $0{,}95\,R_0$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$P/P_0 = (R_0/R)^{3\gamma}$ vs $P_{\text{req}}/P_0 = (R_0/R)^4$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi kedua rasio dan bandingkan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $P_{\text{req}}/P_0 = (1/0{,}95)^4 \approx 1{,}232$. Latihan: hitung $P/P_0$ untuk $\gamma = 5/3$ ($3\gamma = 5$) dan nyatakan stabil atau tidak (jawaban: $(1/0{,}95)^5 \approx 1{,}296 &gt; 1{,}232$ → stabil!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai ringkasan cabang Plasma. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Bab 6.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai ringkasan cabang Plasma untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang ringkasan cabang Plasma". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bukti numerik stabilitas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai pangkat $-3\gamma$ bukannya $+3\gamma$ saat $R$ mengecil.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Latihan 4: Menghitung Beta Plasma di Dua Wilayah</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan penguasaan gas vs medan magnet.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung $p_B$ dan $\beta$ di dua titik pengamatan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Titik A: $p_{\text{gas}} = 10^5$ Pa, $B = 0{,}01$ T; Titik B: $p_{\text{gas}} = 1$ Pa, $B = 0{,}01$ T [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$p_B = B^2 / (2\mu_0)$; $\beta = p_{\text{gas}} / p_B$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $p_B$ sekali lalu bagi masing-masing tekanan gas [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $p_B = 10^{-4}/(8\pi\times 10^{-7}) \approx 39{,}8$ Pa; di Titik A, $\beta \approx 2.513$ (dominasi gas!). Latihan: hitung $\beta$ di Titik B dan tentukan gaya dominan (jawaban: $1/39{,}8 \approx 0{,}025 \ll 1$ → dominasi medan magnet!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji Bab 8.C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pemahaman rezim MHD.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $B$ sama pasti memberi $\beta$ sama.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan 5: Kecepatan Alfvén di Loop Korona</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir laju rambat gangguan magnetik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung $v_A$ dari $B$ dan kerapatan massa $\rho$.</p>
+  <h4>Poin bahasan</h4>
+  <p>$B = 2\times 10^{-3}$ T, $\rho = 4\times 10^{-12}\ \text{kg/m}^3$ [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$v_A = B / \sqrt{\mu_0 \rho}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Masukkan $\mu_0 = 1{,}257\times 10^{-6}$ dalam SI [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mu_0 \rho \approx 5{,}03\times 10^{-18}$; akarnya $\approx 2{,}24\times 10^{-9}$. Latihan: hitung $v_A$ dalam km/s (jawaban: $2\times 10^{-3} / 2{,}24\times 10^{-9} \approx 892$ km/s).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji Bab 8.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah pangkat saat menarik akar $10^{-18}$.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 15: Salah tafsir yang lazim tentang ringkasan cabang Plasma</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui salah tafsir yang lazim mengenai ringkasan cabang Plasma; Pertanyaan terbuka terkait ringkasan cabang Plasma; Sejarah singkat pemahaman tentang ringkasan cabang Plasma; Teknik pengukuran yang terkait dengan ringkasan cabang Plasma. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang ringkasan cabang Plasma sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Eksplorasi Data dan Proyek Mini Pembaca</h2></summary>
+<p><strong>Catatan:</strong> Tiga proyek mini tanpa peralatan berat untuk menghayati angka nyata Matahari.</p>
   <details>
-  <summary><h3>A. Salah tafsir yang lazim mengenai ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>A. Proyek Mini 1: Mengukur Sudut dan Ukuran Matahari Aman</h3></summary>
+  <p><strong>Catatan:</strong> Memakai kamera lubang jarum (pinhole) untuk menghitung $D_\odot$ kasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian salah tafsir yang lazim tentang ringkasan cabang Plasma. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan cabang Plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan kesebangunan segitiga $D_\odot / d_{\text{AU}} = D_{\text{bay}} / f$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ringkasan cabang Plasma dalam salah tafsir yang lazim tentang ringkasan cabang Plasma</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Jangan pernah melihat Matahari langsung; proyeksikan bayangannya ke kertas putih melalui lubang kecil 1 mm [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan cabang Plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — ringkasan cabang Plasma — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang ringkasan cabang Plasma. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Angular diameter $\theta \approx D_{\text{bay}} / f \approx 0{,}53^\circ$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan cabang Plasma diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan cabang Plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Ukur jarak lubang ke kertas ($f$). 2) Ukur diameter bayangan ($D_{\text{bay}}$). 3) Kalikan jarak 1 AU ($1{,}5\times 10^{11}$ m) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan cabang Plasma dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada ringkasan cabang Plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan cabang Plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan cabang Plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bila $f = 1{,}0$ m, bayangan berdiameter $\approx 9{,}3$ mm → $D_\odot \approx 0{,}0093 \times 1{,}5\times 10^{11} \approx 1{,}40\times 10^9$ m (sangat dekat nilai eksak $1{,}39\times 10^9$ m!) [S1]. Latihan: berapa diameter bayangan jika $f = 2{,}0$ m (jawaban: $\approx 18{,}6$ mm).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang ringkasan cabang Plasma. Ruang subbab berikutnya ("Pertanyaan terbuka terkait ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Keselamatan mata nomor satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ringkasan cabang Plasma meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang ringkasan cabang Plasma. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan cabang Plasma sebagai bahan mentahnya.</p>
-
+  <p>Pengalaman observasi langsung.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ringkasan cabang Plasma rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang ringkasan cabang Plasma. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengintip Matahari langsung lewat teropong atau lensa tanpa filter surya resmi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>B. Proyek Mini 2: Spreadsheet Profil Tekanan Model Seragam</h3></summary>
+  <p><strong>Catatan:</strong> Membuat tabel 20 baris untuk memplot $P(r)$ dari pusat ke permukaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian salah tafsir yang lazim tentang ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengamati bentuk kurva parabola tekanan pada model kerapatan konstan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait ringkasan cabang Plasma dalam salah tafsir yang lazim tentang ringkasan cabang Plasma</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rumus analitik $P(r) = P_c (1 - (r/R)^2)$ mudah dibuat grafiknya dalam 5 menit [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan cabang Plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ringkasan cabang Plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dimensionless radius $x = r/R \in [0, 1]$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1) Buat kolom $x$ dari 0 sampai 1 langkah 0,1. 2) Hitung $1 - x^2$. 3) Plot kurva halus [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada setengah jari-jari ($x = 0{,}5$), tekanan model seragam masih $1 - 0{,}25 = 75\%$ dari tekanan pusat [S1]. Latihan: pada $x = 0{,}8$, berapa persen tekanan pusat yang tersisa (jawaban: $1 - 0{,}64 = 36\%$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang ringkasan cabang Plasma. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ringkasan cabang Plasma") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Integrasi ke Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang ringkasan cabang Plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian salah tafsir yang lazim tentang ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ringkasan cabang Plasma dalam salah tafsir yang lazim tentang ringkasan cabang Plasma</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (ringkasan cabang Plasma) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang ringkasan cabang Plasma umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang ringkasan cabang Plasma. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ringkasan cabang Plasma") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan ringkasan cabang Plasma</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian salah tafsir yang lazim tentang ringkasan cabang Plasma. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ringkasan cabang Plasma dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ringkasan cabang Plasma dalam salah tafsir yang lazim tentang ringkasan cabang Plasma</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ringkasan cabang Plasma, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (ringkasan cabang Plasma) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang ringkasan cabang Plasma umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ringkasan cabang Plasma.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ringkasan cabang Plasma, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang ringkasan cabang Plasma yang memuat ringkasan cabang Plasma: diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada ringkasan cabang Plasma baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ringkasan cabang Plasma diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ringkasan cabang Plasma, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang ringkasan cabang Plasma dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ringkasan cabang Plasma") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Visualisasi mandiri.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ringkasan cabang Plasma ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengharapkan kurva tekanan turun lurus linier.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma</h3></summary>
-
+  <summary><h3>C. Proyek Mini 3: Menghitung Laju Turun Fluks dan Suhu dari Data Bintik</h3></summary>
+  <p><strong>Catatan:</strong> Memakai foto publik Matahari untuk menghitung kontras kecerahan lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ringkasan cabang Plasma secara tepat dalam rangkaian salah tafsir yang lazim tentang ringkasan cabang Plasma. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ringkasan cabang Plasma — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghubungkan ukuran bintik terhadap periode rotasi ~25–27 hari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ringkasan cabang Plasma dalam salah tafsir yang lazim tentang ringkasan cabang Plasma</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Lacak pergeseran satu kelompok bintik matahari selama 5 hari dari arsip observatorium daring untuk menaksir kecepatan rotasi ekuator [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ringkasan cabang Plasma sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — ringkasan cabang Plasma — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang ringkasan cabang Plasma, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rotation period estimate: $P_{\text{rot}} = 360^\circ / (\Delta \phi / \Delta t)$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ringkasan cabang Plasma diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ringkasan cabang Plasma pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1) Catat bujur bintik di hari ke-1 dan ke-6. 2) Bagi selisih sudut dengan 5 hari [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ringkasan cabang Plasma dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada ringkasan cabang Plasma, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ringkasan cabang Plasma yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ringkasan cabang Plasma dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jika bintik bergeser $66^\circ$ dalam 5 hari ($13{,}2^\circ$/hari), maka $P_{\text{rot}} \approx 360/13{,}2 \approx 27{,}3$ hari (periode sinodik teramati dari Bumi!) [S1]. Latihan: berapa hari periode sinodik jika bergeser $72^\circ$ dalam 5 hari (jawaban: $360 / 14{,}4 = 25$ hari).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang ringkasan cabang Plasma. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ringkasan cabang Plasma") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tanpa alat mahal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ringkasan cabang Plasma" sebagai bekal masuk; tanpa bekal itu, ringkasan cabang Plasma kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang ringkasan cabang Plasma untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ringkasan cabang Plasma sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 8.D dan 9.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membedakan periode sidereal (25 hari) dari sinodik teramati Bumi (~27 hari).</p>
   </details>
-
+  <details>
+  <summary><h3>D. Membuat Peta Konsep Satu Halaman Seluruh Rumpun Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum keterkaitan Buku 30 dan Buku 31 secara visual.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan empat kata kunci besar: Ionisasi, Tekanan, Medan Magnet, dan Gravitasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Susun panah hubungan antara laboratorium (Buku 30) dan bintang (Buku 31) [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Concept map: jembatan ingatan jangka panjang lintas bab [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan 4 kotak utama lalu hubungkan ke parameter $T_e, n_e, B, \lambda_D, \beta$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kotak 'Plasma Lab' terhubung ke 'Sheath &amp; Probe', sedangkan 'Plasma Bintang' terhubung ke 'Hidrostatik &amp; Virial' [S1]. Latihan: parameter mana yang hadir di **kedua** sisi peta tersebut (jawaban: $T_e$, $n_e$, $\lambda_D$, dan $p_B$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sintesis belajar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal rumus terpisah tanpa melihat benang merah.</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi Pemahaman Mandiri (Lima Pertanyaan Esai Singkat)</h3></summary>
+  <p><strong>Catatan:</strong> Uji lisan mandiri sebelum menutup buku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menilai apakah pembaca mampu menjelaskan inti Matahari stabil kepada orang awam.</p>
+  <h4>Poin bahasan</h4>
+  <p>1) Mengapa tidak runtuh? 2) Mengapa tidak meledak? 3) Mengapa $\gamma=5/3$ penting? 4) Di mana medan magnet dominan? 5) Apa beda utama lab vs bintang? [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Feynman check: mampu menjelaskan sederhana berarti benar-benar paham [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jawab kelima pertanyaan dalam 2–3 kalimat masing-masing tanpa rumus [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pertanyaan 1 terjawab singkat 'karena gradien tekanan termal plasma mendorong ke luar tepat sebesar gaya gravitasi ke dalam' [S1]. Latihan: rangkum jawaban pertanyaan 4 dalam 1 kalimat (jawaban: medan magnet mendominasi di korona atas dan bintik matahari, tempat tekanan gas turun hingga $\beta \ll 1$ atau $\sim 1$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan Bab 16–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan istilah rumit untuk menutupi ketidakpahaman inti.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 16: Sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas; Penerapan peran gravitasi dan tekanan gas pada kasus nyata; Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas; Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Perbandingan Singkat: Matahari vs Bintang Lain di Alam Semesta</h2></summary>
+<p><strong>Catatan:</strong> Menempatkan Matahari di antara katai merah, raksasa merah, dan katai putih.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>A. Katai Merah (Red Dwarf): Paling Hemat dan Paling Awet</h3></summary>
+  <p><strong>Catatan:</strong> Bintang kecil 0,1–0,5 $M_\odot$ yang hidup triliunan tahun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran gravitasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan mengapa konveksi penuh membuat bintang kecil sangat stabil namun aktif flare.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peran gravitasi pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Suhu inti lebih rendah dan tekanan lebih kecil; seluruh tubuh berkonveksi mencampur bahan bakar hingga tuntas [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fully convective star: tidak memiliki batas zona radiatif–konvektif [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan umur relatifnya terhadap Matahari memakai $t \propto M^{-2{,}5}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: bintang $0{,}2\,M_\odot$ hidup $\approx 10^{10} / (0{,}2)^{2{,}5} \approx 560$ miliar tahun (jauh melebihi usia alam semesta saat ini!) [S1]. Latihan: berapa kali lipat umur bintang $0{,}5\,M_\odot$ dibanding Matahari (jawaban: $1/0{,}5^{2{,}5} \approx 5{,}66\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Ruang subbab berikutnya ("Penerapan peran gravitasi dan tekanan gas pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Evolusi detail dirujuk ke Astrofisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peran gravitasi dan tekanan gas meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Ke depan, hasilnya diteruskan ke "Penerapan peran gravitasi dan tekanan gas pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan peran gravitasi dan tekanan gas pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peran gravitasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peran gravitasi dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — peran gravitasi; tekanan gas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kontras terhadap Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peran gravitasi dan tekanan gas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rumus Larmor bagi radiasi muatan yang dipercepat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira bintang kecil cepat padam karena bahan bakarnya sedikit.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>B. Raksasa Merah: Saat Inti Mengerut dan Selubung Mengembang</h3></summary>
+  <p><strong>Catatan:</strong> Gambaran masa depan Matahari 5 miliar tahun lagi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan bagaimana radius mengembang ratusan kali meski massa tetap.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</li>
-    <li>Pokok kegagalan model peran gravitasi pada subbab ini</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Selubung luar berkerapatan sangat rendah dan suhu permukaan turun ke ~3.500 K (warna merah) [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Pembaca dikenalkan pada kosakata pokoknya — peran gravitasi; tekanan gas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Extended envelope: perubahan radius ekstrem saat sumber panas bergeser ke kulit luar inti [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Gunakan Stefan–Boltzmann untuk melihat mengapa $L$ naik besar meski $T$ turun [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika $R$ naik $100\times$ ($R^2 = 10^4$) dan $T$ turun ke $0{,}6\times$ ($T^4 = 0{,}13$), maka $L$ melonjak $1.300\times$ [S1]. Latihan: hitung rasio $L$ bila $R$ naik $50\times$ dan $T$ turun $0{,}6\times$ (jawaban: $2500 \times 0{,}13 = 325\times$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Penerapan peran gravitasi dan tekanan gas pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan analisis nuklir inti helium.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peran gravitasi dan tekanan gas pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran gravitasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peran gravitasi dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas") dan subbab berikutnya ("Pertanyaan terbuka terkait peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Wawasan masa depan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peran gravitasi dan tekanan gas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira warna merah berarti raksasa merah memancarkan daya lebih kecil dari Matahari.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait peran gravitasi dan tekanan gas</h3></summary>
-
+  <summary><h3>C. Katai Putih: Stabil Tanpa Panas Termal</h3></summary>
+  <p><strong>Catatan:</strong> Tahap akhir bintang bermassa rendah yang ditahan mekanika kuantum.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan tekanan degenerasi elektron dari tekanan termal plasma Matahari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peran gravitasi dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Massa $\sim 0{,}6\,M_\odot$ terkompresi seukuran Bumi ($R \sim 0{,}01\,R_\odot$); batas massa stabil Chandrasekhar $\approx 1{,}4\,M_\odot$ [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — peran gravitasi; tekanan gas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Chandrasekhar limit: batas maksimum katai putih sebelum gravitasi mengalahkan degenerasi elektron [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1) Bandingkan kerapatan katai putih terhadap Matahari ($10^6\times$ lebih padat) [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: volume mengecil $(100)^3 = 10^6\times$ membuat 1 sendok teh zat katai putih berbobot beberapa ton [S1]. Latihan: mengapa katai putih tetap stabil meski perlahan mendingin selamanya (jawaban: tekanan degenerasi elektron hampir tidak bergantung pada suhu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mekanika kuantum relativistik di cabang Fisika Kuantum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peran gravitasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peran gravitasi dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peran gravitasi dan tekanan gas, dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (peran gravitasi; tekanan gas) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peran gravitasi dan tekanan gas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peran gravitasi dan tekanan gas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas yang memuat peran gravitasi: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada peran gravitasi dan tekanan gas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peran gravitasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peran gravitasi dan tekanan gas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peran gravitasi dan tekanan gas") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan peran gravitasi dan tekanan gas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peran gravitasi dan tekanan gas secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peran gravitasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peran gravitasi dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas</li>
-    <li>Pokok tekanan gas pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peran gravitasi dan tekanan gas dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — peran gravitasi; tekanan gas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peran gravitasi dan tekanan gas bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peran gravitasi dan tekanan gas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas diambil kasus yang memuat peran gravitasi, lalu peran gravitasi dan tekanan gas dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peran gravitasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peran gravitasi dan tekanan gas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peran gravitasi dan tekanan gas" sebagai bekal masuk; tanpa bekal itu, peran gravitasi dan tekanan gas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang peran gravitasi dan tekanan gas dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kontras langsung Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada peran gravitasi dan tekanan gas, kekeliruan khas pembaca adalah tertukar antara peran gravitasi dan tekanan gas, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira semua bintang yang sudah tua pasti meledak menjadi supernova.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Bintang Neutron dan Pulsar (Sekilas Medan Magnet Ekstrem)</h3></summary>
+  <p><strong>Catatan:</strong> Contoh ekstrem hukum tekanan magnetik $p_B = B^2/(2\mu_0)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melihat lonjakan besar $B$ akibat konservasi fluks magnetik saat radius menyusut.</p>
+  <h4>Poin bahasan</h4>
+  <p>Saat radius menyusut dari $R_\odot$ ke 10 km ($70.000\times$), konservasi fluks ($B R^2 = \text{konstan}$) memperkuat medan magnet miliaran kali [S2].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Flux conservation: $B_2 = B_1 (R_1 / R_2)^2$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung rasio $(R_1/R_2)^2$ untuk memahami skala $10^8$ T pada pulsar [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $B_1 = 10^{-4}$ T pada $R_1 = 7\times 10^8$ m dipampatkan ke $R_2 = 10^4$ m → $B_2 \approx 10^{-4} (7\times 10^4)^2 \approx 4{,}9\times 10^5$ T (dan pada inti bermedan kuat mencapai $10^8$ T!) [S2]. Latihan: jika radius menyusut $10\times$, berapa kali lipat $B$ meningkat (jawaban: $100\times$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan fisika nuklir neutron detail.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan indah Bab 8.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira medan ekstrem pulsar datang dari baterai eksternal.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengapa Mempelajari Matahari Membuka Seluruh Alam Semesta</h3></summary>
+  <p><strong>Catatan:</strong> Matahari adalah satu-satunya bintang yang cukup dekat untuk diamati rinci.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghargai posisi Matahari sebagai laboratorium plasma terbesar yang paling dekat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Setiap konsep hidrostatik, virial, $\gamma$, dan MHD yang diuji di Matahari menjadi dasar memahami miliaran bintang lain [S1].</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rosetta stone of astrophysics [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hubungkan kembali pengamatan dekat Matahari ke studi bintang jauh [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: model konveksi dan rotasi yang tervalidasi helioseismologi Matahari langsung dipakai untuk memodelkan bintang mirip Matahari di galaksi lain [S1]. Latihan: sebutkan satu alasan utama Matahari ideal sebagai standar acuan studi bintang (jawaban: kedekatannya memungkinkan pengukuran detail radius, suhu, medan magnet, dan getaran permukaan).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penuh perspektif.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap studi Matahari terpisah dari studi bintang lain.</p>
+  </details>
 </details>
-
 <details>
-<summary><h2>Bab 17: Perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan; Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah; Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan; Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Ringkasan Lintas Rumpun Fisika Plasma</h2></summary>
+<p><strong>Catatan:</strong> Menyatukan perjalanan dari plasma dasar hingga laboratorium (Buku 30) dan bintang (Buku 31).</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>A. Empat Hukum Dasar yang Selalu Berlaku di Mana Saja</h3></summary>
+  <p><strong>Catatan:</strong> Quasi-netralitas, $\lambda_D$, $\omega_{pe}$, dan gaya Lorentz.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menunjukkan kesatuan fisika dari skala mikro hingga kosmik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok hubungan dasar studi integrasi: keseimbangan hidrostatik pada subbab ini</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tidak peduli apakah gas berada di neon, tokamak, atau inti Matahari, keempat konsep ini tetap menjadi fondasi [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi integrasi: keseimbangan hidrostatik dan tekanan sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Universal plasma laws [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi integrasi: keseimbangan hidrostatik dan tekanan diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi integrasi: keseimbangan hidrostatik dan tekanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Verifikasi keempat konsep pada setiap sistem bermuatan baru [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi integrasi: keseimbangan hidrostatik dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada studi integrasi: keseimbangan hidrostatik dan tekanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi integrasi: keseimbangan hidrostatik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi integrasi: keseimbangan hidrostatik dan tekanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: baik di glow argon maupun di korona, gaya Lorentz $\mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ memandu setiap partikel bermuatan [S2]. Latihan: tuliskan syarat dasar panjang Debye agar gas terionisasi disebut plasma (jawaban: $\lambda_D \ll L$, ukuran sistem).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab berikutnya ("Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sintesis rumpun.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi integrasi: keseimbangan hidrostatik dan tekanan meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Ke depan, hasilnya diteruskan ke "Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi integrasi: keseimbangan hidrostatik dan tekanan sebagai bahan mentahnya.</p>
-
+  <p>Penghubung Buku 30–31.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi integrasi: keseimbangan hidrostatik dan tekanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode bayangan: muatan cermin pada konduktor ter-ground, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap plasma lab dan plasma langit memakai hukum fisika berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Membandingkan Tiga Cara Mengurung Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Dinding fisik (glow/RF), medan magnet (tokamak/korona), dan gravitasi (bintang).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
+  <p>Menilai keunggulan dan keterbatasan tiap metode pengurungan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme studi integrasi: keseimbangan hidrostatik dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dinding memicu sheath &amp; kehilangan panas; magnet butuh kumparan kuat &amp; rawan ketidakstabilan; gravitasi butuh massa planet/bintang [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi integrasi: keseimbangan hidrostatik dan tekanan sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Confinement triad: dinding, magnet, gravitasi [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi integrasi: keseimbangan hidrostatik dan tekanan diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi integrasi: keseimbangan hidrostatik dan tekanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Identifikasi metode pengurungan pertama kali saat menganalisis sistem plasma baru [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi integrasi: keseimbangan hidrostatik dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada studi integrasi: keseimbangan hidrostatik dan tekanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi integrasi: keseimbangan hidrostatik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi integrasi: keseimbangan hidrostatik dan tekanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada bintang tidak ada dinding fisik sehingga tidak ada sheath tegangan tinggi, sementara di glow lab sheath mengatur seluruh etsa [S1]. Latihan: pengurungan mana yang dipakai reaktor fusi Bumi untuk menggantikan gravitasi bintang (jawaban: medan magnet kuat / atau inersia laser).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ringkasan konseptual.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi integrasi: keseimbangan hidrostatik dan tekanan sebagai bahan mentahnya.</p>
-
+  <p>Jembatan ke buku energi/fusi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada studi integrasi: keseimbangan hidrostatik dan tekanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencampur logika sheath dinding ke dalam interior Matahari.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>C. Dari Data Spektrum hingga Informasi Fisika</h3></summary>
+  <p><strong>Catatan:</strong> Menyamakan teknik diagnosis lab (OES) dengan astronomi bintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
+  <p>Menunjukkan bahwa keduanya sama-sama membaca foton emisi unsur.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung studi integrasi: keseimbangan hidrostatik pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Spektrometer OES di lab (Buku 30) dan teleskop spektrograf surya bekerja atas prinsip kuantum transisi energi atom yang sama persis [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Shared spectroscopy principle [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Amati bagaimana panjang gelombang garis Balmer $H_\alpha$ (656,3 nm) menjadi penanda hidrogen di kedua bidang [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: garis $H_\alpha$ yang digunakan melacak hidrogen di lab plasma juga digunakan astronom memetakan filamen kromosfer Matahari [S1]. Latihan: berapa energi foton kira-kira untuk garis 656,3 nm ($1240/\lambda$) (jawaban: $\approx 1{,}89$ eV).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah") dan subbab berikutnya ("Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kaitan indah Buku 30 ↔ Buku 31.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan studi integrasi: keseimbangan hidrostatik dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sintesis lintas skala.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada studi integrasi: keseimbangan hidrostatik dan tekanan, kekeliruan khas pembaca adalah tertukar antara studi integrasi: keseimbangan hidrostatik dan tekanan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira spektroskopi bintang tidak berhubungan dengan OES lab.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>D. Peran Ketidakpastian dan Model Sederhana yang Jujur</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa estimasi orde magnitudo sangat dihargai oleh fisikawan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Pada akhir subbab, pembaca sanggup membedakan studi integrasi: keseimbangan hidrostatik dari tekanan dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-
+  <p>Menjelaskan kekuatan model seragam ($P_c, U_g, t_{ff}$) sebelum komputer besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Estimasi kertas 3 baris yang benar ordenya jauh lebih mencerahkan daripada simulasi rumit tanpa intuisi [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Order-of-magnitude sanity check [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selalu periksa pangkat sepuluh hasil hitung terlebih dulu [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: model seragam memprediksi $T_c$ dalam satu orde magnitudo dan membuktikan $t_{KH} \ll$ usia Bumi tanpa superkomputer [S1]. Latihan: mengapa model sederhana tetap dipakai meski sudah ada simulasi komputer super (jawaban: memberikan intuisi fisis jernih dan memverifikasi bahwa kode tidak salah orde).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Etos fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan studi integrasi: keseimbangan hidrostatik dan tekanan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup sintesis rumpun.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi integrasi: keseimbangan hidrostatik dan tekanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengejar 6 angka di belakang koma pada model perkiraan awal.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>E. Kesiapan Pembaca Melangkah ke Gelombang EM (Buku 32)</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 31 dengan bekal kuat menuju elektrodinamika gelombang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan pertanyaan baru yang muncul: bagaimana cahaya itu sendiri merambat di ruang hampa?</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Setelah memahami bagaimana plasma memancarkan cahaya, langkah berikutnya adalah menurunkan gelombang EM langsung dari persamaan Maxwell di Buku 32 [S2][S3].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Next milestone: Buku 32 — *Persamaan Gelombang EM: Dua Solusi yang Menggetarkan* [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Siapkan pemahaman $\varepsilon_0$, $\mu_0$, dan hukum Faraday/Ampère–Maxwell sebelum membuka Buku 32 [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: konstanta $\varepsilon_0$ dan $\mu_0$ yang muncul pada $\lambda_D$ dan $p_B$ di sini akan segera bersatu menjadi kecepatan cahaya $c = 1/\sqrt{\mu_0\varepsilon_0}$ di Buku 32 [S2]. Latihan: hitung $1/\sqrt{\mu_0 \varepsilon_0}$ dengan $\mu_0 = 4\pi\times 10^{-7}$ dan $\varepsilon_0 = 8{,}854\times 10^{-12}$ (jawaban: $\approx 2{,}998\times 10^8$ m/s).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estafet resmi rumpun → rumpun berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi integrasi: keseimbangan hidrostatik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan studi integrasi: keseimbangan hidrostatik dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami studi integrasi: keseimbangan hidrostatik dan tekanan untuk dipakai pada bab berikutnya, "Mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Transisi mulus ke Buku 32.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi integrasi: keseimbangan hidrostatik dan tekanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fotolistrik Einstein E=hf dan pergeseran Compton); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melupakan hubungan antara $\mu_0, \varepsilon_0$, dan kecepatan cahaya.</p>
   </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 18: Mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan; Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah; Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan; Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Refleksi Akhir — Keseimbangan Alam dan Rasa Ingin Tahu</h2></summary>
+<p><strong>Catatan:</strong> Penutup reflektif dan tegas yang mengikat keseluruhan perjalanan studi kasus Matahari.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>A. Keindahan Persamaan yang Sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Tiga baris rumus mampu menjelaskan kestabilan bola plasma raksasa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengapresiasi kekuatan fisika dalam merangkum fenomena kompleks.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok hubungan dasar studi integrasi: keseimbangan hidrostatik pada subbab ini</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Hidrostatik ($dP/dr = -\rho g$), gas ideal ($P = n k_B T$), dan kriteria adiabatik ($\gamma &gt; 4/3$) bekerja selaras tanpa kompromi [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi integrasi: keseimbangan hidrostatik dan tekanan, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Physical elegance: kesederhanaan hukum dasar di balik kerumitan alam [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi integrasi: keseimbangan hidrostatik dan tekanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan rantai logika tersebut saat menjelaskan Matahari kepada pembaca pemula [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan yang memuat studi integrasi: keseimbangan hidrostatik: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada studi integrasi: keseimbangan hidrostatik dan tekanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi integrasi: keseimbangan hidrostatik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi integrasi: keseimbangan hidrostatik dan tekanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bahkan tanpa kalkulus berat, konsep 'berat lapisan atas = dorongan tekanan bawah' sudah menjelaskan dasar stabilitas bintang [S1]. Latihan: sebutkan dua persamaan dasar yang langsung membentuk Teorema Virial bintang (jawaban: keseimbangan hidrostatik dan definisi energi potensial gravitasi/kinetik gas).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab berikutnya ("Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penutup konseptual.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi integrasi: keseimbangan hidrostatik dan tekanan meletakkan bekal bagi seluruh rangkaian mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Ke depan, hasilnya diteruskan ke "Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Rangkuman akhir.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi integrasi: keseimbangan hidrostatik dan tekanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap fisika bintang hanya bisa dimengerti oleh pakar superkomputer.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Perspektif Waktu: Jam Manusia vs Jam Matahari</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan kehidupan sehari-hari di dalam skala kosmik yang tenang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi integrasi: keseimbangan hidrostatik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan 1 detik, 1 jam (runtuh bebas), 11 tahun (siklus magnet), dan 10 miliar tahun (umur stabil).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme studi integrasi: keseimbangan hidrostatik dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Skala waktu berlapis membuat Matahari tampak tenang stabil bagi peradaban manusia [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Timescale hierarchy: $t_{\text{din}} \sim 30$ mnt $\ll t_{\text{siklus}} \sim 11$ thn $\ll t_{KH} \sim 20$ jt thn $\ll t_{\text{MS}} \sim 10$ M thn [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Urutkan keempat skala waktu dari tercepat ke terlama [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: seluruh sejarah tertulis manusia (~5.000 tahun) hanyalah $0{,}00005\%$ dari masa stabil Matahari [S1]. Latihan: skala waktu mana yang mengukur lama pulih radius Matahari bila tertekan sedikit (jawaban: skala dinamis, ~30–40 menit).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perspektif sains.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penutup Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada studi integrasi: keseimbangan hidrostatik dan tekanan, kekeliruan khas pembaca adalah tertukar antara studi integrasi: keseimbangan hidrostatik dan tekanan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampur waktu siklus bintik 11 tahun dengan umur total bintang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>C. Pertanyaan Terbuka yang Masih Diteliti Fisikawan</h3></summary>
+  <p><strong>Catatan:</strong> Sains terus berkembang bahkan pada bintang paling dekat dengan kita.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyebutkan tiga misteri aktif riset surya modern.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok kegagalan model studi integrasi: keseimbangan hidrostatik pada subbab ini</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Masalah pemanasan korona, prediksi akurat siklus bintik matahari &amp; badai CME, serta percepatan angin surya cepat [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — studi integrasi: keseimbangan hidrostatik; tekanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Open frontiers: bukti bahwa fisika plasma tetap hidup dan menantang [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ikuti data misi antariksa modern (mis. Parker Solar Probe) sebagai lanjutan bacaan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: wahana surya modern terbang langsung ke dalam korona untuk mengukur medan magnet dan gelombang Alfvén secara in-situ [S1]. Latihan: sebutkan satu masalah terbuka utama terkait suhu korona Matahari (jawaban: mekanisme pasti bagaimana suhu melonjak dari ~5.800 K ke jutaan kelvin).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memelihara kerendahan hati ilmiah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme studi integrasi: keseimbangan hidrostatik dan tekanan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Rasa ingin tahu berkelanjutan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada studi integrasi: keseimbangan hidrostatik dan tekanan, kekeliruan khas pembaca adalah tertukar antara studi integrasi: keseimbangan hidrostatik dan tekanan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira seluruh rahasia Matahari sudah selesai 100% tanpa misteri.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
+  <summary><h3>D. Latihan Penutup: Menulis Penjelasan 1 Paragraf untuk Awam</h3></summary>
+  <p><strong>Catatan:</strong> Menguji penguasaan utuh dengan menyederhanakan konsep tanpa mengorbankan akurasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi integrasi: keseimbangan hidrostatik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merangkum alasan Matahari stabil dalam bahasa lugas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sertakan istilah: plasma, gravitasi, tekanan termal, keseimbangan, dan pemulihan otomatis [S1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi integrasi: keseimbangan hidrostatik dan tekanan dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — studi integrasi: keseimbangan hidrostatik; tekanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Clear science communication [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi integrasi: keseimbangan hidrostatik dan tekanan bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi integrasi: keseimbangan hidrostatik dan tekanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis satu paragraf 4–5 kalimat tanpa jargon teknis berlebihan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan diambil kasus yang memuat studi integrasi: keseimbangan hidrostatik, lalu studi integrasi: keseimbangan hidrostatik dan tekanan dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi integrasi: keseimbangan hidrostatik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi integrasi: keseimbangan hidrostatik dan tekanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 'Matahari adalah bola plasma super panas yang stabil karena tarik-menarik dua gaya raksasa...' [S1]. Latihan: sebutkan dua kata kunci utama yang wajib ada dalam penjelasan 1 paragraf tersebut (jawaban: gravitasi ke dalam dan tekanan termal plasma ke luar).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") dan subbab berikutnya ("Sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Evaluasi akhir pembaca.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dan tekanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan dengan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dan tekanan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi integrasi: keseimbangan hidrostatik dan tekanan secara tepat dalam rangkaian mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi integrasi: keseimbangan hidrostatik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai studi integrasi: keseimbangan hidrostatik dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan</li>
-    <li>Pokok tekanan pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi integrasi: keseimbangan hidrostatik dan tekanan sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (studi integrasi: keseimbangan hidrostatik; tekanan) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi integrasi: keseimbangan hidrostatik dan tekanan diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi integrasi: keseimbangan hidrostatik dan tekanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi integrasi: keseimbangan hidrostatik dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada studi integrasi: keseimbangan hidrostatik dan tekanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi integrasi: keseimbangan hidrostatik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi integrasi: keseimbangan hidrostatik dan tekanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam studi integrasi: keseimbangan hidrostatik dan tekanan" sebagai bekal masuk; tanpa bekal itu, studi integrasi: keseimbangan hidrostatik dan tekanan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik studi integrasi: keseimbangan hidrostatik dan tekanan untuk dipakai pada bab berikutnya, "Keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi integrasi: keseimbangan hidrostatik dan tekanan sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan); Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata; Pertanyaan terbuka terkait mengapa bintang tidak meledak (radius versus tekanan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa bintang tidak meledak (radius versus tekanan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian mengapa bintang tidak meledak (radius versus tekanan) dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengapa bintang tidak meledak (radius versus tekanan) meletakkan bekal bagi seluruh rangkaian keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa bintang tidak meledak (radius versus tekanan) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan) pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian mengapa bintang tidak meledak (radius versus tekanan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa bintang tidak meledak (radius versus tekanan) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengapa bintang tidak meledak (radius versus tekanan), dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengapa bintang tidak meledak (radius versus tekanan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini yang memuat mengapa bintang tidak meledak (radius versus tekanan): diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada mengapa bintang tidak meledak (radius versus tekanan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengapa bintang tidak meledak (radius versus tekanan) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengapa bintang tidak meledak (radius versus tekanan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Pertanyaan terbuka terkait mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penutup pedagogis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengapa bintang tidak meledak (radius versus tekanan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengisi penjelasan awam dengan deretan angka mentah tanpa alur cerita.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
+  <summary><h3>E. Penutup Akhir Buku 31 dan Rumpun Fisika Plasma</h3></summary>
+  <p><strong>Catatan:</strong> Menandai tuntasnya studi integrasi plasma laboratorium hingga bintang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengapa bintang tidak meledak (radius versus tekanan) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengajak pembaca membawa ketajaman analisis skala dan batas cakupan ke Buku 32.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait mengapa bintang tidak meledak (radius versus tekanan) dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rumpun Fisika Plasma telah mengantar pembaca dari tabung glow sentimeter hingga jantung bintang yang menjaga kehidupan Bumi selama miliaran tahun [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Completion milestone: siap melangkah ke rumpun Gelombang Elektromagnetik dan Radiasi [S2].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lanjutkan estafet belajar ke **Buku 32: Persamaan Gelombang EM** [S2].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: seluruh perangkat konsep vektor $\mathbf{E}$, $\mathbf{B}$, $\varepsilon_0$, dan $\mu_0$ kini siap diturunkan menjadi persamaan gelombang cahaya [S2]. Latihan: sebutkan satu manfaat besar menggabungkan studi plasma lab (Buku 30) dan Matahari (Buku 31) (jawaban: melihat bahwa hukum fisika yang sama berlaku universal dari skala meja lab hingga skala bintang).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penutup seluruh Buku 31.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan mengapa bintang tidak meledak (radius versus tekanan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengapa bintang tidak meledak (radius versus tekanan) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan) dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengapa bintang tidak meledak (radius versus tekanan) dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — mengapa bintang tidak meledak (radius versus tekanan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengapa bintang tidak meledak (radius versus tekanan) bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengapa bintang tidak meledak (radius versus tekanan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini diambil kasus yang memuat mengapa bintang tidak meledak (radius versus tekanan), lalu mengapa bintang tidak meledak (radius versus tekanan) dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengapa bintang tidak meledak (radius versus tekanan) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengapa bintang tidak meledak (radius versus tekanan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait mengapa bintang tidak meledak (radius versus tekanan)") dan subbab berikutnya ("Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengapa bintang tidak meledak (radius versus tekanan) secara tepat dalam rangkaian keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengapa bintang tidak meledak (radius versus tekanan) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai mengapa bintang tidak meledak (radius versus tekanan) dalam keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengapa bintang tidak meledak (radius versus tekanan) sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (mengapa bintang tidak meledak (radius versus tekanan)) diurai lebih dulu, sebab kekeliruan pada keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengapa bintang tidak meledak (radius versus tekanan) diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengapa bintang tidak meledak (radius versus tekanan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengapa bintang tidak meledak (radius versus tekanan) dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada mengapa bintang tidak meledak (radius versus tekanan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengapa bintang tidak meledak (radius versus tekanan) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengapa bintang tidak meledak (radius versus tekanan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam mengapa bintang tidak meledak (radius versus tekanan)" sebagai bekal masuk; tanpa bekal itu, mengapa bintang tidak meledak (radius versus tekanan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan mengapa bintang tidak meledak (radius versus tekanan) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengapa bintang tidak meledak (radius versus tekanan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Studi Kasus Plasma: Mengapa Matahari Stabil" (Bidang Fisika, cabang Elektromagnetisme, kelompok Fisika Plasma). Isi bab bergerak melalui batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini; Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Ruang subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menutup rumpun Fisika Plasma secara utuh.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengakhiri bab dengan mengira tak ada kaitan antara plasma dan cahaya.</p>
   </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fisika Plasma. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: studi Kasus Plasma: Mengapa Matahari Stabil dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
