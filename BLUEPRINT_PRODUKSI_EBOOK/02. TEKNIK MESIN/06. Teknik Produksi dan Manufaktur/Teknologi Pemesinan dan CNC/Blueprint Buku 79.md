@@ -450,7 +450,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Kedalaman efektif lubang buntu: L_e = L_model - t_dasar, dengan L_e, L_model, dan t_dasar dalam mm. Langkah kerja: 1) pilih muka masuk dan sumbu lubang; 2) cocokkan diameter, kedalaman, serta tipe fitur hasil pengenalan dengan gambar teknik.</p>
   <h4>Contoh &amp; latihan</h4><p>Model menunjukkan lubang buntu sedalam 24 mm dengan tebal dasar yang disyaratkan 2 mm, sehingga L_e = 24 - 2 = 22 mm. Jawaban: kedalaman efektif 22 mm. Latihan: jika kedalaman model 30 mm dan tebal dasar 3 mm, berapa L_e? (Jawaban: 27 mm.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini tidak membahas penulisan siklus G-code manual yang menjadi cakupan Buku 78 pemrograman G-code manual.</p>
-  <h4>Keterkaitan</h4><p>Subbab 7.1 menjadi dasar pemilihan siklus pada subbab 7.2.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7A menjadi dasar pemilihan siklus pada subbab 7B.</p>
   <h4>Kesalahan umum</h4><p>Menerima lubang hasil pengenalan tanpa memeriksa kedalaman dapat menyebabkan pahat menembus dasar lubang buntu.</p>
   </details>
   <details>
@@ -463,7 +463,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk pengeboran, laju pemakanan aksial v_f = n × f, dengan n dalam putaran/menit dan v_f dalam mm/menit. Langkah kerja: 1) pilih siklus sesuai geometri serta kebutuhan hasil; 2) masukkan putaran, pemakanan, kedalaman, dan parameter penarikan sesuai rekomendasi pahat serta kontrol mesin.</p>
   <h4>Contoh &amp; latihan</h4><p>Mata bor berputar 1.200 putaran/menit dengan f = 0,12 mm/putaran memberi v_f = 1.200 × 0,12 = 144 mm/menit. Jawaban: laju pemakanan aksial 144 mm/menit. Latihan: hitung v_f untuk n = 900 putaran/menit dan f = 0,10 mm/putaran. (Jawaban: 90 mm/menit.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membahas pemilihan operasi CAM, bukan sintaks siklus pengeboran G-code manual dalam Buku 78 pemrograman G-code manual.</p>
-  <h4>Keterkaitan</h4><p>Subbab 7.2 menggunakan fitur yang dikenali pada subbab 7.1 dan menjadi dasar operasi ulir pada subbab 7.3.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7B menggunakan fitur yang dikenali pada subbab 7A dan menjadi dasar operasi ulir pada subbab 7C.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan reamer untuk membuat lubang dari bahan utuh, alih-alih menyisakan lubang prabor yang sesuai, berisiko merusak alat dan hasil.</p>
   </details>
   <details>
@@ -476,7 +476,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pemakanan tapping sinkron: v_f = n × P. Langkah kerja: 1) verifikasi pitch, arah ulir, dan kompatibilitas siklus pada kontrol; 2) untuk tapping sinkron, tetapkan v_f dari putaran spindel dan pitch, atau buat lintasan heliks sesuai strategi CAM.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk ulir pitch 1,5 mm pada 600 putaran/menit, v_f = 600 × 1,5 = 900 mm/menit. Jawaban: pemakanan aksial sinkron 900 mm/menit. Latihan: berapa v_f untuk pitch 1,25 mm pada 800 putaran/menit? (Jawaban: 1.000 mm/menit.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini menjelaskan strategi CAM dan pemeriksaan sinkronisasi, bukan pemrograman manual siklus G84 yang menjadi cakupan Buku 78 pemrograman G-code manual.</p>
-  <h4>Keterkaitan</h4><p>Subbab 7.3 membandingkan metode ulir setelah siklus dasar pada subbab 7.2 dan mendahului fitur tepi lubang pada subbab 7.4.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7C membandingkan metode ulir setelah siklus dasar pada subbab 7B dan mendahului fitur tepi lubang pada subbab 7D.</p>
   <h4>Kesalahan umum</h4><p>Menghitung pemakanan tapping tanpa mengalikan putaran dengan pitch menyebabkan laju aksial tidak sesuai dengan ulir.</p>
   </details>
   <details>
@@ -489,7 +489,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Untuk chamfer kerucut, kedalaman aksial z = C / tan(θ). Langkah kerja: 1) tetapkan diameter dan kedalaman chamfer atau counterbore dari gambar; 2) pilih fitur koaksial, lalu simulasi dan periksa sisa material serta tabrakan.</p>
   <h4>Contoh &amp; latihan</h4><p>Chamfer memiliki lebar radial C = 1 mm dan sudut θ = 45° terhadap sumbu, sehingga z = 1 / tan(45°) = 1 mm. Jawaban: kedalaman aksial 1 mm. Latihan: hitung z untuk C = 1,5 mm dan θ = 45°. (Jawaban: 1,5 mm.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini terbatas pada fitur konsentris 3-sumbu dan tidak membahas pemesinan 5-sumbu yang menjadi cakupan Buku 80 pemesinan 5-sumbu.</p>
-  <h4>Keterkaitan</h4><p>Subbab 7.4 menerapkan hasil fitur lubang dari subbab 7.1 dan mendahului pengaturan urutan kedalaman pada subbab 7.5.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7D menerapkan hasil fitur lubang dari subbab 7A dan mendahului pengaturan urutan kedalaman pada subbab 7E.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan lebar chamfer sebagai kedalaman aksial tanpa mempertimbangkan sudut chamfer menghasilkan ukuran tepi yang keliru.</p>
   </details>
   <details>
@@ -502,7 +502,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jumlah langkah sama besar: N = ceil(L / a_p), dengan ceil berarti pembulatan ke atas. Langkah kerja: 1) tentukan a_p dari data pahat dan kondisi pemotongan; 2) hitung N, atur urutan kedalaman serta penarikan, lalu simulasikan lintasan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk kedalaman L = 25 mm dan batas langkah a_p = 6 mm, N = ceil(25 / 6) = 5 langkah; kedalaman kumulatif dapat diatur 6, 12, 18, 24, dan 25 mm. Jawaban: lima langkah. Latihan: hitung jumlah langkah untuk L = 20 mm dan a_p = 4 mm. (Jawaban: 5 langkah.)</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membahas urutan kedalaman pada operasi lubang 3-sumbu, bukan penghindaran tabrakan kompleks dalam pemesinan 5-sumbu di Buku 80 pemesinan 5-sumbu.</p>
-  <h4>Keterkaitan</h4><p>Subbab 7.5 menggabungkan strategi operasi lubang dari subbab 7.2 dengan pemeriksaan fitur pada subbab 7.4.</p>
+  <h4>Keterkaitan</h4><p>Subbab 7E menggabungkan strategi operasi lubang dari subbab 7B dengan pemeriksaan fitur pada subbab 7D.</p>
   <h4>Kesalahan umum</h4><p>Memakai satu kedalaman penuh melebihi batas langkah pahat yang direkomendasikan dapat meningkatkan beban potong dan menyebabkan pahat patah.</p>
   </details>
 </details>
@@ -518,7 +518,7 @@
   <h4>Poin bahasan</h4><p>Untuk lintasan sejajar dengan pahat bola berjari-jari R, tinggi cusp h dapat diperkirakan dari geometri lintasan dan stepover ae. Stepdown ap perlu dibatasi menurut kekakuan sistem, panjang potong pahat, dan rekomendasi pabrikan; nilai keduanya harus diverifikasi melalui simulasi serta pemotongan uji. (Smid, 2007, Ch. 18)</p>
   <h4>Definisi &amp; notasi</h4><p>ap = stepdown atau jarak turun aksial, mm; ae = stepover atau jarak antarjalur, mm; R = jari-jari pahat bola, mm; h = tinggi cusp, mm.</p>
   <h4>Rumus &amp; prosedur</h4><p>h = R - √(R² - (ae/2)²), sehingga ae = 2√(2Rh - h²). Langkah kerja: 1) tetapkan R dan batas h; 2) hitung ae, lalu tentukan ap dalam batas pemotongan pahat dan mesin.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pahat bola R = 10 mm dengan batas cusp h = 0,20 mm memberi ae = 2√(2 × 10 × 0,20 - 0,20²) = 3,99 mm. Dengan batas ap hasil uji 2,0 mm, gunakan ae sekitar 3,9 mm dan ap tidak lebih dari 2,0 mm. Latihan: hitung ae untuk R = 8 mm dan h = 0,10 mm. Jawaban: ae = 2√(1,6 - 0,01) = 2,52 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pahat bola R = 10 mm dengan batas cusp h = 0,20 mm memberi ae = 2√(2 × 10 × 0,20 - 0,20²) = 3,98 mm. Dengan batas ap hasil uji 2,0 mm, gunakan ae sekitar 3,9 mm dan ap tidak lebih dari 2,0 mm. Latihan: hitung ae untuk R = 8 mm dan h = 0,10 mm. Jawaban: ae = 2√(1,6 - 0,01) = 2,52 mm.</p>
   <h4>Batas Cakupan</h4><p>Cakupan terbatas pada pemilihan ap dan ae untuk roughing rongga 3D, bukan strategi finishing atau pemrograman G-code manual dalam Buku 78.</p>
   <h4>Keterkaitan</h4><p>Subbab ini menjadi dasar parameter bagi subbab B tentang adaptive roughing dan rest machining.</p>
   <h4>Kesalahan umum</h4><p>Menganggap ae selalu sama dengan diameter pahat dapat menghasilkan beban radial berlebih atau cusp yang melampaui batas.</p>
@@ -614,7 +614,7 @@
   <h4>Poin bahasan</h4><p>Strategi constant scallop mengatur jarak lintasan berdasarkan kelengkungan lokal agar tinggi sisa material lebih seragam pada permukaan campuran. Pada pendekatan geometri ball nose, stepover dihitung dari radius pahat dan tinggi scallop yang ditargetkan, lalu dibatasi oleh toleransi proses (Oberg et al., 2020).</p>
   <h4>Definisi &amp; notasi</h4><p>Constant scallop berarti tinggi scallop sasaran dijaga mendekati konstan; equal stepover berarti jarak antar lintasan dibuat sama; R adalah radius ball nose, h adalah tinggi scallop, dan s adalah stepover, semuanya dalam mm.</p>
   <h4>Rumus &amp; prosedur</h4><p>s = 2 sqrt(2Rh - h²). Langkah 1: masukkan R dan h dengan satuan mm yang sama; Langkah 2: hitung s dan gunakan nilai yang tidak melebihi batas stepover proses.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk R = 5 mm dan h = 0,05 mm, s = 2 sqrt(2(5)(0,05) - 0,05²) = 1,411 mm. Latihan: hitung s untuk R = 3 mm dan h = 0,03 mm (Jawaban: 0,848 mm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk R = 5 mm dan h = 0,05 mm, s = 2 sqrt(2(5)(0,05) - 0,05²) = 1,411 mm. Latihan: hitung s untuk R = 3 mm dan h = 0,03 mm (Jawaban: 0,846 mm).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini menggunakan pendekatan geometri ball nose dan tidak membahas algoritme adaptif internal perangkat lunak CAM.</p>
   <h4>Keterkaitan</h4><p>Subbab ini menggunakan konsep scallop dari Subbab A dan mendasari pembersihan sudut sisa pada Subbab D.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan diameter pahat sebagai R menggandakan radius pada rumus dan menghasilkan stepover yang terlalu besar.</p>
@@ -640,7 +640,7 @@
   <h4>Poin bahasan</h4><p>Untuk lintasan berdekatan pada permukaan datar dengan ball nose, tinggi scallop meningkat ketika stepover membesar dan menurun ketika radius pahat membesar pada stepover yang sama. Persamaan geometri tersebut merupakan pendekatan dasar; variasi kelengkungan dan orientasi pahat dapat mengubah hasil nyata sehingga perlu verifikasi pada CAM (Oberg et al., 2020).</p>
   <h4>Definisi &amp; notasi</h4><p>s adalah stepover dalam mm, R adalah radius ball nose dalam mm, dan h adalah tinggi scallop geometris dalam mm; D = 2R adalah diameter pahat dalam mm.</p>
   <h4>Rumus &amp; prosedur</h4><p>h = R - sqrt(R² - s²/4). Langkah 1: pastikan s ≤ 2R dan semua besaran memakai mm; Langkah 2: hitung h lalu bandingkan dengan tinggi scallop maksimum yang ditentukan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk R = 4 mm dan s = 1,6 mm, h = 4 - sqrt(16 - 0,64) = 0,080 mm, sehingga batas 0,10 mm terpenuhi. Latihan: hitung h untuk R = 3 mm dan s = 1,2 mm (Jawaban: 0,061 mm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk R = 4 mm dan s = 1,6 mm, h = 4 - sqrt(16 - 0,64) = 0,081 mm, sehingga batas 0,10 mm terpenuhi. Latihan: hitung h untuk R = 3 mm dan s = 1,2 mm (Jawaban: 0,061 mm).</p>
   <h4>Batas Cakupan</h4><p>Subbab ini membatasi persamaan pada ball nose dan permukaan ideal, tanpa membahas koreksi geometri pemesinan 5-sumbu dalam Buku 80.</p>
   <h4>Keterkaitan</h4><p>Subbab ini merangkum perhitungan pada Subbab A dan C serta menjadi pemeriksaan kuantitatif bagi lintasan pada Subbab D.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan diameter D langsung sebagai radius R membuat tinggi scallop terhitung salah karena D = 2R.</p>
