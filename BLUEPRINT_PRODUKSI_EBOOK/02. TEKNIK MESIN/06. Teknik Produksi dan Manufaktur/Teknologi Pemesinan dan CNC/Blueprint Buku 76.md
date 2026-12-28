@@ -1,8 +1,8 @@
 <h1>Material Alat Potong: Dari HSS ke Keramik dan PCD</h1>
 <h2>Daftar Bab Buku 76</h2>
 <p><strong>Bidang:</strong> 02. TEKNIK MESIN &nbsp;|&nbsp; <strong>Cabang:</strong> 06. Teknik Produksi dan Manufaktur &nbsp;|&nbsp; <strong>Rumpun:</strong> Teknologi Pemesinan dan CNC &nbsp;|&nbsp; <strong>Identitas:</strong> Blueprint Buku 76.md</p>
-<p><strong>Batas Cakupan:</strong> Buku ini membahas klasifikasi, metalurgi, sifat mekanis-termal, substrat, pelapisan (CVD/PVD), dan prosedur pemilihan material alat potong mulai dari baja karbon perkakas, HSS, paduan cor kobalt, karbida semen (tungsten/titanium karbida), cermet, keramik (oksida, nitrida, SiAlON), CBN, hingga PCD sesuai standar ISO 513:2012(E). Persamaan umur pahat Taylor dan optimasi ekonomi kecepatan potong telah dibahas di <em>Blueprint Buku 75.md</em>, sedangkan geometri sudut pahat dan dinamika pemesinan berkecepatan tinggi (HSM/HSC) dibahas pada buku tetangga lain dalam rumpun yang sama.</p>
-<p><strong>Sumber Utama:</strong> [S-1] sampai [S-6] tercantum lengkap pada bagian Daftar Pustaka dan Sumber Primer di akhir dokumen.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas klasifikasi, metalurgi, sifat mekanis-termal, substrat, pelapisan (CVD/PVD), dan prosedur pemilihan material alat potong mulai dari baja karbon perkakas, HSS, paduan cor kobalt, karbida semen (tungsten/titanium karbida), cermet, keramik (oksida, nitrida, SiAlON), CBN, hingga PCD sesuai standar ISO 513:2012(E) dan pengkodean sisipan ISO 1832:2017(E). Persamaan umur pahat Taylor dan optimasi ekonomi kecepatan potong telah dibahas di <em>Blueprint Buku 75.md</em>, sedangkan dinamika pemesinan berkecepatan tinggi (HSM/HSC) dibahas di <em>Blueprint Buku 77.md</em>.</p>
+<p><strong>Sumber Utama:</strong> [S-1] sampai [S-7] tercantum lengkap pada bagian Daftar Pustaka dan Sumber Primer di akhir dokumen.</p>
 
 <details>
 <summary><h2>Bab 1: Syarat Dasar dan Trade-off Material Alat Potong</h2></summary>
@@ -52,9 +52,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan konduktivitas termal k dan koefisien ekspansi α_CTE antar keluarga material pahat [S-2].</p>
   <h4>Poin bahasan</h4><p>PCD dan cBN memiliki k sangat tinggi (menjauhkan panas dari ujung potong); keramik oksida Al₂O₃ memiliki k rendah sehingga rentan thermal shock; WC-Co berada di tengah dan stabil [S-2].</p>
-  <h4>Definisi &amp; notasi</h4><p>k = konduktivitas termal (W/m·K); α_CTE = koefisien muai termal (10⁻⁶/°C); R_ts = indeks ketahanan kejut termal ≈ σ_f × k / (E × α_CTE).</p>
+  <h4>Definisi &amp; notasi</h4><p><em>k</em>: konduktivitas termal (W/m·K); <em>α<sub>CTE</sub></em>: koefisien ekspansi termal linear (10⁻⁶/K); <em>σ<sub>f</sub></em>: kekuatan patah lentur (MPa); <em>E</em>: modulus elastisitas Young (GPa atau MPa); <em>R<sub>ts</sub></em>: indeks ketahanan kejutan termal (W/m) [S-1][S-2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan risiko kejut termal relatif: semakin besar k dan kekuatan patah σ_f, serta semakin kecil α_CTE dan modulus E, semakin aman pahat menerima fluktuasi suhu frais.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Keramik Si₃N₄ memiliki α_CTE sangat rendah (~3×10⁻⁶/°C) dibanding Al₂O₃ (~8×10⁻⁶/°C), sehingga ketahanan kejut termalnya jauh lebih unggul untuk frais besi tuang kering [S-2][S-4]. Latihan: Sebutkan satu alasan mengapa keramik Al₂O₃ murni berisiko retak saat disiram coolant dingin (jawaban: konduktivitas rendah dan ekspansi lebih besar memicu tegangan tarik permukaan tinggi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan rumus <em>R<sub>ts</sub></em> ≈ (<em>σ<sub>f</sub></em> × <em>k</em>) / (<em>E</em> × <em>α<sub>CTE</sub></em>), bandingkan Al<sub>2</sub>O<sub>3</sub> murni (<em>σ<sub>f</sub></em> = 350 MPa, <em>k</em> = 25 W/m·K, <em>E</em> = 380.000 MPa, <em>α<sub>CTE</sub></em> = 8,0×10⁻⁶/K → <em>R<sub>ts</sub></em> ≈ 2.878 W/m) terhadap Si<sub>3</sub>N<sub>4</sub> (<em>σ<sub>f</sub></em> = 750 MPa, <em>k</em> = 30 W/m·K, <em>E</em> = 310.000 MPa, <em>α<sub>CTE</sub></em> = 3,2×10⁻⁶/K → <em>R<sub>ts</sub></em> ≈ 22.681 W/m). Latihan: hitung ulang <em>R<sub>ts</sub></em> jika <em>k</em> Al<sub>2</sub>O<sub>3</sub> turun menjadi 18 W/m·K [S-2].</p>
   <h4>Batas Cakupan</h4><p>Analisis distribusi suhu zona potong dibahas pada Buku 75 Bab 2.</p>
   <h4>Keterkaitan</h4><p>Mendasari pemilihan pendingin untuk keramik (Bab 9) dan cBN/PCD (Bab 11–12).</p>
   <h4>Kesalahan umum</h4><p>Menerapkan coolant air dingin berdebit kecil pada keramik Al₂O₃ dengan asumsi pendinginan selalu memperpanjang umur pahat.</p>
@@ -176,7 +176,7 @@
   <p><strong>Catatan:</strong> Membaca nomenklatur resmi bahan dasar insert di lembar teknis standar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali awalan dua huruf ISO 513:2012 untuk karbida, cermet, keramik, cBN, dan PCD [S-3].</p>
-  <h4>Poin bahasan</h4><p>Karbida: HW (WC tidak bersalut ≥1 µm), HF (WC submikron kurang dari 1 µm), HT (cermet TiC/TiN), HC (karbida bersalut). Keramik: CA (Al₂O₃), CR (Al₂O₃ reinforced), CM (mixed), CN (Si₃N₄), CC (bersalut). Superkeras: BL (low cBN), BH (high cBN), BC (cBN bersalut), DP (PCD) [S-3].</p>
+  <h4>Poin bahasan</h4><p>Karbida: HW (WC tidak bersalut ≥1 µm), HF (WC submikron kurang dari 1 µm), HT (cermet TiC/TiN), HC (karbida bersalut). Keramik: CA (Al₂O₃), CR (Al₂O₃ reinforced), CM (mixed), CN (Si₃N₄), CC (bersalut). Superkeras: BL (low cBN), BH (high cBN), BC (cBN bersalut), DP (PCD) [S-3] [S-7].</p>
   <h4>Definisi &amp; notasi</h4><p>Contoh penulisan standar: HC–P15 (karbida bersalut untuk baja stabil), CN–K10 (keramik Si₃N₄ untuk besi tuang) [S-3].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pembacaan datasheet: uraikan kode depan (material dasar & pelapisan) terpisah dari kode belakang (grup aplikasi benda kerja).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Insert berkode BL–H10 adalah cBN kandungan rendah (low-content cBN dengan pengikat keramik) yang dirancang untuk finishing baja keras grup H10 (stabil, kecepatan tinggi) [S-3][S-4]. Latihan: Terjemahkan kode HF–N10 dan CC–K10 menurut ISO 513:2012 (jawaban: HF–N10 = karbida WC berbutir halus tidak bersalut untuk non-ferro; CC–K10 = keramik bersalut untuk besi tuang).</p>
@@ -189,10 +189,10 @@
   <p><strong>Catatan:</strong> Menghubungkan kode ISO P/M/K/N/S/H dengan mekanisme kerusakan yang harus dilawan pahat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan modus keausan dominan dan kekerasan indikatif pada tiap kelompok ISO 513 [S-5][S-6].</p>
-  <h4>Poin bahasan</h4><p>P (125–330 HB): geram panjang, kawah suhu tinggi; M (150–330 HB): work hardening, BUE, takik; K (120–320 HB): geram pendek abrasif; N (30–150 HB): adhesi/BUE; S (200–450 HB): panas terkurung, takik, deformasi plastis; H (45–68 HRC): abrasi & panas ekstrem [S-5][S-6].</p>
+  <h4>Poin bahasan</h4><p>Definisi indeks machinability relatif terhadap baja referensi AISI B1112 (100%); pengaruh kekerasan, keuletan, dan struktur mikro terhadap pembentukan geram; batas penggunaan angka katalog [S-1][S-2].</p>
   <h4>Definisi &amp; notasi</h4><p>Machinability relatif (baja 1112 = 100%): N ~300–500%, P(1045) ~55–65%, K(GG25) ~50–80%, M(304) ~40–45%, H(50 HRC) ~20–30%, S(Inconel/Ti) ~10–20% [S-6].</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan peta modus keausan untuk menetapkan syarat grade: P butuh tahan difusi kawah; M butuh ketajaman; K butuh tahan abrasi flank; N butuh permukaan licin anti-adhesi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Baja tahan karat duplex 2205 (M10, 240–300 HB) jauh lebih abrasif dan mengeras kerja dibanding baja 1045 (P02, 160–220 HB), sehingga membutuhkan substrat tahan takik bertepi tajam [S-5][S-6]. Latihan: Kelompok ISO mana yang memiliki machinability relatif terendah (10–20%)? (jawaban: ISO S — superalloy dan titanium).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan indeks machinability baja tahan karat austenitik 304 (~40–45%) terhadap baja karbon AISI 1020 (~65–72%) relatif terhadap AISI B1112 (100%) sebagai dasar penentuan kecepatan potong awal [S-1][S-2]. Latihan: sebutkan mengapa dua baja berindeks sama dapat membutuhkan pelapisan pahat berbeda.</p>
   <h4>Batas Cakupan</h4><p>Nilai machinability bersifat relatif indikatif untuk perbandingan cepat, bukan konstanta desain presisi [S-6].</p>
   <h4>Keterkaitan</h4><p>Berlanjut langsung ke pembahasan lintas merek di Subbab 3.E.</p>
   <h4>Kesalahan umum</h4><p>Memakai grade keramik oksida tahan kawah untuk mengatasi adhesi/BUE pada aluminium lunak ISO N.</p>
@@ -215,7 +215,7 @@
   <p><strong>Catatan:</strong> Memisahkan kode bentuk geometris dari kode bahan potong pada kotak insert.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca spesifikasi lengkap satu kotak insert yang menggabungkan geometri (ISO 1832) dan material (ISO 513) [S-3].</p>
-  <h4>Poin bahasan</h4><p>Peran ISO 1832 (mis. CNMG 120408: bentuk, clearance, toleransi, tipe, ukuran, tebal, radius) yang selalu dipasang bersama pilihan grade ISO 513 (mis. HC–P15) agar pahat lengkap.</p>
+  <h4>Poin bahasan</h4><p>Peran ISO 1832 (mis. CNMG 120408: bentuk, clearance, toleransi, tipe, ukuran, tebal, radius) yang selalu dipasang bersama pilihan grade ISO 513 (mis. HC–P15) agar pahat lengkap [S-7].</p>
   <h4>Definisi &amp; notasi</h4><p>CNMG = kode geometri ISO 1832; HC–P15 = kode material/aplikasi ISO 513 [S-3].</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan baca kotak insert: (1) periksa pita warna & kelas ISO 513; (2) periksa kode geometri ISO 1832 (terutama radius hidung dan chipbreaker); (3) periksa jumlah sisi aktif.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Kotak berlabel 'CNMG 120408 — P15/K20' berarti insert rombik 80° negatif berlubang (r_ε = 0,8 mm) yang cocok untuk finishing-medium baja stabil (P15) serta besi tuang medium (K20) [S-3]. Latihan: Pada kode gabungan 'SNMG 120408 — M25', bagian mana yang merujuk pada material dan aplikasi benda kerja? (jawaban: M25).</p>
@@ -264,7 +264,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pahat M2 yang di-temper hanya satu kali masih menyisakan austenit sisa rapuh yang dapat berubah ukuran di kemudian hari atau retak saat pengasahan; temper ganda/tiga kali menstabilkan struktur pada 65 HRC [S-2]. Latihan: Pada kisaran suhu berapa puncak kekerasan sekunder HSS umumnya terjadi? (jawaban: sekitar 550–560 °C).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup kalibrasi tungku vakum industri.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan mengapa batas aman pemotongan HSS selalu berada di bawah suhu temper ~550–600 °C.</p>
-  <h4>Kesalahan umum</h4><p>Mengasah HSS kering terlalu panas hingga ujung membiru ( lebih dari 600 °C) sehingga kehilangan kekerasan hasil temper.</p>
+  <h4>Kesalahan umum</h4><p>Mengasah HSS kering terlalu panas hingga ujung membiru (lebih dari 600 °C) sehingga kehilangan kekerasan hasil temper.</p>
   </details>
   <details>
   <summary><h3>D. Aplikasi tak tergantikan HSS pada era karbida</h3></summary>
@@ -283,7 +283,7 @@
   <summary><h3>E. Pelapisan PVD dan oksidasi uap pada perkakas HSS</h3></summary>
   <p><strong>Catatan:</strong> Meningkatkan umur HSS dengan lapisan tipis suhu rendah agar temper tidak rusak.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menjelaskan mengapa HSS hanya boleh dilapisi PVD ( kurang dari 500 °C), bukan CVD (~1.000 °C) [S-2].</p>
+  <h4>Tujuan</h4><p>Menjelaskan mengapa HSS hanya boleh dilapisi PVD (kurang dari 500 °C), bukan CVD (~1.000 °C) [S-2].</p>
   <h4>Poin bahasan</h4><p>Suhu deposisi CVD (~900–1.050 °C) akan merusak/melunakkan struktur temper HSS (~550 °C). Proses PVD (TiN, TiCN, TiAlN) berjalan di 200–500 °C sehingga kekerasan inti HSS tetap utuh.</p>
   <h4>Definisi &amp; notasi</h4><p>Steam oxide (black oxide) = lapisan tipis Fe₃O₄ pencegah adhesi geram pada bor HSS.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi peningkatan: pelapisan TiN emas (kekerasan ~2.300 HV, tebal 2–4 µm) mengurangi gesekan dan kerap memperpanjang umur bor/tap HSS 2–3× lipat dibanding uncoated.</p>
@@ -313,7 +313,7 @@
   <summary><h3>B. Ukuran butir WC: kasar, sedang, halus, hingga submikron</h3></summary>
   <p><strong>Catatan:</strong> Menjelaskan terobosan butir ultra-halus yang menaikkan kekerasan sekaligus ketangguhan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membedakan kode ISO 513 HW (≥1 µm) dan HF ( kurang dari 1 µm) beserta dampaknya pada kekuatan tepi potong [S-2][S-3].</p>
+  <h4>Tujuan</h4><p>Membedakan kode ISO 513 HW (≥1 µm) dan HF (kurang dari 1 µm) beserta dampaknya pada kekuatan tepi potong [S-2][S-3].</p>
   <h4>Poin bahasan</h4><p>Ukuran butir: kasar (3–6 µm), sedang (1–3 µm), halus/submikron (0,5–0,8 µm), ultra-halus (0,2–0,5 µm). Hukum Hall-Petch: memperkecil butir WC pada % Co tetap secara simultan meningkatkan kekerasan dan ketahanan retak [S-2].</p>
   <h4>Definisi &amp; notasi</h4><p>d_WC = ukuran butir rata-rata WC (µm); HF = submikron/fine grain [S-3].</p>
   <h4>Rumus &amp; prosedur</h4><p>Penerapan praktis: karbida HF (submikron/ultra-halus) wajib dipakai untuk end mill solid bertepi tajam, bor mikro, serta pemesinan aluminium (N) dan titanium (S) yang membutuhkan tepi tajam tanpa rompal.</p>
@@ -385,7 +385,7 @@
   <h4>Tujuan</h4><p>Membedakan rancangan khas grade HC untuk grup P, M, dan K [S-4][S-5].</p>
   <h4>Poin bahasan</h4><p>HC–P: substrat gradien + CVD tebal (TiCN + Al₂O₃) tahan kawah. HC–M: substrat lebih tangguh + PVD tajam/CVD sedang tahan takik dan adhesi. HC–K: substrat keras tahan abrasi + CVD Al₂O₃ tebal kering.</p>
   <h4>Definisi &amp; notasi</h4><p>TiCN = titanium karbonitrida; Al₂O₃ = aluminium oksida.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa profil beban: pemotongan kontinu panas tinggi → CVD tebal; pemotongan tajam/frais intermiten → PVD tipis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur audit gradien substrat dan pemilihan ketebalan zona diperkaya kobalt: (1) identifikasi jenis operasi (pembubutan kontinu vs pemotongan terputus/frais); (2) verifikasi keberadaan lapisan permukaan kaya Co (umumnya 15–30 µm bebas fasa gamma) pada lembar data teknis grade [S-4]; (3) cocokkan kekerasan tepi potong terhadap ketangguhan inti untuk mencegah retak menjalar; (4) validasi lewat uji potong singkat 5 menit sambil memeriksa tanda chipping tepi [S-2][S-4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Insert HC–K10 untuk besi tuang memakai lapisan Al₂O₃ tebal di atas substrat rendah Co tanpa gradien lunak untuk melawan abrasi grafit kering pada suhu tinggi [S-4]. Latihan: Mengapa insert HC–M untuk baja tahan karat lebih sering memakai pelapis PVD dibanding HC–P? (jawaban: PVD menjaga tepi potong lebih tajam untuk menekan work hardening dan adhesi).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan parameter spesifik per grup dirujuk ke Buku 75 Bab 12.</p>
   <h4>Keterkaitan</h4><p>Mempermudah pembaca memilih kombinasi substrat-pelapis di Bab 14.</p>
@@ -395,13 +395,13 @@
   <summary><h3>C. Ketebalan lapisan CVD vs PVD dan efeknya pada ketajaman tepi</h3></summary>
   <p><strong>Catatan:</strong> Memahami alasan praktis di balik perbedaan angka mikron lapisan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Membandingkan rentang ketebalan khas lapisan PVD (1–5 µm) dan CVD (5–20 µm) terhadap radius tepi r_n [S-2][S-4].</p>
-  <h4>Poin bahasan</h4><p>Lapisan CVD tebal memberi perisai termal-kimia unggul tetapi cenderung sedikit menumpulkan tepi dan menyimpan tegangan tarik residual; lapisan PVD tipis menyimpan tegangan tekan yang mencegah retak mikro pada frais.</p>
+  <h4>Tujuan</h4><p>Menentukan pilihan ketebalan lapisan CVD (6–20 µm) versus PVD (1–5 µm) berdasarkan tuntutan ketajaman radius tepi potong (<em>r<sub>n</sub></em>) dan batas keausan kawah [S-2][S-4].</p>
+  <h4>Poin bahasan</h4><p>Rentang ketebalan lapisan CVD tebal vs PVD tipis; efek ketebalan lapisan terhadap pembulatan tepi potong efektif (<em>r<sub>n</sub></em>); pemilihan ketebalan untuk finishing tajam vs roughing berat; merujuk ke Bab 8.A–8.B untuk mekanisme tegangan sisa tarik/tekan [S-2][S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>t_coat = ketebalan lapisan (µm); r_n = radius pengasahan tepi mikro (µm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan cepat: butuh umur aus maksimal pada pembubutan kontinu baja/besi tuang → CVD (8–18 µm). Butuh tepi tajam & tahan kejut pada frais/stainless/superalloy → PVD (2–4 µm).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Insert bubut finishing stainless 316L dengan PVD setebal 2,5 µm menjaga tepi lebih tajam daripada insert CVD 14 µm sehingga menekan gaya potong dan pembentukan kulit kerja keras [S-4]. Latihan: Mana yang menyimpan tegangan sisa tekan yang menguntungkan bagi ketahanan patah tepi frais: PVD atau CVD? (jawaban: PVD).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: insert finishing baja lunak dengan tuntutan ketajaman tinggi (<em>r<sub>n</sub></em> ≤ 15 µm) memakai PVD tipis 2–3 µm agar radius tepi tidak membesar, sedangkan roughing baja karbon memilih CVD tebal 12–16 µm untuk ketahanan kawah [S-4]. Latihan: tentukan ketebalan lapisan paling sesuai jika target ketebalan geram minimum <em>h<sub>ex</sub></em> = 0,03 mm.</p>
   <h4>Batas Cakupan</h4><p>Rincian reaktor deposisi dibahas tuntas pada Bab 8.</p>
-  <h4>Keterkaitan</h4><p>Menyambung langsung ke pemilihan proses preparasi tepi di Subbab 6.D.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: Subbab 6.B; mekanisme deposisi dan tegangan sisa CVD/PVD dibahas khusus pada Bab 8.A–8.B.</p>
   <h4>Kesalahan umum</h4><p>Beranggapan lapisan makin tebal selalu makin baik untuk semua operasi termasuk frais halus.</p>
   </details>
   <details>
@@ -547,12 +547,12 @@
   <p><strong>Catatan:</strong> Mengamati inovasi lapisan berstruktur puluhan lapis tipis dan pelapis intan CVD.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan manfaat struktur multi-layer/nano-layer serta pelapis DLC/CVD-diamond untuk non-ferro abrasif [S-2].</p>
-  <h4>Poin bahasan</h4><p>Pergantian lapisan tipis berskala nanometer (mis. TiN/AlN bergantian) menghentikan perambatan retak mikro dan menahan gesekan. DLC (Diamond-Like Carbon) dan CVD diamond murni sangat unggul memotong aluminium tinggi Si dan CFRP.</p>
+  <h4>Poin bahasan</h4><p>Struktur nano-layer bergantian (misal TiAlN/AlCrN) untuk menghambat perambatan retak mikro; pelapisan licin bebas logam pengikat (DLC/ZrN/TiB<sub>2</sub>) guna menekan built-up edge (BUE) pada aluminium; larangan pemakaian pelapis berlian CVD pada logam ferro dirujuk silang ke Bab 12.C [S-2][S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>DLC = Diamond-Like Carbon; CFRP = Carbon Fiber Reinforced Polymer.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kaidah keselamatan kimia: dilarang memakai pelapis DLC atau intan CVD untuk memotong baja/besi karena karbon bereaksi/larut cepat pada suhu tinggi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Mengebor lembaran komposit serat karbon (CFRP) dirgantara dengan mata bor karbida berlapis intan CVD tipis mampu meningkatkan umur bor 5–10× melawan serat karbon yang sangat abrasif [S-2]. Latihan: Mengapa pelapis CVD diamond tidak boleh dipakai untuk frais baja paduan? (jawaban: reaksi kimia difusi karbon ke dalam besi pada suhu potong tinggi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan struktur pelapisan tunggal TiN (3 µm) terhadap nano-layer TiAlN/AlCrN (40+ lapisan @50 nm) yang membelokkan arah retak di batas antarmuka sehingga umur pahat meningkat pada pemesinan kering. Latihan: bandingkan keunggulan lapisan DLC tipis (1–2 µm) terhadap CVD-diamond tebal (8–12 µm) untuk pemesinan pelat CFRP.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas peralatan plasma deposisi DLC.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pengantar konseptual menuju material PCD padat pada Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 8.B; rincian larangan afinitas kimia karbon-besi pada PCD dan berlian dibahas tuntas di Bab 12.C.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan bor berlapis diamond mahal untuk baja lunak.</p>
   </details>
   <details>
@@ -562,7 +562,7 @@
   <h4>Tujuan</h4><p>Menjelaskan bagaimana wet-blasting/micro-blasting pasca-CVD menghaluskan permukaan dan memperpanjang umur frais [S-2].</p>
   <h4>Poin bahasan</h4><p>Tetesan mikro (droplets) pada PVD atau tegangan tarik pada CVD dihaluskan menggunakan semburan partikel abrasif halus (alumina/SiC) sehingga gesekan geram berkurang dan risiko retak berkurang drastis.</p>
   <h4>Definisi &amp; notasi</h4><p>Post-treatment = perlakuan permukaan mekanis setelah reaktor pelapisan selesai.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek visual: permukaan rake yang licin mengilap mengurangi hambatan aliran geram dan risiko BUE awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur verifikasi efektivitas lapisan atas anti-gesek pada benda uji: (1) pastikan nilai kekasaran permukaan bidang garuk (<em>R<sub>a</sub></em> ≤ 0,2 µm) sebelum dipakai [S-4]; (2) jalankan pemotongan referensi tanpa mengubah parameter <em>v<sub>c</sub></em> dan <em>f<sub>z</sub></em>; (3) periksa mikroskop saku 20× setiap 5 menit untuk mendeteksi awal BUE atau pengelupasan lapisan atas; (4) hentikan uji dan evaluasi ulang pilihan pelumasan atau sudut garuk bila penumpukan material mulai tampak [S-2][S-4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Insert CVD Al₂O₃ yang diberi micro-blasting pasca-pelapisan pada zona rake dapat mengurangi tegangan tarik lapisan terluar dan mencegah pengelupasan saat dipakai membubut baja tahan karat. Latihan: Sebutkan dua manfaat menghaluskan permukaan lapisan setelah proses deposisi (jawaban: menurunkan gesekan geram dan meredam tegangan tarik/mikro-droplet).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 8 sebelum masuk ke keluarga material non-logam keras: Keramik (Bab 9).</p>
   <h4>Keterkaitan</h4><p>Melengkapi siklus hidup manufaktur insert dari Bab 5.D hingga siap pakai.</p>
@@ -629,10 +629,10 @@
   <p><strong>Catatan:</strong> Mengelola risiko serpihan pecah panas dan suhu ekstrem saat memotong pada 300–800 m/min.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun checklist 4 syarat sebelum menekan Cycle Start dengan insert keramik [S-2][S-4].</p>
-  <h4>Poin bahasan</h4><p>Checklist: (1) pastikan pintu interlock mesin CNC tertutup rapat (geram membara & serpihan keras); (2) pastikan daya motor & rpm mencukupi kecepatan tinggi; (3) pastikan alas/shim insert bersih dari serpihan; (4) terapkan strategi masuk melengkung (roll-in) dan hindari dwell.</p>
+  <h4>Poin bahasan</h4><p>Strategi masuk potong melingkar (roll-in entry) untuk mencegah beban kejut tepi keramik; pencegahan diam sesaat (dwell) yang memicu retak termal lokal; penutupan rapat kabin pengaman mesin terhadap geram membara dan serpihan insert pecah; prosedur pemeriksaan kerataan shim dirujuk ke Bab 15.B [S-2][S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>Roll-in entry = jalur masuk busur halus untuk menghindari benturan frontal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bila keramik tetap rompal berulang: periksa apakah getaran spindel/cekam ada, perbesar T-land, atau beralih ke cBN/karbida tangguh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebelum memakai keramik CR pada Inconel, operator membersihkan dudukan shim karbida dari serbuk besi 0,05 mm; kelalaian kecil ini sudah cukup menimbulkan tegangan lentur yang membelah insert keramik seketika. Latihan: Sebutkan dua bahaya K3 khas pemotongan keramik berkecepatan sangat tinggi (jawaban: geram membara berisiko kebakaran/luka bakar dan lontaran serpihan keramik tajam).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur operasi aman insert keramik: (1) pastikan lintasan CAM memakai roll-in melengkung tanpa tabrakan tegak lurus; (2) nonaktifkan perintah dwell (G04) di zona pemotongan aktif; (3) pastikan pintu pelindung polikarbonat terkunci rapat sebelum putaran spindel tinggi; (4) lakukan pengamatan suara potong selama 1 menit pertama dan segera hentikan bila muncul nada berderit kasar [S-2][S-4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: roughing paduan Inconel dengan keramik SiAlON pada <em>v<sub>c</sub></em> = 250 m/menit dioperasikan dengan lintasan roll-in 0,5×<em>D<sub>c</sub></em> dan jendela pengaman tertutup penuh karena geram terlontar membara. Latihan: identifikasi bahaya memprogram berhenti sementara di tengah dinding aktif dengan pahat keramik masih menempel.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 9 sebelum mengkaji keramik silikon nitrida & SiAlON pada Bab 10.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sifat kerapuhan intrinsik Bab 1 dengan disiplin operasi CNC.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan keramik dengan pintu kabin mesin terbuka sedikit untuk melihat percikan.</p>
@@ -767,7 +767,7 @@
   <p><strong>Catatan:</strong> Menilai kapan pembubutan baja keras dapat menggantikan mesin gerinda sepenuhnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan keunggulan fleksibilitas, waktu siklus, dan keterbatasan R_a antara hard turning cBN dan gerinda [S-2][S-4].</p>
-  <h4>Poin bahasan</h4><p>Hard turning mampu menyelesaikan beberapa profil (diameter luar, muka, tirus, alur) dalam satu kali cekam (single setup), bebas lumpur gerinda (kering), dan memotong lebih cepat; gerinda tetap unggul untuk toleransi super ketat ( kurang dari IT5) dan R_a kurang dari 0,2 µm.</p>
+  <h4>Poin bahasan</h4><p>Hard turning mampu menyelesaikan beberapa profil (diameter luar, muka, tirus, alur) dalam satu kali cekam (single setup), bebas lumpur gerinda (kering), dan memotong lebih cepat; gerinda tetap unggul untuk toleransi super ketat (kurang dari IT5) dan R_a kurang dari 0,2 µm.</p>
   <h4>Definisi &amp; notasi</h4><p>IT = International Tolerance grade; single-setup = penyelesaian multi-fitur dalam satu pencekaman.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kriteria keputusan: bila toleransi ≥ ±0,005–0,010 mm dan R_a ≥ 0,4 µm dengan banyak fitur profil → evaluasi hard turning cBN. Bila R_a ≤ 0,2 µm bebas jejak spiral → pilih gerinda.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Poros transmisi 58 HRC memiliki 3 bahu diameter dan 1 alur muka. Hard turning cBN menyelesaikannya dalam 1 cekam (45 detik) tanpa coolant, memangkas waktu setup dan biaya limbah dibanding 2 operasi gerinda terpisah [S-4]. Latihan: Sebutkan satu alasan teknis mengapa mesin gerinda belum sepenuhnya digantikan hard turning cBN (jawaban: kebutuhan kekasaran ekstrem R_a di bawah 0,2 µm atau permukaan bebas ulir mikro untuk seal kecepatan tinggi).</p>
@@ -810,7 +810,7 @@
   <p><strong>Catatan:</strong> Mengukur lonjakan efisiensi PCD pada material non-ferro abrasif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan keunggulan umur pakai dan kecepatan potong PCD dibanding karbida WC pada paduan Al-Si dan CFRP [S-4].</p>
-  <h4>Poin bahasan</h4><p>Pada aluminium cor otomotif tinggi silikon ( lebih dari 12% Si) dan serat karbon/kaca (CFRP/GFRP), partikel keras segera menumpulkan karbida; PCD bertahan 10–50× lebih lama dengan gaya potong rendah dan tanpa BUE [S-4].</p>
+  <h4>Poin bahasan</h4><p>Pada aluminium cor otomotif tinggi silikon (lebih dari 12% Si) dan serat karbon/kaca (CFRP/GFRP), partikel keras segera menumpulkan karbida; PCD bertahan 10–50× lebih lama dengan gaya potong rendah dan tanpa BUE [S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>Al-Si = paduan aluminium-silikon cor; CFRP = komposit serat karbon.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi kelayakan: walaupun harga insert PCD 5–15× insert karbida, biaya per lubang/komponen turun drastis karena waktu ganti pahat hampir hilang pada produksi massal.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengeboran lubang presisi rumah transmisi Al-Si 12% dengan bor karbida bertahan ~500 lubang, sedangkan bor berujung PCD sanggup mencapai 15.000+ lubang (30× lebih lama!) dengan toleransi diameter stabil [S-4]. Latihan: Sebutkan dua contoh material non-logam yang sangat cocok dipotong memakai PCD (jawaban: komposit CFRP/GFRP dan grafit/keramik hijau belum sinter).</p>
@@ -836,10 +836,10 @@
   <p><strong>Catatan:</strong> Menjaga suhu tepi potong di bawah batas grafitisasi dan keamanan operator.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan strategi pendinginan (emulsi/MQL) untuk aluminium dan ekstraksi vakum untuk CFRP/grafit.</p>
-  <h4>Poin bahasan</h4><p>Pada aluminium, coolant emulsi atau MQL melumasi alur dan membilas geram agar tidak menempel. Pada komposit CFRP atau grafit kering, wajib memakai sistem penyedot debu HEPA untuk K3 paru-paru dan mencegah korsleting mesin CNC [S-3].</p>
+  <h4>Poin bahasan</h4><p>Perbedaan kebutuhan pendinginan pada PCD: pemesinan kering dengan penyedot debu vakum HEPA khusus untuk CFRP/grafit yang bersifat abrasif dan menghasilkan debu halus (pedoman K3 pemesinan komposit dan rekomendasi pemasok alat) [S-4]; penggunaan emulsi/MQL untuk paduan aluminium silikon tinggi agar geram tidak lengket [S-2][S-4].</p>
   <h4>Definisi &amp; notasi</h4><p>HEPA = High-Efficiency Particulate Air filter.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan juga kecepatan potong aluminium tidak membakar pengikat kobalt PCD jika pendinginan terputus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Ruang mesin CNC yang memotong grafit elektroda dengan PCD dilengkapi selang vakum kering berfilter HEPA karena debu grafit bersifat konduktif dan dapat merusak papan sirkuit drive motor. Latihan: Mengapa coolant cair biasanya dihindari saat mengebor komposit CFRP dengan PCD? (jawaban: kelembapan terserap ke serat dan menciptakan lumpur karbon abrasif yang sulit dibersihkan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur pemilihan pendinginan untuk pemesinan PCD: (1) identifikasi apakah benda kerja berupa komposit/grafit (berdebu konduktif/abrasif) atau paduan aluminium-silikon (berpotensi BUE); (2) untuk CFRP dan grafit, wajibkan pemesinan kering dengan ekstraksi vakum lokal berfilter HEPA tepat di titik potong [S-4]; (3) untuk aluminium-silikon, terapkan emulsi atau MQL guna menjaga suhu tepi dan evakuasi geram; (4) periksa filter dan jalur hisap sebelum memulai setiap shift kerja [S-2][S-4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pengeboran dan trimming panel CFRP menggunakan pahat PCD dijalankan kering disertai tudung hisap vakum HEPA di dekat spindel agar serat karbon tidak merusak bantalan mesin maupun saluran napas operator [S-4]. Latihan: tentukan metode pendinginan tepat untuk pembubutan piston Al-18%Si.</p>
   <h4>Batas Cakupan</h4><p>Bukan panduan standar instalasi HVAC pabrik.</p>
   <h4>Keterkaitan</h4><p>Melengkapi aspek K3 lintas material pada Buku 75 Bab 11.D.</p>
   <h4>Kesalahan umum</h4><p>Memotong CFRP kering memakai PCD tanpa ekstraktor debu sehingga debu serat halus memenuhi bengkel.</p>
@@ -892,7 +892,7 @@
   <p><strong>Catatan:</strong> Memilih di antara karbida dipoles, DLC, dan PCD berdasarkan kadar silikon.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memutuskan kapan karbida tajam HF cukup dan kapan PCD wajib digunakan [S-4].</p>
-  <h4>Poin bahasan</h4><p>Al tempa lunak (6061, 7075) batch kecil–sedang → karbida submikron HF tidak bersalut dipoles. Al-Si cor abrasif ( lebih dari 7–12% Si) atau produksi massal → PCD (DP–N01–N10) atau CVD diamond.</p>
+  <h4>Poin bahasan</h4><p>Al tempa lunak (6061, 7075) batch kecil–sedang → karbida submikron HF tidak bersalut dipoles. Al-Si cor abrasif (lebih dari 7–12% Si) atau produksi massal → PCD (DP–N01–N10) atau CVD diamond.</p>
   <h4>Definisi &amp; notasi</h4><p>wt.% Si = kadar silikon dalam paduan aluminium cor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambang praktis industri: di bawah ~7% Si (volume sedang) → HF/DLC ekonomis; di atas 12% Si (hipereutektik, abrasif tinggi) → PCD hampir selalu lebih murah per komponen.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pemesinan blok silinder Al-Si 17%, karbida polos tumpul setelah 20 buah, sedangkan PCD sanggup bertahan lebih dari 800 buah sambil menjaga kilap dinding [S-4]. Latihan: Kelompok warna ISO apa yang menandai seluruh insert untuk aluminium dan plastik? (jawaban: Hijau — ISO N).</p>
@@ -964,7 +964,7 @@
   <h4>Poin bahasan</h4><p>Indikator: (1) BUE dan finishing kusam kronis pada baja lunak → cermet; (2) waktu siklus besi tuang/Inconel terhambat v_c rendah pada mesin kaku → Si₃N₄/SiAlON/CR; (3) kekerasan lebih dari 50–55 HRC → CM/cBN; (4) abrasi ekstrem non-ferro lebih dari 12% Si → PCD.</p>
   <h4>Definisi &amp; notasi</h4><p>Upgrade material = kenaikan kelas dari HSS → HC → HT/keramik/cBN/PCD.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan kondisi prasyarat terpenuhi (daya mesin, rpm, kekakuan cekam) sebelum menaikkan kelas material pahat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika mesin frais besi tuang hanya berputar 800 rpm (v_c maks 200 m/min), menaikkan kelas dari karbida ke Si₃N₄ tidak memberi manfaat karena mesin tidak sanggup mencapai jendela kecepatan keramik ( lebih dari 450 m/min). Latihan: Sebutkan satu prasyarat mesin wajib sebelum naik kelas ke keramik Si₃N₄/CR (jawaban: kecepatan spindel dan daya motor memadai serta kekakuan tinggi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika mesin frais besi tuang hanya berputar 800 rpm (v_c maks 200 m/min), menaikkan kelas dari karbida ke Si₃N₄ tidak memberi manfaat karena mesin tidak sanggup mencapai jendela kecepatan keramik (lebih dari 450 m/min). Latihan: Sebutkan satu prasyarat mesin wajib sebelum naik kelas ke keramik Si₃N₄/CR (jawaban: kecepatan spindel dan daya motor memadai serta kekakuan tinggi).</p>
   <h4>Batas Cakupan</h4><p>Analisis ekonomi BEQ dibahas rinci pada Buku 75 Bab 15.C.</p>
   <h4>Keterkaitan</h4><p>Menyambung langsung ke Bab 15 tentang kompatibilitas mesin.</p>
   <h4>Kesalahan umum</h4><p>Menaikkan kelas material ke keramik/cBN pada mesin tua longgar dengan harapan semua masalah otomatis hilang.</p>
@@ -987,7 +987,7 @@
   <p><strong>Catatan:</strong> Membangun memori teknis internal agar bengkel tidak mengulang uji coba gagal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang format pencatatan ringkas hasil pengujian perbandingan grade insert.</p>
-  <h4>Poin bahasan</h4><p>Kolom inti: tanggal, kode material & HB, operasi, kode insert ISO 1832 + ISO 513, parameter (v_c, f, a_p), mode keausan dominan 10×, umur (pcs/edge), dan catatan keputusan [S-4].</p>
+  <h4>Poin bahasan</h4><p>Kolom inti: tanggal, kode material & HB, operasi, kode insert ISO 1832 + ISO 513, parameter (v_c, f, a_p), mode keausan dominan 10×, umur (pcs/edge), dan catatan keputusan [S-7].</p>
   <h4>Definisi &amp; notasi</h4><p>Trial log = buku catatan pengujian grade alat potong.</p>
   <h4>Rumus &amp; prosedur</h4><p>Simpan foto makro tepi insert aus (10×) untuk setiap uji gagal agar dapat dibandingkan cepat saat mengganti lot material atau vendor.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Berkat kartu uji lama, programmer baru langsung mengetahui bahwa grade keramik X pernah gagal patah pada benda kerja tipis tertentu sehingga menghemat biaya dan waktu uji ulang. Latihan: Sebutkan 3 data wajib pada kartu riwayat uji grade (jawaban: kekerasan benda kerja, kode lengkap insert + pelapis, dan modus keausan dominan).</p>
@@ -1004,7 +1004,7 @@
   <p><strong>Catatan:</strong> Memastikan infrastruktur bengkel sanggup mengeluarkan potensi material pahat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kebutuhan rpm dan kekakuan mesin bagi HSS, karbida, keramik, cBN, dan PCD [S-1][S-2].</p>
-  <h4>Poin bahasan</h4><p>HSS butuh torsi tinggi rpm rendah; karbida butuh keseimbangan daya/kekakuan; keramik & PCD butuh rpm sangat tinggi dan daya besar; cBN butuh presisi runout spindel ultra-rendah ( kurang dari 5 µm).</p>
+  <h4>Poin bahasan</h4><p>HSS butuh torsi tinggi rpm rendah; karbida butuh keseimbangan daya/kekakuan; keramik & PCD butuh rpm sangat tinggi dan daya besar; cBN butuh presisi runout spindel ultra-rendah (kurang dari 5 µm).</p>
   <h4>Definisi &amp; notasi</h4><p>TIR = Total Indicator Runout (mm/µm).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji cepat kecocokan: hitung rpm yang diperlukan untuk v_c minimum material pahat (mis. Si₃N₄ 450 m/min) pada diameter benda kerja Anda sebelum membeli insert.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memakai PCD Ø8 mm pada mesin yang spindelnya maksimal 4.000 rpm hanya memberi v_c = (π×8×4.000)/1000 ≈ 100 m/min — jauh di bawah zona produktif aluminium 400–1.000 m/min [S-4]. Latihan: Berapa rpm yang dibutuhkan agar end mill PCD Ø10 mm mencapai v_c = 600 m/min? (jawaban: ≈ 19.099 rpm).</p>
@@ -1032,7 +1032,7 @@
   <h4>Tujuan</h4><p>Menetapkan matriks pendinginan aman (kering, MQL, flood) untuk HSS, karbida, cermet, keramik, cBN, dan PCD [S-2][S-4].</p>
   <h4>Poin bahasan</h4><p>HSS: flood wajib (cegah temper hilang). Karbida bubut: flood/HPC; frais baja: kering/udara. Cermet: kering atau flood stabil. Al₂O₃/CM/Si₃N₄: kering penuh. CR (SiCw): boleh flood penuh! cBN finishing: kering penuh. PCD Al: flood/MQL; CFRP: kering + vakum.</p>
   <h4>Definisi &amp; notasi</h4><p>Thermal shock = pemicu retak utama jika salah pilih coolant pada keramik/cermet/cBN.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hafalkan pengecualian utama: hanya keramik whisker (CR) yang memang dirancang aman menerima flood coolant pada Inconel [S-4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur inspeksi kegagalan dan penguncian parameter pasca-retak: (1) hentikan siklus dengan aman dan bersihkan insert menggunakan udara bertekanan rendah; (2) amati tepi potong dengan lup 20×–40× untuk mengklasifikasikan mode keausan dominan (aus sisi, kawah, BUE, retak sisir, atau chipping) [S-4]; (3) bandingkan pola tersebut dengan matriks koreksi (turunkan <em>v<sub>c</sub></em> untuk aus cepat/kawah, naikkan ketangguhan grade untuk chipping); (4) catat perubahan tunggal pada kartu riwayat pahat sebelum melanjutkan uji ulang [S-2][S-4].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada satu mesin CNC multi-palet yang berganti dari bor HSS (wajib flood) ke frais keramik Si₃N₄ (wajib kering), program NC harus memuat perintah M09 dan tiupan udara singkat sebelum insert keramik menyentuh benda kerja. Latihan: Sebutkan satu jenis keramik yang aman dan lazim memakai flood coolant (jawaban: keramik diperkuat whisker SiCw / kode CR).</p>
   <h4>Batas Cakupan</h4><p>Pengelolaan tangki emulsi dan refraktometer dirujuk ke Buku 75 Bab 10–11.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan sifat konduktivitas termal Bab 1.D ke operasi nyata.</p>
@@ -1043,7 +1043,7 @@
   <p><strong>Catatan:</strong> Memilih arsitektur konstruksi pahat berdasarkan diameter dan presisi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan kelebihan dan batas ekonomis konstruksi solid, brazed, dan clamped indexable [S-1].</p>
-  <h4>Poin bahasan</h4><p>Solid carbide/HSS dominan di diameter kecil ( kurang dari 12–16 mm) karena ruang baut tidak cukup; indexable clamped unggul di diameter sedang–besar (biaya ganti cepat, badan baja tahan lama); brazed/tipped dipakai untuk cBN/PCD atau geometri khusus sempit.</p>
+  <h4>Poin bahasan</h4><p>Solid carbide/HSS dominan di diameter kecil (kurang dari 12–16 mm) karena ruang baut tidak cukup; indexable clamped unggul di diameter sedang–besar (biaya ganti cepat, badan baja tahan lama); brazed/tipped dipakai untuk cBN/PCD atau geometri khusus sempit.</p>
   <h4>Definisi &amp; notasi</h4><p>Solid tool = satu batang penuh material potong; Indexable = badan baja dengan insert lepas-pasang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pertimbangan ukuran: saat D meningkat melampaui ~16–20 mm, biaya satu batang solid karbida melambung sehingga konstruksi insert indexable jauh lebih hemat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: End mill Ø6 mm hampir selalu berupa karbida solid 4-flute karena tidak muat dipasang baut insert, sedangkan frais muka Ø63 mm jauh lebih murah memakai 5–6 insert indexable yang diganti saat aus. Latihan: Mengapa tip cBN umumnya di-braze pada insert karbida? (jawaban: untuk menekan biaya material superkeras sekaligus memanfaatkan ketangguhan badan karbida).</p>
@@ -1194,9 +1194,9 @@
   <p><strong>Catatan:</strong> Memberi panduan operasional praktis bagi kepala bengkel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun SOP pemilahan empat wadah terpisah untuk skrap perkakas bekas.</p>
-  <h4>Poin bahasan</h4><p>Wadah 1: Karbida solid & insert WC–Co (nilai jual tinggi). Wadah 2: HSS & baja perkakas. Wadah 3: Insert cBN/PCD (program khusus re-tip/daur ulang). Wadah 4: Keramik rusak (non-daur ulang WC) [S-4].</p>
+  <h4>Poin bahasan</h4><p>Wadah 1: Karbida solid & insert WC–Co (nilai jual tinggi). Wadah 2: HSS & baja perkakas. Wadah 3: Insert cBN/PCD (program khusus re-tip/daur ulang). Wadah 4: Keramik rusak (non-daur ulang WC).</p>
   <h4>Definisi &amp; notasi</h4><p>Segregasi skrap = pemisahan limbah berdasarkan komposisi kimia.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Letakkan label warna dan gambar jelas di dekat mesin agar operator tidak mencampur insert ke wadah geram logam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur operasional pemilahan dan keselamatan limbah pahat di bengkel: (1) sediakan minimal tiga wadah logam tertutup berlabel jelas (karbida WC-Co, HSS/baja perkakas, dan limbah khusus keramik/PCD) [S-2]; (2) pisahkan insert retak/pecah memakai penjepit atau sarung tangan tahan sayat untuk mencegah luka tepi tajam; (3) tempatkan wadah jauh dari area percikan cairan pendingin agar nilai daur ulang kobalt/tungsten tetap tinggi; (4) timbang dan serahkan ke pengumpul limbah B3/daur ulang berizin sesuai jadwal bulanan [S-2].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pengelompokan 4 wadah rapi dengan penimbangan bulanan meningkatkan nilai pengembalian skrap karbida bengkel hingga hampir 100% tanpa potongan penalti kontaminasi keramik atau baja. Latihan: Mengapa insert keramik Al₂O₃ tidak boleh dimasukkan ke wadah daur ulang karbida? (jawaban: mengontaminasi proses peleburan/kimia WC dan menurunkan nilai beli skrap).</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 17 sebelum bab sintesis akhir dan transisi ke Buku 77 (Bab 18).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori material dengan tata kelola bengkel bersih.</p>
@@ -1246,17 +1246,17 @@
   <h4>Kesalahan umum</h4><p>Berharap satu insert super-mahal dapat menebus kesalahan strategi pemotongan alur penuh yang kasar.</p>
   </details>
   <details>
-  <summary><h3>D. Tabel pemetaan masalah cepat ke bahan bacaan lanjutan</h3></summary>
-  <p><strong>Catatan:</strong> Membantu pembaca menemukan solusi ketika kasus nyata melampaui lingkup buku ini.</p>
+  <summary><h3>D. Matriks troubleshooting terpadu lintas material pahat (HSS hingga PCD)</h3></summary>
+  <p><strong>Catatan:</strong> Menyintesis diagnosis cepat empat kegagalan klasik pemesinan ke tindakan koreksi berbasis kelas material ISO 513.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mengklasifikasikan pertanyaan lanjutan ke disiplin terkait (tribologi, metalurgi serbuk, kontrol CNC, HSM).</p>
-  <h4>Poin bahasan</h4><p>Pemetaan: parameter/Taylor/Gilbert → Buku 75; HSM/trochoidal/stability lobe → Buku 77; pemesinan non-konvensional (EDM/laser/waterjet) → cabang terpisah; metrologi GD&T & SPC → cabang mutu.</p>
-  <h4>Definisi &amp; notasi</h4><p>Klasifikasi lintas cabang Teknik Produksi dan Manufaktur.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan pemetaan ini untuk menghindari mencari jawaban desain lintasan dinamis di dalam buku pemilihan grade material.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Masalah penyimpangan dimensi karena ekspansi termal spindel saat putaran 20.000 rpm diarahkan ke pemesinan berkecepatan tinggi (Buku 77) dan kalibrasi mesin CNC. Latihan: Ke buku mana Anda merujuk bila ingin menghitung nilai optimum kecepatan biaya minimum Gilbert? (jawaban: Buku 75).</p>
-  <h4>Batas Cakupan</h4><p>Tidak memasukkan daftar pustaka eksternal di luar rujukan `[S-1]`–`[S-6]`.</p>
-  <h4>Keterkaitan</h4><p>Memperjelas batas cakupan antar-buku di dalam seri.</p>
-  <h4>Kesalahan umum</h4><p>Mencampuradukkan topik penggerindaan/EDM dalam diskusi insert bermata potong terdefinisi.</p>
+  <h4>Tujuan</h4><p>Mendiagnosis gejala kegagalan chatter, BUE, keausan kawah (crater), dan thermal shock serta memilih langkah koreksi lintas material pahat dari HSS hingga PCD [S-1][S-4].</p>
+  <h4>Poin bahasan</h4><p>Pemetaan gejala ke penyebab dominan; perbedaan tindakan koreksi antara HSS, karbida semen, keramik, CBN, dan PCD; hierarki koreksi (parameter potong terlebih dahulu sebelum mengganti grade lebih mahal) [S-2][S-4].</p>
+  <h4>Definisi &amp; notasi</h4><p><em>VB</em>: keausan tepi sisi (mm); <em>KT</em>: kedalaman kawah muka garuk (mm); <em>BUE</em>: penumpukan material benda kerja di ujung potong [S-1][S-4].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Alur diagnosis 4 langkah: (1) tentukan gejala utama (suara chatter, permukaan kasar akibat BUE, kawah panas di bidang rake, atau retak sisir tegak lurus tepi); (2) cek apakah material pahat cocok dengan kelompok ISO benda kerja [S-3]; (3) koreksi parameter operasi sesuai tabel (turunkan <em>v<sub>c</sub></em> atau perbaiki pendinginan); (4) hanya naikkan kelas grade ke lebih keras/tangguh bila langkah (2) dan (3) sudah optimal [S-4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kasus terpadu: (a) <em>BUE pada aluminium N</em> dengan karbida dilapisi TiAlN → ganti ke karbida polos dipoles/DLC atau PCD + MQL; (b) <em>retak sisir pada frais baja P</em> dengan banjir emulsi → hentikan emulsi dan beralih ke kering/udara tekan serta grade PVD [S-4]; (c) <em>chatter pada finishing baja keras H</em> → perpendek overhang terlebih dahulu sebelum mengganti CBN. Latihan: susun koreksi untuk keausan kawah cepat saat membubut baja paduan dengan karbida grade P25.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perhitungan ekonomis laju produksi biaya minimum (lihat Blueprint Buku 75.md) atau parameter trokoidal HSM (lihat Blueprint Buku 77.md).</p>
+  <h4>Keterkaitan</h4><p>Menyintesis aplikasi Bab 4–12 dan melengkapi penutup manajemen perkakas Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Langsung membeli insert CBN atau PCD mahal untuk mengatasi chatter yang sebenarnya disebabkan oleh penjepitan benda kerja kendur.</p>
   </details>
   <details>
   <summary><h3>E. Jembatan ke Buku 77: Pemesinan Berkecepatan Tinggi (HSM)</h3></summary>
@@ -1275,10 +1275,11 @@
 
 <h2>Daftar Pustaka dan Sumber Primer</h2>
 <ol>
-<li><strong>[S-1]</strong> Groover, M. P. (2020). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (ed. ke-7). Hoboken, NJ: John Wiley &amp; Sons. (Dasar klasifikasi material pahat, kekerasan panas, ketangguhan retak, HSS, karbida semen, keramik, CBN, dan PCD).</li>
+<li><strong>[S-1]</strong> Groover, M. P. (2020). <em>Fundamentals of Modern Manufacturing: Materials, Processes, and Systems</em> (ed. ke-7). Hoboken, NJ: John Wiley &amp; Sons. (Dasar klasifikasi material pahat, indeks machinability AISI B1112, kekerasan panas, ketangguhan retak, HSS, karbida semen, keramik, CBN, dan PCD).</li>
 <li><strong>[S-2]</strong> Kalpakjian, S., &amp; Schmid, S. R. (2020). <em>Manufacturing Engineering and Technology</em> (ed. ke-8). Pearson. (Metalurgi bubuk karbida WC-Co, pelapisan CVD/PVD, sifat fisik-termal material pahat, dan panduan aplikasi per material benda kerja).</li>
 <li><strong>[S-3]</strong> ISO. (2012). <em>ISO 513:2012(E) — Classification and application of hard cutting materials for metal removal with defined cutting edges — Designation of the main groups and groups of application</em>. Jenewa: International Organization for Standardization. Diakses dari <a href="https://cdn.standards.iteh.ai/samples/59932/d271ad516f744c8ca6782f6b4772bf87/ISO-513-2012.pdf">https://cdn.standards.iteh.ai/samples/59932/d271ad516f744c8ca6782f6b4772bf87/ISO-513-2012.pdf</a>.</li>
 <li><strong>[S-4]</strong> Sandvik Coromant. (t.t.). <em>Cutting tool materials</em>. Knowledge Base — Materials. Diakses dari <a href="https://www.sandvik.coromant.com/en-gb/knowledge/materials/cutting-tool-materials">https://www.sandvik.coromant.com/en-gb/knowledge/materials/cutting-tool-materials</a>.</li>
-<li><strong>[S-5]</strong> CuttingToolsAI. (t.t.). <em>ISO 513 Material Groups Chart</em>. Diakses dari <a href="https://cuttingtoolsai.eu/material/">https://cuttingtoolsai.eu/material/</a>.</li>
-<li><strong>[S-6]</strong> Machally. (2026). <em>ISO 513 Material Groups Explained</em>. Diakses dari <a href="https://machally.com/us/blog/iso-513-material-groups-explained/">https://machally.com/us/blog/iso-513-material-groups-explained/</a>.</li>
+<li><strong>[S-5]</strong> CuttingToolsAI. (t.t.). <em>ISO 513 Material Groups Chart</em> (referensi sekunder pelengkap visual). Diakses dari <a href="https://cuttingtoolsai.eu/material/">https://cuttingtoolsai.eu/material/</a>.</li>
+<li><strong>[S-6]</strong> Machally. (2026). <em>ISO 513 Material Groups Explained</em> (referensi sekunder pelengkap kontekstual). Diakses dari <a href="https://machally.com/us/blog/iso-513-material-groups-explained/">https://machally.com/us/blog/iso-513-material-groups-explained/</a>.</li>
+<li><strong>[S-7]</strong> ISO. (2017). <em>ISO 1832:2017(E) — Indexable inserts for cutting tools — Designation</em> (ed. ke-6). Jenewa: International Organization for Standardization. Diakses dari <a href="https://cdn.standards.iteh.ai/samples/69202/2c2fc914eec64de0a093ca7175749223/ISO-1832-2017.pdf">https://cdn.standards.iteh.ai/samples/69202/2c2fc914eec64de0a093ca7175749223/ISO-1832-2017.pdf</a>.</li>
 </ol>
