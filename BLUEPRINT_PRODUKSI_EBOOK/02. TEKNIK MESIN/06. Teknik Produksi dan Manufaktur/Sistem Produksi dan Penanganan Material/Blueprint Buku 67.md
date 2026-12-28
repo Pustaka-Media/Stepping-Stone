@@ -16,6 +16,8 @@
   <li><a href="https://www.spanset.com/id-en/section/blog/lifting/how-to-calculate-sling-angle">ASME B30.9 Sling Angle Factors — SpanSet</a></li>
   <li><a href="https://veltrixairindustries.com/news/overhead-crane-load-test-procedure/">Overhead Crane Load Test Procedure (OSHA 1910.179 &amp; ASME B30.2-2005) — Veltrixair</a></li>
   <li><a href="https://www.summithandling.com/resources/derate-calculator/">Forklift Derate Calculator — Summit Handling Systems</a></li>
+  <li><a href="https://www.3psafetycranetraining.com/blog/sling-angle-math-worked-examples/">Sling Angle Math &amp; Worked Examples — 3P Safety (2026)</a></li>
+  <li><a href="https://roisafetyservices.com/osha-standard-1910-178/">OSHA Standard 1910.178 Compliance Guide — ROI Safety Services (2026)</a></li>
 </ul>
 
 <details>
@@ -339,7 +341,7 @@
   <h4>Definisi &amp; notasi</h4><p>m_aktual [kg], LC_aktual [mm], H_target [mm], margin aman [%].</p>
   <h4>Rumus &amp; prosedur</h4><p>Lulus bila m_aktual ≤ Q_der(LC_aktual, H_target) tanpa tanda roda belakang terangkat.</p>
   <h4>Contoh &amp; latihan</h4><p>Palet 1.400 kg (1.200×1.200 mm → LC = 600 mm) akan ditaruh di rak 4 m pada forklift Q_der = 1.600 kg; utilisasi kapasitas = 87,5% (lulus). Latihan: hitung utilisasi bila m_aktual = 1.700 kg (gagal).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk verifikasi cepat sebelum pengangkatan (lift check); perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Mencakup daftar cek 30 detik berbasis pelat kapasitas dan posisi mast; tidak menggantikan inspeksi harian mekanis atau pengujian stabilitas laboratorium pabrikan.</p>
   <h4>Keterkaitan</h4><p>Menutup bagian hitung kapasitas forklift sebelum masuk ke sistem penggerak Bab 5. Sumber: OSHA 29 CFR 1910.178(l) &amp; App A — penilaian stabilitas pra-angkat.</p>
   <h4>Kesalahan umum</h4><p>Menerima angka berat dari lisan pengirim tanpa memeriksa dokumen atau label kemasan.</p>
   </details>
@@ -442,7 +444,7 @@
   <h4>Poin bahasan</h4><ul><li>Saat berjalan, jaga garpu serendah mungkin (±100–150 mm) dengan mast sedikit miring ke belakang.</li><li>Jika pandangan depan terhalang beban tinggi, wajib berkendara mundur menghadap arah gerak.</li><li>Dilarang melintas di bawah garpu yang sedang terangkat.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Travel height 100–150 mm, sudut tilt belakang, jarak pandang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Terapkan 5 langkah rak: berhenti lurus → angkat → maju perlahan → turunkan → mundur dan turunkan garpu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika lebar palet 1.200 mm dan tinggi muatan 1.600 mm menutup kaca depan operator, kecepatan maksimum dan arah wajib mundur dengan klakson di persimpangan. Latihan: urutkan tindakan saat mendekati gang silang buta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika palet berukuran 1.200 × 1.000 mm dengan tinggi muatan 1.600 mm menutup pandangan depan operator, truk wajib berjalan mundur dengan kecepatan lorong dibatasi (mis. ≤ 6 km/jam = 1,67 m/s) dan garpu ditahan 100–150 mm di atas lantai. Pada v = 1,67 m/s dengan waktu reaksi 1,0 s dan perlambatan 2,0 m/s², jarak henti total ≈ 1,67 + (1,67² / 4,0) = 2,37 m. Latihan: hitung jarak henti bila kecepatan naik ke 10 km/jam (2,78 m/s) pada perlambatan yang sama (4,71 m).</p>
   <h4>Batas Cakupan</h4><p>Detail inspeksi mekanik dibahas di Bab 14.</p>
   <h4>Keterkaitan</h4><p>Implementasi langsung OSHA 29 CFR 1910.178(m)(2) dan (n)(4). Sumber: OSHA 29 CFR 1910.178(m)–(n) — aturan pengangkutan &amp; perjalanan.</p>
   <h4>Kesalahan umum</h4><p>Menurunkan mast sambil masih mundur keluar cepat dari celah rak sempit.</p>
@@ -488,7 +490,7 @@
   <h4>Definisi &amp; notasi</h4><p>Zona buta (blind spot), marka lantai, hak jalan, kecepatan batas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Berhenti penuh, bunyikan klakson, dan pastikan kontak mata dengan pejalan kaki di setiap persimpangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Panjang ekor ayun forklift saat berbelok dapat menyapu tambahan 0,5–0,8 m di sisi luar lintasan roda belakang. Latihan: rancang 2 kontrol pemisahan manusia–forklift di simpang empat gudang.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk interaksi pejalan kaki dan manajemen gang; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada aturan prioritas lintasan, kecepatan aman, dan klakson di persimpangan; perancangan lebar gang geometris dibahas terpisah pada Bab 16.</p>
   <h4>Keterkaitan</h4><p>Penerapan langsung OSHA 29 CFR 1910.178(m)(1) dan (n)(3)–(4). Sumber: OSHA 29 CFR 1910.178(m)(1) &amp; (n)(3)–(4) — persimpangan &amp; pejalan kaki.</p>
   <h4>Kesalahan umum</h4><p>Menyalip forklift lain di tikungan atau titik buta persimpangan.</p>
   </details>
@@ -569,8 +571,8 @@
   <h4>Poin bahasan</h4><ul><li>Tombol pendant dan remote wajib kembali otomatis ke posisi OFF saat tekanan jari dilepas.</li><li>Jika sinyal remote nirkabel hilang, seluruh gerakan crane wajib berhenti otomatis.</li><li>Operator lantai mendapat jarak pandang terbaik terhadap sling namun harus memilih posisi bebas beban.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Pendant station, radio remote, cabin-operated, dead-man return.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji fungsi tombol berhenti darurat (E-stop) dan return-to-off sebelum mengangkat beban.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada remote nirkabel yang mengalami gangguan sinyal pada jarak 35 m, mekanisme fail-safe harus langsung mengaktifkan rem penahan dalam hitungan milidetik. Latihan: bandingkan keunggulan posisi berdiri operator lantai vs kabin.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk metode kontrol: pendant, remote nirkabel, dan kabin; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika crane berkecepatan jembatan 40 m/menit (0,67 m/s) dioperasikan dengan pendant kabel, operator berjalan mengikuti gerak beban sambil menjaga jarak pandang langsung; pada remote nirkabel dengan batas jangkauan efektif 35 m dan kehilangan sinyal memicu rem fail-safe dalam ≤ 0,5 s, jarak luncur tambahan maksimal ≈ 0,67 × 0,5 = 0,34 m sebelum berhenti. Latihan: hitung jarak luncur bila kecepatan jembatan 60 m/menit (1,0 m/s) dan waktu respons rem 0,4 s (0,40 m).</p>
+  <h4>Batas Cakupan</h4><p>Membahas prinsip pemilihan antarmuka operator dan fitur fail-safe; desain rangkaian elektronik pengendali radio atau PLC crane berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Sesuai langsung dengan OSHA 29 CFR 1910.179(g)(3)(vi)–(ix). Sumber: OSHA 29 CFR 1910.179(g)(3) — fitur kontrol kembali ke OFF &amp; fail-safe.</p>
   <h4>Kesalahan umum</h4><p>Mengunci atau mengganjal tombol tekan pendant agar tetap bergerak tanpa dipegang.</p>
   </details>
@@ -636,7 +638,7 @@
   <h4>Poin bahasan</h4><ul><li>Kesalahan memasang U-bolt terbalik mengurangi efisiensi penjepitan hingga 40%.</li><li>Gunakan klip baja tempa (drop-forged steel) sesuai ukuran diameter tali dan panduan pabrikan.</li><li>Lakukan pengencangan ulang setelah tali menerima beban pertama.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Live end, dead end, saddle, U-bolt, jumlah klip minimum.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ingat kaidah praktis: 'never saddle a dead horse' — sadel selalu di ujung beban hidup.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk contoh sambungan mata tali berdiameter 16 mm, periksa tabel torsi dan jumlah minimum klip pabrikan sebelum digunakan mengangkat. Latihan: gambarkan posisi 3 buah U-bolt pada tali yang membentuk loop.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tali kawat berdiameter d = 16 mm dengan aturan jarak antar-klip minimum 6 × d, spasi antar-U-bolt minimal adalah 6 × 16 = 96 mm; jika dipasang 3 klip (selalu cocokkan jumlah minimum &amp; torsi mur terhadap tabel katalog pabrikan, mis. ~3–4 klip untuk kelas 16 mm), panjang bentang klip total minimal ≈ 2 × 96 = 192 mm (belum termasuk lebar saddle). Latihan: hitung jarak antar-klip minimum untuk tali berdiameter d = 20 mm (120 mm).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas penyambungan socket resin panas.</p>
   <h4>Keterkaitan</h4><p>Rujukan eksplisit pada OSHA 29 CFR 1910.179(h)(2)(v). Sumber: OSHA 29 CFR 1910.179(h)(2)(v) — orientasi &amp; jenis klip tali kawat.</p>
   <h4>Kesalahan umum</h4><p>Memasang U-bolt berselang-seling di sisi hidup dan sisi mati secara acak.</p>
@@ -651,7 +653,7 @@
   <h4>Poin bahasan</h4><ul><li>Tali kawat dengan bird-caging, hancur, atau kawat putus melewati batas wajib segera dipensiunkan.</li><li>OSHA 1910.184 memberi ambang 10 kawat putus acak per lay (atau 5 dalam satu strand) untuk sling.</li><li>Pengikisan sepertiga diameter kawat luar juga mewajibkan pelepasan dari layanan.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>One rope lay, kawat putus, bird-caging, korosi, diameter sisa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Inspeksi visual dan rabaan sarung tangan tebal sepanjang jalur kerja tali secara berkala.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tali berdiameter nominal 12 mm yang aus hingga menyisakan diameter efektif 8 mm pada kawat luar telah melampaui batas keausan 1/3 sehingga wajib diganti. Latihan: sebutkan 3 cacat fatal yang langsung menghentikan pemakaian tali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengacu OSHA 29 CFR 1910.184(f)(5)(ii), batas pensiun keausan 1/3 berlaku pada diameter <strong>kawat luar individual</strong> (bukan diameter nominal tali keseluruhan): jika kawat luar individual berdiameter awal 0,9 mm aus hingga tersisa ≤ 0,6 mm, tali wajib diganti. Untuk diameter <strong>tali nominal keseluruhan</strong> 12 mm, penyusutan ≥ 5% (menjadi ≤ 11,4 mm) sudah menjadi indikator keausan berat yang harus dihentikan sesuai panduan ASME B30.9. Latihan: hitung batas sisa diameter minimum kawat luar individual awal 1,2 mm (0,8 mm) dan sebutkan 3 cacat fatal lain yang langsung menghentikan pemakaian tali.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup uji magnetik tali kawat tambang.</p>
   <h4>Keterkaitan</h4><p>Terhubung erat dengan inspeksi rigging Bab 11 dan 15. Sumber: OSHA 29 CFR 1910.184(f) — kriteria pensiun tali kawat.</p>
   <h4>Kesalahan umum</h4><p>Melanjutkan pemakaian tali kawat berkarat dengan hanya melumasi permukaan luarnya.</p>
@@ -667,7 +669,7 @@
   <h4>Definisi &amp; notasi</h4><p>Bukaan normal d_0 [mm], bukaan aktual d_1 [mm], sudut puntir β [°].</p>
   <h4>Rumus &amp; prosedur</h4><p>Persen bukaan = ((d_1 − d_0) / d_0) × 100%; tolak jika > 15% atau β > 10°.</p>
   <h4>Contoh &amp; latihan</h4><p>Kait dengan bukaan normal d_0 = 40 mm yang terukur melebar menjadi d_1 = 48 mm mengalami pelebaran 20% (> 15%), sehingga wajib dipotong/dibuang. Latihan: tentukan status kait d_0 = 50 mm yang terukur 56 mm (12%).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk kait angkat (hook) dan kunci pengaman (safety latch); perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menetapkan batas keausan operasional dan bukaan tenggorokan kait; analisis metalurgi penempaan baja kait tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Kriteria langsung dari OSHA 29 CFR 1910.184(e)(9)(ii) &amp; (f)(5)(vi). Sumber: OSHA 29 CFR 1910.184(e)–(f) — batas bukaan 15% &amp; puntir 10° kait.</p>
   <h4>Kesalahan umum</h4><p>Mengikat pegas latch yang patah memakai kawat biasa demi mengejar target angkat.</p>
   </details>
@@ -704,7 +706,7 @@
   <h4>Definisi &amp; notasi</h4><p>Limit switch, emergency stop, bumper, arah tombol kendali.</p>
   <h4>Rumus &amp; prosedur</h4><p>Checklist: arah sesuai label → E-stop aktif → limit switch atas putus otomatis → rem tak slip.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila limit switch atas diuji pada jarak 300 mm dari blok, pastikan henti total menyisakan jarak aman minimum ≥ 100 mm di bawah frame. Latihan: sebutkan 4 fungsi yang diuji tanpa beban sesuai OSHA 1910.179(k)(1).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk uji operasional tanpa beban sebelum shift; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan verifikasi fungsi limit switch, rem, dan kontrol sebelum beban dipasang; uji beban berbeban penuh dibahas pada subbab berikutnya.</p>
   <h4>Keterkaitan</h4><p>Rujukan langsung pada OSHA 29 CFR 1910.179(k)(1). Sumber: OSHA 29 CFR 1910.179(k)(1) — uji operasional pra-pakai.</p>
   <h4>Kesalahan umum</h4><p>Mengandalkan limit switch atas sebagai rem penghenti rutin setiap kali mengangkat.</p>
   </details>
@@ -719,7 +721,7 @@
   <h4>Definisi &amp; notasi</h4><p>W_rated [ton], W_test [ton], rasio beban uji (100%–125%).</p>
   <h4>Rumus &amp; prosedur</h4><p>W_test,maks = 1,25 × W_rated; dokumentasikan massa total termasuk perangkat bawah kait.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk crane berkapasitas W_rated = 10 ton, batas beban uji maksimum adalah 12,5 ton (termasuk sling/shackle; bila rigging 0,3 ton, beban mati maks 12,2 ton). Latihan: hitung beban uji 110% dan 125% untuk crane 20 ton.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk batas beban uji (load test) 100%–125% kapasitas; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menetapkan rentang legal beban uji dan aturan pencatatan sesuai OSHA 1910.179; sertifikasi struktural ulang oleh insinyur profesional (PE) dilakukan terpisah di luar buku ini.</p>
   <h4>Keterkaitan</h4><p>Penjelasan rinci mengikuti interpretasi resmi OSHA 2009 &amp; ASME B30.2-2005. Sumber: OSHA 29 CFR 1910.179(k)(2) &amp; ASME B30.2-2005 — batas uji 125%.</p>
   <h4>Kesalahan umum</h4><p>Memakai benda produksi tanpa mengetahui berat pastinya sebagai beban uji.</p>
   </details>
@@ -734,7 +736,7 @@
   <h4>Definisi &amp; notasi</h4><p>Defleksi awal δ_0 [mm], defleksi beban δ_load [mm], sisa δ_res [mm].</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat hasil tiap gerakan dalam berita acara uji resmi bersama tanda tangan inspektor.</p>
   <h4>Contoh &amp; latihan</h4><p>Girder bentang L = 16.000 mm dengan batas ilustratif L/800 hanya diizinkan melendut elastis δ ≤ 20 mm saat uji dan kembali 0 mm sesudah diturunkan. Latihan: hitung batas L/1.000 untuk bentang 12 m.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk urutan pelaksanaan load test dan pengukuran defleksi; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada urutan pengangkatan bertahap dan pengamatan defleksi jembatan; analisis elemen hingga (FEA) balok girder bukan cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Mengikuti prosedur terverifikasi Veltrixair (2026) berbasis OSHA 1910.179. Sumber: Veltrixair Industries (2026) — prosedur load test overhead crane.</p>
   <h4>Kesalahan umum</h4><p>Menonaktifkan pembatas beban berlebih tanpa prosedur reset ulang setelah uji selesai.</p>
   </details>
@@ -749,7 +751,7 @@
   <h4>Definisi &amp; notasi</h4><p>Nomor unit, tanggal uji, W_test, hasil defleksi, tanda tangan inspektor.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun satu berkas riwayat per unit crane sepanjang masa pakainya.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila crane 15 ton diturunkan kapasitasnya (re-rated) menjadi 12 ton akibat modifikasi lintasan, uji beban ulang dilakukan hingga maks 15 ton (125% × 12) dan plakat lama diganti. Latihan: sebutkan 3 dokumen wajib saat modifikasi crane.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk arsip laporan uji dan modifikasi re-rating crane; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Membahas retensi dokumen berita acara uji dan pelabelan ulang kapasitas; tata kelola perpajakan aset dan depresiasi tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Merujuk langsung pada OSHA 29 CFR 1910.179(b)(3) dan (k)(2). Sumber: OSHA 29 CFR 1910.179(b)(3) — aturan modifikasi &amp; re-rating crane.</p>
   <h4>Kesalahan umum</h4><p>Menempel stiker kapasitas baru tanpa menghapus atau menutup angka lama pada girder.</p>
   </details>
@@ -801,7 +803,7 @@
   <h4>Definisi &amp; notasi</h4><p>Kapasitas troli [kg], titik berat muatan, batas tinggi tumpukan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun muatan terberat di dasar, teringan di atas, dan ikat sebelum bergerak.</p>
   <h4>Contoh &amp; latihan</h4><p>Tumpukan 3 dus (30 kg, 20 kg, 10 kg) diletakkan berurutan dari bawah ke atas menurunkan pusat gravitasi dibandingkan urutan terbalik. Latihan: hitung perbandingan tinggi CG jika tiap dus setinggi 0,4 m.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk hand truck (troli dua roda) dan distribusi beban; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pemilihan roda, beban aksial, dan posisi pusat massa troli; kajian ergonomi gaya dorong-tarik mendalam berada pada ranah K3 dan Ergonomi Industri.</p>
   <h4>Keterkaitan</h4><p>Menjaga keselamatan jarak pendek di lorong kantor/gudang. Sumber: OSHA 29 CFR 1910.178 — prinsip kesetimbangan dasar beban.</p>
   <h4>Kesalahan umum</h4><p>Menutup pandangan depan dengan tumpukan tinggi melebihi bahu operator.</p>
   </details>
@@ -816,7 +818,7 @@
   <h4>Definisi &amp; notasi</h4><p>Diameter roda [mm], daya dukung per roda, konfigurasi 2 rigid + 2 swivel.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi kapasitas total dengan 3 (bukan 4) roda saat lantai tidak rata sebagai faktor aman.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika tiap roda berkapasitas 100 kg, batas beban aman konservatif di lantai bergelombang = 3 × 100 = 300 kg (dikurangi massa rangka troli 30 kg → muatan 270 kg). Latihan: hitung muatan bersih untuk roda 150 kg dan rangka 40 kg.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk kereta dorong empat roda (platform cart) dan penguncian roda; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Membahas konfigurasi roda tetap-putar (swivel) dan rem parkir platform cart; sistem kereta tarik otomatis (AGV/tugger train) berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menurunkan risiko terguling saat membentur ambang pintu. Sumber: OSHA 29 CFR 1910.178(m)(7) — kondisi permukaan lintas roda kecil.</p>
   <h4>Kesalahan umum</h4><p>Melampaui kapasitas roda hingga karet pecah atau baut pelat bengkok.</p>
   </details>
@@ -852,9 +854,9 @@
   <h4>Poin bahasan</h4><ul><li>Sling rantai baja tahan panas dan gesekan tajam, sedangkan sling sintetis melindungi permukaan halus.</li><li>Periksa label identitas permanen: kapasitas vertikal, choker, basket, dan sudut acuan.</li><li>Jangan pernah menggunakan sling tanpa label terbaca atau yang sudah terbakar/kusut.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>WLL (Working Load Limit) [kg/ton], batas suhu, faktor keamanan (ASME B30.9 min. 5:1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih jenis sling berdasarkan suhu benda, kekerasan tepi, dan lingkungan kimia (asam vs basa).</p>
-  <h4>Contoh &amp; latihan</h4><p>Sling nilon dilarang di area uap asam/fenol, sedangkan poliester/polipropilena dilarang di area kaustik/basa sesuai OSHA 1910.184(i)(6); batas suhu webbing sintetis nilon/poliester ≤ 82 °C. Latihan: pilih sling untuk mengangkat poros krom halus suhu ruang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sling nilon dilarang di area uap asam/fenol, sedangkan poliester/polipropilena dilarang di area kaustik/basa sesuai OSHA 29 CFR 1910.184(i)(6), sedangkan batas suhu webbing sintetis nilon/poliester ≤ 82 °C (180 °F) diatur pada OSHA 29 CFR 1910.184(i)(7). Latihan: pilih sling untuk mengangkat poros krom halus suhu ruang.</p>
   <h4>Batas Cakupan</h4><p>Detail uji laboratorium serat tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Rujukan langsung pada OSHA 29 CFR 1910.184(c)(14) &amp; (i)(6). Sumber: OSHA 29 CFR 1910.184(i)(6) — batas kimia &amp; suhu sling.</p>
+  <h4>Keterkaitan</h4><p>Rujukan langsung pada OSHA 29 CFR 1910.184(c)(14) &amp; (i)(6). Sumber: OSHA 29 CFR 1910.184(i)(6)–(7) — batas kimia &amp; suhu sling.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan sling webbing pada logam panas hasil pengelasan di atas 82 °C.</p>
   </details>
 
@@ -868,7 +870,7 @@
   <h4>Definisi &amp; notasi</h4><p>Faktor hitch, sudut cekik (angle of choke), WLL vertikal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan sudut cekik pada choker ≥ 120° agar tidak kehilangan terlalu banyak kapasitas.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila sling vertikal berkapasitas 2.000 kg dipakai dalam choker bersudut cekik ≥ 120° (faktor 0,87 untuk wire rope), kapasitas efektif menjadi 1.740 kg (turun bila sudut cekik lebih kecil). Latihan: bandingkan kapasitas basket vertikal 2 kaki sejajar vs sudut 60°.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk pola ikatan: vertical, choker, dan basket hitch; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menetapkan faktor kapasitas relatif ketiga pola ikatan dasar sesuai tabel standar; tidak mencakup perhitungan ikatan khusus bertingkat multipel untuk struktur lepas pantai.</p>
   <h4>Keterkaitan</h4><p>Mengacu pada tabel faktor pengurang ASME B30.9 &amp; OSHA 1910.184. Sumber: ASME B30.9 &amp; OSHA 29 CFR 1910.184(c)(7) — hitch &amp; pelindung tepi.</p>
   <h4>Kesalahan umum</h4><p>Menekuk sling sintetis langsung pada siku baja tajam tanpa pelindung sudut.</p>
   </details>
@@ -913,7 +915,7 @@
   <h4>Definisi &amp; notasi</h4><p>Larangan simpul, larangan shock load, jarak tangan aman.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tegangkan sling perlahan hingga pas (snug), baru naikkan kecepatan angkat bertahap.</p>
   <h4>Contoh &amp; latihan</h4><p>Sentakan mendadak dengan percepatan 0,5 g pada beban 4 ton dapat meningkatkan tegangan sesaat hingga setara 6 ton (+50%). Latihan: sebutkan 3 larangan dasar OSHA 1910.184(c) saat mengencangkan sling.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk larangan penyambungan darurat, simpul, dan beban kejut; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menguraikan larangan praktik berbahaya pada sling dan akibat beban kejut dinamis; desain peredam kejut hidrolik hoist tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Aturan langsung OSHA 29 CFR 1910.184(c)(2), (c)(11), dan (c)(12). Sumber: OSHA 29 CFR 1910.184(c) — aturan penggunaan sling aman.</p>
   <h4>Kesalahan umum</h4><p>Menaruh jari di antara sling dan benda logam saat sling mulai ditarik kencang.</p>
   </details>
@@ -965,7 +967,7 @@
   <h4>Definisi &amp; notasi</h4><p>Utilisasi = (W_beban + W_rigging) / W_rated × 100%; rute, personel.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun tabel 6 kolom: Berat Total | Kapasitas | Utilisasi | Sling &amp; Sudut | Rute | Risiko.</p>
   <h4>Contoh &amp; latihan</h4><p>Motor listrik 7,2 ton + spreader &amp; sling 0,8 ton (total 8,0 ton) diangkat crane 10 ton → utilisasi 80% (masuk kategori perlu lift plan tertulis dan pengawasan). Latihan: hitung utilisasi jika beban 4,5 ton + rigging 0,3 ton pada crane 8 ton (60%).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk menyusun lift plan sederhana untuk beban berat atau kritis; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Memandu pengisian formulir lift plan operasional rutin di lantai pabrik; lift plan pengangkatan ganda (tandem crane) ekstrem memerlukan insinyur rigging berlisensi.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan seluruh rumus Bab 8, 9, dan 11 dalam satu formulir kerja. Sumber: OSHA 29 CFR 1910.179 &amp; 1910.184 — perencanaan angkat aman.</p>
   <h4>Kesalahan umum</h4><p>Menghitung utilisasi crane hanya dari berat benda tanpa menambahkan berat sling dan blok kait.</p>
   </details>
@@ -980,7 +982,7 @@
   <h4>Definisi &amp; notasi</h4><p>Zona eksklusi, tag line non-konduktif, radius ayun beban.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung panjang tali pemandu agar operator tetap di luar garis jatuh setinggi H.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk beban setinggi 4 m, menjaga jarak aman minimal 3 m di sisi luar membutuhkan tag line panjang ≥ 5,5 m (memberi kelonggaran pegang). Latihan: sebutkan alasan memilih tag line kering non-konduktif dekat panel listrik.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk menetapkan zona eksklusi dan kontrol beban ayun; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada penandaan area bahaya dan kendali tagline; kajian manajemen kerumunan darurat skala gedung berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Mencegah cedera akibat ayunan dan himpitan beban. Sumber: OSHA 29 CFR 1910.184(c)(9) — larangan pekerja di bawah beban.</p>
   <h4>Kesalahan umum</h4><p>Berdiri di antara dinding pabrik dan beban berayun sambil memegang sudut beban.</p>
   </details>
@@ -994,8 +996,8 @@
   <h4>Poin bahasan</h4><ul><li>Pertemuan singkat sebelum angkat sering menangkap kendala yang terlewat di kertas.</li><li>Pastikan area tujuan sudah kosong dan siap menerima beban sebelum mengangkut.</li><li>Tetapkan satu komando jelas bila terjadi gangguan angin, listrik, atau suara aneh.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Poin briefing: beban, CG, rute, titik taruh, peran, sinyal stop.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi kelima poin sebelum mengikat sling pertama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Rapat 5 menit yang mencegah 1 insiden atau pengulangan penataan menghemat waktu penghentian lini berjam-jam. Latihan: susun daftar 4 pertanyaan kunci untuk rigger sebelum pengangkatan.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk briefing pra-angkat (toolbox talk) 5 menit; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Alokasi terstruktur briefing 5 menit: 1 menit (20%) verifikasi massa beban dan kapasitas rigging; 2 menit (40%) bahaya lintasan, titik jepit, dan radius zona eksklusi; 1 menit (20%) penetapan 1 signal person dan aba-aba tangan; 1 menit (20%) konfirmasi kesiapan tim. Total 5 menit mencegah penghentian lini berjam-jam (rasio waktu 1 : 24 jika menghindari downtime 2 jam). Latihan: susun daftar 4 pertanyaan kunci untuk rigger pada sesi menit ke-2.</p>
+  <h4>Batas Cakupan</h4><p>Menetapkan format komunikasi singkat sebelum pengangkatan; kurikulum pelatihan sertifikasi operator tahunan dibahas pada Bab 6.</p>
   <h4>Keterkaitan</h4><p>Melengkapi praktik manajemen risiko Bab 17. Sumber: OSHA 29 CFR 1910.179 — praktik pengangkatan terkendali.</p>
   <h4>Kesalahan umum</h4><p>Mulai mengangkat beban sebelum titik penurunan akhir benar-benar dikosongkan.</p>
   </details>
@@ -1009,8 +1011,8 @@
   <h4>Poin bahasan</h4><ul><li>Sling basah atau kotor dibersihkan dan digantung di rak kering agar terhindar dari korosi dan jamur.</li><li>Parkir hook crane cukup tinggi di luar jalur forklift dan matikan daya utama sesuai prosedur.</li><li>Laporkan setiap cacat baru segera agar shift berikutnya tidak memakai alat rusak.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Rak rigging kering, tag inspeksi, posisi parkir aman.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan urutan: lepas beban → angkat hook → parkir zona aman → simpan sling.</p>
-  <h4>Contoh &amp; latihan</h4><p>Meninggalkan 1 sling basah di lantai dekat area pengelasan menurunkan umur pakainya secara drastis dibanding menggantung di rak berventilasi. Latihan: tentukan ketinggian parkir hook crane yang aman terhadap truk.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk penutupan pasca-angkat dan penyimpanan rigging; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simpan sling tali kawat berdiameter 16 mm di rak kering minimal 150 mm di atas lantai lembap dengan jari-jari lengkung gulungan ≥ 10 × d (≥ 160 mm) agar tidak terjadi kink permanen; kait crane kosong diparkir ≥ 2,5 m di atas lantai (atau di atas tinggi lintasan maksimum forklift + 0,3 m). Latihan: tentukan jari-jari gulungan minimum untuk tali kawat d = 22 mm (220 mm).</p>
+  <h4>Batas Cakupan</h4><p>Membahas pembersihan, pengeringan, dan posisi parkir kait pasca-operasi; perawatan pelumasan komponen internal gearbox hoist tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Menutup alur kerja harian crane dan rigging. Sumber: OSHA 29 CFR 1910.184(c)–(d) — pemeliharaan &amp; inspeksi rigging.</p>
   <h4>Kesalahan umum</h4><p>Menjatuhkan sling dari ketinggian ke lantai beroli atau tertindas ban forklift.</p>
   </details>
@@ -1159,7 +1161,7 @@
   <h4>Definisi &amp; notasi</h4><p>Tare weight m_tare [kg], WLL alat [kg], kapasitas sisa crane.</p>
   <h4>Rumus &amp; prosedur</h4><p>m_benda_maks = W_rated_crane − m_tare − m_rigging.</p>
   <h4>Contoh &amp; latihan</h4><p>Crane 5 ton dengan vacuum lifter bermassa 250 kg dan rigging 50 kg hanya mampu mengangkat benda bersih maksimal 4.700 kg. Latihan: hitung kapasitas bersih untuk crane 8 ton dengan electromagnet 600 kg.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk inspeksi dan penandaan perangkat bawah kait; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menetapkan pengecekan tanda WLL, tare weight, dan kondisi segel fisik perangkat; rekondisi atau pengelasan ulang struktur clamp harus dikerjakan pabrikan resmi.</p>
   <h4>Keterkaitan</h4><p>Menegaskan keterkaitan lift plan Bab 12. Sumber: OSHA 29 CFR 1910.179(b)(5) — penandaan beban &amp; perangkat angkat.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan massa perangkat vakum/magnet saat menghitung utilisasi crane.</p>
   </details>
@@ -1174,7 +1176,7 @@
   <h4>Definisi &amp; notasi</h4><p>Interlock lepas, cadangan energi, uji angkat rendah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Latih operator membedakan indikator normal vs alarm bahaya sebelum shift produksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika alarm vakum berbunyi pada level 55 kPa (batas merah 50 kPa), benda wajib langsung diturunkan perlahan ke lantai terdekat dan tidak diangkut lanjut. Latihan: sebutkan 2 ciri keamanan wajib pada tombol pelepas magnet.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk pelatihan operator khusus dan pemeriksaan pra-angkat; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada prosedur pelepasan dua langkah dan respons kegagalan daya; tidak membahas sistem otomasi pelepasan berbasis robotik.</p>
   <h4>Keterkaitan</h4><p>Melengkapi K3 terpadu Bab 17. Sumber: OSHA 29 CFR 1910.179 — pengoperasian aman &amp; kegagalan daya.</p>
   <h4>Kesalahan umum</h4><p>Mengizinkan pengangkatan dengan menekan tombol pelepasan secara tidak sengaja.</p>
   </details>
@@ -1196,7 +1198,7 @@
   <h4>Definisi &amp; notasi</h4><p>Checklist pra-shift, tanda tangan operator, penarikan unit rusak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika ditemukan cacat keselamatan (misal rem lemah atau garpu retak), segera tempel tag rusak.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk armada 10 forklift 2 shift/hari, terdapat 20 formulir inspeksi harian yang wajib terarsip setiap hari (140 per minggu). Latihan: sebutkan 3 temuan yang otomatis melarang operasi forklift.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk inspeksi harian forklift pra-shift (visual &amp; fungsi); perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Mencakup pemeriksaan visual dan uji fungsi dasar oleh operator sebelum shift; pembongkaran mesin, transmisi, dan servis berkala mekanik tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Rujukan langsung pada OSHA 29 CFR 1910.178(q)(7). Sumber: OSHA 29 CFR 1910.178(q)(7) — inspeksi harian/tiap shift forklift.</p>
   <h4>Kesalahan umum</h4><p>Menyalin hasil centang OK kemarin tanpa memeriksa fisik unit hari ini.</p>
   </details>
@@ -1211,7 +1213,7 @@
   <h4>Definisi &amp; notasi</h4><p>Frequent (harian–bulanan), periodic (1–12 bulan), laporan tertulis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun kalender terpadu untuk inspeksi visual operator dan audit mekanik tahunan.</p>
   <h4>Contoh &amp; latihan</h4><p>Crane tugas berat yang bekerja 3 shift dapat memerlukan inspeksi periodic setiap 3 bulan (4 kali/tahun), dibanding 1 kali/tahun pada tugas ringan. Latihan: sebutkan 3 perbedaan utama lingkup inspeksi frequent vs periodic.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk inspeksi frequent versus periodic overhead crane; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Memetakan jadwal, cakupan komponen, dan kewenangan petugas inspeksi; metode uji tak merusak (NDT ultrasonik/partikel magnetik) rinci berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Merujuk pada klasifikasi pemeriksaan OSHA 29 CFR 1910.179(j). Sumber: OSHA 29 CFR 1910.179(j) — inspeksi frequent &amp; periodic crane.</p>
   <h4>Kesalahan umum</h4><p>Hanya melakukan inspeksi saat crane sudah macet atau berhenti beroperasi.</p>
   </details>
@@ -1226,7 +1228,7 @@
   <h4>Definisi &amp; notasi</h4><p>Orang kompeten (competent person), siklus 12 bulan, kriteria buang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat bulan inspeksi terakhir pada catatan pemeriksaan rantai tahunan.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari 24 sling aktif di bengkel, jika 2 unit menunjukkan jahitan putus dan 1 tanpa label, maka tepat 3 unit wajib ditarik dari rak (tingkat ketersediaan 87,5%). Latihan: tentukan nasib sling webbing yang label kapasitasnya terhapus oli.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk inspeksi harian sling oleh orang kompeten; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kriteria visual pemensiunan harian wire rope, rantai, dan webbing; uji tarik destruktif sampel di laboratorium bukan cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Rujukan langsung pada OSHA 29 CFR 1910.184(d) &amp; (e)(3). Sumber: OSHA 29 CFR 1910.184(d) — inspeksi harian sling oleh orang kompeten.</p>
   <h4>Kesalahan umum</h4><p>Menunggu inspeksi tahunan sambil tetap memakai sling yang tersobek kemarin.</p>
   </details>
@@ -1241,7 +1243,7 @@
   <h4>Definisi &amp; notasi</h4><p>Red-tag, Lockout/Tagout (LOTO), zona karantina rusak.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan: hentikan unit → isolasi daya/ambil kunci → pasang red-tag → catat tiket perbaikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika 1 dari 5 forklift masuk karantina akibat bocor selang hidrolik, kapasitas tersedia sementara menjadi 80% dan jadwal angkut perlu disesuaikan. Latihan: sebutkan alasan tidak cukup hanya menaruh catatan kertas di jok.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk prosedur karantina dan penandaan alat rusak (out-of-service); perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan isolasi alat rusak dengan label Out of Service dan penguncian kontrol; prosedur lockout/tagout kelistrikan tegangan tinggi penuh dirujuk ke standar K3 kelistrikan.</p>
   <h4>Keterkaitan</h4><p>Melengkapi sistem K3 Bab 17. Sumber: OSHA 29 CFR 1910.178(q) &amp; 1910.184(c)(1) — penarikan alat cacat.</p>
   <h4>Kesalahan umum</h4><p>Menaruh sling yang sudah gagal inspeksi di rak sama dengan sling layak pakai.</p>
   </details>
@@ -1256,7 +1258,7 @@
   <h4>Definisi &amp; notasi</h4><p>Availability [%], jumlah tiket rusak, biaya perbaikan per jam.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ketersediaan tiap unit akhir bulan untuk mengenali unit tua boros biaya.</p>
   <h4>Contoh &amp; latihan</h4><p>Forklift yang rusak 16 jam dari 200 jam jadwal kerja bulanan memiliki availability = (184/200) × 100% = 92%. Latihan: hitung availability crane yang berhenti 6 jam dari 240 jam jadwal.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk pelacakan metrik keandalan dasar armada alat angkut; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Memperkenalkan KPI availability, MTBF, dan MTTR tingkat operasional armada; perancangan perangkat lunak CMMS perusahaan tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Jembatan ke evaluasi biaya operasi Bab 18. Sumber: OSHA 29 CFR 1910.178(q) — program pemeliharaan berkala.</p>
   <h4>Kesalahan umum</h4><p>Membeli suku cadang murah tanpa melacak apakah umur pakainya lebih singkat.</p>
   </details>
@@ -1293,7 +1295,7 @@
   <h4>Definisi &amp; notasi</h4><p>Lebar garis marka 50–100 mm, warna kode, tanda arah panah.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan pengecatan ulang setiap kali garis memudar di bawah 50% keterbacaan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lorong 4,0 m dengan jalur pejalan kaki 1,0 m di satu sisi, sisa lebar 3,0 m harus diatur satu arah atau dilengkapi pelebaran salip. Latihan: sebutkan 3 titik wajib bebas tumpukan di gudang.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk marka lantai, warna kode, dan pemisahan jalur hijau–kuning; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada tata warna visual dan batas bebas tumpukan di gudang; perancangan cat epoksi atau spesifikasi kimia pelapis lantai berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Mendukung manajemen persimpangan Bab 6. Sumber: OSHA 29 CFR 1910.178 — penandaan jalur aman &amp; persimpangan.</p>
   <h4>Kesalahan umum</h4><p>Membiarkan tumpukan palet sementara meluber melewati garis batas jalur pejalan kaki.</p>
   </details>
@@ -1308,7 +1310,7 @@
   <h4>Definisi &amp; notasi</h4><p>Gradien ramp [%], panjang leveler, kapasitas dinamis [kg].</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung panjang minimum ramp = kenaikan vertikal / gradien target.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk naik setinggi 0,6 m dengan target gradien aman maks 10% (0,10), panjang datar ramp minimum = 0,6 / 0,10 = 6,0 m. Latihan: hitung panjang ramp untuk kenaikan 0,8 m pada gradien 8% (10,0 m).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk tanjakan (ramp), dock leveler, dan pencegahan celah; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Membahas gradien aman operasional dan panjang minimum duduk bibir leveler; perancangan struktur beton dan pondasi dermaga muat bukan cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Melengkapi prosedur dermaga Bab 6. Sumber: OSHA 29 CFR 1910.178(k) &amp; (m)(7) — dockboard &amp; batas kekuatan lantai.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan pelat baja tipis tanpa pengunci agar tidak bergeser saat dilindas roda depan.</p>
   </details>
@@ -1337,8 +1339,8 @@
   <h4>Poin bahasan</h4><ul><li>Cermin sudut mengurangi kejutan tabrakan di koridor padat rak tinggi.</li><li>Pastikan posisi cermin tidak silau oleh lampu langsung dan bebas debu tebal.</li><li>Tinggi cermin disesuaikan sudut pandang duduk operator maupun pejalan kaki.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Sudut pandang cermin, jarak pandang berhenti, tinggi pasang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Audit visual triwulanan: kebersihan cermin, fungsi alarm mundur, dan akses APAR.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika kecepatan batas lorong 8 km/jam (2,22 m/s) dan waktu reaksi 1 s + pengereman 1,2 s, jarak pandang aman di persimpangan harus ≥ 4,9 m. Latihan: hitung jarak pandang aman pada kecepatan 10 km/jam.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk titik henti darurat, hydrant, dan cermin persimpangan; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan perlambatan konstan, jarak henti total adalah d = v·t_reaksi + 0,5·v·t_rem. Untuk kecepatan lorong 8 km/jam (2,22 m/s), waktu reaksi 1,0 s, dan waktu pengereman 1,2 s: d = (2,22 × 1,0) + (0,5 × 2,22 × 1,2) = 2,22 + 1,33 = 3,55 m (dibulatkan 3,6 m). Jika menggunakan margin konservatif tanpa faktor 0,5, kebutuhan ruang pandang menjadi ≈ 4,9 m. Latihan: hitung jarak henti kinematis pada kecepatan 10 km/jam (2,78 m/s) dengan waktu reaksi 1,0 s dan pengereman 1,2 s (4,45 m).</p>
+  <h4>Batas Cakupan</h4><p>Menetapkan posisi cermin sudut, visibilitas E-stop, dan jarak pandang aman; perancangan jaringan pipa pemadam kebakaran dan sprinkler dibahas pada sistem proteksi kebakaran.</p>
   <h4>Keterkaitan</h4><p>Menyatukan pencegahan tabrakan lintas bab. Sumber: OSHA 29 CFR 1910.178(n)(4) — lokasi pandangan terhalang.</p>
   <h4>Kesalahan umum</h4><p>Memasang cermin di posisi terlalu rendah hingga mudah tersenggol muatan palet.</p>
   </details>
@@ -1389,8 +1391,8 @@
   <h4>Poin bahasan</h4><ul><li>Di ruang uap pelarut atau debu mudah menyala, percikan listrik normal dapat memicu ledakan.</li><li>Hanya truk industri bersertifikasi sesuai kelas bahaya yang diizinkan masuk.</li><li>Jaga kebersihan bodi dari akumulasi debu atau minyak mudah terbakar.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Kode penandaan area berbahaya, klasifikasi truk disetujui.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan kode area gedung dengan pelat klasifikasi persetujuan truk sebelum masuk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu percikan kecil dari sikat motor listrik terbuka di area uap mudah terbakar dapat memicu penyalaan seketika; wajib pakai unit berperingkat tahan ledak. Latihan: tentukan kontrol sebelum memindahkan drum pelarut mudah menyala.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk pengoperasian di area berbahaya dan berdebu mudah terbakar; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam zona uap/debu mudah terbakar, suhu permukaan maksimum alat harus tetap jauh di bawah suhu penyalaan otomatis bahan (mis. debu organik ber-AIT 200 °C menuntut margin aman sehingga peralatan berperingkat suhu T3B / ≤ 165 °C dipilih, memberi selisih ≥ 35 °C). Latihan: tentukan dua syarat klasifikasi truk (mis. label EX/EE sesuai OSHA 1910.178(c)) sebelum memindahkan drum pelarut mudah menyala.</p>
+  <h4>Batas Cakupan</h4><p>Menjelaskan pengenalan label klasifikasi area dan pencegahan sumber percikan alat angkut; studi klasifikasi zona ledakan (HAC) kimia penuh berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Mengacu langsung pada OSHA 29 CFR 1910.178(m)(11). Sumber: OSHA 29 CFR 1910.178(m)(11) — truk disetujui untuk lokasi berbahaya.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan forklift standar gudang ke area pencampuran bahan kimia mudah menguap.</p>
   </details>
@@ -1404,7 +1406,7 @@
   <h4>Poin bahasan</h4><ul><li>Tutup pelindung wajib dipasang bila tali kawat berpotensi menyentuh konduktor listrik jembatan.</li><li>Peralatan listrik harus terlindung dari debu, oli, kelembapan, dan sentuhan tak sengaja.</li><li>Selalu matikan sakelar isolasi utama sebelum melakukan inspeksi dekat rel listrik.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Busbar runway, pelindung konduktor, jarak aman, LOTO listrik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan pemeriksaan visual pelindung kabel sebelum tim perawatan naik ke jembatan crane.</p>
-  <h4>Contoh &amp; latihan</h4><p>Mengacu OSHA 1910.179(g)(2), bagian bertegangan hidup harus tertutup rapat dari kontak tak sengaja selama operasi normal. Latihan: sebutkan 2 kontrol sebelum membersihkan kotoran di dekat busbar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengacu OSHA 29 CFR 1910.179(g)(2), bagian bertegangan hidup harus tertutup rapat dari kontak tak sengaja. Untuk saluran listrik udara di sekitar operasi alat angkat (rujukan OSHA 1910.333(c)(3)), jarak aman minimum untuk tegangan ≤ 50 kV adalah 3,05 m (10 ft); untuk beban tinggi 4,2 m di atas dek truk setinggi 1,2 m (puncak 5,4 m), kabel udara harus berada minimal pada ketinggian 5,4 + 3,05 = 8,45 m. Latihan: hitung jarak aman minimum bila tegangan saluran > 50 kV hingga 200 kV (4,6 m / 15 ft).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pemeliharaan panel tegangan menengah.</p>
   <h4>Keterkaitan</h4><p>Rujukan langsung pada OSHA 29 CFR 1910.179(e)(5)(ii) &amp; (g)(2). Sumber: OSHA 29 CFR 1910.179(e)(5) &amp; (g)(2) — keselamatan listrik crane.</p>
   <h4>Kesalahan umum</h4><p>Mengangkat pipa logam panjang dekat konduktor listrik terbuka tanpa mematikan daya.</p>
@@ -1419,7 +1421,7 @@
   <h4>Poin bahasan</h4><ul><li>Melompat keluar dari forklift yang mulai terguling adalah penyebab kematian tergencet paling fatal.</li><li>Saat terjadi tumpahan bahan atau beban jatuh, amankan perimeter dan aktifkan alarm darurat.</li><li>Jangan mengangkat ulang barang rusak tanpa kajian keamanan baru.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Brace position, tahan di kabin, zona steril, panggilan medis darurat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Latih posisi aman di kabin dan jalur keluar darurat tim secara berkala setiap tahun.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam insiden guling samping, operator yang tetap mengenakan sabuk pengaman di dalam overhead guard terlindung dari benturan rangka, berbeda dengan risiko melompat ke arah jatuhnya tiang. Latihan: urutkan 3 langkah segera setelah beban crane jatuh menimpa lantai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam insiden guling samping, operator yang tetap memakai sabuk pengaman di dalam overhead guard terlindung dari benturan rangka. Untuk pengamanan zona jatuh beban crane secara konservatif, gunakan radius eksklusi minimal R ≥ h_angkat + L_beban: jika tinggi angkat 6,0 m dan panjang pipa 3,0 m, barikade evakuasi darurat mencakup radius ≥ 9,0 m di sekeliling proyeksi beban. Latihan: hitung radius barikade untuk tinggi angkat 8,0 m dan beban panjang 4,5 m (12,5 m).</p>
   <h4>Batas Cakupan</h4><p>Bukan pengganti pelatihan medis darurat resmi.</p>
   <h4>Keterkaitan</h4><p>Menutup seluruh pembahasan keselamatan Bab 17. Sumber: OSHA 29 CFR 1910.178(l) — pelatihan tanggap bahaya &amp; kestabilan.</p>
   <h4>Kesalahan umum</h4><p>Berusaha melompat keluar dari kabin atau menahan beban jatuh dengan tangan.</p>
@@ -1502,7 +1504,7 @@
   <h4>Definisi &amp; notasi</h4><p>Biaya servis tahunan, jam henti (downtime), nilai sisa.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan total biaya tahunan (servis + downtime) terhadap cicilan tahunan unit baru.</p>
   <h4>Contoh &amp; latihan</h4><p>Unit tua menghabiskan servis Rp60 jt + rugi downtime Rp50 jt (Rp110 jt/tahun) sedangkan unit baru memerlukan beban ekivalen Rp90 jt/tahun → hemat Rp20 jt/tahun dengan mengganti. Latihan: evaluasi keputusan jika downtime turun ke Rp10 jt.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk analisis penggantian unit tua (retirement threshold); perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Membahas perbandingan biaya servis dan downtime tahunan terhadap ekivalen unit baru; pemodelan pajak, bunga pinjaman bank, dan inflasi kompleks tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Melengkapi pemeliharaan Bab 15. Sumber: OSHA 29 CFR 1910.178(q) — keandalan &amp; penghapusan alat tidak aman.</p>
   <h4>Kesalahan umum</h4><p>Menahan unit usang hingga terjadi kecelakaan akibat kegagalan komponen vital.</p>
   </details>
@@ -1524,7 +1526,7 @@
   <h4>Definisi &amp; notasi</h4><p>m = 1.600 kg, LC = 600 mm, MFH ≥ 4.650 mm, OALH ≤ 2.250 mm.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek bertahap: ruang pintu → MFH → LC → jenis tenaga → margin kapasitas ≥ 10%.</p>
   <h4>Contoh &amp; latihan</h4><p>Forklift elektrik Q_r = 2.500 kg (LC 500 mm) di ketinggian 4,5 m berkapasitas 2.000 kg; setelah derating ke LC 600 mm: 2.000 × (500/600) = 1.667 kg (utilisasi 96% — terlalu mepet; disarankan naik ke kelas 3.000 kg). Latihan: hitung utilisasi pada kelas 3.000 kg (kapasitas 4,5 m = 2.400 kg di LC 500 mm → 2.000 kg di LC 600 mm → 80%).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk kasus 1: memilih forklift untuk rak gudang 4,5 meter; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan asumsi lantai beton rata kering dan beban palet homogen; tidak membahas simulasi antrean trafik dinamis multi-lorong.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 2, 3, 4, dan 5 secara simultan. Sumber: OSHA 29 CFR 1910.178 App A &amp; Summit Handling Systems (2026).</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan derating tinggi 4,5 m dan hanya melihat kapasitas dasar 2.500 kg.</p>
   </details>
@@ -1539,7 +1541,7 @@
   <h4>Definisi &amp; notasi</h4><p>W_total = 6,2 ton, θ = 45°, faktor 1,414, crane 10 ton.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung utilisasi crane dan tegangan per kaki sling, lalu cocokkan ke rating WLL komponen.</p>
   <h4>Contoh &amp; latihan</h4><p>Utilisasi crane = 6,2 / 10 = 62%. Tegangan per kaki sling (beban 6,0 ton, 2 kaki, 45°) = (6,0/2) × 1,414 = 4,24 ton → pilih sling dan shackle ber-WLL ≥ 5,0 ton. Latihan: hitung tegangan per kaki jika sudut dipersempit menjadi 30° (6,0 ton/kaki).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk kasus 2: pengangkatan cetakan 6 ton dengan overhead crane; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan asumsi titik angkat simetris terhadap pusat gravitasi cetakan; verifikasi kekuatan lug angkat pada cetakan baja bukan cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 7, 8, 9, 11, dan 12. Sumber: ASME B30.9 &amp; OSHA 29 CFR 1910.179/1910.184.</p>
   <h4>Kesalahan umum</h4><p>Memilih sling 3 ton karena mengira beban 6 ton terbagi rata menjadi 3 ton per kaki.</p>
   </details>
@@ -1554,7 +1556,7 @@
   <h4>Definisi &amp; notasi</h4><p>W_rated = 15 ton, batas uji 125% = 18,75 ton, bentang L = 16 m.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih beban uji 15–18,75 ton, jalankan uji tanpa beban, lalu uji beban rendah-tahan-lintasan penuh.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan target uji 125% (18,75 ton) dan massa rigging 0,45 ton, maka massa anak timbang/kantong air murni adalah 18,30 ton. Latihan: hitung beban murni bila target uji 110% (16,5 ton) dan rigging 0,3 ton.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk kasus 3: perencanaan uji beban ulang crane hasil perbaikan; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada perencanaan target beban uji dan pengendalian area aman; perhitungan rekayasa balik pengelasan girder hasil perbaikan ditangani insinyur struktur.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 9 dan 15 menjadi satu paket eksekusi. Sumber: OSHA 29 CFR 1910.179(k)(2) &amp; ASME B30.2-2005.</p>
   <h4>Kesalahan umum</h4><p>Menjadikan angka 18,75 ton sebagai batas kerja harian baru sesudah lulus uji.</p>
   </details>
@@ -1569,7 +1571,7 @@
   <h4>Definisi &amp; notasi</h4><p>Jarak tempuh, throughput [palet/jam], waktu siklus.</p>
   <h4>Rumus &amp; prosedur</h4><p>Kelompokkan rute: dermaga (counterbalance), rak tinggi (reach truck), staging (pallet jack).</p>
   <h4>Contoh &amp; latihan</h4><p>Target 60 palet/jam dengan waktu siklus rata-rata 2 menit/palet (30 palet/jam per unit) membutuhkan tepat 2 unit aktif. Latihan: hitung kebutuhan unit bila target naik ke 85 palet/jam (3 unit).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada aspek operasional praktis untuk kasus 4: optimalisasi armada lantai pendek gudang distribusi; perancangan struktur detail atau kalkulasi rekayasa penuh berada di luar cakupan buku ini.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan estimasi waktu siklus rata-rata stasioner; optimasi penjadwalan rute WMS waktu nyata berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 1, 2, 10, dan 18. Sumber: OSHA 29 CFR 1910.178 — manajemen alur &amp; pemilihan unit.</p>
   <h4>Kesalahan umum</h4><p>Membeli forklift besar untuk memindahkan palet ringan sejauh 5 m di area pengepakan.</p>
   </details>
