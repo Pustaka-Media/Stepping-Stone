@@ -2,5647 +2,1306 @@
 
 <h2>Daftar Bab Buku 41</h2>
 
-<p><strong>Batas Cakupan:</strong> Bijot-Savart law; medan dari kawat lurus panjang; loop melingkar; solenoid dan toroid; superposisi medan; bandingkan dengan hukum Ampère; contoh aplikasi (MRI electromagnet pengantar). TIDAK membahas hukum Ampère (milik Buku 42 (Elektromagnetisme)), tidak membahas induktansi dan transformator (milik Buku 45 (Elektromagnetisme))</p>
+<p><strong>Batas Cakupan:</strong> Hukum Biot–Savart untuk arus garis I, permukaan K, dan volume J; medan dari kawat lurus berhingga dan tak hingga; loop poligon dan busur; loop lingkaran di sepanjang sumbu z; kumparan Helmholtz dan anti-Helmholtz; solenoida berhingga dan tak hingga; toroid; superposisi medan dan komputasi numerik diskrit; perbandingan terhadap Hukum Ampère; potensial vektor magnetik A pengantar; serta aplikasi elektromagnet MRI. TIDAK membahas penurunan penuh Hukum Ampère (milik Buku 42 Elektromagnetisme), tidak membahas gaya Lorentz dan motor DC dasar (milik Buku 40), dan tidak membahas induktansi serta transformator.</p>
+
+<p>Ringkasan arsitektur buku: 18 bab dan 91 subbab (Bab 1: 6 subbab; Bab 2–18: 5 subbab), merujuk Griffiths (2024) dan Purcell &amp; Morin (2013).</p>
+
+<ol>
+<li>Bab 1: Fondasi Hukum Biot–Savart dan Batas Cakupan (6 subbab)</li>
+<li>Bab 2: Medan dari Kawat Lurus Berhingga dan Tak Hingga (5 subbab)</li>
+<li>Bab 3: Medan dari Loop Poligon dan Segmen Bersudut (5 subbab)</li>
+<li>Bab 4: Medan dari Loop Lingkaran pada Sumbu z (5 subbab)</li>
+<li>Bab 5: Kumparan Helmholtz dan Medan Hampir Seragam (5 subbab)</li>
+<li>Bab 6: Solenoida Berhingga dan Tak Hingga (5 subbab)</li>
+<li>Bab 7: Toroid dan Kurungan Medan Tertutup (5 subbab)</li>
+<li>Bab 8: Arus Permukaan Lembar dan Arus Volume Silinder (5 subbab)</li>
+<li>Bab 9: Superposisi Kompleks dan Metode Cakram/Bola Berputar (5 subbab)</li>
+<li>Bab 10: Komputasi Numerik Biot–Savart untuk Geometri Sembarang (5 subbab)</li>
+<li>Bab 11: Perbandingan Biot–Savart dengan Hukum Ampère (5 subbab)</li>
+<li>Bab 12: Sifat Energi Medan Magnet dan Aplikasi MRI (Pengantar) (5 subbab)</li>
+<li>Bab 13: Eksperimen dan Verifikasi Hukum Biot–Savart di Laboratorium (5 subbab)</li>
+<li>Bab 14: Studi Kasus 1: Merancang Magnet Solenoida Laboratorium (5 subbab)</li>
+<li>Bab 15: Studi Kasus 2: Pemetaan Medan Kabel Daya dan Lingkungan (5 subbab)</li>
+<li>Bab 16: Medan dari Konfigurasi Arus Tiga Dimensi dan Dipol (5 subbab)</li>
+<li>Bab 17: Potensial Vektor Magnetik A (Pengantar) (5 subbab)</li>
+<li>Bab 18: Ringkasan Rumus, Kesalahan Umum, dan Uji Mandiri (5 subbab)</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini; Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Fondasi Hukum Biot–Savart dan Batas Cakupan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan fondasi hukum biot–savart dan batas cakupan berdasarkan Hukum Biot–Savart.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Dari Percobaan Oersted ke Rumus Diferensial Biot–Savart</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan hukum sumber medan magnet dari elemen arus I dl.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan rumus vektor dan skalar dB = (µ₀ I / 4π) (dl × r̂) / r².</p>
+  <h4>Poin bahasan</h4><p>Hubungan analogi terhadap hukum Coulomb listrik; arah tegak lurus dl dan r̂.</p>
+  <h4>Definisi &amp; notasi</h4><p>dB = (µ₀ I / 4π) (dl × r̂) / r², dengan µ₀ = 4π × 10⁻⁷ T·m/A (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversi semua jarak ke meter dan arus ke Ampere sebelum integrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Elemen arus I = 5 A panjang dl = 1 mm pada jarak r = 0,10 m tegak lurus r̂ menghasilkan dB = 5.00e-08 T. Latihan: Hitung dB bila sudut antara dl dan r̂ adalah 30°.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan hukum Ampère penuh (milik Buku 42).</p>
+  <h4>Keterkaitan</h4><p>Dasar seluruh integrasi Bab 2–10.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor sin θ dalam perkalian silang dl × r̂.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Batas Disiplin Terhadap Buku 40 dan Buku 42</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan gaya oleh B (Buku 40), sumber B integral (Buku 41), dan simetri Ampère (Buku 42).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah suatu soal diselesaikan dengan Biot–Savart atau Ampère.</p>
+  <h4>Poin bahasan</h4><p>Buku 40: F = qv×B &amp; IL×B; Buku 41: B dari integral arus (Biot–Savart); Buku 42: hukum Ampère dan induktansi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Biot–Savart berlaku umum untuk semua geometri arus tunak; Ampère praktis hanya saat simetri tinggi (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Biot–Savart untuk kawat pendek, loop tunggal, atau titik di luar sumbu simetri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Medan pada sumbu loop lingkaran tunggal tidak punya simetri cukup untuk Ampère sehingga wajib dihitung dengan Biot–Savart. Latihan: Pilah 3 kasus (segmen kawat 5 cm, solenoida tak hingga, gaya Lorentz).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas induktansi diri L atau hukum Faraday.</p>
+  <h4>Keterkaitan</h4><p>Menjaga bebas tumpang tindih lintas buku.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa memakai hukum Ampère sederhana pada segmen kawat berhingga.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Konstanta Permeabilitas Vakum µ₀ dan Hubungan dengan c</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan nilai µ₀ = 4π × 10⁻⁷ N/A² serta hubungannya dengan ε₀ dan laju cahaya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi 1/√(µ₀ ε₀) = c.</p>
+  <h4>Poin bahasan</h4><p>Orde besaran µ₀/(4π) = 10⁻⁷ T·m/A yang memudahkan hitung cepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>c = 1 / √(µ₀ ε₀) (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan µ₀/(4π) = 10⁻⁷ untuk mempercepat evaluasi numerik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 1/√(4π×10⁻⁷ × 8,854×10⁻¹²) = 2,998 × 10⁸ m/s = c. Latihan: Tuliskan satuan SI setara µ₀ dalam H/m dan T·m/A.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi redefinisi SI 2019 dijelaskan singkat tanpa metrologi lanjut.</p>
+  <h4>Keterkaitan</h4><p>Dipakai di seluruh bab perhitungan.</p>
+  <h4>Kesalahan umum</h4><p>Salah menuliskan pangkat µ₀ sebagai 10⁻⁹ atau 10⁻⁵.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Vektor Posisi Sumber r′, Titik Uji r, dan Separasi ℛ</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan notasi standar Griffiths untuk menghindari salah tanda dalam integral vektor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung vektor separasi ℛ = r − r′ dan unit vektor ℛ̂.</p>
+  <h4>Poin bahasan</h4><p>r′ lokasi elemen arus; r lokasi titik pengamatan; ℛ = r − r′; ℛ̂ = ℛ / |ℛ|.</p>
+  <h4>Definisi &amp; notasi</h4><p>dB(r) = (µ₀ I / 4π) (dl′ × ℛ̂) / ℛ² (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar selalu kedua titik sumber dan pengamatan pada sumbu Kartesius/silinder sebelum berhitung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sumber di r′ = (0, 0, 2) m dan titik uji di r = (3, 0, 2) m memiliki ℛ = (3, 0, 0) m dan ℛ̂ = (1, 0, 0). Latihan: Hitung ℛ jika titik uji berada di (0, 4, 2) m.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas potensial vektor A lanjut secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Alat matematika inti Bab 2–8.</p>
+  <h4>Kesalahan umum</h4><p>Menukar arah ℛ menjadi r′ − r sehingga tanda arah medan B terbalik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Syarat Arus Tunak (Steady Current) dan Keterbatasan Statis</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa Biot–Savart tepat hanya bila kerapatan arus konstan terhadap waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: hukum Biot-Savart: Menghitung Medan dari Arus untuk dipakai pada bab berikutnya, "Pendalaman: bandingkan dengan hukum Ampère". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memeriksa kondisi ∇ · J = 0 sebelum menerapkan Biot–Savart.</p>
+  <h4>Poin bahasan</h4><p>Arus kontinu tanpa penumpukan muatan (∂ρ/∂t = 0); batas kuasi-statis frekuensi rendah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batas berlaku: panjang alat ≪ λ gelombang EM (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa selalu bahwa jalur arus membentuk lintasan tertutup penuh untuk realisasi fisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat pendek terisolasi secara fisik tidak mungkin memiliki arus tunak tanpa sumber/tampungan; Biot–Savart segmen tunggal dipakai sebagai blok superposisi rangkaian tertutup. Latihan: Jelaskan mengapa gelombang radio GHz melanggar asumsi Biot–Savart statis.</p>
+  <h4>Batas Cakupan</h4><p>Persamaan Jefimenko berubah waktu berada di elektrodinamika lanjut.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi batas asumsi Bab 17 Buku 40.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan Biot–Savart mentah pada antena pemancar pulsa nanodetik.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Bentuk Umum Biot–Savart untuk Arus Permukaan K dan Volume J</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas hukum dari kawat tipis ke pelat arus dan silinder berarus padat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan pasangan I dl, K dA, dan J dτ beserta satuannya.</p>
+  <h4>Poin bahasan</h4><p>I (A) garis; K (A/m) permukaan; J (A/m²) volume.</p>
+  <h4>Definisi &amp; notasi</h4><p>B(r) = (µ₀/4π) ∫ (J(r′) × ℛ̂)/ℛ² dτ′ (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan pemeriksaan dimensi sebelum mengganti I dl menjadi K dA atau J dτ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pita tembaga lebar w = 0,02 m membawa arus I = 10 A merata memiliki rapat arus permukaan K = 10/0,02 = 500 A/m. Latihan: Hitung J untuk kawat berjari-jari 1 mm membawa I = 5 A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas distribusi arus kulit (skin effect) AC.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan membuka Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur satuan A/m dan A/m² di dalam satu integral.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Pendalaman: bandingkan dengan hukum Ampère</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère; Penerapan bandingkan dengan hukum Ampère pada kasus nyata; Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: bandingkan dengan hukum Ampère sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Medan dari Kawat Lurus Berhingga dan Tak Hingga</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan medan dari kawat lurus berhingga dan tak hingga berdasarkan Hukum Biot–Savart.</p>
   <details>
-  <summary><h3>A. Pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Integrasi Biot–Savart Segmen Kawat Lurus Berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus sudut θ₁ dan θ₂ untuk sepotong kawat lurus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian pendalaman: bandingkan dengan hukum Ampère. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bandingkan dengan hukum Ampère tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bandingkan dengan hukum Ampère dalam pendalaman: bandingkan dengan hukum Ampère</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bandingkan dengan hukum Ampère sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Pembaca dikenalkan pada kosakata pokoknya — bandingkan dengan hukum Ampère — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: bandingkan dengan hukum Ampère, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bandingkan dengan hukum Ampère diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bandingkan dengan hukum Ampère pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bandingkan dengan hukum Ampère dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada bandingkan dengan hukum Ampère, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bandingkan dengan hukum Ampère yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bandingkan dengan hukum Ampère dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: bandingkan dengan hukum Ampère. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bandingkan dengan hukum Ampère meletakkan bekal bagi seluruh rangkaian pendalaman: bandingkan dengan hukum Ampère. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bandingkan dengan hukum Ampère sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B = (µ₀ I / 4π s)(sin θ₂ − sin θ₁).</p>
+  <h4>Poin bahasan</h4><p>Jarak tegak lurus s dari kawat; konvensi tanda sudut θ₁ dan θ₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = (µ₀ I / 4π s) (sin θ₂ − sin θ₁) (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sin θ untuk masing-masing ujung dengan memperhatikan letak kaki tegak lurus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat I = 4 A dengan s = 0,10 m dan kedua ujung simetris θ₂ = +45°, θ₁ = −45° memberi B = 10⁻⁷×4/0,10 × (2×0,7071) = 5.66e-06 T. Latihan: Hitung B jika θ₁ = 0° dan θ₂ = 45°.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas gaya antar-kawat paralel penuh (lihat Buku 40).</p>
+  <h4>Keterkaitan</h4><p>Blok penyusun poligon Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Memakai θ terhadap kawat alih-alih terhadap garis tegak lurus s.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>B. Limit Kawat Lurus Tak Hingga: B = µ₀ I / (2π s)</h3></summary>
+  <p><strong>Catatan:</strong> Mengambil limit θ₁ → −90° dan θ₂ → +90°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian pendalaman: bandingkan dengan hukum Ampère. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: bandingkan dengan hukum Ampère</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada pendalaman: bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bandingkan dengan hukum Ampère pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: bandingkan dengan hukum Ampère dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B(s) dan mengevaluasi syarat L ≫ s.</p>
+  <h4>Poin bahasan</h4><p>Hukum 1/s; arah melingkar sesuai genggaman tangan kanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = µ₀ I / (2π s) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan panjang kawat minimal ≥ 10 s agar limit tak hingga akurat &gt; 98%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat panjang I = 10 A pada jarak s = 0,05 m menghasilkan B = 4.00e-05 T (40 µT). Latihan: Pada jarak berapa B turun menjadi 10 µT?</p>
+  <h4>Batas Cakupan</h4><p>Medan dalam inti kawat tebal dibahas di Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Pembanding utama hukum Ampère Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus kawat tak hingga saat jarak titik uji sebanding panjang kawat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan bandingkan dengan hukum Ampère pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kawat Semi-Tak Hingga (Ujung di Dekat Titik Uji)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung B = µ₀ I / (4π s) saat salah satu ujung tepat berada di atas titik uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian pendalaman: bandingkan dengan hukum Ampère. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bandingkan dengan hukum Ampère pada kasus nyata dalam pendalaman: bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bandingkan dengan hukum Ampère sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bandingkan dengan hukum Ampère diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bandingkan dengan hukum Ampère pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bandingkan dengan hukum Ampère dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada bandingkan dengan hukum Ampère, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bandingkan dengan hukum Ampère yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bandingkan dengan hukum Ampère dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bandingkan dengan hukum Ampère sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bandingkan dengan hukum Ampère rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: bandingkan dengan hukum Ampère. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode bayangan: muatan cermin pada konduktor ter-ground, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menilai mengapa nilainya tepat setengah kawat tak hingga.</p>
+  <h4>Poin bahasan</h4><p>θ₁ = 0°, θ₂ = 90° → sin 90° − sin 0° = 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = µ₀ I / (4π s) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan prinsip superposisi: dua kawat semi-tak hingga membentuk satu kawat tak hingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat semi-tak hingga I = 10 A pada s = 0,05 m memberi B = 20 µT (tepat setengah dari 40 µT). Latihan: Apa yang terjadi bila titik uji berada segaris di perpanjangan sumbu kawat?</p>
+  <h4>Batas Cakupan</h4><p>Kabel penyambung rangkaian harus selalu ditambahkan dalam model nyata.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi sudut Bab 2.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ujung kawat memutus medan menjadi nol seketika.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>D. Garis Lurus Segaris dengan Kawat (B = 0)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa perpanjangan kawat lurus tidak menyumbang medan sama sekali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian pendalaman: bandingkan dengan hukum Ampère. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bandingkan dengan hukum Ampère — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: bandingkan dengan hukum Ampère</li>
-    <li>Pokok kegagalan model bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bandingkan dengan hukum Ampère pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: bandingkan dengan hukum Ampère dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan dl × ℛ̂ = 0 untuk titik pada garis lurus kawat.</p>
+  <h4>Poin bahasan</h4><p>Sudut 0° atau 180° membuat perkalian silang bernilai nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_sumbu = 0 (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Eliminasi otomatis semua segmen lurus yang perpanjangannya melewati titik uji P!</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada bentuk huruf L atau U dengan titik uji di perpanjangan salah satu kaki lurus, kontribusi kaki tersebut tepat 0 T. Latihan: Identifikasi segmen mana yang bernilai nol pada rangka persegi setengah terbuka.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku tepat di sumbu garis nol tebal.</p>
+  <h4>Keterkaitan</h4><p>Menyederhanakan superposisi Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Tetap memasukkan integral segmen yang sejajar garis posisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>E. Galat Pendekatan Kawat Tak Hingga vs Berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung persentase kesalahan saat menyederhanakan kawat panjang L menjadi tak hingga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian pendalaman: bandingkan dengan hukum Ampère. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère dalam pendalaman: bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bandingkan dengan hukum Ampère, dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada pendalaman: bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bandingkan dengan hukum Ampère.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bandingkan dengan hukum Ampère, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: bandingkan dengan hukum Ampère yang memuat bandingkan dengan hukum Ampère: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada bandingkan dengan hukum Ampère baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bandingkan dengan hukum Ampère diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bandingkan dengan hukum Ampère, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung ε = 1 − sin θ_max untuk memvalidasi aproksimasi.</p>
+  <h4>Poin bahasan</h4><p>B_berhingga / B_inf = L / √(L² + 4s²) untuk titik tengah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio ketelitian R = L / √(L² + 4s²) (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa rasio L/s sebelum mengabaikan efek ujung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk L = 1,0 m dan s = 0,10 m (L/s = 10), rasio B/B_inf = 1/√1,04 = 0,981 (galat hanya 1,9%). Bila s = 0,5 m (L/s = 2), galat melonjak ke 29%! Latihan: Hitung rasio L/s minimum agar galat ≤ 0,5%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas efek ujung pada kawat melengkung.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kawat 1 meter selalu 'tak hingga' tanpa memeriksa jarak s.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian pendalaman: bandingkan dengan hukum Ampère. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bandingkan dengan hukum Ampère tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère dalam pendalaman: bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: bandingkan dengan hukum Ampère untuk dipakai pada bab berikutnya, "Contoh aplikasi (MRI electromagnet pengantar)". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: bandingkan dengan hukum Ampère dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Contoh aplikasi (MRI electromagnet pengantar)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar contoh aplikasi (MRI electromagnet pengantar); Batas keabsahan dan kegagalan model contoh aplikasi (MRI electromagnet pengantar); Salah tafsir yang lazim mengenai contoh aplikasi (MRI electromagnet pengantar); Pertanyaan terbuka terkait contoh aplikasi (MRI electromagnet pengantar). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh aplikasi (MRI electromagnet pengantar) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Medan dari Loop Poligon dan Segmen Bersudut</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan medan dari loop poligon dan segmen bersudut berdasarkan Hukum Biot–Savart.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar contoh aplikasi (MRI electromagnet pengantar)</h3></summary>
-
+  <summary><h3>A. Pusat Loop Persegi Berarus</h3></summary>
+  <p><strong>Catatan:</strong> Menjumlahkan empat segmen kawat lurus identik di pusat persegi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh aplikasi (MRI electromagnet pengantar) secara tepat dalam rangkaian contoh aplikasi (MRI electromagnet pengantar). Pada akhir subbab, pembaca sanggup membedakan contoh aplikasi (MRI electromagnet pengantar) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh aplikasi (MRI electromagnet pengantar).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh aplikasi (MRI electromagnet pengantar)</li>
-    <li>Pokok hubungan dasar contoh aplikasi (MRI electromagnet pengantar) pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh aplikasi (MRI electromagnet pengantar) dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Unsur istilah yang menyusunnya (contoh aplikasi (MRI electromagnet pengantar)) diurai lebih dulu, sebab kekeliruan pada contoh aplikasi (MRI electromagnet pengantar) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh aplikasi (MRI electromagnet pengantar) bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh aplikasi (MRI electromagnet pengantar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh aplikasi (MRI electromagnet pengantar) diambil kasus yang memuat contoh aplikasi (MRI electromagnet pengantar), lalu contoh aplikasi (MRI electromagnet pengantar) dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh aplikasi (MRI electromagnet pengantar) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh aplikasi (MRI electromagnet pengantar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh aplikasi (MRI electromagnet pengantar). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model contoh aplikasi (MRI electromagnet pengantar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh aplikasi (MRI electromagnet pengantar) meletakkan bekal bagi seluruh rangkaian contoh aplikasi (MRI electromagnet pengantar). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model contoh aplikasi (MRI electromagnet pengantar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh aplikasi (MRI electromagnet pengantar) dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh aplikasi (MRI electromagnet pengantar), kekeliruan khas pembaca adalah tertukar antara contoh aplikasi (MRI electromagnet pengantar) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B_pusat = 2√2 µ₀ I / (π a).</p>
+  <h4>Poin bahasan</h4><p>Setiap sisi berjarak s = a/2, θ = ±45°; arah sama-sama keluar/masuk bidang.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_pusat = 2√2 µ₀ I / (π a) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kalikan kontribusi satu sisi dengan 4 hanya bila seluruh sisi searah putaran arus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Persegi bersisi a = 0,20 m membawa I = 5 A → B = 2.83e-05 T (28,3 µT). Latihan: Bandingkan nilainya dengan loop lingkaran berjari-jari R = 0,10 m.</p>
+  <h4>Batas Cakupan</h4><p>Titik off-center memerlukan penjumlahan 4 segmen tak simetris.</p>
+  <h4>Keterkaitan</h4><p>Latihan superposisi Bab 2.A.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan 4 atau memakai s = a bukan a/2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model contoh aplikasi (MRI electromagnet pengantar)</h3></summary>
-
+  <summary><h3>B. Pusat Segitiga Sama Sisi Berarus</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan rumus segmen pada sudut ±60°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh aplikasi (MRI electromagnet pengantar) secara tepat dalam rangkaian contoh aplikasi (MRI electromagnet pengantar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh aplikasi (MRI electromagnet pengantar) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh aplikasi (MRI electromagnet pengantar)</li>
-    <li>Pokok kegagalan model contoh aplikasi (MRI electromagnet pengantar) pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh aplikasi (MRI electromagnet pengantar) dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Istilah penyusunnya — contoh aplikasi (MRI electromagnet pengantar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh aplikasi (MRI electromagnet pengantar). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh aplikasi (MRI electromagnet pengantar) bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh aplikasi (MRI electromagnet pengantar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh aplikasi (MRI electromagnet pengantar) diambil kasus yang memuat contoh aplikasi (MRI electromagnet pengantar), lalu contoh aplikasi (MRI electromagnet pengantar) dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh aplikasi (MRI electromagnet pengantar) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh aplikasi (MRI electromagnet pengantar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh aplikasi (MRI electromagnet pengantar). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar contoh aplikasi (MRI electromagnet pengantar)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai contoh aplikasi (MRI electromagnet pengantar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar contoh aplikasi (MRI electromagnet pengantar)" sebagai bekal masuk; tanpa bekal itu, contoh aplikasi (MRI electromagnet pengantar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai contoh aplikasi (MRI electromagnet pengantar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh aplikasi (MRI electromagnet pengantar) dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B di pusat berat segitiga sama sisi.</p>
+  <h4>Poin bahasan</h4><p>Jarak s = a / (2√3); sin 60° = √3/2; tiga sisi searah.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = 9 µ₀ I / (2π a) (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa jarak tegak lurus s dari pusat berat ke sisi terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Segitiga sisi a = 0,30 m, I = 2 A menghasilkan B = 9×4π×10⁻⁷×2/(2π×0,30) = 12,0 µT. Latihan: Tunjukkan bahwa rasio B segitiga terhadap persegi untuk keliling sama lebih besar.</p>
+  <h4>Batas Cakupan</h4><p>Poligon tak beraturan dihitung dengan kode numerik.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3.A.</p>
+  <h4>Kesalahan umum</h4><p>Memakai tinggi segitiga penuh alih-alih jarak pusat berat ke sisi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai contoh aplikasi (MRI electromagnet pengantar)</h3></summary>
-
+  <summary><h3>C. Bentuk Kawat Hairpin (U-Shape) dan Busur Lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan dua kawat semi-tak hingga dengan satu busur 180°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh aplikasi (MRI electromagnet pengantar) secara tepat dalam rangkaian contoh aplikasi (MRI electromagnet pengantar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh aplikasi (MRI electromagnet pengantar) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai contoh aplikasi (MRI electromagnet pengantar) dalam contoh aplikasi (MRI electromagnet pengantar)</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh aplikasi (MRI electromagnet pengantar) sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (contoh aplikasi (MRI electromagnet pengantar)) diurai lebih dulu, sebab kekeliruan pada contoh aplikasi (MRI electromagnet pengantar) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh aplikasi (MRI electromagnet pengantar) diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh aplikasi (MRI electromagnet pengantar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh aplikasi (MRI electromagnet pengantar) dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada contoh aplikasi (MRI electromagnet pengantar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh aplikasi (MRI electromagnet pengantar) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh aplikasi (MRI electromagnet pengantar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh aplikasi (MRI electromagnet pengantar). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model contoh aplikasi (MRI electromagnet pengantar)") dan subbab berikutnya ("Pertanyaan terbuka terkait contoh aplikasi (MRI electromagnet pengantar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model contoh aplikasi (MRI electromagnet pengantar)" sebagai bekal masuk; tanpa bekal itu, contoh aplikasi (MRI electromagnet pengantar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait contoh aplikasi (MRI electromagnet pengantar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh aplikasi (MRI electromagnet pengantar) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh aplikasi (MRI electromagnet pengantar) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh aplikasi (MRI electromagnet pengantar). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rumus Larmor bagi radiasi muatan yang dipercepat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung total B di pusat kelengkungan busur.</p>
+  <h4>Poin bahasan</h4><p>Tiap kaki menyumbang µ₀I/(4πR); busur 180° menyumbang µ₀I/(4R).</p>
+  <h4>Definisi &amp; notasi</h4><p>B_tot = (µ₀ I / 4R) (1 + 2/π) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan arah ketiga segmen searah menggunakan aturan tangan kanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hairpin R = 0,05 m, I = 10 A → B = 1.03e-04 T. Latihan: Hitung B bila busur dipotong menjadi sudut 90°.</p>
+  <h4>Batas Cakupan</h4><p>Efek ketebalan kawat sudut tajam diabaikan.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke loop lingkaran Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kontribusi dua kaki lurus saling meniadakan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait contoh aplikasi (MRI electromagnet pengantar)</h3></summary>
-
+  <summary><h3>D. Segmen Kawat Lengkung Umum Ber-busur φ</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan B = (µ₀ I φ) / (4π R) di pusat kelengkungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh aplikasi (MRI electromagnet pengantar) secara tepat dalam rangkaian contoh aplikasi (MRI electromagnet pengantar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh aplikasi (MRI electromagnet pengantar) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait contoh aplikasi (MRI electromagnet pengantar) dalam contoh aplikasi (MRI electromagnet pengantar)</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh aplikasi (MRI electromagnet pengantar) dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — contoh aplikasi (MRI electromagnet pengantar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh aplikasi (MRI electromagnet pengantar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh aplikasi (MRI electromagnet pengantar) bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh aplikasi (MRI electromagnet pengantar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh aplikasi (MRI electromagnet pengantar) diambil kasus yang memuat contoh aplikasi (MRI electromagnet pengantar), lalu contoh aplikasi (MRI electromagnet pengantar) dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh aplikasi (MRI electromagnet pengantar) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh aplikasi (MRI electromagnet pengantar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh aplikasi (MRI electromagnet pengantar). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai contoh aplikasi (MRI electromagnet pengantar)") dan subbab berikutnya ("Sintesis sementara mengenai contoh aplikasi (MRI electromagnet pengantar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai contoh aplikasi (MRI electromagnet pengantar)" sebagai bekal masuk; tanpa bekal itu, contoh aplikasi (MRI electromagnet pengantar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai contoh aplikasi (MRI electromagnet pengantar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh aplikasi (MRI electromagnet pengantar) dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B untuk sudut pusat φ dalam radian.</p>
+  <h4>Poin bahasan</h4><p>Semua elemen dl ⊥ r̂ sehingga sin 90° = 1; panjang total s = R φ.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = (µ₀ I φ) / (4π R), φ dalam radian! (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu konversi derajat ke radian (× π/180).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Busur 60° (π/3 rad), R = 0,10 m, I = 6 A menghasilkan B = 6,28 µT. Latihan: Buktikan rumus berubah ke µ₀I/(2R) saat φ = 2π.</p>
+  <h4>Batas Cakupan</h4><p>Hanya sah tepat di pusat kelengkungan busur.</p>
+  <h4>Keterkaitan</h4><p>Dipakai di gabungan loop–lurus Bab 3.E.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan angka sudut 60° langsung dalam derajat tanpa konversi radian.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai contoh aplikasi (MRI electromagnet pengantar)</h3></summary>
-
+  <summary><h3>E. Loop Koaksial Berpasangan (Berlawanan vs Searah)</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan superposisi tanda pada dua loop paralel kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh aplikasi (MRI electromagnet pengantar) secara tepat dalam rangkaian contoh aplikasi (MRI electromagnet pengantar). Pada akhir subbab, pembaca sanggup membedakan contoh aplikasi (MRI electromagnet pengantar) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh aplikasi (MRI electromagnet pengantar).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai contoh aplikasi (MRI electromagnet pengantar) dalam contoh aplikasi (MRI electromagnet pengantar)</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh aplikasi (MRI electromagnet pengantar), dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — contoh aplikasi (MRI electromagnet pengantar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh aplikasi (MRI electromagnet pengantar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh aplikasi (MRI electromagnet pengantar).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh aplikasi (MRI electromagnet pengantar), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh aplikasi (MRI electromagnet pengantar) yang memuat contoh aplikasi (MRI electromagnet pengantar): diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada contoh aplikasi (MRI electromagnet pengantar) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh aplikasi (MRI electromagnet pengantar) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh aplikasi (MRI electromagnet pengantar), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh aplikasi (MRI electromagnet pengantar). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait contoh aplikasi (MRI electromagnet pengantar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait contoh aplikasi (MRI electromagnet pengantar)" sebagai bekal masuk; tanpa bekal itu, contoh aplikasi (MRI electromagnet pengantar) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh aplikasi (MRI electromagnet pengantar) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar medan dari kawat lurus panjang". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan arah medan neto di titik tengah kedua loop.</p>
+  <h4>Poin bahasan</h4><p>Arus searah → saling menguatkan; arus berlawanan → saling mengurangi (nol tepat di tengah jika identik!).</p>
+  <h4>Definisi &amp; notasi</h4><p>B_tot = B₁ + B₂ (vektor) (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa selalu kesesuaian arah arus sebelum menjumlahkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua loop identik terpisah dengan arus berlawanan menghasilkan B = 0 tepat di bidang tengah, namun gradien dB/dz ≠ 0 (dasar anti-Helmholtz!). Latihan: Jelaskan manfaat kumparan anti-Helmholtz di laboratorium atom dingin.</p>
+  <h4>Batas Cakupan</h4><p>Analisis rinci Helmholtz ada di Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap dua loop identik selalu saling memperkuat tanpa memeriksa arah lilitan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pertanyaan terbuka seputar medan dari kawat lurus panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar medan dari kawat lurus panjang; Mekanisme medan dari kawat lurus panjang langkah demi langkah; Bukti, data, dan contoh pendukung medan dari kawat lurus panjang; Penerapan medan dari kawat lurus panjang pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar medan dari kawat lurus panjang sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Medan dari Loop Lingkaran pada Sumbu z</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan medan dari loop lingkaran pada sumbu z berdasarkan Hukum Biot–Savart.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>A. Penurunan Biot–Savart di Sepanjang Sumbu Loop Lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung komponen aksial dan menunjukkan pembatalan komponen radial oleh simetri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian pertanyaan terbuka seputar medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar medan dari kawat lurus panjang</li>
-    <li>Pokok hubungan dasar medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar medan dari kawat lurus panjang. Ruang subbab berikutnya ("Mekanisme medan dari kawat lurus panjang langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, medan dari kawat lurus panjang meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar medan dari kawat lurus panjang. Ke depan, hasilnya diteruskan ke "Mekanisme medan dari kawat lurus panjang langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada medan dari kawat lurus panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan B_z(z) = (µ₀ I R²) / (2 (R² + z²)^(3/2)).</p>
+  <h4>Poin bahasan</h4><p>Komponen radial saling meniadakan; sin θ = R / √(R²+z²).</p>
+  <h4>Definisi &amp; notasi</h4><p>B_z(z) = (µ₀ I R²) / [2 (R² + z²)^(3/2)] (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor N di pembilang bila kumparan memiliki N lilitan rapat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Loop R = 0,10 m, I = 2 A pada z = 0,10 m menghasilkan B_z = 4.44e-06 T. Latihan: Hitung B_z tepat di pusat loop (z = 0).</p>
+  <h4>Batas Cakupan</h4><p>Titik di luar sumbu membutuhkan integral eliptik lengkap (Bab 4.E).</p>
+  <h4>Keterkaitan</h4><p>Rumus paling penting bagi Helmholtz dan solenoida.</p>
+  <h4>Kesalahan umum</h4><p>Memakai pangkat 1/2 atau 2 pada penyebut (R²+z²) alih-alih 3/2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme medan dari kawat lurus panjang langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Limit Jarak Jauh (z ≫ R) dan Bentuk Dipol Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan B_z dengan momen dipol m = I π R².</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian pertanyaan terbuka seputar medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme medan dari kawat lurus panjang langkah demi langkah dalam pertanyaan terbuka seputar medan dari kawat lurus panjang</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar medan dari kawat lurus panjang") dan subbab berikutnya ("Bukti, data, dan contoh pendukung medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar medan dari kawat lurus panjang dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada medan dari kawat lurus panjang, kekeliruan khas pembaca adalah tertukar antara medan dari kawat lurus panjang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan B_z ≈ (µ₀ / 2π) (m / z³).</p>
+  <h4>Poin bahasan</h4><p>Peluruhan 1/z³ khas dipol magnetik jauh (dibanding 1/s kawat lurus!).</p>
+  <h4>Definisi &amp; notasi</h4><p>B_dip,z = µ₀ m / (2π z³) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa rasio z/R ≥ 5 sebelum memakai limit dipol jauh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Loop R = 0,05 m, I = 10 A (m = 0,0785 A·m²) pada z = 0,5 m menghasilkan B_z ≈ 1,26×10⁻⁷ T. Latihan: Berapa kali lipat B turun bila jarak z digandakan di zona dipol?</p>
+  <h4>Batas Cakupan</h4><p>Medan dipol arah ekuator (−µ₀m/4πr³) dirujuk ke buku lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4 ke dipol Buku 40.</p>
+  <h4>Kesalahan umum</h4><p>Mengira medan loop meluruh sebagai 1/z² seperti muatan titik listrik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>C. Kumparan Tipis N Lilitan dan Ketebalan Gulungan</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan rumus loop saat jari-jari kawat jauh lebih kecil dari R.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian pertanyaan terbuka seputar medan dari kawat lurus panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok medan dari kawat lurus panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar medan dari kawat lurus panjang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Mekanisme medan dari kawat lurus panjang langkah demi langkah") dan subbab berikutnya ("Penerapan medan dari kawat lurus panjang pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme medan dari kawat lurus panjang langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan medan dari kawat lurus panjang pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B(0) = µ₀ N I / (2R).</p>
+  <h4>Poin bahasan</h4><p>Semua lilitan bertumpuk di radius rata-rata R.</p>
+  <h4>Definisi &amp; notasi</h4><p>B(0) = µ₀ N I / (2R) (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah panjang aksial kumparan jauh lebih pendek dari diameter 2R.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kumparan N = 50 lilitan, R = 0,10 m, I = 1 A memberi B(0) = 3,14×10⁻⁴ T (3,14 G). Latihan: Hitung I yang diperlukan untuk mencapai 1 mT.</p>
+  <h4>Batas Cakupan</h4><p>Kumparan panjang beralih ke rumus solenoida Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Dasar eksperimen galvanometer tangen.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan lebar gulungan bila panjang kumparan sebanding dengan R.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan medan dari kawat lurus panjang pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Variasi Gradien dB_z/dz di Sumbu Loop</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan titik di mana kemiringan medan paling curam (titik belok).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian pertanyaan terbuka seputar medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan medan dari kawat lurus panjang pada kasus nyata dalam pertanyaan terbuka seputar medan dari kawat lurus panjang</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung medan dari kawat lurus panjang") dan subbab berikutnya ("Salah tafsir yang lazim mengenai medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar medan dari kawat lurus panjang dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada medan dari kawat lurus panjang, kekeliruan khas pembaca adalah tertukar antara medan dari kawat lurus panjang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan d²B_z/dz² = 0 tepat pada z = ±R/2.</p>
+  <h4>Poin bahasan</h4><p>Sifat geometris mendasar yang langsung melatarbelakangi desain kumparan Helmholtz.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik belok loop tunggal: z = ±R/2 (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan titik z = R/2 untuk meniadakan turunan kedua medan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk loop R = 0,20 m, titik perubahan kelengkungan medan tercepat terletak tepat di z = ±0,10 m dari pusat loop. Latihan: Hitung rasio B(R/2) terhadap B(0).</p>
+  <h4>Batas Cakupan</h4><p>Turunan orde-4 untuk Maxwell coils hanya disebut ringkas.</p>
+  <h4>Keterkaitan</h4><p>Landasan langsung Bab 5 (Helmholtz).</p>
+  <h4>Kesalahan umum</h4><p>Mencari keseragaman medan hanya dari nilai B tanpa mengecek turunannya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>E. Medan di Luar Sumbu (Off-Axis) Secara Kualitatif</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa rumus tertutup analitik tidak lagi sederhana di luar sumbu z.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian pertanyaan terbuka seputar medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai medan dari kawat lurus panjang dalam pertanyaan terbuka seputar medan dari kawat lurus panjang</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan medan dari kawat lurus panjang pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan medan dari kawat lurus panjang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada medan dari kawat lurus panjang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali kebutuhan integral eliptik atau simulasi numerik untuk medan off-axis.</p>
+  <h4>Poin bahasan</h4><p>Integral Biot–Savart menghasilkan integral eliptik K(k) dan E(k); peta kontur medan toroidal-like.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk r ≠ 0, gunakan metode numerik Python/Biot–Savart diskrit (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan integrasi segmen-pendek (discretization) di komputer bila membutuhkan B(r, z).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Memecah lingkaran menjadi 360 segmen lurus pendek di Python menghitung B di sembarang titik (x, y, z) akurat hingga &lt; 0,01%. Latihan: Sebutkan 1 kelemahan saat titik pengamatan terlalu dekat ke satu kawat.</p>
+  <h4>Batas Cakupan</h4><p>Detail penurunan integral eliptik di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Jembatan ke Bab 10 (komputasi numerik).</p>
+  <h4>Kesalahan umum</h4><p>Mencoba memasukkan jari-jari off-axis ke rumus sumbu z.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian pertanyaan terbuka seputar medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan medan dari kawat lurus panjang dalam pertanyaan terbuka seputar medan dari kawat lurus panjang</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar medan dari kawat lurus panjang untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang bandingkan dengan hukum Ampère". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada medan dari kawat lurus panjang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar medan dari kawat lurus panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang bandingkan dengan hukum Ampère</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère; Mekanisme bandingkan dengan hukum Ampère langkah demi langkah; Penerapan bandingkan dengan hukum Ampère pada kasus nyata; Teknik pengukuran yang terkait dengan bandingkan dengan hukum Ampère. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang bandingkan dengan hukum Ampère sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Kumparan Helmholtz dan Medan Hampir Seragam</h2></summary>
+<p><strong>Catatan:</strong> Membahas pasangan dua loop berjarak d = R yang menghasilkan daerah homogen terbaik di laboratorium.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>A. Syarat Jarak Helmholtz d = R</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pembatalan turunan pertama dan kedua di titik tengah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Pada akhir subbab, pembaca sanggup membedakan bandingkan dengan hukum Ampère dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère</li>
-    <li>Pokok hubungan dasar bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bandingkan dengan hukum Ampère, dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bandingkan dengan hukum Ampère.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bandingkan dengan hukum Ampère, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang bandingkan dengan hukum Ampère yang memuat bandingkan dengan hukum Ampère: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan diterapkan pada bandingkan dengan hukum Ampère baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bandingkan dengan hukum Ampère diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bandingkan dengan hukum Ampère, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Ruang subbab berikutnya ("Mekanisme bandingkan dengan hukum Ampère langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bandingkan dengan hukum Ampère meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Ke depan, hasilnya diteruskan ke "Mekanisme bandingkan dengan hukum Ampère langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bandingkan dengan hukum Ampère ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B_H = (4/5)^(3/2) µ₀ N I / R.</p>
+  <h4>Poin bahasan</h4><p>Jarak pisah d tepat sama dengan jari-jari R; arus searah sama besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_H ≈ 0,7155 µ₀ N I / R (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa toleransi jarak mekanik penyangga kedua kumparan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: R = 0,20 m, N = 100, I = 1 A → B_H = 4.50e-04 T. Latihan: Hitung arus agar B_H = 1,0 mT.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sistem Maxwell 3-koil.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 4.D.</p>
+  <h4>Kesalahan umum</h4><p>Memasang jarak dua kumparan sebesar 2R (diameter, bukan radius!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme bandingkan dengan hukum Ampère langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Daerah Homogenitas ±1% di Sekitar Pusat</h3></summary>
+  <p><strong>Catatan:</strong> Mengkuantifikasi ukuran bola ruang kerja seragam Helmholtz.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bandingkan dengan hukum Ampère — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bandingkan dengan hukum Ampère langkah demi langkah dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère") dan subbab berikutnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bandingkan dengan hukum Ampère pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang bandingkan dengan hukum Ampère dengan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bandingkan dengan hukum Ampère, kekeliruan khas pembaca adalah tertukar antara bandingkan dengan hukum Ampère dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menilai apakah sampel uji muat di dalam zona ±1%.</p>
+  <h4>Poin bahasan</h4><p>Homogenitas sangat baik hingga ~±0,3 R dari pusat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variasi orde-4: ΔB/B ∝ (z/R)⁴ (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kumparan lebih besar bila sampel uji memerlukan volume homogen luas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada Helmholtz R = 0,50 m, sampel hingga diameter ~30 cm berada dalam keseragaman ±1%. Latihan: Berapa perubahan relatif bila z/R naik dua kali lipat?</p>
+  <h4>Batas Cakupan</h4><p>Simulasi 3D penuh di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Panduan desain eksperimen.</p>
+  <h4>Kesalahan umum</h4><p>Mengira seluruh ruang antara dua loop seragam hingga dekat kawat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan bandingkan dengan hukum Ampère pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pasangan Anti-Helmholtz (Gradien Konstan)</h3></summary>
+  <p><strong>Catatan:</strong> Membalik arus salah satu kumparan untuk menciptakan B=0 dan gradien linier di pusat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bandingkan dengan hukum Ampère — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bandingkan dengan hukum Ampère pada kasus nyata dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — bandingkan dengan hukum Ampère — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang bandingkan dengan hukum Ampère, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Mekanisme bandingkan dengan hukum Ampère langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bandingkan dengan hukum Ampère langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang bandingkan dengan hukum Ampère dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bandingkan dengan hukum Ampère, kekeliruan khas pembaca adalah tertukar antara bandingkan dengan hukum Ampère dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan pemakaian anti-Helmholtz pada perangkap atom (MOT).</p>
+  <h4>Poin bahasan</h4><p>B(0) = 0; gradien dB/dz konstan maksimum pada jarak d ≈ √3 R.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip nol-medan di pusat untuk menahan atom netral dingin (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan polaritas salah satu kumparan benar-benar terbalik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada jarak z kecil di pusat anti-Helmholtz, B_z ≈ g_B z menciptakan gaya tarik proporsional posisi. Latihan: Bandingkan arah medan di pusat Helmholtz vs anti-Helmholtz.</p>
+  <h4>Batas Cakupan</h4><p>Fisika laser pendingin atom dibahas di Fisika Atom.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3.E.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap anti-Helmholtz menghasilkan medan lebih kuat di pusat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>D. Kompensasi Medan Bumi Tiga Sumbu</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan tiga pasang Helmholtz ortogonal (x, y, z).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan bandingkan dengan hukum Ampère dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — bandingkan dengan hukum Ampère — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang bandingkan dengan hukum Ampère, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bandingkan dengan hukum Ampère pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang bandingkan dengan hukum Ampère dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bandingkan dengan hukum Ampère, kekeliruan khas pembaca adalah tertukar antara bandingkan dengan hukum Ampère dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung arus tiap sumbu untuk menolkan B Bumi lokal.</p>
+  <h4>Poin bahasan</h4><p>Tiga sumbu independen; kontrol arus searah presisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_coil = −B_Bumi untuk tiap komponen (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi nol medan dengan magnetometer 3-sumbu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menolkan B_z = 30 µT, B_y = 40 µT, dan B_x = 0, hanya sumbu z dan y yang diberi arus proporsional. Latihan: Sebutkan 1 eksperimen yang memerlukan ruang nol medan.</p>
+  <h4>Batas Cakupan</h4><p>Pengaruh fluktuasi harian ionosfer tidak diuraikan.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi nyata Helmholtz.</p>
+  <h4>Kesalahan umum</h4><p>Mengira satu pasang kumparan cukup menolkan vektor 3D B Bumi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>E. Estimasi Daya Listrik dan Pemanasan Kumparan</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung konsumsi daya I²R saat merancang Helmholtz medan kuat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Pada akhir subbab, pembaca sanggup membedakan bandingkan dengan hukum Ampère dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bandingkan dengan hukum Ampère, dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bandingkan dengan hukum Ampère.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bandingkan dengan hukum Ampère, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang bandingkan dengan hukum Ampère yang memuat bandingkan dengan hukum Ampère: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada bandingkan dengan hukum Ampère baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bandingkan dengan hukum Ampère diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bandingkan dengan hukum Ampère, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan bandingkan dengan hukum Ampère") dan subbab berikutnya ("Sintesis sementara mengenai bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung daya disipasi dari N, R, dan resistansi kawat.</p>
+  <h4>Poin bahasan</h4><p>P = I² R; kompromi memperbanyak N vs memperbesar arus I.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk B tetap, N·I konstan tetapi P ∝ N (untuk luas kawat tetap) (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan kawat lebih tebal bila target medan di atas beberapa mT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila resistansi sepasang kumparan total 5 Ω pada I = 2 A, daya panas mencapai 20 W (mudah dingin alami). Latihan: Hitung daya jika arus dinaikkan 3×.</p>
+  <h4>Batas Cakupan</h4><p>Analisis pendinginan air tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menaikkan arus tanpa mengecek batas suhu isolasi email.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai bandingkan dengan hukum Ampère</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian salah tafsir yang lazim tentang bandingkan dengan hukum Ampère. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bandingkan dengan hukum Ampère tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bandingkan dengan hukum Ampère dalam salah tafsir yang lazim tentang bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bandingkan dengan hukum Ampère, dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bandingkan dengan hukum Ampère.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bandingkan dengan hukum Ampère, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang bandingkan dengan hukum Ampère yang memuat bandingkan dengan hukum Ampère: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada bandingkan dengan hukum Ampère baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bandingkan dengan hukum Ampère diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bandingkan dengan hukum Ampère, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang bandingkan dengan hukum Ampère untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang solenoid dan toroid". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Batas keabsahan uraian tentang solenoid dan toroid</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui mekanisme solenoid dan toroid langkah demi langkah; Bukti, data, dan contoh pendukung solenoid dan toroid; Salah tafsir yang lazim mengenai solenoid dan toroid; Pertanyaan terbuka terkait solenoid dan toroid. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang solenoid dan toroid sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Solenoida Berhingga dan Tak Hingga</h2></summary>
+<p><strong>Catatan:</strong> Menghitung medan aksial solenoida menggunakan integrasi tumpukan loop Biot–Savart.</p>
   <details>
-  <summary><h3>A. Mekanisme solenoid dan toroid langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Integrasi Solenoida Berhingga (Sudut θ₁ dan θ₂)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan B_z = (µ₀ n I / 2)(cos θ₂ − cos θ₁).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian batas keabsahan uraian tentang solenoid dan toroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil solenoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme solenoid dalam batas keabsahan uraian tentang solenoid dan toroid</li>
-    <li>Pokok toroid langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang solenoid dan toroid. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, solenoid dan toroid meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang solenoid dan toroid. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang solenoid dan toroid dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada solenoid dan toroid, kekeliruan khas pembaca adalah tertukar antara solenoid dan toroid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B di pusat maupun di ujung mulut solenoida.</p>
+  <h4>Poin bahasan</h4><p>n = N/L rapat lilitan per meter; sudut θ terhadap sumbu dari titik uji ke ujung solenoida.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_z = (µ₀ n I / 2) (cos θ₂ − cos θ₁) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan menggunakan cos θ (bukan sin θ seperti kawat lurus!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Solenoida panjang L = 0,40 m, R = 0,05 m, n = 1000/m, I = 2 A di pusat memiliki B_z = 2.44e-03 T. Latihan: Hitung B di pusat bila L = 1,0 m.</p>
+  <h4>Batas Cakupan</h4><p>Titik di luar sumbu solenoida berhingga di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Dasar Bab 6.B–C.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar memakai rumus sin θ milik kawat lurus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung solenoid dan toroid</h3></summary>
-
+  <summary><h3>B. Limit Solenoida Tak Hingga: B = µ₀ n I</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan medan di dalam seragam penuh dan di luar bernilai nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian batas keabsahan uraian tentang solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang solenoid dan toroid</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung solenoid pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — solenoid; toroid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang solenoid dan toroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang solenoid dan toroid. Ruang subbab sebelumnya ("Mekanisme solenoid dan toroid langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme solenoid dan toroid langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang solenoid dan toroid dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B = µ₀ n I dan memeriksa syarat L ≫ R.</p>
+  <h4>Poin bahasan</h4><p>Medan konstan tak bergantung posisi radial maupun jarak dari pusat.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = µ₀ (N / L) I (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan L ≥ 10 R agar pendekatan tak hingga akurat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: n = 2000 lilitan/m, I = 5 A → B = 0.0126 T (12,6 mT). Latihan: Berapa rapat lilitan n untuk mencapai 0,1 T dengan I = 10 A?</p>
+  <h4>Batas Cakupan</h4><p>Pemasangan inti besi menaikkan B sebesar faktor µ_r.</p>
+  <h4>Keterkaitan</h4><p>Pembanding langsung hukum Ampère Buku 42.</p>
+  <h4>Kesalahan umum</h4><p>Mengira rumus µ₀ n I masih eksak tepat di tepi mulut solenoida.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai solenoid dan toroid</h3></summary>
-
+  <summary><h3>C. Medan di Ujung Solenoida (B_ujung = ½ B_pusat)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa medan jatuh tepat separuhnya di mulut ujung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian batas keabsahan uraian tentang solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai solenoid dalam batas keabsahan uraian tentang solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang solenoid dan toroid. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung solenoid dan toroid") dan subbab berikutnya ("Pertanyaan terbuka terkait solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada solenoid dan toroid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rumus Larmor bagi radiasi muatan yang dipercepat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan B(ujung) = µ₀ n I / 2.</p>
+  <h4>Poin bahasan</h4><p>Di ujung, satu sudut = 90° (cos=0) dan satu lagi → 0° (cos=1).</p>
+  <h4>Definisi &amp; notasi</h4><p>B_ujung = ½ µ₀ n I (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selalu faktor ½ saat sensor diletakkan rata di mulut solenoida.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Solenoida yang menghasilkan 12,6 mT di tengah hanya menghasilkan 6,3 mT tepat di lubang ujungnya. Latihan: Jelaskan mengapa garis medan mulai melebar keluar di mulut ujung.</p>
+  <h4>Batas Cakupan</h4><p>Profil radial fringing detail di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan fenomena gaya tarik paku di mulut solenoida.</p>
+  <h4>Kesalahan umum</h4><p>Memakai nilai pusat µ₀ n I di ujung kumparan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait solenoid dan toroid</h3></summary>
-
+  <summary><h3>D. Solenoida Berlapis Banyak (Thick Solenoid)</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan perhitungan saat gulungan memiliki tebal radial (R_2 − R_1).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian batas keabsahan uraian tentang solenoid dan toroid. Pada akhir subbab, pembaca sanggup membedakan solenoid dari toroid dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang solenoid dan toroid.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait solenoid dalam batas keabsahan uraian tentang solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solenoid dan toroid sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solenoid dan toroid diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solenoid dan toroid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solenoid dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada solenoid dan toroid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solenoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solenoid dan toroid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang solenoid dan toroid. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai solenoid dan toroid") dan subbab berikutnya ("Sintesis sementara mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solenoid dan toroid sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan faktor geometri Fabry secara konseptual.</p>
+  <h4>Poin bahasan</h4><p>Rasio ketebalan terhadap jari-jari dalam; pengaruh kepadatan lilitan efektif.</p>
+  <h4>Definisi &amp; notasi</h4><p>B pusat mendekati integral atas lapisan radius R₁ ke R₂ (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk estimasi awal, pakai radius rata-rata R_avg = (R₁ + R₂)/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Solenoida tipis R₁ = 50 mm, R₂ = 60 mm dapat didekati cukup baik dengan R_avg = 55 mm. Latihan: Kapan aproksimasi lapis tipis gagal?</p>
+  <h4>Batas Cakupan</h4><p>Optimasi coil Bitter air-cooled berada di teknik magnet tinggi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi desain solenoida Bab 6.A.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan radius dalam saja untuk solenoida ber-dinding tebal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai solenoid dan toroid</h3></summary>
-
+  <summary><h3>E. Solenoida Superkonduktor sebagai Pengantar MRI</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bagaimana solenoida berarus ratusan A tanpa hambatan menghasilkan 1,5–3 T stabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian batas keabsahan uraian tentang solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai solenoid dalam batas keabsahan uraian tentang solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solenoid dan toroid sebagaimana dirumuskan pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solenoid dan toroid diringkas oleh pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solenoid dan toroid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solenoid dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada solenoid dan toroid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solenoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solenoid dan toroid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang solenoid dan toroid. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang solenoid dan toroid untuk dipakai pada bab berikutnya, "Keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solenoid dan toroid sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rapat lilitan solenoida MRI 1,5 T.</p>
+  <h4>Poin bahasan</h4><p>Pendinginan helium cair 4,2 K; mode arus persisten; stabilitas ppm.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = µ₀ n I tetap berlaku persis! (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung perkalian n·I untuk melihat kebutuhan skala arus raksasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk mencapai B = 1,5 T dengan arus persisten I = 300 A, dibutuhkan rapat lilitan n = 1,5 / (4π×10⁻⁷ × 300) ≈ 3979 lilitan/m (~4000/m!). Latihan: Mengapa kawat tembaga biasa tidak realistis untuk tugas tersebut?</p>
+  <h4>Batas Cakupan</h4><p>Desain cryostat helium cair dibahas lebih dalam di Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori solenoida ke aplikasi medis utama.</p>
+  <h4>Kesalahan umum</h4><p>Mengira magnet MRI memakai magnet permanen neodimium murni.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère; Mekanisme bandingkan dengan hukum Ampère langkah demi langkah; Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère; Penerapan bandingkan dengan hukum Ampère pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Toroid dan Kurungan Medan Tertutup</h2></summary>
+<p><strong>Catatan:</strong> Membahas solenoida melingkar tertutup (donat) yang mengurung seluruh garis fluks di dalam.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>A. Medan di Dalam Toroid: B(r) = µ₀ N I / (2π r)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa medan di dalam toroid tidak seragam secara radial.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bandingkan dengan hukum Ampère tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme bandingkan dengan hukum Ampère langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bandingkan dengan hukum Ampère meletakkan bekal bagi seluruh rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme bandingkan dengan hukum Ampère langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bandingkan dengan hukum Ampère, kekeliruan khas pembaca adalah tertukar antara bandingkan dengan hukum Ampère dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B di radius dalam r_a dan luar r_b.</p>
+  <h4>Poin bahasan</h4><p>B ∝ 1/r di dalam rongga; B = 0 di luar maupun lubang tengah toroid ideal.</p>
+  <h4>Definisi &amp; notasi</h4><p>B(r) = µ₀ N I / (2π r) untuk r_a &lt; r &lt; r_b (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa selalu rasio r_b / r_a untuk menilai keseragaman medan (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Toroid N = 500, I = 2 A, r_a = 0,08 m, r_b = 0,12 m → B(r_a) = 2.50e-03 T dan B(r_b) = 1.67e-03 T. Latihan: Hitung B di radius rata-rata 0,10 m.</p>
+  <h4>Batas Cakupan</h4><p>Efek kemiringan heliks lilitan (komponen aksial kecil) diabaikan.</p>
+  <h4>Keterkaitan</h4><p>Pembanding solenoida Bab 6 dan Ampère Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira medan di dalam toroid benar-benar konstan di seluruh penampang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme bandingkan dengan hukum Ampère langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Fluks Total Menembus Penampang Persegi Toroid</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan B(r) terhadap dr untuk menghitung Φ_B.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan bandingkan dengan hukum Ampère dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bandingkan dengan hukum Ampère langkah demi langkah dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bandingkan dengan hukum Ampère sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bandingkan dengan hukum Ampère diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bandingkan dengan hukum Ampère pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bandingkan dengan hukum Ampère dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada bandingkan dengan hukum Ampère, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bandingkan dengan hukum Ampère yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bandingkan dengan hukum Ampère dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère") dan subbab berikutnya ("Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bandingkan dengan hukum Ampère sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bandingkan dengan hukum Ampère rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode bayangan: muatan cermin pada konduktor ter-ground, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung Φ_B = (µ₀ N I h / 2π) ln(r_b / r_a).</p>
+  <h4>Poin bahasan</h4><p>Penampang lebar (r_b − r_a) dan tinggi h.</p>
+  <h4>Definisi &amp; notasi</h4><p>Φ_B = (µ₀ N I h / 2π) ln(r_b / r_a) (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan logaritma natural ln, bukan log₁₀!</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: N = 500, I = 2 A, h = 0,05 m, r_b/r_a = 1,5 → Φ_B = 4,05×10⁻⁶ Wb. Latihan: Hitung Φ_B jika r_b/r_a = 2,0.</p>
+  <h4>Batas Cakupan</h4><p>Induktansi toroid L = NΦ/I dibahas di buku induksi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 7.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan B rata-rata sederhana dengan luas saat r_b ≫ r_a.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>C. Keunggulan Pengurungan Fluks vs Kebocoran Medan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa induktor dan trafo toroidal sangat rendah interferensi EMI.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bandingkan dengan hukum Ampère sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bandingkan dengan hukum Ampère diringkas oleh pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bandingkan dengan hukum Ampère pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bandingkan dengan hukum Ampère dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada bandingkan dengan hukum Ampère, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bandingkan dengan hukum Ampère yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bandingkan dengan hukum Ampère dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme bandingkan dengan hukum Ampère langkah demi langkah") dan subbab berikutnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bandingkan dengan hukum Ampère langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bandingkan dengan hukum Ampère pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bandingkan dengan hukum Ampère sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan bocoran medan solenoida terbuka terhadap toroid tertutup.</p>
+  <h4>Poin bahasan</h4><p>Medan luar toroid ideal hampir nol sehingga tak mengganggu sirkuit sensitif terdekat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aplikasi: power supply audio, SMPS, dan inti tokamak fusi (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih geometri toroid bila kedekatan komponen elektronik sensitif membatasi bocoran B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Transformator toroidal pada penguat audio mencegah dengung 50 Hz masuk ke rangkaian penguat awal. Latihan: Sebutkan 1 kelemahan biaya manufaktur toroid dibanding solenoida lurus.</p>
+  <h4>Batas Cakupan</h4><p>Kajian tokamak MHD berada di Fisika Plasma.</p>
+  <h4>Keterkaitan</h4><p>Konteks teknik elektronika nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan kebocoran akibat gulungan yang tidak rapat merata.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan bandingkan dengan hukum Ampère pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Toroid dengan Inti Feromagnetik dan Celah Udara</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan kenaikan medan oleh µ_r serta peran celah udara mencegah saturasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bandingkan dengan hukum Ampère — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bandingkan dengan hukum Ampère pada kasus nyata dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — bandingkan dengan hukum Ampère — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bandingkan dengan hukum Ampère, kekeliruan khas pembaca adalah tertukar antara bandingkan dengan hukum Ampère dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B dengan faktor µ_r untuk toroid seragam.</p>
+  <h4>Poin bahasan</h4><p>B ≈ µ₀ µ_r N I / (2π r); reluktansi celah udara mendominasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menambah celah udara tipis menstabilkan respons linear terhadap arus (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa batas saturasi besi (~1,6 T) sebelum menaikkan I.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Inti ferrite µ_r = 1000 menaikkan B hingga ratusan kali dibanding inti udara pada arus sama sampai batas jenuh. Latihan: Mengapa celah udara tipis sering sengaja dipotong pada induktor daya DC?</p>
+  <h4>Batas Cakupan</h4><p>Rangkaian magnetik lengkap berada di Bidang 04.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi sifat bahan Buku 40.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan µ_r tetap konstan pada arus sangat tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>E. Limit Jari-Jari Besar Toroid Menuju Solenoida</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan konsistensi matematis kedua rumus saat r_a ≈ r_b ≫ (r_b − r_a).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan bandingkan dengan hukum Ampère dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bandingkan dengan hukum Ampère pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menunjukkan n = N / (2π r) mereduksi toroid ke B = µ₀ n I.</p>
+  <h4>Poin bahasan</h4><p>Keliling L = 2π r sehingga N/(2πr) = N/L = n.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsistensi internal Biot–Savart (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan uji limit ini untuk memverifikasi rumus toroid.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila r_a = 1,00 m dan r_b = 1,01 m, selisih B antara dinding dalam dan luar hanya 1%. Latihan: Hitung variasi relatif B untuk r_a = 0,05 m dan r_b = 0,10 m.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat kohesi Bab 6 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengira solenoida dan toroid merupakan rumus yang saling bertentangan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") dan subbab berikutnya ("Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bandingkan dengan hukum Ampère, kekeliruan khas pembaca adalah tertukar antara bandingkan dengan hukum Ampère dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bandingkan dengan hukum Ampère tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bandingkan dengan hukum Ampère dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — bandingkan dengan hukum Ampère — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang superposisi medan". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan bandingkan dengan hukum Ampère dengan bahasan lain di buku ini dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Salah tafsir yang lazim tentang superposisi medan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian superposisi medan dan kedudukannya dalam bab ini; Penerapan superposisi medan pada kasus nyata; Salah tafsir yang lazim mengenai superposisi medan; Teknik pengukuran yang terkait dengan superposisi medan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang superposisi medan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Arus Permukaan Lembar dan Arus Volume Silinder</h2></summary>
+<p><strong>Catatan:</strong> Memperluas Biot–Savart dari kawat tipis 1D ke lembaran K 2D dan silinder J 3D.</p>
   <details>
-  <summary><h3>A. Pengertian superposisi medan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Medan dari Lembar Arus Datar Tak Hingga (B = µ₀ K / 2)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa medan tak bergantung pada jarak tegak lurus z!</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian salah tafsir yang lazim tentang superposisi medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian superposisi medan dalam salah tafsir yang lazim tentang superposisi medan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: superposisi medan dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — superposisi medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang superposisi medan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada superposisi medan bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal superposisi medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang superposisi medan diambil kasus yang memuat superposisi medan, lalu superposisi medan dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data superposisi medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga superposisi medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang superposisi medan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan superposisi medan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, superposisi medan meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang superposisi medan. Ke depan, hasilnya diteruskan ke "Penerapan superposisi medan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang superposisi medan dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B = µ₀ K / 2 dan arah berlawanan di atas vs bawah lembar.</p>
+  <h4>Poin bahasan</h4><p>K rapat arus permukaan (A/m); analogi kuat terhadap E = σ/(2ε₀) elektrostatika.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = µ₀ K / 2 (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan arah panah B di atas dan bawah lembar berlawanan menggunakan tangan kanan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lembar arus K = 200 A/m menghasilkan B = 1.26e-04 T (0,126 mT) baik pada jarak 1 cm maupun 10 cm! Latihan: Berapa B di antara dua lembar sejajar berarus berlawanan +K dan −K?</p>
+  <h4>Batas Cakupan</h4><p>Hanya tepat untuk titik dekat lembar sangat luas.</p>
+  <h4>Keterkaitan</h4><p>Pembanding hukum Ampère Buku 42.</p>
+  <h4>Kesalahan umum</h4><p>Mengira medan lembar luas meluruh 1/z.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan superposisi medan pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Pelat Konduktor Lebar Terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati transisi medan dari K konstan dekat pusat ke kawat lurus 1/s di jarak jauh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian salah tafsir yang lazim tentang superposisi medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan superposisi medan pada kasus nyata dalam salah tafsir yang lazim tentang superposisi medan</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi medan, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — superposisi medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang superposisi medan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang superposisi medan yang memuat superposisi medan: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada superposisi medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang superposisi medan. Ruang subbab sebelumnya ("Pengertian superposisi medan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian superposisi medan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai superposisi medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada superposisi medan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memilih aproksimasi tepat berdasarkan rasio z/w.</p>
+  <h4>Poin bahasan</h4><p>Dekat (z ≪ w): µ₀ K / 2; jauh (z ≫ w): µ₀ I / (2π z).</p>
+  <h4>Definisi &amp; notasi</h4><p>K = I / w (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak z terhadap lebar pelat w sebelum memilih rumus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pelat PCB lebar 10 mm membawa 2 A (K = 200 A/m) tampak seperti lembar pada z = 0,5 mm dan seperti kawat tipis pada z = 10 cm. Latihan: Mengapa jalur ground plane PCB menahan induktansi lebih rendah?</p>
+  <h4>Batas Cakupan</h4><p>Efek arus eddy AC tinggi di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani kawat lurus dan lembar.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus lembar tak hingga jauh di atas pelat sempit.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai superposisi medan</h3></summary>
-
+  <summary><h3>C. Silinder Berarus Padat Seragam (Rapat Arus J)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung B di dalam (B ∝ s) dan di luar (B ∝ 1/s) silinder tebal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian salah tafsir yang lazim tentang superposisi medan. Pada akhir subbab, pembaca sanggup membedakan superposisi medan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang superposisi medan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai superposisi medan dalam salah tafsir yang lazim tentang superposisi medan</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi medan, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (superposisi medan) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang superposisi medan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang superposisi medan yang memuat superposisi medan: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada superposisi medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang superposisi medan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan superposisi medan pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan superposisi medan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan superposisi medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada superposisi medan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode bayangan: muatan cermin pada konduktor ter-ground); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B(s) di dalam dan luar kawat berjari-jari R.</p>
+  <h4>Poin bahasan</h4><p>Di dalam: B = µ₀ I s / (2π R²); puncak maksimum tepat di permukaan s = R.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_max = µ₀ I / (2π R) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi rasio s/R terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kabel R = 4 mm membawa 10 A → pada s = 2 mm, B = 0,25 mT; di permukaan s = 4 mm, B = 0,50 mT; di s = 8 mm, B = 0,25 mT. Latihan: Di mana letak |B| terbesar pada kabel pejal?</p>
+  <h4>Batas Cakupan</h4><p>Efek kulit AC frekuensi tinggi mengubah J menjadi tak seragam.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap medan di pusat sumbu kabel pejal bernilai tak hingga.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan superposisi medan</h3></summary>
-
+  <summary><h3>D. Kabel Koaksial: Medan di Inti, Celah, dan Luar</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan saling meniadanya medan luar pada kabel koaksial seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian salah tafsir yang lazim tentang superposisi medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan superposisi medan dalam salah tafsir yang lazim tentang superposisi medan</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti superposisi medan sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (superposisi medan) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang superposisi medan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur superposisi medan diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi superposisi medan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus superposisi medan dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada superposisi medan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data superposisi medan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang superposisi medan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang superposisi medan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai superposisi medan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai superposisi medan" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam superposisi medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil superposisi medan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada superposisi medan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang superposisi medan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan B(s) pada ketiga wilayah koaksial.</p>
+  <h4>Poin bahasan</h4><p>s &lt; a: linear; a &lt; s &lt; b: µ₀I/(2πs); s &gt; b: nol!</p>
+  <h4>Definisi &amp; notasi</h4><p>Perisai ideal kabel koaksial menekan interferensi EMI (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan arus kembali di kulit luar sama besar dan berlawanan arah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada kabel koaksial membawa 5 A ke kanan di inti dan 5 A kembali di selubung luar, sensor di luar kabel membaca B = 0 T. Latihan: Apa yang terjadi jika selubung luar tidak membawa arus balik penuh?</p>
+  <h4>Batas Cakupan</h4><p>Analisis impedansi gelombang Z₀ berada di transmisi RF.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan perisai EMI praktis.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap medan luar koaksial tetap sama dengan kawat tunggal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam superposisi medan</h3></summary>
-
+  <summary><h3>E. Ringkasan Transisi 1D–2D–3D Sumber Arus</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan laju peluruhan jarak ketiga dimensi sumber.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian salah tafsir yang lazim tentang superposisi medan. Pada akhir subbab, pembaca sanggup membedakan superposisi medan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang superposisi medan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam superposisi medan dalam salah tafsir yang lazim tentang superposisi medan</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi medan, dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — superposisi medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang superposisi medan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang superposisi medan yang memuat superposisi medan: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada superposisi medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang superposisi medan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan superposisi medan" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang superposisi medan untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang solenoid dan toroid". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan B(r) untuk dipol (1/r³), kawat (1/r), dan lembar (konstan).</p>
+  <h4>Poin bahasan</h4><p>Dipol 1/r³; kawat 1/r; lembar r⁰.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsistensi dimensi panjang integral Biot–Savart (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan skala peluruhan ini sebagai cek cepat kelogisan jawaban.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menjauh 2× lipat menurunkan B dipol 8×, B kawat 2×, namun B lembar tetap 1×. Latihan: Susun tabel 3 baris berisi rumus, sumber, dan laju peluruhan jarak.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat intuisi medan vektor.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar pangkat peluruhan jarak antar-geometri.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang solenoid dan toroid</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar solenoid dan toroid; Penerapan solenoid dan toroid pada kasus nyata; Batas keabsahan dan kegagalan model solenoid dan toroid; Pertanyaan terbuka terkait solenoid dan toroid. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang solenoid dan toroid sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Superposisi Kompleks dan Metode Cakram/Bola Berputar</h2></summary>
+<p><strong>Catatan:</strong> Menggunakan Biot–Savart untuk objek bermuatan yang berputar secara mekanis.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar solenoid dan toroid</h3></summary>
-
+  <summary><h3>A. Cakram Bermuatan Berputar sebagai Tumpukan Loop</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah rapat muatan permukaan σ yang berputar ω menjadi K = σ ω r.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang solenoid dan toroid. Pada akhir subbab, pembaca sanggup membedakan solenoid dari toroid dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang solenoid dan toroid.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang solenoid dan toroid</li>
-    <li>Pokok hubungan dasar solenoid pada subbab ini</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — solenoid; toroid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang solenoid dan toroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang solenoid dan toroid. Ruang subbab berikutnya ("Penerapan solenoid dan toroid pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, solenoid dan toroid meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang solenoid dan toroid. Ke depan, hasilnya diteruskan ke "Penerapan solenoid dan toroid pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada solenoid dan toroid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fotolistrik Einstein E=hf dan pergeseran Compton); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B di pusat cakram berputar.</p>
+  <h4>Poin bahasan</h4><p>dI = σ ω r dr; integrasi dari 0 sampai R memberi B(0) = µ₀ σ ω R / 2.</p>
+  <h4>Definisi &amp; notasi</h4><p>B(0) = µ₀ σ ω R / 2 (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan satuan ω dalam rad/s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Cakram R = 0,1 m, σ = 10⁻⁴ C/m², ω = 100 rad/s → B(0) = 6,28×10⁻¹⁰ T. Latihan: Hitung B(0) jika ω digandakan.</p>
+  <h4>Batas Cakupan</h4><p>Efek relativistik rotasi cepat diabaikan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan elektrostatika ke magnetostatika.</p>
+  <h4>Kesalahan umum</h4><p>Mengira muatan statis yang berputar tidak menimbulkan medan magnet.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan solenoid dan toroid pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Cangkang Bola Bermuatan Berputar</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa medan di dalam cangkang bola seragam sempurna!</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang solenoid dan toroid. Pada akhir subbab, pembaca sanggup membedakan solenoid dari toroid dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang solenoid dan toroid.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan solenoid dalam sejarah perkembangan pemahaman tentang solenoid dan toroid</li>
-    <li>Pokok toroid pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — solenoid; toroid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang solenoid dan toroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang solenoid dan toroid. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar solenoid dan toroid") dan subbab berikutnya ("Batas keabsahan dan kegagalan model solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang solenoid dan toroid dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada solenoid dan toroid, kekeliruan khas pembaca adalah tertukar antara solenoid dan toroid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung momen dipol total cangkang bola berputar.</p>
+  <h4>Poin bahasan</h4><p>K = σ ω R sin θ; B_dalam = (2/3) µ₀ σ ω R konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model klasik sederhana planet/bintang bermuatan (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan koordinat bola untuk memeriksa arah sumbu z.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di dalam bola berputar seragam, seluruh titik memiliki kuat dan arah B sama persis. Latihan: Bagaimana bentuk medan di luar bola berputar?</p>
+  <h4>Batas Cakupan</h4><p>Dinamo magnetohidrodinamik inti Bumi jauh lebih kompleks.</p>
+  <h4>Keterkaitan</h4><p>Menutup perluasan geometri.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka medan di dalam bola berputar nol.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model solenoid dan toroid</h3></summary>
-
+  <summary><h3>C. Pita Arus Berlubang (Metode Superposisi Negatif)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung medan konduktor berongga dengan mengurangi arus negatif fiktif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang solenoid dan toroid. Pada akhir subbab, pembaca sanggup membedakan solenoid dari toroid dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang solenoid dan toroid.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang solenoid dan toroid</li>
-    <li>Pokok kegagalan model solenoid pada subbab ini</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang solenoid dan toroid. Ruang subbab sebelumnya ("Penerapan solenoid dan toroid pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan solenoid dan toroid pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan medan di dalam rongga silinder off-center bersifat seragam!</p>
+  <h4>Poin bahasan</h4><p>B_tot = B_penuh(J) + B_rongga(−J) = (µ₀/2) J × d.</p>
+  <h4>Definisi &amp; notasi</h4><p>d adalah vektor jarak pusat silinder ke pusat rongga (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tanda arus terbalik untuk setiap lubang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dua rongga yang diganti arus fiktif −J langsung menunjukkan pembatalan suku posisi r sehingga medan rongga konstan! Latihan: Hitung |B| di dalam rongga jika J = 10⁶ A/m² dan d = 1 cm.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk rapat arus J seragam.</p>
+  <h4>Keterkaitan</h4><p>Teknik klasik Griffiths Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba mengintegrasikan batas berlubang tak simetris langsung.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait solenoid dan toroid</h3></summary>
-
+  <summary><h3>D. Kawat Melingkar di Dekat Kawat Lurus (Interaksi Gabungan)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung vektor total dari dua geometri berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang solenoid dan toroid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai solenoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait solenoid dalam sejarah perkembangan pemahaman tentang solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — solenoid; toroid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang solenoid dan toroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang solenoid dan toroid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model solenoid dan toroid") dan subbab berikutnya ("Sintesis sementara mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang solenoid dan toroid dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjumlahkan kontribusi Biot–Savart kawat lurus + loop.</p>
+  <h4>Poin bahasan</h4><p>Uraikan vektor ke sumbu x, y, z sebelum penjumlahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_tot = B_kawat + B_loop (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan aturan tangan kanan terpisah untuk masing-masing sumber.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila keduanya menunjuk arah +z di pusat loop, besar B dijumlahkan; bila berlawanan, dikurangkan. Latihan: Hitung I kawat agar B neto di pusat loop tepat nol.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas induksi bersama M.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi superposisi Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan magnitudo tanpa mengecek arah vektor.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai solenoid dan toroid</h3></summary>
-
+  <summary><h3>E. Ringkasan Taktik Memilih Sistem Koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Memilih Kartesius, silinder, atau bola agar integral paling singkat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai solenoid dalam sejarah perkembangan pemahaman tentang solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang solenoid dan toroid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang solenoid dan toroid untuk dipakai pada bab berikutnya, "Teknik analisis terkait bandingkan dengan hukum Ampère". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mencocokkan geometri arus dengan koordinat optimal.</p>
+  <h4>Poin bahasan</h4><p>Kawat lurus → silinder/Kartesius; loop/cakram → silinder; cangkang berputar → bola.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pilihan koordinat yang tepat sering memangkas 80% kesulitan aljabar (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu eksploitasi simetri pembatalan komponen sebelum mengintegralkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menghitung loop lingkaran di koordinat silinder langsung menghapus komponen radial secara simetris. Latihan: Tentukan koordinat terbaik untuk solenoida panjang.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan komputasi numerik Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan koordinat Kartesius pada geometri bola.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Teknik analisis terkait bandingkan dengan hukum Ampère</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère; Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère; Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait bandingkan dengan hukum Ampère sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Komputasi Numerik Biot–Savart untuk Geometri Sembarang</h2></summary>
+<p><strong>Catatan:</strong> Menunjukkan bagaimana memotong arus menjadi N segmen pendek Δl untuk dihitung komputer.</p>
   <details>
-  <summary><h3>A. Pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Diskritisasi Hukum Biot–Savart (Metode Segmen Lurus)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah integral kontinu menjadi jumlah terhingga Σ (µ₀I/4π)(Δl × ℛ̂)/ℛ².</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian teknik analisis terkait bandingkan dengan hukum Ampère. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bandingkan dengan hukum Ampère tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian bandingkan dengan hukum Ampère dalam teknik analisis terkait bandingkan dengan hukum Ampère</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bandingkan dengan hukum Ampère sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bandingkan dengan hukum Ampère diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bandingkan dengan hukum Ampère pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bandingkan dengan hukum Ampère dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada bandingkan dengan hukum Ampère, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bandingkan dengan hukum Ampère yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bandingkan dengan hukum Ampère dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait bandingkan dengan hukum Ampère. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bandingkan dengan hukum Ampère meletakkan bekal bagi seluruh rangkaian teknik analisis terkait bandingkan dengan hukum Ampère. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bandingkan dengan hukum Ampère sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merancang algoritma penjumlahan Biot–Savart diskrit di Python.</p>
+  <h4>Poin bahasan</h4><p>Bagi kurva arus menjadi N titik r_k; hitung vektor Δl_k dan jarak ℛ_k.</p>
+  <h4>Definisi &amp; notasi</h4><p>B ≈ (µ₀ I / 4π) Σ (Δl_k × ℛ_k) / |ℛ_k|³ (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hindari titik uji jatuh tepat di atas r_k (singularitas pembagi nol).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Loop lingkaran dibagi 360 segmen menghasilkan akurasi medan pusat &lt; 0,01% dibanding nilai analitik µ₀I/(2R). Latihan: Sebutkan 1 cara mencegah error pembagian nol di kode.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi GPU CUDA.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti medan off-axis Bab 4.E.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan N terlalu kecil (misal 4) untuk mendekati lingkaran halus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>B. Verifikasi Kode dengan Solusi Analitik</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kebenaran program pada kasus yang jawabannya diketahui eksak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian teknik analisis terkait bandingkan dengan hukum Ampère. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bandingkan dengan hukum Ampère tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam teknik analisis terkait bandingkan dengan hukum Ampère</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bandingkan dengan hukum Ampère, dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bandingkan dengan hukum Ampère.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bandingkan dengan hukum Ampère, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait bandingkan dengan hukum Ampère yang memuat bandingkan dengan hukum Ampère: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada bandingkan dengan hukum Ampère baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bandingkan dengan hukum Ampère diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bandingkan dengan hukum Ampère, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bandingkan dengan hukum Ampère dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menetapkan galat relatif ε = |B_num − B_eksak| / B_eksak.</p>
+  <h4>Poin bahasan</h4><p>Uji benchmark wajib: pusat loop, sumbu loop, kawat panjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat turun seiring bertambahnya N segmen (konvergensi) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu jalankan uji konvergensi (N = 20, 100, 500) sebelum mempercayai hasil geometri rumit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika N = 20 memberi galat 1,2% dan N = 100 memberi 0,05%, kode terverifikasi konvergen menuju nilai eksak. Latihan: Sebutkan 2 tanda bug tanda arah pada hasil numerik.</p>
+  <h4>Batas Cakupan</h4><p>Pengujian unit software engineering di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Standar praktik fisika komputasi.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mempercayai angka kode numerik tanpa benchmark analitik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>C. Memetakan Peta Kontur Medan 2D dan Vektor Panah</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan hasil hitungan Biot–Savart pada bidang potong xz.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian teknik analisis terkait bandingkan dengan hukum Ampère. Pada akhir subbab, pembaca sanggup membedakan bandingkan dengan hukum Ampère dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait bandingkan dengan hukum Ampère.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait bandingkan dengan hukum Ampère</li>
-    <li>Pokok kegagalan model bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — bandingkan dengan hukum Ampère — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait bandingkan dengan hukum Ampère, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan teknik analisis terkait bandingkan dengan hukum Ampère dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membaca kontur iso-medan untuk mengevaluasi homogenitas kumparan.</p>
+  <h4>Poin bahasan</h4><p>Quiver plot (arah) dan contour plot (kuat |B| dalam % terhadap B_pusat).</p>
+  <h4>Definisi &amp; notasi</h4><p>Visualisasi memperjelas lokasi fringing field dan titik gradien tinggi (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Normalisasi kontur ke nilai B_pusat agar mudah membaca batas ±1% atau ±5%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Plot kontur Helmholtz pada bidang xz langsung menampilkan zona bulat datar ±1% di pusat. Latihan: Mengapa skala warna logaritmik berguna untuk plot dekat kawat?</p>
+  <h4>Batas Cakupan</h4><p>Detail pustaka matplotlib di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Mendukung evaluasi MRI Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memakai skala linear yang menyamarkan pola lemah jauh dari kawat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>D. Aplikasi Numerik: Kumparan Saddle dan Shimming</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan optimasi posisi lilitan untuk memperbaiki keseragaman medan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian teknik analisis terkait bandingkan dengan hukum Ampère. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère dalam teknik analisis terkait bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bandingkan dengan hukum Ampère, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — bandingkan dengan hukum Ampère — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait bandingkan dengan hukum Ampère, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bandingkan dengan hukum Ampère.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bandingkan dengan hukum Ampère, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait bandingkan dengan hukum Ampère yang memuat bandingkan dengan hukum Ampère: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada bandingkan dengan hukum Ampère baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bandingkan dengan hukum Ampère diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bandingkan dengan hukum Ampère, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bandingkan dengan hukum Ampère ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fungsi kumparan koreksi (shim coils) secara kualitatif.</p>
+  <h4>Poin bahasan</h4><p>Superposisi beberapa kumparan koreksi kecil menekan ketidakhomogenan hingga ppm.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip linier superposisi Biot–Savart (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi ketidakhomogenan sebelum menentukan jumlah kanal shim.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Magnet MRI menambahkan belasan kumparan shim agar keseragaman medan di zona pasien mencapai &lt; 1 ppm. Latihan: Mengapa ketidaksempurnaan mekanis gulungan nyata memerlukan shim coil?</p>
+  <h4>Batas Cakupan</h4><p>Optimasi kuadratis desain shim penuh dirujuk ke riset MRI.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan komputasi ke Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap lilitan pabrik selalu sempurna bebas toleransi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>E. Batas Komputasi dan Kapan Beralih ke Elemen Hingga (FEA)</h3></summary>
+  <p><strong>Catatan:</strong> Mengetahui bahwa Biot–Savart diskrit hanya berlaku di ruang hampa/linier tanpa besi jenuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian teknik analisis terkait bandingkan dengan hukum Ampère. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bandingkan dengan hukum Ampère dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère dalam teknik analisis terkait bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait bandingkan dengan hukum Ampère untuk dipakai pada bab berikutnya, "Pendalaman: solenoid dan toroid". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan teknik analisis terkait bandingkan dengan hukum Ampère dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan kapan harus beralih ke solver FEA (misal FEMM).</p>
+  <h4>Poin bahasan</h4><p>Kehadiran bahan feromagnetik nonlinier (besi lunak/baja) memaksa solusi persamaan diferensial penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Biot–Savart murni tak memperhitungkan distribusi arus terikat M di dalam besi (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Biot–Savart untuk kumparan inti udara; beralih ke FEA untuk magnet ber-inti besi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kumparan udara Helmholtz sangat akurat dihitung Biot–Savart, namun elektromagnet tapal kuda ber-inti baja wajib dimodelkan FEA. Latihan: Sebutkan 1 alasan mengapa program Biot–Savart gagal pada inti besi jenuh.</p>
+  <h4>Batas Cakupan</h4><p>Tutorial penggunaan software FEA di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan µ_r besi langsung sebagai pengali skalar sederhana pada geometri terbuka.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Pendalaman: solenoid dan toroid</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian solenoid dan toroid dan kedudukannya dalam bab ini; Mekanisme solenoid dan toroid langkah demi langkah; Batas keabsahan dan kegagalan model solenoid dan toroid; Salah tafsir yang lazim mengenai solenoid dan toroid. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: solenoid dan toroid sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Perbandingan Biot–Savart dengan Hukum Ampère</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan kapan dua hukum ekuivalen ini saling melengkapi dan mengapa Buku 42 mendalami Ampère.</p>
   <details>
-  <summary><h3>A. Pengertian solenoid dan toroid dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Ekuivalensi Matematis ∇ × B = µ₀ J dan ∇ · B = 0</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa hukum Biot–Savart memenuhi kedua persamaan Maxwell magnetostatika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian pendalaman: solenoid dan toroid. Pada akhir subbab, pembaca sanggup membedakan solenoid dari toroid dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: solenoid dan toroid.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian solenoid dalam pendalaman: solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada pendalaman: solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: solenoid dan toroid. Ruang subbab berikutnya ("Mekanisme solenoid dan toroid langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, solenoid dan toroid meletakkan bekal bagi seluruh rangkaian pendalaman: solenoid dan toroid. Ke depan, hasilnya diteruskan ke "Mekanisme solenoid dan toroid langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: solenoid dan toroid dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan persamaan divergen dan curl medan B.</p>
+  <h4>Poin bahasan</h4><p>Biot–Savart → ∇·B = 0 dan ∇×B = µ₀J (Griffiths, 2024).</p>
+  <h4>Definisi &amp; notasi</h4><p>Keduanya menggambarkan fisika yang persis sama pada rezim statis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Biot–Savart untuk perhitungan langsung dan Ampère untuk eksploitasi simetri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Baik Biot–Savart maupun Ampère memberi jawaban identik µ₀I/(2πs) bagi kawat lurus tak hingga. Latihan: Mengapa pada kawat berhingga hukum Ampère sulit dipakai menghitung B?</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian identitas Dirac delta penuh di Buku 42.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 41 dan Buku 42.</p>
+  <h4>Kesalahan umum</h4><p>Mengira Biot–Savart dan Ampère adalah hukum fisika berbeda yang bersaing.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme solenoid dan toroid langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Empat Simetri Emas Hukum Ampère</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan geometri yang langsung diselesaikan dalam 3 baris dengan Ampère.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian pendalaman: solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme solenoid dalam pendalaman: solenoid dan toroid</li>
-    <li>Pokok toroid langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: solenoid dan toroid. Ruang subbab sebelumnya ("Pengertian solenoid dan toroid dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian solenoid dan toroid dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: solenoid dan toroid dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada solenoid dan toroid, kekeliruan khas pembaca adalah tertukar antara solenoid dan toroid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali keempat simetri klasik Ampère.</p>
+  <h4>Poin bahasan</h4><p>Kawat lurus tak hingga, solenoida tak hingga, toroid ideal, dan lembar arus tak hingga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk semua bentuk di luar keempat simetri ini, Biot–Savart wajib dipakai! (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa dulu apakah |B| konstan sepanjang loop Amperian sebelum menarik B keluar integral.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menghitung B di sumbu loop lingkaran tunggal tidak punya loop Amperian ber-|B| konstan sehingga Biot–Savart tetap metode utama. Latihan: Mengapa hukum Ampère tetap 'benar' meski sulit dipakai pada persegi?</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan detail loop Amperian berada di Buku 42.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan batas cakupan Buku 41 vs 42.</p>
+  <h4>Kesalahan umum</h4><p>Memaksa menarik |B| keluar integral saat tidak ada simetri.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model solenoid dan toroid</h3></summary>
-
+  <summary><h3>C. Tabel Perbandingan: Biot–Savart vs Ampère</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum kelebihan dan keterbatasan praktis kedua metode.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian pendalaman: solenoid dan toroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil solenoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: solenoid dan toroid</li>
-    <li>Pokok kegagalan model solenoid pada subbab ini</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solenoid dan toroid sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada pendalaman: solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solenoid dan toroid diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solenoid dan toroid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solenoid dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada solenoid dan toroid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solenoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solenoid dan toroid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: solenoid dan toroid. Ruang subbab sebelumnya ("Mekanisme solenoid dan toroid langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme solenoid dan toroid langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solenoid dan toroid sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memilih alat hitung tercepat dan teraman untuk tiap soal.</p>
+  <h4>Poin bahasan</h4><p>Kemudahan aljabar, kebutuhan simetri, penanganan segmen pendek, kesesuaian numerik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Biot–Savart = kalkulator universal; Ampère = jalan pintas simetri (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai selalu dengan memeriksa simetri Ampère; bila gagal, beralih ke Biot–Savart.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Solenoida tak hingga memakan 1 menit lewat Ampère vs 15 menit integral Biot–Savart; sebaliknya busur 60° hanya dapat dikerjakan Biot–Savart. Latihan: Pilih metode terbaik untuk menghitung B di pusat segiempat berarus.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan arus pergeseran Maxwell.</p>
+  <h4>Keterkaitan</h4><p>Menutup perbandingan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menghabiskan waktu mengintegralkan Biot–Savart pada kabel koaksial simetris.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai solenoid dan toroid</h3></summary>
-
+  <summary><h3>D. Koreksi Arus Pergeseran Maxwell (Tinjauan Singkat)</h3></summary>
+  <p><strong>Catatan:</strong> Mengingatkan syarat statis yang akan diperluas di bab elektrodinamika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian pendalaman: solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai solenoid dalam pendalaman: solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: solenoid dan toroid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model solenoid dan toroid") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: solenoid dan toroid dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada solenoid dan toroid, kekeliruan khas pembaca adalah tertukar antara solenoid dan toroid, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyebut suku tambahan µ₀ ε₀ ∂E/∂t.</p>
+  <h4>Poin bahasan</h4><p>Saat medan listrik berubah waktu (misal pengisian kapasitor), curl B mendapat suku Maxwell.</p>
+  <h4>Definisi &amp; notasi</h4><p>∇ × B = µ₀ J + µ₀ ε₀ ∂E/∂t (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Waspadai kapasitor dan frekuensi tinggi di luar domain buku ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di celah pelat kapasitor yang sedang diisi arus, arus konduksi J = 0 namun medan B tetap muncul akibat ∂E/∂t ≠ 0. Latihan: Mengapa suku arus pergeseran dapat diabaikan pada arus DC konstan?</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan gelombang EM penuh dirujuk ke cabang Gelombang EM.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan wawasan lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap persamaan statis tetap lengkap untuk radiasi cahaya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam solenoid dan toroid</h3></summary>
-
+  <summary><h3>E. Latihan Keputusan Memilih Metode (5 Kasus)</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kecepatan pembaca memilih Biot–Savart atau Ampère.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian pendalaman: solenoid dan toroid. Pada akhir subbab, pembaca sanggup membedakan solenoid dari toroid dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: solenoid dan toroid.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam solenoid dalam pendalaman: solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: solenoid dan toroid. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: solenoid dan toroid untuk dipakai pada bab berikutnya, "Model teoretis untuk bijot-Savart law". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membenarkan pilihan metode pada lima geometri acak.</p>
+  <h4>Poin bahasan</h4><p>Kawat 20 cm, toroid, loop lingkaran, solenoida pendek 1:1, lembar luas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan tepat menghemat waktu dan mencegah kesalahan konseptual (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan alasan simetri satu baris sebelum memulai perhitungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Solenoida berasio panjang/diameter 1:1 wajib memakai Biot–Savart (Bab 6.A) karena efek ujung terlalu besar untuk Ampère. Latihan: Tentukan metode bagi dua kabel sejajar berjarak d.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan teorema Stokes penuh.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Siap masuk ke Bab 13 (divergensi, curl, dan potensial vektor pengantar).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Model teoretis untuk bijot-Savart law</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui mekanisme bijot-Savart law langkah demi langkah; Pertanyaan terbuka terkait bijot-Savart law; Sejarah singkat pemahaman tentang bijot-Savart law; Teknik pengukuran yang terkait dengan bijot-Savart law. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk bijot-Savart law sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Sifat Energi Medan Magnet dan Aplikasi MRI (Pengantar)</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan kuat medan B hasil Biot–Savart dengan energi tersimpan dan elektromagnet medis.</p>
   <details>
-  <summary><h3>A. Mekanisme bijot-Savart law langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Kerapatan Energi Magnetik u_B = B² / (2 µ₀)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung energi yang tersimpan di setiap meter kubik ruang bermedan magnet.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bijot-Savart law secara tepat dalam rangkaian model teoretis untuk bijot-Savart law. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bijot-Savart law dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bijot-Savart law langkah demi langkah dalam model teoretis untuk bijot-Savart law</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bijot-Savart law, dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — bijot-Savart law — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk bijot-Savart law, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bijot-Savart law.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bijot-Savart law, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk bijot-Savart law yang memuat bijot-Savart law: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada bijot-Savart law baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bijot-Savart law diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bijot-Savart law, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk bijot-Savart law dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait bijot-Savart law") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bijot-Savart law meletakkan bekal bagi seluruh rangkaian model teoretis untuk bijot-Savart law. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait bijot-Savart law", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bijot-Savart law ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung u_B (J/m³) dan energi total U = u_B · V.</p>
+  <h4>Poin bahasan</h4><p>Analogi terhadap u_E = ½ ε₀ E² elektrostatika; orde tekanan magnetik.</p>
+  <h4>Definisi &amp; notasi</h4><p>u_B = B² / (2 µ₀) (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan SI penuh agar hasil langsung dalam J/m³.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Di dalam magnet MRI B = 1,5 T, kerapatan energi mencapai u_B = 8.95 × 10⁵ J/m³ (~0,9 MJ/m³!). Latihan: Hitung energi total di dalam ruang tabung MRI volume 1,0 m³.</p>
+  <h4>Batas Cakupan</h4><p>Induktansi penuh L = 2U/I² dibahas di buku induksi.</p>
+  <h4>Keterkaitan</h4><p>Dasar keselamatan energi MRI.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membagi 2 atau menaruh µ₀ di pembilang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait bijot-Savart law</h3></summary>
-
+  <summary><h3>B. Arsitektur Dasar Elektromagnet MRI 1,5 T – 3 T</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan solenoida superkonduktor, homogenitas ppm, dan kumparan gradien.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bijot-Savart law secara tepat dalam rangkaian model teoretis untuk bijot-Savart law. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bijot-Savart law dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait bijot-Savart law dalam model teoretis untuk bijot-Savart law</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bijot-Savart law, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Pembaca dikenalkan pada kosakata pokoknya — bijot-Savart law — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk bijot-Savart law, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bijot-Savart law.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bijot-Savart law, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk bijot-Savart law yang memuat bijot-Savart law: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada bijot-Savart law baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bijot-Savart law diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bijot-Savart law, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk bijot-Savart law. Ruang subbab sebelumnya ("Mekanisme bijot-Savart law langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang bijot-Savart law") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bijot-Savart law langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bijot-Savart law kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bijot-Savart law", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyebutkan fungsi tiga jenis kumparan di dalam mesin MRI.</p>
+  <h4>Poin bahasan</h4><p>Main coil (medan statis B₀ superkonduktor); gradient coils (pemetaan posisi); RF coils (eksitasi proton).</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh desain mengacu ke hukum Biot–Savart dan keseragaman medan (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bedakan peran medan statis B₀ (T) dari pulsa gradien (mT/m).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Magnet MRI 1,5 T menggunakan lilitan superkonduktor NbTi dalam helium cair 4,2 K agar arus besar terus mengalir tanpa rugi panas. Latihan: Mengapa ruang pemeriksaan MRI membutuhkan kumparan shim tambahan?</p>
+  <h4>Batas Cakupan</h4><p>Fisika resonansi spin nuklir NMR dibahas di Fisika Kuantum/Medis.</p>
+  <h4>Keterkaitan</h4><p>Contoh aplikasi utama di Batas Cakupan buku!</p>
+  <h4>Kesalahan umum</h4><p>Mengira magnet MRI dimatikan setiap kali selesai memindai satu pasien.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang bijot-Savart law</h3></summary>
-
+  <summary><h3>C. Medan Bocor (Fringe Field) dan Zona Keselamatan MRI</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak aman menggunakan peluruhan dipol 1/r³.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bijot-Savart law secara tepat dalam rangkaian model teoretis untuk bijot-Savart law. Pada akhir subbab, pembaca sanggup membedakan bijot-Savart law dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk bijot-Savart law.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bijot-Savart law dalam model teoretis untuk bijot-Savart law</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bijot-Savart law dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — bijot-Savart law — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk bijot-Savart law, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bijot-Savart law bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bijot-Savart law dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk bijot-Savart law diambil kasus yang memuat bijot-Savart law, lalu bijot-Savart law dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bijot-Savart law dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bijot-Savart law harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk bijot-Savart law dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait bijot-Savart law") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan bijot-Savart law") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait bijot-Savart law" sebagai bekal masuk; tanpa bekal itu, bijot-Savart law kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan bijot-Savart law", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk bijot-Savart law dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan garis batas keselamatan 5 Gauss (0,5 mT).</p>
+  <h4>Poin bahasan</h4><p>Garis 5 Gauss membatasi area terlarang bagi implan pacu jantung; perisai aktif (active shielding) menggunakan lilitan luar berlawanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Active shielding memotong medan jauh tanpa dinding besi ribuan ton (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa selalu batas garis 5 G sebelum membawa barang feromagnetik masuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Tanpa perisai aktif, magnet 3 T memiliki medan berbahaya beberapa meter di luar ruangan; kumparan penyeimbang luar memotongnya tajam dalam ~2–3 meter. Latihan: Mengapa benda besi seperti tabung oksigen sangat berbahaya jika dibawa dekat mulut MRI?</p>
+  <h4>Batas Cakupan</h4><p>Protokol keselamatan klinis penuh dirujuk ke standar rumah sakit.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 4.B (1/r³) dan Bab 13.A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap medan magnet MRI langsung bernilai nol di luar bingkai plastik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan bijot-Savart law</h3></summary>
-
+  <summary><h3>D. Pemanfaatan Solenoida dan Toroid pada Akselerator Partikel</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan peran magnet fokus dan pemandu lintasan melingkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bijot-Savart law secara tepat dalam rangkaian model teoretis untuk bijot-Savart law. Pada akhir subbab, pembaca sanggup membedakan bijot-Savart law dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk bijot-Savart law.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan bijot-Savart law dalam model teoretis untuk bijot-Savart law</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bijot-Savart law dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — bijot-Savart law — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk bijot-Savart law. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bijot-Savart law bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bijot-Savart law dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk bijot-Savart law diambil kasus yang memuat bijot-Savart law, lalu bijot-Savart law dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bijot-Savart law dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bijot-Savart law harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk bijot-Savart law dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang bijot-Savart law") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bijot-Savart law") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang bijot-Savart law" sebagai bekal masuk; tanpa bekal itu, bijot-Savart law kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bijot-Savart law", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk bijot-Savart law dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bijot-Savart law, kekeliruan khas pembaca adalah tertukar antara bijot-Savart law dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan peran solenoida vs dipole bending magnet.</p>
+  <h4>Poin bahasan</h4><p>Medan seragam memandu lintasan melingkar; magnet superkonduktor mencapai &gt; 8 T pada LHC.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio medan tinggi memungkinkan radius lintasan lebih ringkas (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan keseimbangan gaya sentripetal dan gaya Lorentz.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menaikkan B dari 2 T ke 8 T memungkinkan partikel berenergi sama berputar dengan radius 4× lebih kecil. Latihan: Hitung kerapatan energi u_B pada magnet B = 8 T.</p>
+  <h4>Batas Cakupan</h4><p>Mekanika berkas relativistik penuh berada di Fisika Partikel.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aplikasi teknologi tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira solenoida lurus digunakan untuk membelokkan berkas melingkar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam bijot-Savart law</h3></summary>
-
+  <summary><h3>E. Tinjauan Keselamatan Energi Quench Magnet Superkonduktor</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pelepasan cepat seluruh energi magnetik tersimpan saat superkonduktivitas hilang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bijot-Savart law secara tepat dalam rangkaian model teoretis untuk bijot-Savart law. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bijot-Savart law dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bijot-Savart law dalam model teoretis untuk bijot-Savart law</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bijot-Savart law dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Pembaca dikenalkan pada kosakata pokoknya — bijot-Savart law — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk bijot-Savart law, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bijot-Savart law bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bijot-Savart law dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk bijot-Savart law diambil kasus yang memuat bijot-Savart law, lalu bijot-Savart law dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bijot-Savart law dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bijot-Savart law harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk bijot-Savart law. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan bijot-Savart law") dan subbab berikutnya ("Sintesis sementara mengenai bijot-Savart law") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan bijot-Savart law" sebagai bekal masuk; tanpa bekal itu, bijot-Savart law kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bijot-Savart law", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk bijot-Savart law dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengestimasi volume gas helium yang menguap saat quench.</p>
+  <h4>Poin bahasan</h4><p>Quench mengubah seluruh U_B menjadi panas I²R lokal dalam hitungan detik; kewajiban pipa buang helium (quench pipe).</p>
+  <h4>Definisi &amp; notasi</h4><p>U_tot = u_B · V (MJ) (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jangan pernah masuk ke ruang magnet quench tanpa ventilasi oksigen memadai (risiko asfiksia helium).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Energi tersimpan 2 MJ yang dilepaskan tiba-tiba ke helium cair (~2,6 kJ/L kalor uap) menguapkan ratusan liter helium cair menjadi ratusan m³ gas! Latihan: Mengapa ruang MRI selalu memiliki sensor oksigen di dindingnya?</p>
+  <h4>Batas Cakupan</h4><p>Prosedur pemulihan quench pabrikan di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Menutup segmen aplikasi MRI Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap helium hanya berbahaya karena suhu dinginnya saja tanpa risiko asfiksia.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai bijot-Savart law</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bijot-Savart law secara tepat dalam rangkaian model teoretis untuk bijot-Savart law. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bijot-Savart law dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai bijot-Savart law dalam model teoretis untuk bijot-Savart law</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bijot-Savart law sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — bijot-Savart law — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk bijot-Savart law. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bijot-Savart law diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bijot-Savart law pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bijot-Savart law dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada bijot-Savart law, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bijot-Savart law yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bijot-Savart law dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk bijot-Savart law dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam bijot-Savart law") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam bijot-Savart law" sebagai bekal masuk; tanpa bekal itu, bijot-Savart law kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk bijot-Savart law untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan bandingkan dengan hukum Ampère". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bijot-Savart law sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Contoh penerapan gagasan bandingkan dengan hukum Ampère</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère; Mekanisme bandingkan dengan hukum Ampère langkah demi langkah; Penerapan bandingkan dengan hukum Ampère pada kasus nyata; Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan bandingkan dengan hukum Ampère sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Eksperimen dan Verifikasi Hukum Biot–Savart di Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan rumus analitik Bab 2–7 dengan pengukuran sensor Hall nyata.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>A. Memetakan Sumbu Solenoida Panjang vs Pendek</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur B_z(z) sepanjang sumbu dan membandingkan terhadap kurva Biot–Savart.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian contoh penerapan gagasan bandingkan dengan hukum Ampère. Pada akhir subbab, pembaca sanggup membedakan bandingkan dengan hukum Ampère dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan bandingkan dengan hukum Ampère.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan bandingkan dengan hukum Ampère</li>
-    <li>Pokok hubungan dasar bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan bandingkan dengan hukum Ampère. Ruang subbab berikutnya ("Mekanisme bandingkan dengan hukum Ampère langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bandingkan dengan hukum Ampère meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan bandingkan dengan hukum Ampère. Ke depan, hasilnya diteruskan ke "Mekanisme bandingkan dengan hukum Ampère langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan bandingkan dengan hukum Ampère dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bandingkan dengan hukum Ampère, kekeliruan khas pembaca adalah tertukar antara bandingkan dengan hukum Ampère dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis bentuk kurva lonceng dan rasio B_ujung / B_pusat.</p>
+  <h4>Poin bahasan</h4><p>Pemasangan sensor Hall pada rel non-magnetik; pencatatan tiap 1 cm.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_ujung / B_pusat ≈ 0,5 untuk solenoida panjang (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan catu daya arus konstan dan pantau suhu lilitan agar I tidak drift.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengukuran di pusat solenoida memberi 4,0 mT dan tepat di tepi ujung memberi 2,05 mT (rasio 0,51, selaras teori!). Latihan: Mengapa pada solenoida sangat pendek (L = R) rasio B_ujung/B_pusat tidak lagi 0,5?</p>
+  <h4>Batas Cakupan</h4><p>Koreksi tebal dinding kumparan disinggung terpisah.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 6.A dan 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai batang penggaris baja untuk mendorong sensor Hall.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme bandingkan dengan hukum Ampère langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Verifikasi Hukum 1/s Kawat Lurus Panjang</h3></summary>
+  <p><strong>Catatan:</strong> Membuat plot log–log B terhadap jarak s untuk mengekstrak kemiringan −1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian contoh penerapan gagasan bandingkan dengan hukum Ampère. Pada akhir subbab, pembaca sanggup membedakan bandingkan dengan hukum Ampère dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan bandingkan dengan hukum Ampère.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme bandingkan dengan hukum Ampère langkah demi langkah dalam contoh penerapan gagasan bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bandingkan dengan hukum Ampère sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bandingkan dengan hukum Ampère diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bandingkan dengan hukum Ampère pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bandingkan dengan hukum Ampère dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada bandingkan dengan hukum Ampère, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bandingkan dengan hukum Ampère yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bandingkan dengan hukum Ampère dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère") dan subbab berikutnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bandingkan dengan hukum Ampère pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bandingkan dengan hukum Ampère sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada bandingkan dengan hukum Ampère rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan bandingkan dengan hukum Ampère. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan nilai µ₀ eksperimen dari regresi data.</p>
+  <h4>Poin bahasan</h4><p>log B = log(µ₀ I / 2π) − 1 · log s; koreksi latar medan Bumi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Slope teori tepat −1,0 (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan pengukuran saat arus +I lalu −I untuk mengeliminasi offset B Bumi!</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Metode pembalikan arus (+I dan −I) mengambil B = (B_+ − B_−)/2 sehingga gangguan magnet Bumi hilang sempurna dari hasil. Latihan: Jika kemiringan plot log–log terukur −0,95, sebutkan 2 penyebab sistematisnya.</p>
+  <h4>Batas Cakupan</h4><p>Analisis statistik chi-kuadrat penuh di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan arah medan magnet Bumi saat mengukur beberapa µT dekat kawat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan bandingkan dengan hukum Ampère pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Verifikasi Medan di Pusat Loop dan Helmholtz</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan grafik B vs I pada dua geometri untuk mengonfirmasi faktor (4/5)^(3/2).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian contoh penerapan gagasan bandingkan dengan hukum Ampère. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bandingkan dengan hukum Ampère — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bandingkan dengan hukum Ampère pada kasus nyata dalam contoh penerapan gagasan bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bandingkan dengan hukum Ampère, dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bandingkan dengan hukum Ampère.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bandingkan dengan hukum Ampère, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan bandingkan dengan hukum Ampère yang memuat bandingkan dengan hukum Ampère: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada bandingkan dengan hukum Ampère baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bandingkan dengan hukum Ampère diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bandingkan dengan hukum Ampère, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Mekanisme bandingkan dengan hukum Ampère langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bandingkan dengan hukum Ampère langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bandingkan dengan hukum Ampère ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rumus Larmor bagi radiasi muatan yang dipercepat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi rasio B_Helmholtz / B_1-loop ≈ 1,431.</p>
+  <h4>Poin bahasan</h4><p>Satu loop: µ₀NI/(2R); dua loop Helmholtz: 2 × (4/5)^(3/2) × B_1-loop.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio teori eksak = 2 × (0,8)^(3/2) = 1,431 (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur di titik tengah persis menggunakan penanda mekanik akrilik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila 1 loop memberi 0,50 mT pada 1 A, sepasang Helmholtz tepat berjarak R wajib memberi 0,716 mT pada 1 A. Latihan: Apa yang terjadi pada B di titik tengah bila jarak digeser menjadi 1,5 R?</p>
+  <h4>Batas Cakupan</h4><p>Ralat posisi sumbu x/y tidak dihitung rinci.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 4 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Salah membandingkan Helmholtz terhadap dua loop yang bertumpuk di titik sama (rasio 2,0).</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>D. Pengukuran Toroid dan Deteksi Medan Bocor</h3></summary>
+  <p><strong>Catatan:</strong> Menguji seberapa kecil medan di luar toroid dibanding di dalam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian contoh penerapan gagasan bandingkan dengan hukum Ampère. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bandingkan dengan hukum Ampère — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan bandingkan dengan hukum Ampère</li>
-    <li>Pokok kegagalan model bandingkan dengan hukum Ampère pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bandingkan dengan hukum Ampère sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Unsur istilah yang menyusunnya (bandingkan dengan hukum Ampère) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan bandingkan dengan hukum Ampère umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bandingkan dengan hukum Ampère diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bandingkan dengan hukum Ampère pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bandingkan dengan hukum Ampère dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada bandingkan dengan hukum Ampère, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bandingkan dengan hukum Ampère yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bandingkan dengan hukum Ampère dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan bandingkan dengan hukum Ampère dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan bandingkan dengan hukum Ampère pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bandingkan dengan hukum Ampère pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bandingkan dengan hukum Ampère sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan cara mengukur ketiadaan bocoran memakai probe Hall sensitif.</p>
+  <h4>Poin bahasan</h4><p>Gunakan toroid ber-celah kecil vs rapat; catat rasio B_luar / B_dalam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk toroid rapat ideal, B_luar ≈ 0 (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Putar arah probe untuk mendeteksi komponen residu aksial akibat kemiringan lilitan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengukuran di permukaan luar toroid terlilit rapat hanya membaca &lt; 1% dari medan dalam, sesuai prediksi Biot–Savart. Latihan: Apa penyebab sisa medan kecil di luar toroid nyata?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas uji kebocoran EMI EMC standar IEC.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mendeteksi komponen kecil medan Bumi dan menganggapnya kebocoran toroid.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère</h3></summary>
-
+  <summary><h3>E. Dokumentasi Ralat dan Daftar Periksa Praktikum</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun standar pencatatan data mentah dan ketidakpastian alat ukur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bandingkan dengan hukum Ampère secara tepat dalam rangkaian contoh penerapan gagasan bandingkan dengan hukum Ampère. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bandingkan dengan hukum Ampère — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bandingkan dengan hukum Ampère dalam contoh penerapan gagasan bandingkan dengan hukum Ampère</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bandingkan dengan hukum Ampère dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — bandingkan dengan hukum Ampère — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan bandingkan dengan hukum Ampère. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bandingkan dengan hukum Ampère bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bandingkan dengan hukum Ampère dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan bandingkan dengan hukum Ampère diambil kasus yang memuat bandingkan dengan hukum Ampère, lalu bandingkan dengan hukum Ampère dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bandingkan dengan hukum Ampère dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bandingkan dengan hukum Ampère harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan bandingkan dengan hukum Ampère. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bandingkan dengan hukum Ampère" sebagai bekal masuk; tanpa bekal itu, bandingkan dengan hukum Ampère kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan bandingkan dengan hukum Ampère untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada solenoid dan toroid". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan bandingkan dengan hukum Ampère dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi sumber galat terbesar pada praktikum Biot–Savart.</p>
+  <h4>Poin bahasan</h4><p>Resolusi sensor Hall, sudut kemiringan probe, ketelitian mistar, drift arus, dan gangguan baja meja.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hasil eksperimen diterima baik bila teori berada di dalam rentang x̄ ± 2σ (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat suhu, alat ukur, dan jarak eksak dalam tabel sejak awal sesi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Galat kemiringan sudut 10° hanya menyumbang 1,5%, sedangkan galat jarak s sebesar 2 mm pada s = 10 mm langsung memicu galat 20%! Latihan: Sebutkan variabel mana yang paling sensitif terhadap ralat pada pengukuran 1/s dekat kawat.</p>
+  <h4>Batas Cakupan</h4><p>Menutup Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan peralihan ke latihan terpadu Bab 15–18.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan ralat pengukuran jarak s ketika probe terlalu dekat ke kawat.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Parameter penentu dan sensitivitasnya pada solenoid dan toroid</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui batas keabsahan dan kegagalan model solenoid dan toroid; Salah tafsir yang lazim mengenai solenoid dan toroid; Pertanyaan terbuka terkait solenoid dan toroid; Teknik pengukuran yang terkait dengan solenoid dan toroid. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada solenoid dan toroid sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Studi Kasus 1: Merancang Magnet Solenoida Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Mengintegrasikan perhitungan lilitan, ukuran kawat, resistansi, dan daya untuk target B = 20 mT.</p>
   <details>
-  <summary><h3>A. Batas keabsahan dan kegagalan model solenoid dan toroid</h3></summary>
-
+  <summary><h3>A. Menentukan Geometri dan Rapat Lilitan n</h3></summary>
+  <p><strong>Catatan:</strong> Memilih L = 0,30 m, R = 0,04 m (rasio L/R = 7,5) agar medan cukup seragam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid</li>
-    <li>Pokok kegagalan model solenoid pada subbab ini</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, solenoid dan toroid meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada solenoid dan toroid. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada solenoid dan toroid dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung produk N·I yang dibutuhkan untuk target 20 mT.</p>
+  <h4>Poin bahasan</h4><p>N I = B L / µ₀.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target B = 0,020 T → N I = 4775 A-turn (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa pula koreksi solenoida berhingga di pusat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bila dipilih arus kerja I = 5 A, dibutuhkan N = 4775 / 5 = 955 lilitan (n ≈ 3183/m). Latihan: Hitung N bila I diturunkan ke 2,5 A.</p>
+  <h4>Batas Cakupan</h4><p>Desain struktur pendingin paksa di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 6.A–B.</p>
+  <h4>Kesalahan umum</h4><p>Memilih arus sangat tinggi tanpa mengecek kemampuan catu daya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai solenoid dan toroid</h3></summary>
-
+  <summary><h3>B. Menghitung Jumlah Lapisan dan Diameter Kawat</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan 955 lilitan muat di atas selongsong sepanjang 0,30 m.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada solenoid dan toroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil solenoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai solenoid dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model solenoid dan toroid") dan subbab berikutnya ("Pertanyaan terbuka terkait solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada solenoid dan toroid ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan jumlah lapis M berdasarkan diameter kawat email d.</p>
+  <h4>Poin bahasan</h4><p>Lilitan per lapis = L / d; M = ⌈N / (L/d)⌉.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk I = 5 A aman kontinu digunakan kawat tembaga ≈ Ø1,5 mm (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sertakan faktor kerapatan lilitan (~0,9) karena isolasi email.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat d = 1,5 mm pada L = 0,30 m memuat 200 lilitan/lapis, sehingga 955 lilitan memerlukan 5 lapis (tebal total ~7,5 mm). Latihan: Berapa lapis yang dibutuhkan jika d = 1,0 mm?</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan termal titik panas dalam gulungan di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 15.A.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah kawat muat sepanjang silinder.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait solenoid dan toroid</h3></summary>
-
+  <summary><h3>C. Estimasi Panjang Kawat, Hambatan, dan Daya Panas</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung R dan P = I²R untuk memilih catu daya DC yang tepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait solenoid dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solenoid dan toroid sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solenoid dan toroid diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solenoid dan toroid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solenoid dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada solenoid dan toroid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solenoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solenoid dan toroid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai solenoid dan toroid") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solenoid dan toroid sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung tegangan kerja V = I R dan daya P dalam Watt.</p>
+  <h4>Poin bahasan</h4><p>L_kawat = N · 2π R_avg; R = ρ_Cu L_kawat / A.</p>
+  <h4>Definisi &amp; notasi</h4><p>ρ_Cu = 1,68 × 10⁻⁸ Ω·m (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi tegangan dan arus tidak melebihi batas power supply laboratorium.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: R_avg = 0,044 m, N = 955 → L_kawat ≈ 264 m. Dengan Ø1,5 mm (A = 1,77×10⁻⁶ m²), R ≈ 2,51 Ω → pada I = 5 A butuh V = 12,6 V dan daya panas P = 62,8 W! Latihan: Hitung daya jika kawat diganti Ø2,0 mm.</p>
+  <h4>Batas Cakupan</h4><p>Kenaikan resistansi tembaga akibat suhu panas (+0,4%/°C) disinggung ringkas.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori magnet ke realitas listrik.</p>
+  <h4>Kesalahan umum</h4><p>Membeli catu daya 5 V untuk menggerakkan kumparan 2,5 Ω pada 5 A.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan solenoid dan toroid</h3></summary>
-
+  <summary><h3>D. Verifikasi Medan di Pusat dan Ujung Menggunakan Biot–Savart</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan nilai ideal terhadap rumus berhingga θ₁, θ₂.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan solenoid dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solenoid dan toroid sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solenoid dan toroid diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solenoid dan toroid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solenoid dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada solenoid dan toroid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solenoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solenoid dan toroid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait solenoid dan toroid") dan subbab berikutnya ("Sintesis sementara mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solenoid dan toroid sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada solenoid dan toroid rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor koreksi berhingga L/(√(L²+4R²)).</p>
+  <h4>Poin bahasan</h4><p>B_aktual = B_inf × L / √(L² + 4R²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan L = 0,30 m dan R_avg = 0,044 m, faktor koreksi = 0,960 (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Naikkan arus 4% bila ingin mencapai tepat 20,0 mT di pusat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 20,0 mT × 0,960 = 19,2 mT (galat −4% akibat panjang berhingga). Arus dinaikkan ke 5,21 A untuk mencapai 20,0 mT tepat. Latihan: Berapa panjang L agar faktor koreksi ≥ 0,99?</p>
+  <h4>Batas Cakupan</h4><p>Variasi radial tidak diuraikan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 6.A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap L/R = 7,5 selalu memberi B eksak tanpa efek ujung.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai solenoid dan toroid</h3></summary>
-
+  <summary><h3>E. Evaluasi Keamanan Energi dan Batas Waktu Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan pemanasan tidak melelehkan isolasi email.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai solenoid dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: solenoid dan toroid dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada solenoid dan toroid bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal solenoid dan toroid dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada solenoid dan toroid diambil kasus yang memuat solenoid, lalu solenoid dan toroid dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data solenoid dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga solenoid dan toroid harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada solenoid dan toroid. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada solenoid dan toroid untuk dipakai pada bab berikutnya, "Studi kasus: loop melingkar pada sistem nyata". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada solenoid dan toroid dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merancang batas waktu nyala kontinu dan tanda bahaya panas.</p>
+  <h4>Poin bahasan</h4><p>Gunakan isolasi kelas B/F (130–155 °C), sekering arus lebih, dan sakelar pemutus darurat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk solenoida udara kecil, energi tersimpan masih kecil namun pemanasan Joule cepat (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pantau suhu permukaan gulungan pada uji 5 menit pertama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada 63 W tanpa kipas, kumparan kecil dapat memanas melewati 80 °C dalam 10–15 menit — perlu kipas pendingin atau mode pulsa. Latihan: Mengapa menaruh sakelar pelepas arus tiba-tiba tanpa dioda proteksi berbahaya pada kumparan besar?</p>
+  <h4>Batas Cakupan</h4><p>Proteksi flyback induktif dibahas di bab induksi berikutnya.</p>
+  <h4>Keterkaitan</h4><p>Menutup Studi Kasus 1.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan kumparan 63 W berjam-jam tanpa ventilasi udara.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Studi kasus: loop melingkar pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian loop melingkar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar loop melingkar; Bukti, data, dan contoh pendukung loop melingkar; Teknik pengukuran yang terkait dengan loop melingkar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: loop melingkar pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Studi Kasus 2: Pemetaan Medan Kabel Daya dan Lingkungan</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan superposisi Biot–Savart untuk mengevaluasi medan magnet arus DC di sekitar jalur kabel.</p>
   <details>
-  <summary><h3>A. Pengertian loop melingkar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Medan dari Kabel Tunggal vs Pasangan Kabel Rapat (Twisted Pair)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa kabel pergi–pulang rapat memangkas medan jauh drastis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan loop melingkar secara tepat dalam rangkaian studi kasus: loop melingkar pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok loop melingkar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian loop melingkar dalam studi kasus: loop melingkar pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti loop melingkar sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — loop melingkar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: loop melingkar pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur loop melingkar diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi loop melingkar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus loop melingkar dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada loop melingkar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data loop melingkar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang loop melingkar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: loop melingkar pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar loop melingkar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, loop melingkar meletakkan bekal bagi seluruh rangkaian studi kasus: loop melingkar pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar loop melingkar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil loop melingkar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rasio pengurangan medan pasangan kabel sejajar jarak d.</p>
+  <h4>Poin bahasan</h4><p>B_single = µ₀I/(2πs); B_pair ≈ µ₀ I d / (2π s²) untuk s ≫ d!</p>
+  <h4>Definisi &amp; notasi</h4><p>Peluruhan berubah dari 1/s menjadi 1/s² (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rapatkan selalu kabel daya positif dan negatif untuk menekan EMI.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Arus 10 A pada jarak s = 1 m menghasilkan 2,0 µT untuk kabel tunggal; bila kabel pergi–pulang berjarak d = 1 cm (0,01 m), B turun 100× menjadi hanya 0,02 µT! Latihan: Hitung B pada s = 0,5 m untuk d = 0,02 m.</p>
+  <h4>Batas Cakupan</h4><p>Untuk arus AC 50 Hz berlaku pula hukum quasi-statis sama.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan superposisi Bab 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Merentangkan kabel daya positif dan negatif berjauhan mengelilingi meja lab.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar loop melingkar</h3></summary>
-
+  <summary><h3>B. Efek Jarak Aman Sensor Sensitif dari Busbar DC</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak s minimum agar medan pengganggu turun di bawah 1 µT.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan loop melingkar secara tepat dalam rangkaian studi kasus: loop melingkar pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok loop melingkar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: loop melingkar pada sistem nyata</li>
-    <li>Pokok hubungan dasar loop melingkar pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah loop melingkar, dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Istilah penyusunnya — loop melingkar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: loop melingkar pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks loop melingkar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada loop melingkar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: loop melingkar pada sistem nyata yang memuat loop melingkar: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada loop melingkar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada loop melingkar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada loop melingkar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: loop melingkar pada sistem nyata. Ruang subbab sebelumnya ("Pengertian loop melingkar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung loop melingkar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian loop melingkar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, loop melingkar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung loop melingkar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada loop melingkar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memecahkan s = µ₀ I / (2π B_max).</p>
+  <h4>Poin bahasan</h4><p>Busbar arus tinggi 100–500 A pada fasilitas industri/server.</p>
+  <h4>Definisi &amp; notasi</h4><p>s_min = µ₀ I / (2π B_max) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor aman 2× bila busbar berbentuk pasangan tidak sempurna.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Busbar tunggal I = 200 A menghasilkan B &lt; 1 µT baru pada jarak s &gt; 40 m! Dengan pengembalian rapat (d = 2 cm), jarak aman turun drastis ke &lt; 1 m. Latihan: Hitung s_min untuk arus 50 A kabel tunggal pada batas 5 µT.</p>
+  <h4>Batas Cakupan</h4><p>Standar batas paparan EMF publik ICNIRP dirujuk terpisah.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi keselamatan EMI nyata.</p>
+  <h4>Kesalahan umum</h4><p>Memasang sensor magnetometer presisi tepat di belakang rak daya DC.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung loop melingkar</h3></summary>
-
+  <summary><h3>C. Pemetaan Medan di Dekat Kumparan Induktor Terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan medan jauh dari induktor lurus vs toroidal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan loop melingkar secara tepat dalam rangkaian studi kasus: loop melingkar pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan loop melingkar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: loop melingkar pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: loop melingkar pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung loop melingkar pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah loop melingkar, dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Istilah penyusunnya — loop melingkar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: loop melingkar pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks loop melingkar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada loop melingkar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: loop melingkar pada sistem nyata yang memuat loop melingkar: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada loop melingkar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada loop melingkar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada loop melingkar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: loop melingkar pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar loop melingkar") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan loop melingkar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar loop melingkar" sebagai bekal masuk; tanpa bekal itu, loop melingkar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan loop melingkar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan manfaat pilihan bentuk toroid untuk mengurangi interferensi PCB.</p>
+  <h4>Poin bahasan</h4><p>Induktor terbuka berperilaku sebagai dipol 1/r³; toroid terkurung penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_dip ≈ µ₀ m / (2π r³) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Orientasikan dua induktor terbuka saling tegak lurus bila berdekatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menjauhkan sensor dari 5 cm ke 10 cm dari induktor terbuka memangkas gangguan 8× lipat. Latihan: Sebutkan 1 cara menurunkan gangguan magnetik pada papan elektronik tanpa menambah jarak.</p>
+  <h4>Batas Cakupan</h4><p>Kajian kopling induksi bersama M berada di bab induksi berikutnya.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4.B dan Bab 7.C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap jarak beberapa sentimeter cukup aman untuk semua induktor berinti udara.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan loop melingkar</h3></summary>
-
+  <summary><h3>D. Mengurangi Interferensi Loop Tanah (Ground Loop)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan luas loop kabel dengan sensitivitas penangkapan gangguan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan loop melingkar secara tepat dalam rangkaian studi kasus: loop melingkar pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil loop melingkar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan loop melingkar dalam studi kasus: loop melingkar pada sistem nyata</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: loop melingkar dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — loop melingkar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: loop melingkar pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada loop melingkar bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal loop melingkar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: loop melingkar pada sistem nyata diambil kasus yang memuat loop melingkar, lalu loop melingkar dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data loop melingkar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga loop melingkar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: loop melingkar pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung loop melingkar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam loop melingkar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung loop melingkar" sebagai bekal masuk; tanpa bekal itu, loop melingkar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam loop melingkar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan studi kasus: loop melingkar pada sistem nyata dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada loop melingkar, kekeliruan khas pembaca adalah tertukar antara loop melingkar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa memperkecil luas loop A menekan kerentanan sinyal.</p>
+  <h4>Poin bahasan</h4><p>Luas A kecil mengurangi fluks tautan pengganggu (Φ = B · A).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan kabel twisted-pair agar luas tiap segmen kecil saling meniadakan (Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun jalur kabel sinyal rapat ke kabel ground baliknya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Memilin kabel sensor memotong luas efektif loop penangkap medan hingga lebih dari 95%. Latihan: Jelaskan hubungan antara luas loop dengan interferensi magnetik luar.</p>
+  <h4>Batas Cakupan</h4><p>Topik ggl induksi penuh dibahas di bab Faraday.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi praktis bagi mahasiswa lab.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan kabel sinyal dan kabel ground membentuk lingkaran lebar di atas meja.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam loop melingkar</h3></summary>
-
+  <summary><h3>E. Kesimpulan Praktis Desain Rendah Interferensi</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum tiga aturan emas penataan kabel berarus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan loop melingkar secara tepat dalam rangkaian studi kasus: loop melingkar pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai loop melingkar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam loop melingkar dalam studi kasus: loop melingkar pada sistem nyata</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: loop melingkar dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — loop melingkar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: loop melingkar pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada loop melingkar bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal loop melingkar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: loop melingkar pada sistem nyata diambil kasus yang memuat loop melingkar, lalu loop melingkar dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data loop melingkar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga loop melingkar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: loop melingkar pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan loop melingkar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan loop melingkar" sebagai bekal masuk; tanpa bekal itu, loop melingkar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: loop melingkar pada sistem nyata untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang superposisi medan". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan studi kasus: loop melingkar pada sistem nyata dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit tata kabel meja laboratorium sederhana.</p>
+  <h4>Poin bahasan</h4><p>1. Rapatkan kabel pergi–pulang; 2. Gunakan pilinan twisted pair; 3. Jauhkan jalur arus tinggi dari sensor sensitif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh aturan merupakan konsekuensi langsung hukum Biot–Savart (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan sejak awal perakitan praktikum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Penataan ulang kabel daya meja laboratorium dengan pilinan rapi menurunkan derau magnetik latar sensor dari 15 µT ke &lt; 0,5 µT. Latihan: Audit satu set kabel perangkat di sekitar Anda.</p>
+  <h4>Batas Cakupan</h4><p>Standar uji EMC industri dirujuk terpisah.</p>
+  <h4>Keterkaitan</h4><p>Menutup Studi Kasus 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira perisai aluminium tipis cukup membungkus kabel arus DC.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Batas keabsahan uraian tentang superposisi medan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar superposisi medan; Mekanisme superposisi medan langkah demi langkah; Bukti, data, dan contoh pendukung superposisi medan; Penerapan superposisi medan pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang superposisi medan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Medan dari Konfigurasi Arus Tiga Dimensi dan Dipol</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih ekspansi vektor medan B untuk kawat heliks, siku, pita paralel, dan dipol loop.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar superposisi medan</h3></summary>
-
+  <summary><h3>A. Medan dari Kawat Berbentuk Spiral/Heliks</h3></summary>
+  <p><strong>Catatan:</strong> Memecah komponen aksial dan melingkar lilitan heliks.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian batas keabsahan uraian tentang superposisi medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang superposisi medan</li>
-    <li>Pokok hubungan dasar superposisi medan pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi medan, dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (superposisi medan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang superposisi medan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang superposisi medan yang memuat superposisi medan: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada superposisi medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang superposisi medan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme superposisi medan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, superposisi medan meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang superposisi medan. Ke depan, hasilnya diteruskan ke "Mekanisme superposisi medan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada superposisi medan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memisahkan kontribusi arus aksial (I) dan melingkar (n I).</p>
+  <h4>Poin bahasan</h4><p>B_z ≈ µ₀ n I; komponen keliling B_φ = µ₀ I / (2π s).</p>
+  <h4>Definisi &amp; notasi</h4><p>Superposisi solenoida dan kawat lurus (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jumlahkan kedua komponen secara vektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Heliks pitch rapat (p ≪ R) didominasi B_z seperti solenoida ideal. Latihan: Hitung B_φ pada s = 0,10 m, I = 5 A.</p>
+  <h4>Batas Cakupan</h4><p>Koreksi medan riak lokal tidak diuraikan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 6 (solenoida).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan komponen keliling arus aksial.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme superposisi medan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Kawat Menekuk Membentuk Sudut Siku (L-Shape)</h3></summary>
+  <p><strong>Catatan:</strong> Menjumlahkan dua kawat semi-tak hingga pada sudut 90°.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian batas keabsahan uraian tentang superposisi medan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai superposisi medan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme superposisi medan langkah demi langkah dalam batas keabsahan uraian tentang superposisi medan</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: superposisi medan dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — superposisi medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang superposisi medan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada superposisi medan bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal superposisi medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang superposisi medan diambil kasus yang memuat superposisi medan, lalu superposisi medan dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data superposisi medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga superposisi medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang superposisi medan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar superposisi medan") dan subbab berikutnya ("Bukti, data, dan contoh pendukung superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar superposisi medan" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung superposisi medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang superposisi medan dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada superposisi medan, kekeliruan khas pembaca adalah tertukar antara superposisi medan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B = (µ₀ I / 4π)(1/x + 1/y).</p>
+  <h4>Poin bahasan</h4><p>Kedua kaki menyumbang arah sama di kuadran dalam.</p>
+  <h4>Definisi &amp; notasi</h4><p>B(x, y) = (µ₀ I / 4π)(1/x + 1/y) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan jarak tegak lurus masing-masing kaki.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: x = y = 0,10 m, I = 10 A → B = 20 µT. Latihan: Hitung B pada (0,05 m; 0,10 m).</p>
+  <h4>Batas Cakupan</h4><p>Sudut non-90° umum di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 2.C.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus kawat tak hingga penuh untuk kedua kaki.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung superposisi medan</h3></summary>
-
+  <summary><h3>C. Pita Arus Paralel Tak Hingga Berlawanan Arah</h3></summary>
+  <p><strong>Catatan:</strong> Mengurung medan seragam di antara dua pelat arus paralel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian batas keabsahan uraian tentang superposisi medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang superposisi medan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung superposisi medan pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti superposisi medan sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — superposisi medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang superposisi medan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur superposisi medan diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi superposisi medan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus superposisi medan dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada superposisi medan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data superposisi medan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang superposisi medan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang superposisi medan. Ruang subbab sebelumnya ("Mekanisme superposisi medan langkah demi langkah") dan subbab berikutnya ("Penerapan superposisi medan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme superposisi medan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan superposisi medan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil superposisi medan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B_dalam = µ₀ K dan B_luar = 0.</p>
+  <h4>Poin bahasan</h4><p>Dua lembar +K dan −K saling menguatkan di tengah.</p>
+  <h4>Definisi &amp; notasi</h4><p>B_dalam = µ₀ K (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Analogi kapasitor pelat sejajar elektrostatika.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: K = 500 A/m → B_dalam = 0,628 mT seragam. Latihan: Hitung B bila kedua arus searah.</p>
+  <h4>Batas Cakupan</h4><p>Efek tepi pelat lebar terbatas diabaikan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 8.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira medan di tengah saling meniadakan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan superposisi medan pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Ekspansi Dipol Jauh untuk Loop Berbentuk Bebas</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung momen dipol m = I A untuk loop poligon.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian batas keabsahan uraian tentang superposisi medan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai superposisi medan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan superposisi medan pada kasus nyata dalam batas keabsahan uraian tentang superposisi medan</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: superposisi medan dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (superposisi medan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang superposisi medan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada superposisi medan bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal superposisi medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang superposisi medan diambil kasus yang memuat superposisi medan, lalu superposisi medan dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data superposisi medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga superposisi medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang superposisi medan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung superposisi medan") dan subbab berikutnya ("Batas keabsahan dan kegagalan model superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung superposisi medan" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model superposisi medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang superposisi medan dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada superposisi medan, kekeliruan khas pembaca adalah tertukar antara superposisi medan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung B_z ≈ µ₀ m / (2π z³).</p>
+  <h4>Poin bahasan</h4><p>Hanya luas A dan arus I yang menentukan medan dipol jauh.</p>
+  <h4>Definisi &amp; notasi</h4><p>m = I · A (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan z ≥ 5× ukuran loop.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Persegi sisi 0,1 m, I = 10 A → m = 0,10 A·m²; z = 1 m memberi 2,0×10⁻⁸ T. Latihan: Bandingkan dengan lingkaran luas sama.</p>
+  <h4>Batas Cakupan</h4><p>Suku kuadrupol tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3 dan Bab 4.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bentuk loop mengubah pangkat 1/z³.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model superposisi medan</h3></summary>
-
+  <summary><h3>E. Uji Batas dan Dimensi untuk Konfigurasi 3D</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi keabsahan akhir rumus 3D.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian batas keabsahan uraian tentang superposisi medan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok superposisi medan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang superposisi medan</li>
-    <li>Pokok kegagalan model superposisi medan pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: superposisi medan dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (superposisi medan) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang superposisi medan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada superposisi medan bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal superposisi medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang superposisi medan diambil kasus yang memuat superposisi medan, lalu superposisi medan dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data superposisi medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga superposisi medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang superposisi medan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan superposisi medan pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan superposisi medan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait superposisi medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang superposisi medan dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu melakukan uji limit s → ∞ dan dimensi µ₀ I / [panjang].</p>
+  <h4>Poin bahasan</h4><p>Konsistensi tanda tangan kanan dan perilaku asimtotik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semua ekspresi B memiliki dimensi µ₀ I / [L] (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji substitusi angka ekstrem untuk mengecek tanda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada L-shape saat x → ∞, tersisa µ₀ I / (4π y). Latihan: Lakukan uji serupa untuk pita paralel saat K → 0.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup potensial skalar magnetik.</p>
+  <h4>Keterkaitan</h4><p>Menuju Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menerima rumus integrasi tanpa uji batas.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait superposisi medan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan superposisi medan secara tepat dalam rangkaian batas keabsahan uraian tentang superposisi medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil superposisi medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait superposisi medan dalam batas keabsahan uraian tentang superposisi medan</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah superposisi medan, dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — superposisi medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang superposisi medan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks superposisi medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada superposisi medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang superposisi medan yang memuat superposisi medan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada superposisi medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada superposisi medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada superposisi medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang superposisi medan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model superposisi medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model superposisi medan" sebagai bekal masuk; tanpa bekal itu, superposisi medan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang superposisi medan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami medan dari kawat lurus panjang". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar medan dari kawat lurus panjang; Bukti, data, dan contoh pendukung medan dari kawat lurus panjang; Pertanyaan terbuka terkait medan dari kawat lurus panjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami medan dari kawat lurus panjang sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Potensial Vektor Magnetik A (Pengantar)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengenalkan jembatan matematis B = ∇ × A yang menyederhanakan banyak perhitungan sumber arus lanjutan.</p>
   <details>
-  <summary><h3>A. Pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Definisi Potensial Vektor B = ∇ × A</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan ∇ · B = 0 dengan keberadaan potensial vektor A.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian medan dari kawat lurus panjang dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, medan dari kawat lurus panjang meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami medan dari kawat lurus panjang dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan syarat Coulomb gauge ∇ · A = 0.</p>
+  <h4>Poin bahasan</h4><p>A(r) = (µ₀/4π) ∫ J(r′)/ℛ dτ′; satuan T·m.</p>
+  <h4>Definisi &amp; notasi</h4><p>B = ∇ × A (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Coulomb gauge untuk menyederhanakan persamaan Poisson vektor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada solenoida tak hingga, A mengarah keliling φ̂ dengan besar A = ½ B s di dalam. Latihan: Buktikan ∇ × A memberi B_z = B konstan di dalam solenoida.</p>
+  <h4>Batas Cakupan</h4><p>Transformasi gauge lanjut dirujuk ke Buku 42.</p>
+  <h4>Keterkaitan</h4><p>Pelengkap teori Biot–Savart.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap potensial magnetik selalu berupa skalar seperti V listrik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>B. Potensial Vektor Kawat Lurus Panjang</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bentuk logaritmik A_z = −(µ₀ I / 2π) ln(s / s₀).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</li>
-    <li>Pokok hubungan dasar medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada medan dari kawat lurus panjang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengambil curl A untuk kembali ke B = µ₀ I / (2π s).</p>
+  <h4>Poin bahasan</h4><p>Tidak ada nol alami di s → ∞ sehingga butuh titik acuan s₀.</p>
+  <h4>Definisi &amp; notasi</h4><p>A_z = −(µ₀ I / 2π) ln(s / s₀) (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan koordinat silinder saat menghitung curl A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mengambil −∂A_z/∂s langsung menghasilkan µ₀ I / (2π s). Latihan: Mengapa konstanta s₀ tidak memengaruhi medan B?</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk kawat lurus panjang.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2.B dan Bab 17.A.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menetapkan A(∞) = 0 pada kawat tak hingga.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>C. Potensial Vektor Dipol Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan A_dip = (µ₀ / 4π) (m × r̂) / r².</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar medan dari kawat lurus panjang") dan subbab berikutnya ("Pertanyaan terbuka terkait medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami medan dari kawat lurus panjang dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan peluruhan A_dip (1/r²) terhadap B_dip (1/r³).</p>
+  <h4>Poin bahasan</h4><p>A sejajar φ̂; dasar penurunan medan dipol lengkap.</p>
+  <h4>Definisi &amp; notasi</h4><p>A_dip = (µ₀ / 4π) (m × r̂) / r² (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus ini untuk menghitung medan di seluruh sudut θ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk m = 1 A·m² di bidang ekuator (θ = 90°), r = 1 m memberi |A| = 10⁻⁷ T·m. Latihan: Sebutkan arah vektor A_dip pada sumbu z (θ = 0°).</p>
+  <h4>Batas Cakupan</h4><p>Multipol magnetik orde tinggi tidak diuraikan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 4.B.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar pangkat 1/r² milik A dengan 1/r³ milik B.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>D. Fluks Magnetik via Teorema Stokes (Φ_B = ∮ A · dl)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah integral luas fluks menjadi integral garis batas loop.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait medan dari kawat lurus panjang dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung medan dari kawat lurus panjang") dan subbab berikutnya ("Sejarah singkat pemahaman tentang medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung fluks solenoida dari keliling 2π s · A_φ.</p>
+  <h4>Poin bahasan</h4><p>Φ_B = ∫ (∇ × A) · dA = ∮ A · dl.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hubungan langsung dengan efek kuantum Aharonov–Bohm (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih lintasan batas C yang sesuai arah simetri A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Solenoida radius R dengan A_φ(R) = ½ B R menghasilkan ∮ A · dl = 2πR (½BR) = B π R² = Φ_B! Latihan: Mengapa A tetap ada di luar solenoida meski B = 0?</p>
+  <h4>Batas Cakupan</h4><p>Efek Aharonov–Bohm penuh berada di Fisika Kuantum.</p>
+  <h4>Keterkaitan</h4><p>Jembatan elegan menuju Hukum Ampère dan induksi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira integral garis A hanya berlaku di daerah B ≠ 0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>E. Hubungan A dengan Induksi Listrik E = −∂A/∂t (Tinjauan)</h3></summary>
+  <p><strong>Catatan:</strong> Memberi pratinjau bagaimana potensial vektor bekerja saat arus berubah waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok medan dari kawat lurus panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang medan dari kawat lurus panjang dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — medan dari kawat lurus panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami medan dari kawat lurus panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait medan dari kawat lurus panjang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan arah ggl induksi melalui perubahan A.</p>
+  <h4>Poin bahasan</h4><p>E_ind = −∂A/∂t sejajar arah perubahan arus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menjadi penghubung alami antara magnetostatika dan elektrodinamika (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ingat selalu buku ini tetap membatasi hitungan utama pada arus tunak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ketika arus solenoida dinaikkan, ∂A/∂t searah φ̂ sehingga E_ind muncul melawan arah kenaikan arus. Latihan: Mengapa medan listrik induksi membentuk loop tertutup?</p>
+  <h4>Batas Cakupan</h4><p>Detail hukum Faraday dibahas di buku induksi berikutnya.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 sebelum rekapitulasi Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira potensial vektor tidak memiliki makna fisis saat arus berubah.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok medan dari kawat lurus panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan medan dari kawat lurus panjang dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — medan dari kawat lurus panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami medan dari kawat lurus panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang medan dari kawat lurus panjang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami medan dari kawat lurus panjang dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada medan dari kawat lurus panjang, kekeliruan khas pembaca adalah tertukar antara medan dari kawat lurus panjang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil medan dari kawat lurus panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami medan dari kawat lurus panjang untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan medan dari kawat lurus panjang". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Contoh penerapan gagasan medan dari kawat lurus panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui mekanisme medan dari kawat lurus panjang langkah demi langkah; Bukti, data, dan contoh pendukung medan dari kawat lurus panjang; Salah tafsir yang lazim mengenai medan dari kawat lurus panjang; Pertanyaan terbuka terkait medan dari kawat lurus panjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan medan dari kawat lurus panjang sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Ringkasan Rumus, Kesalahan Umum, dan Uji Mandiri</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup merangkum seluruh persamaan Biot–Savart dari kawat hingga toroid serta memetakan transisi ke Buku 42.</p>
   <details>
-  <summary><h3>A. Mekanisme medan dari kawat lurus panjang langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Peta Rumus Inti Hukum Biot–Savart</h3></summary>
+  <p><strong>Catatan:</strong> Satu lembar rangkuman seluruh hasil analitik buku ini.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian contoh penerapan gagasan medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme medan dari kawat lurus panjang langkah demi langkah dalam contoh penerapan gagasan medan dari kawat lurus panjang</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, medan dari kawat lurus panjang meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan medan dari kawat lurus panjang. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada medan dari kawat lurus panjang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan medan dari kawat lurus panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memilih rumus tepat untuk enam geometri utama.</p>
+  <h4>Poin bahasan</h4><p>Kawat tak hingga µ₀I/(2πs); segmen (sinθ₂−sinθ₁); busur µ₀Iφ/(4πR); sumbu loop µ₀IR²/[2(R²+z²)^(3/2)]; Helmholtz 0,7155 µ₀NI/R; solenoida µ₀nI; toroid µ₀NI/(2πr); lembar µ₀K/2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selalu konfirmasi syarat geometri dan batas asumsi sebelum memakai rumus (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa dimensi T pada setiap hasil perhitungan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat, solenoida, dan toroid semuanya mengandung rasio µ₀ I dibagi satuan panjang (m). Latihan: Tulis satuan SI dari masing-masing µ₀, n, K, dan J.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan rumus hukum Ampère lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Rujukan cepat Bab 1–16.</p>
+  <h4>Kesalahan umum</h4><p>Tertukar memakai sin θ untuk solenoida dan cos θ untuk kawat lurus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>B. Tujuh Kesalahan Terbanyak Saat Menggunakan Biot–Savart</h3></summary>
+  <p><strong>Catatan:</strong> Daftar jebakan aljabar dan vektor yang paling sering muncul.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian contoh penerapan gagasan medan dari kawat lurus panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil medan dari kawat lurus panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan medan dari kawat lurus panjang</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Mekanisme medan dari kawat lurus panjang langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme medan dari kawat lurus panjang langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghindari seluruh ketujuh kesalahan sebelum mengerjakan ujian.</p>
+  <h4>Poin bahasan</h4><p>Salah arah ℛ = r′ − r; lupa sin θ di dl × r̂; memakai derajat pada busur φ; lupa faktor ½ di ujung solenoida; menyamakan B toroid konstan; memakai rumus kawat tak hingga dekat ujung; lupa jarak s ≠ lebar a.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi arah dengan tangan kanan secara independen dari rumus aljabar (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji limit ekstrem (z → 0, z → ∞, L → ∞) pada setiap jawaban akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Menguji rumus solenoida berhingga saat L → ∞ langsung mengonfirmasi cos θ₂ − cos θ₁ = 1 − (−1) = 2 sehingga kembali ke µ₀ n I. Latihan: Uji rumus loop sumbu z saat z = 0.</p>
+  <h4>Batas Cakupan</h4><p>Kesalahan kalkulus lanjut di luar lingkup.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh Kesalahan umum Bab 1–16.</p>
+  <h4>Kesalahan umum</h4><p>Mengakhiri soal analitik tanpa uji batas dimensi dan arah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>C. Uji Kompetensi Terpadu: Tiga Soal Analisis</h3></summary>
+  <p><strong>Catatan:</strong> Menyediakan tolok ukur pemahaman penuh seluruh buku.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian contoh penerapan gagasan medan dari kawat lurus panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok medan dari kawat lurus panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai medan dari kawat lurus panjang dalam contoh penerapan gagasan medan dari kawat lurus panjang</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung medan dari kawat lurus panjang") dan subbab berikutnya ("Pertanyaan terbuka terkait medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada medan dari kawat lurus panjang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan medan dari kawat lurus panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan soal gabungan kawat–busur, solenoida berhingga, dan toroid.</p>
+  <h4>Poin bahasan</h4><p>Soal 1: hairpin R = 5 cm; Soal 2: solenoida L/R = 5; Soal 3: fluks penampang persegi toroid.</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar lulus mandiri: akurasi numerik ±1% dan arah vektor benar (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan sketsa diagram, koordinat, rumus, dan satuan pada tiap langkah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Soal hairpin R = 0,05 m, I = 10 A → B = 4,09×10⁻⁵ T masuk/keluar sesuai arah arus. Latihan: Selesaikan soal solenoida L = 0,20 m, R = 0,04 m, n = 1000/m, I = 2 A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencantumkan kunci panjang penuh.</p>
+  <h4>Keterkaitan</h4><p>Menguji kesiapan sebelum Buku 42.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal rumus tanpa menggambar arah vektor.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>D. Posisi Buku 41 dalam Rumpun Magnetostatika dan Induksi</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan alur kurikulum Buku 40 → 41 → 42.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian contoh penerapan gagasan medan dari kawat lurus panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil medan dari kawat lurus panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait medan dari kawat lurus panjang dalam contoh penerapan gagasan medan dari kawat lurus panjang</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — medan dari kawat lurus panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan medan dari kawat lurus panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai medan dari kawat lurus panjang") dan subbab berikutnya ("Sejarah singkat pemahaman tentang medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan medan dari kawat lurus panjang dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merangkum kontribusi unik masing-masing buku.</p>
+  <h4>Poin bahasan</h4><p>Buku 40: aksi/gaya medan B; Buku 41: sumber medan B integral (Biot–Savart); Buku 42: simetri Hukum Ampère dan lanjutannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketiganya bersama membentuk penguasaan penuh magnetostatika klasik (Griffiths, 2024; Purcell &amp; Morin, 2013).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan catatan buku ini sebagai referensi saat mempelajari induksi Faraday.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Setelah memahami medan solenoida dari Biot–Savart (Buku 41), pembuktian ulang melalui loop Amperian di Buku 42 akan terasa sangat intuitif. Latihan: Sebutkan 2 topik utama yang menanti di Buku 42.</p>
+  <h4>Batas Cakupan</h4><p>Tidak merinci silabus lengkap seluruh cabang.</p>
+  <h4>Keterkaitan</h4><p>Menutup peta rumpun.</p>
+  <h4>Kesalahan umum</h4><p>Melompati Buku 41 langsung ke persamaan Maxwell.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang medan dari kawat lurus panjang</h3></summary>
-
+  <summary><h3>E. Langkah Selanjutnya Menuju Buku 42 (Hukum Ampère)</h3></summary>
+  <p><strong>Catatan:</strong> Menutup buku dengan persiapan mental dan teknis untuk hukum integral sirkulasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian contoh penerapan gagasan medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang medan dari kawat lurus panjang dalam contoh penerapan gagasan medan dari kawat lurus panjang</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan medan dari kawat lurus panjang untuk dipakai pada bab berikutnya, "Bukti dan data mengenai medan dari kawat lurus panjang". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan bentuk awal ∮ B · dl = µ₀ I_enc sebagai jembatan.</p>
+  <h4>Poin bahasan</h4><p>Konsep arus terlingkupi I_enc dan loop Amperian tertutup; transisi dari integrasi elemen arus ke simetri lintasan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prasyarat: mahir aturan tangan kanan dan empat geometri simetri (Griffiths, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ulas kembali Bab 11 sebelum membuka Buku 42.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kawat lurus panjang di Buku 41 membutuhkan integral trigonometri, sedangkan di Buku 42 cukup 2π s B = µ₀ I. Latihan: Gambarkan loop Amperian yang cocok untuk kabel koaksial.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan teorema Stokes penuh di bab ini.</p>
+  <h4>Keterkaitan</h4><p>Menutup tuntas Blueprint Buku 41.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan fluks permukaan Φ_B dengan sirkulasi garis ∮ B · dl.</p>
   </details>
-
 </details>
 
-<details>
-<summary><h2>Bab 19: Bukti dan data mengenai medan dari kawat lurus panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui penerapan medan dari kawat lurus panjang pada kasus nyata; Batas keabsahan dan kegagalan model medan dari kawat lurus panjang; Salah tafsir yang lazim mengenai medan dari kawat lurus panjang; Pertanyaan terbuka terkait medan dari kawat lurus panjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai medan dari kawat lurus panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan medan dari kawat lurus panjang pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian bukti dan data mengenai medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan medan dari kawat lurus panjang pada kasus nyata dalam bukti dan data mengenai medan dari kawat lurus panjang</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai medan dari kawat lurus panjang. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, medan dari kawat lurus panjang meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai medan dari kawat lurus panjang. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada medan dari kawat lurus panjang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai medan dari kawat lurus panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian bukti dan data mengenai medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai medan dari kawat lurus panjang</li>
-    <li>Pokok kegagalan model medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan medan dari kawat lurus panjang pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan medan dari kawat lurus panjang pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian bukti dan data mengenai medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai medan dari kawat lurus panjang dalam bukti dan data mengenai medan dari kawat lurus panjang</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model medan dari kawat lurus panjang") dan subbab berikutnya ("Pertanyaan terbuka terkait medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada medan dari kawat lurus panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian bukti dan data mengenai medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait medan dari kawat lurus panjang dalam bukti dan data mengenai medan dari kawat lurus panjang</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai medan dari kawat lurus panjang") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian bukti dan data mengenai medan dari kawat lurus panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok medan dari kawat lurus panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan medan dari kawat lurus panjang dalam bukti dan data mengenai medan dari kawat lurus panjang</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — medan dari kawat lurus panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai medan dari kawat lurus panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait medan dari kawat lurus panjang") dan subbab berikutnya ("Sintesis sementara mengenai medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada medan dari kawat lurus panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian bukti dan data mengenai medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai medan dari kawat lurus panjang dalam bukti dan data mengenai medan dari kawat lurus panjang</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — medan dari kawat lurus panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai medan dari kawat lurus panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai medan dari kawat lurus panjang untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar medan dari kawat lurus panjang; Mekanisme medan dari kawat lurus panjang langkah demi langkah; Batas keabsahan dan kegagalan model medan dari kawat lurus panjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil medan dari kawat lurus panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian medan dari kawat lurus panjang dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, medan dari kawat lurus panjang meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang</li>
-    <li>Pokok hubungan dasar medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — medan dari kawat lurus panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme medan dari kawat lurus panjang langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian medan dari kawat lurus panjang dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme medan dari kawat lurus panjang langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada medan dari kawat lurus panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme medan dari kawat lurus panjang langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil medan dari kawat lurus panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme medan dari kawat lurus panjang langkah demi langkah dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar medan dari kawat lurus panjang") dan subbab berikutnya ("Batas keabsahan dan kegagalan model medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada medan dari kawat lurus panjang, kekeliruan khas pembaca adalah tertukar antara medan dari kawat lurus panjang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok medan dari kawat lurus panjang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang</li>
-    <li>Pokok kegagalan model medan dari kawat lurus panjang pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti medan dari kawat lurus panjang sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur medan dari kawat lurus panjang diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi medan dari kawat lurus panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus medan dari kawat lurus panjang dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada medan dari kawat lurus panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data medan dari kawat lurus panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang medan dari kawat lurus panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme medan dari kawat lurus panjang langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme medan dari kawat lurus panjang langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil medan dari kawat lurus panjang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Pada akhir subbab, pembaca sanggup membedakan medan dari kawat lurus panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang medan dari kawat lurus panjang dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah medan dari kawat lurus panjang, dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — medan dari kawat lurus panjang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks medan dari kawat lurus panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada medan dari kawat lurus panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang yang memuat medan dari kawat lurus panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada medan dari kawat lurus panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada medan dari kawat lurus panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada medan dari kawat lurus panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model medan dari kawat lurus panjang") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu medan dari kawat lurus panjang secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai medan dari kawat lurus panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam medan dari kawat lurus panjang dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: medan dari kawat lurus panjang dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (medan dari kawat lurus panjang) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada medan dari kawat lurus panjang bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal medan dari kawat lurus panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang diambil kasus yang memuat medan dari kawat lurus panjang, lalu medan dari kawat lurus panjang dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data medan dari kawat lurus panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga medan dari kawat lurus panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang medan dari kawat lurus panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang medan dari kawat lurus panjang" sebagai bekal masuk; tanpa bekal itu, medan dari kawat lurus panjang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada solenoid dan toroid". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang medan dari kawat lurus panjang dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Besaran dan hubungan kunci pada solenoid dan toroid</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian solenoid dan toroid dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung solenoid dan toroid; Batas keabsahan dan kegagalan model solenoid dan toroid; Sejarah singkat pemahaman tentang solenoid dan toroid. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada solenoid dan toroid sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian solenoid dan toroid dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian besaran dan hubungan kunci pada solenoid dan toroid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai solenoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian solenoid dalam besaran dan hubungan kunci pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solenoid dan toroid sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — solenoid; toroid — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada solenoid dan toroid, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solenoid dan toroid diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solenoid dan toroid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solenoid dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada solenoid dan toroid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solenoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solenoid dan toroid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada solenoid dan toroid. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, solenoid dan toroid meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada solenoid dan toroid. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solenoid dan toroid sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung solenoid dan toroid</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian besaran dan hubungan kunci pada solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada solenoid dan toroid</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung solenoid pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada solenoid dan toroid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian solenoid dan toroid dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian solenoid dan toroid dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model solenoid dan toroid</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian besaran dan hubungan kunci pada solenoid dan toroid. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil solenoid dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada solenoid dan toroid</li>
-    <li>Pokok kegagalan model solenoid pada subbab ini</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada solenoid dan toroid. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung solenoid dan toroid") dan subbab berikutnya ("Sejarah singkat pemahaman tentang solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang solenoid dan toroid</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian besaran dan hubungan kunci pada solenoid dan toroid. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai solenoid — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang solenoid dalam besaran dan hubungan kunci pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada solenoid dan toroid. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model solenoid dan toroid") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam solenoid dan toroid</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian besaran dan hubungan kunci pada solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam solenoid dalam besaran dan hubungan kunci pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah solenoid dan toroid, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — solenoid; toroid — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada solenoid dan toroid. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks solenoid dan toroid.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada solenoid dan toroid, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada solenoid dan toroid yang memuat solenoid: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada solenoid dan toroid baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada solenoid diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada solenoid dan toroid, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada solenoid dan toroid dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang solenoid dan toroid") dan subbab berikutnya ("Sintesis sementara mengenai solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai solenoid dan toroid", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai solenoid dan toroid</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan solenoid dan toroid secara tepat dalam rangkaian besaran dan hubungan kunci pada solenoid dan toroid. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok solenoid tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai solenoid dalam besaran dan hubungan kunci pada solenoid dan toroid</li>
-    <li>Pokok toroid pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti solenoid dan toroid sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (solenoid; toroid) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada solenoid dan toroid umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur solenoid dan toroid diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi solenoid dan toroid pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus solenoid dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada solenoid dan toroid, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data solenoid yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang solenoid dan toroid dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada solenoid dan toroid. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam solenoid dan toroid") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam solenoid dan toroid" sebagai bekal masuk; tanpa bekal itu, solenoid dan toroid kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada solenoid dan toroid untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil solenoid dan toroid sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Biot-Savart: Menghitung Medan dari Arus" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resonansi RLC saat XL=XC; f=1/(2 pi akar LC)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: hukum Biot-Savart: Menghitung Medan dari Arus. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Magnetostatika dan Induksi. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
+<h2>Daftar Pustaka</h2>
+<ul>
+<li>Griffiths, D. J. (2024). <em>Introduction to Electrodynamics</em> (ed. ke-5). Cambridge: Cambridge University Press. ISBN 978-1-009-39775-9. https://doi.org/10.1017/9781009397735.</li>
+<li>Purcell, E. M., &amp; Morin, D. J. (2013). <em>Electricity and Magnetism</em> (ed. ke-3). Cambridge: Cambridge University Press. ISBN 978-1-107-01402-2.</li>
+</ul>
