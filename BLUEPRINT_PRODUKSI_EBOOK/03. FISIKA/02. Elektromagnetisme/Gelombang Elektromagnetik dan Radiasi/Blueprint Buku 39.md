@@ -1000,7 +1000,7 @@
   <h4>Poin bahasan</h4><p>τ = (SNR · SEFD / S)² / (n_p · B); faktor overhead kalibrasi on–off (~1,5–2×).</p>
   <h4>Definisi &amp; notasi</h4><p>Gunakan satuan Hz untuk B dan Jy untuk S/SEFD (Condon &amp; Ransom, 2016).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tambahkan overhead kalibrasi dan slew antena ke dalam jadwal teleskop.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk S = 5 mJy (0,005 Jy), SNR = 5, SEFD = 281.3 Jy, n_p = 2, B = 64 MHz → τ = (5×281.3/0,005)² / (2×64e6) = 618.0 detik (~1,0 menit!). Latihan: Hitung τ untuk target lebih lemah S = 1 mJy.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk S = 5 mJy (0,005 Jy), SNR = 5, SEFD = 281.3 Jy, n_p = 2, B = 64 MHz → τ = (5×281.3/0,005)² / (2×64e6) = 618.0 detik (~10,3 menit!). Latihan: Hitung τ untuk target lebih lemah S = 1 mJy.</p>
   <h4>Batas Cakupan</h4><p>Efek flagging RFI 20% dapat ditambahkan sebagai faktor keamanan.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 5.B.</p>
   <h4>Kesalahan umum</h4><p>Menjadwal waktu observasi hanya sebesar τ on-source tanpa waktu kalibrator.</p>
