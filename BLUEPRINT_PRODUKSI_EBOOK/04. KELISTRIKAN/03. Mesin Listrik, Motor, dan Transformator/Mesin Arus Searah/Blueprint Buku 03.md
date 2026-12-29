@@ -1,4853 +1,1311 @@
-<h1>Motor DC: Karakteristik dan Kecepatan</h1>
+<h1>Blueprint Buku 03 — Motor DC: Karakteristik dan Kecepatan</h1>
+
+<p><strong>Bidang:</strong> 04. KELISTRIKAN<br>
+<strong>Cabang:</strong> 03. Mesin Listrik, Motor, dan Transformator<br>
+<strong>Rumpun:</strong> Mesin Arus Searah<br>
+<strong>Identitas Buku:</strong> Buku 03 (No. 96 Master Tracker)<br>
+<strong>Judul Buku:</strong> Motor DC: Karakteristik dan Kecepatan<br>
+<strong>Cakupan Utama:</strong> Motor seri (kecepatan tinggi, torsi awal besar); shunt (kecepatan konstan); kompon; speed regulation; torque-speed curve.<br>
+<strong>Batas Cakupan Lintas Buku:</strong> Buku ini membahas prinsip kerja, karakteristik torsi-kecepatan, regulasi kecepatan, pengendalian kecepatan klasik (tahanan jangkar, fluks medan, tegangan jangkar), starting, pengereman listrik, pembalikan arah putar, pengujian, proteksi, dan pemilihan motor DC. <strong>TIDAK</strong> membahas VFD dan kendali elektronika daya modern (dibahas di rumpun Penggerak Elektrik dan Kontrol Motor), <strong>TIDAK</strong> membahas perancangan generator DC secara mendalam (dibahas pada Buku 02), dan <strong>TIDAK</strong> membahas pemeliharaan fisik komutator serta sikat karbon secara mendalam (dibahas pada Buku 04).</p>
+
+<details>
+<summary><h2>Daftar Sumber Acuan Utama ([S1]–[S6])</h2></summary>
+<ul>
+<li><strong>[S1]</strong> Chapman, S. J. (2012). <em>Electric Machinery Fundamentals</em> (5th ed.). McGraw-Hill Education. (Rujukan utama teori motor DC, karakteristik torsi-kecepatan, reaksi jangkar, dan rugi-rugi).</li>
+<li><strong>[S2]</strong> IEEE Std 113-1985. <em>IEEE Guide: Test Procedures for Direct-Current Machines</em>. Tersedia di: https://www.scribd.com/document/799752277/IEEE-std-113-1985</li>
+<li><strong>[S3]</strong> IEC 60034-1:2017. <em>Rotating Electrical Machines — Part 1: Rating and Performance</em>. International Electrotechnical Commission. (Standar siklus kerja S1–S5, kelas isolasi termal B/F/H, pendinginan IC, dan batas kenaikan suhu).</li>
+<li><strong>[S4]</strong> ElectricalEasy. (2014). <em>Speed Control Methods of DC Motor</em>. Tersedia di: https://www.electricaleasy.com/2014/01/speed-control-methods-of-dc-motor.html</li>
+<li><strong>[S5]</strong> Megger. <em>Guide to Low Voltage Motor Testing</em> (Application Note). Tersedia di: https://www.tunasdielektrika.com/v2/Pdfs/megger/application_note/Guide%20to%20low%20voltage%20Motor%20Testing.pdf</li>
+<li><strong>[S6]</strong> NIT-EDU. (2021). <em>Chapter 30: Speed Control of DC Motors</em>. Tersedia di: https://nit-edu.org/wp-content/uploads/2021/09/ch-30-Speed-control-of-dc-motors.pdf (pendamping: Tanzania Journal of Engineering and Technology, https://commons.udsm.ac.tz/cgi/viewcontent.cgi?article=1002&amp;context=tjet).</li>
+</ul>
+</details>
 
 <h2>Daftar Bab Buku 03</h2>
 
-<p><strong>Batas Cakupan:</strong> Motor seri (kecepatan tinggi, torsi awal besar); shunt (kecepatan konstan); kompon; speed regulation; torque-speed curve. TIDAK membahas VFD (di rumpun Penggerak Elektrik dan Kontrol Motor (Mesin Listrik, Motor, dan Transformator))</p>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Prinsip Kerja Motor DC dan Gaya Lorentz</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun landasan konversi energi listrik arus searah menjadi torsi mekanis pada konduktor jangkar serta peran GGL lawan.</p>
   <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Gaya Lorentz pada konduktor berarus dalam medan magnet</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pembentukan gaya elektromagnetik tangensial pada sisi kumparan jangkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Mesin Arus Searah — motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan dengan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung besar dan arah gaya pada konduktor pembawa arus yang berada dalam medan magnet kutub utama motor DC.</p>
+  <h4>Poin bahasan</h4><p>Hukum gaya Lorentz dan kaidah tangan kiri Fleming untuk motor [S1]; pengaruh panjang aktif konduktor dan kerapatan fluks celah udara [S2]; peran komutator membalik arah arus setiap setengah putaran [S4]; perbedaan orientasi torsi antara mode generator dan motor [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya elektromagnetik <em>F</em> (N); kerapatan fluks <em>B</em> (T); arus konduktor <em>I<sub>c</sub></em> (A); panjang aktif <em>l</em> (m).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>F</em> = <em>B</em> × <em>I<sub>c</sub></em> × <em>l</em> × sin(<em>θ</em>). Untuk konduktor tegak lurus medan (<em>θ</em> = 90°), gaya maksimum <em>F</em> = <em>B</em> × <em>I<sub>c</sub></em> × <em>l</em> dan torsi satu sisi <em>T<sub>s</sub></em> = <em>F</em> × <em>r</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Konduktor jangkar sepanjang <em>l</em> = 0,25 m berada dalam medan <em>B</em> = 0,8 T dan dialiri <em>I<sub>c</sub></em> = 15 A pada jari-jari <em>r</em> = 0,12 m. Gaya <em>F</em> = 0,8 × 15 × 0,25 = 3,0 N; torsi satu konduktor = 3,0 × 0,12 = 0,36 N·m. Latihan: Hitung gaya Lorentz bila panjang aktif naik menjadi 0,32 m dengan <em>B</em> = 0,75 T dan arus 20 A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan medan magnet 3D elemen hingga atau sistem penggerak AC/VFD.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar penurunan persamaan torsi elektromagnetik pada Bab 1.B dan Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan kaidah tangan kanan generator sehingga arah putaran motor terbalik saat analisis.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>B. Pembentukan gaya gerak listrik lawan (back EMF) pada jangkar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada tegangan induksi internal yang melawan tegangan sumber saat rotor mulai berputar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: kecepatan diatur lewat tahanan jangkar atau arus medan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kecepatan diatur lewat tahanan jangkar atau arus medan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme pembatasan arus jangkar secara alami oleh GGL lawan dan mengaitkannya dengan kecepatan putar.</p>
+  <h4>Poin bahasan</h4><p>Hukum Faraday-Lenz pada konduktor jangkar berputar [S1]; persamaan konstanta mesin <em>K<sub>a</sub></em> = (<em>P</em> × <em>Z</em>) / (2π × <em>a</em>) [S6]; hubungan proporsional antara <em>E<sub>b</sub></em>, fluks per kutub, dan kecepatan sudut [S2]; kondisi saat start ketika <em>n</em> = 0 sehingga <em>E<sub>b</sub></em> = 0 [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>GGL lawan <em>E<sub>b</sub></em> (V); fluks per kutub <em>Φ</em> (Wb); kecepatan sudut <em>ω</em> (rad/s); kecepatan putar <em>n</em> (rpm); jumlah jalur paralel <em>a</em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>E<sub>b</sub></em> = <em>K<sub>a</sub></em> × <em>Φ</em> × <em>ω</em> = (<em>P</em> × <em>Φ</em> × <em>Z</em> × <em>n</em>) / (60 × <em>a</em>). Arus jangkar kondisi mantap: <em>I<sub>a</sub></em> = (<em>V<sub>t</sub></em> − <em>E<sub>b</sub></em>) / <em>R<sub>a</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 4 kutub berbelitan gelombang (<em>a</em> = 2) dengan <em>Z</em> = 480 konduktor, <em>Φ</em> = 0,025 Wb, berputar pada <em>n</em> = 1.200 rpm menghasilkan <em>E<sub>b</sub></em> = (4 × 0,025 × 480 × 1.200) / (60 × 2) = 480 V.200 / 120 = 480 V. Jika diberi <em>V<sub>t</sub></em> = 500 V dan <em>R<sub>a</sub></em> = 0,5 Ω, maka <em>I<sub>a</sub></em> = (500 − 480) / 0,5 = 40 A. Latihan: Hitung <em>E<sub>b</sub></em> jika kecepatan turun ke 1.000 rpm pada fluks tetap.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain fisik alur jangkar dan isolasi slot (dibahas pada rumpun desain mesin).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan hukum induksi Bab 1.A menuju rangkaian ekivalen motor pada Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda minus pada <em>V<sub>t</sub></em> − <em>E<sub>b</sub></em> sehingga menyimpulkan arus jangkar selalu naik saat rotor berputar makin cepat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Persamaan tegangan terminal dan daya listrik-ke-mekanis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kesetimbangan tegangan Kirchhoff loop jangkar dan konversi daya internal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Mesin Arus Searah — motor shunt: kecepatan hampir konstan terhadap beban. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: kecepatan diatur lewat tahanan jangkar atau arus medan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mampu menyusun rangkaian ekivalen motor DC dan memisahkan daya input, rugi tembaga jangkar, serta daya mekanis terkonversi.</p>
+  <h4>Poin bahasan</h4><p>Rangkaian ekivalen jangkar berisi <em>E<sub>b</sub></em>, resistansi <em>R<sub>a</sub></em>, dan jatuh tegangan sikat <em>V<sub>b</sub></em> [S1]; syarat daya mekanis maksimum saat <em>E<sub>b</sub></em> = <em>V<sub>t</sub></em> / 2 [S6]; perbedaan daya konversi <em>P<sub>conv</sub></em> dan daya poros keluar <em>P<sub>out</sub></em> [S3]; batasan termal kontinyu menurut IEC 60034-1 [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan terminal <em>V<sub>t</sub></em> (V); jatuh tegangan sikat <em>V<sub>b</sub></em> (V); daya konversi <em>P<sub>conv</sub></em> (W); daya poros <em>P<sub>out</sub></em> (W).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>V<sub>t</sub></em> = <em>E<sub>b</sub></em> + <em>I<sub>a</sub></em> × <em>R<sub>a</sub></em> + <em>V<sub>b</sub></em>. Daya konversi internal: <em>P<sub>conv</sub></em> = <em>E<sub>b</sub></em> × <em>I<sub>a</sub></em> = <em>V<sub>t</sub></em> × <em>I<sub>a</sub></em> − <em>I<sub>a</sub></em>² × <em>R<sub>a</sub></em> − <em>V<sub>b</sub></em> × <em>I<sub>a</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 240 V memiliki <em>R<sub>a</sub></em> = 0,4 Ω, <em>V<sub>b</sub></em> = 2 V, dan menarik <em>I<sub>a</sub></em> = 30 A. Maka <em>E<sub>b</sub></em> = 240 − (30 × 0,4) − 2 = 226 V, rugi tembaga jangkar = 30² × 0,4 = 360 W, rugi sikat = 60 W, dan <em>P<sub>conv</sub></em> = 226 × 30 = 6.780 W. Latihan: Tentukan efisiensi konversi jangkar <em>P<sub>conv</sub></em> / (<em>V<sub>t</sub></em> × <em>I<sub>a</sub></em>) pada contoh tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Rugi gesek, angin, dan inti dibahas terpisah pada Bab 12 tentang efisiensi.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 1.B ke analisis torsi elektromagnetik pada Bab 1.D.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan daya konversi <em>E<sub>b</sub></em> × <em>I<sub>a</sub></em> dengan daya keluaran poros tanpa mengurangkan rugi rotasi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Persamaan torsi elektromagnetik dan hubungannya dengan fluks</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada perumusan torsi induksi yang dikembangkan jangkar dalam satuan N·m.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan diatur lewat tahanan jangkar atau arus medan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan dan menerapkan rumus torsi motor DC terhadap fluks per kutub dan arus jangkar.</p>
+  <h4>Poin bahasan</h4><p>Konservasi daya <em>T<sub>ind</sub></em> × <em>ω</em> = <em>E<sub>b</sub></em> × <em>I<sub>a</sub></em> [S1]; substitusi konstanta mesin <em>K<sub>a</sub></em> menghasilkan <em>T<sub>ind</sub></em> = <em>K<sub>a</sub></em> × <em>Φ</em> × <em>I<sub>a</sub></em> [S2]; perbandingan karakter torsi pada motor seri, shunt, dan kompon [S4]; pengaruh kejenuhan inti besi terhadap linieritas <em>T</em>–<em>I<sub>a</sub></em> [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi elektromagnetik terinduksi <em>T<sub>ind</sub></em> (N·m); konstanta mesin <em>K<sub>a</sub></em>; torsi poros <em>T<sub>out</sub></em> (N·m).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>T<sub>ind</sub></em> = <em>K<sub>a</sub></em> × <em>Φ</em> × <em>I<sub>a</sub></em> = (9,549 × <em>E<sub>b</sub></em> × <em>I<sub>a</sub></em>) / <em>n</em>. Untuk mesin berkecepatan konstan, torsi sebanding lurus dengan arus jangkar selama fluks tidak berubah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor DC menghasilkan <em>E<sub>b</sub></em> = 210 V saat menarik <em>I<sub>a</sub></em> = 25 A pada <em>n</em> = 1.500 rpm. Maka <em>P<sub>conv</sub></em> = 210 × 25 = 5.250 W dan <em>T<sub>ind</sub></em> = 9,549 × 5.250 / 1.500 = 33,42 N·m. Latihan: Jika rugi rotasi menimbulkan torsi gesek 2,4 N·m, hitung torsi poros bersih dan daya poros keluar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain peredam kejut mekanis atau kopling poros.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan langsung bagi karakter torsi-kecepatan di Bab 2 sampai Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memakai kecepatan dalam satuan rpm langsung ke persamaan <em>P</em> = <em>T</em> × <em>ω</em> tanpa mengonversi ke rad/s.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Arus awal (starting current) tanpa resistor asut dan batas keamanan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada lonjakan arus sesaat ketika motor diberi tegangan penuh pada posisi diam.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem torsi dan kecepatan berbanding terbalik pada kurva kerja diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: motor DC: Karakteristik dan Kecepatan untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)". Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor kompon menggabungkan sifat seri dan shunt dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung besar arus start langsung (DOL) dan membandingkannya dengan arus nominal untuk menilai risiko kerusakan termal dan mekanis.</p>
+  <h4>Poin bahasan</h4><p>Kondisi <em>n</em> = 0 dan <em>E<sub>b</sub></em> = 0 pada saat penyalaan awal [S1]; rasio lonjakan arus start 5 hingga 20 kali arus nominal [S4]; dampak percikan hebat pada komutator dan gaya mekanis pada lilitan jangkar [S5]; pengantar kebutuhan starter resistor tiga atau empat titik [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Arus start langsung <em>I<sub>st</sub></em> (A); arus nominal <em>I<sub>nom</sub></em> (A); rasio lonjakan <em>I<sub>st</sub>/I<sub>nom</sub></em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>st</sub></em> = (<em>V<sub>t</sub></em> − <em>V<sub>b</sub></em>) / <em>R<sub>a</sub></em>. Untuk membatasi arus start ke kelipatan aman <em>k</em> × <em>I<sub>nom</sub></em>, tambahkan tahanan seri <em>R<sub>ext</sub></em> = ((<em>V<sub>t</sub></em> − <em>V<sub>b</sub></em>) / (<em>k</em> × <em>I<sub>nom</sub></em>)) − <em>R<sub>a</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 220 V dengan <em>I<sub>nom</sub></em> = 40 A, <em>R<sub>a</sub></em> = 0,4 Ω, dan <em>V<sub>b</sub></em> = 2 V memiliki arus start langsung <em>I<sub>st</sub></em> = (220 − 2) / 0,4 = 545 A (13,6 kali nominal). Untuk membatasi start ke 2× nominal (80 A), dibutuhkan <em>R<sub>ext</sub></em> = (218 / 80) − 0,4 = 2,325 Ω. Latihan: Hitung <em>R<sub>ext</sub></em> jika arus start dibatasi menjadi 1,5 kali nominal.</p>
+  <h4>Batas Cakupan</h4><p>Rangkaian starter elektronika berbasis thyristor/VFD berada di rumpun Penggerak Elektrik dan Kontrol Motor.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan pembaca menuju Bab 9 tentang teknik starting motor DC.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan motor DC industri besar boleh dinyalakan langsung ke sumber tegangan penuh tanpa tahanan pengasut.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar); Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah; Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Motor DC Shunt: Karakteristik dan Pengaturan Kecepatan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah rangkaian eksitasi shunt, kestabilan kecepatan terhadap perubahan beban, serta kurva torsi-kecepatan khasnya.</p>
   <details>
-  <summary><h3>A. Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Topologi rangkaian dan persamaan eksitasi motor shunt</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada hubungan paralel antara belitan medan shunt dan jangkar terhadap sumber tegangan DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor seri (kecepatan tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian motor seri (kecepatan tinggi dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor seri (kecepatan tinggi, torsi awal besar), dibaca persis dalam pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor seri (kecepatan tinggi, torsi awal besar).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) yang memuat motor seri (kecepatan tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem torsi dan kecepatan berbanding terbalik pada kurva kerja diterapkan pada motor seri (kecepatan tinggi, torsi awal besar) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor seri (kecepatan tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor seri (kecepatan tinggi, torsi awal besar) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor kompon menggabungkan sifat seri dan shunt dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mampu menghitung arus medan, arus jangkar, dan arus saluran total pada motor DC shunt.</p>
+  <h4>Poin bahasan</h4><p>Ciri belitan medan shunt (banyak lilitan kawat halus, resistansi tinggi) [S1]; independensi arus medan <em>I<sub>f</sub></em> terhadap beban jangkar saat <em>V<sub>t</sub></em> konstan [S2]; perbedaan penguatan shunt sendiri versus eksitasi terpisah [S6]; penandaan terminal A1–A2 dan F1–F2 sesuai standar industri [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>Arus saluran <em>I<sub>L</sub></em> (A); arus medan <em>I<sub>f</sub></em> (A); resistansi medan <em>R<sub>f</sub></em> (Ω); resistansi reostat medan <em>R<sub>rh</sub></em> (Ω).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>I<sub>f</sub></em> = <em>V<sub>t</sub></em> / (<em>R<sub>f</sub></em> + <em>R<sub>rh</sub></em>); <em>I<sub>L</sub></em> = <em>I<sub>a</sub></em> + <em>I<sub>f</sub></em>; <em>E<sub>b</sub></em> = <em>V<sub>t</sub></em> − <em>I<sub>a</sub></em> × <em>R<sub>a</sub></em> − <em>V<sub>b</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 250 V menarik arus saluran <em>I<sub>L</sub></em> = 42 A, memiliki <em>R<sub>f</sub></em> = 125 Ω, <em>R<sub>a</sub></em> = 0,3 Ω, dan <em>V<sub>b</sub></em> = 2 V. Maka <em>I<sub>f</sub></em> = 250 / 125 = 2 A, <em>I<sub>a</sub></em> = 42 − 2 = 40 A, dan <em>E<sub>b</sub></em> = 250 − 12 − 2 = 236 V. Latihan: Hitung arus jangkar jika beban berkurang sehingga arus saluran turun menjadi 18 A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kendali arus medan digital berbasis mikrokontroler.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan persamaan dasar Bab 1.C pada konfigurasi paralel motor shunt.</p>
+  <h4>Kesalahan umum</h4><p>Menukar rumus arus generator <em>I<sub>a</sub></em> = <em>I<sub>L</sub></em> + <em>I<sub>f</sub></em> ke motor yang seharusnya <em>I<sub>a</sub></em> = <em>I<sub>L</sub></em> − <em>I<sub>f</sub></em>.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>B. Karakteristik kecepatan-arus dan alasan kecepatan relatif konstan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada penurunan kecepatan kecil dari tanpa beban ke beban penuh akibat jatuh tegangan <em>I<sub>a</sub>R<sub>a</sub></em>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor seri (kecepatan tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok hubungan dasar motor seri (kecepatan tinggi pada subbab ini</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (motor seri (kecepatan tinggi; torsi awal besar)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada motor seri (kecepatan tinggi, torsi awal besar), kekeliruan khas pembaca adalah tertukar antara motor seri (kecepatan tinggi dan torsi awal besar), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis kurva <em>n</em>–<em>I<sub>a</sub></em> motor shunt dan menghitung perubahan kecepatan saat beban meningkat.</p>
+  <h4>Poin bahasan</h4><p>Kestabilan fluks medan pada tegangan suplai tetap [S1]; penurunan kecepatan tipikal 3% hingga 8% dari nol hingga beban penuh [S4]; efek kecil demagnetisasi reaksi jangkar yang sedikit menaikkan kecepatan beban berat [S6]; kesesuaian untuk mesin bubut, kipas, dan pompa konstan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan tanpa beban <em>n<sub>0</sub></em> (rpm); kecepatan beban penuh <em>n<sub>FL</sub></em> (rpm); jatuh tegangan jangkar <em>I<sub>a</sub>R<sub>a</sub></em> (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>n<sub>2</sub></em> = <em>n<sub>1</sub></em> × (<em>E<sub>b2</sub></em> / <em>E<sub>b1</sub></em>) × (<em>Φ<sub>1</sub></em> / <em>Φ<sub>2</sub></em>). Pada fluks tetap (<em>Φ<sub>1</sub></em> = <em>Φ<sub>2</sub></em>), perbandingan kecepatan mengikuti rasio GGL lawan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 220 V berjalan tanpa beban pada 1.500 rpm (<em>I<sub>a0</sub></em> = 2 A, <em>R<sub>a</sub></em> = 0,5 Ω, <em>V<sub>b</sub></em> = 0). Pada beban penuh <em>I<sub>aFL</sub></em> = 32 A: <em>E<sub>b0</sub></em> = 219 V dan <em>E<sub>bFL</sub></em> = 204 V, sehingga <em>n<sub>FL</sub></em> = 1.500 × (204 / 219) = 1.397 rpm. Latihan: Hitung kecepatan jika arus beban naik lagi menjadi 40 A dengan reaksi jangkar melemahkan fluks sebesar 2%.</p>
+  <h4>Batas Cakupan</h4><p>Regulasi kecepatan lintas berbagai jenis motor diringkas menyeluruh pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2.A menuju analisis torsi-kecepatan Bab 2.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan kecepatan motor shunt benar-benar konstan nol persen drop pada semua tingkat beban.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Kurva torsi-kecepatan dan torsi-arus motor DC shunt</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada hubungan linier torsi terhadap arus jangkar dan kemiringan landai kurva <em>T</em>–<em>n</em>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Pada akhir subbab, pembaca sanggup membedakan motor seri (kecepatan tinggi dari torsi awal besar) dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor seri (kecepatan tinggi dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor shunt: kecepatan hampir konstan terhadap beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)") dan subbab berikutnya ("Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada motor seri (kecepatan tinggi, torsi awal besar), kekeliruan khas pembaca adalah tertukar antara motor seri (kecepatan tinggi dan torsi awal besar), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membangun dan menafsirkan kurva <em>T<sub>ind</sub></em>–<em>I<sub>a</sub></em> serta <em>T<sub>ind</sub></em>–<em>n</em> untuk penentuan titik kerja beban.</p>
+  <h4>Poin bahasan</h4><p>Proporsionalitas langsung torsi terhadap arus jangkar saat <em>Φ</em> konstan [S1]; kemiringan garis <em>T</em>–<em>n</em> sebanding dengan resistansi jangkar total [S6]; dampak penambahan resistor seri terhadap kemiringan kurva [S4]; perbandingan torsi start moderat dibanding motor seri [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Konstanta torsi efektif <em>K<sub>t</sub></em> = <em>K<sub>a</sub></em> × <em>Φ</em> (N·m/A); kemiringan kurva <em>dω/dT</em> (rad/s per N·m).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>ω</em> = (<em>V<sub>t</sub></em> / <em>K<sub>t</sub></em>) − (<em>R<sub>a</sub></em> / <em>K<sub>t</sub></em>²) × <em>T<sub>ind</sub></em>. Suku pertama menyatakan kecepatan ideal tanpa beban, suku kedua menyatakan penurunan akibat rugi tembaga jangkar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt memiliki <em>V<sub>t</sub></em> = 240 V, <em>R<sub>a</sub></em> = 0,6 Ω, dan <em>K<sub>t</sub></em> = 1,2 N·m/A. Kecepatan ideal tanpa beban = 240 / 1,2 = 200 rad/s (1.910 rpm). Pada torsi 48 N·m, penurunan kecepatan = (0,6 / 1,44) × 48 = 20 rad/s, sehingga kecepatan aktual = 180 rad/s (1.719 rpm). Latihan: Tentukan kecepatan pada torsi 60 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan beban mekanis non-linier kompleks dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 2.B dan menjadi pembanding terhadap motor seri Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar kurva torsi-kecepatan motor shunt melengkung hiperbolis seperti karakteristik motor seri.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Bahaya pemutusan rangkaian medan shunt saat beroperasi (runaway)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada risiko lonjakan kecepatan ekstrem apabila arus medan hilang ketika jangkar masih bertegangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan motor seri (kecepatan tinggi dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (motor seri (kecepatan tinggi; torsi awal besar)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem motor kompon menggabungkan sifat seri dan shunt pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor seri (kecepatan tinggi, torsi awal besar) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motor shunt: kecepatan hampir konstan terhadap beban, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme runaway motor shunt dan menentukan proteksi minimum yang wajib dipasang.</p>
+  <h4>Poin bahasan</h4><p>Persamaan kecepatan <em>n</em> berbanding terbalik dengan fluks <em>Φ</em> [S1]; bahaya gaya sentrifugal merusak lilitan jangkar saat <em>Φ</em> mendekati nol (fluks sisa saja) [S2]; fungsi relai kehilangan medan (<em>field failure relay</em>) dan koil penahan NVC pada starter [S5]; larangan memasang sakelar atau sekring biasa tunggal pada jalur medan tanpa interlock [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan runaway teoritis <em>n<sub>run</sub></em> (rpm); fluks sisa <em>Φ<sub>res</sub></em> (% dari nominal); batas kecepatan lebih mekanis (overspeed).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika fluks turun dari 100% menjadi fluks sisa 5% tanpa beban mekanis, kecepatan teoritis berusaha melonjak mendekati 20× kecepatan nominal sebelum dibatasi gesekan atau kegagalan mekanis rotor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 1.200 rpm bekerja pada beban ringan dengan <em>E<sub>b</sub></em> hampir sama dengan <em>V<sub>t</sub></em>. Putusnya kabel reostat medan menurunkan fluks efektif menjadi 10% nominal; sebelum arus melampaui batas proteksi, kecepatan berpotensi melonjak di atas 6.000 rpm. Latihan: Sebutkan dua metode pengamanan listrik agar rangkaian medan shunt tidak pernah terputus saat jangkar masih terhubung.</p>
+  <h4>Batas Cakupan</h4><p>Analisis kekuatan mekanis cincin penahan komutator berada di bidang teknik mesin.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan aturan proteksi Bab 14 dan prosedur pengoperasian aman Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Memasang tombol stop atau sekring cepat hanya pada kawat medan shunt saat melakukan pemeliharaan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>E. Aplikasi industri motor DC shunt dan batas pengoperasiannya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pemilihan beban nyata yang paling cocok memanfaatkan karakter kecepatan stabil motor shunt.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor seri (kecepatan tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor seri (kecepatan tinggi dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menilai kelayakan motor shunt pada mesin perkakas, penggulung, pompa sentrifugal, dan sistem eksitasi.</p>
+  <h4>Poin bahasan</h4><p>Kebutuhan kecepatan konstan pada mesin bubut, frais, bor presisi, dan konveyor ringan [S1]; kemudahan penyesuaian kecepatan di atas nilai dasar melalui pelemahan medan [S4]; keterbatasan torsi awal untuk beban berat seperti derek [S2]; perbandingan ringkas terhadap motor kompon kumulatif [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang variasi kecepatan beban; kebutuhan torsi awal relatif <em>T<sub>st</sub>/T<sub>FL</sub></em>; siklus tugas (duty cycle) S1–S3 [S3].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi pemilihan: (1) periksa apakah beban membutuhkan kecepatan stabil dengan toleransi 3–8%; (2) pastikan torsi start di bawah 150% nominal; (3) verifikasi ketersediaan pasokan DC dan proteksi field-loss.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah blower industri membutuhkan torsi start rendah (40% nominal) dan kecepatan kerja stabil 1.450 rpm ±5%. Motor DC shunt 15 kW cocok digunakan dibanding motor seri yang berisiko overspeed saat saluran udara tertutup. Latihan: Tentukan mengapa motor shunt kurang ideal untuk lokomotif berat yang harus menarik beban diam di tanjakan.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi industri berbasis inverter VFD motor induksi berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori Bab 2 menuju perbandingan aplikasi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor shunt untuk beban impact berat tanpa mempertimbangkan lonjakan arus jangkar saat start.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar kompon". Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Pertanyaan terbuka seputar kompon</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian kompon dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung kompon; Penerapan kompon pada kasus nyata; Batas keabsahan dan kegagalan model kompon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar kompon sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Motor DC Seri: Torsi Awal Besar dan Kurva Hiperbolis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas konfigurasi belitan medan seri berarus tinggi, keunggulan torsi awal kuadratik, serta larangan operasi tanpa beban.</p>
   <details>
-  <summary><h3>A. Pengertian kompon dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konstruksi belitan medan seri dan aliran arus tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada hubungan seri antara kumparan medan kawat tebal dan jangkar motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian pertanyaan terbuka seputar kompon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian kompon dalam pertanyaan terbuka seputar kompon</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompon, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Istilah penyusunnya — kompon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar kompon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar kompon yang memuat kompon: diketahui dan ditanyakan ditulis lebih dulu, pakem motor seri: torsi awal tinggi, berbahaya tanpa beban diterapkan pada kompon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kompon. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kompon meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar kompon. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem torsi dan kecepatan berbanding terbalik pada kurva kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan karakteristik fisik belitan seri terhadap shunt serta menghitung tegangan jatuh total.</p>
+  <h4>Poin bahasan</h4><p>Ciri belitan seri: sedikit lilitan, penampang kawat besar, resistansi sangat kecil <em>R<sub>s</sub></em> [S1]; arus medan identik dengan arus jangkar <em>I<sub>f</sub></em> = <em>I<sub>a</sub></em> = <em>I<sub>L</sub></em> [S2]; penandaan terminal S1–S2 dan A1–A2 [S3]; arah torsi tidak berubah saat polaritas sumber dibalik bersamaan [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Resistansi medan seri <em>R<sub>s</sub></em> (Ω); resistansi total seri <em>R<sub>tot</sub></em> = <em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> (Ω); arus jangkar-medan <em>I<sub>a</sub></em> (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>E<sub>b</sub></em> = <em>V<sub>t</sub></em> − <em>I<sub>a</sub></em> × (<em>R<sub>a</sub></em> + <em>R<sub>s</sub></em>) − <em>V<sub>b</sub></em>. Selama belum jenuh, fluks sebanding dengan arus: <em>Φ</em> = <em>c</em> × <em>I<sub>a</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor seri 220 V memiliki <em>R<sub>a</sub></em> = 0,25 Ω, <em>R<sub>s</sub></em> = 0,15 Ω, dan menarik <em>I<sub>a</sub></em> = 50 A (<em>V<sub>b</sub></em> = 2 V). Maka jatuh tegangan resistif = 50 × 0,40 = 20 V dan <em>E<sub>b</sub></em> = 220 − 20 − 2 = 198 V. Latihan: Jika polaritas sumber 220 V dibalik total pada terminal luar, jelaskan mengapa arah putar motor seri tetap sama.</p>
+  <h4>Batas Cakupan</h4><p>Konfigurasi motor universal AC-DC hanya disinggung sebagai catatan perbandingan.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan konsep Bab 1 ke konfigurasi seri setelah motor shunt Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan fluks motor seri tetap konstan meski arus beban berubah tajam.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung kompon</h3></summary>
-
+  <summary><h3>B. Torsi kuadratik sebelum jenuh dan linierisasi pasca-jenuh</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pembentukan torsi sangat besar saat arus awal tinggi dan efek kejenuhan magnetik inti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian pertanyaan terbuka seputar kompon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar kompon</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung kompon pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompon sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompon diringkas oleh pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompon dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada kompon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar kompon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian kompon dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan kompon pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian kompon dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan kompon pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem kecepatan diatur lewat tahanan jangkar atau arus medan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompon sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung perubahan torsi motor seri pada beban bervariasi baik di daerah linier maupun jenuh.</p>
+  <h4>Poin bahasan</h4><p>Hubungan <em>T<sub>ind</sub></em> ∝ <em>I<sub>a</sub></em>² sebelum inti besi mengalami saturasi [S1]; peralihan menuju <em>T<sub>ind</sub></em> ∝ <em>I<sub>a</sub></em> setelah kutub mencapai kejenuhan [S6]; alasan motor seri menghasilkan torsi awal tertinggi di kelas mesin DC [S2]; perbandingan daya kejut arus start terhadap motor shunt [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Torsi referensi <em>T<sub>1</sub></em> dan <em>T<sub>2</sub></em> (N·m); rasio arus beban <em>I<sub>2</sub>/I<sub>1</sub></em>; faktor kejenuhan inti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum jenuh: <em>T<sub>2</sub></em> / <em>T<sub>1</sub></em> = (<em>I<sub>2</sub></em> / <em>I<sub>1</sub></em>)². Setelah jenuh penuh (<em>Φ</em> konstan): <em>T<sub>2</sub></em> / <em>T<sub>1</sub></em> = <em>I<sub>2</sub></em> / <em>I<sub>1</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor seri bekerja di daerah belum jenuh menghasilkan <em>T<sub>1</sub></em> = 40 N·m pada <em>I<sub>1</sub></em> = 20 A. Jika beban menuntut arus naik menjadi <em>I<sub>2</sub></em> = 30 A (rasio 1,5), maka torsi melonjak menjadi <em>T<sub>2</sub></em> = 40 × (1,5)² = 90 N·m. Latihan: Hitung torsi baru bila arus naik lagi dari 30 A ke 45 A dengan asumsi inti sudah jenuh penuh di 30 A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pemodelan kurva B–H material laminasi baja silikon secara numerik.</p>
+  <h4>Keterkaitan</h4><p>Menyambung Bab 3.A menuju analisis kecepatan hiperbolis Bab 3.C.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus kuadrat <em>I<sub>a</sub></em>² secara membabi buta pada arus beban berlebih di atas titik saturasi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan kompon pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kurva kecepatan-arus hiperbolis dan bahaya operasi tanpa beban</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada hubungan terbalik antara kecepatan putar dan arus beban motor seri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian pertanyaan terbuka seputar kompon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kompon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kompon pada kasus nyata dalam pertanyaan terbuka seputar kompon</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompon sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompon diringkas oleh pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompon dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan diatur lewat tahanan jangkar atau arus medan pada kompon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kompon. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung kompon") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung kompon" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor shunt: kecepatan hampir konstan terhadap beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompon sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar kompon. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem komutator dan sikat karbon menyearahkan secara mekanik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa motor seri dilarang keras dijalankan tanpa beban mekanis atau dengan sabuk penggerak yang bisa putus.</p>
+  <h4>Poin bahasan</h4><p>Penurunan persamaan kecepatan <em>ω</em> ∝ (<em>V<sub>t</sub></em> − <em>I<sub>a</sub>R<sub>tot</sub></em>) / <em>I<sub>a</sub></em> [S1]; sifat hiperbolis kurva <em>n</em>–<em>I<sub>a</sub></em> [S4]; lonjakan kecepatan ekstrem saat <em>I<sub>a</sub></em> mendekati nol [S2]; kewajiban kopling langsung atau roda gigi permanen (tanpa sabuk V-belt longgar) pada instalasi derek dan traksi [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan putar <em>n</em> (rpm); arus beban minimum aman <em>I<sub>min</sub></em> (A); batas kecepatan mekanis maksimum <em>n<sub>maks</sub></em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum jenuh: <em>n<sub>2</sub></em> / <em>n<sub>1</sub></em> = (<em>E<sub>b2</sub></em> / <em>E<sub>b1</sub></em>) × (<em>I<sub>1</sub></em> / <em>I<sub>2</sub></em>). Jika beban dilepas sehingga arus turun drastis, nilai rasio <em>I<sub>1</sub>/I<sub>2</sub></em> melonjak tinggi dan memicu overspeed.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor seri 220 V (<em>R<sub>a</sub></em> + <em>R<sub>s</sub></em> = 0,5 Ω) berputar 600 rpm saat menarik 40 A (<em>E<sub>b1</sub></em> = 200 V). Bila arus turun menjadi 10 A (belum jenuh), <em>E<sub>b2</sub></em> = 215 V dan kecepatan melonjak menjadi 600 × (215 / 200) × (40 / 10) = 2.580 rpm (naik lebih dari 4 kali lipat). Latihan: Hitung kecepatan jika arus turun lebih jauh menjadi 5 A.</p>
+  <h4>Batas Cakupan</h4><p>Desain rem sentrifugal mekanis dibahas pada bidang teknik mesin.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3.B dan menjadi peringatan operasional di Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan motor seri ke beban melalui sabuk karet biasa yang berisiko putus lalu membuat motor melaju tak terkendali.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model kompon</h3></summary>
-
+  <summary><h3>D. Analisis kurva torsi-kecepatan motor seri untuk beban traksi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada kesesuaian alami kurva hiperbolis <em>T</em>–<em>n</em> dengan kebutuhan akselerasi beban berat dan daya konstan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian pertanyaan terbuka seputar kompon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar kompon</li>
-    <li>Pokok kegagalan model kompon pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompon sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompon diringkas oleh pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompon dari awal sampai akhir: rumusan soal, penerapan pakem motor shunt: kecepatan hampir konstan terhadap beban pada kompon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar kompon. Ruang subbab sebelumnya ("Penerapan kompon pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kompon pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompon sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memetakan titik kerja motor seri saat mendaki tanjakan berat versus melaju di jalan datar kecepatan tinggi.</p>
+  <h4>Poin bahasan</h4><p>Bentuk kurva <em>T</em>–<em>n</em>: torsi tinggi pada kecepatan rendah dan torsi rendah pada kecepatan tinggi [S1]; sifat perlindungan beban daya otomatis sehingga arus tidak meledak seperti shunt saat torsi naik [S6]; penggunaan pada lokomotif listrik, derek gantry, dan starter otomotif [S2]; analisis stabilitas titik potong dengan kurva beban [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya mekanis poros <em>P<sub>out</sub></em> (kW); kecepatan kerja <em>n</em> (rpm); torsi beban <em>T<sub>L</sub></em> (N·m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan <em>I<sub>a</sub></em> ∝ √<em>T</em> ke persamaan kecepatan: sebelum jenuh, <em>ω</em> ≈ (<em>V<sub>t</sub></em> / (<em>K</em>√<em>T</em>)) − (<em>R<sub>tot</sub></em> / <em>K</em>), menghasilkan kurva turun melengkung halus terhadap <em>T</em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah kerekan mengangkat peti berat yang menuntut torsi 120 N·m pada 300 rpm (daya ≈ 3,77 kW). Ketika beban berkurang menjadi 30 N·m, motor seri otomatis mempercepat putaran mendekati 600 rpm sehingga daya mekanis tetap moderat tanpa menguras arus berlebih. Latihan: Jelaskan perbedaan respons kecepatan antara motor seri dan motor shunt ketika torsi beban mendadak naik dua kali lipat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika rel kereta atau sistem pengereman pneumatik.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan aplikasi traksi dan derek pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengharapkan motor seri mampu menjaga kecepatan tetap saat muatan derek berubah dari kosong ke penuh.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai kompon</h3></summary>
-
+  <summary><h3>E. Kelebihan, keterbatasan, dan aplikasi khas motor DC seri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada sintesis rekayasa untuk memutuskan kapan motor seri menjadi pilihan optimal dibanding tipe lain.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian pertanyaan terbuka seputar kompon. Pada akhir subbab, pembaca sanggup membedakan kompon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar kompon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai kompon dalam pertanyaan terbuka seputar kompon</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompon sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompon diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompon dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan diatur lewat tahanan jangkar atau arus medan pada kompon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar kompon. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kompon") dan subbab berikutnya ("Pertanyaan terbuka terkait kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kompon" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem komutator dan sikat karbon menyearahkan secara mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompon sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kompon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar kompon. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motor shunt: kecepatan hampir konstan terhadap beban, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengevaluasi keunggulan torsi awal, kesederhanaan rangkaian, risiko tanpa beban, dan alternatif yang lebih aman.</p>
+  <h4>Poin bahasan</h4><p>Keunggulan: torsi start hingga 3–5× nominal, rasio daya terhadap ukuran tinggi, dan kontrol arus sederhana [S2]; keterbatasan: regulasi kecepatan buruk dan bahaya runaway tanpa beban [S4]; aplikasi utama: derek, hoist, starter mesin diesel, lift kargo lama, dan motor traksi rel [S1]; pilihan substitusi ke motor kompon kumulatif bila risiko beban lepas tinggi [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio torsi start <em>T<sub>st</sub>/T<sub>FL</sub></em>; indeks regulasi kecepatan; kriteria beban terkunci mekanis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daftar periksa aplikasi: (1) apakah beban terhubung permanen tanpa risiko terlepas? (2) apakah dibutuhkan torsi awal sangat besar? (3) apakah kecepatan boleh berubah mengikuti beban? Jika ketiganya Ya, motor seri tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor starter truk diesel 24 V hanya bekerja singkat beberapa detik untuk memutar poros engkol yang terhubung gigi langsung dan menuntut torsi awal sangat tinggi. Motor DC seri (metal-graphite) sangat unggul dibanding motor shunt. Latihan: Evaluasi apakah motor seri cocok untuk menggerakkan mesin penggiling gandum berpenggerak sabuk dan beri alasannya.</p>
+  <h4>Batas Cakupan</h4><p>Konversi sistem derek lama ke motor AC induksi ber-VFD dibahas di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3 menuju pembahasan motor kompon Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor seri untuk aplikasi pompa sentrifugal yang katup masuknya bisa menutup mendadak sehingga beban nyaris nol.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait kompon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian pertanyaan terbuka seputar kompon. Pada akhir subbab, pembaca sanggup membedakan kompon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar kompon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kompon dalam pertanyaan terbuka seputar kompon</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompon sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompon diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompon dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan diatur lewat tahanan jangkar atau arus medan pada kompon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kompon. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai kompon") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai kompon" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompon sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam kompon</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian pertanyaan terbuka seputar kompon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kompon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kompon dalam pertanyaan terbuka seputar kompon</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kompon dipahami mengikuti pakem kelompok Mesin Arus Searah — motor kompon menggabungkan sifat seri dan shunt. Istilah penyusunnya — kompon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar kompon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kompon bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kompon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar kompon diambil kasus yang memuat kompon, lalu kompon dikerjakan mengikuti pakem kecepatan diatur lewat tahanan jangkar atau arus medan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kompon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kompon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar kompon. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kompon" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar kompon untuk dipakai pada bab berikutnya, "Bukti dan data mengenai torque-speed curve". Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar kompon dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Bukti dan data mengenai torque-speed curve</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian torque-speed curve dan kedudukannya dalam bab ini; Mekanisme torque-speed curve langkah demi langkah; Bukti, data, dan contoh pendukung torque-speed curve; Penerapan torque-speed curve pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai torque-speed curve sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Motor DC Kompon: Kombinasi Kumulatif dan Diferensial</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan penggabungan belitan shunt dan seri untuk menyeimbangkan torsi awal besar dengan batas kecepatan aman.</p>
   <details>
-  <summary><h3>A. Pengertian torque-speed curve dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konfigurasi short-shunt dan long-shunt pada motor kompon</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada dua cara penyambungan paralel belitan shunt terhadap jangkar dan belitan seri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian bukti dan data mengenai torque-speed curve. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian torque-speed curve dalam bukti dan data mengenai torque-speed curve</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: kecepatan diatur lewat tahanan jangkar atau arus medan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai torque-speed curve. Ruang subbab berikutnya ("Mekanisme torque-speed curve langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, torque-speed curve meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai torque-speed curve. Ke depan, hasilnya diteruskan ke "Mekanisme torque-speed curve langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai torque-speed curve dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mampu menggambar dan menghitung arus serta tegangan masing-masing cabang pada motor kompon short-shunt dan long-shunt.</p>
+  <h4>Poin bahasan</h4><p>Definisi short-shunt (shunt paralel langsung dengan jangkar saja) dan long-shunt (shunt paralel gabungan jangkar dan seri) [S1]; perbedaan kecil arus medan akibat jatuh tegangan <em>I<sub>L</sub>R<sub>s</sub></em> pada short-shunt [S6]; penandaan terminal A1–A2, F1–F2, dan S1–S2 [S3]; kesetaraan praktis performa keduanya pada mesin industri besar [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Arus saluran <em>I<sub>L</sub></em> (A); arus jangkar <em>I<sub>a</sub></em> (A); arus medan shunt <em>I<sub>sh</sub></em> (A); jatuh tegangan seri <em>I<sub>L</sub>R<sub>s</sub></em> atau <em>I<sub>a</sub>R<sub>s</sub></em> (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Short-shunt: <em>V<sub>sh</sub></em> = <em>V<sub>t</sub></em> − <em>I<sub>L</sub>R<sub>s</sub></em>; <em>I<sub>sh</sub></em> = <em>V<sub>sh</sub>/R<sub>sh</sub></em>; <em>I<sub>a</sub></em> = <em>I<sub>L</sub></em> − <em>I<sub>sh</sub></em>. Long-shunt: <em>I<sub>sh</sub></em> = <em>V<sub>t</sub>/R<sub>sh</sub></em>; <em>I<sub>a</sub></em> = <em>I<sub>L</sub></em> − <em>I<sub>sh</sub></em>; <em>E<sub>b</sub></em> = <em>V<sub>t</sub></em> − <em>I<sub>a</sub></em>(<em>R<sub>a</sub></em> + <em>R<sub>s</sub></em>) − <em>V<sub>b</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor kompon long-shunt 240 V memiliki <em>R<sub>a</sub></em> = 0,2 Ω, <em>R<sub>s</sub></em> = 0,1 Ω, <em>R<sub>sh</sub></em> = 120 Ω, dan menarik <em>I<sub>L</sub></em> = 52 A (<em>V<sub>b</sub></em> = 2 V). Maka <em>I<sub>sh</sub></em> = 240 / 120 = 2 A, <em>I<sub>a</sub></em> = 50 A, dan <em>E<sub>b</sub></em> = 240 − 50(0,3) − 2 = 223 V. Latihan: Hitung ulang <em>I<sub>sh</sub></em> dan <em>E<sub>b</sub></em> jika motor sama disambung sebagai short-shunt.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan transien fluks gandeng (mutual inductance) frekuensi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan analisis Bab 2 (shunt) dan Bab 3 (seri) dalam satu rangkaian hibrida.</p>
+  <h4>Kesalahan umum</h4><p>Menukar tegangan kerja belitan shunt antara short-shunt dan long-shunt pada hitungan rugi medan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme torque-speed curve langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Motor kompon kumulatif: fluks resultan dan batas kecepatan aman</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada penyambungan yang membuat medan seri memperkuat medan shunt seiring kenaikan beban.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian bukti dan data mengenai torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme torque-speed curve langkah demi langkah dalam bukti dan data mengenai torque-speed curve</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: kecepatan diatur lewat tahanan jangkar atau arus medan. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem motor shunt: kecepatan hampir konstan terhadap beban diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai torque-speed curve. Ruang subbab sebelumnya ("Pengertian torque-speed curve dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian torque-speed curve dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem komutator dan sikat karbon menyearahkan secara mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada torque-speed curve ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motor kompon menggabungkan sifat seri dan shunt); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan bagaimana motor kompon kumulatif memadukan torsi start tinggi dengan pencegahan runaway tanpa beban.</p>
+  <h4>Poin bahasan</h4><p>Persamaan fluks resultan <em>Φ<sub>net</sub></em> = <em>Φ<sub>sh</sub></em> + <em>Φ<sub>se</sub></em> [S1]; kestabilan kecepatan tanpa beban yang dijaga oleh <em>Φ<sub>sh</sub></em> [S2]; lonjakan torsi awal tambahan akibat kontribusi <em>Φ<sub>se</sub></em> saat arus start tinggi [S4]; regulasi kecepatan moderat sekitar 10% hingga 25% [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Fluks total <em>Φ<sub>net</sub></em> (Wb); fluks shunt <em>Φ<sub>sh</sub></em> (Wb); fluks seri <em>Φ<sub>se</sub></em> (Wb); rasio penguatan seri.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>Φ<sub>net</sub></em> = <em>Φ<sub>sh</sub></em> + <em>Φ<sub>se</sub></em>. Kecepatan: <em>n</em> ∝ (<em>V<sub>t</sub></em> − <em>I<sub>a</sub></em>(<em>R<sub>a</sub></em> + <em>R<sub>s</sub></em>)) / (<em>Φ<sub>sh</sub></em> + <em>Φ<sub>se</sub></em>). Torsi: <em>T<sub>ind</sub></em> = <em>K<sub>a</sub></em> × (<em>Φ<sub>sh</sub></em> + <em>Φ<sub>se</sub></em>) × <em>I<sub>a</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada beban nominal, motor kompon kumulatif memiliki <em>Φ<sub>sh</sub></em> = 0,020 Wb dan <em>Φ<sub>se</sub></em> = 0,005 Wb (total 0,025 Wb). Bila beban awal menuntut arus dua kali lipat (belum jenuh), <em>Φ<sub>se</sub></em> naik menjadi 0,010 Wb sehingga <em>Φ<sub>net</sub></em> = 0,030 Wb dan torsi melonjak (0,030/0,025) × 2 = 2,4 kali torsi nominal — lebih besar dari shunt murni (2,0×). Latihan: Jelaskan apa yang terjadi pada kecepatan tanpa beban bila arus jangkar mendekati nol.</p>
+  <h4>Batas Cakupan</h4><p>Metode pengujian polaritas gulungan menggunakan kompas tidak dibahas panjang.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar pemilihan aplikasi beban fluktuatif Bab 4.E.</p>
+  <h4>Kesalahan umum</h4><p>Menyambung polaritas terminal S1–S2 terbalik tanpa disadari sehingga berubah menjadi kompon diferensial.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung torque-speed curve</h3></summary>
-
+  <summary><h3>C. Motor kompon diferensial: perilaku berbahaya dan ketidakstabilan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada penyambungan yang membuat medan seri melawan medan shunt sehingga fluks melemah saat beban naik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian bukti dan data mengenai torque-speed curve. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai torque-speed curve</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung torque-speed curve pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan diatur lewat tahanan jangkar atau arus medan diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai torque-speed curve. Ruang subbab sebelumnya ("Mekanisme torque-speed curve langkah demi langkah") dan subbab berikutnya ("Penerapan torque-speed curve pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme torque-speed curve langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan torque-speed curve pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor kompon menggabungkan sifat seri dan shunt dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi bahaya ketidakstabilan kecepatan dan potensi arus berlebih saat motor kompon diferensial dibebani.</p>
+  <h4>Poin bahasan</h4><p>Persamaan fluks resultan <em>Φ<sub>net</sub></em> = <em>Φ<sub>sh</sub></em> − <em>Φ<sub>se</sub></em> [S1]; fenomena kenaikan kecepatan seiring pertambahan beban hingga titik kritis [S6]; risiko pembalikan arah putar mendadak saat start jika belitan seri tidak di-bypass [S4]; alasan motor diferensial hampir tidak pernah dipakai di industri modern [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih fluks <em>Φ<sub>net</sub></em> = <em>Φ<sub>sh</sub></em> − <em>Φ<sub>se</sub></em> (Wb); batas arus ketidakstabilan <em>I<sub>crit</sub></em> (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika <em>Φ<sub>se</sub></em> mendekati <em>Φ<sub>sh</sub></em> saat arus start tinggi, fluks bersih mendekati nol sehingga torsi runtuh dan kecepatan berusaha melompat ekstrem.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor memiliki <em>Φ<sub>sh</sub></em> = 0,020 Wb dan pada beban penuh <em>Φ<sub>se</sub></em> = 0,004 Wb (tersisa 0,016 Wb). Jika terjadi beban lebih 3× arus nominal, <em>Φ<sub>se</sub></em> mencapai 0,012 Wb sehingga <em>Φ<sub>net</sub></em> menyusut tinggal 0,008 Wb (40% nominal), memicu lonjakan kecepatan dan arus berbahaya. Latihan: Sebutkan satu prosedur uji arah putaran sederhana untuk memastikan motor kompon terpasang kumulatif bukan diferensial.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup perancangan sistem kontrol kompensasi diferensial laboratorium.</p>
+  <h4>Keterkaitan</h4><p>Menjadi peringatan teknis langsung saat membandingkan kurva <em>T</em>–<em>n</em> di Bab 4.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kenaikan kecepatan saat beban naik adalah tanda efisiensi tinggi padahal gejala bahaya diferensial.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan torque-speed curve pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Perbandingan kurva torsi-kecepatan shunt, seri, dan kompon</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pembacaan posisi relatif keempat kurva karakteristik dalam satu bidang sumbu <em>T</em>–<em>n</em>.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian bukti dan data mengenai torque-speed curve. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan torque-speed curve pada kasus nyata dalam bukti dan data mengenai torque-speed curve</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; dimensi hitung terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: torsi dan kecepatan berbanding terbalik pada kurva kerja. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem motor seri: torsi awal tinggi, berbahaya tanpa beban diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung torque-speed curve") dan subbab berikutnya ("Sejarah singkat pemahaman tentang torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor kompon menggabungkan sifat seri dan shunt dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada torque-speed curve ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (komutator dan sikat karbon menyearahkan secara mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mampu memilih tipe motor DC berdasarkan posisi kurva torsi-kecepatan dari beban ringan hingga beban puncak.</p>
+  <h4>Poin bahasan</h4><p>Kurva datar landai (shunt), kurva turun sedang (kompon kumulatif), kurva melengkung hiperbolis (seri), dan kurva naik tak stabil (kompon diferensial) [S1]; titik potong sama pada beban penuh sebagai referensi perbandingan adil [S6]; dampak tingkat compounding (under- vs over-compounded) [S4]; panduan pemilihan cepat [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik referensi beban nominal (<em>T<sub>FL</sub></em>, <em>n<sub>FL</sub></em>); kemiringan kurva regulasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan keempat kurva pada sumbu yang sama dengan patokan (<em>T<sub>FL</sub></em>, <em>n<sub>FL</sub></em>): di kiri (beban ringan), seri paling tinggi; di kanan (beban berat di atas nominal), seri menghasilkan torsi terbesar pada penurunan kecepatan terdalam, diikuti kompon kumulatif, lalu shunt.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada beban 150% nominal (dengan patokan <em>n<sub>FL</sub></em> = 1.200 rpm), motor shunt turun ke ≈1.140 rpm, kompon kumulatif ke ≈1.020 rpm, dan seri ke ≈850 rpm. Saat beban turun ke 25% nominal, shunt hanya naik ke ≈1.260 rpm, kompon kumulatif ke ≈1.450 rpm, sementara seri melonjak di atas 2.600 rpm. Latihan: Plot secara sketsa posisi relatif keempat kurva jika patokan beban penuh berada di 1.000 rpm dan 50 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Kurva motor brushless DC (BLDC) berada di luar lingkup mesin DC bersikat ini.</p>
+  <h4>Keterkaitan</h4><p>Merangkum Bab 2, Bab 3, dan Bab 4 menjadi acuan Bab 6 tentang regulasi kecepatan.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan kurva antar-motor dengan patokan kecepatan tanpa beban sama, sehingga posisi relatif torsi beban penuh tampak keliru.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang torque-speed curve</h3></summary>
-
+  <summary><h3>E. Aplikasi mesin kompon kumulatif pada beban kejut dan fluktuatif</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada penerapan nyata motor kompon di industri yang mengalami hentakan beban periodik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian bukti dan data mengenai torque-speed curve. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang torque-speed curve dalam bukti dan data mengenai torque-speed curve</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kecepatan diatur lewat tahanan jangkar atau arus medan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem motor shunt: kecepatan hampir konstan terhadap beban diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai torque-speed curve. Ruang subbab sebelumnya ("Penerapan torque-speed curve pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan torque-speed curve pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem torsi dan kecepatan berbanding terbalik pada kurva kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menilai keunggulan motor kompon kumulatif untuk mesin press, gunting pelat, elevator, dan konveyor berat.</p>
+  <h4>Poin bahasan</h4><p>Alasan kombinasi flywheel + motor kompon kumulatif efektif meredam lonjakan arus jaringan saat beban kejut [S2]; kemampuan mempertahankan batas kecepatan aman ketika gunting pelat kembali ke posisi kosong [S4]; pemakaian pada lift barang, pompa torak, dan rolling mill [S1]; penyesuaian proporsi lilitan seri sesuai karakter beban [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi kejut flywheel <em>ΔE</em> (J); torsi puncak siklus <em>T<sub>pk</sub></em> (N·m); batas regulasi kecepatan 15–25%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih motor kompon kumulatif bila: (1) torsi puncak singkat jauh di atas nominal; (2) beban sesekali turun hingga mendekati nol sehingga motor seri terlalu berisiko; (3) sedikit penurunan kecepatan saat hentakan beban justru membantu flywheel melepas energi kinetik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin press logam bekerja dengan siklus tekan 1 detik diikuti diam/angkat 4 detik. Penurunan kecepatan motor kompon kumulatif sebesar 18% saat momen tekan membiarkan flywheel menyerap puncak beban sehingga arus saluran listrik tetap stabil dibanding motor shunt. Latihan: Mengapa motor kompon kumulatif lebih aman daripada motor seri pada elevator penumpang kargo tua?</p>
+  <h4>Batas Cakupan</h4><p>Desain mekanis massa flywheel dibahas pada bidang teknik mesin.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani teori Bab 4 menuju studi kasus aplikasi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai motor shunt kaku pada beban mesin press ber-flywheel sehingga flywheel tidak sempat melambat untuk melepaskan energinya.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam torque-speed curve</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian bukti dan data mengenai torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam torque-speed curve dalam bukti dan data mengenai torque-speed curve</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: kecepatan diatur lewat tahanan jangkar atau arus medan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai torque-speed curve untuk dipakai pada bab berikutnya, "Keterkaitan speed regulation dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem komutator dan sikat karbon menyearahkan secara mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Keterkaitan speed regulation dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui besaran penentu dan hubungan dasar speed regulation; Mekanisme speed regulation langkah demi langkah; Penerapan speed regulation pada kasus nyata; Batas keabsahan dan kegagalan model speed regulation. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan speed regulation dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Pengaturan Kecepatan Motor DC (Armature, Field, dan Tegangan)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan tiga metode klasik pengendalian kecepatan motor DC beserta batas daya, torsi, dan efisiensinya tanpa membahas VFD AC.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar speed regulation</h3></summary>
-
+  <summary><h3>A. Persamaan dasar kendali kecepatan dan klasifikasi tiga metode</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pembedahan tiga variabel pengendali dalam persamaan kecepatan motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian keterkaitan speed regulation dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan speed regulation dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar speed regulation pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada keterkaitan speed regulation dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan speed regulation dengan bahasan lain di buku ini yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan diatur lewat tahanan jangkar atau arus medan diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan speed regulation dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme speed regulation langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, speed regulation meletakkan bekal bagi seluruh rangkaian keterkaitan speed regulation dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme speed regulation langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem komutator dan sikat karbon menyearahkan secara mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada speed regulation ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (torsi dan kecepatan berbanding terbalik pada kurva kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi cara mengubah kecepatan di bawah maupun di atas kecepatan dasar (base speed) dengan tepat.</p>
+  <h4>Poin bahasan</h4><p>Tiga variabel kendali: tegangan terminal <em>V<sub>t</sub></em>, resistansi jangkar <em>R<sub>a</sub></em>, dan fluks medan <em>Φ</em> [S1]; pemisahan zona torsi konstan (di bawah base speed) versus zona daya konstan (di atas base speed) [S4]; perbandingan efisiensi masing-masing metode [S6]; batasan cakupan tanpa VFD AC [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan dasar <em>n<sub>base</sub></em> (rpm); tegangan dasar <em>V<sub>base</sub></em> (V); zona torsi konstan vs daya konstan.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>n</em> = (<em>V<sub>t</sub></em> − <em>I<sub>a</sub></em> × (<em>R<sub>a</sub></em> + <em>R<sub>ext</sub></em>)) / (<em>K</em> × <em>Φ</em>). Menurunkan <em>V<sub>t</sub></em> atau menambah <em>R<sub>ext</sub></em> menurunkan kecepatan di bawah <em>n<sub>base</sub></em>; menurunkan <em>Φ</em> menaikkan kecepatan di atas <em>n<sub>base</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor berkecepatan dasar 1.500 rpm pada 240 V membutuhkan operasi 900 rpm dan 2.100 rpm. Rentang 900 rpm dicapai di zona torsi konstan (turunkan <em>V<sub>t</sub></em> atau tambah <em>R<sub>ext</sub></em>), sedangkan 2.100 rpm dicapai di zona daya konstan dengan melemahkan fluks medan. Latihan: Kelompokkan tiga metode pengaturan kecepatan ke dalam zona torsi konstan atau zona daya konstan.</p>
+  <h4>Batas Cakupan</h4><p>TIDAK membahas inverter VFD untuk motor AC karena berada pada rumpun Penggerak Elektrik dan Kontrol Motor.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kerangka payung bagi subbab teknis Bab 5.B hingga Bab 5.F.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menaikkan kecepatan di atas base speed dengan memaksa tegangan jangkar melampaui rating isolasi nominal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme speed regulation langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Kontrol resistansi jangkar (armature resistance control) dan rugi daya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pemasangan resistor variabel seri jangkar untuk menurunkan kecepatan di bawah nilai dasar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian keterkaitan speed regulation dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan speed regulation dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme speed regulation langkah demi langkah dalam keterkaitan speed regulation dengan bahasan lain di buku ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: kecepatan diatur lewat tahanan jangkar atau arus medan. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan speed regulation dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan speed regulation dengan bahasan lain di buku ini yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem motor kompon menggabungkan sifat seri dan shunt diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan speed regulation dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar speed regulation") dan subbab berikutnya ("Penerapan speed regulation pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan speed regulation pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor seri: torsi awal tinggi, berbahaya tanpa beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada speed regulation ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (torsi dan kecepatan berbanding terbalik pada kurva kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung nilai resistor seri yang dibutuhkan serta besar disipasi panas yang terbuang pada efisiensi rendah.</p>
+  <h4>Poin bahasan</h4><p>Mekanisme penurunan <em>E<sub>b</sub></em> dengan menambah jatuh tegangan <em>I<sub>a</sub>R<sub>ext</sub></em> [S1]; penurunan efisiensi drastis pada kecepatan rendah akibat rugi panas <em>I<sub>a</sub></em>²<em>R<sub>ext</sub></em> [S4]; penurunan regulasi kecepatan yang tajam terhadap fluktuasi beban [S6]; kebutuhan bank resistor berpendingin udara [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Resistor seri tambahan <em>R<sub>ext</sub></em> (Ω); rugi daya resistor <em>P<sub>ext</sub></em> (W); efisiensi sistem <em>η</em> (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>R<sub>ext</sub></em> = (<em>V<sub>t</sub></em> − <em>E<sub>b,baru</sub></em> − <em>I<sub>a</sub>R<sub>a</sub></em>) / <em>I<sub>a</sub></em>. Rugi daya terbuang: <em>P<sub>ext</sub></em> = <em>I<sub>a</sub></em>² × <em>R<sub>ext</sub></em>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 220 V (<em>R<sub>a</sub></em> = 0,5 Ω, <em>I<sub>a</sub></em> = 20 A) berputar 1.200 rpm (<em>E<sub>b1</sub></em> = 210 V). Untuk turun ke 600 rpm pada torsi konstan (<em>I<sub>a</sub></em> tetap 20 A), dibutuhkan <em>E<sub>b2</sub></em> = 105 V. Maka <em>R<sub>ext</sub></em> = (220 − 105 − 10) / 20 = 5,25 Ω, dengan panas terbuang <em>P<sub>ext</sub></em> = 400 × 5,25 = 2.100 W. Latihan: Hitung persentase daya masukan jangkar yang terbuang sebagai panas di resistor pada contoh tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan konverter buck chopper elektronika daya.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan persamaan Bab 5.A pada metode paling sederhana untuk beban singkat.</p>
+  <h4>Kesalahan umum</h4><p>Memakai metode resistor seri untuk operasi kontinyu berkecepatan sangat rendah sehingga boros energi listrik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan speed regulation pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kontrol fluks medan (field weakening) dan batas daya konstan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada penambahan reostat pada rangkaian medan shunt untuk menaikkan kecepatan di atas nilai nominal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian keterkaitan speed regulation dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan speed regulation dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan speed regulation pada kasus nyata dalam keterkaitan speed regulation dengan bahasan lain di buku ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: torsi dan kecepatan berbanding terbalik pada kurva kerja. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada keterkaitan speed regulation dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan speed regulation dengan bahasan lain di buku ini yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem motor kompon menggabungkan sifat seri dan shunt diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan speed regulation dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme speed regulation langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme speed regulation langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem kecepatan diatur lewat tahanan jangkar atau arus medan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada speed regulation ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (komutator dan sikat karbon menyearahkan secara mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung persentase pelemahan fluks guna mencapai kecepatan target tanpa melampaui batas arus jangkar.</p>
+  <h4>Poin bahasan</h4><p>Penurunan <em>I<sub>f</sub></em> meningkatkan kecepatan karena <em>n</em> ∝ 1/<em>Φ</em> [S1]; batas praktis kenaikan kecepatan (umumnya hingga 1,5–2× atau desain khusus 3–4× base speed) akibat reaksi jangkar dan masalah komutasi [S2]; sifat daya konstan karena torsi maksimum ikut turun sebanding dengan <em>Φ</em> [S4]; efisiensi tinggi karena daya rangkaian medan sangat kecil [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio pelemahan fluks <em>Φ<sub>2</sub>/Φ<sub>1</sub></em>; torsi tersedia maksimum <em>T<sub>maks</sub></em> (N·m); batas kecepatan mekanis maksimum.</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>Φ<sub>2</sub></em> / <em>Φ<sub>1</sub></em> = (<em>E<sub>b2</sub></em> / <em>E<sub>b1</sub></em>) × (<em>n<sub>1</sub></em> / <em>n<sub>2</sub></em>). Pada beban daya konstan (<em>I<sub>a</sub></em> tetap), <em>T<sub>2</sub></em> = <em>T<sub>1</sub></em> × (<em>Φ<sub>2</sub></em> / <em>Φ<sub>1</sub></em>).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor shunt 240 V (<em>R<sub>a</sub></em> = 0,4 Ω, <em>I<sub>a</sub></em> = 25 A) berputar pada base speed 1.000 rpm dengan <em>T<sub>1</sub></em> = 50 N·m (<em>E<sub>b1</sub></em> = 230 V). Untuk naik ke 1.500 rpm pada arus sama, dibutuhkan <em>Φ<sub>2</sub>/Φ<sub>1</sub></em> = 1.000 / 1.500 = 0,667 (pelemahan 33,3%), dan torsi tersedia turun menjadi 50 × 0,667 = 33,35 N·m. Latihan: Tentukan berapa persen fluks harus dikurangi untuk mencapai 1.250 rpm pada arus tetap.</p>
+  <h4>Batas Cakupan</h4><p>Kontrol pelemahan medan otomatis berbasis mikroprosesor hanya disebut sebagai rujukan lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menyeimbangkan metode Bab 5.B dengan zona kecepatan tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Mengharapkan motor mampu mempertahankan torsi beban penuh saat dipaksa berjalan jauh di atas kecepatan dasar melalui pelemahan medan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model speed regulation</h3></summary>
-
+  <summary><h3>D. Kontrol tegangan jangkar (armature voltage control) dan sistem Ward-Leonard</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pengaturan kecepatan presisi dengan mengubah tegangan suplai jangkar sementara fluks medan dipertahankan maksimum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian keterkaitan speed regulation dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan speed regulation dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan speed regulation dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model speed regulation pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti speed regulation sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: kecepatan diatur lewat tahanan jangkar atau arus medan. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan speed regulation dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur speed regulation diringkas oleh pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi speed regulation pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus speed regulation dari awal sampai akhir: rumusan soal, penerapan pakem komutator dan sikat karbon menyearahkan secara mekanik pada speed regulation, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data speed regulation yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang speed regulation dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan speed regulation dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan speed regulation pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan speed regulation pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil speed regulation sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan prinsip kerja dan keunggulan metode Ward-Leonard dalam mengontrol kecepatan halus hingga membalik putaran.</p>
+  <h4>Poin bahasan</h4><p>Kestabilan regulasi kecepatan pada seluruh rentang di bawah base speed [S1]; kemampuan mempertahankan torsi penuh karena <em>Φ</em> selalu 100% [S2]; topologi klasik set motor-generator Ward-Leonard untuk pengereman regeneratif dan pembalikan arah [S4]; efisiensi lebih baik dari kontrol resistor seri meski membutuhkan perangkat tambahan [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan jangkar terkendali <em>V<sub>a</sub></em> (V); arus beban konstan <em>I<sub>a</sub></em> (A); efisiensi keseluruhan sistem <em>η<sub>WL</sub></em>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan fluks konstan, <em>n</em> = (<em>V<sub>a</sub></em> − <em>I<sub>a</sub>R<sub>a</sub></em>) / (<em>K</em> × <em>Φ</em>). Perubahan <em>V<sub>a</sub></em> dari 0 hingga <em>V<sub>nom</sub></em> menggeser kurva <em>T</em>–<em>n</em> secara paralel ke atas/bawah tanpa mengubah kemiringan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor DC 250 V (<em>R<sub>a</sub></em> = 0,5 Ω, <em>I<sub>a</sub></em> = 40 A) berputar 1.500 rpm (<em>E<sub>b1</sub></em> = 230 V). Bila <em>V<sub>a</sub></em> diturunkan ke 140 V pada torsi konstan (<em>I<sub>a</sub></em> = 40 A), maka <em>E<sub>b2</sub></em> = 120 V dan kecepatan menjadi 1.500 × (120 / 230) = 783 rpm dengan rugi resistor tambahan nol. Latihan: Tentukan tegangan <em>V<sub>a</sub></em> yang diperlukan untuk mencapai 1.000 rpm pada arus sama.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyearah thyristor 6-pulsa atau pengendali PWM modern secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Menjadi puncak efisiensi kendali klasik di bawah kecepatan dasar.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sistem Ward-Leonard hanya dapat menurunkan kecepatan tanpa bisa melakukan pengereman regeneratif.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait speed regulation</h3></summary>
-
+  <summary><h3>E. Metode khusus pengaturan kecepatan pada motor DC seri (diverter & tapping)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada teknik pengendalian kecepatan yang dirancang khusus untuk motor DC seri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian keterkaitan speed regulation dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok speed regulation tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait speed regulation dalam keterkaitan speed regulation dengan bahasan lain di buku ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti speed regulation sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada keterkaitan speed regulation dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur speed regulation diringkas oleh pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi speed regulation pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus speed regulation dari awal sampai akhir: rumusan soal, penerapan pakem komutator dan sikat karbon menyearahkan secara mekanik pada speed regulation, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data speed regulation yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang speed regulation dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan speed regulation dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model speed regulation") dan subbab berikutnya ("Sintesis sementara mengenai speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil speed regulation sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan metode field diverter, armature diverter, dan field tapping beserta pengaruhnya terhadap torsi dan arus.</p>
+  <h4>Poin bahasan</h4><p>Field diverter (resistor paralel medan seri) untuk melemahkan fluks dan menaikkan kecepatan [S1]; armature diverter (resistor paralel jangkar) untuk kecepatan rendah stabil pada torsi kecil [S4]; metode tapped field coil yang umum dipakai pada bor/kipas seri [S6]; konfigurasi seri-paralel dua motor traksi [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Resistor diverter medan <em>R<sub>d</sub></em> (Ω); arus medan efektif <em>I<sub>s</sub></em> = <em>I<sub>L</sub></em> × (<em>R<sub>d</sub></em> / (<em>R<sub>d</sub></em> + <em>R<sub>s</sub></em>)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada field diverter: memasang <em>R<sub>d</sub></em> sejajar dengan <em>R<sub>s</sub></em> membagi arus sehingga fluks berkurang dan kecepatan naik; sebaliknya, pada field tapping jumlah lilitan aktif <em>N<sub>s</sub></em> dikurangi atau ditambah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor seri memiliki <em>R<sub>s</sub></em> = 0,4 Ω dan arus saluran 50 A. Jika dipasang diverter <em>R<sub>d</sub></em> = 1,2 Ω paralel medan seri, arus melewati belitan seri turun menjadi 50 × (1,2 / 1,6) = 37,5 A (turun 25%), meningkatkan kecepatan operasi motor di atas kurva normal. Latihan: Hitung arus medan seri jika <em>R<sub>d</sub></em> diperkecil menjadi 0,4 Ω.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup rangkaian chopper DC-DC pada kereta rel listrik modern.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3 tentang motor seri dengan teknik kontrol Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Memasang armature diverter untuk operasi beban penuh terus-menerus padahal efisiensi sangat rendah akibat arus terbuang.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai speed regulation</h3></summary>
-
+  <summary><h3>F. Matriks perbandingan rentang kecepatan, torsi, dan efisiensi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada panduan sintesis pemilihan metode kontrol kecepatan berdasarkan kebutuhan proses industri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian keterkaitan speed regulation dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan speed regulation dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai speed regulation dalam keterkaitan speed regulation dengan bahasan lain di buku ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan speed regulation dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan speed regulation dengan bahasan lain di buku ini diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem motor seri: torsi awal tinggi, berbahaya tanpa beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan speed regulation dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan speed regulation dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan speed regulation". Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan keterkaitan speed regulation dengan bahasan lain di buku ini dengan pakem komutator dan sikat karbon menyearahkan secara mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan resistansi jangkar, pelemahan medan, dan tegangan jangkar dalam kriteria kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Kriteria perbandingan: rentang kecepatan terhadap <em>n<sub>base</sub></em>, efisiensi, kemampuan torsi, biaya investasi awal, dan kualitas regulasi [S1], [S4]; kombinasi kontrol tegangan jangkar (bawah dasar) + pelemahan medan (atas dasar) untuk rentang lebar hingga 1:10 atau lebih [S2]; batasan termal motor pada kecepatan rendah (penurunan pendinginan kipas poros) [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio rentang kecepatan (<em>n<sub>maks</sub> : n<sub>min</sub></em>); faktor penurunan kapasitas termal (derating).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah seleksi: tentukan apakah proses berada di zona bawah dasar (torsi konstan), atas dasar (daya konstan), atau gabungan keduanya; pilih metode dengan rugi energi tahunan terendah untuk operasi kontinyu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin bubut memerlukan rentang kecepatan 300–2.400 rpm (8:1) dengan <em>n<sub>base</sub></em> = 1.200 rpm. Kombinasi kontrol tegangan jangkar (300–1.200 rpm) dan pelemahan medan (1.200–2.400 rpm) menghasilkan torsi penuh saat bubut kasar lambat dan efisiensi tinggi saat bubut halus cepat. Latihan: Jelaskan alasan motor berpendingin kipas menyatu poros memerlukan derating torsi bila dijalankan kontinyu di kecepatan 20% nominal.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan dengan sistem AC VFD hanya disebutkan sebagai batasan lintas rumpun.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan pemahaman untuk Bab 6 (Speed Regulation).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan masalah pemanasan berlebih saat motor dijalankan lambat dalam waktu lama dengan kipas internal lambat.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Contoh penerapan gagasan speed regulation</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian speed regulation dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar speed regulation; Mekanisme speed regulation langkah demi langkah; Bukti, data, dan contoh pendukung speed regulation. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan speed regulation sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Regulasi Kecepatan (Speed Regulation) dan Pengukuran Presisi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas definisi baku regulasi kecepatan, cara menghitung dan mengujinya sesuai standar, serta faktor penyimpangan kecepatan di lapangan.</p>
   <details>
-  <summary><h3>A. Pengertian speed regulation dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Definisi standar regulasi kecepatan (SR%) dan interpretasinya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada rumus baku IEEE untuk menilai kestabilan kecepatan motor DC dari kondisi tanpa beban ke beban penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian contoh penerapan gagasan speed regulation. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan speed regulation.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian speed regulation dalam contoh penerapan gagasan speed regulation</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan speed regulation, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: kecepatan diatur lewat tahanan jangkar atau arus medan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan speed regulation. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, speed regulation meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan speed regulation. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan speed regulation dengan pakem motor kompon menggabungkan sifat seri dan shunt; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung persentase regulasi kecepatan dengan benar dan menafsirkan arti nilai SR kecil versus besar.</p>
+  <h4>Poin bahasan</h4><p>Definisi IEEE Std 113-1985 terkait perubahan kecepatan relatif terhadap kecepatan beban penuh [S2]; perbedaan motor ber-SR kecil (regulasi baik: shunt) versus SR besar (regulasi buruk: seri) [S1]; arti praktis SR negatif pada motor kompon diferensial yang tidak stabil [S6]; spesifikasi pelat nama terkait batas kecepatan [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>Regulasi kecepatan <em>SR</em> (%); kecepatan tanpa beban <em>n<sub>NL</sub></em> (rpm); kecepatan beban penuh <em>n<sub>FL</sub></em> (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>SR</em> = ((<em>n<sub>NL</sub></em> − <em>n<sub>FL</sub></em>) / <em>n<sub>FL</sub></em>) × 100%. Pastikan penyebut selalu menggunakan kecepatan beban penuh <em>n<sub>FL</sub></em>, bukan kecepatan tanpa beban.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah motor DC shunt memiliki kecepatan tanpa beban <em>n<sub>NL</sub></em> = 1.560 rpm dan kecepatan beban penuh <em>n<sub>FL</sub></em> = 1.500 rpm. Maka <em>SR</em> = ((1.560 − 1.500) / 1.500) × 100% = 4,0%. Latihan: Hitung <em>SR</em> sebuah motor kompon kumulatif dengan <em>n<sub>NL</sub></em> = 1.440 rpm dan <em>n<sub>FL</sub></em> = 1.200 rpm lalu klasifikasikan kestabilannya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup regulasi frekuensi sistem jaringan tenaga listrik AC.</p>
+  <h4>Keterkaitan</h4><p>Menjadi ukuran kuantitatif bagi perbandingan kurva Bab 2 hingga Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Membagi selisih kecepatan dengan <em>n<sub>NL</sub></em> alih-alih <em>n<sub>FL</sub></em> sehingga angka regulasi menjadi terlalu kecil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar speed regulation</h3></summary>
-
+  <summary><h3>B. Faktor-faktor yang memengaruhi regulasi kecepatan motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada parameter listrik dan termal yang mengubah kemiringan penurunan kecepatan motor saat dibebani.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian contoh penerapan gagasan speed regulation. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan speed regulation.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan speed regulation</li>
-    <li>Pokok hubungan dasar speed regulation pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; dimensi hitung terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — kecepatan diatur lewat tahanan jangkar atau arus medan. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: motor seri: torsi awal tinggi, berbahaya tanpa beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan speed regulation. Ruang subbab sebelumnya ("Pengertian speed regulation dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme speed regulation langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian speed regulation dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme speed regulation langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan speed regulation dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada speed regulation, kekeliruan khas pembaca adalah tertukar antara speed regulation dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis sensitivitas SR% terhadap kenaikan resistansi jangkar akibat panas, reaksi jangkar, dan tegangan sumber.</p>
+  <h4>Poin bahasan</h4><p>Kenaikan resistansi tembaga jangkar <em>R<sub>a</sub></em> terhadap suhu operasi (koefisien 0,00393/°C) [S1]; efek jatuh tegangan kabel suplai dan sumber tidak kaku (voltage droop) [S4]; pengaruh reaksi jangkar melemahkan fluks sehingga memperkecil SR semu [S6]; dampak keausan dan ketidakstabilan jatuh tegangan sikat [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien suhu tembaga <em>α<sub>Cu</sub></em> = 0,00393/°C; resistansi jangkar panas <em>R<sub>a,hot</sub></em> (Ω); drop tegangan suplai <em>ΔV<sub>sup</sub></em> (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p><em>R<sub>a,hot</sub></em> = <em>R<sub>a,cold</sub></em> × (1 + <em>α<sub>Cu</sub></em> × (<em>T<sub>hot</sub></em> − <em>T<sub>cold</sub></em>)). Semakin besar <em>R<sub>a</sub></em> total atau jatuh tegangan kabel sumber, semakin besar nilai <em>SR</em>%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Resistansi jangkar dingin (25 °C) adalah 0,40 Ω. Saat motor beroperasi di suhu 95 °C (<em>ΔT</em> = 70 °C), <em>R<sub>a,hot</sub></em> = 0,40 × (1 + 0,00393 × 70) = 0,51 Ω (naik 27,5%). Kenaikan ini memperbesar jatuh tegangan beban penuh dan menaikkan nilai <em>SR</em> secara proporsional. Latihan: Jika motor 240 V / 40 A memiliki <em>SR</em> 4,2% saat dingin, estimasi kenaikan drop tegangan akibat panas jangkar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan dinamika pemanasan termal transient.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 6.A ke metode pengukuran pengujian Bab 6.C.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung prediksi regulasi kecepatan memakai nilai <em>R<sub>a</sub></em> suhu ruang dingin tanpa koreksi suhu kerja.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme speed regulation langkah demi langkah</h3></summary>
-
+  <summary><h3>C. Prosedur uji pengukuran kecepatan tanpa beban dan beban penuh</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada langkah pengujian lapangan menggunakan takometer optik atau enkoder sesuai panduan IEEE.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian contoh penerapan gagasan speed regulation. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai speed regulation — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme speed regulation langkah demi langkah dalam contoh penerapan gagasan speed regulation</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — komutator dan sikat karbon menyearahkan secara mekanik. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan speed regulation, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem motor seri: torsi awal tinggi, berbahaya tanpa beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan speed regulation. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar speed regulation") dan subbab berikutnya ("Bukti, data, dan contoh pendukung speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan speed regulation dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada speed regulation, kekeliruan khas pembaca adalah tertukar antara speed regulation dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Melaksanakan pengukuran <em>n<sub>NL</sub></em> dan <em>n<sub>FL</sub></em> secara aman, akurat, dan bebas efek transien suhu.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan instrumen takometer optik non-kontak atau enkoder presisi tinggi [S2]; syarat kestabilan termal sebelum mencatat angka uji beban penuh [S5]; pencatatan tegangan terminal, arus jangkar, dan arus medan secara simultan [S6]; pencegahan pelepasan beban mendadak pada pengujian motor seri [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Akurasi alat ukur kecepatan (±rpm atau ±%); waktu pemanasan stabilisasi termal (menit); suhu referensi lingkungan (°C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) pastikan tegangan sumber dan arus medan stabil; (2) jalankan motor pada beban nominal hingga suhu stabil; (3) catat <em>n<sub>FL</sub></em>, <em>V<sub>t</sub></em>, <em>I<sub>a</sub></em>, <em>I<sub>f</sub></em>; (4) turunkan beban ke nol secara bertahap (khusus shunt/kompon) lalu catat <em>n<sub>NL</sub></em>; (5) hitung <em>SR</em>%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Hasil uji tiga kali pengulangan pada motor shunt memberikan <em>n<sub>FL</sub></em> rata-rata 1.745 rpm dan <em>n<sub>NL</sub></em> rata-rata 1.815 rpm pada <em>V<sub>t</sub></em> = 240,0 V stabil. Nilai <em>SR</em> = ((1.815 − 1.745) / 1.745) × 100% = 4,01%. Latihan: Tentukan faktor pengganggu utama bila tegangan suplai turun dari 240 V (tanpa beban) ke 230 V (beban penuh) selama uji berlangsung.</p>
+  <h4>Batas Cakupan</h4><p>Tata cara uji laboratorium dinamometer penuh dirujuk ke manual pengujian mesin listrik.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan prosedur IEEE Std 113-1985 ke data praktis Bab 6.A.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan takometer sentuh manual tanpa pelindung keselamatan atau melepas beban penuh pada motor seri saat uji.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung speed regulation</h3></summary>
-
+  <summary><h3>D. Memperbaiki regulasi kecepatan: koreksi kabel, kompensasi, dan umpan balik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada upaya rekayasa memperkecil fluktuasi kecepatan dari kondisi kosong ke beban penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian contoh penerapan gagasan speed regulation. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok speed regulation tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan speed regulation</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung speed regulation pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: komutator dan sikat karbon menyearahkan secara mekanik. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan speed regulation, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem motor seri: torsi awal tinggi, berbahaya tanpa beban diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan speed regulation. Ruang subbab sebelumnya ("Mekanisme speed regulation langkah demi langkah") dan subbab berikutnya ("Penerapan speed regulation pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme speed regulation langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan speed regulation pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor kompon menggabungkan sifat seri dan shunt dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merancang opsi peningkatan regulasi kecepatan mulai dari instalasi kabel daya hingga pengenalan loop umpan balik kecepatan.</p>
+  <h4>Poin bahasan</h4><p>Penurunan resistansi jalur kabel suplai dengan memperbesar penampang konduktor [S4]; penggunaan belitan kompensasi ringan untuk mencegah ketidakstabilan reaksi jangkar [S1]; konsep dasar umpan balik kecepatan tertutup (tachogenerator) untuk menjaga error mendekati nol persen [S6]; batasan kestabilan penguatan kontrol [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Drop tegangan kabel <em>ΔV<sub>k</sub></em> (V); galat kecepatan mantap <em>e<sub>ss</sub></em> (%); rasio perbaikan regulasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi dampak kabel: <em>ΔV<sub>k</sub></em> = 2 × <em>I<sub>L</sub></em> × <em>R<sub>kabel</sub></em>. Mengganti kabel berpenampang terlalu kecil menurunkan <em>SR</em> terukur di sisi motor secara langsung tanpa mengubah konstruksi internal mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Motor 240 V / 50 A terhubung melalui kabel panjang beresistansi total pulang-pergi 0,24 Ω (drop 12 V atau 5%). Dengan memperbesar penampang kabel sehingga resistansi turun menjadi 0,08 Ω (drop 4 V), regulasi kecepatan efektif di titik beban membaik sekitar 3,3 poin persen. Latihan: Sebutkan satu keuntungan dan satu risiko bila menggunakan loop kontrol kecepatan tertutup dengan sensor takometer analog.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyetelan PID digital lanjutan atau kontrol vektor AC.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan analisis rugi Bab 6.B dengan topik dinamika pengendalian Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menyalahkan motor memiliki regulasi buruk padahal penyebab utamanya adalah kabel daya terlalu kecil dari panel.</p>
   </details>
-
   <details>
-  <summary><h3>E. Penerapan speed regulation pada kasus nyata</h3></summary>
-
+  <summary><h3>E. Perbandingan angka regulasi kecepatan lintas tipe motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada rangkuman komparatif rentang SR% tipikal untuk motor shunt, kompon, dan seri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian contoh penerapan gagasan speed regulation. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok speed regulation tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan speed regulation pada kasus nyata dalam contoh penerapan gagasan speed regulation</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti speed regulation sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: komutator dan sikat karbon menyearahkan secara mekanik. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur speed regulation diringkas oleh pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi speed regulation pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus speed regulation dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan diatur lewat tahanan jangkar atau arus medan pada speed regulation, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data speed regulation yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang speed regulation dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan speed regulation. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung speed regulation") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor shunt: kecepatan hampir konstan terhadap beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil speed regulation sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada speed regulation rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan speed regulation. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan acuan cepat pemilihan tipe motor berdasarkan toleransi penurunan kecepatan yang diizinkan proses.</p>
+  <h4>Poin bahasan</h4><p>Rentang tipikal: shunt 3% hingga 8%; kompon kumulatif 10% hingga 25%; seri sangat besar (tidak terdefinisi karena tak boleh tanpa beban) [S1], [S2]; korelasi ukuran kW motor terhadap nilai SR (motor besar cenderung memiliki <em>R<sub>a</sub></em> per-unit lebih kecil sehingga SR lebih baik) [S6]; acuan kesesuaian beban [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Rentang tipikal <em>SR</em> (%); toleransi kecepatan aplikasi (±%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pencocokan cepat: bila proses menuntut variasi kecepatan di bawah 10% tanpa kontrol umpan balik, pilih shunt; bila toleransi 10–25% dengan torsi start kuat, pilih kompon kumulatif; bila kecepatan bebas turun mengikuti beban besar, pilih seri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Mesin pemotong kertas menuntut kestabilan kecepatan 5% dari tanpa beban ke beban potong. Motor shunt ber-SR 4% memenuhi syarat, sedangkan motor kompon kumulatif ber-SR 18% terlalu melambat saat beban potong masuk. Latihan: Urutkan tiga jenis motor DC dari nilai SR terkecil ke terbesar dan jelaskan penyebab fisiknya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup regulasi kecepatan motor sinkron magnet permanen (PMSM).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan mempersiapkan pembaca menuju kajian kurva torsi-kecepatan terpadu Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan persyaratan kecepatan beban derek dengan persyaratan mesin bubut presisi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan speed regulation</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian contoh penerapan gagasan speed regulation. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan speed regulation dalam contoh penerapan gagasan speed regulation</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti speed regulation sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan speed regulation, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur speed regulation diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi speed regulation pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus speed regulation dari awal sampai akhir: rumusan soal, penerapan pakem komutator dan sikat karbon menyearahkan secara mekanik pada speed regulation, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data speed regulation yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang speed regulation dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan speed regulation. Ruang subbab sebelumnya ("Penerapan speed regulation pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan speed regulation pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor shunt: kecepatan hampir konstan terhadap beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil speed regulation sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada speed regulation rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan speed regulation. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam speed regulation</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian contoh penerapan gagasan speed regulation. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam speed regulation dalam contoh penerapan gagasan speed regulation</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem komutator dan sikat karbon menyearahkan secara mekanik diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan speed regulation. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan speed regulation untuk dipakai pada bab berikutnya, "Pendalaman: speed regulation". Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor shunt: kecepatan hampir konstan terhadap beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Pendalaman: speed regulation</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui mekanisme speed regulation langkah demi langkah; Penerapan speed regulation pada kasus nyata; Pertanyaan terbuka terkait speed regulation; Sejarah singkat pemahaman tentang speed regulation. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: speed regulation sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Pengendalian Kecepatan dengan Tahanan Jangkar (Armature Resistance Control)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode pengaturan kecepatan di bawah kecepatan dasar menggunakan resistor eksternal pada jangkar, analisis kemiringan kurva torsi-kecepatan, disipasi daya, dan pemilihan rating termal.</p>
   <details>
-  <summary><h3>A. Mekanisme speed regulation langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Prinsip penurunan kecepatan dengan resistor seri jangkar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pengaruh penambahan tahanan luar pada rangkaian jangkar terhadap GGL balik dan kecepatan motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian pendalaman: speed regulation. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai speed regulation — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme speed regulation langkah demi langkah dalam pendalaman: speed regulation</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — torsi dan kecepatan berbanding terbalik pada kurva kerja. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada pendalaman: speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: kecepatan diatur lewat tahanan jangkar atau arus medan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem motor shunt: kecepatan hampir konstan terhadap beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: speed regulation. Ruang subbab berikutnya ("Penerapan speed regulation pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, speed regulation meletakkan bekal bagi seluruh rangkaian pendalaman: speed regulation. Ke depan, hasilnya diteruskan ke "Penerapan speed regulation pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan pendalaman: speed regulation dengan pakem komutator dan sikat karbon menyearahkan secara mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada speed regulation, kekeliruan khas pembaca adalah tertukar antara speed regulation dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan secara kuantitatif mengapa penambahan tahanan jangkar hanya mampu menurunkan kecepatan di bawah kecepatan dasar.</p>
+  <h4>Poin bahasan</h4><p>Penambahan rheostat seri R_ext pada jangkar motor shunt atau kompon untuk menurunkan tegangan efektif jangkar [S1]; sifat operasi di bawah kecepatan dasar (base speed) [S4]; penurunan garis lurus kurva kecepatan terhadap arus jangkar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_ext = tahanan tambahan seri jangkar (ohm); V_t = tegangan terminal (V); I_a = arus jangkar (A); E_b = GGL balik (V); n = kecepatan putar (rpm); k = konstanta motor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>E_b = V_t - I_a (R_a + R_ext); n = (V_t - I_a (R_a + R_ext)) / (k Phi). Pada fluks tetap, kenaikan R_ext memperbesar kemiringan kurva n(I_a) secara proporsional.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,4 ohm, I_a = 30 A berputar 1.200 rpm (E_b1 = 220 - 12 = 208 V). Jika ditambah R_ext = 2,6 ohm pada I_a tetap 30 A, E_b2 = 220 - 30×3,0 = 130 V, sehingga n_2 = 1.200 × (130/208) = 750 rpm. Latihan: hitung R_ext untuk menurunkan kecepatan menjadi 900 rpm pada I_a = 25 A.</p>
+  <h4>Batas Cakupan</h4><p>Membahas metode tahanan jangkar pada fluks konstan; kendali tegangan elektronik VFD dibahas di rumpun Penggerak Elektrik dan Kontrol Motor.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan analisis kurva kecepatan Bab 6; menjadi dasar perbandingan dengan kendali fluks pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira resistor seri jangkar dapat menaikkan kecepatan di atas kecepatan nominal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan speed regulation pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Karakteristik torsi-kecepatan dan perubahan kemiringan kurva</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bagaimana kemiringan kurva omega-T bertambah curam akibat tahanan tambahan R_ext.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian pendalaman: speed regulation. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok speed regulation tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan speed regulation pada kasus nyata dalam pendalaman: speed regulation</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: komutator dan sikat karbon menyearahkan secara mekanik. Istilah penyusunnya — speed regulation — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: speed regulation. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem motor seri: torsi awal tinggi, berbahaya tanpa beban diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: speed regulation dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme speed regulation langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme speed regulation langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor shunt: kecepatan hampir konstan terhadap beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada speed regulation ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (torsi dan kecepatan berbanding terbalik pada kurva kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung perubahan kemiringan garis torsi-kecepatan dan dampak penurunan regulasi kecepatan saat R_ext dipasang.</p>
+  <h4>Poin bahasan</h4><p>Persamaan garis lurus omega sebagai fungsi torsi elektromagnetik T [S1]; pergeseran titik potong tanpa beban yang tetap sama sementara kecepatan beban penuh anjlok [S4]; penurunan kekakuan regulasi kecepatan pada beban fluktuatif [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>omega = kecepatan sudut (rad/s); omega_0 = V_t / (k Phi) (kecepatan tanpa beban ideal); T = torsi (N·m); m = kemiringan kurva = (R_a + R_ext) / (k Phi)^2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>omega = V_t / (k Phi) - ((R_a + R_ext) / (k Phi)^2) × T. Contoh evaluasi kemiringan dilakukan dengan membandingkan rasio (R_a + R_ext) / R_a.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt dengan k Phi = 1,4 V·s/rad, V_t = 240 V, R_a = 0,5 ohm memiliki kemiringan awal 0,5 / 1,96 = 0,255 rad/(s·N·m). Dengan R_ext = 1,5 ohm, kemiringan meningkat 4 kali menjadi 1,02 rad/(s·N·m); pada T = 40 N·m kecepatan turun dari 161,2 rad/s menjadi 130,6 rad/s. Latihan: hitung kecepatan saat T = 25 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Fluks Phi dianggap tetap (reaksi jangkar diabaikan dalam perhitungan kemiringan linier).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan konsep regulasi kecepatan Bab 6; mendasari evaluasi efisiensi Bab 7.C.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap kecepatan tanpa beban turun ketika resistor seri jangkar ditambahkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait speed regulation</h3></summary>
-
+  <summary><h3>C. Rugi daya I²R dan efisiensi pada metode tahanan jangkar</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi pemborosan daya sebagai panas pada rheostat eksternal dan penurunan efisiensi sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian pendalaman: speed regulation. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait speed regulation dalam pendalaman: speed regulation</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti speed regulation sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: speed regulation, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur speed regulation diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi speed regulation pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus speed regulation dari awal sampai akhir: rumusan soal, penerapan pakem komutator dan sikat karbon menyearahkan secara mekanik pada speed regulation, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data speed regulation yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang speed regulation dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: speed regulation. Ruang subbab sebelumnya ("Penerapan speed regulation pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan speed regulation pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil speed regulation sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rugi daya pada resistor tambahan serta rasio efisiensi teoritis akibat penurunan kecepatan.</p>
+  <h4>Poin bahasan</h4><p>Disipasi daya P_ext = I_a² R_ext sebagai panas Joule [S1]; proporsionalitas efisiensi terhadap rasio kecepatan n_2 / n_1 pada torsi konstan [S4]; kebutuhan pendinginan resistor grid atau wire-wound pada operasi kontinu [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_ext = rugi daya resistor eksternal (W); P_in = daya masukan jangkar (W); eta_j = efisiensi rangkaian jangkar (%); n_1, n_2 = kecepatan awal dan kecepatan tertahan (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_ext = I_a^2 × R_ext; pada torsi dan arus konstan, P_in = V_t I_a tetap sedangkan daya mekanis P_m ≈ E_b I_a turun sebanding dengan n_2 / n_1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 250 V, I_a = 40 A, R_a = 0,5 ohm bekerja pada kecepatan awal 1.000 rpm (E_b1 = 230 V, P_m1 = 9.200 W). Dengan R_ext = 2,3 ohm, E_b2 = 250 - 40×2,8 = 138 V, sehingga n_2 = 600 rpm, P_ext = 1.600 × 2,3 = 3.680 W, dan daya mekanis turun menjadi 5.520 W. Latihan: hitung efisiensi jangkar sebelum dan sesudah R_ext dipasang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung rugi besi, rugi gesek, atau rugi eksitasi medan shunt; fokus pada rugi tembaga jangkar dan R_ext.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 7.A; membandingkan rugi daya terhadap kendali fluks (Bab 8) dan kendali tegangan (Bab 9).</p>
+  <h4>Kesalahan umum</h4><p>Memakai resistor berdaya watt kecil yang hanya cukup untuk uji laboratorium sesaat pada motor industri.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang speed regulation</h3></summary>
-
+  <summary><h3>D. Perhitungan bertingkat tahanan jangkar untuk motor seri (diverter & seri)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada variasi tahanan seri dan tahanan paralel (diverter) khusus pada motor DC seri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian pendalaman: speed regulation. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: speed regulation.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang speed regulation dalam pendalaman: speed regulation</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada pendalaman: speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem motor seri: torsi awal tinggi, berbahaya tanpa beban diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: speed regulation. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait speed regulation") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem torsi dan kecepatan berbanding terbalik pada kurva kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung nilai tahanan seri dan diverter untuk mencapai kecepatan target pada motor seri.</p>
+  <h4>Poin bahasan</h4><p>Rangkaian resistor seri untuk menurunkan kecepatan motor seri di bawah karakteristik dasar [S1]; rangkaian diverter jangkar untuk beban ringan agar kecepatan dapat diturunkan lebih stabil [S6]; perbedaan diverter jangkar vs diverter medan [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_s = tahanan belitan medan seri (ohm); R_d = tahanan diverter paralel (ohm); I_a = arus jangkar (A); I_L = arus saluran (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mode seri: E_b = V_t - I_a (R_a + R_s + R_ext). Mode diverter jangkar: I_L = I_a + I_d dengan I_d = (V_t - E_b - I_a R_a) / R_d dan fluks sebanding dengan I_L.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri 230 V, R_a + R_s = 0,8 ohm, I_a = 20 A berputar 900 rpm (E_b1 = 214 V). Bila ingin diturunkan ke 600 rpm pada torsi konstan (I_a tetap 20 A), E_b2 = 214 × (600/900) = 142,7 V, sehingga R_ext = (230 - 142,7)/20 - 0,8 = 3,57 ohm. Latihan: hitung daya yang didisipasikan pada R_ext tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi fluks linear terhadap arus saluran I_L untuk penyederhanaan analisis daerah tak jenuh.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan karakteristik motor seri Bab 3; relevan untuk analisis starting motor seri Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menukar perhitungan diverter medan (untuk menaikkan kecepatan) dengan diverter jangkar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan speed regulation</h3></summary>
-
+  <summary><h3>E. Batasan aplikasi industri dan pemilihan rating resistor kendali</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau kapan kendali tahanan jangkar masih layak secara teknis dan batas siklus kerja (duty cycle).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian pendalaman: speed regulation. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan speed regulation dalam pendalaman: speed regulation</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Istilah penyusunnya — speed regulation — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: speed regulation. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem komutator dan sikat karbon menyearahkan secara mekanik diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: speed regulation. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: speed regulation untuk dipakai pada bab berikutnya, "Pendalaman: torque-speed curve". Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor shunt: kecepatan hampir konstan terhadap beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada speed regulation ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (torsi dan kecepatan berbanding terbalik pada kurva kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan rating arus, resistansi, dan daya termal resistor kendali untuk operasi intermiten.</p>
+  <h4>Poin bahasan</h4><p>Pemakaian praktis pada derek kecil, hoist, dan penggerak intermiten berbiaya rendah [S4]; standar siklus kerja motor dan perangkat bantu menurut IEC 60034-1 (S1, S2, S3) [S3]; batasan tidak cocok untuk beban yang menuntut kecepatan konstan saat torsi berubah [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>S3 = siklus kerja periodik intermiten; D = faktor durasi (%); P_rat = daya rating kontinu resistor (W); I_rms = arus efektif termal (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_rms = I_a × sqrt(t_on / T_siklus); P_rat ≥ I_rms^2 × R_ext × k_aman (dengan faktor keamanan termal tipikal 1,25).</p>
+  <h4>Contoh &amp; latihan</h4><p>Resistor R_ext = 2,0 ohm dilewati arus 30 A selama 15 detik setiap siklus 60 detik (D = 25%). Maka I_rms = 30 × sqrt(0,25) = 15 A, daya efektif termal 15^2 × 2 = 450 W; dengan faktor keamanan 1,25 dipilih resistor rating minimal 563 W (600 W). Latihan: hitung rating daya jika duty cycle naik menjadi 50%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pendinginan ruang panel HVAC atau proteksi termistor khusus pada lemari kontrol VFD.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7; menjadi tolok ukur mengapa kendali tegangan (Bab 9) lebih unggul untuk operasi kontinu.</p>
+  <h4>Kesalahan umum</h4><p>Memilih rating resistor hanya berdasarkan arus rata-rata alih-alih arus RMS siklus kerja.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Pendalaman: torque-speed curve</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian torque-speed curve dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar torque-speed curve; Bukti, data, dan contoh pendukung torque-speed curve; Pertanyaan terbuka terkait torque-speed curve. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: torque-speed curve sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Pengendalian Kecepatan dengan Fluks Medan (Field Control)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode pelemahan fluks untuk mempercepat motor DC di atas kecepatan dasar, efisiensi tinggi, bahaya runaway speed, batas komutasi, serta metode diverter medan pada motor seri.</p>
   <details>
-  <summary><h3>A. Pengertian torque-speed curve dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip pelemahan fluks (field weakening) untuk kecepatan di atas dasar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada penurunan arus medan shunt untuk menaikkan kecepatan motor DC melampaui kecepatan nominal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian pendalaman: torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian torque-speed curve dalam pendalaman: torque-speed curve</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada pendalaman: torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem komutator dan sikat karbon menyearahkan secara mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, torque-speed curve meletakkan bekal bagi seluruh rangkaian pendalaman: torque-speed curve. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan pendalaman: torque-speed curve dengan pakem kecepatan diatur lewat tahanan jangkar atau arus medan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung kecepatan baru dan perubahan torsi ketika tahanan medan R_f dinaikkan.</p>
+  <h4>Poin bahasan</h4><p>Pengaturan rheostat seri pada rangkaian medan shunt untuk menurunkan I_f dan Phi [S1]; sifat metode field weakening yang hanya dapat menaikkan kecepatan di atas base speed [S4]; rentang daya konstan (constant power region) [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_f = tahanan belitan medan shunt (ohm); R_f,ext = tahanan tambahan medan (ohm); I_f = arus medan (A); Phi = fluks magnet per kutub (Wb); T_max = torsi maksimum pada arus nominal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_f = V_t / (R_f + R_f,ext); n_2 / n_1 = (E_b2 / E_b1) × (Phi_1 / Phi_2). Pada I_a konstan, daya mekanis P_m ≈ E_b I_a hampir konstan sementara torsi T turun sebanding dengan Phi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_f = 110 ohm (I_f1 = 2,0 A), R_a = 0,4 ohm, I_a = 20 A berputar 1.000 rpm (E_b1 = 212 V). Dengan R_f,ext = 55 ohm (I_f2 = 1,33 A, fluks linear turun menjadi 66,7%), bila E_b2 ≈ 212 V maka n_2 ≈ 1.000 / 0,667 = 1.500 rpm. Latihan: hitung kecepatan tepat jika pada kecepatan baru I_a meningkat menjadi 30 A.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan tegangan terminal tetap dan kurva magnetisasi belum terlalu jenuh pada rentang hitung linear.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metode di bawah base speed (Bab 7); menjadi bagian dari profil daya konstan bersama Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap motor shunt dapat dipercepat di bawah kecepatan dasar hanya dengan menambah tahanan medan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar torque-speed curve</h3></summary>
-
+  <summary><h3>B. Rugi daya kecil pada rangkaian medan dan keunggulan efisiensi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa pengendalian fluks sangat efisien dibandingkan tahanan jangkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian pendalaman: torque-speed curve. Pada akhir subbab, pembaca sanggup membedakan torque-speed curve dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: torque-speed curve.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: torque-speed curve</li>
-    <li>Pokok hubungan dasar torque-speed curve pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; dimensi hitung terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — torsi dan kecepatan berbanding terbalik pada kurva kerja. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: torque-speed curve, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: motor shunt: kecepatan hampir konstan terhadap beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian torque-speed curve dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian torque-speed curve dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan pendalaman: torque-speed curve dengan pakem kecepatan diatur lewat tahanan jangkar atau arus medan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada torque-speed curve, kekeliruan khas pembaca adalah tertukar antara torque-speed curve dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan daya yang hilang pada rheostat medan terhadap daya total masukan motor.</p>
+  <h4>Poin bahasan</h4><p>Proporsi kecil arus medan shunt (biasanya 1%–5% dari arus nominal) [S1]; ukuran fisik rheostat medan yang ringkas dan murah [S4]; perbandingan efisiensi terhadap kendali tahanan jangkar pada daya beban tetap [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_f = daya total rangkaian medan (W); P_rf,ext = rugi daya pada rheostat medan (W); eta = efisiensi keseluruhan (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_rf,ext = I_f^2 × R_f,ext; rasio rugi kendali terhadap daya motor = P_rf,ext / (V_t × (I_a + I_f)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor 220 V dengan I_a = 40 A dan R_f = 110 ohm ditambah R_f,ext = 55 ohm: I_f = 220/165 = 1,333 A, sehingga P_rf,ext = (1,333)^2 × 55 = 97,8 W. Dibandingkan daya masukan total 220 × 41,33 = 9.093 W, rugi tambahan pada rheostat hanya 1,07%. Latihan: bandingkan dengan rugi 3.680 W pada rheostat jangkar di Bab 7.C.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mengevaluasi rugi resistif rangkaian eksitasi; rugi besi dan gesek dibahas terpisah pada Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan langsung dengan Bab 7.C; menguatkan alasan adopsi kendali fluks untuk operasi kontinu.</p>
+  <h4>Kesalahan umum</h4><p>Memasang rheostat jangkar berdaya besar pada rangkaian medan atau sebaliknya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung torque-speed curve</h3></summary>
-
+  <summary><h3>C. Risiko kecepatan lebih (runaway speed) saat rangkaian medan terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis bahaya mekanis fatal akibat hilangnya fluks medan pada motor DC shunt.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian pendalaman: torque-speed curve. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: torque-speed curve</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung torque-speed curve pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada pendalaman: torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem motor seri: torsi awal tinggi, berbahaya tanpa beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: torque-speed curve. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar torque-speed curve") dan subbab berikutnya ("Pertanyaan terbuka terkait torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan pendalaman: torque-speed curve dengan pakem kecepatan diatur lewat tahanan jangkar atau arus medan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mekanisme lonjakan kecepatan eksponensial saat Phi mendekati fluks residu dan merancang proteksi dasarnya.</p>
+  <h4>Poin bahasan</h4><p>Konsekuensi persamaan n = E_b / (k Phi) ketika I_f = 0 dan hanya tersisa fluks magnet sisa (residual flux) sekitar 2%–5% [S1]; risiko kerusakan sentrifugal pada komutator dan jangkar [S5]; kewajiban interlock/relay kehilangan medan (field-loss relay) [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>Phi_res = fluks magnet residu (Wb); n_run = kecepatan teoritis tanpa medan (rpm); FLR = field-loss relay (relai kehilangan medan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat I_f = 0, Phi → Phi_res; jika beban mekanis kecil, kecepatan melonjak ke n_run ≈ E_b / (k Phi_res) yang dapat mencapai 5–10 kali kecepatan nominal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt berputar 1.200 rpm pada fluks penuh. Jika sambungan medan putus saat beban ringan dan fluks residu tersisa 4% dari fluks nominal, kecepatan teoritis menuju 1.200 / 0,04 = 30.000 rpm sebelum jangkar hancur akibat gaya sentrifugal. Latihan: sebutkan 2 tindakan proteksi perangkat keras wajib untuk mencegah kondisi ini.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada mekanisme fisis dan mitigasi dasar; skema relai proteksi lengkap dibahas pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan batas keselamatan paling kritis dari Bab 8.A.</p>
+  <h4>Kesalahan umum</h4><p>Melepas fuse rangkaian medan secara terpisah saat jangkar masih bertegangan tanpa interlock.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait torque-speed curve</h3></summary>
-
+  <summary><h3>D. Batas kecepatan atas, efek kejenuhan magnetik, dan pemburukan komutasi</h3></summary>
+  <p><strong>Catatan:</strong> Membahas kendala elektromagnetik dan mekanis yang membatasi rasio pelemahan fluks (field-weakening ratio).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian pendalaman: torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait torque-speed curve dalam pendalaman: torque-speed curve</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: komutator dan sikat karbon menyearahkan secara mekanik. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: torque-speed curve, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: torque-speed curve. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung torque-speed curve") dan subbab berikutnya ("Sejarah singkat pemahaman tentang torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan rasio kecepatan maksimum yang masih aman terhadap batas komutasi dan kekuatan mekanis rotor.</p>
+  <h4>Poin bahasan</h4><p>Pengaruh fluks lemah terhadap dominasi reaksi jangkar (armature reaction) yang menggeser sumbu netral dan memicu bunga api [S1]; rasio pelemahan fluks tipikal 1:2 hingga 1:4 pada motor shunt industri standar [S4]; batas kecepatan maksimum mekanis pada nameplate sesuai IEC 60034-1 [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>FWR = field-weakening ratio (n_max / n_base); n_base = kecepatan dasar (rpm); n_max = kecepatan maksimum aman (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>FWR = n_max / n_base. Pada daerah daya konstan, torsi maksimum yang diizinkan pada arus nominal adalah T_max = P_rated / omega.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 15 kW, kecepatan dasar 1.200 rpm, memiliki rasio FWR 1:3 sehingga n_max = 3.600 rpm. Torsi pada kecepatan dasar adalah 15.000 / (2π×1200/60) = 119,4 N·m, tetapi pada 3.600 rpm torsi maksimum turun menjadi 39,8 N·m. Latihan: hitung kecepatan maksimum bila beban membutuhkan torsi konstan 60 N·m pada 15 kW.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail perbaikan permukaan komutator dan penyetelan sikat (dibahas di Buku 04).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Bab 8.A dengan kendala komutasi yang diperdalam di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan pelemahan fluks melebihi rating n_max mekanis yang tertera pada pelat nama.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang torque-speed curve</h3></summary>
-
+  <summary><h3>E. Pengendalian fluks pada motor seri: field diverter dan tapping medan</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan teknik praktis mengubah kecepatan motor DC seri dengan memodifikasi arus efektif pada belitan medan seri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian pendalaman: torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang torque-speed curve dalam pendalaman: torque-speed curve</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: torque-speed curve, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem kecepatan diatur lewat tahanan jangkar atau arus medan pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait torque-speed curve") dan subbab berikutnya ("Sintesis sementara mengenai torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem komutator dan sikat karbon menyearahkan secara mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung pembagian arus pada resistor diverter medan paralel untuk menaikkan kecepatan motor seri.</p>
+  <h4>Poin bahasan</h4><p>Rangkaian field diverter paralel terhadap belitan seri [S1]; metode tapped field (pemilihan sadapan belitan medan) yang umum pada motor traksi dan perkakas listrik [S4]; perubahan karakteristik tanpa resistor jangkar berdaya besar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_s = tahanan belitan medan seri (ohm); R_df = tahanan diverter medan (ohm); I_s = arus yang melewati belitan seri (A); I_a = arus jangkar total (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_s = I_a × (R_df / (R_s + R_df)). Pada daerah tak jenuh, torsi sebanding dengan I_a × I_s sehingga arus jangkar akan meningkat untuk menjaga torsi beban yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri 230 V, R_s = 0,4 ohm, R_a = 0,3 ohm menarik 30 A pada 800 rpm. Jika dipasang field diverter R_df = 0,4 ohm, maka arus medan seri menjadi 50% dari arus jangkar. Untuk torsi konstan (I_a × I_s = 900), I_a baru harus 42,4 A (I_s = 21,2 A), sehingga E_b2 = 230 - 42,4×0,5 = 208,8 V dan kecepatan naik menjadi ≈ 800 × (208,8/209) × (30/21,2) = 1.131 rpm. Latihan: hitung nilai R_df untuk menyalurkan 75% arus melalui medan seri.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan asumsi linearitas magnetik sebagai pendekatan pertama sebelum membaca kurva saturasi pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metode tahanan jangkar motor seri pada Bab 7.D.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan kenaikan arus jangkar saat melemahkan medan seri pada beban bertorsi konstan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai torque-speed curve</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian pendalaman: torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai torque-speed curve dalam pendalaman: torque-speed curve</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: torque-speed curve untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang speed regulation". Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor shunt: kecepatan hampir konstan terhadap beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang speed regulation</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian speed regulation dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung speed regulation; Penerapan speed regulation pada kasus nyata; Batas keabsahan dan kegagalan model speed regulation. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang speed regulation sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Pengendalian Kecepatan dengan Tegangan Jangkar (Armature Voltage Control)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pengaturan kecepatan ber-efisiensi tinggi melalui tegangan terminal jangkar, sistem Ward-Leonard, gabungan daerah torsi-konstan dan daya-konstan, kendala pendinginan kecepatan rendah, serta perbandingan metode.</p>
   <details>
-  <summary><h3>A. Pengertian speed regulation dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip kendali tegangan jangkar (constant torque region)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pengaturan tegangan terminal jangkar V_t dengan fluks medan tetap untuk menghasilkan kecepatan halus di bawah kecepatan dasar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang speed regulation. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang speed regulation.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian speed regulation dalam sejarah perkembangan pemahaman tentang speed regulation</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti speed regulation sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: komutator dan sikat karbon menyearahkan secara mekanik. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur speed regulation diringkas oleh pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi speed regulation pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus speed regulation dari awal sampai akhir: rumusan soal, penerapan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja pada speed regulation, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data speed regulation yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang speed regulation dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang speed regulation. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, speed regulation meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang speed regulation. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem kecepatan diatur lewat tahanan jangkar atau arus medan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil speed regulation sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung hubungan linier kecepatan terhadap tegangan jangkar pada torsi beban konstan.</p>
+  <h4>Poin bahasan</h4><p>Pengaturan V_t pada motor DC penguatan terpisah (separately excited) dengan I_f konstan [S1]; sifat kurva torsi-kecepatan sejajar tanpa kehilangan regulasi [S4]; rentang operasi torsi konstan dari 0 rpm hingga kecepatan dasar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>V_t = tegangan jangkar terkendali (V); V_base = tegangan nominal jangkar (V); T_rated = torsi nominal (N·m); n_base = kecepatan dasar (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>omega = V_t / (k Phi) - (R_a / (k Phi)^2) × T. Karena Phi dan R_a konstan, perubahan V_t menggeser kurva secara sejajar vertikal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC penguatan terpisah 240 V, R_a = 0,5 ohm, I_a = 20 A berputar 1.500 rpm (E_b1 = 230 V). Bila V_t diturunkan menjadi 120 V pada torsi konstan (I_a = 20 A), E_b2 = 120 - 10 = 110 V, sehingga n_2 = 1.500 × (110/230) = 717 rpm. Latihan: hitung V_t yang dibutuhkan agar motor berputar tepat 1.000 rpm pada arus jangkar 25 A.</p>
+  <h4>Batas Cakupan</h4><p>Membahas prinsip tegangan terkendali; detail rangkaian elektronika daya penyearah/chopper berada di rumpun Penggerak Elektrik dan Kontrol Motor.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alternatif ber-efisiensi tinggi menggantikan tahanan jangkar (Bab 7).</p>
+  <h4>Kesalahan umum</h4><p>Menurunkan tegangan terminal bersama-sama dengan tegangan medan pada motor shunt standar sehingga torsi ikut melemah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung speed regulation</h3></summary>
-
+  <summary><h3>B. Sistem Ward-Leonard: arsitektur klasik dan kemampuan regeneratif</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan konsep klasik motor-generator (M-G set) Ward-Leonard yang menjadi dasar kendali tegangan DC presisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang speed regulation. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang speed regulation.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang speed regulation</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung speed regulation pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; dimensi hitung terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — komutator dan sikat karbon menyearahkan secara mekanik. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem kecepatan diatur lewat tahanan jangkar atau arus medan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang speed regulation. Ruang subbab sebelumnya ("Pengertian speed regulation dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan speed regulation pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian speed regulation dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan speed regulation pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang speed regulation dengan pakem motor kompon menggabungkan sifat seri dan shunt; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menguraikan peran motor penggerak AC, generator DC bervariasi, dan motor DC beban beserta aliran daya dua arahnya.</p>
+  <h4>Poin bahasan</h4><p>Skema tiga mesin dalam sistem Ward-Leonard [S1]; pengendalian kecepatan sangat lebar dari nol hingga maksimum dan dua arah putar melalui pembalikan arus medan generator [S4]; kemampuan pengereman regeneratif alami [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>M-G set = pasangan motor-generator; E_g = GGL generator DC (V); E_m = GGL balik motor DC (V); I_a = (E_g - E_m) / (R_ag + R_am).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_a = (E_g - E_m) / (R_ag + R_am). Saat E_g diturunkan di bawah E_m, arah I_a berbalik sehingga motor bekerja sebagai generator yang mengembalikan energi ke jaringan AC.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sistem Ward-Leonard memiliki R_ag + R_am = 0,6 ohm, E_g = 220 V, E_m = 205 V sehingga I_a = 25 A (mode motor). Ketika E_g diturunkan cepat menjadi 190 V saat inersia menjaga E_m = 205 V, arus berbalik menjadi I_a = -25 A (pengereman regeneratif, daya dikembalikan sekitar 205 × 25 = 5.125 W). Latihan: hitung arus saat E_g = 200 V dan E_m = 208 V.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas arsitektur dan aliran daya; kendali generator DC rinci dibahas pada Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 02 (generator DC) dengan kendali motor DC dan pengereman regeneratif (Bab 11).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sistem Ward-Leonard tidak membutuhkan proteksi arus lebih saat E_g dibalik mendadak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan speed regulation pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Kombinasi kendali tegangan jangkar dan pelemahan fluks</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan kurva kemampuan penuh motor DC: torsi konstan di bawah base speed dan daya konstan di atas base speed.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang speed regulation. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai speed regulation — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan speed regulation pada kasus nyata dalam sejarah perkembangan pemahaman tentang speed regulation</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — torsi dan kecepatan berbanding terbalik pada kurva kerja. Istilah penyusunnya — speed regulation — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang speed regulation. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: kecepatan diatur lewat tahanan jangkar atau arus medan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem komutator dan sikat karbon menyearahkan secara mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang speed regulation. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung speed regulation") dan subbab berikutnya ("Batas keabsahan dan kegagalan model speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang speed regulation dengan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada speed regulation, kekeliruan khas pembaca adalah tertukar antara speed regulation dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan kedua metode kendali untuk menghasilkan rentang kecepatan lebar dari mendekati nol hingga beberapa kali kecepatan dasar.</p>
+  <h4>Poin bahasan</h4><p>Peta dua daerah operasi: daerah torsi konstan (0 hingga n_base) dengan V_t bervariasi dan Phi penuh, serta daerah daya konstan (n_base hingga n_max) dengan V_t nominal dan Phi melemah [S1]; penerapan standar pada mesin perkakas, penggulung baja, dan elevator [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_rated = daya nominal (W); T_rated = torsi nominal (N·m); n_base = kecepatan dasar (rpm); n_max = kecepatan maksimum (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk 0 ≤ n ≤ n_base: T ≤ T_rated dan P = T × omega. Untuk n_base ≤ n ≤ n_max: P ≤ P_rated dan T = P_rated / omega.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 30 kW memiliki kecepatan dasar 1.000 rpm dan kecepatan maksimum 2.500 rpm. Di rentang 0–1.000 rpm torsi kontinu penuh = 30.000 / (2π×1000/60) = 286,5 N·m (pada 500 rpm daya output 15 kW). Pada 2.000 rpm daya tetap 30 kW sehingga torsi maksimum = 143,2 N·m. Latihan: tentukan daya dan torsi tersedia pada 250 rpm dan 2.500 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Pendinginan motor diasumsikan tetap memadai (misal blower eksternal) saat beroperasi lama pada kecepatan rendah.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan Bab 8 dan Bab 9 menjadi profil operasi standar penggerak DC industri.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan motor berpendingin kipas poros sendiri dapat dibebani torsi penuh 100% terus-menerus pada 10% kecepatan dasar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model speed regulation</h3></summary>
-
+  <summary><h3>D. Batas termal kecepatan rendah dan kebutuhan pendinginan eksternal</h3></summary>
+  <p><strong>Catatan:</strong> Meninjau penurunan aliran udara kipas internal saat kecepatan motor DC diturunkan melalui tegangan jangkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang speed regulation. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai speed regulation — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang speed regulation</li>
-    <li>Pokok kegagalan model speed regulation pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: torsi dan kecepatan berbanding terbalik pada kurva kerja. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang speed regulation, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem motor shunt: kecepatan hampir konstan terhadap beban diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang speed regulation. Ruang subbab sebelumnya ("Penerapan speed regulation pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan speed regulation pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem kecepatan diatur lewat tahanan jangkar atau arus medan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan perlunya blower terpisah atau derating torsi ketika motor dioperasikan pada kecepatan rendah jangka panjang.</p>
+  <h4>Poin bahasan</h4><p>Pengaruh berkurangnya aliran udara pendingin pada motor self-ventilated (IC411) ketika kecepatan turun [S3]; konsep derating torsi versus forced ventilation (IC416) [S5]; pemantauan temperatur belitan sesuai kelas isolasi IEC 60034-1 [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>IC411 = pendinginan kipas terpasang pada poros; IC416 = pendinginan blower eksternal kecepatan konstan; Delta T = kenaikan suhu (K).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Daya disipasi panas motor kira-kira sebanding dengan aliran udara pendingin; pada motor IC411 aliran turun tajam saat n menurun sehingga I_a kontinu harus diturunkan bila tanpa blower eksternal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC kelas F (kenaikan suhu izin 105 K) self-ventilated bekerja pada 30% kecepatan dasar dalam siklus kontinu. Jika tanpa blower kapasitas pendinginan turun menjadi 55% dari nilai nominal, maka rugi tembaga I_a^2 R_a yang boleh dihasilkan turun ke sekitar 0,55× nominal, sehingga arus jangkar kontinu maksimum ≈ sqrt(0,55) = 74% dari I_rated. Latihan: hitung persen torsi kontinu maksimum bila fluks tetap 100%.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain fluida saluran udara mekanis; fokus pada implikasi derating kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 9.C; terkait dengan pemanasan dan efisiensi motor di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan motor DC self-ventilated pada torsi 100% di kecepatan 150 rpm selama berjam-jam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang speed regulation</h3></summary>
-
+  <summary><h3>E. Perbandingan teknis-ekonomis tiga metode kendali kecepatan DC</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum perbandingan antara kendali tahanan jangkar, fluks medan, dan tegangan jangkar secara kuantitatif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang speed regulation. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok speed regulation tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang speed regulation dalam sejarah perkembangan pemahaman tentang speed regulation</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem kecepatan diatur lewat tahanan jangkar atau arus medan diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang speed regulation dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model speed regulation") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem torsi dan kecepatan berbanding terbalik pada kurva kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memilih metode pengendalian kecepatan paling tepat berdasarkan rentang kecepatan, efisiensi, regulasi, dan biaya awal.</p>
+  <h4>Poin bahasan</h4><p>Matriks perbandingan arah perubahan kecepatan (di bawah/di atas base speed), efisiensi, kekakuan regulasi, kemampuan torsi/daya, serta biaya investasi antara ketiga metode klasik [S1]; panduan seleksi berbasis profil beban industri [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>SR% = regulasi kecepatan; CAPEX = biaya modal awal; OPEX = biaya energi operasi; R_ext = resistor luar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kriteria keputusan: efisiensi relatif, rentang n_min : n_max, kebutuhan torsi konstan vs daya konstan, serta rugi daya tahunan Delta E = Delta P × t_operasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk motor 10 kW yang berjalan 3.000 jam/tahun pada 60% kecepatan dasar dengan torsi penuh, metode tahanan jangkar membuang sekitar 4 kW terus-menerus (12.000 kWh/tahun). Dengan tarif Rp1.445/kWh, pemborosan energi mencapai Rp17,34 juta/tahun—jauh melampaui biaya perangkat kendali tegangan. Latihan: buat rekomendasi metode untuk kipas kecil berdaya 0,5 kW yang jarang diatur kecepatannya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membandingkan inverter AC modern atau VFD; fokus terbatas pada metode klasik motor DC.</p>
+  <h4>Keterkaitan</h4><p>Menutup rangkaian Bab 7–9 sebagai penuntun menuju analisis starting (Bab 10).</p>
+  <h4>Kesalahan umum</h4><p>Memilih metode kendali hanya berdasarkan harga komponen terendah tanpa menghitung biaya rugi energi tahunan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam speed regulation</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang speed regulation. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam speed regulation dalam sejarah perkembangan pemahaman tentang speed regulation</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — kecepatan diatur lewat tahanan jangkar atau arus medan. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem komutator dan sikat karbon menyearahkan secara mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang speed regulation dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang speed regulation untuk dipakai pada bab berikutnya, "Studi kasus: torque-speed curve pada sistem nyata". Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang speed regulation dengan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Studi kasus: torque-speed curve pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui mekanisme torque-speed curve langkah demi langkah; Penerapan torque-speed curve pada kasus nyata; Batas keabsahan dan kegagalan model torque-speed curve; Teknik pengukuran yang terkait dengan torque-speed curve. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: torque-speed curve pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Karakteristik dan Metode Starting Motor DC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas bahaya arus starting langsung, perancangan tahanan starter bertahap untuk motor shunt dan seri, konstruksi starter 3-titik/4-titik, serta evaluasi waktu percepatan mekanis.</p>
   <details>
-  <summary><h3>A. Mekanisme torque-speed curve langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Bahaya lonjakan arus starting langsung (DOL) pada motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa motor DC tidak boleh dihubungkan langsung ke tegangan nominal pada kondisi diam (n = 0).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian studi kasus: torque-speed curve pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme torque-speed curve langkah demi langkah dalam studi kasus: torque-speed curve pada sistem nyata</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — torsi dan kecepatan berbanding terbalik pada kurva kerja. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: torque-speed curve pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: torque-speed curve pada sistem nyata diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem motor seri: torsi awal tinggi, berbahaya tanpa beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: torque-speed curve pada sistem nyata. Ruang subbab berikutnya ("Penerapan torque-speed curve pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, torque-speed curve meletakkan bekal bagi seluruh rangkaian studi kasus: torque-speed curve pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan torque-speed curve pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan studi kasus: torque-speed curve pada sistem nyata dengan pakem kecepatan diatur lewat tahanan jangkar atau arus medan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada torque-speed curve, kekeliruan khas pembaca adalah tertukar antara torque-speed curve dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung arus starting langsung pada motor DC berdaya menengah hingga besar dan mengidentifikasi risikonya.</p>
+  <h4>Poin bahasan</h4><p>Nilai E_b = 0 saat start membuat arus hanya dibatasi tahanan jangkar R_a yang sangat kecil [S1]; lonjakan arus mencapai 10–20 kali arus nominal [S4]; dampak percikan hebat pada komutator, torsi kejut mekanis, dan trip pengaman [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>I_st = arus starting (A); I_rated = arus nominal (A); R_a = tahanan jangkar (ohm); V_t = tegangan terminal (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_st = V_t / R_a (saat n = 0, E_b = 0); rasio arus lebih = I_st / I_rated.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, I_rated = 25 A, memiliki R_a = 0,5 ohm. Bila distart langsung (DOL), I_st = 220 / 0,5 = 440 A, yaitu 17,6 kali arus nominal! Lonjakan ini dapat membakar sikat dan memicu bunga api flashover pada komutator. Latihan: hitung tahanan total minimum yang diperlukan untuk membatasi arus start menjadi 2× arus nominal.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menganalisis kondisi sesaat t = 0 dengan induktansi jangkar diabaikan untuk nilai puncak arus tunak semu.</p>
+  <h4>Keterkaitan</h4><p>Mengawali seluruh metode starting di Bab 10; prasyarat bagi perancangan proteksi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan motor DC industri di atas beberapa kilowatt langsung ke rel daya tanpa pembatas arus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan torque-speed curve pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Perancangan resistor starter bertahap (stepped starter) motor shunt</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jumlah tahap dan nilai masing-masing anak tahanan pada starter manual atau kontaktor otomatis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian studi kasus: torque-speed curve pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan torque-speed curve pada kasus nyata dalam studi kasus: torque-speed curve pada sistem nyata</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; dimensi hitung terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — motor kompon menggabungkan sifat seri dan shunt. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: torque-speed curve pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: motor shunt: kecepatan hampir konstan terhadap beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: torque-speed curve pada sistem nyata diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem komutator dan sikat karbon menyearahkan secara mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: torque-speed curve pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme torque-speed curve langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme torque-speed curve langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan studi kasus: torque-speed curve pada sistem nyata dengan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada torque-speed curve, kekeliruan khas pembaca adalah tertukar antara torque-speed curve dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merancang rangkaian resistor starter N-tahap agar arus start berosilasi di antara batas atas I_max dan batas bawah I_min.</p>
+  <h4>Poin bahasan</h4><p>Prinsip rasio geometris tahanan pada starter bertahap motor shunt [S1]; penentuan batas I_max (biasanya 1,5–2,0 I_rated) dan I_min [S6]; proses pemendekan tahap demi tahap saat GGL balik E_b bertambah seiring kenaikan kecepatan [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_1, R_2, ..., R_n = tahanan total pada tiap tahap (ohm); r_i = elemen resistor di antara ketukan i dan i+1; alpha = rasio arus I_max / I_min.</p>
+  <h4>Rumus &amp; prosedur</h4><p>alpha = I_max / I_min; R_1 = V_t / I_max; R_k = R_1 / alpha^(k-1); jumlah tahap n memenuhi R_a / R_1 = (1 / alpha)^n atau n = log(R_1/R_a) / log(alpha).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,4 ohm, I_max = 50 A, ingin memakai 4 tahap resistor (5 ketukan). Maka R_1 = 220/50 = 4,4 ohm; (R_a/R_1) = 0,0909 = (1/alpha)^4 sehingga alpha = 1,821 dan I_min = 27,5 A. Tahanan total tahap: R_1 = 4,40 ohm, R_2 = 2,42 ohm, R_3 = 1,33 ohm, R_4 = 0,73 ohm, R_5 = 0,40 ohm. Latihan: hitung nilai masing-masing elemen resistor r_1 sampai r_4.</p>
+  <h4>Batas Cakupan</h4><p>Fluks medan diasumsikan penuh dan konstan sepanjang proses percepatan start.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan nilai R_a dan E_b dari Bab 1; diterapkan pada starter tiga-titik dan empat-titik di Bab 10.C.</p>
+  <h4>Kesalahan umum</h4><p>Membagi resistor starter menjadi nilai elemen yang sama rata tanpa mengikuti deret geometris.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model torque-speed curve</h3></summary>
-
+  <summary><h3>C. Konstruksi dan fungsi starter tiga-titik (3-point) serta empat-titik (4-point)</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal komponen pengaman bawaan starter manual tradisional: kumparan tanpa-tegangan (NVC) dan relai beban lebih (OLR).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian studi kasus: torque-speed curve pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: torque-speed curve pada sistem nyata</li>
-    <li>Pokok kegagalan model torque-speed curve pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: torsi dan kecepatan berbanding terbalik pada kurva kerja. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: torque-speed curve pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: torque-speed curve pada sistem nyata. Ruang subbab sebelumnya ("Penerapan torque-speed curve pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan torque-speed curve pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem kecepatan diatur lewat tahanan jangkar atau arus medan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membandingkan kelebihan dan kelemahan starter 3-titik vs 4-titik saat motor dioperasikan dengan pelemahan fluks.</p>
+  <h4>Poin bahasan</h4><p>Wiring terminal L, A, F pada starter 3-titik (NVC seri dengan medan shunt) [S1]; masalah lepasnya tuas starter 3-titik pada pelemahan fluks tinggi [S4]; modifikasi starter 4-point yang menghubungkan NVC paralel terpisah dengan tahanan pembatas [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>NVC = no-volt coil (kumparan pelepas tanpa tegangan); OLR = overload release (pelepas beban lebih); L = line, A = armature, F = field.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada starter 3-titik, arus pengunci NVC = I_f; bila I_f turun tajam karena rheostat medan diperbesar, gaya tarik elektromagnetik NVC gagal menahan pegas tuas sehingga motor mati sendiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Starter 3-titik dirancang agar NVC tetap mengunci selama I_f ≥ 1,1 A. Jika motor 220 V (R_f = 120 ohm) dipercepat dengan menambah R_f,ext = 100 ohm, maka I_f = 220/220 = 1,0 A sehingga tuas akan langsung terlepas. Starter 4-titik mengatasi hal ini karena cabang NVC terpisah dari R_f,ext. Latihan: gambarkan secara naratif perbedaan koneksi NVC pada kedua starter.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada konsep starter klasik dan logika proteksi mekanis; rangkaian PLC/soft-starter modern berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 10.B dengan aspek keamanan pelepasan otomatis saat catu daya padam.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan starter 3-titik untuk motor shunt yang memerlukan rentang pelemahan fluks lebar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan torque-speed curve</h3></summary>
-
+  <summary><h3>D. Perhitungan starting motor seri dengan fluks variabel</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis perbedaan perhitungan resistor starter motor seri akibat fluks yang berubah bersama arus jangkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian studi kasus: torque-speed curve pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan torque-speed curve dalam studi kasus: torque-speed curve pada sistem nyata</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: kecepatan diatur lewat tahanan jangkar atau arus medan. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada studi kasus: torque-speed curve pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: torque-speed curve pada sistem nyata yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem komutator dan sikat karbon menyearahkan secara mekanik diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: torque-speed curve pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model torque-speed curve") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor seri: torsi awal tinggi, berbahaya tanpa beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada torque-speed curve ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motor kompon menggabungkan sifat seri dan shunt); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan tahanan tiap tahap starter motor seri saat rasio arus dan fluks diperhitungkan melalui kurva magnetisasi.</p>
+  <h4>Poin bahasan</h4><p>Pengaruh berkurangnya fluks saat arus turun dari I_max ke I_min pada motor DC seri [S1]; metode grafis dan perhitungan bertahap berbasis kurva E_b(I_a) pada kecepatan tetap [S6]; kewajiban beban minimum saat start motor seri [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Phi_max, Phi_min = fluks pada arus I_max dan I_min; k_Phi = rasio fluks Phi_min / Phi_max; R_total = R_a + R_s + R_ext.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada setiap transisi perpindahan ketukan (kecepatan sesaat konstan): (V_t - I_min R_k) / (V_t - I_max R_{k+1}) = Phi_min / Phi_max.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri 250 V, R_a + R_s = 0,5 ohm, I_max = 60 A, I_min = 40 A dengan rasio fluks Phi_min/Phi_max = 0,78 (tidak sepenuhnya linear akibat saturasi). Tahap awal R_1 = 250/60 = 4,17 ohm. Saat I turun ke 40 A, E_b1 = 250 - 40×4,17 = 83,2 V; setelah pindah tahap ke I_max = 60 A, E_b2 = 83,2/0,78 = 106,7 V, maka R_2 = (250 - 106,7)/60 = 2,39 ohm. Latihan: hitung nilai R_3 pada tahap berikutnya.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan membutuhkan kurva magnetisasi aktual mesin untuk hasil akurat di daerah jenuh.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 10.B (shunt) dengan kasus khusus motor seri.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus deret geometris shunt secara mentah pada motor seri yang sudah mengalami saturasi magnet.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam torque-speed curve</h3></summary>
-
+  <summary><h3>E. Starting tegangan rendah dan evaluasi waktu percepatan (run-up time)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lama waktu akselerasi rotor dari diam ke kecepatan operasi dengan mempertimbangkan inersia beban.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian studi kasus: torque-speed curve pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam torque-speed curve dalam studi kasus: torque-speed curve pada sistem nyata</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: torque-speed curve pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: kecepatan diatur lewat tahanan jangkar atau arus medan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: torque-speed curve pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: torque-speed curve pada sistem nyata untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang kompon". Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan waktu start t_s berdasarkan momen inersia gabungan motor-beban dan torsi percepatan rata-rata.</p>
+  <h4>Poin bahasan</h4><p>Starting lunak menggunakan peningkatan tegangan jangkar bertahap (ramp) [S4]; persamaan dinamika rotasi J d(omega)/dt = T_m - T_L [S1]; verifikasi agar waktu start tidak melebihi batas termal motor maupun resistor starter [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>J = momen inersia total motor dan beban (kg·m²); T_acc = torsi percepatan rata-rata (N·m); omega_n = kecepatan sudut akhir (rad/s); t_s = waktu start (detik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>t_s = (J × omega_n) / (T_m,avg - T_L,avg).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC dengan inersia rotor dan beban total J = 1,8 kg·m² diakselerasi dari diam ke 1.200 rpm (125,7 rad/s). Jika torsi motor rata-rata selama start adalah 85 N·m dan torsi beban konstan 40 N·m, maka T_acc = 45 N·m dan waktu percepatan t_s = (1,8 × 125,7) / 45 = 5,03 detik. Latihan: hitung waktu start jika T_L meningkat menjadi 65 N·m.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi torsi percepatan diwakili oleh nilai rata-rata selama interval start.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10; menghubungkan dinamika inersia ke pengereman dinamis di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan momen inersia beban besar (seperti roda gila atau sentrifugal) sehingga resistor starter kepanasan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Batas keabsahan uraian tentang kompon</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui mekanisme kompon langkah demi langkah; Penerapan kompon pada kasus nyata; Batas keabsahan dan kegagalan model kompon; Pertanyaan terbuka terkait kompon. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang kompon sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Pengereman Listrik Motor DC (Dynamic, Plugging, Regenerative)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas tiga metode utama pengereman listrik pada motor DC beserta kasus khusus motor seri, perhitungan energi kinetik dan termal resistor, serta panduan pemilihan metode.</p>
   <details>
-  <summary><h3>A. Mekanisme kompon langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Prinsip pengereman dinamis (rheostatic braking) pada motor shunt</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada pelepasan jangkar dari sumber daya lalu penyambungannya ke resistor pembuang dengan eksitasi medan tetap aktif.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian batas keabsahan uraian tentang kompon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme kompon langkah demi langkah dalam batas keabsahan uraian tentang kompon</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompon, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Istilah penyusunnya — kompon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang kompon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang kompon yang memuat kompon: diketahui dan ditanyakan ditulis lebih dulu, pakem komutator dan sikat karbon menyearahkan secara mekanik diterapkan pada kompon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kompon. Ruang subbab berikutnya ("Penerapan kompon pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kompon meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang kompon. Ke depan, hasilnya diteruskan ke "Penerapan kompon pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor seri: torsi awal tinggi, berbahaya tanpa beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kompon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (torsi dan kecepatan berbanding terbalik pada kurva kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung arus pengereman awal dan torsi perlambatan sesaat saat motor shunt dialihkan ke resistor pengereman.</p>
+  <h4>Poin bahasan</h4><p>Peralihan mode motor menjadi generator yang membuang energi kinetik rotor sebagai panas pada R_b [S1]; sifat torsi pengereman yang berkurang linear menuju nol saat kecepatan turun [S4]; keunggulan bebas risiko membalik arah putar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_b = tahanan resistor pengereman (ohm); I_b = arus pengereman (A); T_b = torsi pengereman (N·m); E_b = GGL balik sesaat (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_b = E_b / (R_a + R_b); T_b = k Phi × I_b = ((k Phi)^2 / (R_a + R_b)) × omega.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,4 ohm, I_a = 30 A berputar 1.200 rpm (E_b = 208 V). Jika langsung direm dinamis untuk membatasi arus puncak pengereman menjadi 45 A (1,5× nominal), maka R_a + R_b = 208/45 = 4,62 ohm sehingga R_b = 4,22 ohm. Daya puncak yang diserap resistor adalah 45^2 × 4,22 = 8.546 W. Latihan: hitung arus pengereman ketika kecepatan turun separuh menjadi 600 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Rangkaian medan shunt harus tetap tersambung ke catu daya DC selama pengereman dinamis.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan dinamika inersia Bab 10.E; dibandingkan dengan plugging pada Bab 11.B.</p>
+  <h4>Kesalahan umum</h4><p>Memutus catu medan bersamaan dengan jangkar sehingga torsi pengereman dinamis hilang sama sekali.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan kompon pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Pengereman plugging (counter-current braking) dan bahaya arus ganda</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis teknik penghentian cepat dengan membalik polaritas tegangan jangkar sementara medan tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian batas keabsahan uraian tentang kompon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kompon — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan kompon pada kasus nyata dalam batas keabsahan uraian tentang kompon</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompon, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang kompon yang memuat kompon: diketahui dan ditanyakan ditulis lebih dulu, pakem motor seri: torsi awal tinggi, berbahaya tanpa beban diterapkan pada kompon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kompon. Ruang subbab sebelumnya ("Mekanisme kompon langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme kompon langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem torsi dan kecepatan berbanding terbalik pada kurva kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kompon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (komutator dan sikat karbon menyearahkan secara mekanik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung nilai resistor pembatas plugging yang wajib dipasang agar arus tidak melampaui batas aman komutator.</p>
+  <h4>Poin bahasan</h4><p>Tegangan efektif jangkar menjadi V_t + E_b saat polaritas dibalik [S1]; potensi lonjakan arus mendekati dua kali arus starting langsung jika tanpa R_plug [S4]; kewajiban sakelar kecepatan nol (zero-speed switch) agar motor tidak berputar balik [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_plug = tahanan pembatas plugging (ohm); I_plug = arus pengereman awal (A); ZSS = zero-speed switch.</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_plug = (V_t + E_b) / (R_a + R_plug); pada saat kecepatan tepat nol (E_b = 0), arus masih V_t / (R_a + R_plug) sehingga catu harus diputus otomatis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, R_a = 0,5 ohm, E_b = 205 V pada 1.200 rpm akan direm secara plugging dengan arus maksimum 50 A. Maka total tahanan R_a + R_plug = (220 + 205)/50 = 8,5 ohm, sehingga R_plug = 8,0 ohm. Bandingkan bila tanpa R_plug: arus akan mencapai 425 / 0,5 = 850 A! Latihan: hitung arus saat kecepatan turun ke 0 rpm bila ZSS gagal memutus catu.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas mekanisme listrik; pemasangan mekanis ZSS pada poros motor dibahas pada standar instalasi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi metode pengereman Bab 11.A dengan opsi perlambatan paling agresif.</p>
+  <h4>Kesalahan umum</h4><p>Memakai resistor starter biasa untuk operasi plugging tanpa menghitung penjumlahan tegangan V_t + E_b.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model kompon</h3></summary>
-
+  <summary><h3>C. Pengereman regeneratif pada beban penurun dan sistem berenergi dua arah</h3></summary>
+  <p><strong>Catatan:</strong> Membahas pengembalian energi kinetik atau potensial beban ke rel daya listrik ketika E_b melebihi V_t.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian batas keabsahan uraian tentang kompon. Pada akhir subbab, pembaca sanggup membedakan kompon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang kompon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang kompon</li>
-    <li>Pokok kegagalan model kompon pada subbab ini</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompon sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompon diringkas oleh pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompon dari awal sampai akhir: rumusan soal, penerapan pakem motor shunt: kecepatan hampir konstan terhadap beban pada kompon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kompon. Ruang subbab sebelumnya ("Penerapan kompon pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan kompon pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompon sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kondisi batas terjadinya regenerasi serta besar daya listrik yang dikembalikan ke sumber.</p>
+  <h4>Poin bahasan</h4><p>Kondisi E_b di atas V_t yang membalik arah arus jangkar menjadi generator [S1]; aplikasi umum pada lift penurun beban, derek tambang, dan lokomotif turunan [S4]; kebutuhan sumber daya DC yang mampu menyerap arus balik [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>I_reg = arus regeneratif (A); P_reg = daya listrik yang dikembalikan ke sumber (W); V_t = tegangan rel daya (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_reg = (E_b - V_t) / R_a; P_reg = V_t × I_reg.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor penguatan terpisah 240 V, R_a = 0,4 ohm beroperasi pada beban penurun sehingga kecepatan naik dan E_b mencapai 252 V. Arus balik regeneratif I_reg = (252 - 240)/0,4 = 30 A, menghasilkan daya yang dikembalikan ke rel daya sebesar 240 × 30 = 7.200 W (sementara rugi tembaga jangkar 360 W). Latihan: hitung kecepatan di mana regenerasi mulai terjadi jika motor pada 1.200 rpm menghasilkan E_b = 228 V.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas topologi konverter AC-DC empat kuadran berbasis SCR/IGBT (di rumpun Penggerak Elektrik).</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung dengan sistem Ward-Leonard Bab 9.B.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba pengereman regeneratif pada penyearah dioda satu arah tanpa resistor pembuang (dynamic brake chopper).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait kompon</h3></summary>
-
+  <summary><h3>D. Pengereman dinamis pada motor DC seri dan polaritas belitan medan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat khusus agar motor DC seri mampu membangkitkan arus sendiri saat direm dinamis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian batas keabsahan uraian tentang kompon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait kompon dalam batas keabsahan uraian tentang kompon</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kompon, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kompon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kompon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang kompon yang memuat kompon: diketahui dan ditanyakan ditulis lebih dulu, pakem motor shunt: kecepatan hampir konstan terhadap beban diterapkan pada kompon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kompon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kompon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang kompon. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model kompon") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model kompon" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem torsi dan kecepatan berbanding terbalik pada kurva kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa polaritas belitan medan seri harus dibalik relatif terhadap jangkar saat peralihan ke resistor rem.</p>
+  <h4>Poin bahasan</h4><p>Kebutuhan membalik sambungan medan seri terhadap jangkar agar arus pengereman tidak mendemagnetisasi fluks residu [S1]; syarat tahanan total di bawah tahanan kritis (R_a + R_s + R_b kurang dari R_c) untuk self-excitation [S6]; penggunaan resistor silang pada motor traksi [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_c = tahanan kritis eksitasi sendiri (ohm); R_b = resistor pengereman seri (ohm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat self-excitation pengereman seri: arah arus di belitan medan tetap sama seperti saat mode motor, dan R_a + R_s + R_b wajib di bawah nilai tahanan kritis pada kecepatan bersangkutan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor seri pada 1.000 rpm memiliki tahanan kritis R_c = 6,5 ohm, sedangkan R_a + R_s = 0,7 ohm. Agar pengereman dinamis langsung aktif saat dialihkan ke resistor rem, nilai R_b harus dipilih di bawah 5,8 ohm (misal 3,3 ohm untuk memberikan torsi rem memadai). Latihan: jelaskan apa yang terjadi jika R_b dipasang 8,0 ohm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konfigurasi rem elektromagnetik mekanis sepatu/cakram tambahan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 11.A untuk kasus khusus motor seri.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan jangkar dan medan seri langsung ke resistor rem tanpa membalik sambungan salah satunya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam kompon</h3></summary>
-
+  <summary><h3>E. Energi kinetik rotor dan kalkulasi kapasitas termal resistor rem</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung energi total yang harus diserap resistor pengereman selama perlambatan hingga berhenti.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian batas keabsahan uraian tentang kompon. Pada akhir subbab, pembaca sanggup membedakan kompon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang kompon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam kompon dalam batas keabsahan uraian tentang kompon</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kompon sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (kompon) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang kompon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kompon diringkas oleh pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kompon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kompon dari awal sampai akhir: rumusan soal, penerapan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja pada kompon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kompon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kompon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kompon. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait kompon") dan subbab berikutnya ("Sintesis sementara mengenai kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait kompon" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai kompon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem kecepatan diatur lewat tahanan jangkar atau arus medan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kompon sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan energi kinetik rotor-beban dalam Joule serta daya puncak dan rata-rata pada resistor rem.</p>
+  <h4>Poin bahasan</h4><p>Hubungan energi kinetik rotasi dengan disipasi panas pada R_b [S1]; pembagian energi antara rugi internal R_a dan resistor eksternal R_b [S4]; pengaruh frekuensi siklus pengereman per jam terhadap pemanasan resistor [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>E_k = energi kinetik total (J); J = momen inersia gabungan (kg·m²); omega_0 = kecepatan sudut awal (rad/s); E_Rb = energi yang diserap resistor rem (J).</p>
+  <h4>Rumus &amp; prosedur</h4><p>E_k = 0,5 × J × omega_0^2; pada pengereman dinamis murni tanpa torsi beban, bagian energi yang diserap R_b adalah E_Rb = E_k × (R_b / (R_a + R_b)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Beban mesin dengan J = 4,0 kg·m² dihentikan dengan pengereman dinamis dari 1.200 rpm (125,7 rad/s). Energi kinetik total E_k = 0,5 × 4,0 × (125,7)^2 = 31.601 J. Bila R_a = 0,4 ohm dan R_b = 3,6 ohm, resistor R_b menyerap 31.601 × (3,6/4,0) = 28.441 J per pemberhentian. Jika pengereman terjadi 12 kali per jam, daya disipasi rata-rata = (28.441 × 12) / 3.600 = 94,8 W. Latihan: hitung energi panas yang diserap jika pengereman dilakukan dengan plugging.</p>
+  <h4>Batas Cakupan</h4><p>Pada plugging, energi yang dibuang jauh lebih besar (sekitar 3× E_k) karena ada tambahan energi dari sumber.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Bab 10.E (momen inersia) dengan spesifikasi komponen resistor pada Bab 7.E.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menggunakan energi kinetik E_k untuk menilai disipasi panas plugging padahal sumber ikut menyuplai energi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai kompon</h3></summary>
-
+  <summary><h3>F. Perbandingan waktu henti, keausan, dan pemilihan metode pengereman</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan panduan perbandingan tiga metode pengereman listrik terhadap karakteristik beban.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kompon secara tepat dalam rangkaian batas keabsahan uraian tentang kompon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kompon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai kompon dalam batas keabsahan uraian tentang kompon</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kompon dipahami mengikuti pakem kelompok Mesin Arus Searah — motor kompon menggabungkan sifat seri dan shunt. Pembaca dikenalkan pada kosakata pokoknya — kompon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang kompon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kompon bertumpu pada pakem kelompok ini: motor seri: torsi awal tinggi, berbahaya tanpa beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kompon dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang kompon diambil kasus yang memuat kompon, lalu kompon dikerjakan mengikuti pakem komutator dan sikat karbon menyearahkan secara mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kompon dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kompon harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang kompon. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam kompon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam kompon" sebagai bekal masuk; tanpa bekal itu, kompon kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang kompon untuk dipakai pada bab berikutnya, "Torque-speed curve". Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang kompon dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memilih metode pengereman paling sesuai berdasarkan target waktu henti, kebutuhan efisiensi energi, dan biaya perawatan.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan profil torsi-kecepatan pengereman dinamis, plugging, dan regeneratif [S1]; dampak termal dan beban komutasi pada masing-masing metode [S4]; studi aplikasi praktis pada lift, mesin cetak, dan derek industri [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>t_stop = waktu berhenti (detik); T_b = torsi rem (N·m); T_L = torsi beban penahan (N·m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>t_stop = (J × omega_0) / (T_b,avg + T_L).</p>
+  <h4>Contoh &amp; latihan</h4><p>Beban J = 2,0 kg·m², omega_0 = 100 rad/s memiliki torsi gesek/beban T_L = 10 N·m. Pengereman dinamis memberikan torsi rata-rata 40 N·m (t_stop = 200/50 = 4,0 detik), sedangkan plugging memberikan 90 N·m (t_stop = 200/100 = 2,0 detik). Latihan: susun tabel keputusan metode pengereman untuk konveyor botol kaca, lift barang, dan lokomotif tambang.</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan akhir di pabrik tetap mempertimbangkan rem parkir mekanis failsafe untuk kondisi daya padam total.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11; menyiapkan pemahaman aliran daya balik untuk operasi empat kuadran di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan pengereman listrik semata sebagai rem penahan posisi diam (holding brake) pada derek atau lift.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Torque-speed curve</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian torque-speed curve dan kedudukannya dalam bab ini; Mekanisme torque-speed curve langkah demi langkah; Bukti, data, dan contoh pendukung torque-speed curve; Sejarah singkat pemahaman tentang torque-speed curve. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan torque-speed curve sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Pembalikan Arah Putar dan Operasi Empat Kuadran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas aturan pembalikan arah putar motor DC, pemetaan operasi empat kuadran, interlock kontaktor aman, kekhususan motor kompon, serta perhitungan arus RMS siklus bolak-balik.</p>
   <details>
-  <summary><h3>A. Pengertian torque-speed curve dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Aturan pembalikan arah putar motor DC (medan vs jangkar)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pada prinsip fisis gaya Lorentz F = B I l untuk membalik arah torsi motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian torque-speed curve. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian torque-speed curve dalam torque-speed curve</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem komutator dan sikat karbon menyearahkan secara mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme torque-speed curve langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, torque-speed curve meletakkan bekal bagi seluruh rangkaian torque-speed curve. Ke depan, hasilnya diteruskan ke "Mekanisme torque-speed curve langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan torque-speed curve dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan terminal mana yang harus dibalik agar arah putar berubah tanpa merusak fungsi motor.</p>
+  <h4>Poin bahasan</h4><p>Aturan membalik polaritas jangkar ATAU medan (bukan keduanya sekaligus) [S1]; konsekuensi jika polaritas catu utama dibalik pada motor shunt atau seri (arah putar tetap sama) [S4]; keunggulan praktis membalik jangkar vs membalik medan [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>T = k Phi I_a; tanda negatif pada salah satu faktor (Phi atau I_a) membalik arah torsi elektromagnetik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pembalikan arah putar sah: (I_a → -I_a, Phi tetap) atau (Phi → -Phi, I_a tetap). Jika keduanya dibalik (-I_a dan -Phi), hasil kali torsi tetap positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Teknisi menukar kabel positif dan negatif utama pada kotak terminal motor DC shunt 220 V. Karena tegangan jangkar dan medan sama-sama berbalik, kedua arus berbalik serentak sehingga motor tetap berputar ke arah semula. Untuk membalik arah putar, cukup tukar kabel A1 dan A2 (jangkar). Latihan: jelaskan efek yang terjadi pada motor kompon kumulatif jika hanya kabel medan shunt yang dibalik.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada prinsip koneksi rangkaian daya; urutan interlock kontaktor dibahas pada Bab 12.C.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar operasional untuk pemetaan empat kuadran pada Bab 12.B.</p>
+  <h4>Kesalahan umum</h4><p>Menukar kabel suplai utama (+ dan -) lalu heran mengapa arah putar motor DC tidak berubah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme torque-speed curve langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konsep operasi empat kuadran pada bidang torsi-kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan hubungan antara arah putar (kecepatan omega) dan arah torsi (T) ke dalam empat kuadran operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian torque-speed curve. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme torque-speed curve langkah demi langkah dalam torque-speed curve</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — komutator dan sikat karbon menyearahkan secara mekanik. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: motor seri: torsi awal tinggi, berbahaya tanpa beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam torque-speed curve. Ruang subbab sebelumnya ("Pengertian torque-speed curve dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian torque-speed curve dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan torque-speed curve dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada torque-speed curve, kekeliruan khas pembaca adalah tertukar antara torque-speed curve dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi mode motoring dan mode generating/braking pada masing-masing kuadran I sampai IV.</p>
+  <h4>Poin bahasan</h4><p>Definisi Kuadran I (maju motoring), Kuadran II (maju pengereman/regenerasi), Kuadran III (mundur motoring), dan Kuadran IV (mundur pengereman/regenerasi) [S1]; hubungan tanda daya mekanis P = T × omega [S4]; contoh nyata perjalanan naik-turun lift atau kereta [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Q1, Q2, Q3, Q4 = kuadran operasi; omega = kecepatan sudut (+/-); T = torsi elektromagnetik (+/-); P = T × omega.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P = T × omega. Saat P positif (Q1 dan Q3) mesin bekerja sebagai motor; saat P negatif (Q2 dan Q4) mesin menyerap energi mekanis (pengereman regeneratif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah hoist mengangkat beban penuh ke atas (omega positif, T positif → Q1, motoring). Saat menurunkan beban penuh dengan kecepatan terkendali, gravitasi memutar poros searah turun (omega negatif) sementara motor menahan ke atas (T positif) sehingga beroperasi di Kuadran IV (P negatif, regeneratif). Latihan: tentukan kuadran saat hoist kosong bergerak turun dan saat mengerem ke atas.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skema rangkaian jembatan-H atau dual converter SCR empat kuadran secara detail.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 9 (kendali tegangan) dan Bab 11 (pengereman regeneratif).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap arah torsi selalu sama dengan arah kecepatan putar pada semua kondisi beban.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung torque-speed curve</h3></summary>
-
+  <summary><h3>C. Interlock kontaktor maju-mundur dan urutan pembalikan aman</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kebutuhan penguncian silang (interlock) listrik dan mekanis saat membalik arah putar motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam torque-speed curve</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung torque-speed curve pada subbab ini</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; dimensi hitung terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — motor kompon menggabungkan sifat seri dan shunt. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: kecepatan diatur lewat tahanan jangkar atau arus medan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem komutator dan sikat karbon menyearahkan secara mekanik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam torque-speed curve. Ruang subbab sebelumnya ("Mekanisme torque-speed curve langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme torque-speed curve langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan torque-speed curve dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun prosedur urutan pelepasan beban, pengereman, dan pembalikan polaritas agar tidak terjadi hubung singkat atau lonjakan torsi.</p>
+  <h4>Poin bahasan</h4><p>Bahaya hubung singkat antar-rel jika kontaktor maju (F) dan mundur (R) aktif bersamaan [S4]; penggunaan mechanical interlock dan normally-closed auxiliary contact [S5]; praktik jeda waktu (dead-time) sebelum pembalikan arah [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>F = kontaktor forward; R = kontaktor reverse; NC = normally closed; dead-time = jeda peralihan aman (s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat aman logika kontaktor: F_coil hanya boleh berenergi bila R_NC tertutup dan sensor kecepatan memastikan omega berada dalam ambang aman untuk pembalikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada derek overhead dengan motor DC 220 V, pembalikan langsung dari maju penuh ke mundur memicu tegangan jangkar efektif 2×220 = 440 V. Memasang jeda 2 detik pengereman dinamis hingga kecepatan turun di bawah 20% nominal memangkas arus transien lebih dari 60%. Latihan: identifikasi 2 titik kontak interlock minimum pada rangkaian kendali F-R.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan difokuskan pada prinsip proteksi rangkaian; diagram ladder PLC rinci berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 12.A dengan aspek keselamatan pensaklaran industri.</p>
+  <h4>Kesalahan umum</h4><p>Mengandalkan tombol tekan manual operator tanpa interlock listrik/mekanis pada kontaktor F-R.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang torque-speed curve</h3></summary>
-
+  <summary><h3>D. Pengaruh pembalikan medan vs pembalikan jangkar pada motor kompon</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kehati-hatian khusus ketika membalik arah putar motor DC kompon agar tidak berubah dari kumulatif menjadi diferensial.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian torque-speed curve. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang torque-speed curve dalam torque-speed curve</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: kecepatan diatur lewat tahanan jangkar atau arus medan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung torque-speed curve") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem komutator dan sikat karbon menyearahkan secara mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi polaritas relatif belitan seri dan shunt setelah perubahan sambungan terminal.</p>
+  <h4>Poin bahasan</h4><p>Risiko perubahan motor kompon kumulatif menjadi kompon diferensial jika hanya salah satu belitan medan yang dibalik [S1]; mengapa membalik rangkaian jangkar (bersama interpole/kutub bantu) menjadi standar industri [S4]; verifikasi arah medan dengan tes arus rendah [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>F1–F2 = terminal medan shunt; S1–S2 = terminal medan seri; A1–A2 = terminal jangkar; B1–B2 = terminal interpole.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pembalikan aman motor kompon: balik sambungan jangkar beserta kutub bantunya secara satu kesatuan, sementara pasangan F1–F2 dan S1–S2 dibiarkan tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat perawatan, teknisi menukar S1 dan S2 saja untuk membalik motor kompon. Akibatnya fluks seri melawan fluks shunt (kompon diferensial), sehingga saat dibebani kecepatan bukannya turun malah melonjak tak terkendali! Latihan: tuliskan pasangan terminal yang tepat untuk membalik putaran motor kompon kumulatif dengan aman.</p>
+  <h4>Batas Cakupan</h4><p>Pengaturan posisi fisik sikat pada komutator untuk motor reversibel dibahas lebih dalam di Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan pemahaman Bab 4 (motor kompon) pada kasus pembalikan arah.</p>
+  <h4>Kesalahan umum</h4><p>Membalik hanya salah satu belitan medan pada motor kompon atau memisahkan koneksi interpole dari jangkar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan torque-speed curve</h3></summary>
-
+  <summary><h3>E. Transien arus dan pertimbangan torsi puncak pada aplikasi bolak-balik</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi stres listrik dan mekanis pada motor yang sering melakukan start-stop-reverse (duty cycle S4/S5).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian torque-speed curve. Pada akhir subbab, pembaca sanggup membedakan torque-speed curve dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam torque-speed curve.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan torque-speed curve dalam torque-speed curve</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor kompon menggabungkan sifat seri dan shunt pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam torque-speed curve. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang torque-speed curve") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem kecepatan diatur lewat tahanan jangkar atau arus medan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada torque-speed curve rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam torque-speed curve. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motor shunt: kecepatan hampir konstan terhadap beban, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung arus efektif RMS siklus bolak-balik untuk memverifikasi apakah motor mengalami pemanasan berlebih.</p>
+  <h4>Poin bahasan</h4><p>Karakteristik siklus kerja intermiten dengan pengereman listrik dan pembalikan arah (S5) menurut IEC 60034-1 [S3]; kenaikan rugi tembaga akibat lonjakan arus saat akselerasi dan pengereman [S1]; konsekuensi keausan mekanis kopling dan sikat [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>S5 = siklus kerja periodik intermiten dengan pengereman listrik; I_rms = arus RMS siklus (A); t_i = durasi tiap segmen siklus (s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_rms = sqrt( sum(I_i^2 × t_i) / sum(t_i) ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC meja mesin bekerja berulang setiap 30 detik: akselerasi 45 A selama 3 s, jalan stabil 20 A selama 10 s, rem/balik 40 A selama 2 s, lalu diam 15 s. Nilai I_rms = sqrt((45^2×3 + 20^2×10 + 40^2×2 + 0)/30) = sqrt((6.075+4.000+3.200)/30) = sqrt(442,5) = 21,0 A. Karena melebihi 20 A nominal, perlu verifikasi kenaikan suhu. Latihan: hitung I_rms jika waktu diam dipangkas menjadi 5 detik.</p>
+  <h4>Batas Cakupan</h4><p>Rumus mengasumsikan pendinginan sama rata sepanjang siklus; untuk motor IC411 diperlukan koreksi waktu diam.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 12; mengantar ke analisis profil beban mekanis pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor hanya berdasarkan arus kerja stabil (20 A) tanpa menghitung I_rms akselerasi dan pengereman.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam torque-speed curve</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian torque-speed curve. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil torque-speed curve dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam torque-speed curve dalam torque-speed curve</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem torsi dan kecepatan berbanding terbalik pada kurva kerja diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam torque-speed curve. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal torque-speed curve untuk dipakai pada bab berikutnya, "Motor seri (kecepatan tinggi, torsi awal besar)". Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem komutator dan sikat karbon menyearahkan secara mekanik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Motor seri (kecepatan tinggi, torsi awal besar)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar); Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata; Batas keabsahan dan kegagalan model motor seri (kecepatan tinggi, torsi awal besar). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan motor seri (kecepatan tinggi, torsi awal besar) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Kurva Torsi-Kecepatan untuk Berbagai Profil Beban Mekanis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas klasifikasi beban mekanis, penentuan titik kerja stabil, pencocokan tipe motor DC terhadap beban, sinergi roda gila, serta margin torsi breakaway.</p>
   <details>
-  <summary><h3>A. Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Klasifikasi beban mekanis: torsi konstan, linier, kuadratik, dan daya konstan</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali empat pola hubungan torsi beban T_L terhadap kecepatan sudut omega di industri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian motor seri (kecepatan tinggi, torsi awal besar). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor seri (kecepatan tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian motor seri (kecepatan tinggi dalam motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (motor seri (kecepatan tinggi; torsi awal besar)) diurai lebih dulu, sebab kekeliruan pada motor seri (kecepatan tinggi, torsi awal besar) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem motor kompon menggabungkan sifat seri dan shunt pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini motor seri (kecepatan tinggi, torsi awal besar) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor seri (kecepatan tinggi, torsi awal besar) meletakkan bekal bagi seluruh rangkaian motor seri (kecepatan tinggi, torsi awal besar). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor shunt: kecepatan hampir konstan terhadap beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengklasifikasikan peralatan industri nyata ke dalam kurva beban mekanis yang tepat dan memformulasikan persamaannya.</p>
+  <h4>Poin bahasan</h4><p>Karakteristik beban torsi konstan (konveyor, hoist, kompresor piston), torsi linier (rol gesek/calender), torsi kuadratik (pompa sentrifugal, kipas/blower), dan daya konstan (penggulung/winder, bubut) [S1]; pentingnya memetakan T_L(omega) sebelum memilih jenis motor DC [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_L = torsi beban (N·m); omega = kecepatan sudut (rad/s); k_L = konstanta beban; p = eksponen kecepatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumus umum: T_L = T_0 + k_L × omega^p, dengan p = 0 (torsi konstan), p = 1 (linier), p = 2 (kuadratik), dan p = -1 (daya konstan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kipas sentrifugal membutuhkan torsi 40 N·m pada kecepatan 1.000 rpm (daya ≈ 4,19 kW). Karena beban bersifat kuadratik (p = 2), saat kecepatan diturunkan ke 500 rpm (setengahnya), torsi yang dibutuhkan turun menjadi 40 × (0,5)^2 = 10 N·m dan daya turun menjadi 0,52 kW (1/8 daya awal!). Latihan: hitung torsi dan daya jika kecepatan kipas dinaikkan menjadi 1.200 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada model torsi tunak beban; dinamika getaran torsi elastis berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan seluruh kurva torsi-kecepatan motor (Bab 3–5) dengan beban dunia nyata.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan beban pompa sentrifugal membutuhkan daya linier terhadap kecepatan padahal proporsional pangkat tiga.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>B. Penentuan titik kerja stabil dan perpotongan kurva motor-beban</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis keseimbangan torsi elektromagnetik motor T_m dengan torsi beban T_L serta uji kestabilan titik potong.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian motor seri (kecepatan tinggi, torsi awal besar). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor seri (kecepatan tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung motor seri (kecepatan tinggi pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor seri (kecepatan tinggi, torsi awal besar), dibaca persis dalam pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam motor seri (kecepatan tinggi, torsi awal besar). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor seri (kecepatan tinggi, torsi awal besar).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang motor seri (kecepatan tinggi, torsi awal besar) yang memuat motor seri (kecepatan tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem motor shunt: kecepatan hampir konstan terhadap beban diterapkan pada motor seri (kecepatan tinggi, torsi awal besar) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor seri (kecepatan tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor kompon menggabungkan sifat seri dan shunt dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kecepatan kerja tunak dan menguji kestabilan lokal titik operasi dari kemiringan kedua kurva.</p>
+  <h4>Poin bahasan</h4><p>Syarat kesetimbangan tunak T_m = T_L [S1]; kriteria kestabilan dinamis dT_L/d(omega) lebih besar dari dT_m/d(omega) [S6]; analisis dua titik potong atau gangguan torsi sesaat [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_m = torsi motor (N·m); T_L = torsi beban (N·m); omega_eq = kecepatan setimbang (rad/s).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kesetimbangan: T_m(omega_eq) = T_L(omega_eq). Syarat stabil terhadap gangguan kecil: dT_L/d(omega) - dT_m/d(omega) positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC memiliki kurva T_m = 200 - 1,2 omega (N·m) dan memutar beban pompa T_L = 0,01 omega^2 (N·m). Titik kerja: 0,01 omega^2 + 1,2 omega - 200 = 0 → omega_eq = (-1,2 + sqrt(1,44 + 8)) / 0,02 = 93,6 rad/s (894 rpm). Uji kestabilan: dT_L/d(omega) = +1,872 sedangkan dT_m/d(omega) = -1,2, selisihnya +3,072 (stabil). Latihan: hitung torsi kerja pada titik setimbang tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Analisis berlaku pada kondisi kestabilan statis/lambat dengan mengabaikan efek transien listrik cepat.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan matematika kurva kecepatan dari Bab 5 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan uji kemiringan stabilitas saat menganalisis motor kompon diferensial pada beban berat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pencocokan motor DC seri, shunt, dan kompon terhadap profil beban</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan pasangan ideal antara jenis eksitasi motor DC dan kebutuhan karakteristik mekanis mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian motor seri (kecepatan tinggi, torsi awal besar). Pada akhir subbab, pembaca sanggup membedakan motor seri (kecepatan tinggi dari torsi awal besar) dan memilih pendekatan yang tepat untuk masing-masing di dalam motor seri (kecepatan tinggi, torsi awal besar).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan motor seri (kecepatan tinggi dalam motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada motor seri (kecepatan tinggi, torsi awal besar), kekeliruan khas pembaca adalah tertukar antara motor seri (kecepatan tinggi dan torsi awal besar), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih tipe motor DC paling tepat berdasarkan torsi start, toleransi penurunan kecepatan, dan risiko beban ringan.</p>
+  <h4>Poin bahasan</h4><p>Motor seri untuk traksi, derek, dan starter mesin (torsi start sangat tinggi, beban tak pernah lepas) [S1]; motor shunt untuk bubut, bor, dan mesin cetak (kecepatan hampir tetap) [S4]; motor kompon kumulatif untuk press, shear, dan konveyor berat (kombinasi torsi start kuat dan batas kecepatan aman) [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_st = torsi starting; T_rated = torsi nominal; SR% = regulasi kecepatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemilihan berbasis indeks kinerja: rasio T_st/T_rated, toleransi SR%, serta keberadaan kondisi beban nol (no-load).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah mesin press pelat baja memerlukan torsi kejut tinggi saat pukulan tetapi tetap memakai roda gila dan sesekali berputar tanpa benda kerja. Motor seri berisiko runaway saat idle, motor shunt kurang kuat torsi puncaknya, sehingga motor kompon kumulatif menjadi pilihan terbaik. Latihan: tentukan jenis motor DC yang paling cocok untuk elevator, kipas terowongan, dan lokomotif tambang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas motor magnet permanen brushless (BLDC) atau motor induksi AC.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan pengetahuan komparatif Bab 3, Bab 4, dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Memasang motor DC seri dengan penggerak sabuk (belt drive) pada beban berisiko sabuk putus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>D. Analisis torsi beban dengan roda gila (flywheel) untuk beban impak</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung bagaimana energi roda gila meredam lonjakan arus motor pada beban pukulan periodik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian motor seri (kecepatan tinggi, torsi awal besar). Pada akhir subbab, pembaca sanggup membedakan motor seri (kecepatan tinggi dari torsi awal besar) dan memilih pendekatan yang tepat untuk masing-masing di dalam motor seri (kecepatan tinggi, torsi awal besar).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok kegagalan model motor seri (kecepatan tinggi pada subbab ini</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor seri (kecepatan tinggi, torsi awal besar), dibaca persis dalam pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam motor seri (kecepatan tinggi, torsi awal besar). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor seri (kecepatan tinggi, torsi awal besar).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang motor seri (kecepatan tinggi, torsi awal besar) yang memuat motor seri (kecepatan tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem motor shunt: kecepatan hampir konstan terhadap beban diterapkan pada motor seri (kecepatan tinggi, torsi awal besar) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor seri (kecepatan tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem torsi dan kecepatan berbanding terbalik pada kurva kerja dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan peran penurunan kecepatan (speed droop) motor kompon kumulatif agar roda gila dapat melepas energi kinetiknya.</p>
+  <h4>Poin bahasan</h4><p>Sinergi motor kompon kumulatif dan roda gila pada mesin punch/press [S1]; pelepasan energi kinetik saat kecepatan turun 10%–20% [S6]; pengurangan ukuran daya nominal motor dibanding beban puncak sesaat [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>Delta E_f = energi dilepas roda gila (J); J_f = momen inersia roda gila (kg·m²); s = slip/penurunan kecepatan relatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Delta E_f = 0,5 × J_f × (omega_1^2 - omega_2^2) ≈ J_f × omega_avg^2 × s.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda gila J_f = 15 kg·m² berputar pada 600 rpm (62,8 rad/s). Saat beban impak terjadi, kecepatan turun 10% menjadi 540 rpm (56,5 rad/s). Energi yang dilepas roda gila = 0,5 × 15 × (62,8^2 - 56,5^2) = 7,5 × (3.944 - 3.192) = 5.640 J dalam 0,5 detik, setara daya puncak tambahan 11,3 kW yang tidak perlu dipasok motor! Latihan: hitung energi lepas jika penurunan kecepatan hanya 5%.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi perubahan kecepatan berlangsung tanpa slip sabuk berlebih.</p>
+  <h4>Keterkaitan</h4><p>Memperlihatkan alasan praktis di balik regulasi kecepatan motor kompon yang lebih besar dari shunt.</p>
+  <h4>Kesalahan umum</h4><p>Memasang motor shunt yang terlalu kaku dengan roda gila sehingga motor menyerap seluruh torsi impak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>E. Evaluasi torsi start minimum, beban gesek statis (breakaway), dan faktor layanan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan torsi start motor melebihi torsi gesek diam (stiction) beban dalam kondisi terburuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian motor seri (kecepatan tinggi, torsi awal besar). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor seri (kecepatan tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai motor seri (kecepatan tinggi dalam motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor seri (kecepatan tinggi, torsi awal besar), dibaca persis dalam pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor seri (kecepatan tinggi, torsi awal besar).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang motor seri (kecepatan tinggi, torsi awal besar) yang memuat motor seri (kecepatan tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem motor kompon menggabungkan sifat seri dan shunt diterapkan pada motor seri (kecepatan tinggi, torsi awal besar) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor seri (kecepatan tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini motor seri (kecepatan tinggi, torsi awal besar) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model motor seri (kecepatan tinggi, torsi awal besar)") dan subbab berikutnya ("Pertanyaan terbuka terkait motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor shunt: kecepatan hampir konstan terhadap beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor seri (kecepatan tinggi, torsi awal besar) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (torsi dan kecepatan berbanding terbalik pada kurva kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung margin torsi start dan faktor layanan (service factor) yang aman pada suhu rendah atau beban awal penuh.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan torsi gesek statis (breakaway torque) dan torsi jalan kontinu [S4]; pengaruh suhu pelumas dingin terhadap kenaikan torsi awal [S5]; definisi dan penerapan Service Factor menurut praktik industri & IEC 60034-1 [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_brk = torsi breakaway beban (N·m); SF = service factor; k_m = margin torsi start (T_st / T_brk).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat aman start: T_st ≥ 1,25 × T_brk (margin minimum 25% di atas beban gesek statis maksimum).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah konveyor pasir berbeban penuh membutuhkan torsi jalan 110 N·m dan torsi breakaway saat pelumas dingin sebesar 190 N·m. Dengan margin minimum 1,25×, torsi start motor minimal harus 237,5 N·m (sekitar 2,16× torsi jalan nominal). Latihan: nilai apakah motor shunt dengan T_st = 1,8× T_rated memadai atau perlu motor kompon kumulatif.</p>
+  <h4>Batas Cakupan</h4><p>Nilai koefisien gesek spesifik komponen mekanis merujuk ke bidang Teknik Mesin.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengantar ke evaluasi rugi-rugi serta efisiensi Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan torsi breakaway saat mesin distart ulang setelah berhenti lama dalam kondisi berbeban penuh.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pertanyaan terbuka terkait motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian motor seri (kecepatan tinggi, torsi awal besar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait motor seri (kecepatan tinggi dalam motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem motor shunt: kecepatan hampir konstan terhadap beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini motor seri (kecepatan tinggi, torsi awal besar) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai motor seri (kecepatan tinggi, torsi awal besar)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor kompon menggabungkan sifat seri dan shunt; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian motor seri (kecepatan tinggi, torsi awal besar). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor seri (kecepatan tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi dalam motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor shunt: kecepatan hampir konstan terhadap beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal motor seri (kecepatan tinggi, torsi awal besar) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada torque-speed curve". Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor kompon menggabungkan sifat seri dan shunt; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada motor seri (kecepatan tinggi, torsi awal besar), kekeliruan khas pembaca adalah tertukar antara motor seri (kecepatan tinggi dan torsi awal besar), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Parameter penentu dan sensitivitasnya pada torque-speed curve</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian torque-speed curve dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar torque-speed curve; Bukti, data, dan contoh pendukung torque-speed curve; Teknik pengukuran yang terkait dengan torque-speed curve. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada torque-speed curve sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Rugi-Rugi, Efisiensi, dan Pemanasan Motor DC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas rincian rugi-rugi motor DC, syarat efisiensi maksimum, koreksi tahanan terhadap suhu, kelas isolasi termal IEC 60034-1, serta neraca aliran daya lengkap.</p>
   <details>
-  <summary><h3>A. Pengertian torque-speed curve dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Klasifikasi lengkap rugi-rugi pada motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan seluruh sumber kehilangan daya listrik menjadi panas di dalam motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada torque-speed curve. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian torque-speed curve dalam parameter penentu dan sensitivitasnya pada torque-speed curve</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor kompon menggabungkan sifat seri dan shunt. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada torque-speed curve, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: komutator dan sikat karbon menyearahkan secara mekanik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem motor shunt: kecepatan hampir konstan terhadap beban diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada torque-speed curve dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, torque-speed curve meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada torque-speed curve. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor seri: torsi awal tinggi, berbahaya tanpa beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan rugi tetap (constant losses) dan rugi variabel (variable losses) serta menghitung besar masing-masing komponen.</p>
+  <h4>Poin bahasan</h4><p>Rugi tembaga jangkar dan medan (I^2 R), rugi kontak sikat (V_b × I_a), rugi inti besi (histeresis & arus eddy), rugi mekanis (gesekan & angin/windage), serta rugi beban liar (stray load loss) [S1]; pengelompokan sesuai standar uji IEEE Std 113-1985 [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_cu = rugi tembaga (W); P_b = rugi sikat (W); P_c = rugi rotasi/inti & mekanis (W); P_stray = rugi beban liar (W).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_loss = P_c + I_a^2 R_a + V_b I_a + I_f^2 R_f + P_stray.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, I_a = 40 A, I_f = 1,5 A, R_a = 0,35 ohm, V_b = 2 V total, rugi rotasi P_c = 380 W, stray loss 1% daya output (≈ 75 W). Maka rugi jangkar = 560 W, rugi sikat = 80 W, rugi medan = 330 W, sehingga total rugi = 1.425 W. Latihan: kelompokkan rugi-rugi di atas menjadi rugi tetap dan rugi variabel.</p>
+  <h4>Batas Cakupan</h4><p>Koefisien kerugian besi spesifik material baja silikon tidak diturunkan dari persamaan Maxwell di sini.</p>
+  <h4>Keterkaitan</h4><p>Dasar untuk analisis efisiensi maksimum (Bab 14.B) dan koreksi suhu (Bab 14.C).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan rugi jatuh tegangan sikat (biasanya 2 V untuk pasangan sikat karbon) pada motor bertegangan rendah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar torque-speed curve</h3></summary>
-
+  <summary><h3>B. Kondisi efisiensi maksimum dan kurva efisiensi terhadap beban</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan syarat matematis tercapainya efisiensi puncak pada motor DC shunt atau penguatan terpisah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada torque-speed curve. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada torque-speed curve</li>
-    <li>Pokok hubungan dasar torque-speed curve pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti torque-speed curve sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — torque-speed curve — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada torque-speed curve, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur torque-speed curve diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi torque-speed curve pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus torque-speed curve dari awal sampai akhir: rumusan soal, penerapan pakem motor kompon menggabungkan sifat seri dan shunt pada torque-speed curve, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data torque-speed curve yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang torque-speed curve dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada torque-speed curve. Ruang subbab sebelumnya ("Pengertian torque-speed curve dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian torque-speed curve dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem komutator dan sikat karbon menyearahkan secara mekanik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil torque-speed curve sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada torque-speed curve rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada torque-speed curve. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung arus jangkar dan daya keluaran pada saat efisiensi motor mencapai nilai maksimum.</p>
+  <h4>Poin bahasan</h4><p>Bukti sederhana turunan d(eta)/d(I_a) = 0 yang menghasilkan kondisi rugi variabel sama dengan rugi tetap [S1]; karakteristik efisiensi yang relatif datar di kisaran 70%–100% beban nominal [S4]; pengaruh rugi besi tinggi pada beban ringan [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_const = total rugi tetap (W); I_a,opt = arus jangkar pada efisiensi maksimum (A); eta_max = efisiensi puncak (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_a^2 R_a = P_const → I_a,opt = sqrt(P_const / R_a).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 240 V memiliki R_a = 0,4 ohm dan total rugi tetap (rugi medan + inti + gesek) P_const = 640 W. Efisiensi maksimum tercapai pada I_a,opt = sqrt(640 / 0,4) = 40 A. Dengan rugi total 1.280 W dan daya masukan 240 × 40 + P_f (asumsi P_f = 240 W di dalam P_const), daya keluaran ≈ 8.560 W dan efisiensi ≈ 87,0%. Latihan: hitung efisiensi saat I_a = 20 A dan 60 A.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan mengasumsikan penurunan tegangan terminal dan rugi sikat diabaikan dalam turunan sederhana.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 14.A dengan praktik pemilihan daya motor agar bekerja di area efisiensi puncak.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor berukuran terlalu besar (oversizing) sehingga selalu berjalan pada beban 25% di area efisiensi buruk.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung torque-speed curve</h3></summary>
-
+  <summary><h3>C. Koreksi tahanan belitan terhadap temperatur operasi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung peningkatan tahanan jangkar dan medan tembaga ketika motor mencapai suhu kerja tunak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada torque-speed curve</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung torque-speed curve pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: torsi dan kecepatan berbanding terbalik pada kurva kerja. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem motor kompon menggabungkan sifat seri dan shunt diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada torque-speed curve. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar torque-speed curve") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor shunt: kecepatan hampir konstan terhadap beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengonversi nilai tahanan dingin dari pengukuran uji menjadi tahanan panas pada suhu referensi isolasi.</p>
+  <h4>Poin bahasan</h4><p>Konstanta suhu tembaga 234,5 °C [S1]; pengaruh kenaikan suhu terhadap meningkatnya rugi tembaga dan turunnya sedikit kecepatan motor shunt [S2]; suhu referensi perhitungan efisiensi sesuai IEC 60034-1 [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_1, R_2 = tahanan pada suhu T_1 dan T_2 (ohm); T_k = konstanta suhu (234,5 °C untuk tembaga).</p>
+  <h4>Rumus &amp; prosedur</h4><p>R_2 = R_1 × (234,5 + T_2) / (234,5 + T_1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Tahanan jangkar tembaga terukur dingin 0,32 ohm pada T_1 = 25 °C. Saat beroperasi panas di kelas B (T_2 = 75 °C), tahanan meningkat menjadi R_2 = 0,32 × (309,5 / 259,5) = 0,382 ohm (+19,3%). Jika arus jangkar 50 A, rugi tembaga naik dari 800 W menjadi 954 W. Latihan: hitung kenaikan tegangan jatuh I_a R_a akibat pemanasan tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menggunakan konstanta tembaga murni; aluminium memiliki konstanta berbeda (225 °C).</p>
+  <h4>Keterkaitan</h4><p>Menjadi prasyarat bagi uji kenaikan suhu di Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai ohmmeter ruang dingin langsung untuk perhitungan rugi tembaga beban penuh panas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan torque-speed curve</h3></summary>
-
+  <summary><h3>D. Kelas isolasi termal dan batas kenaikan suhu IEC 60034-1</h3></summary>
+  <p><strong>Catatan:</strong> Memahami sistem klasifikasi isolasi listrik (Kelas B, F, H) dan kaitannya dengan umur belitan motor.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada torque-speed curve. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai torque-speed curve — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan torque-speed curve dalam parameter penentu dan sensitivitasnya pada torque-speed curve</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: torque-speed curve dipahami mengikuti pakem kelompok Mesin Arus Searah — kecepatan diatur lewat tahanan jangkar atau arus medan. Unsur istilah yang menyusunnya (torque-speed curve) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada torque-speed curve umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada torque-speed curve bertumpu pada pakem kelompok ini: motor shunt: kecepatan hampir konstan terhadap beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal torque-speed curve dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada torque-speed curve diambil kasus yang memuat torque-speed curve, lalu torque-speed curve dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data torque-speed curve dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga torque-speed curve harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada torque-speed curve. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung torque-speed curve") dan subbab berikutnya ("Sintesis sementara mengenai torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai torque-speed curve", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada torque-speed curve dengan pakem komutator dan sikat karbon menyearahkan secara mekanik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada torque-speed curve, kekeliruan khas pembaca adalah tertukar antara torque-speed curve dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas suhu maksimum titik terpanas (hot-spot) serta margin suhu aman untuk operasi kontinu.</p>
+  <h4>Poin bahasan</h4><p>Batas temperatur kelas A (105 °C), B (130 °C), F (155 °C), dan H (180 °C) berdasarkan IEC 60034-1 [S3]; konsep suhu ambien standar 40 °C dan batas kenaikan suhu (temperature rise) [S5]; aturan Arrhenius tentang penurunan umur isolasi tiap kenaikan 10 °C [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_amb = suhu lingkungan acuan (40 °C); Delta T = kenaikan suhu izin (K); T_hs = suhu hot-spot (°C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>T_max = T_amb + Delta T_izin + margin hot-spot (umumnya 5–15 K tergantung kelas isolasi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC berisolasi Kelas F dioperasikan di ruang mesin bersuhu ambien 50 °C (10 K di atas standar 40 °C). Agar tidak melewati batas 155 °C, kenaikan suhu maksimum belitan harus diturunkan dari 105 K menjadi 95 K, yang menuntut derating arus beban. Latihan: jelaskan efek mengoperasikan motor kelas B terus-menerus pada suhu 140 °C.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kimia polimer resin vernis isolasi.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan erat dengan derating pendinginan kecepatan rendah pada Bab 9.D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap motor kelas F selalu aman dioperasikan pada suhu lingkungan 60 °C tanpa derating daya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai torque-speed curve</h3></summary>
-
+  <summary><h3>E. Aliran daya (Sankey diagram) dan audit efisiensi energi motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun neraca daya lengkap dari terminal listrik masuk hingga poros mekanis keluar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan torque-speed curve secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada torque-speed curve. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok torque-speed curve tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai torque-speed curve dalam parameter penentu dan sensitivitasnya pada torque-speed curve</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah torque-speed curve, dibaca persis dalam pakem kelompok Mesin Arus Searah: torsi dan kecepatan berbanding terbalik pada kurva kerja. Istilah penyusunnya — torque-speed curve — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada torque-speed curve. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kecepatan diatur lewat tahanan jangkar atau arus medan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks torque-speed curve.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada torque-speed curve, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada torque-speed curve yang memuat torque-speed curve: diketahui dan ditanyakan ditulis lebih dulu, pakem motor seri: torsi awal tinggi, berbahaya tanpa beban diterapkan pada torque-speed curve baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada torque-speed curve diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada torque-speed curve, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada torque-speed curve. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan torque-speed curve") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan torque-speed curve" sebagai bekal masuk; tanpa bekal itu, torque-speed curve kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada torque-speed curve untuk dipakai pada bab berikutnya, "Studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata". Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor kompon menggabungkan sifat seri dan shunt dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghitung efisiensi menyeluruh dan mengidentifikasi komponen rugi terbesar yang paling ekonomis untuk diperbaiki.</p>
+  <h4>Poin bahasan</h4><p>Penelusuran tahap demi tahap daya masuk P_in, daya elektromagnetik (air-gap power) P_em, hingga daya poros P_out [S1]; peran audit beban pada penghematan energi industri [S4]; perbandingan efisiensi motor DC kecil vs besar [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_in = V_t × I_L (W); P_em = E_b × I_a (W); P_out = T_out × omega (W); eta = (P_out / P_in) × 100%.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_out = P_em - P_rot; eta = P_out / (V_t × (I_a + I_f)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V menarik arus saluran 46 A (I_f = 1,5 A, I_a = 44,5 A). P_in = 10.120 W. Rugi medan 330 W, rugi tembaga jangkar (R_a = 0,35 ohm) 693 W, rugi sikat (2 V) 89 W → P_em = 9.008 W. Jika rugi rotasi (inti + gesek) = 420 W dan stray loss = 86 W, maka P_out = 8.502 W dan efisiensi eta = 84,0%. Latihan: hitung efisiensi bila beban naik sehingga I_a = 60 A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup audit tarif listrik atau faktor daya penyearah AC di sisi hulu.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14; menjadi dasar pengujian efisiensi pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan daya elektromagnetik E_b I_a dengan daya mekanis keluaran poros tanpa mengurangkan rugi rotasi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini; Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah; Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar); Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Komutasi, Reaksi Jangkar, dan Kutub Bantu pada Motor DC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pergeseran sumbu netral pada motor DC, fungsi kutub bantu dan belitan kompensasi, dampak pemburukan komutasi terhadap performa, serta batas pelemahan fluks terhadap stabilitas.</p>
   <details>
-  <summary><h3>A. Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mekanisme reaksi jangkar pada motor DC dan arah pergeseran sumbu netral</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perbedaan arah pergeseran magnetic neutral axis (MNA) pada motor DC dibandingkan generator DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan motor seri (kecepatan tinggi dari torsi awal besar) dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian motor seri (kecepatan tinggi dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (motor seri (kecepatan tinggi; torsi awal besar)) diurai lebih dulu, sebab kekeliruan pada studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem motor shunt: kecepatan hampir konstan terhadap beban pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Ruang subbab berikutnya ("Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor seri (kecepatan tinggi, torsi awal besar) meletakkan bekal bagi seluruh rangkaian studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi arah pergeseran MNA pada motor DC serta efek melemahnya fluks bersih akibat kejenuhan ujung kutub.</p>
+  <h4>Poin bahasan</h4><p>Distorsi fluks utama oleh MMF jangkar (cross-magnetizing effect) [S1]; pergeseran sumbu netral magnetik berlawanan arah putaran pada motor DC (berkebalikan dari generator) [S4]; efek demagnetisasi akibat kejenuhan ujung kutub (trailing/leading pole tip) [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>MNA = magnetic neutral axis; GNA = geometrical neutral axis; F_a = MMF jangkar (A-turn/kutub).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada motor DC, MMF jangkar memperkuat ujung kutub masuk (leading tip) dan melemahkan ujung kutub keluar (trailing tip), menggeser MNA berlawanan arah putaran rotor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 4-kutub memiliki arus konduktor jangkar yang menghasilkan MMF 1.200 A-turn per kutub sedangkan MMF medan shunt 3.000 A-turn. Saat beban naik dari nol ke beban penuh, distorsi cross-magnetizing membuat MNA bergeser sekitar 8° listrik berlawanan arah putaran. Jika sikat tetap di GNA, timbul percikan akibat induksi tegangan sisa. Latihan: bandingkan arah pergeseran MNA pada motor versus generator DC.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas pengaruh elektromagnetik reaksi jangkar terhadap karakteristik kecepatan; geometri komutator dibahas di Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan penurunan kecepatan motor shunt Bab 2 dengan fenomena fisik pelemahan fluks.</p>
+  <h4>Kesalahan umum</h4><p>Menggeser sikat searah putaran motor DC mengikuti aturan generator sehingga percikan justru memburuk.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Peran kutub bantu (interpoles / commutating poles) pada motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan bagaimana kutub bantu menetralkan tegangan reaktansi selama pembalikan arus di bawah sikat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor seri (kecepatan tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor seri (kecepatan tinggi dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata</li>
-    <li>Pokok torsi awal besar) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah motor seri (kecepatan tinggi, torsi awal besar), dibaca persis dalam pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks motor seri (kecepatan tinggi, torsi awal besar).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata yang memuat motor seri (kecepatan tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem torsi dan kecepatan berbanding terbalik pada kurva kerja diterapkan pada motor seri (kecepatan tinggi, torsi awal besar) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada motor seri (kecepatan tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada motor seri (kecepatan tinggi, torsi awal besar), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian motor seri (kecepatan tinggi, torsi awal besar) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor shunt: kecepatan hampir konstan terhadap beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada motor seri (kecepatan tinggi, torsi awal besar) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motor kompon menggabungkan sifat seri dan shunt); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan aturan polaritas kutub bantu pada motor DC agar selalu menghasilkan komutasi bebas bunga api pada seluruh beban.</p>
+  <h4>Poin bahasan</h4><p>Pemasangan interpole di antara kutub utama yang terhubung seri dengan jangkar [S1]; aturan polaritas interpole motor DC (sama dengan polaritas kutub utama di belakang arah putar) [S4]; keuntungan otomatis menyesuaikan kompensasi saat arus beban berubah [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>L_c = induktansi kumparan jangkar yang mengalami komutasi (H); t_c = waktu komutasi (s); E_r = tegangan reaktansi (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p>E_r = L_c × (2 I_c / t_c). Agar komutasi bersih, MMF interpole wajib menetralkan MMF jangkar dan membangkitkan GGL lawan sebesar E_r.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kumparan jangkar motor DC membawa arus jalur paralel I_c = 15 A dengan induktansi efektif L_c = 0,25 mH. Jika waktu komutasi di bawah sikat adalah t_c = 1,2 ms, tegangan reaktansi mencapai E_r = 0,00025 × (30 / 0,0012) = 6,25 V. Tanpa kutub bantu, tegangan ini akan memicu busur api kontinu di tepi sikat. Latihan: tentukan polaritas kutub bantu untuk motor DC berputar searah jarum jam jika kutub atas adalah Utara.</p>
+  <h4>Batas Cakupan</h4><p>Pemeliharaan permukaan sikat dan penyetelan mekanis dudukan sikat berada di Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan solusi perangkat keras terhadap gejala Bab 15.A.</p>
+  <h4>Kesalahan umum</h4><p>Memasang polaritas interpole terbalik setelah penggantian kabel sehingga komutator memercik hebat saat beban naik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>C. Belitan kompensasi (compensating windings) pada motor beban berat</h3></summary>
+  <p><strong>Catatan:</strong> Memahami fungsi belitan kompensasi yang ditanam pada sepatu kutub untuk meredam flashover tegangan tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok motor seri (kecepatan tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung motor seri (kecepatan tinggi pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor shunt: kecepatan hampir konstan terhadap beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah") dan subbab berikutnya ("Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung jumlah lilitan belitan kompensasi per kutub berdasarkan perbandingan lebar sepatu kutub terhadap kisar kutub.</p>
+  <h4>Poin bahasan</h4><p>Fungsi compensating winding menghilangkan distorsi fluks tepat di bawah sepatu kutub [S1]; aplikasi wajib pada motor DC rolling mill, derek besar, dan motor traksi dengan perubahan beban cepat [S4]; pencegahan flashover antar-segmen komutator [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>Z_cw = jumlah konduktor belitan kompensasi per kutub; I_a = arus jangkar (A); A = jumlah jalur paralel; Z = konduktor jangkar total; P = jumlah kutub.</p>
+  <h4>Rumus &amp; prosedur</h4><p>N_cw = (rasio busur kutub / kisar kutub) × (Z / (2 A P)) (lilitan seri dengan jangkar per kutub).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 6-kutub, belitan lap (A = 6), memiliki Z = 720 konduktor jangkar dengan rasio busur kutub terhadap kisar kutub sebesar 0,70. Jumlah konduktor kompensasi per kutub ≈ 0,70 × (720 / (2×6)) = 42 konduktor (atau 21 lilitan penuh). Latihan: jelaskan mengapa belitan kompensasi tidak diperlukan pada motor DC kecil 1 kW.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan fokus pada konsep elektromagnetik dan estimasi lilitan; manufaktur alur sepatu kutub di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 15.B untuk motor DC berdaya besar dan dinamika tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap interpole saja sudah cukup untuk mencegah flashover pada motor DC rolling mill berbeban kejut ekstrem.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Indikasi awal pemburukan komutasi terhadap performa kecepatan dan torsi</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi bagaimana percikan berlebih dan film oksida buruk memengaruhi stabilitas putaran dan arus jangkar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan motor seri (kecepatan tinggi dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata</li>
-    <li>Pokok torsi awal besar) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; dimensi hitung terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (motor seri (kecepatan tinggi; torsi awal besar)) diurai lebih dulu, sebab kekeliruan pada studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem motor shunt: kecepatan hampir konstan terhadap beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada motor seri (kecepatan tinggi, torsi awal besar), kekeliruan khas pembaca adalah tertukar antara motor seri (kecepatan tinggi dan torsi awal besar), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menilai hubungan antara gejala visual bunga api, fluktuasi arus, dan penurunan torsi efektif motor.</p>
+  <h4>Poin bahasan</h4><p>Skala tingkat percikan bunga api standar industri (grade 1 sampai grade 6) [S5]; pengaruh resistansi kontak sikat yang tidak stabil terhadap riak torsi dan kecepatan [S1]; bahaya ring-fire (flashover keliling) pada beban puncak [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>V_b = jatuh tegangan sikat (V); R_contact = resistansi kontak dinamis sikat-komutator (ohm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Peningkatan rugi kontak Delta P_b = Delta V_b × I_a menurunkan efisiensi dan memicu pemanasan lokal komutator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V, I_a = 50 A bekerja normal dengan jatuh tegangan sikat 2,0 V (rugi 100 W). Jika getaran atau tekanan sikat lemah membuat V_b melonjak ke 4,5 V, rugi kontak meningkat lebih dari dua kali menjadi 225 W, memicu panas berlebih dan percikan grade 4. Latihan: sebutkan 2 penyebab listrik (bukan mekanis bearing) yang memicu kenaikan grade percikan.</p>
+  <h4>Batas Cakupan</h4><p>Tindakan perbaikan seperti sanding, undercutting, dan penyetelan pegas sikat dibahas lengkap pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 03 dengan fokus perawatan Buku 04.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan percikan grade 3–4 selama motor masih mampu berputar dengan kecepatan normal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>E. Dampak pelemahan fluks ekstrem terhadap kestabilan komutasi</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis mengapa rasio F_a / F_f meningkat drastis ketika motor DC dioperasikan di atas kecepatan dasar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Ruang subbab sebelumnya ("Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan motor seri (kecepatan tinggi, torsi awal besar) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor shunt: kecepatan hampir konstan terhadap beban; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada motor seri (kecepatan tinggi, torsi awal besar) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motor kompon menggabungkan sifat seri dan shunt, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rasio MMF jangkar terhadap MMF medan pada berbagai tingkat pelemahan fluks untuk mencegah ketidakstabilan.</p>
+  <h4>Poin bahasan</h4><p>Peningkatan rasio MMF reaksi jangkar terhadap medan utama saat I_f dikurangi [S1]; risiko kecepatan motor justru menjadi tidak stabil (rising characteristic) akibat demagnetisasi berlebih [S4]; penggunaan compensating winding atau stabilizing winding pada motor speed-control lebar [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>F_a / F_f = rasio MMF jangkar terhadap MMF medan utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat I_f diturunkan menjadi faktor k (kurang dari 1), rasio distorsi meningkat sebesar 1/k pada arus jangkar yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt pada kecepatan dasar memiliki F_a = 800 A-turn dan F_f = 2.400 A-turn (rasio F_a/F_f = 0,33). Saat dilemahkan ke 3× kecepatan dasar (I_f menjadi 1/3, F_f = 800 A-turn), rasio F_a/F_f melonjak menjadi 1,00! Pada titik ini reaksi jangkar sangat dominan dan rawan memicu osilasi kecepatan atau flashover. Latihan: tentukan batas rasio F_a/F_f maksimum bila desain hanya mengizinkan 0,75.</p>
+  <h4>Batas Cakupan</h4><p>Analisis kuantitatif menggunakan rasio MMF satu dimensi sebagai pendekatan rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15; memperdalam aspek operasional Bab 8.D.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan motor shunt standar tanpa belitan stabilisasi pada rasio pelemahan fluks 1:5.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; dimensi hitung terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem motor shunt: kecepatan hampir konstan terhadap beban pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: motor seri (kecepatan tinggi, torsi awal besar) pada sistem nyata untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)". Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar); Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah; Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar); Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Pengujian Motor DC Menurut IEEE Std 113-1985 dan IEC 60034-1</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas rangkaian pengujian motor DC mulai dari tahanan isolasi/PI, tahanan belitan, uji tanpa beban Swinburne, uji dinamometer langsung, hingga uji kenaikan suhu.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>A. Pengukuran tahanan isolasi (IR) dan indeks polarisasi (PI) belitan DC</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan prosedur standar pengujian isolasi motor DC sebelum penyalaan awal maupun perawatan berkala.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor seri (kecepatan tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok hubungan dasar motor seri (kecepatan tinggi pada subbab ini</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (motor seri (kecepatan tinggi; torsi awal besar)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, motor seri (kecepatan tinggi, torsi awal besar) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Ke depan, hasilnya diteruskan ke "Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada motor seri (kecepatan tinggi, torsi awal besar), kekeliruan khas pembaca adalah tertukar antara motor seri (kecepatan tinggi dan torsi awal besar), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memilih tegangan uji megohmmeter yang tepat dan menafsirkan nilai IR serta PI sesuai pedoman pengujian tegangan rendah.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan tegangan uji DC (500 V atau 1.000 V untuk motor tegangan rendah) [S5]; perhitungan Polarization Index (PI = R_10min / R_1min) [S2]; koreksi suhu tahanan isolasi terhadap suhu acuan 40 °C [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>IR = insulation resistance (Mohm); PI = polarization index; R_1min, R_10min = pembacaan tahanan isolasi pada menit ke-1 dan ke-10.</p>
+  <h4>Rumus &amp; prosedur</h4><p>PI = R_10min / R_1min. Nilai PI di bawah 1,5 menandakan isolasi tercemar lembap/debu karbon; PI antara 2,0–4,0 menunjukkan isolasi dalam kondisi baik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V diuji megger 500 V: R_1min = 18 Mohm dan R_10min = 45 Mohm pada 30 °C. Maka PI = 45 / 18 = 2,5 (kondisi isolasi baik). Jika pembacaan lain menunjukkan R_1min = 4 Mohm dan R_10min = 5 Mohm (PI = 1,25), motor wajib dibersihkan dari debu karbon dan dikeringkan sebelum dioperasikan. Latihan: sebutkan mengapa debu karbon sikat sangat menurunkan IR motor DC dibanding motor induksi.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian impuls lonjakan tegangan (surge comparison) atau tangent delta tegangan tinggi.</p>
+  <h4>Keterkaitan</h4><p>Prosedur wajib sebelum menjalankan pengujian berbeban di Bab 16.B–E.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan isolasi baik hanya dari pembacaan 5 detik pertama tanpa memantau indeks polarisasi atau suhu.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Uji tahanan belitan (winding resistance) dan verifikasi kesimetrian jangkar</h3></summary>
+  <p><strong>Catatan:</strong> Membahas metode pengukuran tahanan DC presisi (4-wire / Kelvin bridge) untuk memverifikasi kondisi jangkar dan medan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme motor seri (kecepatan tinggi dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: komutator dan sikat karbon menyearahkan secara mekanik; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Istilah penyusunnya — motor seri (kecepatan tinggi; torsi awal besar) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada motor seri (kecepatan tinggi, torsi awal besar), kekeliruan khas pembaca adalah tertukar antara motor seri (kecepatan tinggi dan torsi awal besar), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung penyimpangan tahanan terhadap nilai spesifikasi pabrik setelah dikoreksi ke suhu standar.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran tahanan belitan medan shunt, seri, interpole, dan jangkar menggunakan ohmmeter resolusi tinggi [S2]; teknik drop-of-potential (volt-ampere) sebagai alternatif lapangan [S5]; deteksi lilitan hubung singkat atau sambungan riser kendor [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_a = tahanan jangkar (ohm); R_f = tahanan medan (ohm); V_drop = jatuh tegangan terukur (V); I_test = arus uji DC (A).</p>
+  <h4>Rumus &amp; prosedur</h4><p>R = V_drop / I_test, lalu dikoreksi ke 25 °C atau 75 °C memakai rumus koreksi suhu tembaga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengujian drop-of-potential pada jangkar motor DC di suhu ruang 25 °C memberikan I_test = 10,0 A dan V_drop = 3,45 V (setelah sikat diangkat dan probe langsung pada segmen komutator berseberangan). Maka R_a = 0,345 ohm. Bila nilai pabrik pada 25 °C adalah 0,340 ohm, selisih hanya +1,5% (normal). Latihan: hitung nilai yang diharapkan jika pengukuran dilakukan di suhu 40 °C.</p>
+  <h4>Batas Cakupan</h4><p>Keterbatasan pembacaan ohmmeter biasa tidak mencakup uji hubung singkat antar-lilitan dinamis (growler test).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan koreksi suhu Bab 14.C ke dalam verifikasi lapangan.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur tahanan jangkar melalui sikat karbon sehingga resistansi kontak ikut tercampur ke hasil pengukuran.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>C. Uji tanpa beban (no-load / Swinburne test) untuk rugi rotasi</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan prinsip uji tanpa beban menurut IEEE Std 113-1985 untuk memperkirakan efisiensi motor DC shunt tanpa membebani poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil motor seri (kecepatan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung motor seri (kecepatan tinggi pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem motor kompon menggabungkan sifat seri dan shunt pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme motor seri (kecepatan tinggi, torsi awal besar) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rugi rotasi tetap dan memprediksi efisiensi motor pada sembarang arus beban.</p>
+  <h4>Poin bahasan</h4><p>Prosedur menjalankan motor shunt pada tegangan dan kecepatan nominal tanpa beban mekanis [S1]; pemisahan rugi konstan P_c dari daya masukan tanpa beban [S2]; batasan uji Swinburne yang tidak dapat diterapkan langsung pada motor seri [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>I_0 = arus saluran tanpa beban (A); I_a0 = arus jangkar tanpa beban (A); P_c = rugi konstan (W).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_c = V_t I_0 - I_a0^2 R_a - V_b I_a0 (mencakup rugi inti, gesek, angin, dan medan jika dihitung bersama).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt 220 V (R_a = 0,4 ohm, R_f = 110 ohm) saat uji tanpa beban menarik I_0 = 4,5 A (I_f = 2,0 A, I_a0 = 2,5 A) dengan jatuh sikat 2 V. Maka P_in0 = 990 W, rugi tembaga jangkar 2,5 W, rugi sikat 5 W, rugi rotasi + medan = 982,5 W. Pada beban I_a = 30 A, total rugi ≈ 982,5 + 360 + 60 = 1.402,5 W, P_in = 7.040 W, prediksi efisiensi = 80,1%. Latihan: hitung efisiensi terprediksi pada I_a = 45 A.</p>
+  <h4>Batas Cakupan</h4><p>Stray load loss sering diestimasi 1% dari output pada uji tidak langsung ini.</p>
+  <h4>Keterkaitan</h4><p>Memvalidasi perhitungan neraca daya Bab 14 secara eksperimental.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menjalankan uji tanpa beban Swinburne pada motor DC seri murni (risiko runaway!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>D. Uji beban langsung (brake / dynamometer test) dan uji back-to-back</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan metode pengukuran efisiensi langsung menggunakan dinamometer serta metode Hopkinson untuk motor besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor seri (kecepatan tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang motor seri (kecepatan tinggi dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: motor seri (kecepatan tinggi, torsi awal besar) dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada motor seri (kecepatan tinggi, torsi awal besar) bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal motor seri (kecepatan tinggi, torsi awal besar) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) diambil kasus yang memuat motor seri (kecepatan tinggi, lalu motor seri (kecepatan tinggi, torsi awal besar) dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data motor seri (kecepatan tinggi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga motor seri (kecepatan tinggi, torsi awal besar) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung torsi poros, daya keluaran, dan efisiensi nyata dari data pengukuran beban penuh.</p>
+  <h4>Poin bahasan</h4><p>Pengukuran langsung P_out menggunakan pronny brake atau dinamometer eddy-current/regeneratif [S1]; prinsip uji back-to-back (Hopkinson) dua motor identik untuk menghemat daya listrik pengujian [S2]; akurasi verifikasi kelas efisiensi IEC 60034-1 [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>T_out = torsi keluaran poros (N·m); n = kecepatan terukur (rpm); eta_dir = efisiensi langsung (%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_out = (2 × pi × n × T_out) / 60; eta_dir = (P_out / (V_t × I_L)) × 100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam uji dinamometer, motor DC 240 V menarik arus total 42 A (P_in = 10.080 W) sambil menghasilkan torsi poros T_out = 55 N·m pada kecepatan 1.500 rpm. Maka P_out = (2 × 3,1416 × 1.500 × 55) / 60 = 8.639 W, sehingga efisiensi langsung terukur eta = 8.639 / 10.080 = 85,7%. Latihan: hitung rugi total motor dalam kondisi beban penuh tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas detail kalibrasi mekanis sel beban dinamometer.</p>
+  <h4>Keterkaitan</h4><p>Pembanding langsung terhadap uji tidak langsung Swinburne di Bab 16.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan faktor konversi rpm ke rad/s (2π/60) saat menghitung daya mekanis poros.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi, torsi awal besar)</h3></summary>
-
+  <summary><h3>E. Uji kenaikan suhu (temperature rise test) dan penentuan posisi netral sikat</h3></summary>
+  <p><strong>Catatan:</strong> Membahas pengujian ketahanan termal jangka panjang sampai kesetimbangan panas dan metode penyetelan sumbu netral listrik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan motor seri (kecepatan tinggi, torsi awal besar) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai motor seri (kecepatan tinggi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam motor seri (kecepatan tinggi dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)</li>
-    <li>Pokok torsi awal besar) pada subbab ini</li>
-    <li>Kerangka: motor shunt: kecepatan hampir konstan terhadap beban; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti motor seri (kecepatan tinggi, torsi awal besar) sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor seri: torsi awal tinggi, berbahaya tanpa beban. Pembaca dikenalkan pada kosakata pokoknya — motor seri (kecepatan tinggi; torsi awal besar) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur motor seri (kecepatan tinggi, torsi awal besar) diringkas oleh pakem kelompok berikut: motor shunt: kecepatan hampir konstan terhadap beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi motor seri (kecepatan tinggi, torsi awal besar) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus motor seri (kecepatan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja pada motor seri (kecepatan tinggi, torsi awal besar), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data motor seri (kecepatan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang motor seri (kecepatan tinggi, torsi awal besar) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar)" sebagai bekal masuk; tanpa bekal itu, motor seri (kecepatan tinggi, torsi awal besar) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang motor seri (kecepatan tinggi, torsi awal besar) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada speed regulation". Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil motor seri (kecepatan tinggi, torsi awal besar) sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kenaikan suhu rata-rata belitan melalui metode perubahan tahanan dan memastikan sumbu netral berada pada titik minimum percikan.</p>
+  <h4>Poin bahasan</h4><p>Kriteria stabilitas uji panas kontinu (perubahan suhu di bawah 1 K per jam atau sesuai IEC 60034-1) [S3]; metode rise-by-resistance sesuai IEEE Std 113-1985 [S2]; teknik inductive kick untuk menyetel posisi sumbu netral sikat [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>R_cold = tahanan dingin (ohm); R_hot = tahanan akhir uji panas (ohm); T_cold, T_hot = suhu dingin dan panas (°C).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Delta T = ((R_hot - R_cold) / R_cold) × (234,5 + T_cold).</p>
+  <h4>Contoh &amp; latihan</h4><p>Belitan medan shunt memiliki R_cold = 100,0 ohm pada suhu ambien awal T_cold = 28 °C. Setelah uji beban penuh 4 jam hingga stabil, tahanan terukur panas adalah R_hot = 126,5 ohm. Maka kenaikan suhu belitan Delta T = (26,5 / 100,0) × (234,5 + 28) = 69,6 K (suhu akhir belitan 97,6 °C — sangat aman untuk kelas B maupun F). Latihan: hitung apakah kenaikan suhu masih aman bila R_hot mencapai 138 ohm.</p>
+  <h4>Batas Cakupan</h4><p>Metode rise-by-resistance mengukur suhu rata-rata; hot-spot biasanya 5–15 K lebih tinggi.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16; menjadi bukti kelulusan uji sebelum motor dilepas ke produksi.</p>
+  <h4>Kesalahan umum</h4><p>Menghentikan uji kenaikan suhu setelah 30 menit saat suhu belitan masih terus menanjak.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Besaran dan hubungan kunci pada speed regulation</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui pengertian speed regulation dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar speed regulation; Pertanyaan terbuka terkait speed regulation; Teknik pengukuran yang terkait dengan speed regulation. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada speed regulation sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Proteksi, Gangguan Umum, dan Keselamatan Kerja Motor DC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas koordinasi proteksi arus lebih/beban lebih DC, relai kehilangan medan dan overspeed, matriks troubleshooting, prosedur LOTO dan energi induktif, serta pemeliharaan preventif elektrik.</p>
   <details>
-  <summary><h3>A. Pengertian speed regulation dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Proteksi arus lebih, hubung singkat, dan beban lebih termal</h3></summary>
+  <p><strong>Catatan:</strong> Merancang koordinasi pengaman kelistrikan untuk melindungi motor DC dari gangguan macet rotor, beban lebih, dan hubung singkat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian besaran dan hubungan kunci pada speed regulation. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai speed regulation — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian speed regulation dalam besaran dan hubungan kunci pada speed regulation</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — motor seri: torsi awal tinggi, berbahaya tanpa beban. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: motor kompon menggabungkan sifat seri dan shunt. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem torsi dan kecepatan berbanding terbalik pada kurva kerja sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada speed regulation. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, speed regulation meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada speed regulation. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada speed regulation dengan pakem motor shunt: kecepatan hampir konstan terhadap beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan setting arus relai beban lebih (OLR) dan rating pemutus tenaga/sekering cepat sesuai kurva start motor.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan fungsi proteksi hubung singkat (sekering HRC/MCB/MCCB DC) dengan proteksi beban lebih termal (OLR) [S2]; kehati-hatian memutus arus searah yang tidak memiliki titik nol gelombang (zero-crossing) [S3]; nilai rating tipikal pengaman 115%–125% arus nominal kontinu [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>I_rated = arus nominal motor (A); I_OLR = setting relai beban lebih (A); V_dc = rating tegangan pemutus DC (V).</p>
+  <h4>Rumus &amp; prosedur</h4><p>I_OLR = 1,15 × I_rated (untuk SF = 1,0) atau hingga 1,25 × I_rated (untuk SF = 1,15); pemutus DC wajib memiliki rating DC khusus (bukan rating AC semata).</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 220 V, I_rated = 40 A (SF = 1,0) menggunakan MCCB khusus DC dengan rating tegangan minimal 250 VDC. Setting thermal overload dipilih 1,15 × 40 = 46 A agar tidak salah trip saat fluktuasi beban ringan namun tetap melindungi isolasi bila motor tertahan beban lebih. Latihan: jelaskan bahaya memasang MCB khusus AC 230 VAC untuk memutus rangkaian motor DC 220 VDC.</p>
+  <h4>Batas Cakupan</h4><p>Koordinasi selektivitas panel distribusi induk dibahas pada rumpun PUIL dan Proteksi Kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Melindungi perangkat yang telah dianalisis arus start-nya pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memakai sekering atau kontaktor berating AC murni pada rangkaian motor DC berinduktansi tinggi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar speed regulation</h3></summary>
-
+  <summary><h3>B. Proteksi kehilangan medan (field-loss relay) dan kecepatan lebih (overspeed)</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan sistem pengaman wajib untuk mencegah kecelakaan sentrifugal akibat putusnya eksitasi medan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian besaran dan hubungan kunci pada speed regulation. Pada akhir subbab, pembaca sanggup membedakan speed regulation dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada speed regulation.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada speed regulation</li>
-    <li>Pokok hubungan dasar speed regulation pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; kerangka kerja terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — motor kompon menggabungkan sifat seri dan shunt. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: kecepatan diatur lewat tahanan jangkar atau arus medan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem motor shunt: kecepatan hampir konstan terhadap beban sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada speed regulation. Ruang subbab sebelumnya ("Pengertian speed regulation dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian speed regulation dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada speed regulation dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada speed regulation, kekeliruan khas pembaca adalah tertukar antara speed regulation dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan ambang deteksi arus medan minimum dan menggabungkannya dengan sakelar sentrifugal poros.</p>
+  <h4>Poin bahasan</h4><p>Prinsip kerja field-loss relay (undercurrent relay) yang memutus suplai jangkar seketika saat I_f turun di bawah ambang [S1]; penggunaan overspeed switch mekanis atau tachometer feedback sebagai proteksi cadangan (backup) [S5]; keterkaitan dengan keselamatan personel [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>I_f,min = arus medan minimum kerja (A); I_f,trip = ambang trip relai kehilangan medan (A); n_trip = ambang kecepatan trip (rpm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setelan tipikal: I_f,trip ≈ 0,8 × I_f,min (pada kondisi pelemahan fluks maksimum); n_trip ≈ 1,15–1,20 × n_max nominal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor shunt beroperasi dengan arus medan 2,0 A pada kecepatan dasar dan diturunkan hingga minimum 0,8 A pada pelemahan fluks maksimum. Field-loss relay disetel pada 0,65 A (sekitar 81% dari I_f,min) sehingga jika kabel medan putus, kontaktor jangkar langsung trip sebelum rotor melonjak melewati batas aman. Latihan: hitung setelan n_trip jika n_max motor adalah 2.400 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas diagram pengkabelan relay terprogram digital.</p>
+  <h4>Keterkaitan</h4><p>Mitigasi rekayasa langsung dari bahaya runaway yang dianalisis di Bab 8.C.</p>
+  <h4>Kesalahan umum</h4><p>Menyetel ambang field-loss relay terlalu tinggi sehingga memicu trip palsu saat pelemahan fluks normal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait speed regulation</h3></summary>
-
+  <summary><h3>C. Diagnosis sistematis gangguan elektrik dan mekanis motor DC</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel alur pemecahan masalah (troubleshooting) berbasis gejala lapangan yang terukur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian besaran dan hubungan kunci pada speed regulation. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait speed regulation dalam besaran dan hubungan kunci pada speed regulation</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — motor shunt: kecepatan hampir konstan terhadap beban. Istilah penyusunnya — speed regulation — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada speed regulation. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: komutator dan sikat karbon menyearahkan secara mekanik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem kecepatan diatur lewat tahanan jangkar atau arus medan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada speed regulation. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar speed regulation") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada speed regulation dengan pakem motor kompon menggabungkan sifat seri dan shunt; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membedakan penyebab akar gangguan seperti motor gagal berputar, kecepatan terlalu tinggi/rendah, panas berlebih, dan arus berlebih.</p>
+  <h4>Poin bahasan</h4><p>Alur diagnosis gejala: tidak mau start (suplai, starter, sikat macet, kumparan terbuka), kecepatan abnormal (posisi sikat, koneksi medan salah, tegangan turun), panas berlebih (beban lebih, ventilasi tersumbat, hubung singkat belitan), serta trip berulang [S4]; pentingnya pemeriksaan visual dan data instrumen [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>V_t = tegangan terminal (V); I_a = arus jangkar (A); I_f = arus medan (A); R_IR = tahanan isolasi (Mohm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Matriks langkah logis: Gejala → Pengukuran parameter kunci → Hipotesis akar masalah → Uji konfirmasi → Tindakan korektif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah motor DC shunt berjalan jauh lebih cepat dari normal saat beban ringan dan menarik arus medan hampir nol, padahal tegangan terminal V_t = 220 V normal. Pengukuran resistansi menunjukkan cabang medan terbuka (OL). Akar masalahnya adalah putusnya resistor rheostat medan atau kabel F1–F2. Latihan: buat 3 langkah diagnosis untuk motor DC yang macet dan mendengung saat tombol start ditekan.</p>
+  <h4>Batas Cakupan</h4><p>Diagnosis kerusakan bantalan (bearing) dan pelumasan mekanis berada pada bidang Teknik Mesin.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan seluruh konsep karakteristik (Bab 1–15) dan alat ukur (Bab 16).</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengganti motor utuh tanpa memeriksa sekering medan, posisi sikat, dan tahanan isolasi terlebih dahulu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan speed regulation</h3></summary>
-
+  <summary><h3>D. Keselamatan kerja: LOTO, pelepasan muatan induktif, dan APD kelistrikan</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan prosedur kerja aman sebelum menyentuh terminal atau membuka penutup komutator motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian besaran dan hubungan kunci pada speed regulation. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok speed regulation tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan speed regulation dalam besaran dan hubungan kunci pada speed regulation</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah speed regulation, dibaca persis dalam pakem kelompok Mesin Arus Searah: kecepatan diatur lewat tahanan jangkar atau arus medan. Unsur istilah yang menyusunnya (speed regulation) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada speed regulation umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks speed regulation.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada speed regulation, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada speed regulation yang memuat speed regulation: diketahui dan ditanyakan ditulis lebih dulu, pakem motor kompon menggabungkan sifat seri dan shunt diterapkan pada speed regulation baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada speed regulation diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada speed regulation, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada speed regulation. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait speed regulation") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam speed regulation", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor shunt: kecepatan hampir konstan terhadap beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada speed regulation ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motor seri: torsi awal tinggi, berbahaya tanpa beban); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjalankan urutan Lockout/Tagout (LOTO) dan verifikasi nol tegangan termasuk pada sumber eksitasi medan terpisah.</p>
+  <h4>Poin bahasan</h4><p>Prosedur isolasi energi ganda (suplai jangkar DAN suplai medan terpisah) [S3]; penggunaan discharge resistor untuk membuang energi tersimpan 0,5 L I^2 pada belitan medan besar [S1]; kewajiban APD tahan busur api saat pemeriksaan sikat bertegangan [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>LOTO = lockout/tagout; E_ind = energi magnetik tersimpan (J); L_f = induktansi medan (H).</p>
+  <h4>Rumus &amp; prosedur</h4><p>E_ind = 0,5 × L_f × I_f^2. Saat rangkaian medan berinduktansi tinggi diputus mendadak tanpa resistor pelepas, tegangan lonjakan V = L dI/dt dapat mencapai ribuan volt.</p>
+  <h4>Contoh &amp; latihan</h4><p>Belitan medan motor DC besar memiliki induktansi L_f = 12 H dan membawa arus 3,0 A. Energi magnetik yang tersimpan adalah E_ind = 0,5 × 12 × 9 = 54 J. Jika diputus dalam 5 ms tanpa field-discharge resistor, tegangan induksi sesaat dapat mencapai sekitar 7.200 V dan merusak isolasi maupun membahayakan teknisi. Latihan: jelaskan dua titik isolasi daya yang wajib digembok sebelum perawatan motor penguatan terpisah.</p>
+  <h4>Batas Cakupan</h4><p>Mengacu pada prinsip keselamatan kelistrikan umum; regulasi K3 nasional lengkap berada pada rumpun PUIL dan Standar.</p>
+  <h4>Keterkaitan</h4><p>Wajib diterapkan sebelum seluruh kegiatan uji dan pemeliharaan di Bab 16 dan Bab 17.C.</p>
+  <h4>Kesalahan umum</h4><p>Mematikan MCB jangkar saja tanpa mengisolasi catu daya eksitasi medan terpisah sebelum memeriksa komutator.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam speed regulation</h3></summary>
-
+  <summary><h3>E. Pemeliharaan preventif terkait parameter elektrik dan jadwal inspeksi</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun checklist inspeksi periodik untuk mempertahankan keandalan operasional dan stabilitas kecepatan motor DC.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan speed regulation secara tepat dalam rangkaian besaran dan hubungan kunci pada speed regulation. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil speed regulation dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam speed regulation dalam besaran dan hubungan kunci pada speed regulation</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: speed regulation dipahami mengikuti pakem kelompok Mesin Arus Searah — komutator dan sikat karbon menyearahkan secara mekanik. Pembaca dikenalkan pada kosakata pokoknya — speed regulation — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada speed regulation, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada speed regulation bertumpu pada pakem kelompok ini: torsi dan kecepatan berbanding terbalik pada kurva kerja. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal speed regulation dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada speed regulation diambil kasus yang memuat speed regulation, lalu speed regulation dikerjakan mengikuti pakem motor kompon menggabungkan sifat seri dan shunt sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data speed regulation dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga speed regulation harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada speed regulation. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan speed regulation") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan speed regulation" sebagai bekal masuk; tanpa bekal itu, speed regulation kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada speed regulation untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan". Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada speed regulation dengan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan interval pemantauan parameter elektrik (arus, tegangan, suhu, IR/PI) untuk deteksi dini degradasi.</p>
+  <h4>Poin bahasan</h4><p>Pemeriksaan berkala arus beban, suhu rangka/bantalan, kebersihan filter udara pendingin, serta tren nilai IR/PI [S5]; pencatatan logbook tren penurunan kinerja kecepatan dan peningkatan getaran atau bunga api [S4]; integrasi jadwal inspeksi listrik dengan jadwal perawatan sikat [S2].</p>
+  <h4>Definisi &amp; notasi</h4><p>MTBF = mean time between failures; PM = preventive maintenance; IR = insulation resistance (Mohm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Analisis tren: bila nilai IR turun lebih dari 30% antar-inspeksi atau suhu operasi naik lebih dari 10 K pada beban sama, jadwalkan inspeksi korektif sebelum gagal total.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor DC 22 kW pada konveyor tambang mencatat tren IR dari 80 Mohm (Januari) → 55 Mohm (April) → 22 Mohm (Juli) pada suhu serupa. Penurunan drastis ini mengindikasikan penumpukan debu karbon konduktif di dudukan sikat. Pembersihan dan pengeringan terencana memulihkan IR ke 75 Mohm tanpa downtime mendadak. Latihan: susun daftar 5 item pemeriksaan bulanan khusus parameter elektrik motor DC.</p>
+  <h4>Batas Cakupan</h4><p>Detail teknis pembubutan, undercutting mika, dan pemilihan grade sikat karbon dibahas penuh di Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17; menjembatani ke studi kasus desain menyeluruh di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menunggu motor mati atau terbakar (run-to-failure) tanpa mencatat tren tahanan isolasi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Motor DC: Karakteristik dan Kecepatan" (Bidang Kelistrikan, cabang Mesin Listrik, Motor, dan Transformator, kelompok Mesin Arus Searah). Isi bab bergerak melalui besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Pemilihan, Aplikasi Industri, dan Studi Kasus Motor DC</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pembacaan pelat nama IEC/NEMA, metodologi pemilihan motor DC, dua studi kasus industri nyata (crane hoist dan winder), serta evaluasi transisi teknologi menuju Buku 04.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>A. Pembacaan pelat nama (nameplate) dan spesifikasi kunci IEC/NEMA</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembacaan data teknis pelat nama motor DC untuk memastikan kecocokan tegangan, daya, arus, dan siklus kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: komutator dan sikat karbon menyearahkan secara mekanik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: motor seri: torsi awal tinggi, berbahaya tanpa beban. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem motor kompon menggabungkan sifat seri dan shunt pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung torsi nominal dan estimasi efisiensi langsung dari data pelat nama sebuah motor DC industri.</p>
+  <h4>Poin bahasan</h4><p>Informasi standar nameplate motor DC (daya kW/HP, tegangan jangkar & medan, arus nominal, base/max speed, kelas isolasi, duty cycle, kode pendinginan IC, dan IP enclosure) [S3]; perbedaan konvensi penandaan terminal IEC (A1–A2, E1–E2, F1–F2) vs NEMA [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_rated = daya poros (W); n_base = kecepatan dasar (rpm); IP = ingress protection; IC = international cooling.</p>
+  <h4>Rumus &amp; prosedur</h4><p>T_rated = (P_rated × 60) / (2 × pi × n_base); eta_nameplate = P_rated / (V_a I_a + V_f I_f).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pelat nama motor DC mencantumkan: 18,5 kW, 400 V jangkar, 51 A, medan 200 V / 1,8 A, 1.500/3.000 rpm, Kelas F, S1, IC416, IP23. Torsi dasar nominal T_rated = (18.500 × 60)/(2π×1.500) = 117,8 N·m. Daya masukan total = 20.400 + 360 = 20.760 W, sehingga efisiensi nominal = 18.500/20.760 = 89,1%. Latihan: tentukan torsi maksimum yang tersedia saat motor berputar pada 3.000 rpm.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konversi desain fisik bingkai NEMA ke metrik IEC secara mekanis.</p>
+  <h4>Keterkaitan</h4><p>Mengawali tahap seleksi praktis dan aplikasi industri pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan rating tegangan medan yang sering berbeda (misal setengahnya) dari tegangan jangkar pada pelat nama.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Metodologi pemilihan motor DC untuk aplikasi baru dan penggantian</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun langkah sistematis memilih motor DC dari analisis kebutuhan beban hingga verifikasi sistem kendali dan proteksi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: kecepatan diatur lewat tahanan jangkar atau arus medan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motor kompon menggabungkan sifat seri dan shunt, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung daya poros, kecepatan dasar, margin torsi, dan kebutuhan pendinginan untuk sebuah spesifikasi mesin.</p>
+  <h4>Poin bahasan</h4><p>Enam langkah seleksi: (1) pemetaan kurva beban T_L(omega), (2) penentuan rentang kecepatan n_min–n_max, (3) pemilihan tipe eksitasi (seri/shunt/kompon/penguatan terpisah), (4) verifikasi siklus kerja dan termal, (5) kecocokan catu daya, (6) proteksi dan keselamatan [S1]; panduan penerapan praktis [S4].</p>
+  <h4>Definisi &amp; notasi</h4><p>P_req = daya beban puncak/kontinu (kW); n_base, n_max = rentang kecepatan kerja; SF = service factor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_motor ≥ (T_L × omega_max_torsi) / eta_transmisi × margin keamanan (biasanya 1,10–1,20).</p>
+  <h4>Contoh &amp; latihan</h4><p>Konveyor pengumpan memerlukan kecepatan 300–1.500 rpm dengan torsi konstan 95 N·m (transmisi efisiensi 92%). Daya poros puncak pada 1.500 rpm = 95 × 157,1 = 14,9 kW; dibagi efisiensi transmisi = 16,2 kW. Dengan margin 1,15× dipilih motor DC penguatan terpisah 18,5 kW, kecepatan dasar 1.500 rpm, lengkap dengan blower eksternal IC416 untuk operasi lama di 300 rpm. Latihan: jelaskan mengapa motor tanpa blower tidak layak dipilih.</p>
+  <h4>Batas Cakupan</h4><p>Pertimbangan biaya siklus hidup (TCO) dibandingkan motor AC VFD disinggung hanya sebagai konteks keputusan.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh kaidah teknis Bab 1–17 ke dalam alur kerja insinyur.</p>
+  <h4>Kesalahan umum</h4><p>Memilih motor hanya dengan menyamakan kW tanpa memeriksa rasio kecepatan, siklus kerja, dan pendinginan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Studi kasus 1: Sistem pengangkat derek (crane hoist) berkecepatan ganda</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan analisis torsi-kecepatan, starting, dan pengereman pada beban gravitasi nyata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: torsi dan kecepatan berbanding terbalik pada kurva kerja; kerangka kerja terkait: motor shunt: kecepatan hampir konstan terhadap beban</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem motor kompon menggabungkan sifat seri dan shunt diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem motor seri: torsi awal tinggi, berbahaya tanpa beban dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (torsi dan kecepatan berbanding terbalik pada kurva kerja); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung kebutuhan daya angkat, arus jangkar saat menaikkan beban, dan nilai resistor pengereman dinamis saat menurunkan beban.</p>
+  <h4>Poin bahasan</h4><p>Karakteristik beban gravitasi kuadran I & IV pada hoist [S1]; alasan historis penggunaan motor seri atau kompon kumulatif dengan batas kecepatan aman [S4]; verifikasi rem tahan mekanis failsafe dan proteksi batas atas [S3].</p>
+  <h4>Definisi &amp; notasi</h4><p>m = massa beban (kg); g = 9,81 m/s²; v = kecepatan angkat (m/s); eta_g = efisiensi mekanis gearbox dan katrol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>P_mech = (m × g × v) / eta_g.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah derek mengangkat beban 2.500 kg dengan kecepatan v = 0,4 m/s dan efisiensi mekanis total eta_g = 0,80. Daya poros motor = (2.500 × 9,81 × 0,4) / 0,80 = 12.263 W. Bila digunakan motor DC 220 V dengan efisiensi listrik 86%, arus total ≈ 64,8 A. Saat menurunkan beban, pengereman dinamis + resistor rem menyerap energi potensial sehingga kecepatan terkendali stabil. Latihan: hitung arus motor bila beban dinaikkan menjadi 3.000 kg pada kecepatan sama.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan struktur tali baja, drum, dan gigi reduksi berada di luar cakupan kelistrikan.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan materi Bab 4, Bab 10, Bab 11, dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan pengereman dinamis murni untuk menahan beban menggantung di udara saat mesin berhenti.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>D. Studi kasus 2: Penggerak mesin bubut/penggulung (winder) daya konstan</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan kombinasi kendali tegangan jangkar dan pelemahan fluks untuk menjaga tegangan tarik bahan tetap konstan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: kecepatan diatur lewat tahanan jangkar atau arus medan; kerangka kerja terkait: motor kompon menggabungkan sifat seri dan shunt</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motor kompon menggabungkan sifat seri dan shunt. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem torsi dan kecepatan berbanding terbalik pada kurva kerja diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Mesin Listrik, Motor, dan Transformator, pokok ini bertumpu pada pakem kecepatan diatur lewat tahanan jangkar atau arus medan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motor kompon menggabungkan sifat seri dan shunt); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan transisi antara rentang torsi konstan dan daya konstan seiring bertambahnya diameter gulungan.</p>
+  <h4>Poin bahasan</h4><p>Hubungan diameter gulungan D dengan kecepatan sudut omega dan torsi T pada kecepatan linier konstan v [S1]; pemanfaatan pelemahan fluks agar diameter besar memperoleh torsi besar pada kecepatan rendah [S4]; pembatasan rasio gulungan D_max/D_min oleh rasio field weakening [S6].</p>
+  <h4>Definisi &amp; notasi</h4><p>v = kecepatan linier lembaran (m/s); F = gaya tarik (N); D_min, D_max = diameter inti dan gulungan penuh (m).</p>
+  <h4>Rumus &amp; prosedur</h4><p>P = F × v (konstan); omega = 2 v / D; T = F × (D / 2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Penggulung lembaran baja menarik material dengan gaya konstan F = 1.500 N pada kecepatan v = 4 m/s (daya konstan P = 6,0 kW). Saat diameter inti D_min = 0,25 m, kecepatan gulung adalah 32 rad/s (306 rpm) dan torsi 187,5 N·m. Saat gulungan penuh D_max = 0,75 m (rasio 3:1), kecepatan turun menjadi 102 rpm dan torsi naik menjadi 562,5 N·m. Rasio ini cocok dengan pelemahan fluks 1:3! Latihan: hitung kecepatan dan torsi saat diameter gulungan 0,50 m.</p>
+  <h4>Batas Cakupan</h4><p>Akselerasi inersia gulungan yang berubah selama proses diabaikan dalam perhitungan tunak ini.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan konsep daerah daya konstan Bab 8 dan Bab 9.C pada industri manufaktur.</p>
+  <h4>Kesalahan umum</h4><p>Mendesain penggulung hanya berdasarkan diameter minimum sehingga torsi motor tidak kuat saat gulungan penuh.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>E. Evaluasi transisi teknologi menuju penggerak elektrik modern dan Buku 04</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan peran motor DC klasik di era inverter modern sekaligus mengarahkan pembaca ke perawatan fisik komutator.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: motor kompon menggabungkan sifat seri dan shunt; dimensi hitung terkait: motor seri: torsi awal tinggi, berbahaya tanpa beban</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Mesin Arus Searah — motor shunt: kecepatan hampir konstan terhadap beban. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: motor seri: torsi awal tinggi, berbahaya tanpa beban. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem kecepatan diatur lewat tahanan jangkar atau arus medan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Mesin Listrik, Motor, dan Transformator, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan dengan pakem torsi dan kecepatan berbanding terbalik pada kurva kerja; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menilai kapan motor DC masih dipertahankan (retrofit/aplikasi khusus) serta merangkum ruang lingkup Buku 04.</p>
+  <h4>Poin bahasan</h4><p>Keunggulan historis dan alasan motor DC tetap bertahan di industri tertentu (traksi lama, rolling mill, aplikasi baterai 12–48 V, biaya retrofit rendah) [S4]; pengenalan singkat batas menuju VFD AC (dibahas di rumpun Penggerak Elektrik) [S1]; transisi langsung ke pemeliharaan komutator dan sikat di Buku 04 [S5].</p>
+  <h4>Definisi &amp; notasi</h4><p>OPEX = biaya operasional & pemeliharaan; CAPEX = biaya modal investasi; TCO = total cost of ownership.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi retrofit membandingkan biaya energi + penggantian sikat berkala motor DC terhadap investasi penggantian ke sistem motor AC + VFD.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pabrik memiliki motor DC 55 kW yang masih sehat dengan panel lama; biaya perawatan sikat dan pembersihan komutator Rp6 juta/tahun. Penggantian penuh ke sistem AC+VFD beserta modifikasi mekanis memerlukan Rp220 juta. Apabila tidak ada masalah suku cadang atau efisiensi ekstrem, mempertahankan motor DC dengan perawatan preventif tetap ekonomis dalam jangka pendek. Latihan: rangkum 3 keuntungan utama mempertahankan motor DC di sistem bertenaga baterai 24–48 VDC.</p>
+  <h4>Batas Cakupan</h4><p>TIDAK membahas algoritma VFD, SVM, atau kendali vektor motor AC.</p>
+  <h4>Keterkaitan</h4><p>Menutup seluruh rangkaian Buku 03 dan menjadi jembatan menuju Buku 04 (Komutator dan Permukaan Kontak).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap semua motor DC di industri sudah usang dan wajib segera dibuang tanpa analisis keekonomian retrofit.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: motor seri: torsi awal tinggi, berbahaya tanpa beban; dimensi hitung terkait: torsi dan kecepatan berbanding terbalik pada kurva kerja</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Mesin Arus Searah: motor shunt: kecepatan hampir konstan terhadap beban. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: torsi dan kecepatan berbanding terbalik pada kurva kerja. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem motor seri: torsi awal tinggi, berbahaya tanpa beban pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: motor DC: Karakteristik dan Kecepatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Mesin Arus Searah. Kedudukan subbab ini pada cabang Mesin Listrik, Motor, dan Transformator ditopang oleh pakem motor kompon menggabungkan sifat seri dan shunt; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
+
