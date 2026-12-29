@@ -2,5783 +2,3248 @@
 
 <h2>Daftar Bab Buku 10</h2>
 
-<p><strong>Batas Cakupan:</strong> Perbedaan pembentukan ikatan ionik dan kovalen; pendekatan MO; orbital sigma/π; orbital ikatan antiikatan dan orde ikatan. TIDAK membahas geometri molekul VSEPR (dibahas di Buku 11 (Fisika Atom, Molekul, dan Optik)) dan tidak membahas ikatan logam (di cabang Fisika Zat Padat dan Material)</p>
+<p><strong>Batas Cakupan:</strong> Perbedaan pembentukan ikatan ionik dan kovalen; pendekatan MO; orbital sigma/pi; orbital ikatan antiikatan dan orde ikatan. TIDAK membahas geometri molekul VSEPR (dibahas di Buku 11 Fisika Atom, Molekul, dan Optik) dan tidak membahas ikatan logam (cabang Fisika Zat Padat dan Material).</p>
+
+<h2>Daftar Pustaka Utama</h2>
+
+<ol>
+
+  <li>Atkins, P., de Paula, J., &amp; Keeler, J. (2022/2023). <em>Atkins' Physical Chemistry</em> (12th ed.). Oxford University Press. Print ISBN 978-0-19-884781-6, E-book ISBN 978-0-19-260877-2. <a href="https://global.oup.com/ukhe/product/atkins-physical-chemistry-9780198847816">https://global.oup.com/ukhe/product/atkins-physical-chemistry-9780198847816</a></li>
+
+</ol>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</h2></summary>
+<summary><h2>Bab 1: Perbedaan Ikatan Ionik dan Ikatan Kovalen</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan mekanisme elektrostatik transfer elektron pada ikatan ionik dengan pemakaian bersama kerapatan elektron pada ikatan kovalen.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Energi ionisasi dan afinitas elektron pada ikatan ionik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung perubahan energi bersih pembentukan pasangan ion gas dari energi ionisasi dan afinitas elektron.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Energi ionisasi pertama IE sebagai biaya melepas elektron</li>
+    <li>Afinitas elektron EA sebagai energi yang dilepas saat menangkap elektron</li>
+    <li>Energi kisi atau tarikan Coulomb sebagai penstabil akhir</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ikatan ionik terjadi ketika transfer elektron dari logam ke nonlogam ditopang gaya tarik elektrostatik antar ion berlawanan muatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ΔE_transfer = IE_1 - EA. Langkah: evaluasi selisih dalam kJ/mol atau eV lalu bandingkan dengan energi potensial Coulomb V = -e²/(4πε_0 r).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk NaCl gas, IE_1(Na) = 496 kJ/mol dan EA(Cl) = 349 kJ/mol sehingga ΔE_transfer = +147 kJ/mol, ditopang tarikan Coulomb pada r = 236 pm sebesar -588 kJ/mol. Latihan: Hitung ΔE bersih untuk NaCl gas. Kunci: -441 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan lengkap siklus Born-Haber kristal padat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjadi pembanding konseptual terhadap ikatan kovalen pada subbab berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>B. Potensial Coulomb dan energi kisi pendekatan Madelung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO).</p>
+  <p>Menaksir stabilisasi pasangan ion melalui jarak pisah kesetimbangan r_0 dan energi tarik elektrostatik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tarikan Coulomb berbanding terbalik terhadap jarak r</li>
+    <li>Tolakan jarak pendek Born akibat tumpang tindih kulit tertutup</li>
+    <li>Konstanta Madelung untuk geometri kristal periodik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Energi elektrostatik pada pasangan ionik mencapai minimum di jarak kesetimbangan r_0 tempat gaya tarik bersih dan gaya tolak awan elektron saling meniadakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>U(r) = -e² / (4πε_0 r) + B / r^n. Langkah: ubah r ke nanometer dan gunakan faktor e²/(4πε_0) = 138,9 kJ·nm/mol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada r = 0,282 nm untuk pasangan Na⁺Cl⁻, U_C = -138,9 / 0,282 = -492,6 kJ/mol. Latihan: Hitung U_C jika jarak diperpendek ke 0,200 nm. Kunci: -694,5 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interaksi ionik pembanding, bukan teori zat padat logam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperjelas alasan kation-anion tidak membentuk orbital bersama penuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Pemakaian bersama elektron pada ikatan kovalen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggambarkan peningkatan kerapatan elektron di wilayah antar inti sebagai sumber utama gaya tarik kovalen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kontribusi energi kinetik dan potensial dalam sumur dua inti</li>
+    <li>Delokalisasi fungsi gelombang menurunkan energi kinetik elektron</li>
+    <li>Panjang ikatan kesetimbangan R_e dan energi disosiasi D_e</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ikatan kovalen terbentuk ketika dua atom berbagi pasangan elektron sehingga kerapatan muatan negatif terkumpul di antara kedua inti positif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>D_0 = D_e - (1/2) ħω. Langkah: kurangkan energi titik nol vibrasi (ZPE) dari kedalaman sumur potensial D_e.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada H_2, D_e = 458 kJ/mol dan ZPE = 26 kJ/mol sehingga energi disosiasi terukur D_0 = 432 kJ/mol. Latihan: Hitung D_0 jika D_e = 350 kJ/mol dan ZPE = 18 kJ/mol. Kunci: 332 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas bentuk tiga dimensi VSEPR (dibahas di Buku 11).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membuka jalan menuju deskripsi kuantum teori orbital molekul.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Skala elektronegativitas Pauling dan karakter ionik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memperkirakan fraksi karakter ionik ikatan polar dari selisih elektronegativitas Δχ kedua atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi Pauling dari kelebihan energi ikatan ΔD</li>
+    <li>Ambang empiris Δχ untuk kovalen nonpolar, polar, dan ionik</li>
+    <li>Pergeseran pusat muatan parsial δ⁺ dan δ⁻</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Elektronegativitas χ mengukur kecenderungan relatif suatu atom menarik elektron ikatan dalam molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>% ionik ≈ [1 - exp(-0,25 Δχ²)] × 100%. Langkah: hitung Δχ = |χ_A - χ_B| lalu substitusi ke eksponensial Pauling.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada HCl (χ_H = 2,20; χ_Cl = 3,16), Δχ = 0,96 memberi karakter ionik 1 - exp(-0,230) = 20,6%. Latihan: Hitung % karakter ionik HF (χ_F = 3,98). Kunci: 54,7%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan semi-empiris untuk ikatan tunggal diatomik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan batas ionik-kovalen menuju molekul heteronuklir di Bab 12.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Kegagalan teori Lewis dalam menjelaskan sifat magnetik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO).</p>
+  <p>Mengidentifikasi keterbatasan struktur titik Lewis pada molekul paramagnetik seperti dioksigen O_2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Struktur Lewis memprediksi seluruh elektron O_2 berpasangan</li>
+    <li>Eksperimen membuktikan gas O_2 tertarik medan magnet (paramagnetik)</li>
+    <li>Ketidakmampuan menggambarkan spesies berjumlah elektron ganjil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diagram titik Lewis gagal memprediksi sifat magnetik maupun energi orbital radikal karena mengabaikan sifat gelombang dan prinsip eksklusi Pauli dalam ruang molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Momen magnetik spin-only μ = √[n(n + 2)] μ_B. Langkah: tentukan jumlah elektron tak berpasangan n dari eksperimen magnetik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk O_2 dengan n = 2 elektron tak berpasangan, μ = √(2 × 4) = 2,83 μ_B. Latihan: Hitung μ bila suatu ion memiliki n = 1 elektron tak berpasangan. Kunci: 1,73 μ_B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau gejala dasar sebagai motivasi teori orbital molekul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan urgensi pendekatan MO pada Bab 2 dan Bab 3.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>F. Batas ikatan kovalen dan transisi menuju ikatan logam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan ikatan kovalen terarah pada molekul diskrit dari elektron terdelokalisasi dalam kristal logam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Jumlah atom dan derajat delokalisasi elektron valensi</li>
+    <li>Ketiadaan celah pita pada kristal logam dibandingkan HOMO-LUMO</li>
+    <li>Ruang kajian khusus buku ini pada molekul diatomik dan poliatomik kecil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ketika orbital dari sangat banyak atom logam bergabung, tingkat energi diskrit menyatu menjadi pita energi kontinu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔE_gap ≈ E_F / N^(1/3) (gambaran kualitatif penyempitan celah). Langkah: bedakan sistem N kecil (molekul) dari N ≈ 10^23 (zat padat).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada molekul benzena (N = 6 karbon), jarak HOMO-LUMO sekitar 6 eV, sedangkan pada lempeng aluminium makroskopik jarak antar tingkat kurang dari 10^-22 eV. Latihan: Mengapa ikatan logam bersifat non-direksional? Kunci: Elektron terdelokalisasi merata ke seluruh kisi kation.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas ikatan logam (dibahas di cabang Fisika Zat Padat dan Material).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami pendekatan MO". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: ikatan Kovalen dan Teori Orbital Molekul (MO) dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menegaskan batas cakupan resmi buku ini sesuai deskripsi awal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Perbandingan pendekatan dalam memahami pendekatan MO</h2></summary>
+<summary><h2>Bab 2: Aproksimasi Born-Oppenheimer dan Persamaan Schrödinger Molekul</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian pendekatan MO dan kedudukannya dalam bab ini; Mekanisme pendekatan MO langkah demi langkah; Penerapan pendekatan MO pada kasus nyata; Batas keabsahan dan kegagalan model pendekatan MO. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami pendekatan MO sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyederhanakan masalah banyak partikel molekul dengan memisahkan gerak inti berat dari gerak elektron ringan.</p>
 
   <details>
-  <summary><h3>A. Pengertian pendekatan MO dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Hamiltonian molekuler lengkap untuk inti dan elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan lima suku operator energi kinetik dan potensial Coulomb dalam molekul diatomik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pendekatan MO dalam perbandingan pendekatan dalam memahami pendekatan MO</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Energi kinetik inti T_n dan energi kinetik elektron T_e</li>
+    <li>Gaya tarik elektron-inti V_en bernilai negatif</li>
+    <li>Gaya tolak inti-inti V_nn dan elektron-elektron V_ee</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hamiltonian molekuler penuh memuat interaksi serentak seluruh inti dan elektron sehingga tidak dapat diselesaikan secara analitik eksak bahkan untuk H_2⁺.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>H = T_n + T_e + V_en + V_ee + V_nn. Langkah: identifikasi jumlah suku interaksi Coulomb untuk sistem berisi M inti dan N elektron.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk molekul H_2 (M = 2, N = 2), terdapat 1 suku V_nn, 1 suku V_ee, dan 4 suku V_en (total 6 pasang Coulomb). Latihan: Berapa total pasang Coulomb pada ion H_2⁺ (M = 2, N = 1)? Kunci: 3 pasang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pendekatan MO. Ruang subbab berikutnya ("Mekanisme pendekatan MO langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan suku kopling spin-orbit dan efek relativistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami pendekatan MO. Ke depan, hasilnya diteruskan ke "Mekanisme pendekatan MO langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar pemisahan Born-Oppenheimer pada subbab B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme pendekatan MO langkah demi langkah</h3></summary>
+  <summary><h3>B. Rasio massa inti terhadap elektron sebagai dasar pemisahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan keabsahan menganggap inti diam sesaat ketika elektron menyesuaikan fungsi gelombangnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pendekatan MO langkah demi langkah dalam perbandingan pendekatan dalam memahami pendekatan MO</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Massa proton m_p = 1836 m_e</li>
+    <li>Kecepatan elektron jauh melampaui kecepatan vibrasi inti</li>
+    <li>Pemfaktoran fungsi gelombang ψ(r, R) ≈ ψ_e(r; R) χ_n(R)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena inti hampir dua ribu kali lebih berat daripada elektron, elektron bereaksi hampir seketika terhadap setiap perubahan kecil jarak antar inti R.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>m_p / m_e ≈ 1836; rasio skala kecepatan v_n / v_e ~ (m_e / m_p)^(1/4) ≈ 0,15. Langkah: evaluasi parameter ekspansi (m_e/M)^(1/4) untuk inti lebih berat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk molekul N_2 (M = 14 u), rasio massa M/m_e ≈ 25.515 sehingga v_n/v_e ≈ 0,079. Latihan: Hitung M/m_e untuk isotop deuterium D (2 u). Kunci: 3.672.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pendekatan MO dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pendekatan MO pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aproksimasi dapat gagal di dekat persilangan kerucut (conical intersection) energi potensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pendekatan MO dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pendekatan MO pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pendekatan MO dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghasilkan konsep permukaan energi potensial pada subbab C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan pendekatan MO pada kasus nyata</h3></summary>
+  <summary><h3>C. Kurva energi potensial adiabatik sebagai fungsi jarak R</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pendekatan MO. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pendekatan MO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan hubungan antara energi elektronik total E_tot(R) dan stabilitas ikatan kimia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan pendekatan MO pada kasus nyata dalam perbandingan pendekatan dalam memahami pendekatan MO</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keadaan ikatan menunjukkan minimum sumur potensial pada R_e</li>
+    <li>Keadaan antiikatan meluruh monoton tanpa minimum stabil</li>
+    <li>Batas asimtotik R → ∞ menuju energi atom bebas terpisah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kurva energi potensial (PEC) mengontrol panjang ikatan kesetimbangan R_e, energi disosiasi D_e, dan frekuensi vibrasi inti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>E_tot(R) = E_e(R) + Z_A Z_B e² / (4πε_0 R). Langkah: cari turunan dE_tot/dR = 0 untuk menentukan R_e.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada H_2⁺, di R_e = 106 pm energi elektronik bersih mencapai -2,79 eV di bawah energi proton+H tak hingga. Latihan: Apa makna fisis jika dE_tot/dR &gt; 0 pada R &gt; R_e? Kunci: Gaya tarik menarik inti agar kembali ke R_e.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pendekatan MO. Ruang subbab sebelumnya ("Mekanisme pendekatan MO langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas kurva satu dimensi jarak antar inti R.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pendekatan MO langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami pendekatan MO. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Diterapkan pada model Morse di subbab D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pendekatan MO</h3></summary>
+  <summary><h3>D. Pendekatan potensial Morse untuk ikatan diatomik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung energi potensial dan kelengkungan sumur ikatan menggunakan fungsi Morse analitik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami pendekatan MO</li>
-    <li>Pokok kegagalan model pendekatan MO pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Parameter D_e (kedalaman), a (lebar), dan R_e (panjang ikatan)</li>
+    <li>Konstanta gaya harmonik k_f = 2 D_e a² di dasar sumur</li>
+    <li>Perilaku asimtotik realistis saat ikatan diregangkan hingga putus</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Potensial Morse menangkap sifat anharmonik ikatan kimia yang memungkinkannya terdisosiasi saat energi vibrasi cukup tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>V(R) = D_e [1 - exp(-a(R - R_e))]². Langkah: substitusi nilai simpangan x = R - R_e untuk menilai asimetri tarik versus tekan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika D_e = 4,75 eV dan a = 19,4 nm^-1 untuk H_2, maka k_f = 2(4,75)(19,4)² eV/nm² = 3.576 eV/nm² (573 N/m). Latihan: Hitung V saat R = R_e + 1/a. Kunci: 0,400 D_e.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pendekatan MO. Ruang subbab sebelumnya ("Penerapan pendekatan MO pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perhitungan spektrum rotasi-vibrasi lengkap (dibahas di Buku 12-13).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pendekatan MO pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami pendekatan MO dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberikan bentuk kuantitatif bagi kurva energi ikatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai pendekatan MO</h3></summary>
+  <summary><h3>E. Gaya tarik dan tolak di sepanjang kurva energi potensial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan gaya antar inti F(R) = -dE_tot/dR untuk mengidentifikasi titik balik dan wilayah ikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pendekatan MO dalam perbandingan pendekatan dalam memahami pendekatan MO</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>F &lt; 0 berarti gaya tarik (R &gt; R_e)</li>
+    <li>F &gt; 0 berarti gaya tolak kuat (R &lt; R_e)</li>
+    <li>F = 0 tepat di titik minimum energi R = R_e</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konsep gaya Hellmann-Feynman menghubungkan kemiringan kurva energi dengan tarikan elektrostatik nyata antara inti dan distribusi awan elektron.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>F(R) = -dE_tot/dR. Langkah: evaluasi selisih energi ΔE pada dua titik berdekatan R dan R+ΔR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika E_tot naik sebesar 0,15 eV saat R ditarik dari 0,10 nm ke 0,11 nm, gaya tarik rata-rata adalah F = -0,15 eV / 0,01 nm = -15 eV/nm (-2,4 nN). Latihan: Apa tanda gaya jika atom ditekan lebih dekat dari R_e? Kunci: Positif (tolak-menolak).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami pendekatan MO. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pendekatan MO") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan efek vibrasi kuantum inti pada pendekatan klasik gaya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami pendekatan MO. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membuka tinjauan mendalam terhadap ion molekul H_2⁺.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang pendekatan MO</h3></summary>
+  <summary><h3>F. Energi titik nol vibrasi dan pergeseran isotop</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian perbandingan pendekatan dalam memahami pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung pengaruh massa tereduksi μ terhadap energi titik nol ZPE pada ikatan kovalen isotopik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pendekatan MO dalam perbandingan pendekatan dalam memahami pendekatan MO</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Frekuensi harmonik ω = √(k_f / μ)</li>
+    <li>Substitusi H menjadi D menurunkan ZPE dan menaikkan D_0</li>
+    <li>Efek isotop kinetik akibat perbedaan energi aktivasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ikatan kovalen dengan isotop lebih berat memiliki energi titik nol lebih rendah di dalam sumur potensial yang sama sehingga membutuhkan energi lebih besar untuk diputuskan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ZPE = (1/2) ħ √(k_f / μ). Langkah: hitung rasio massa tereduksi μ_D2 / μ_H2 = 2 untuk menemukan faktor perubahan ZPE.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Karena μ_D2 = 2 μ_H2, ZPE(D_2) = ZPE(H_2)/√2 = 26 / 1,414 = 18,4 kJ/mol sehingga D_0(D_2) lebih kuat 7,6 kJ/mol. Latihan: Jika ZPE(HCl) = 17,9 kJ/mol, perkirakan ZPE(DCl) dengan μ_DCl/μ_HCl ≈ 1,94. Kunci: 12,8 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami pendekatan MO. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kurva energi elektronik dianggap identik untuk semua isotop.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami pendekatan MO untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang pendekatan MO". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 2 dan menyiapkan konstruksi LCAO-MO pada Bab 3.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Batas keabsahan uraian tentang pendekatan MO</h2></summary>
+<summary><h2>Bab 3: Ion Molekul Hidrogen H2+ sebagai Model Prototipe</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian pendekatan MO dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung pendekatan MO; Pertanyaan terbuka terkait pendekatan MO; Sejarah singkat pemahaman tentang pendekatan MO. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang pendekatan MO sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan solusi dasar ikatan satu elektron pada sistem dua proton untuk menyingkap hakikat kuantum ikatan kovalen.</p>
 
   <details>
-  <summary><h3>A. Pengertian pendekatan MO dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Fungsi gelombang coba sebagai kombinasi linear orbital atom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian batas keabsahan uraian tentang pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun kombinasi simetris dan antisimetris dari dua orbital 1s atom hidrogen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pendekatan MO dalam batas keabsahan uraian tentang pendekatan MO</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Superposisi ψ_+ = N_+(1s_A + 1s_B)</li>
+    <li>Superposisi ψ_- = N_-(1s_A - 1s_B)</li>
+    <li>Normalisasi menggunakan integral tumpang tindih S</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pendekatan LCAO membangun orbital molekul dari jumlahan linear orbital atom penyusunnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>N_± = 1 / √(2(1 ± S)). Langkah: evaluasi S pada jarak R lalu hitung konstanta normalisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika S = 0,586 pada R = 106 pm, N_+ = 1/√3,172 = 0,561. Latihan: Hitung N_- untuk nilai S yang sama. Kunci: 1,099.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pendekatan MO. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya memakai basis minimal dua orbital 1s.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang pendekatan MO. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Dasar bagi evaluasi integral energi subbab B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pendekatan MO</h3></summary>
+  <summary><h3>B. Integral tumpang tindih S sebagai ukuran interaksi orbital</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian batas keabsahan uraian tentang pendekatan MO. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pendekatan MO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai integral S = ∫ φ_A* φ_B dτ untuk orbital 1s sebagai fungsi jarak R.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang pendekatan MO</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pendekatan MO pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Batas S = 1 saat R = 0 (atom menyatu)</li>
+    <li>Batas S = 0 saat R → ∞ (atom terpisah)</li>
+    <li>Rumus analitik eksak dalam satuan jari-jari Bohr a_0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Integral tumpang tindih S mengukur seberapa besar dua orbital atom menempati wilayah ruang yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>S(R) = (1 + R/a_0 + R²/(3a_0²)) exp(-R/a_0). Langkah: substitusi nilai x = R/a_0 tanpa dimensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada x = 2 (R = 105,8 pm), S = (1 + 2 + 4/3) e^-2 = 4,333 × 0,1353 = 0,586. Latihan: Hitung S pada x = 1. Kunci: 0,858.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian pendekatan MO dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku khusus untuk pasangan orbital 1s hidrogenik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pendekatan MO dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Diperlukan untuk menyelesaikan persamaan sekuler Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait pendekatan MO</h3></summary>
+  <summary><h3>C. Integral Coulomb alpha dan integral resonansi beta</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian batas keabsahan uraian tentang pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan arti fisis energi rata-rata elektron lokal α dari energi interaksi pertukaran β.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait pendekatan MO dalam batas keabsahan uraian tentang pendekatan MO</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Integral α = ⟨φ_A|H|φ_A⟩ bernilai negatif</li>
+    <li>Integral β = ⟨φ_A|H|φ_B⟩ mendorong penstabilan ikatan</li>
+    <li>Hubungan energi terhadap jarak antar inti R</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Integral resonansi β menyatakan penurunan energi akibat elektron dapat berada bersama di antara kedua inti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>E_± = (α ± β) / (1 ± S). Langkah: perhatikan bahwa untuk orbital 1s simetris, kedua α dan β bernilai negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika α = -18 eV, β = -11 eV, dan S = 0,5, maka E_+ = -29/1,5 = -19,33 eV. Latihan: Hitung E_- dengan parameter yang sama. Kunci: -14,0 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang pendekatan MO. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pendekatan MO") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan satu elektron tanpa tolakan antar elektron.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghasilkan kurva energi ikatan dan antiikatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pendekatan MO</h3></summary>
+  <summary><h3>D. Simpul bidang dan peningkatan energi pada keadaan antiikatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian batas keabsahan uraian tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan alasan ψ_- menaikkan energi kinetik elektron melalui munculnya bidang simpul di antara inti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pendekatan MO dalam batas keabsahan uraian tentang pendekatan MO</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>ψ_- = 0 tepat di bidang tengah z = 0</li>
+    <li>Gradien fungsi gelombang curam meningkatkan energi kinetik</li>
+    <li>Pengurangan kerapatan muatan di antar inti memicu tolakan proton</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keadaan antiikatan memaksa kerapatan elektron menjauhi ruang tengah sehingga kedua inti saling menolak tanpa perisai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>E_kinetik ∝ ∫ |∇ψ|² dτ. Langkah: bandingkan kelengkungan kurva ψ_+ dan ψ_- pada sumbu penghubung inti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Karena N_- = 1,099 hampir dua kali N_+ = 0,561, amplitudo puncak ψ_- lebih tinggi dan turun tajam ke nol di tengah. Latihan: Apa dampak simpul terhadap probabilitas |ψ_-|² di tengah? Kunci: Bernilai nol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pendekatan MO") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis kualitatif dan semi-kuantitatif 1D sepanjang sumbu ikatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Memperkuat pemahaman perbedaan σ dan σ* di bab berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pendekatan MO</h3></summary>
+  <summary><h3>E. Perbandingan prediksi LCAO sederhana terhadap nilai eksperimen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian batas keabsahan uraian tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi selisih energi disosiasi D_e dan R_e hasil LCAO minimal terhadap nilai eksak H_2⁺.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pendekatan MO dalam batas keabsahan uraian tentang pendekatan MO</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>LCAO minimal memberi D_e = 1,76 eV dan R_e = 132 pm</li>
+    <li>Eksperimen eksak memberi D_e = 2,79 eV dan R_e = 106 pm</li>
+    <li>Penyempurnaan melalui muatan inti efektif ζ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Basis minimal menangkap esensi kualitatif ikatan kimia tetapi meremehkan kontraksi orbital saat dua proton mendekat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ralat relatif = |D_LCAO - D_eks| / D_eks × 100%. Langkah: hitung persen deviasi D_e dan R_e.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Deviasi D_e = |1,76 - 2,79|/2,79 = 36,9%. Menyetel eksponen ζ = 1,24 memangkas ralat menjadi di bawah 16%. Latihan: Hitung deviasi R_e = |132 - 106|/106. Kunci: 24,5%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang pendekatan MO. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pendekatan MO") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas metode variasi terkomputerisasi penuh (HF/CI).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pendekatan MO ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian batas keabsahan uraian tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pendekatan MO dalam batas keabsahan uraian tentang pendekatan MO</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang pendekatan MO untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang pendekatan MO". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup studi H_2⁺ dan beralih ke prinsip umum LCAO-MO.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Sejarah perkembangan pemahaman tentang pendekatan MO</h2></summary>
+<summary><h2>Bab 4: Pendekatan LCAO dan Prinsip Variasi Kuantum</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian pendekatan MO dan kedudukannya dalam bab ini; Mekanisme pendekatan MO langkah demi langkah; Bukti, data, dan contoh pendukung pendekatan MO; Sejarah singkat pemahaman tentang pendekatan MO. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang pendekatan MO sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan dasar matematis metode kombinasi linear orbital atom beserta determinan sekuler.</p>
 
   <details>
-  <summary><h3>A. Pengertian pendekatan MO dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip variasi Rayleigh-Ritz untuk energi dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa energi fungsi gelombang coba selalu merupakan batas atas energi dasar sejati.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pendekatan MO dalam sejarah perkembangan pemahaman tentang pendekatan MO</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>E_coba = ⟨ψ|H|ψ⟩ / ⟨ψ|ψ⟩ ≥ E_0</li>
+    <li>Minimalisasi terhadap koefisien linear c_i</li>
+    <li>Turunan parsial ∂E/∂c_i = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prinsip variasi menjamin kita dapat menilai mutu fungsi gelombang coba hanya dengan mencari nilai energi terendahnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>∂⟨ψ|H|ψ⟩/∂c_i = E ∂⟨ψ|ψ⟩/∂c_i. Langkah: susun sistem persamaan linear homogen untuk koefisien c_1 dan c_2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika E_eks = -13,6 eV dan dua fungsi coba memberi -13,1 eV serta -13,4 eV, fungsi kedua lebih akurat. Latihan: Mengapa energi coba tak pernah lebih rendah dari E_0? Kunci: Karena E_0 adalah nilai eigen terkecil Hamiltonian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Ruang subbab berikutnya ("Mekanisme pendekatan MO langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada keadaan dasar terendah tiap simetri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang pendekatan MO. Ke depan, hasilnya diteruskan ke "Mekanisme pendekatan MO langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Melahirkan persamaan sekuler pada subbab B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme pendekatan MO langkah demi langkah</h3></summary>
+  <summary><h3>B. Determinan sekuler 2x2 untuk dua orbital atom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun dan menyelesaikan determinan sekuler guna menemukan energi orbital ikatan dan antiikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pendekatan MO langkah demi langkah dalam sejarah perkembangan pemahaman tentang pendekatan MO</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Matriks H_ij - E S_ij sama dengan nol</li>
+    <li>Akar kuadrat menghasilkan dua tingkat energi terpisah</li>
+    <li>Bentuk simetris bila H_AA = H_BB</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Determinan sekuler memastikan ada solusi koefisien non-trivial bagi kombinasi linear orbital atom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>det[[α_A - E, β - ES], [β - ES, α_B - E]] = 0. Langkah: uraikan determinan menjadi persamaan kuadrat dalam E.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila α_A = α_B = -10 eV, β = -2 eV, S = 0, maka akar persamaan (α-E)² - β² = 0 adalah E = -12 eV dan -8 eV. Latihan: Hitung selisih energi ΔE kedua orbital tersebut. Kunci: 4 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pendekatan MO. Ruang subbab sebelumnya ("Pengertian pendekatan MO dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan dua fungsi basis sebelum perluasan poliatomik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pendekatan MO dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pendekatan MO dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memprediksi ketergantungan pemisahan energi pada perbedaan α.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung pendekatan MO</h3></summary>
+  <summary><h3>C. Syarat efektivitas interaksi dua orbital atom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan kriteria simetri, energi, dan tumpang tindih untuk menilai kuat lemahnya ikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang pendekatan MO</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pendekatan MO pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kesamaan simetri terhadap sumbu antar inti</li>
+    <li>Selisih energi |α_A - α_B| yang kecil</li>
+    <li>Integral tumpang tindih S yang signifikan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua orbital hanya berinteraksi kuat membentuk MO baru bila simetrinya cocok, jarak spasialnya dekat, dan energinya sebanding.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ΔE_ikatan ≈ β² / |α_A - α_B| (saat |α_A - α_B| &gt;&gt; |β|). Langkah: evaluasi penurunan energi pada batas orbital heteronuklir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Bila β = -2 eV dan selisih energi |α_A - α_B| = 10 eV, stabilisasi ikatan hanya 0,4 eV dibanding 2 eV saat energi setara. Latihan: Berapa stabilisasi bila |α_A - α_B| = 20 eV? Kunci: 0,2 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Ruang subbab sebelumnya ("Mekanisme pendekatan MO langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan teori gangguan orde kedua.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pendekatan MO langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan sifat ikatan polar di Bab 12.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pendekatan MO</h3></summary>
+  <summary><h3>D. Simetri terhadap sumbu ikatan dan ortogonalitas MO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pendekatan MO. Pada akhir subbab, pembaca sanggup membedakan pendekatan MO dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang pendekatan MO.</p>
+  <p>Membuktikan bahwa orbital s dan p_x tidak saling bercampur sepanjang sumbu ikatan z.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pendekatan MO dalam sejarah perkembangan pemahaman tentang pendekatan MO</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Integral tumpang tindih S(s, p_x) = 0</li>
+    <li>Sifat positif-negatif saling menghapus pada pencerminan</li>
+    <li>Pengelompokan MO menjadi blok simetri terpisah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Perbedaan simetri memaksa S = 0 dan β = 0 sehingga kita dapat membangun diagram MO secara bertahap per kelas simetri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>∫ φ_s(r) φ_px(r) dτ = 0 karena integran ganjil terhadap x. Langkah: periksa paritas kedua orbital di atas dan bawah bidang xz.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Orbital 2s pada atom A hanya bertumpang tindih dengan 2s dan 2p_z pada atom B, tidak dengan 2p_x maupun 2p_y. Latihan: Apakah 2p_x atom A dapat membentuk MO dengan 2p_y atom B? Kunci: Tidak, S = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang pendekatan MO. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pendekatan MO") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk sumbu ikatan yang ditetapkan sebagai sumbu z.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang pendekatan MO dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendasari pemisahan orbital σ dan π pada Bab 5-6.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pendekatan MO</h3></summary>
+  <summary><h3>E. Sifat konservasi jumlah orbital atom dan molekul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang pendekatan MO. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pendekatan MO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menegaskan prinsip bahwa N orbital atom selalu membentuk tepat N orbital molekul baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pendekatan MO dalam sejarah perkembangan pemahaman tentang pendekatan MO</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Basis 2 AO menghasilkan 1 MO ikatan dan 1 MO antiikatan</li>
+    <li>Basis 8 AO (kulit n=2) menghasilkan 8 MO molekuler</li>
+    <li>Total kapasitas elektron tetap sama (2N elektron)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jumlah keadaan kuantum independen tidak pernah berubah saat atom berikatan membentuk molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>N_MO = Σ N_AO. Langkah: hitung total orbital valensi atom penyusun sebelum mengisi diagram energi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada molekul diatomik N_2 (kulit valensi 2s + 2p tiap atom), total AO = 4 + 4 = 8 sehingga terbentuk tepat 8 MO valensi. Latihan: Berapa MO valensi pada CO_2 (1 C + 2 O)? Kunci: 12 MO.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas orbital virtual berenergi tinggi dari kulit n &gt; 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang pendekatan MO untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang pendekatan MO. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Panduan wajib saat menggambar diagram energi MO di Bab 9-11.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen</h2></summary>
+<summary><h2>Bab 5: Orbital Molekul Sigma dan Ikatan Kepala-ke-Kepala</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen; Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen; Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen; Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan orbital molekul yang simetris silindris terhadap sumbu antar inti dan menjadi kerangka utama ikatan tunggal.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>A. Pembentukan orbital sigma dari tumpang tindih s-s</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan pembentukan ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi distribusi kerapatan elektron pada pasangan orbital σ_s dan σ*_s.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok hubungan dasar perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Simetri putar penuh terhadap sumbu ikatan z</li>
+    <li>Peningkatan probabilitas elektron tepat di garis penghubung inti</li>
+    <li>Bidang simpul tegak lurus sumbu di tengah pada σ*_s</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Orbital σ memiliki simetri silindris sehingga tetap sama bila molekul diputar sebarang sudut terhadap sumbu ikatannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>m_l = λ = 0 menandai simetri σ. Langkah: perhatikan tanda fase lobus di antara kedua inti (+/+ konstruktif, +/- destruktif).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada Li_2 (konfigurasi valensi 2s¹), dua orbital 2s membentuk σ_2s terisi penuh 2 elektron. Latihan: Apa orde ikatan Li_2? Kunci: 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meninjau interaksi s-s tanpa pencampuran s-p.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan pembentukan ikatan ionik dan kovalen meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan pembentukan ikatan ionik dan kovalen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyiapkan perluasan ke tumpang tindih p_z-p_z.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>B. Tumpang tindih kepala-ke-kepala orbital p_z dan p_z</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan pembentukan ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis konstruksi ikatan σ_2p yang kuat dari orientasi kolinear dua lobus p_z.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tumpang tindih aksial lebih besar dibanding tumpang tindih samping</li>
+    <li>Tiga bidang simpul pada σ*_2p (dua inti, satu tengah)</li>
+    <li>Satu bidang simpul pada σ_2p di masing-masing inti</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Orientasi ujung-ke-ujung orbital p_z sepanjang sumbu ikatan memaksimalkan integral tumpang tindih S dibanding orientasi sejajar samping.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>S(p_z, p_z) &gt; S(p_x, p_x) pada jarak ikatan normal. Langkah: perhatikan fase lobus dalam yang saling menghadap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Energi ikatan σ biasanya menyumbang porsi terbesar energi ikatan rangkap dua maupun tiga. Latihan: Mengapa ikatan tunggal C-C bebas berputar? Kunci: Karena simetri silindris σ tidak berubah saat diputar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan hibridisasi pada bab ini (dibahas di Buku 11).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
+  <p>Menjelaskan urutan energi MO atom periode 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>C. Interaksi campuran s dan p_z pada simetri sigma yang sama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen.</p>
+  <p>Menjelaskan fenomena s-p mixing yang menukar urutan energi σ_2p dan π_2p pada molekul ringan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kegagalan model perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kesamaan simetri σ membuat orbital 2s dan 2p_z saling bercampur</li>
+    <li>Pencampuran kuat saat celah energi ΔE(2s-2p) kecil</li>
+    <li>Terjadi pada B_2, C_2, dan N_2 sehingga π_2p lebih rendah dari σ_2p</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketika jarak energi antara 2s dan 2p atomik cukup kecil, orbital σ_2s turun energi sementara σ_2p terdorong naik melampaui π_2p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔE_2s2p(N) ≈ 12 eV vs ΔE_2s2p(O) ≈ 16 eV. Langkah: gunakan aturan praktis bahwa O_2 dan F_2 tidak mengalami inversi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada N_2 (10 e⁻ valensi), pengisian π_2p dilakukan lebih dulu daripada σ_2p sehingga HOMO adalah σ_2p. Latihan: Manakah orbital berenergi lebih rendah pada O_2, σ_2p atau π_2p? Kunci: σ_2p.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk unsur periode kedua.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
+  <p>Kunci utama menggambar diagram MO yang benar pada Bab 10.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>D. Simetri inversi gerade dan ungerade pada molekul homonuklir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan pembentukan ikatan ionik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan label g (genap) dan u (ganjil) melalui operasi inversi melalui titik tengah ikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Operasi i memetakan (x, y, z) ke (-x, -y, -z)</li>
+    <li>Tanda fungsi tetap berarti gerade (g)</li>
+    <li>Tanda fungsi berubah berarti ungerade (u)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Simetri inversi membantu mengklasifikasikan MO dan meramalkan aturan seleksi transisi elektronik (g ↔ u).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>i ψ(r) = +ψ(r) (g); i ψ(r) = -ψ(r) (u). Langkah: pilih satu titik pada lobus positif lalu periksa tanda di titik seberang pusat molekul.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: σ_1s ikatan bersifat gerade (σ_g), sedangkan σ*_1s bersifat ungerade (σ_u). Latihan: Tentukan paritas σ_2pz ikatan. Kunci: gerade (σ_g).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus molekul homonuklir yang memiliki pusat inversi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbedaan pembentukan ikatan ionik dan kovalen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Dipakai dalam notasi baku diagram MO Bab 9-11.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>E. Distribusi kerapatan probabilitas dan kekuatan ikatan sigma</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan pembentukan ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan ketahanan mekanis dan energi disosiasi ikatan σ terhadap parameter tumpang tindih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tumpang tindih tinggi memperlebar pemisahan σ-σ*</li>
+    <li>Kerapatan elektron terpusat tepat di sumbu penghubung inti</li>
+    <li>Energi disosiasi ikatan tunggal tipikal 150-450 kJ/mol</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Semakin besar integral tumpang tindih pada sumbu ikatan, semakin stabil orbital ikatan σ dan semakin pendek jarak ikatannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>E_ikatan ∝ S² (pendekatan Hückel). Langkah: bandingkan panjang ikatan untuk mengevaluasi kuat relatif ikatan σ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Ikatan H-H (74 pm, 432 kJ/mol) lebih kuat daripada F-F (142 pm, 155 kJ/mol) karena tumpang tindih 1s-1s lebih optimal. Latihan: Jika S turun separuh, bagaimana taksiran energi ikatan? Kunci: Turun menjadi seperempat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyertakan tolakan pasangan elektron bebas yang melemahkan F-F.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami perbedaan pembentukan ikatan ionik dan kovalen untuk dipakai pada bab berikutnya, "Keterkaitan orbital sigma/π dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
+  <p>Melengkapi transisi ke orbital π pada Bab 6.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Keterkaitan orbital sigma/π dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 6: Orbital Molekul Pi dan Ikatan Samping</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui besaran penentu dan hubungan dasar orbital sigma/π; Mekanisme orbital sigma/π langkah demi langkah; Bukti, data, dan contoh pendukung orbital sigma/π; Batas keabsahan dan kegagalan model orbital sigma/π. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan orbital sigma/π dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pembentukan orbital molekul π yang memiliki bidang simpul di sepanjang sumbu antar inti.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar orbital sigma/π</h3></summary>
+  <summary><h3>A. Tumpang tindih sisi-ke-sisi orbital p_x dan p_y</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggambarkan konstruksi dua pasangan orbital π terdegenerasi dari orientasi tegak lurus sumbu ikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Tumpang tindih terjadi di atas dan bawah bidang simpul</li>
+    <li>Energi π_2px dan π_2py bernilai identik (degenerat)</li>
+    <li>Kapasitas total empat elektron pada pasangan ikatan π</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan orbital sigma/π dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Orbital π terbentuk saat dua orbital p sejajar saling mendekat menyamping sehingga kerapatan elektron terbelah oleh sumbu ikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>λ = ±1 menandai simetri π. Langkah: periksa dua lobus yang bertumpuk konstruktif di atas dan bawah garis inti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada N_2 terdapat dua ikatan π saling tegak lurus melengkapi satu ikatan σ sehingga membentuk ikatan rangkap tiga. Latihan: Berapa bidang simpul pada π_2px? Kunci: 1 bidang (yz).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan orbital sigma/π dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme orbital sigma/π langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ikatan δ dari orbital d.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, orbital sigma/π meletakkan bekal bagi seluruh rangkaian keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme orbital sigma/π langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada orbital sigma/π rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghubungkan simetri samping dengan kekakuan rotasi ikatan rangkap.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme orbital sigma/π langkah demi langkah</h3></summary>
+  <summary><h3>B. Paritas simetri gerade dan ungerade pada orbital pi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan label π_u untuk ikatan dan π_g* untuk antiikatan melalui operasi inversi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme orbital sigma/π langkah demi langkah dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pada π ikatan, inversi memetakan lobus + ke lobus -</li>
+    <li>Pada π* antiikatan, inversi memetakan lobus + ke lobus +</li>
+    <li>Berlawanan dengan pola paritas orbital σ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan orbital sigma/π dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena memiliki bidang simpul sepanjang sumbu, orbital π ikatan justru bersifat ungerade (u), kebalikan dari σ ikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>i(π_ikatan) = -π_ikatan (u); i(π*_antiikatan) = +π*_antiikatan (g). Langkah: pastikan selalu memeriksa satu titik di kuadran atas dan seberangnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan orbital sigma/π dengan bahasan lain di buku ini yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Konfigurasi LUMO pada N_2 adalah 1π_g*, sedangkan HOMO-1 adalah 1π_u. Latihan: Tentukan paritas orbital 2π* antiikatan pada O_2. Kunci: gerade (π_g*).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar orbital sigma/π") dan subbab berikutnya ("Bukti, data, dan contoh pendukung orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus molekul homonuklir bersimetri D_∞h.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada orbital sigma/π ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Penting untuk penulisan notasi keadaan elektronik lengkap.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung orbital sigma/π</h3></summary>
+  <summary><h3>C. Kekakuan rotasi pada ikatan rangkap dua dan tiga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital sigma/π — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan penghalang energi tinggi yang mencegah rotasi bebas sekitar ikatan yang memuat komponen π.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rotasi 90° menghilangkan tumpang tindih sisi-ke-sisi p_x</li>
+    <li>Energi ikatan π putus sementara saat terpuntir 90°</li>
+    <li>Munculnya isomer geometri cis dan trans pada alkena</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada keterkaitan orbital sigma/π dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tumpang tindih samping menuntut kedua orbital p tetap sejajar; pemutaran ikatan memaksa elektron keluar dari orbital ikatan yang stabil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔE_rot ≈ E_ikatan(π). Langkah: bandingkan energi ikatan rangkap dua C=C (614 kJ/mol) dengan ikatan tunggal C-C (348 kJ/mol).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan orbital sigma/π dengan bahasan lain di buku ini diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Penghalang rotasi ikatan π pada C=C etena berkisar 614 - 348 = 266 kJ/mol, jauh di atas energi termal ruang (~2,5 kJ/mol). Latihan: Mengapa alkena cis-trans tidak bertukar bentuk pada suhu kamar? Kunci: Energi termal tak cukup memutus ikatan π.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme orbital sigma/π langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan energetika sederhana tanpa mekanisme fotokimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme orbital sigma/π langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan orbital sigma/π dengan bahasan lain di buku ini dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan dampak fisik langsung orbital π pada stereokimia.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model orbital sigma/π</h3></summary>
+  <summary><h3>D. Perbandingan kekuatan relatif ikatan sigma dan ikatan pi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi alasan ikatan π selalu lebih lemah dan lebih reaktif dibanding ikatan σ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Tumpang tindih samping lebih kecil daripada ujung-ke-ujung</li>
+    <li>Kerapatan elektron π terletak lebih jauh dari tarikan dua inti</li>
+    <li>Kemudahan reaksi adisi elektrofilik memutus ikatan π</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada keterkaitan orbital sigma/π dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena integral tumpang tindih S_π lebih kecil dari S_σ, celah energi π-π* lebih sempit dan energi ikatannya lebih mudah dilepaskan saat bereaksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>D(π) ≈ D(C=C) - D(C-C). Langkah: gunakan data entalpi ikatan rata-rata untuk menaksir porsi energi ikatan π.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: D(C=C) = 614 kJ/mol dan D(C-C) = 348 kJ/mol memberi D(π) = 266 kJ/mol (sekitar 76% kekuatan ikatan σ). Latihan: Hitung porsi rata-rata ikatan π kedua pada C≡C (839 kJ/mol). Kunci: 225 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung orbital sigma/π") dan subbab berikutnya ("Sejarah singkat pemahaman tentang orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Energi disosiasi rata-rata tidak selalu persis sama di setiap molekul.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar pengenalan sifat reaktivitas di Bab 15.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang orbital sigma/π</h3></summary>
+  <summary><h3>E. Energi pemisahan orbital pi versus delta dalam kompleks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan ukuran tumpang tindih tipe σ, π, dan δ secara kualitatif sebagai pengantar orbital tingkat tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang orbital sigma/π dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>σ: 0 bidang simpul melalui sumbu inti</li>
+    <li>π: 1 bidang simpul melalui sumbu inti</li>
+    <li>δ: 2 bidang simpul melalui sumbu inti</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bertambahnya jumlah bidang simpul sepanjang sumbu inti menurunkan nilai integral tumpang tindih dan mempersempit pemisahan energi ikatan-antiikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Urutan kekuatan: σ &gt; π &gt; δ. Langkah: hitung jumlah perubahan tanda melintasi sudut azimut φ sekitar sumbu ikatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada Re_2Cl_8²⁻, satu ikatan δ melengkapi satu σ dan dua π membentuk ikatan rangkap empat. Latihan: Berapa perubahan tanda orbital δ dalam satu putaran penuh? Kunci: 4 kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model orbital sigma/π") dan subbab berikutnya ("Sintesis sementara mengenai orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan singkat; ikatan logam transisi penuh dibahas di kimia anorganik lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai orbital sigma/π</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai orbital sigma/π dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan orbital sigma/π dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan orbital sigma/π dengan bahasan lain di buku ini yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan orbital sigma/π dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan orbital sigma/π dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan pendekatan MO". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup kajian orbital π dan mengantar ke konsep orde ikatan Bab 7.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Contoh penerapan gagasan pendekatan MO</h2></summary>
+<summary><h2>Bab 7: Orbital Ikatan, Antiikatan, dan Orde Ikatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui mekanisme pendekatan MO langkah demi langkah; Bukti, data, dan contoh pendukung pendekatan MO; Penerapan pendekatan MO pada kasus nyata; Salah tafsir yang lazim mengenai pendekatan MO. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan pendekatan MO sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkuantifikasi stabilitas molekul melalui selisih populasi elektron ikatan dan antiikatan.</p>
 
   <details>
-  <summary><h3>A. Mekanisme pendekatan MO langkah demi langkah</h3></summary>
+  <summary><h3>A. Definisi kuantitatif orde ikatan dalam teori MO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian contoh penerapan gagasan pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung orde ikatan b dari jumlah elektron di orbital ikatan dan antiikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pendekatan MO langkah demi langkah dalam contoh penerapan gagasan pendekatan MO</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus b = (1/2) (N_b - N_a)</li>
+    <li>Nilai b = 0 menandakan spesies tidak stabil secara kovalen</li>
+    <li>Mendukung nilai pecahan seperti 0,5 dan 1,5</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Orde ikatan merangkum kekuatan ikatan bersih dalam molekul dengan mengurangkan efek penolak elektron antiikatan dari elektron ikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b = (N_b - N_a) / 2. Langkah: hitung seluruh elektron valensi, isi dari tingkat terendah sesuai Pauli dan Hund, lalu hitung N_b dan N_a.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada O_2 (N_b = 8, N_a = 4), b = (8 - 4)/2 = 2. Latihan: Hitung orde ikatan ion O_2⁺ (N_b = 8, N_a = 3). Kunci: 2,5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pendekatan MO. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi pasangan ikatan dan antiikatan setara bobotnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan pendekatan MO. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pendekatan MO. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tolok ukur inti seluruh Bab 8 sampai Bab 12.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung pendekatan MO</h3></summary>
+  <summary><h3>B. Efek destabilisasi bersih dari orbital antiikatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian contoh penerapan gagasan pendekatan MO. Pada akhir subbab, pembaca sanggup membedakan pendekatan MO dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pendekatan MO.</p>
+  <p>Menjelaskan alasan orbital antiikatan sedikit lebih mendestabilkan daripada orbital ikatan menstabilkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan pendekatan MO</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung pendekatan MO pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengaruh penyebut (1 - S) lebih kecil dari (1 + S)</li>
+    <li>Penambahan elektron ke σ* merusak ikatan lebih kuat daripada σ membangun</li>
+    <li>Ketidakstabilan molekul He_2 akibat tolakan bersih</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena integral tumpang tindih S &gt; 0, kenaikan energi ΔE_anti selalu sedikit lebih besar daripada penurunan energi ΔE_ikat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔE_ikat = (β - αS)/(1 + S); ΔE_anti = -(β - αS)/(1 - S). Langkah: amati perbandingan penyebut 1+S dan 1-S.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika α = -10 eV, β = -3 eV, dan S = 0,25, penurunan E_ikat = -0,4 eV sedangkan kenaikan E_anti = +0,67 eV. Latihan: Mengapa He_2 (2 e⁻ di σ, 2 e⁻ di σ*) tidak stabil? Kunci: Efek antiikatan lebih kuat sehingga energi total naik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pendekatan MO. Ruang subbab sebelumnya ("Mekanisme pendekatan MO langkah demi langkah") dan subbab berikutnya ("Penerapan pendekatan MO pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada rezim tumpang tindih tak nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pendekatan MO langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pendekatan MO pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pendekatan MO dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyempurnakan rumus orde ikatan sederhana.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan pendekatan MO pada kasus nyata</h3></summary>
+  <summary><h3>C. Korelasi orde ikatan terhadap panjang dan energi ikatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian contoh penerapan gagasan pendekatan MO. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pendekatan MO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menganalisis tren empiris hubungan antara peningkatan orde ikatan, pemendekan jarak, dan naiknya energi disosiasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan pendekatan MO pada kasus nyata dalam contoh penerapan gagasan pendekatan MO</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Orde ikatan lebih tinggi menarik kedua inti lebih rapat</li>
+    <li>Energi disosiasi meningkat tajam seiring naiknya b</li>
+    <li>Perbandingan deret O_2⁺, O_2, O_2⁻, dan O_2²⁻</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengurangan elektron dari orbital antiikatan menaikkan orde ikatan, memperpendek panjang ikatan, dan mengeraskan ikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tren: b(O_2⁺)=2,5 &gt; b(O_2)=2 &gt; b(O_2⁻)=1,5 &gt; b(O_2²⁻)=1. Langkah: pasangkan tiap nilai b dengan panjang ikatannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Panjang ikatan O-O berurutan: O_2⁺ (112 pm), O_2 (121 pm), O_2⁻ (133 pm), O_2²⁻ (149 pm). Latihan: Manakah yang memiliki energi disosiasi terbesar? Kunci: O_2⁺ (643 kJ/mol).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan pendekatan MO. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung pendekatan MO") dan subbab berikutnya ("Salah tafsir yang lazim mengenai pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tren hanya akurat bila membandingkan pasangan inti yang sama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan pendekatan MO. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Teruji langsung melalui data eksperimen spektroskopi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai pendekatan MO</h3></summary>
+  <summary><h3>D. Ion diatomik berorde ikatan pecahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian contoh penerapan gagasan pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung stabilitas dan energi disosiasi ion seperti H_2⁺, He_2⁺, dan N_2⁺ yang berorde ikatan setengah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai pendekatan MO dalam contoh penerapan gagasan pendekatan MO</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keberadaan satu elektron tunggal di orbital ikatan atau antiikatan</li>
+    <li>Teori Lewis gagal menampung ikatan 1/2 dan 3/2</li>
+    <li>Stabilitas teramati dalam fase gas dan plasma</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Teori MO secara alami menjelaskan spesies eksotik berjumlah elektron ganjil dengan orde ikatan setengah bulat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>b = (N_b - N_a)/2 untuk N_b - N_a ganjil. Langkah: evaluasi apakah b &gt; 0 sebagai indikator eksistensi dalam fase gas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ion He_2⁺ memiliki 2 elektron σ_1s dan 1 elektron σ*_1s sehingga b = (2 - 1)/2 = 0,5 dan memiliki D_0 = 238 kJ/mol. Latihan: Tentukan orde ikatan dan status stabilitas Li_2⁺. Kunci: b = 0,5 (stabil dalam fase gas).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan pendekatan MO pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Umumnya sangat reaktif dalam fase terkondensasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pendekatan MO pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan pendekatan MO dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memperkuat bukti keunggulan MO atas model titik Lewis.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait pendekatan MO</h3></summary>
+  <summary><h3>E. Orbital non-ikatan dan perannya pada molekul poliatomik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian contoh penerapan gagasan pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan orbital yang energinya tidak berubah saat pembentukan molekul dari orbital ikatan dan antiikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait pendekatan MO dalam contoh penerapan gagasan pendekatan MO</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tidak memiliki pasangan simetri tumpang tindih pada atom lain</li>
+    <li>Energi tetap sama dengan energi orbital atom asal</li>
+    <li>Tidak berkontribusi pada perhitungan orde ikatan bersih</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Elektron dalam orbital non-ikatan berada terlokalisasi pada satu atom dan berperan besar sebagai pasangan elektron bebas yang reaktif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ΔN_b = 0 dan ΔN_a = 0 untuk elektron non-ikatan. Langkah: periksa simetri sebelum menandai orbital sebagai n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada HF, dua orbital 2p (x dan y) fluorin tetap berupa non-ikatan (1π) dengan energi identik 2p atom F. Latihan: Apakah mengisi orbital non-ikatan mengubah orde ikatan? Kunci: Tidak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pendekatan MO. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai pendekatan MO") dan subbab berikutnya ("Sintesis sementara mengenai pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan awal sebelum diagram molekul heteronuklir Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian contoh penerapan gagasan pendekatan MO. Pada akhir subbab, pembaca sanggup membedakan pendekatan MO dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan pendekatan MO.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pendekatan MO dalam contoh penerapan gagasan pendekatan MO</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan pendekatan MO. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan pendekatan MO untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang orbital sigma/π". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Menutup prinsip dasar orde ikatan dan membuka Bab 8.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Batas keabsahan uraian tentang orbital sigma/π</h2></summary>
+<summary><h2>Bab 8: Aturan Pengisian Elektron pada Orbital Molekul</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui bukti, data, dan contoh pendukung orbital sigma/π; Penerapan orbital sigma/π pada kasus nyata; Batas keabsahan dan kegagalan model orbital sigma/π; Pertanyaan terbuka terkait orbital sigma/π. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang orbital sigma/π sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan prinsip Aufbau, larangan Pauli, dan kaidah Hund pada tingkat energi orbital molekul.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung orbital sigma/π</h3></summary>
+  <summary><h3>A. Prinsip Aufbau dalam pengisian MO dari energi terendah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian batas keabsahan uraian tentang orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun konfigurasi elektronik molekul diatomik dengan mengisi orbital dari bawah ke atas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang orbital sigma/π</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kapasitas maksimum tiap orbital adalah dua elektron</li>
+    <li>Urutan energi wajib mengikuti hasil diagram MO spesies tersebut</li>
+    <li>Perbedaan urutan antara N_2 dan O_2 akibat s-p mixing</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prinsip Aufbau memastikan molekul menempati keadaan elektronik dasar berenergi total paling rendah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Total e⁻ = Σ Z_valensi - muatan. Langkah: hitung jumlah elektron valensi lalu distribusikan berurutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk C_2 (8 e⁻ valensi), konfigurasi adalah (σ_2s)² (σ*_2s)² (π_2p)⁴. Latihan: Tentukan konfigurasi valensi untuk B_2 (6 e⁻). Kunci: (σ_2s)² (σ*_2s)² (π_2p)².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang orbital sigma/π. Ruang subbab berikutnya ("Penerapan orbital sigma/π pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk keadaan dasar, bukan keadaan tereksitasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, orbital sigma/π meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang orbital sigma/π. Ke depan, hasilnya diteruskan ke "Penerapan orbital sigma/π pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
+  <p>Diterapkan bersama Pauli dan Hund pada subbab berikutnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan orbital sigma/π pada kasus nyata</h3></summary>
+  <summary><h3>B. Prinsip larangan Pauli dan pasangan spin antiparalel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian batas keabsahan uraian tentang orbital sigma/π. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang orbital sigma/π.</p>
+  <p>Menerapkan syarat tidak ada dua elektron dalam satu orbital molekul yang berbagi bilangan kuantum spin sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan orbital sigma/π pada kasus nyata dalam batas keabsahan uraian tentang orbital sigma/π</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tiap orbital non-degenerat maksimum berisi 2 elektron (↑↓)</li>
+    <li>Total spin pasangan penuh dalam satu orbital bernilai nol</li>
+    <li>Mendasari sifat diamagnetik kulit tertutup</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Prinsip Pauli membatasi populasi orbital sehingga memaksa elektron berikutnya mengisi tingkat energi antiikatan atau π yang lebih tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Maksimum elektron per MO = 2; per tingkat degenerat ganda = 4. Langkah: pasangkan spin ↑ dan ↓ sebelum naik ke tingkat energi berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada H_2, dua elektron berbagi orbital σ_1s dengan spin berlawanan (S = 0, diamagnetik). Latihan: Berapa elektron maksimum pada tingkat degenerat 1π_u? Kunci: 4 elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang orbital sigma/π. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung orbital sigma/π") dan subbab berikutnya ("Batas keabsahan dan kegagalan model orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku mutlak bagi semua fermion (elektron).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada orbital sigma/π rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang orbital sigma/π. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjaga konsistensi pengisian konfigurasi Bab 9-11.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model orbital sigma/π</h3></summary>
+  <summary><h3>C. Kaidah Hund pada orbital molekul terdegenerasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian batas keabsahan uraian tentang orbital sigma/π. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang orbital sigma/π.</p>
+  <p>Menentukan keadaan spin paralel pada pasangan orbital π yang memiliki energi sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang orbital sigma/π</li>
-    <li>Pokok kegagalan model orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Elektron mengisi orbital degenerat satu per satu lebih dulu</li>
+    <li>Spin paralel meminimalkan tolakan Coulomb (energi pertukaran)</li>
+    <li>Melahirkan sifat paramagnetik pada B_2 dan O_2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kaidah Hund menjamin spin total maksimum pada pengisian parsial orbital π atau π* terdegenerasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>S = n_unpaired / 2; multiplisitas = 2S + 1. Langkah: pisahkan elektron pada π_x dan π_y sebelum memasangkannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada O_2, dua elektron terakhir menempati π*_2px↑ dan π*_2py↑ (S = 1, triplet). Latihan: Tentukan sifat magnetik B_2 (2 e⁻ di π_2p). Kunci: Paramagnetik (2 elektron tak berpasangan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang orbital sigma/π. Ruang subbab sebelumnya ("Penerapan orbital sigma/π pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk subkulit terisi parsial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan orbital sigma/π pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan keberhasilan spektakulernya pada O_2 di Bab 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait orbital sigma/π</h3></summary>
+  <summary><h3>D. Definisi HOMO, LUMO, dan celah energi frontier</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian batas keabsahan uraian tentang orbital sigma/π. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi orbital molekul terisi tertinggi (HOMO) dan orbital kosong terendah (LUMO).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait orbital sigma/π dalam batas keabsahan uraian tentang orbital sigma/π</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>HOMO menjadi sumber elektron pada reaksi nukleofilik</li>
+    <li>LUMO menjadi penerima elektron pada reaksi elektrofilik</li>
+    <li>Celah ΔE = E_LUMO - E_HOMO menentukan panjang gelombang serapan cahaya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Teori orbital frontier memfokuskan perhatian reaktivitas dan sifat optik pada dua orbital batas terpenting di antara seluruh orbital molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>λ_abs = h c / (E_LUMO - E_HOMO). Langkah: ubah selisih energi dalam eV ke nanometer memakai λ(nm) ≈ 1240 / ΔE(eV).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Molekul dengan celah HOMO-LUMO sebesar 3,10 eV menyerap cahaya pada λ ≈ 400 nm (ungu). Latihan: Hitung λ serapan jika ΔE = 2,48 eV. Kunci: 500 nm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model orbital sigma/π") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan eksitasi satu elektron tanpa energi pengikatan eksiton.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendasari aplikasi optik dan fotokimia di Bab 15.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan orbital sigma/π</h3></summary>
+  <summary><h3>E. Penentuan sifat diamagnetik dan paramagnetik molekul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian batas keabsahan uraian tentang orbital sigma/π. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital sigma/π — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghubungkan jumlah elektron tak berpasangan pada konfigurasi MO terhadap respons medan magnet luar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan orbital sigma/π dalam batas keabsahan uraian tentang orbital sigma/π</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Diamagnetik (n = 0): ditolak lemah oleh medan magnet</li>
+    <li>Paramagnetik (n &gt; 0): ditarik masuk ke medan magnet kuat</li>
+    <li>Perhitungan momen magnetik spin-only μ_so</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji kerentanan magnetik menggunakan neraca Gouy atau SQUID memberikan bukti eksperimental langsung kebenaran pengisian orbital molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>μ_so = √[n(n + 2)] μ_B. Langkah: hitung n dari kaidah Hund pada tingkat energi terisi tertinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ion NO memiliki 11 elektron valensi sehingga menyisakan n = 1 elektron di π* (paramagnetik, μ = 1,73 μ_B). Latihan: Apakah CO (10 e⁻ valensi) paramagnetik atau diamagnetik? Kunci: Diamagnetik (n = 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang orbital sigma/π. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan kontribusi momen sudut orbital kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang orbital sigma/π untuk dipakai pada bab berikutnya, "Teknik analisis terkait orbital sigma/π". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang orbital sigma/π dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada orbital sigma/π, kekeliruan khas pembaca adalah tertukar antara orbital sigma/π dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup prinsip pengisian dan membuka studi kasus periode 1-2.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Teknik analisis terkait orbital sigma/π</h2></summary>
+<summary><h2>Bab 9: Molekul Diatomik Homonuklir Periode Pertama</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian orbital sigma/π dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar orbital sigma/π; Mekanisme orbital sigma/π langkah demi langkah; Pertanyaan terbuka terkait orbital sigma/π. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait orbital sigma/π sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengaplikasikan diagram MO dasar pada molekul dan ion dari unsur hidrogen dan helium.</p>
 
   <details>
-  <summary><h3>A. Pengertian orbital sigma/π dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Molekul H2 dan ion H2+ serta H2-</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian teknik analisis terkait orbital sigma/π. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait orbital sigma/π.</p>
+  <p>Membandingkan orde ikatan dan stabilitas ketiga spesies diatomik hidrogen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian orbital sigma/π dalam teknik analisis terkait orbital sigma/π</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>H_2⁺: (σ_1s)¹, b = 0,5</li>
+    <li>H_2: (σ_1s)², b = 1,0</li>
+    <li>H_2⁻: (σ_1s)² (σ*_1s)¹, b = 0,5</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Deret spesies hidrogen menunjukkan cara paling murni penambahan elektron ke orbital ikatan dan antiikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>D_0(H_2) = 432 kJ/mol vs D_0(H_2⁺) = 255 kJ/mol. Langkah: bandingkan perubahan jarak ikatan saat elektron ditambah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Panjang ikatan H_2 (74 pm) lebih pendek dari H_2⁺ (106 pm) karena satu elektron tambahan memperkuat ikatan. Latihan: Mengapa H_2⁻ lebih lemah daripada H_2⁺? Kunci: Efek antiikatan σ* melebihi tambahan ikatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait orbital sigma/π. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Species H_2⁻ berumur sangat singkat (resonansi sementara).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, orbital sigma/π meletakkan bekal bagi seluruh rangkaian teknik analisis terkait orbital sigma/π. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
+  <p>Contoh termudah verifikasi rumus orde ikatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar orbital sigma/π</h3></summary>
+  <summary><h3>B. Ketidakstabilan molekul He2 dalam teori MO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian teknik analisis terkait orbital sigma/π. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan secara kuantitatif alasan helium bersifat gas mulia monoatomik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait orbital sigma/π</li>
-    <li>Pokok hubungan dasar orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Konfigurasi (σ_1s)² (σ*_1s)² memberi orde ikatan b = 0</li>
+    <li>Tolakan bersih akibat destabilisasi σ* &gt; stabilisasi σ</li>
+    <li>Energi potensial meluruh monoton tanpa sumur kovalen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait orbital sigma/π. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena orbital ikatan dan antiikatan keduanya terisi penuh, tidak ada keuntungan energi bersih bagi dua atom helium untuk berikatan kovalen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>b = (2 - 2)/2 = 0. Langkah: pastikan tidak membingungkan ikatan kovalen dengan gaya dispersi London yang sangat lemah (~0,09 kJ/mol).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Energi disosiasi He_2 ikatan van der Waals hanya 0,09 kJ/mol pada 5,2 nm (tanpa ikatan kimia). Latihan: Berapa suhu setara 0,09 kJ/mol (E/R)? Kunci: ~11 K.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait orbital sigma/π. Ruang subbab sebelumnya ("Pengertian orbital sigma/π dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme orbital sigma/π langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan eksimer He_2* pada keadaan tereksitasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian orbital sigma/π dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme orbital sigma/π langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada orbital sigma/π ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjelaskan sifat monoatomik gas mulia.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme orbital sigma/π langkah demi langkah</h3></summary>
+  <summary><h3>C. Ion He2+ sebagai spesies kationik stabil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian teknik analisis terkait orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan eksistensi kation He_2⁺ dalam lucutan gas melalui pengurangan satu elektron antiikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme orbital sigma/π langkah demi langkah dalam teknik analisis terkait orbital sigma/π</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konfigurasi (σ_1s)² (σ*_1s)¹</li>
+    <li>Orde ikatan bersih b = 0,5</li>
+    <li>Energi disosiasi mencapai 238 kJ/mol</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait orbital sigma/π. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyingkirkan satu elektron dari orbital σ*_1s mengubah sistem tak stabil He_2 menjadi ion molekul yang kuat di fase gas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>b = (2 - 1)/2 = 0,5; R_e = 108 pm. Langkah: bandingkan nilai D_0 He_2⁺ dengan H_2⁺.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: D_0(He_2⁺) = 238 kJ/mol hampir menyamai kekuatan H_2⁺ (255 kJ/mol). Latihan: Berapa muatan dan jumlah elektron tak berpasangan He_2⁺? Kunci: +1, n = 1 (paramagnetik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar orbital sigma/π") dan subbab berikutnya ("Pertanyaan terbuka terkait orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak stabil saat bersentuhan dengan materi padat normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada orbital sigma/π ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bukti langsung daya prediksi teori MO.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait orbital sigma/π</h3></summary>
+  <summary><h3>D. Energi ionisasi molekul versus energi ionisasi atom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian teknik analisis terkait orbital sigma/π. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait orbital sigma/π.</p>
+  <p>Membandingkan energi yang dibutuhkan untuk melepaskan satu elektron dari H_2 terhadap atom H.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait orbital sigma/π dalam teknik analisis terkait orbital sigma/π</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>IE(H_2) berasal dari HOMO σ_1s yang lebih rendah dari 1s atom</li>
+    <li>IE(H_2) = 15,43 eV &gt; IE(H) = 13,60 eV</li>
+    <li>Pelepasan elektron melemahkan ikatan dan memanjangkan R_e</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena elektron ikatan σ_1s lebih terstabilkan dibanding orbital atom asal, ia lebih sulit dilepaskan ke ruang bebas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>IE_molekul ≈ -E_HOMO (teorema Koopmans). Langkah: bandingkan posisi E_HOMO terhadap energi 1s atom.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Selisih IE(H_2) - IE(H) = 1,83 eV menggambarkan besarnya stabilisasi energi ikatan per elektron. Latihan: Jika HOMO berupa orbital antiikatan (mis. O_2), apakah IE molekul lebih rendah dari atom? Kunci: Ya (IE(O_2)=12,1 eV &lt; IE(O)=13,6 eV).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme orbital sigma/π langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan relaksasi orbital setelah ionisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme orbital sigma/π langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
+  <p>Kunci interpretasi spektrum fotoelektron Bab 14.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan orbital sigma/π</h3></summary>
+  <summary><h3>E. Ringkasan panjang dan energi ikatan spesies periode satu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian teknik analisis terkait orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan seluruh data kuantitatif H_2⁺, H_2, dan He_2⁺ dalam satu tinjauan pembanding.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan orbital sigma/π dalam teknik analisis terkait orbital sigma/π</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Korelasi kuat antara naiknya b dan pendeknya R_e</li>
+    <li>Sifat magnetik sesuai paritas jumlah elektron</li>
+    <li>Peran sebagai uji standar kimia kuantum komputasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Data periode pertama menegaskan keterkaitan harmonis antara orde ikatan, panjang ikatan, energi disosiasi, dan sifat magnetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Rasio R_e(H_2)/R_e(H_2⁺) = 74/106 = 0,70. Langkah: periksa konsistensi antara rumus b dan data eksperimen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Kenaikan orde ikatan 0,5 → 1,0 memangkas panjang ikatan dari 106 pm menjadi 74 pm. Latihan: Spesies periode 1 manakah yang diamagnetik? Kunci: H_2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait orbital sigma/π. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait orbital sigma/π") dan subbab berikutnya ("Sintesis sementara mengenai orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Data pada fase gas suhu rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada orbital sigma/π ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai orbital sigma/π</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian teknik analisis terkait orbital sigma/π. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait orbital sigma/π.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai orbital sigma/π dalam teknik analisis terkait orbital sigma/π</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait orbital sigma/π untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
+  <p>Persiapan langsung menuju periode kedua yang lebih kaya.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen</h2></summary>
+<summary><h2>Bab 10: Molekul Diatomik Homonuklir Ringan (Li2 hingga N2)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen; Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen; Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis molekul homonuklir periode kedua dengan efek s-p mixing yang signifikan.</p>
 
   <details>
-  <summary><h3>A. Pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Molekul Li2 dan Be2 dari orbital valensi 2s</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan diagram MO kulit n=2 untuk logam alkali litium dan logam alkali tanah berilium.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian perbedaan pembentukan ikatan ionik dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Li_2: (σ_2s)², b = 1, D_0 = 105 kJ/mol</li>
+    <li>Be_2: (σ_2s)² (σ*_2s)², b = 0</li>
+    <li>Ikatan 2s-2s lebih lemah daripada 1s-1s karena lebih difus</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (perbedaan pembentukan ikatan ionik; kovalen) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Orbital 2s memiliki ukuran jauh lebih besar dari 1s sehingga jarak antar inti lebih lebar dan tumpang tindih lebih kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b(Li_2) = 1; b(Be_2) = 0. Langkah: periksa bahwa kulit inti 1s saling meniadakan (σ_1s² σ*_1s²).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Panjang ikatan Li_2 (267 pm) lebih dari tiga kali lipat H_2 (74 pm). Latihan: Mengapa Be_2 terdeteksi sangat lemah pada 10 kJ/mol secara eksperimen? Kunci: Interaksi 2s-2p kecil dan gaya dispersi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan spesies diatomik fase gas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan pembentukan ikatan ionik dan kovalen meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
+  <p>Lanjut ke pengisian orbital 2p pada B_2 hingga N_2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>B. Paramagnetisme tak terduga molekul B2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan pembentukan ikatan ionik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bukti bahwa B_2 memiliki dua elektron tak berpasangan melalui inversi urutan energi π_2p.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok hubungan dasar perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konfigurasi 6 e⁻ valensi: (σ_2s)² (σ*_2s)² (π_2p)²</li>
+    <li>Tanpa s-p mixing, σ_2p terisi penuh dan B_2 diamagnetik</li>
+    <li>Dengan s-p mixing, π_2p lebih rendah sehingga n = 2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (perbedaan pembentukan ikatan ionik; kovalen) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>B_2 adalah bukti eksperimental dramatis terjadinya pencampuran s-p yang mendorong σ_2p ke atas pasangan π_2p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>b(B_2) = (4 - 2)/2 = 1. Langkah: terapkan kaidah Hund pada dua orbital π_2p yang terdegenerasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Momen magnetik B_2 sesuai prediksi 2 elektron tak berpasangan yaitu μ = 2,83 μ_B. Latihan: Tentukan sifat magnetik ion B_2⁺. Kunci: Paramagnetik (n = 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas allotrop padat boron.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perbedaan pembentukan ikatan ionik dan kovalen, kekeliruan khas pembaca adalah tertukar antara perbedaan pembentukan ikatan ionik dan kovalen, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menegaskan pentingnya memperhatikan urutan energi aktual.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>C. Ikatan rangkap dua tanpa sigma pada molekul C2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan pembentukan ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis struktur unik C_2 yang terdiri dari dua ikatan π murni dan tidak memiliki ikatan σ bersih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konfigurasi 8 e⁻ valensi: (σ_2s)² (σ*_2s)² (π_2p)⁴</li>
+    <li>Kontribusi σ_2s dan σ*_2s saling menghapus</li>
+    <li>Dua ikatan π menghasilkan orde ikatan b = 2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dalam fase gas bersuhu sangat tinggi, molekul C_2 diamagnetik memiliki ikatan rangkap dua yang seluruhnya ditopang pasangan orbital π.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>b(C_2) = (6 - 2)/2 = 2; D_0 = 602 kJ/mol. Langkah: amati tidak adanya elektron di σ_2p pada keadaan dasar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Panjang ikatan C_2 (124 pm) jauh lebih pendek dari ikatan tunggal C-C (154 pm) dan bahkan lebih pendek dari etena (134 pm). Latihan: Hitung orde ikatan anion C_2²⁻ (ion asetilida). Kunci: b = 3 (isoelektronik dengan N_2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan status energi keadaan singlet vs triplet yang berdekatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan keajaiban teori MO dibanding gambar garis Lewis.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>D. Stabilitas luar biasa ikatan rangkap tiga pada N2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen.</p>
+  <p>Menjelaskan tingginya energi disosiasi dan sifat inert gas nitrogen berdasarkan pengisian penuh seluruh orbital ikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konfigurasi 10 e⁻ valensi: (σ_2s)² (σ*_2s)² (π_2p)⁴ (σ_2p)²</li>
+    <li>Seluruh orbital ikatan terisi, seluruh antiikatan valensi kosong</li>
+    <li>Orde ikatan b = 3 dengan D_0 = 945 kJ/mol</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N_2 menempati puncak kestabilan molekul diatomik periode kedua karena memiliki jumlah elektron ikatan maksimum sebelum mulai mengisi antiikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b(N_2) = (8 - 2)/2 = 3; R_e = 110 pm. Langkah: periksa bahwa LUMO adalah 1π_g* berenergi tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Energi disosiasi N_2 sebesar 945 kJ/mol membutuhkan suhu ribuan derajat atau katalis khusus (Haber-Bosch) untuk dipecah. Latihan: Tentukan orde ikatan dan sifat magnetik N_2⁺. Kunci: b = 2,5, paramagnetik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Data untuk fase gas diatomik netral.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan pembentukan ikatan ionik dan kovalen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Titik puncak kurva energi ikatan sebelum penurunan di O_2 dan F_2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>E. Ringkasan efek pencampuran s-p pada deret Li2-N2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan pembentukan ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi pergeseran celah energi HOMO-LUMO dan energi ikatan sepanjang lima molekul awal periode dua.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Celah ΔE(2s-2p) meningkat dari 2,6 eV (Li) ke 12 eV (N)</li>
+    <li>Semua spesies memiliki σ_2p di atas π_2p</li>
+    <li>Puncak D_0 tercapai tepat pada N_2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemahaman pergeseran energi 2s-2p merangkum alasan semua keanehan magnetik dan panjang ikatan pada setengah awal periode kedua.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tren b: 1 (Li_2), 0 (Be_2), 1 (B_2), 2 (C_2), 3 (N_2). Langkah: plot b terhadap nomor atom Z untuk melihat pola gunung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Penurunan energi 2s jauh lebih cepat daripada 2p seiring naiknya muatan inti efektif Z_eff. Latihan: Unsur mana yang memiliki s-p mixing paling lemah di antara Li hingga N? Kunci: N.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Sintesis sementara mengenai perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan tren kualitatif dengan data eksperimen gas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perbedaan pembentukan ikatan ionik dalam pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (perbedaan pembentukan ikatan ionik; kovalen) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar perbedaan pembentukan ikatan ionik dan kovalen untuk dipakai pada bab berikutnya, "Keterkaitan pendekatan MO dengan bahasan lain di buku ini". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
+  <p>Beralih ke kelompok berat tanpa inversi di Bab 11.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Keterkaitan pendekatan MO dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 11: Molekul Diatomik Homonuklir Berat (O2 dan F2)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui besaran penentu dan hubungan dasar pendekatan MO; Mekanisme pendekatan MO langkah demi langkah; Penerapan pendekatan MO pada kasus nyata; Batas keabsahan dan kegagalan model pendekatan MO. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan pendekatan MO dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas molekul O_2, F_2, dan Ne_2 di mana s-p mixing lemah sehingga σ_2p berada di bawah π_2p.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar pendekatan MO</h3></summary>
+  <summary><h3>A. Diagram orbital molekul dioksigen O2 dan triplet dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian keterkaitan pendekatan MO dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan pendekatan MO dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini.</p>
+  <p>Menjelaskan keberhasilan klasik teori MO memprediksi sifat paramagnetik gas oksigen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar pendekatan MO pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>12 e⁻ valensi: (σ_2s)² (σ*_2s)² (σ_2p)² (π_2p)⁴ (π*_2p)²</li>
+    <li>Dua elektron terakhir menghuni π*_x dan π*_y terpisah</li>
+    <li>Orde ikatan b = 2, spin total S = 1 (triplet)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>O_2 menjadi bukti terkuat keunggulan teori MO karena menjelaskan secara alami mengapa oksigen cair menempel di antara kutub magnet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>b(O_2) = (8 - 4)/2 = 2; μ = 2,83 μ_B. Langkah: pastikan mengisi σ_2p sebelum π_2p.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pendekatan MO dengan bahasan lain di buku ini diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Energi disosiasi O_2 (498 kJ/mol) lebih rendah daripada C_2 (602 kJ/mol) meski sama-sama b = 2 karena efek destabilisasi antiikatan π*. Latihan: Hitung b dan μ untuk oksigen singlet (keduanya berpasangan). Kunci: b = 2, μ = 0 μ_B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan pendekatan MO dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme pendekatan MO langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan interaksi lintas kulit n=1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian keterkaitan pendekatan MO dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme pendekatan MO langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan pendekatan MO dengan bahasan lain di buku ini dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mendasari pemahaman ion oksigen di subbab B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme pendekatan MO langkah demi langkah</h3></summary>
+  <summary><h3>B. Deret ion superoksida dan peroksida dari O2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian keterkaitan pendekatan MO dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan pendekatan MO dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini.</p>
+  <p>Menganalisis perubahan panjang dan kekuatan ikatan saat elektron ditambah atau dilepas dari π*_2p.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pendekatan MO langkah demi langkah dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>O_2⁺ (dioksigenil): 11 e⁻, b = 2,5</li>
+    <li>O_2⁻ (superoksida): 13 e⁻, b = 1,5</li>
+    <li>O_2²⁻ (peroksida): 14 e⁻, b = 1,0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada keterkaitan pendekatan MO dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penambahan elektron ke orbital antiikatan π* secara sistematis melemahkan ikatan dan memanjangkan jarak O-O.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Δb = -0,5 per elektron tambahan pada π*. Langkah: cek sifat magnetik berdasarkan ganjil-genapnya elektron.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan pendekatan MO dengan bahasan lain di buku ini diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Perubahan dari O_2 (121 pm) ke O_2²⁻ (149 pm) memperpanjang ikatan sebesar 28 pm akibat tambahan 2 elektron antiikatan. Latihan: Tentukan ion mana yang diamagnetik di antara O_2⁺, O_2⁻, dan O_2²⁻. Kunci: O_2²⁻.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pendekatan MO") dan subbab berikutnya ("Penerapan pendekatan MO pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Data panjang ikatan peroksida merujuk pada padatan kristal ionik tipikal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pendekatan MO pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan pendekatan MO dengan bahasan lain di buku ini dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Penerapan langsung konsep antiikatan di kimia anorganik dan biokimia.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan pendekatan MO pada kasus nyata</h3></summary>
+  <summary><h3>C. Ikatan tunggal lemah pada molekul difluor F2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian keterkaitan pendekatan MO dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan rendahnya energi disosiasi F_2 melalui penuhnya pasangan orbital π dan π*.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan pendekatan MO pada kasus nyata dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>14 e⁻ valensi: (σ_2s)² (σ*_2s)² (σ_2p)² (π_2p)⁴ (π*_2p)⁴</li>
+    <li>Seluruh efek π dan π* saling menghapus menyisakan 1 σ</li>
+    <li>Orde ikatan b = 1 dengan D_0 hanya 155 kJ/mol</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan pendekatan MO dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tolakan pasangan elektron bebas yang rapat di kulit kecil 2p menyebabkan ikatan tunggal F-F sangat lemah dan mudah diputus sehingga fluorin sangat reaktif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b(F_2) = (8 - 6)/2 = 1; R_e = 142 pm. Langkah: bandingkan jarak ikatan F_2 dengan O_2 (121 pm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Energi ikatan F_2 (155 kJ/mol) lebih rendah daripada Cl_2 (243 kJ/mol) karena tolakan antar elektron non-ikatan di atom F yang sangat kecil. Latihan: Tentukan sifat magnetik F_2. Kunci: Diamagnetik (n = 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme pendekatan MO langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan efek pasangan bebas dalam model MO minimal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pendekatan MO langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem orde ikatan setengah kali (nb-na); He2 berorde nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjelaskan sifat oksidator paling kuat unsur fluorin.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model pendekatan MO</h3></summary>
+  <summary><h3>D. Ketidakstabilan molekul Ne2 akibat kulit penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian keterkaitan pendekatan MO dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menegaskan bahwa neon memiliki orde ikatan nol karena seluruh MO kulit valensi n=2 terisi penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model pendekatan MO pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>16 e⁻ valensi mengisi 8 MO (4 ikatan, 4 antiikatan)</li>
+    <li>Orde ikatan b = (8 - 8)/2 = 0</li>
+    <li>Tidak membentuk molekul kovalen stabil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada keterkaitan pendekatan MO dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Seperti helium, terisinya penuh seluruh orbital ikatan dan antiikatan menghapus gaya tarik kovalen antar dua atom neon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b(Ne_2) = 0. Langkah: pastikan kesesuaian rumus jumlah elektron valensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Neon hanya dapat berasosiasi sangat lemah melalui gaya London pada suhu kriogenik (~27 K). Latihan: Berapa banyak orbital antiikatan valensi yang terisi pada Ne_2? Kunci: 4 orbital (8 elektron).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan pendekatan MO pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas eksimer Ne_2*.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pendekatan MO pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Menutup deret lengkap homonuklir periode kedua.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pendekatan MO</h3></summary>
+  <summary><h3>E. Pola periodik panjang dan energi ikatan Li2-Ne2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian keterkaitan pendekatan MO dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum tren simetris naik-turun orde ikatan dan energi disosiasi dari Li_2 hingga Ne_2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pendekatan MO dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>b naik dari 1 (Li_2) ke 3 (N_2) lalu turun ke 0 (Ne_2)</li>
+    <li>R_e minimum tepat pada N_2 (110 pm)</li>
+    <li>D_0 maksimum tepat pada N_2 (945 kJ/mol)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan pendekatan MO dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kurva orde ikatan terhadap nomor atom berbentuk segitiga simetris yang membuktikan kekuatan prediktif teori MO untuk seluruh periode kedua.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tren D_0 (kJ/mol): 105 (Li_2), 290 (B_2), 602 (C_2), 945 (N_2), 498 (O_2), 155 (F_2). Langkah: amati kebalikan arah antara R_e dan D_0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Penurunan energi ikatan dari N_2 (945) ke F_2 (155) mencapai 790 kJ/mol akibat penambahan 4 elektron antiikatan π*. Latihan: Spesies manakah yang memiliki panjang ikatan terpendek di periode 2? Kunci: N_2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan pendekatan MO dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Semua nilai mengacu pada fase gas netral.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan pendekatan MO dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pendalaman: pendekatan MO". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Persiapan melompat ke molekul heteronuklir Bab 12.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Pendalaman: pendekatan MO</h2></summary>
+<summary><h2>Bab 12: Molekul Diatomik Heteronuklir dan Ikatan Polar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian pendekatan MO dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pendekatan MO; Mekanisme pendekatan MO langkah demi langkah; Teknik pengukuran yang terkait dengan pendekatan MO. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: pendekatan MO sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pergeseran energi orbital atom asal akibat perbedaan elektronegativitas dan dampaknya pada distribusi muatan.</p>
 
   <details>
-  <summary><h3>A. Pengertian pendekatan MO dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Ketidaksetaraan energi orbital atom αA ≠ αB</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendalaman: pendekatan MO. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pendekatan MO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan kemiringan diagram MO dan kontribusi koefisien c_A vs c_B pada orbital ikatan dan antiikatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pendekatan MO dalam pendalaman: pendekatan MO</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Atom lebih elektronegatif memiliki energi orbital lebih rendah</li>
+    <li>MO ikatan didominasi atom lebih elektronegatif (|c_B| &gt; |c_A|)</li>
+    <li>MO antiikatan didominasi atom kurang elektronegatif (|c_A| &gt; |c_B|)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perbedaan elektronegativitas memecah simetri koefisien LCAO sehingga pasangan elektron ikatan lebih sering berada dekat atom yang lebih elektronegatif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ψ_b = c_A φ_A + c_B φ_B, dengan c_B² &gt; c_A² bila α_B &lt; α_A. Langkah: periksa jumlah c_A² + c_B² = 1 (pada S=0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika c_A = 0,50 dan c_B = 0,866, maka peluang elektron berada di atom B adalah 75% dan di atom A adalah 25%. Latihan: Berapa muatan parsial q_B pada ikatan tunggal 2 elektron tersebut? Kunci: -0,50 e.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan tumpang tindih S dalam estimasi populasi Mulliken kasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian pendalaman: pendekatan MO. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Menjelaskan lahirnya momen dipol listrik molekul.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pendekatan MO</h3></summary>
+  <summary><h3>B. Diagram orbital molekul hidrogen fluorida HF</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendalaman: pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun pencampuran antara H 1s dan F 2p_z serta identifikasi orbital non-ikatan F 2p_x/y.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendalaman: pendekatan MO</li>
-    <li>Pokok hubungan dasar pendekatan MO pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Energi F 2s sangat rendah sehingga hampir tidak bercampur</li>
+    <li>H 1s (-13,6 eV) berkopling dengan F 2p_z (-18,6 eV)</li>
+    <li>F 2p_x dan 2p_y tetap berupa pasangan non-ikatan (1π)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada pendalaman: pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>HF adalah model utama ikatan heteronuklir polar dengan kontribusi besar orbital non-ikatan murni.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Orde ikatan HF = 1 (satu pasangan di 3σ). Langkah: hitung jumlah elektron valensi (1 H + 7 F = 8 e⁻).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dari 8 e⁻ valensi HF, 2 di 1σ (hampir murni F 2s), 2 di 3σ (ikatan polar), dan 4 di 1π (non-ikatan F). Latihan: Berapa elektron tak berpasangan pada HF? Kunci: 0 (diamagnetik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: pendekatan MO. Ruang subbab sebelumnya ("Pengertian pendekatan MO dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pendekatan MO langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sifat asosiasi ikatan hidrogen antar molekul HF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pendekatan MO dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pendekatan MO langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: pendekatan MO. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menunjukkan sifat kepolaran kuat melalui koefisien MO.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme pendekatan MO langkah demi langkah</h3></summary>
+  <summary><h3>C. Molekul karbon monoksida CO dan reaktivitas ligan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendalaman: pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa CO (isoelektronik N_2) berikatan lebih kuat dari N_2 dan memiliki HOMO di karbon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pendekatan MO langkah demi langkah dalam pendalaman: pendekatan MO</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>CO memiliki 10 e⁻ valensi dengan orde ikatan b = 3</li>
+    <li>Energi orbital C lebih tinggi dari O sehingga HOMO (5σ) terpusat di karbon</li>
+    <li>Pasangan 5σ bertindak sebagai donor elektron ke logam transisi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Meskipun oksigen lebih elektronegatif, orbital tertinggi terisi HOMO pada CO justru terlokalisasi di sisi atom karbon sehingga menjelaskan orientasi ikatan CO pada hemoglobin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>b(CO) = (8 - 2)/2 = 3; D_0 = 1076 kJ/mol. Langkah: amati polaritas kecil momen dipol CO (0,11 D dengan ujung negatif di C).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Energi ikatan CO (1076 kJ/mol) melampaui N_2 (945 kJ/mol) karena kontribusi ionik kecil memperkuat ikatan. Latihan: Apa atom pengikat utama CO terhadap Fe pada kompleks karbonil? Kunci: Karbon.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pendekatan MO") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan pembahasan detail back-bonding d-π* logam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pendekatan MO ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Contoh klasik kejutan intuitif dari teori MO.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan pendekatan MO</h3></summary>
+  <summary><h3>D. Radikal nitrik oksida NO dan perannya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendalaman: pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis konfigurasi 11 elektron valensi NO yang menghasilkan satu elektron tunggal pada orbital 2π*.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pendekatan MO dalam pendalaman: pendekatan MO</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Isoelektronik dengan O_2⁺, b = 2,5</li>
+    <li>Elektron ganjil terletak di orbital antiikatan π* terpusat di N</li>
+    <li>Momen magnetik 1,73 μ_B dan reaktivitas radikal bebas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keberadaan satu elektron antiikatan mempermudah oksidasi NO menjadi kation nitrosonium NO⁺ yang jauh lebih kuat ikatannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b(NO) = 2,5; b(NO⁺) = 3,0; b(NO⁻) = 2,0. Langkah: periksa perubahan panjang ikatan saat elektron π* dilepas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Panjang ikatan menyusut dari 115 pm (NO) menjadi 106 pm (NO⁺) saat elektron antiikatan terlepas. Latihan: Bagaimana sifat magnetik ion NO⁺? Kunci: Diamagnetik (n = 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: pendekatan MO. Ruang subbab sebelumnya ("Mekanisme pendekatan MO langkah demi langkah") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan elektronik gas tanpa membahas jalur biologisnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pendekatan MO langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pendekatan MO rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: pendekatan MO. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menegaskan konsistensi aturan MO pada spesies heteronuklir ganjil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam pendekatan MO</h3></summary>
+  <summary><h3>E. Perbandingan molekul isoelektronik dan stabilitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendalaman: pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan sifat N_2, CO, CN⁻, dan NO⁺ yang semuanya memiliki tepat 10 elektron valensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pendekatan MO dalam pendalaman: pendekatan MO</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Seluruhnya memiliki orde ikatan b = 3</li>
+    <li>Energi orbital dan momen dipol berbeda sesuai selisih Z</li>
+    <li>Struktur elektronik valensi hampir identik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konsep isoelektronik mempermudah prediksi orde ikatan dan geometri awal berbagai ion dan molekul heteronuklir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Total elektron valensi = 10 untuk N_2, CO, CN⁻, NO⁺. Langkah: hitung total Z valensi dikurangi muatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: CN⁻ (4 C + 5 N + 1 muatan = 10 e⁻) memiliki b = 3 dan sifat ikatan sangat mirip CO. Latihan: Berapa orde ikatan anion BO⁻ (3+6+1=10 e⁻)? Kunci: 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: pendekatan MO. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pendekatan MO") dan subbab berikutnya ("Sintesis sementara mengenai pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perbedaan solvatasi dan kestabilan fasa larutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendalaman: pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pendekatan MO dalam pendalaman: pendekatan MO</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: pendekatan MO untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami orbital sigma/π". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendalaman: pendekatan MO dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup kajian diatomik sebelum melangkah ke molekul poliatomik.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Perbandingan pendekatan dalam memahami orbital sigma/π</h2></summary>
+<summary><h2>Bab 13: Pengantar Orbital Molekul Terdelokalisasi Poliatomik</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian orbital sigma/π dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar orbital sigma/π; Mekanisme orbital sigma/π langkah demi langkah; Sejarah singkat pemahaman tentang orbital sigma/π. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami orbital sigma/π sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas gagasan MO ke sistem tiga atom atau lebih guna menjelaskan delokalisasi tanpa struktur resonansi buatan.</p>
 
   <details>
-  <summary><h3>A. Pengertian orbital sigma/π dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Ikatan tiga-pusat empat-elektron pada ion linear</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian perbandingan pendekatan dalam memahami orbital sigma/π. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan stabilitas ion seperti I_3⁻ dan FHF⁻ memakai tiga orbital atom segaris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian orbital sigma/π dalam perbandingan pendekatan dalam memahami orbital sigma/π</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kombinasi menghasilkan 1 MO ikatan, 1 non-ikatan, dan 1 antiikatan</li>
+    <li>4 elektron mengisi orbital ikatan dan non-ikatan</li>
+    <li>Orde ikatan bersih 0,5 per ikatan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami orbital sigma/π. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Model 3c-4e menghilangkan kebutuhan memperluas oktet kulit valensi secara berlebihan pada molekul hipervalen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>b_per_ikatan = (2 - 0)/2 / 2 = 0,5. Langkah: bagi total orde ikatan bersih 1 kepada dua pasangan ikatan setara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada ion linier F-H-F⁻, masing-masing ikatan H-F memiliki orde ikatan 0,5 dan simetri panjang ikatan sama. Latihan: Berapa elektron berada pada MO antiikatan pada sistem 3c-4e? Kunci: 0 elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami orbital sigma/π. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sudut tekuk VSEPR (dibahas di Buku 11).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, orbital sigma/π meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami orbital sigma/π. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar delokalisasi molekul poliatomik.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar orbital sigma/π</h3></summary>
+  <summary><h3>B. Ikatan tiga-pusat dua-elektron pada diborana B2H6</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian perbandingan pendekatan dalam memahami orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerangkan jembatan hidrogen kekurangan elektron B-H-B melalui satu orbital ikatan bersama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami orbital sigma/π</li>
-    <li>Pokok hubungan dasar orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tiga atom berbagi sepasang elektron (2 e⁻)</li>
+    <li>Mengisi penuh satu MO ikatan 3c-2e yang sangat rendah</li>
+    <li>Orde ikatan 0,5 per jembatan B-H</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami orbital sigma/π. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Molekul kekurangan elektron seperti diborana tetap stabil karena pasangan elektron tunggal dapat memeluk tiga inti sekaligus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>b_per_sisi = 1/2 = 0,5. Langkah: bedakan panjang ikatan B-H terminal (119 pm) dan jembatan (133 pm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ikatan jembatan B-H pada B_2H_6 lebih panjang 14 pm dari B-H terminal karena orde ikatannya setengah. Latihan: Berapa total elektron pada satu jembatan B-H-B? Kunci: 2 elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami orbital sigma/π. Ruang subbab sebelumnya ("Pengertian orbital sigma/π dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme orbital sigma/π langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan konsep lokal tanpa matriks karakter penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian orbital sigma/π dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme orbital sigma/π langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami orbital sigma/π dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada orbital sigma/π, kekeliruan khas pembaca adalah tertukar antara orbital sigma/π dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memperlihatkan keterbatasan deskripsi ikatan dua-pusat biasa.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme orbital sigma/π langkah demi langkah</h3></summary>
+  <summary><h3>C. Konsep delokalisasi pi pada molekul ozon O3</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian perbandingan pendekatan dalam memahami orbital sigma/π. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital sigma/π — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggambarkan penyebaran dua elektron π merata pada ketiga atom oksigen secara simultan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme orbital sigma/π langkah demi langkah dalam perbandingan pendekatan dalam memahami orbital sigma/π</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tiga orbital p tegak lurus bidang membentuk ψ_1 (ikat), ψ_2 (non), ψ_3 (anti)</li>
+    <li>Empat elektron π mengisi ψ_1 dan ψ_2</li>
+    <li>Kedua panjang ikatan O-O terukur identik 128 pm</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teori MO menggantikan gambar dua struktur resonansi Lewis dengan satu fungsi gelombang terdelokalisasi tunggal yang lebih akurat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b_O-O = 1 (σ) + 0,5 (π) = 1,5. Langkah: rata-ratakan ikatan π tunggal di antara dua sisi ikatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Panjang ikatan O_3 (128 pm) berada tepat di antara ikatan tunggal O-O (148 pm) dan rangkap dua O_2 (121 pm). Latihan: Berapa orde ikatan rata-rata pada ion nitrat NO_3⁻ (1 π terbagi 3 ikatan)? Kunci: 1,33.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami orbital sigma/π. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar orbital sigma/π") dan subbab berikutnya ("Sejarah singkat pemahaman tentang orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas kerangka π; bentuk tekuk dipelajari di Buku 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada orbital sigma/π rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami orbital sigma/π. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjembatani sistem terkonjugasi organik.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang orbital sigma/π</h3></summary>
+  <summary><h3>D. Metode Hückel sederhana untuk sistem pi butadiena</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian perbandingan pendekatan dalam memahami orbital sigma/π. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital sigma/π — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung energi empat orbital π pada sistem terkonjugasi 1,3-butadiena.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang orbital sigma/π dalam perbandingan pendekatan dalam memahami orbital sigma/π</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Asumsi S_ij = δ_ij, H_ii = α, H_ij = β (tetangga)</li>
+    <li>Energi eigen E_k = α + 2β cos(kπ / (N + 1))</li>
+    <li>Energi delokalisasi menstabilkan sistem konjugasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teori Hückel memisahkan elektron π dari kerangka σ untuk memberi estimasi cepat energi delokalisasi hidrokarbon aromatik dan poliena.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk N = 4: E = α ± 1,618β dan α ± 0,618β. Langkah: isi 4 elektron π ke dua tingkat terbawah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Energi total π butadiena adalah 4α + 4,472β, lebih rendah 0,472β dibandingkan dua etena terisolasi (4α + 4β). Latihan: Hitung jumlah simpul orbital π tertinggi (k=4) butadiena. Kunci: 3 simpul.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme orbital sigma/π langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan interaksi antar elektron eksplisit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme orbital sigma/π langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami orbital sigma/π dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pengantar teori aromatisitas benzena.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai orbital sigma/π</h3></summary>
+  <summary><h3>E. Aromatisitas benzena dan aturan Hückel 4n+2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian perbandingan pendekatan dalam memahami orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan kestabilan luar biasa cincin benzena dari terisinya penuh kulit π tertutup pada lingkaran 6 atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai orbital sigma/π dalam perbandingan pendekatan dalam memahami orbital sigma/π</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Energi melingkar: E_k = α + 2β cos(2πk / N)</li>
+    <li>Satu orbital dasar (α+2β) diikuti dua pasang degenerat</li>
+    <li>6 elektron π mengisi penuh seluruh orbital ikatan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Aturan 4n+2 menunjukkan bahwa sistem siklik planar terkonjugasi mendapat stabilisasi ekstra besar ketika semua orbital ikatannya terisi tertutup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>E_delok(benzena) = (6α + 8β) - (6α + 6β) = 2β. Langkah: bandingkan terhadap tiga ikatan rangkap terisolasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan β ≈ -75 kJ/mol, energi resonansi benzena mendekati 150 kJ/mol sehingga benzena tahan terhadap adisi biasa. Latihan: Tentukan nilai n untuk benzena (6 e⁻ π). Kunci: n = 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami orbital sigma/π. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus sistem planar siklik terkonjugasi penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami orbital sigma/π untuk dipakai pada bab berikutnya, "Model teoretis untuk orbital ikatan antiikatan dan orde ikatan". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup kajian delokalisasi poliatomik dan membuka aspek karakterisasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Model teoretis untuk orbital ikatan antiikatan dan orde ikatan</h2></summary>
+<summary><h2>Bab 14: Spektroskopi Fotoelektron dan Verifikasi Tingkat Energi MO</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian orbital ikatan antiikatan dan orde ikatan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar orbital ikatan antiikatan dan orde ikatan; Bukti, data, dan contoh pendukung orbital ikatan antiikatan dan orde ikatan; Penerapan orbital ikatan antiikatan dan orde ikatan pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk orbital ikatan antiikatan dan orde ikatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas bukti eksperimental paling langsung terhadap posisi energi orbital molekul melalui pelepasan elektron oleh foton.</p>
 
   <details>
-  <summary><h3>A. Pengertian orbital ikatan antiikatan dan orde ikatan dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prinsip dasar spektroskopi fotoelektron UPS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital ikatan antiikatan dan orde ikatan secara tepat dalam rangkaian model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital ikatan antiikatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung energi ikat orbital E_b dari energi kinetik elektron yang terlempar oleh foton UV.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian orbital ikatan antiikatan dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan</li>
-    <li>Pokok orde ikatan pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Sumber foton He-I berenergi 21,22 eV</li>
+    <li>Kekekalan energi: hν = IE + E_kin</li>
+    <li>Tiap puncak spektrum mencerminkan satu orbital molekul</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital ikatan antiikatan dan orde ikatan dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — orbital ikatan antiikatan; orde ikatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk orbital ikatan antiikatan dan orde ikatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Spektroskopi fotoelektron ultraviolet (UPS) memetakan langsung tangga energi orbital molekul yang diramalkan teori LCAO.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital ikatan antiikatan dan orde ikatan bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital ikatan antiikatan dan orde ikatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>IE_i = hν - E_kin,i. Langkah: kurangkan energi kinetik terukur elektron dari energi foton datang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk orbital ikatan antiikatan dan orde ikatan diambil kasus yang memuat orbital ikatan antiikatan, lalu orbital ikatan antiikatan dan orde ikatan dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital ikatan antiikatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital ikatan antiikatan dan orde ikatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dengan foton He-I (21,22 eV), elektron N_2 terlempar pada E_kin = 5,64 eV menunjukkan IE = 15,58 eV (orbital 3σ_g). Latihan: Hitung E_kin bila orbital 1π_u memiliki IE = 16,98 eV. Kunci: 4,24 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk orbital ikatan antiikatan dan orde ikatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar orbital ikatan antiikatan dan orde ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas detail instrumen penganalisis energi elektron.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, orbital ikatan antiikatan dan orde ikatan meletakkan bekal bagi seluruh rangkaian model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar orbital ikatan antiikatan dan orde ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan model teoretis untuk orbital ikatan antiikatan dan orde ikatan dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Verifikasi utama posisi σ_2p dan π_2p pada N_2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar orbital ikatan antiikatan dan orde ikatan</h3></summary>
+  <summary><h3>B. Teorema Koopmans dan pendekatan energi orbital</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital ikatan antiikatan dan orde ikatan secara tepat dalam rangkaian model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital ikatan antiikatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghubungkan nilai negatif energi orbital -ε_i dengan energi ionisasi vertikal eksperimen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan</li>
-    <li>Pokok hubungan dasar orbital ikatan antiikatan pada subbab ini</li>
-    <li>Pokok orde ikatan pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>IE_i ≈ -ε_i pada geometri tetap (ionisasi vertikal)</li>
+    <li>Asumsi orbital lain tidak bereaksi (frozen-orbital)</li>
+    <li>Keakuratan tipikal dalam rentang 1 eV</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital ikatan antiikatan dan orde ikatan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — orbital ikatan antiikatan; orde ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Teorema Koopmans menyediakan jembatan praktis untuk membandingkan hasil perhitungan teori kuantum dengan spektrum eksperimental.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital ikatan antiikatan dan orde ikatan diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital ikatan antiikatan dan orde ikatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>IE_vertikal = -ε_i. Langkah: abaikan sedikit kompensasi antara energi relaksasi dan korelasi elektron.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital ikatan antiikatan dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada orbital ikatan antiikatan dan orde ikatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital ikatan antiikatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital ikatan antiikatan dan orde ikatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada N_2, energi orbital terhitung 3σ_g sekitar -17,3 eV sedikit lebih dalam dari IE ukur 15,58 eV akibat efek relaksasi. Latihan: Jika ε_HOMO = -12,5 eV, berapa taksiran IE_vertikal? Kunci: 12,5 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Ruang subbab sebelumnya ("Pengertian orbital ikatan antiikatan dan orde ikatan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung orbital ikatan antiikatan dan orde ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan energi korelasi pasca-Hartree-Fock.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian orbital ikatan antiikatan dan orde ikatan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, orbital ikatan antiikatan dan orde ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung orbital ikatan antiikatan dan orde ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital ikatan antiikatan dan orde ikatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada orbital ikatan antiikatan dan orde ikatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Alat validasi teoretis standar pada penelitian kimia fisika.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung orbital ikatan antiikatan dan orde ikatan</h3></summary>
+  <summary><h3>C. Struktur vibrasi halus pada puncak fotoelektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital ikatan antiikatan dan orde ikatan secara tepat dalam rangkaian model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital ikatan antiikatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis lebar dan banyaknya garis vibrasi dalam satu pita PES untuk menentukan karakter ikatan MO.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung orbital ikatan antiikatan pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pita tajam tunggal menandakan orbital non-ikatan</li>
+    <li>Deret pita lebar menandakan orbital ikatan atau antiikatan kuat</li>
+    <li>Jarak antar garis menunjukkan frekuensi vibrasi kation</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital ikatan antiikatan dan orde ikatan, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — orbital ikatan antiikatan; orde ikatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk orbital ikatan antiikatan dan orde ikatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pelepasan elektron dari orbital ikatan mengubah jarak kesetimbangan R_e sehingga memicu eksitasi banyak tingkat vibrasi sesuai prinsip Franck-Condon.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital ikatan antiikatan dan orde ikatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital ikatan antiikatan dan orde ikatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>ΔE_vib = ħω_ion. Langkah: bandingkan frekuensi vibrasi kation dengan molekul netralnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk orbital ikatan antiikatan dan orde ikatan yang memuat orbital ikatan antiikatan: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada orbital ikatan antiikatan dan orde ikatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital ikatan antiikatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital ikatan antiikatan dan orde ikatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika melepas elektron dari N_2 menurunkan frekuensi vibrasi dari 2330 cm^-1 ke 2175 cm^-1, berarti elektron berasal dari orbital ikatan. Latihan: Jika frekuensi naik saat ionisasi, dari jenis MO mana elektron dilepas? Kunci: Orbital antiikatan (seperti O_2⁺).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar orbital ikatan antiikatan dan orde ikatan") dan subbab berikutnya ("Penerapan orbital ikatan antiikatan dan orde ikatan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis vibrasi kualitatif; spektroskopi lengkap di Buku 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar orbital ikatan antiikatan dan orde ikatan" sebagai bekal masuk; tanpa bekal itu, orbital ikatan antiikatan dan orde ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan orbital ikatan antiikatan dan orde ikatan pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membuktikan secara langsung label ikatan/antiikatan/non-ikatan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan orbital ikatan antiikatan dan orde ikatan pada kasus nyata</h3></summary>
+  <summary><h3>D. Bukti eksperimental urutan energi pada N2 dan O2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital ikatan antiikatan dan orde ikatan secara tepat dalam rangkaian model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Pada akhir subbab, pembaca sanggup membedakan orbital ikatan antiikatan dari orde ikatan dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan.</p>
+  <p>Membandingkan posisi pita fotoelektron N_2 dan O_2 untuk memverifikasi keberadaan s-p mixing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan orbital ikatan antiikatan dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan</li>
-    <li>Pokok orde ikatan pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pada N_2: pita pertama 3σ_g (15,6 eV), kedua 1π_u (17,0 eV)</li>
+    <li>Pada O_2: pita pertama 1π_g* (12,1 eV), pita kedua 1π_u (16,7 eV)</li>
+    <li>Konfirmasi inversi s-p mixing di bawah O_2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital ikatan antiikatan dan orde ikatan dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (orbital ikatan antiikatan; orde ikatan) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk orbital ikatan antiikatan dan orde ikatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Spektrum PES menghilangkan seluruh keraguan teoretis dengan menunjukkan secara gamblang urutan aktual energi HOMO dan HOMO-1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital ikatan antiikatan dan orde ikatan bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital ikatan antiikatan dan orde ikatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selisih N_2(3σ_g - 1π_u) ≈ 1,4 eV. Langkah: identifikasi ketajaman pita untuk membedakan σ dan π.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk orbital ikatan antiikatan dan orde ikatan diambil kasus yang memuat orbital ikatan antiikatan, lalu orbital ikatan antiikatan dan orde ikatan dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital ikatan antiikatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital ikatan antiikatan dan orde ikatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada O_2, pita pertama (12,1 eV) memiliki struktur vibrasi melebar dengan frekuensi naik (1860 cm^-1 dibanding 1556 cm^-1 netral), mengonfirmasi ia adalah π*. Latihan: Mengapa IE pertama O_2 lebih rendah daripada N_2? Kunci: Karena elektron dilepas dari orbital antiikatan π*.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung orbital ikatan antiikatan dan orde ikatan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan orbital ikatan antiikatan dan orde ikatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk fasa gas tekanan rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung orbital ikatan antiikatan dan orde ikatan" sebagai bekal masuk; tanpa bekal itu, orbital ikatan antiikatan dan orde ikatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan orbital ikatan antiikatan dan orde ikatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan model teoretis untuk orbital ikatan antiikatan dan orde ikatan dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada orbital ikatan antiikatan dan orde ikatan, kekeliruan khas pembaca adalah tertukar antara orbital ikatan antiikatan dan orde ikatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menutup bukti eksperimental spektroskopi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan orbital ikatan antiikatan dan orde ikatan</h3></summary>
+  <summary><h3>E. Pita energi dalam molekul besar dan jembatan zat padat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital ikatan antiikatan dan orde ikatan secara tepat dalam rangkaian model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital ikatan antiikatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggambarkan penyempitan celah energi saat rantai atom terkonjugasi bertambah panjang menuju tak hingga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan orbital ikatan antiikatan dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan</li>
-    <li>Pokok orde ikatan pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>N = 2 (etena): 1 ikat, 1 anti</li>
+    <li>N besar (poliena): banyak tingkat energi berimpitan</li>
+    <li>Batas kontinu menghasilkan pita valensi dan konduksi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital ikatan antiikatan dan orde ikatan sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — orbital ikatan antiikatan; orde ikatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketika jumlah atom dalam rantai bertambah sangat banyak, orbital molekul diskrit menyatu membentuk struktur pita yang dipelajari dalam fisika zat padat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital ikatan antiikatan dan orde ikatan diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital ikatan antiikatan dan orde ikatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔE_HOMO-LUMO ∝ 1 / N (pendekatan rantai konjugasi 1D). Langkah: amati bahwa warna zat bergeser ke panjang gelombang lebih panjang saat N naik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital ikatan antiikatan dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada orbital ikatan antiikatan dan orde ikatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital ikatan antiikatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital ikatan antiikatan dan orde ikatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: β-karotena (11 ikatan rangkap terkonjugasi) menyerap cahaya biru (450 nm) sehingga tampak berwarna jingga terang. Latihan: Mengapa etena (N=2) tidak berwarna? Kunci: Celah energi di daerah UV (165 nm).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Ruang subbab sebelumnya ("Penerapan orbital ikatan antiikatan dan orde ikatan pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>TIDAK membahas pita konduksi logam (cabang Fisika Zat Padat).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan orbital ikatan antiikatan dan orde ikatan pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, orbital ikatan antiikatan dan orde ikatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk orbital ikatan antiikatan dan orde ikatan untuk dipakai pada bab berikutnya, "Bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital ikatan antiikatan dan orde ikatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada orbital ikatan antiikatan dan orde ikatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk orbital ikatan antiikatan dan orde ikatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Jembatan alami menuju topik ikatan di buku lain.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</h2></summary>
+<summary><h2>Bab 15: Aplikasi Teori MO pada Reaktivitas dan Fotokimia</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen; Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata; Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen; Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendemonstrasikan penggunaan orbital frontier HOMO-LUMO untuk meramalkan arah reaksi dan sifat optik molekul.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>A. Interaksi HOMO-LUMO sebagai pendorong reaksi asam-basa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen.</p>
+  <p>Memodelkan transfer pasangan elektron dari donor HOMO nukleofil menuju akseptor LUMO elektrofil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok hubungan dasar perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Celah ΔE = E_LUMO(A) - E_HOMO(D) yang kecil mempercepat reaksi</li>
+    <li>Kesesuaian simetri lobus diperlukan agar interaksi produktif</li>
+    <li>Reaksi Lewis klasik NH_3 + BF_3</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pembentukan ikatan baru dalam reaksi kimia terjadi akibat interaksi stabilisasi antara orbital terisi energi tertinggi satu reaktan dengan orbital kosong terendah reaktan lain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: holografi merekam amplitudo dan fase sekaligus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔE_int ∝ S² / (E_LUMO - E_HOMO). Langkah: tentukan pasangan HOMO-LUMO dengan selisih energi terkecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada adisi NH_3 ke BF_3, HOMO adalah pasangan bebas N dan LUMO adalah orbital p kosong pada B. Latihan: Apa syarat simetri agar interaksi HOMO-LUMO menghasilkan ikatan? Kunci: Fase lobus yang bertemu harus sama (+/+ atau -/-).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab berikutnya ("Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan kinetika awal (teori orbital frontier Fukui).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan pembentukan ikatan ionik dan kovalen meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Ke depan, hasilnya diteruskan ke "Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perbedaan pembentukan ikatan ionik dan kovalen, kekeliruan khas pembaca adalah tertukar antara perbedaan pembentukan ikatan ionik dan kovalen, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjelaskan selektivitas reaksi kimia organik.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata</h3></summary>
+  <summary><h3>B. Konsep kekerasan dan kelunakan asam-basa HSAB</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen.</p>
+  <p>Menghubungkan nilai celah HOMO-LUMO dengan sifat keras (hard) atau lunak (soft) spesies kimia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan perbedaan pembentukan ikatan ionik dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kekerasan absolut η = (IE - EA) / 2 ≈ (E_LUMO - E_HOMO) / 2</li>
+    <li>Spesies lunak memiliki celah kecil dan mudah terpolarisasi</li>
+    <li>Spesies keras memiliki celah besar dan interaksi dominan elektrostatik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aturan HSAB menyatakan bahwa asam keras berinteraksi paling stabil dengan basa keras, sedangkan asam lunak menyukai basa lunak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>η = (IE - EA) / 2. Langkah: hitung kekerasan dari data eksperimen IE dan EA dalam eV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk F⁻ (celah besar, η ≈ 7,0 eV) tergolong basa keras, sedangkan I⁻ (η ≈ 3,7 eV) adalah basa lunak. Latihan: Hitung η untuk spesies dengan IE = 10,0 eV dan EA = 2,0 eV. Kunci: 4,0 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pendekatan kualitatif dan semi-kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbedaan pembentukan ikatan ionik dan kovalen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tiga bilangan kuantum n, l, m dari Schrödinger hidrogen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Penerapan langsung parameter energi MO.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>C. Eksitasi elektronik π ke π* dan perubahan orde ikatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis efek promosi satu elektron dari orbital ikatan ke antiikatan oleh foton cahaya UV-Vis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kegagalan model perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Promosi satu e⁻ menurunkan orde ikatan sebesar 1</li>
+    <li>Panjang ikatan pada keadaan tereksitasi memanjang</li>
+    <li>Energi serapan menentukan warna tampak senyawa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penyerapan foton memindahkan elektron ke orbital yang lebih tinggi sehingga melemahkan ikatan dan sering mengizinkan rotasi isomerisasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δb = -1 saat 1 e⁻ dipindahkan dari ikatan ke antiikatan. Langkah: hitung jumlah elektron ikatan dan antiikatan setelah eksitasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Eksitasi π → π* pada etena menurunkan orde ikatan dari 2 menjadi 1, membuka penghalang rotasi cis-trans. Latihan: Berapa orde ikatan C_2 jika 1 e⁻ naik dari π ke σ_2p? Kunci: 2 (tidak berubah karena keduanya ikatan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan tanpa mekanisme peluruhan non-radiatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Kunci pemahaman dasar fotokimia dan pigmen warna.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>D. Fluoresensi dan fosforesensi melalui keadaan singlet-triplet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan pembentukan ikatan ionik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan transisi spin-diizinkan (ΔS = 0) yang cepat dari transisi terlarang (ΔS = ±1) yang lambat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keadaan singlet S_1 memiliki spin antiparalel</li>
+    <li>Keadaan triplet T_1 memiliki spin paralel dan berenergi lebih rendah</li>
+    <li>Intersystem crossing memicu fosforesensi berumur panjang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prinsip kaidah Hund berlaku pula di keadaan tereksitasi sehingga tingkat triplet T_1 selalu sedikit lebih rendah daripada singlet S_1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔE_ST &gt; 0 (energi triplet lebih rendah). Langkah: bandingkan waktu hidup fluoresensi (ns) vs fosforesensi (ms-detik).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Molekul organik yang terangsang ke S_1 dapat meluruh cepat ke S_0 dalam 5 ns memancarkan cahaya fluoresensi. Latihan: Mengapa fosforesensi jauh lebih lambat dari fluoresensi? Kunci: Transisi T_1 → S_0 melanggar kekekalan spin ΔS = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas mekanisme OLED secara terperinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
+  <p>Mengaplikasikan konsep spin MO pada fenomena optik.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>E. Pemodelan stabilitas radikal bebas melalui delokalisasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan pembentukan ikatan ionik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bahwa elektron ganjil pada radikal terkonjugasi terstabilkan akibat tersebar ke beberapa atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Radikal alil memiliki 3 e⁻ π pada 3 orbital (ψ_1², ψ_2¹)</li>
+    <li>Elektron ganjil terletak di simpul tengah (ujung-ujung aktif)</li>
+    <li>Menurunkan energi ikatan C-H tetangga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penyebaran muatan atau spin ganjil ke banyak inti menurunkan energi kinetik elektron sehingga radikal terdelokalisasi lebih mudah terbentuk.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>E_π(alil) = 3α + 2,828β. Langkah: periksa koefisien non-ikatan ψ_2 = (φ_1 - φ_3)/√2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Energi disosiasi ikatan C-H alilik (~369 kJ/mol) jauh lebih rendah daripada alkana biasa (~420 kJ/mol). Latihan: Di atom karbon mana rapat spin radikal alil terkonsentrasi? Kunci: Karbon 1 dan 3 (ujung).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan efek hiperkonjugasi alkil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbedaan pembentukan ikatan ionik dan kovalen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (holografi merekam amplitudo dan fase sekaligus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (perbedaan pembentukan ikatan ionik; kovalen) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Sintesis sementara mengenai perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai perbedaan pembentukan ikatan ionik dalam bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (perbedaan pembentukan ikatan ionik; kovalen) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai perbedaan pembentukan ikatan ionik dan kovalen untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada orbital sigma/π". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 15 dan menyiapkan transisi ke metode komputasi.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Parameter penentu dan sensitivitasnya pada orbital sigma/π</h2></summary>
+<summary><h2>Bab 16: Metode Perhitungan Komputasi Orbital Molekul</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui penerapan orbital sigma/π pada kasus nyata; Batas keabsahan dan kegagalan model orbital sigma/π; Sejarah singkat pemahaman tentang orbital sigma/π; Teknik pengukuran yang terkait dengan orbital sigma/π. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada orbital sigma/π sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan konsep dasar perhitungan numerik modern seperti Hartree-Fock dan teori fungsi kerapatan.</p>
 
   <details>
-  <summary><h3>A. Penerapan orbital sigma/π pada kasus nyata</h3></summary>
+  <summary><h3>A. Pendekatan medan rata-rata Hartree-Fock (SCF)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan cara penyelesaian masalah banyak elektron dengan mengganti tolakan sesaat oleh potensial rata-rata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan orbital sigma/π pada kasus nyata dalam parameter penentu dan sensitivitasnya pada orbital sigma/π</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tebak koefisien MO awal untuk membangun operator Fock</li>
+    <li>Selesaikan persamaan nilai eigen dan perbarui kerapatan elektron</li>
+    <li>Ulangi hingga selisih energi antar iterasi di bawah ambang konvergensi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Metode Self-Consistent Field (SCF) menyelesaikan kerumitan tolakan elektron-elektron secara iteratif menggunakan komputer.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>F φ_i = ε_i φ_i. Langkah: cek konvergensi |E^(k) - E^(k-1)| &lt; 10^-6 Hartree.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: 1 Hartree sama dengan 27,211 eV (2625,5 kJ/mol). Latihan: Konversikan energi 0,001 Hartree ke kJ/mol. Kunci: 2,63 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penulisan kode matriks integral dua elektron.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, orbital sigma/π meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada orbital sigma/π. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada orbital sigma/π dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada orbital sigma/π, kekeliruan khas pembaca adalah tertukar antara orbital sigma/π dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kerangka kerja utama perangkat lunak kimia kuantum.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model orbital sigma/π</h3></summary>
+  <summary><h3>B. Konsep himpunan basis Gaussian STO-3G dan split-valence</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada orbital sigma/π. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan orbital tipe Slater yang akurat secara fisis dari kombinasi fungsi Gaussian yang cepat dihitung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada orbital sigma/π</li>
-    <li>Pokok kegagalan model orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Slater exp(-ζr) tepat di inti tetapi sulit diintegrasikan</li>
+    <li>Gaussian exp(-αr²) memenuhi teorema perkalian sederhana</li>
+    <li>Basis STO-3G memakai 3 Gaussian untuk meniru 1 Slater</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti orbital sigma/π sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada orbital sigma/π. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penggunaan fungsi Gaussian memangkas waktu hitung jutaan integral molekul hingga ribuan kali lebih cepat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur orbital sigma/π diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi orbital sigma/π pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>g(r) ∝ exp(-α r²). Langkah: perhatikan bahwa hasil kali dua Gaussian di pusat berbeda tetap menjadi satu Gaussian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus orbital sigma/π dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada orbital sigma/π, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data orbital sigma/π yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang orbital sigma/π dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada basis 6-31G, orbital inti dimodelkan oleh 6 Gaussian sedangkan orbital valensi dipecah menjadi 3+1 agar fleksibel. Latihan: Mengapa orbital valensi perlu dipecah lebih fleksibel? Kunci: Karena orbital valensi berubah bentuk saat membentuk ikatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada orbital sigma/π. Ruang subbab sebelumnya ("Penerapan orbital sigma/π pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan pengantar tanpa detail basis polarisasi cc-pVTZ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan orbital sigma/π pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil orbital sigma/π sebagai bahan mentahnya.</p>
+  <p>Alat praktis pemodelan sifat molekul.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang orbital sigma/π</h3></summary>
+  <summary><h3>C. Keterbatasan korelasi elektron pada model Hartree-Fock</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada orbital sigma/π. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital sigma/π — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengidentifikasi sumber ralat sistematik akibat pengabaian korelasi gerak sesaat antar pasangan elektron.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang orbital sigma/π dalam parameter penentu dan sensitivitasnya pada orbital sigma/π</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>E_corr = E_eksak - E_HF (selalu negatif)</li>
+    <li>Hanya memperhitungkan korelasi pertukaran spin paralel</li>
+    <li>Menyebabkan kesalahan energi disosiasi terutama saat ikatan meregang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Elektron dengan spin berlawanan cenderung saling menghindar secara sesaat; mengabaikan korelasi ini memicu prediksi energi ikatan yang meleset.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>E_HF ≥ E_eksak &gt; -∞. Langkah: periksa bahwa HF gagal memecah H_2 dengan benar ke dua atom netral.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada molekul N_2, metode HF tanpa korelasi memprediksi energi disosiasi sekitar 50% lebih lemah dari nilai eksperimen 945 kJ/mol. Latihan: Berapa tanda energi korelasi elektron E_corr? Kunci: Selalu negatif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada orbital sigma/π. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model orbital sigma/π") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan konseptual sebelum DFT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada orbital sigma/π dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendorong metode pasca-HF dan DFT.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan orbital sigma/π</h3></summary>
+  <summary><h3>D. Pengantar ringkas Density Functional Theory (DFT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada orbital sigma/π. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada orbital sigma/π.</p>
+  <p>Menjelaskan peralihan fokus dari fungsi gelombang 3N variabel menjadi rapat elektron ρ(r) 3 variabel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan orbital sigma/π dalam parameter penentu dan sensitivitasnya pada orbital sigma/π</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Teorema Hohenberg-Kohn menjamin energi adalah fungsional ρ(r)</li>
+    <li>Komputasi sangat efisien untuk molekul berukuran besar</li>
+    <li>Kualitas bergantung pada pilihan fungsional tukar-korelasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada orbital sigma/π. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>DFT menjadi metode komputasi paling populer karena menggabungkan biaya hitung rendah dengan akurasi energi yang memadai untuk sistem nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>E[ρ] = T_s[ρ] + V_en[ρ] + J[ρ] + E_xc[ρ]. Langkah: pilih fungsional hibrida populer seperti B3LYP atau PBE0 sesuai tipe sistem.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Mengurangi variabel dari fungsi gelombang N = 10 elektron (30 koordinat) menjadi rapat elektron (3 koordinat ruang). Latihan: Berapa koordinat ruang fungsi gelombang molekul benzena (42 elektron)? Kunci: 126 koordinat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada orbital sigma/π. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang orbital sigma/π") dan subbab berikutnya ("Sintesis sementara mengenai orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya pengenalan prinsip tanpa penurunan persamaan Kohn-Sham.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada orbital sigma/π ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menunjukkan standar industri perhitungan MO masa kini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai orbital sigma/π</h3></summary>
+  <summary><h3>E. Visualisasi isosurface dan peta potensial elektrostatik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada orbital sigma/π. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital sigma/π — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menafsirkan gambar orbital 3D dan warna muatan permukaan untuk menilai lokasi reaktivitas molekul.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai orbital sigma/π dalam parameter penentu dan sensitivitasnya pada orbital sigma/π</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Warna permukaan isosurface menunjukkan fasa positif/negatif ψ</li>
+    <li>Peta ESP memetakan daerah kaya elektron (merah) dan miskin (biru)</li>
+    <li>Memverifikasi lokasi HOMO/LUMO dalam ruang nyata</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — orbital sigma/π — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada orbital sigma/π. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Visualisasi komputer menerjemahkan persamaan numerik kompleks menjadi peta intuisi spasial yang mudah dipahami.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Nilai kontur isosurface lazim: 0,02-0,05 a.u. Langkah: periksa simetri lobus pada plot untuk membedakan σ, π, dan n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada peta ESP molekul air H_2O, sisi oksigen berwarna merah pekat (negatif) sedangkan dua proton berwarna biru (positif). Latihan: Mengapa kontur isosurface perlu disebutkan nilainya saat publikasi? Kunci: Agar ukuran lobus dapat dibandingkan secara konsisten.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas antarmuka perangkat lunak spesifik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada orbital sigma/π untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Jembatan ke konsep polaritas geometri di Buku 11.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen</h2></summary>
+<summary><h2>Bab 17: Energi Disosiasi dan Stabilitas Termodinamika Ikatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata; Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen; Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen; Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengaitkan hasil teori MO pada satu ikatan dengan besaran entalpi termokimia makroskopik.</p>
 
   <details>
-  <summary><h3>A. Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata</h3></summary>
+  <summary><h3>A. Hubungan energi elektronik De dengan entalpi ikatan D0</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung koreksi energi titik nol vibrasi dan suku termal pV untuk menghubungkan teori ke kalorimetri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan perbedaan pembentukan ikatan ionik dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>D_e dihitung dari dasar sumur potensial</li>
+    <li>D_0 = D_e - ZPE pada T = 0 K</li>
+    <li>Entalpi disosiasi ΔH_298 ≈ D_0 + RT</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hasil perhitungan MO harus dikoreksi oleh vibrasi nol dan energi termal ruang agar cocok langsung dengan nilai tabel termokimia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>ΔH_298 ≈ D_0 + (3/2)RT (pendekatan diatomik ideal). Langkah: pakai RT ≈ 2,48 kJ/mol pada 298 K.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk H_2 dengan D_0 = 432,1 kJ/mol, nilai ΔH_298 ≈ 432,1 + 3,7 = 435,8 kJ/mol. Latihan: Jika D_0(CO) = 1072 kJ/mol, perkirakan ΔH_298. Kunci: 1075,7 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan energi eksitasi elektronik di atas suhu ruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan pembentukan ikatan ionik dan kovalen meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan pembentukan ikatan ionik dan kovalen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem holografi merekam amplitudo dan fase sekaligus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyambungkan mekanika kuantum ke termokimia.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>B. Penaksiran entalpi reaksi dari energi ikatan rata-rata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung perkiraan ΔH_r reaksi kimia berdasarkan selisih energi ikatan putus dan terbentuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kegagalan model perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>ΔH_r ≈ Σ D(putus) - Σ D(terbentuk)</li>
+    <li>Pemutusan ikatan membutuhkan energi (+)</li>
+    <li>Pembentukan ikatan melepaskan energi (-)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena ikatan kovalen terlokalisasi memiliki sifat aditif yang baik, tabel energi ikatan rata-rata memungkinkan prediksi cepat panas reaksi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔH_r = Σ D_reaktan - Σ D_produk. Langkah: hitung jumlah tiap jenis ikatan di kedua sisi persamaan setara.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada H_2 + Cl_2 → 2 HCl: putus (436 + 243 = 679 kJ/mol), bentuk (2×432 = 864 kJ/mol), maka ΔH_r = -185 kJ/mol. Latihan: Hitung ΔH_r reaksi N_2 + 3 H_2 → 2 NH_3 (D: N≡N=945, H-H=436, N-H=391). Kunci: -93 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya akurat untuk fasa gas dan mengabaikan efek resonansi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan perbedaan pembentukan ikatan ionik dan kovalen pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan manfaat praktis data MO.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>C. Penyebab penyimpangan sifat aditif pada molekul konjugasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis perbedaan antara panas hidrogenasi terhitung dan terukur sebagai ukuran energi stabilisasi resonansi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Struktur terdelokalisasi lebih stabil daripada adisi lokal</li>
+    <li>Selisih kalor terukur mengungkap energi delokalisasi π</li>
+    <li>Dampak pada ketahanan termal bahan aromatik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (perbedaan pembentukan ikatan ionik; kovalen) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penyimpangan energi ikatan rata-rata menjadi indikator kuat keberadaan efek orbital molekul terdelokalisasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>E_res = |ΔH_teori - ΔH_eks|. Langkah: kalikan ΔH hidrogenasi satu ikatan rangkap terisolasi dengan jumlah rangkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sikloheksena melepas 120 kJ/mol; prediksi benzena (3×120) = -360 kJ/mol, terukur hanya -208 kJ/mol sehingga E_res = 152 kJ/mol. Latihan: Hitung E_res jika prediksi -254 kJ/mol dan terukur -239 kJ/mol (butadiena). Kunci: 15 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan energetika fase gas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada perbedaan pembentukan ikatan ionik dan kovalen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengonfirmasi perhitungan Hückel Bab 13.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>D. Energi ikatan versus panjang ikatan lintas periode</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan ikatan tunggal kovalen pada unsur periode 2, 3, dan 4 akibat bertambahnya jari-jari atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Semakin besar jari-jari atom, tumpang tindih efektif berkurang</li>
+    <li>Ikatan Cl-Cl lebih kuat dari F-F karena bebas tolakan rapat</li>
+    <li>Tren umum D menurun dari C-C ke Si-Si ke Ge-Ge</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ukuran orbital atom menentukan keseimbangan antara tumpang tindih konstruktif dan tolakan elektron non-ikatan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>D(C-C) = 348 kJ/mol; D(Si-Si) = 226 kJ/mol; D(Ge-Ge) = 188 kJ/mol. Langkah: amati penurunan energi seiring naiknya bilangan kuantum utama n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Energi ikatan Si-Si sekitar 35% lebih rendah daripada C-C karena jarak inti 234 pm dibanding 154 pm. Latihan: Mengapa ikatan rangkap stabil sangat jarang dijumpai pada silikon dibanding karbon? Kunci: Tumpang tindih samping 3p-3p terlalu lemah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan khusus unsur golongan utama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada perbedaan pembentukan ikatan ionik dan kovalen, kekeliruan khas pembaca adalah tertukar antara perbedaan pembentukan ikatan ionik dan kovalen, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjelaskan keunikan kimia organik berbasis karbon.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>E. Energi ionisasi adiabatik versus energi ionisasi vertikal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen.</p>
+  <p>Membedakan transisi ke tingkat vibrasi dasar kation dari transisi pada jarak inti tetap sesuai Franck-Condon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam perbedaan pembentukan ikatan ionik dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>IE_vert ≥ IE_ad akibat relaksasi geometri kation</li>
+    <li>Perbedaan mengecil bila elektron dilepas dari MO non-ikatan</li>
+    <li>Diukur akurat melalui spektroskopi fotoelektron</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pelepasan elektron selalu lebih sedikit membuang energi bila geometri kation diberi kesempatan menyesuaikan jarak ikatan barunya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ΔE_rel = IE_vert - IE_ad. Langkah: identifikasi posisi puncak awal (0-0) untuk IE_ad dan puncak tertinggi untuk IE_vert.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika IE_vert = 15,8 eV dan IE_ad = 15,58 eV, energi relaksasi geometri kation adalah 0,22 eV. Latihan: Pada orbital non-ikatan murni, bagaimana hubungan IE_vert dan IE_ad? Kunci: Hampir sama (ΔE_rel ≈ 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Abaikan efek suhu tinggi pada populasi vibrasi awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen untuk dipakai pada bab berikutnya, "Pendekatan MO". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada perbedaan pembentukan ikatan ionik dan kovalen dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pembahasan spektroskopi Bab 14.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Pendekatan MO</h2></summary>
+<summary><h2>Bab 18: Perbandingan Teori Ikatan Valensi (VB) dan Orbital Molekul (MO)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian pendekatan MO dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pendekatan MO; Mekanisme pendekatan MO langkah demi langkah; Penerapan pendekatan MO pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendekatan MO sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyandingkan dua kerangka besar kimia kuantum guna memahami keunggulan dan kelengkapan keduanya.</p>
 
   <details>
-  <summary><h3>A. Pengertian pendekatan MO dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Konstruksi fungsi gelombang Heitler-London pada H2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menuliskan fungsi gelombang ikatan valensi yang memasangkan elektron spin berlawanan di dua atom.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian pendekatan MO dalam pendekatan MO</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>ψ_VB ∝ φ_A(1) φ_B(2) + φ_B(1) φ_A(2)</li>
+    <li>Menekankan gambar pasangan elektron terlokalisasi</li>
+    <li>Tepat saat atom dipisahkan pada R → ∞</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Teori ikatan valensi (VB) merumuskan ikatan kimia secara intuitif sebagai pasangan elektron spin berlawanan yang menempati tumpang tindih dua orbital atom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Suku pertukaran menurunkan energi saat R mendekati R_e. Langkah: bandingkan fungsi VB dengan ekspansi fungsi MO.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Bila H_2 dipisahkan ke R tak hingga, fungsi VB tepat menghasilkan dua atom H netral (tanpa suku ionik H⁺H⁻). Latihan: Apa kekurangan MO sederhana pada batas R tak hingga? Kunci: Memberi bobot 50% ionik H⁺H⁻ yang keliru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas perbandingan pada molekul sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian pendekatan MO. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendekatan MO dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar filosofis hibridisasi di Buku 11.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pendekatan MO</h3></summary>
+  <summary><h3>B. Suku ionik berlebih dalam fungsi gelombang MO sederhana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguraikan ekspansi matematis ψ_MO pada H_2 menjadi setengah bagian kovalen dan setengah bagian ionik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pendekatan MO</li>
-    <li>Pokok hubungan dasar pendekatan MO pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>ψ_MO = [φ_A(1)+φ_B(1)][φ_A(2)+φ_B(2)]</li>
+    <li>Menghasilkan suku kovalen + suku ionik sama besar</li>
+    <li>Diperbaiki lewat Configuration Interaction (CI)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>MO sederhana cenderung melebih-lebihkan peluang dua elektron berada serentak di satu atom yang sama saat ikatan meregang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ψ_MO = ψ_kovalen + ψ_ionik. Langkah: periksa jumlah keempat suku perkalian binomial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Di jarak setimbang R_e, karakter ionik sejati H_2 sekitar 20-25%, jauh di bawah prediksi 50% MO minimal. Latihan: Bagaimana cara mengatasi kelemahan ini dalam komputasi MO? Kunci: Menambahkan konfigurasi tereksitasi (σ*)² lewat CI.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendekatan MO. Ruang subbab sebelumnya ("Pengertian pendekatan MO dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme pendekatan MO langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tinjauan analitik sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pendekatan MO dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme pendekatan MO langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendekatan MO dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menunjukkan pentingnya korelasi elektron.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme pendekatan MO langkah demi langkah</h3></summary>
+  <summary><h3>C. Ekuivalensi teori VB+resonansi dan MO+CI</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa pada perluasan penuh kedua metode konvergen ke fungsi gelombang eksak yang identik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme pendekatan MO langkah demi langkah dalam pendekatan MO</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>VB dengan struktur ionik sama dengan MO dengan CI</li>
+    <li>MO lebih unggul untuk spektroskopi dan magnetisme</li>
+    <li>VB lebih intuitif untuk geometri lokal dan mekanisme reaksi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Meskipun titik berangkat fisisnya berbeda, kedua teori merupakan dua representasi matematis yang saling melengkapi untuk menjelaskan ikatan kimia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>ψ_eksak = c_1 ψ_kov + c_2 ψ_ion = d_1 ψ_σ² + d_2 ψ_σ*². Langkah: cocokkan koefisien agar hasil akhir sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Mengoptimalkan bobot struktur ionik pada VB langsung menurunkan energi menuju nilai yang identik dengan MO+CI. Latihan: Teori mana yang lebih langsung menjelaskan sifat paramagnetik O_2? Kunci: Teori Orbital Molekul (MO).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan MO. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pendekatan MO") dan subbab berikutnya ("Penerapan pendekatan MO pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep konvergensi matematis tingkat dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pendekatan MO pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendekatan MO dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Panduan memilih model terbaik sesuai pertanyaan riset.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Penerapan pendekatan MO pada kasus nyata</h3></summary>
+  <summary><h3>D. Keunggulan MO pada molekul kekurangan elektron dan aromatik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan efisiensi penggambaran ikatan terdelokalisasi seperti benzena dan diborana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan pendekatan MO pada kasus nyata dalam pendekatan MO</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>VB memerlukan banyak struktur resonansi untuk benzena</li>
+    <li>MO menggambarkan 6 e⁻ π dalam satu set orbital simetris</li>
+    <li>MO menjelaskan kestabilan O_2 dan NO tanpa anomali</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk sistem terkonjugasi, radikalis, atau eksitasi cahaya, bahasa orbital molekul jauh lebih ringkas dan akurat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Benzena: 2 struktur Kekulé + 3 Dewar (VB) vs 1 konfigurasi tertutup (MO). Langkah: pilih MO untuk analisis UV-Vis dan magnetisme.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Memprediksi pita serapan UV benzena langsung muncul dari transisi e_1g → e_2u pada diagram MO. Latihan: Apakah benzena terdiri dari campuran bolak-balik ikatan tunggal dan rangkap? Kunci: Tidak, satu struktur terdelokalisasi tunggal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan MO. Ruang subbab sebelumnya ("Mekanisme pendekatan MO langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membandingkan perhitungan komputasi modern VBSCF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme pendekatan MO langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pendekatan MO dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memperjelas ranah pakai masing-masing teori.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait pendekatan MO</h3></summary>
+  <summary><h3>E. Kaitan menuju hibridisasi dan geometri di Buku 11</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian pendekatan MO. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pendekatan MO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggambarkan posisi konsep ikatan kovalen MO sebelum melangkah ke penentuan sudut ikatan tiga dimensi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait pendekatan MO dalam pendekatan MO</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>MO menjelaskan stabilitas, energi, dan orde ikatan</li>
+    <li>Teori VSEPR dan hibridisasi memprediksi bentuk 3D secara cepat</li>
+    <li>Keduanya terhubung lewat teori orbital molekul poliatomik (diagram Walsh)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setelah kekuatan dan orde ikatan dikuasai melalui MO, pertanyaan berikutnya adalah bagaimana sudut antar ikatan diatur di ruang tiga dimensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sudut ikatan dikendalikan oleh tolakan pasangan elektron dan pencampuran s-p. Langkah: lanjutkan ke kajian bilangan sterik dan VSEPR.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Teori VSEPR dengan cepat memprediksi H_2O berbentuk bengkok (~104,5°), sementara diagram Walsh MO menjelaskan alasan energetiknya. Latihan: Mengapa geometri VSEPR tidak dibahas tuntas di buku ini? Kunci: Sesuai batas cakupan, dibahas di Buku 11.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendekatan MO. Ruang subbab sebelumnya ("Penerapan pendekatan MO pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjaga batas cakupan buku sesuai deskripsi awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pendekatan MO pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendekatan MO untuk dipakai pada bab berikutnya, "Perbedaan pembentukan ikatan ionik dan kovalen". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
+  <p>Jembatan langsung menuju Buku 11 Fisika Molekul.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Perbedaan pembentukan ikatan ionik dan kovalen</h2></summary>
+<summary><h2>Bab 19: Sintesis Kuantitatif dan Soal Evaluasi Ikatan Kovalen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen; Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen; Pertanyaan terbuka terkait perbedaan pembentukan ikatan ionik dan kovalen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbedaan pembentukan ikatan ionik dan kovalen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh kaidah MO dalam alur analisis terpadu untuk molekul diatomik dan poliatomik kecil.</p>
 
   <details>
-  <summary><h3>A. Pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Prosedur lima langkah menyusun diagram MO lengkap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbedaan pembentukan ikatan ionik dan kovalen. Pada akhir subbab, pembaca sanggup membedakan perbedaan pembentukan ikatan ionik dari kovalen dan memilih pendekatan yang tepat untuk masing-masing di dalam perbedaan pembentukan ikatan ionik dan kovalen.</p>
+  <p>Menerapkan alur sistematis dari hitung elektron valensi hingga prediksi sifat magnetik dan kestabilan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian perbedaan pembentukan ikatan ionik dalam perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>1. Hitung total elektron valensi termasuk muatan</li>
+    <li>2. Pilih urutan energi yang benar (s-p mixing ya/tidak)</li>
+    <li>3. Isi Aufbau-Pauli-Hund lalu evaluasi b dan magnetisme</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti perbedaan pembentukan ikatan ionik dan kovalen sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Alur baku ini menghilangkan risiko kesalahan urutan energi maupun salah hitung elektron saat menganalisis spesies baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur perbedaan pembentukan ikatan ionik dan kovalen diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi perbedaan pembentukan ikatan ionik dan kovalen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>b = (N_b - N_a)/2; μ = √[n(n+2)] μ_B. Langkah: selalu verifikasi total elektron yang tergambar sama dengan total awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbedaan pembentukan ikatan ionik dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada perbedaan pembentukan ikatan ionik dan kovalen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data perbedaan pembentukan ikatan ionik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang perbedaan pembentukan ikatan ionik dan kovalen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk ion NO⁻ (12 e⁻ valensi), urutan sama dengan O_2 sehingga b = 2 dan n = 2 (paramagnetik, μ = 2,83 μ_B). Latihan: Terapkan prosedur 5 langkah pada ion CN⁺ (8 e⁻). Kunci: b = 2, diamagnetik (dengan mixing).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada molekul diatomik utama periode 1-2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perbedaan pembentukan ikatan ionik dan kovalen meletakkan bekal bagi seluruh rangkaian perbedaan pembentukan ikatan ionik dan kovalen. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil perbedaan pembentukan ikatan ionik dan kovalen sebagai bahan mentahnya.</p>
+  <p>Ringkasan operasional terpenting buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>B. Analisis kesalahan umum pada pengisian diagram MO</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbedaan pembentukan ikatan ionik dan kovalen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok perbedaan pembentukan ikatan ionik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi kekeliruan lazim seperti salah menerapkan inversi s-p atau mengabaikan muatan ion.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok hubungan dasar perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menggunakan urutan O_2 pada molekul N_2 atau C_2</li>
+    <li>Lupa mengurangi elektron saat kation (+) dan menambah saat anion (-)</li>
+    <li>Memasangkan elektron di π* sebelum memisahkannya</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kewaspadaan terhadap tiga kesalahan klasik ini menjaga akurasi perhitungan orde ikatan dan prediksi paramagnetisme.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek silang: N_b + N_a harus selalu sama dengan jumlah elektron valensi. Langkah: lakukan cek paritas ganjil-genap untuk sifat magnetik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Molekul berjumlah elektron valensi ganjil (mis. 11 pada NO) PASTI paramagnetik minimal n = 1. Latihan: Mengapa CO⁺ (9 e⁻) tidak mungkin diamagnetik? Kunci: Jumlah elektron ganjil selalu menyisakan minimal 1 elektron tak berpasangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus validasi mandiri perhitungan MO.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian perbedaan pembentukan ikatan ionik dan kovalen dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada perbedaan pembentukan ikatan ionik dan kovalen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencegah galat berulang saat mengerjakan soal lanjut.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>C. Studi kasus terpadu deret ion karbon dan nitrogen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbedaan pembentukan ikatan ionik dan kovalen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan pembentukan ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan sifat lengkap C_2, C_2⁻, C_2²⁻, N_2, dan N_2⁺ dalam satu tinjauan seragam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung perbedaan pembentukan ikatan ionik pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Deret C_2 menunjukkan kenaikan b dari 2 ke 2,5 ke 3</li>
+    <li>Pengisian σ_2p terjadi setelah π_2p penuh</li>
+    <li>C_2²⁻ dan N_2 bersifat isoelektronik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — perbedaan pembentukan ikatan ionik; kovalen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbedaan pembentukan ikatan ionik dan kovalen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Studi komparatif silang membuktikan keteraturan perubahan panjang ikatan ketika satu per satu elektron ditambahkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>b(C_2)=2; b(C_2⁻)=2,5; b(C_2²⁻)=3. Langkah: periksa mana saja yang paramagnetik (C_2⁻ dan N_2⁺).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Panjang ikatan C_2⁻ (127 pm) mendekati C_2 (124 pm), sementara N_2⁺ (112 pm) sedikit lebih panjang dari N_2 (110 pm). Latihan: Manakah energi ikatan terbesar di antara C_2, C_2⁻, dan C_2²⁻? Kunci: C_2²⁻ (b = 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbedaan pembentukan ikatan ionik dan kovalen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Pertanyaan terbuka terkait perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada data fase gas dan garam kristal ionik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan perbedaan pembentukan ikatan ionik dan kovalen dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Uji pemahaman menyeluruh s-p mixing.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>D. Latihan integrasi spektroskopi dan orde ikatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbedaan pembentukan ikatan ionik dan kovalen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai perbedaan pembentukan ikatan ionik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggabungkan data PES, energi disosiasi, dan momen magnetik untuk mengidentifikasi orbital asal elektron.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait perbedaan pembentukan ikatan ionik dalam perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kenaikan frekuensi vibrasi kation berarti e⁻ keluar dari antiikatan</li>
+    <li>Penurunan frekuensi vibrasi kation berarti e⁻ keluar dari ikatan</li>
+    <li>Perubahan momen magnetik mengonfirmasi pengisian tingkat π*</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah perbedaan pembentukan ikatan ionik dan kovalen, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (perbedaan pembentukan ikatan ionik; kovalen) diurai lebih dulu, sebab kekeliruan pada perbedaan pembentukan ikatan ionik dan kovalen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Data spektroskopi modern memungkinkan identifikasi langsung apakah ionisasi memperkuat atau melemahkan ikatan kimia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks perbedaan pembentukan ikatan ionik dan kovalen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Δω = ω_ion - ω_netral. Langkah: tentukan tanda Δω lalu cocokkan dengan posisi HOMO.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbedaan pembentukan ikatan ionik dan kovalen yang memuat perbedaan pembentukan ikatan ionik: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada perbedaan pembentukan ikatan ionik dan kovalen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada perbedaan pembentukan ikatan ionik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada perbedaan pembentukan ikatan ionik dan kovalen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada NO → NO⁺, frekuensi vibrasi naik drastis dari 1876 cm^-1 ke 2377 cm^-1 karena 1 e⁻ dilepas dari 2π*. Latihan: Pada N_2 → N_2⁺, ω turun dari 2330 cm^-1 ke 2175 cm^-1. Apa karakter HOMO N_2? Kunci: Orbital ikatan (3σ_g).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen") dan subbab berikutnya ("Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Data gas spektroskopi inframerah dan fotoelektron.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyambungkan Bab 14 dengan sifat termodinamika.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dan kovalen</h3></summary>
+  <summary><h3>E. Rangkuman batas cakupan dan jembatan buku berikutnya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perbedaan pembentukan ikatan ionik dan kovalen secara tepat dalam rangkaian perbedaan pembentukan ikatan ionik dan kovalen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil perbedaan pembentukan ikatan ionik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan kembali batasan materi ikatan kovalen dan mengarahkan pembaca ke geometri molekul 3D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang perbedaan pembentukan ikatan ionik dalam perbedaan pembentukan ikatan ionik dan kovalen</li>
-    <li>Pokok kovalen pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Buku ini tuntas membahas ikatan ionik-kovalen, LCAO, σ/π, dan orde ikatan</li>
+    <li>Geometri VSEPR dan hibridisasi sp/sp2/sp3 dikaji di Buku 11</li>
+    <li>Spektroskopi rotasi-vibrasi dikaji di Buku 12-13</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perbedaan pembentukan ikatan ionik dan kovalen dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — perbedaan pembentukan ikatan ionik; kovalen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbedaan pembentukan ikatan ionik dan kovalen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Penuntasan konsep orbital molekul menjadi fondasi kuantum kokoh sebelum mempelajari struktur ruang dan interaksi cahaya-molekul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perbedaan pembentukan ikatan ionik dan kovalen bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perbedaan pembentukan ikatan ionik dan kovalen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Rute lanjut: MO (Buku 10) → VSEPR &amp; Hibridisasi (Buku 11) → Rotasi/Vibrasi (Buku 12-13). Langkah: bawa bekal konsep energi dan simetri ke bab awal Buku 11.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbedaan pembentukan ikatan ionik dan kovalen diambil kasus yang memuat perbedaan pembentukan ikatan ionik, lalu perbedaan pembentukan ikatan ionik dan kovalen dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perbedaan pembentukan ikatan ionik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perbedaan pembentukan ikatan ionik dan kovalen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pemahaman orbital σ dan π di sini memudahkan visualisasi sudut 109,5° pada hibridisasi sp³ dan 120° pada sp². Latihan: Cabang mana yang mengkaji ikatan logam dalam kristal periodik? Kunci: Fisika Zat Padat dan Material.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbedaan pembentukan ikatan ionik dan kovalen. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait perbedaan pembentukan ikatan ionik dan kovalen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menambah materi baru di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait perbedaan pembentukan ikatan ionik dan kovalen" sebagai bekal masuk; tanpa bekal itu, perbedaan pembentukan ikatan ionik dan kovalen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbedaan pembentukan ikatan ionik dan kovalen untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang pendekatan MO". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan perbedaan pembentukan ikatan ionik dan kovalen dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Salah tafsir yang lazim tentang pendekatan MO</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian pendekatan MO dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar pendekatan MO; Penerapan pendekatan MO pada kasus nyata; Sejarah singkat pemahaman tentang pendekatan MO. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang pendekatan MO sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian pendekatan MO dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian salah tafsir yang lazim tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian pendekatan MO dalam salah tafsir yang lazim tentang pendekatan MO</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pendekatan MO meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang pendekatan MO. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian salah tafsir yang lazim tentang pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang pendekatan MO</li>
-    <li>Pokok hubungan dasar pendekatan MO pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang pendekatan MO. Ruang subbab sebelumnya ("Pengertian pendekatan MO dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan pendekatan MO pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian pendekatan MO dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan pendekatan MO pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang pendekatan MO dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan pendekatan MO pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian salah tafsir yang lazim tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan pendekatan MO pada kasus nyata dalam salah tafsir yang lazim tentang pendekatan MO</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — pendekatan MO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang pendekatan MO, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar pendekatan MO") dan subbab berikutnya ("Sejarah singkat pemahaman tentang pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pendekatan MO ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian salah tafsir yang lazim tentang pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang pendekatan MO dalam salah tafsir yang lazim tentang pendekatan MO</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pendekatan MO sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pendekatan MO diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pendekatan MO pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pendekatan MO dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada pendekatan MO, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pendekatan MO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pendekatan MO dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang pendekatan MO. Ruang subbab sebelumnya ("Penerapan pendekatan MO pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan pendekatan MO pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pendekatan MO sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian salah tafsir yang lazim tentang pendekatan MO. Pada akhir subbab, pembaca sanggup membedakan pendekatan MO dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang pendekatan MO.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan pendekatan MO dalam salah tafsir yang lazim tentang pendekatan MO</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — pendekatan MO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang pendekatan MO. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang pendekatan MO dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang pendekatan MO") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang pendekatan MO dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pendekatan MO, kekeliruan khas pembaca adalah tertukar antara pendekatan MO dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian salah tafsir yang lazim tentang pendekatan MO. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pendekatan MO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam pendekatan MO dalam salah tafsir yang lazim tentang pendekatan MO</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pendekatan MO dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pendekatan MO bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pendekatan MO dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang pendekatan MO diambil kasus yang memuat pendekatan MO, lalu pendekatan MO dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pendekatan MO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pendekatan MO harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang pendekatan MO. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan pendekatan MO") dan subbab berikutnya ("Sintesis sementara mengenai pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai pendekatan MO", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang pendekatan MO dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai pendekatan MO</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pendekatan MO secara tepat dalam rangkaian salah tafsir yang lazim tentang pendekatan MO. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pendekatan MO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai pendekatan MO dalam salah tafsir yang lazim tentang pendekatan MO</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pendekatan MO, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Unsur istilah yang menyusunnya (pendekatan MO) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang pendekatan MO umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pendekatan MO.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pendekatan MO, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang pendekatan MO yang memuat pendekatan MO: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada pendekatan MO baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pendekatan MO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pendekatan MO, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang pendekatan MO. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam pendekatan MO") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam pendekatan MO" sebagai bekal masuk; tanpa bekal itu, pendekatan MO kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang pendekatan MO untuk dipakai pada bab berikutnya, "Bukti dan data mengenai orbital sigma/π". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Bukti dan data mengenai orbital sigma/π</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian orbital sigma/π dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar orbital sigma/π; Penerapan orbital sigma/π pada kasus nyata; Batas keabsahan dan kegagalan model orbital sigma/π. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai orbital sigma/π sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian orbital sigma/π dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian bukti dan data mengenai orbital sigma/π. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian orbital sigma/π dalam bukti dan data mengenai orbital sigma/π</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, orbital sigma/π meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai orbital sigma/π. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar orbital sigma/π</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian bukti dan data mengenai orbital sigma/π. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil orbital sigma/π dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai orbital sigma/π</li>
-    <li>Pokok hubungan dasar orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai orbital sigma/π. Ruang subbab sebelumnya ("Pengertian orbital sigma/π dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan orbital sigma/π pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian orbital sigma/π dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan orbital sigma/π pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai orbital sigma/π dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada orbital sigma/π, kekeliruan khas pembaca adalah tertukar antara orbital sigma/π dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan orbital sigma/π pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian bukti dan data mengenai orbital sigma/π. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai orbital sigma/π — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan orbital sigma/π pada kasus nyata dalam bukti dan data mengenai orbital sigma/π</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai orbital sigma/π dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar orbital sigma/π") dan subbab berikutnya ("Batas keabsahan dan kegagalan model orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada orbital sigma/π ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model orbital sigma/π</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian bukti dan data mengenai orbital sigma/π. Pada akhir subbab, pembaca sanggup membedakan orbital sigma/π dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai orbital sigma/π.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai orbital sigma/π</li>
-    <li>Pokok kegagalan model orbital sigma/π pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai orbital sigma/π. Ruang subbab sebelumnya ("Penerapan orbital sigma/π pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan orbital sigma/π pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai orbital sigma/π dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait orbital sigma/π</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian bukti dan data mengenai orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait orbital sigma/π dalam bukti dan data mengenai orbital sigma/π</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — orbital sigma/π — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai orbital sigma/π, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai orbital sigma/π. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model orbital sigma/π") dan subbab berikutnya ("Sejarah singkat pemahaman tentang orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai orbital sigma/π dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang orbital sigma/π</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian bukti dan data mengenai orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang orbital sigma/π dalam bukti dan data mengenai orbital sigma/π</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: orbital sigma/π dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada orbital sigma/π bertumpu pada pakem cabang ini: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal orbital sigma/π dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai orbital sigma/π diambil kasus yang memuat orbital sigma/π, lalu orbital sigma/π dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data orbital sigma/π dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga orbital sigma/π harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai orbital sigma/π. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait orbital sigma/π") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan orbital sigma/π", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai orbital sigma/π dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan orbital sigma/π</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan orbital sigma/π secara tepat dalam rangkaian bukti dan data mengenai orbital sigma/π. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok orbital sigma/π tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan orbital sigma/π dalam bukti dan data mengenai orbital sigma/π</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah orbital sigma/π, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (orbital sigma/π) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai orbital sigma/π umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks orbital sigma/π.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada orbital sigma/π, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai orbital sigma/π yang memuat orbital sigma/π: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada orbital sigma/π baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada orbital sigma/π diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada orbital sigma/π, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai orbital sigma/π. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang orbital sigma/π") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang orbital sigma/π" sebagai bekal masuk; tanpa bekal itu, orbital sigma/π kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai orbital sigma/π untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO)". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada orbital sigma/π ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Ikatan Kovalen dan Teori Orbital Molekul (MO)" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Molekul). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO) yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO) diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO) dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO) yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO)</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO) yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: ikatan Kovalen dan Teori Orbital Molekul (MO). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fisika Molekul. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penutup resmi Blueprint Buku 10.</p>
 
   </details>
 
