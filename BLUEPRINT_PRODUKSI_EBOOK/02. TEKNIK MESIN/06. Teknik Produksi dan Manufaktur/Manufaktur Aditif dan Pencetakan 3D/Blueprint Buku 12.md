@@ -1212,8 +1212,7 @@
   <summary><h3>D. Estimasi Massa, Panjang Filamen, dan Biaya Bahan Braket</h3></summary>
   <p><strong>Catatan:</strong> Subbab 17.D membahas estimasi massa, panjang filamen, dan biaya bahan braket secara terukur dan operasional.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung kebutuhan massa PETG ($
-ho = 1,27\text{ g/cm}^3$) dan biaya produksi langsung untuk satu batch kecil $10$ braket (Chua & Leong, 2017).</p>
+  <h4>Tujuan</h4><p>Menghitung kebutuhan massa PETG ($\rho = 1,27\text{ g/cm}^3$) dan biaya produksi langsung untuk satu batch kecil $10$ braket (Chua & Leong, 2017).</p>
   <h4>Poin bahasan</h4><ul><li>Volume total satu braket dari slicer: $V = 28\text{ cm}^3$ ($28.000\text{ mm}^3$).</li><li>Harga gulungan PETG Rp200.000 per $1.000$ gram (Rp200/gram).</li><li>Tambahan cadangan kegagalan/brim sebesar $10\%$ untuk perencanaan pengadaan.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$$m_{\text{unit}} = \rho \cdot V, \qquad C_{\text{bahan}} = m_{\text{total}} \times c_g$$</p>
   <h4>Rumus &amp; prosedur</h4><p>(1) Hitung massa satu braket ($1,27 \times 28$). (2) Kalikan dengan $10$ unit dan tambahkan cadangan $10\%$. (3) Kalikan dengan harga per gram untuk biaya bahan total.</p>
