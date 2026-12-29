@@ -141,7 +141,7 @@
 <p>Alur sampel resmi: <code>Penyegelan lokasi -> Registrasi BNN/Labfor -> Skrining -> Konfirmasi GC/LC-MS -> Berita Acara Pemeriksaan</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Identifikasi pil ekstasi sitaan di BNN wajib dibuktikan minimal melalui waktu retensi dan spektra massa EI GC-MS atau dua transisi MRM LC-MS/MS terhadap standar acuan. Latihan: jika 100 sampel sitaan masuk ke BNN dan 12% membutuhkan uji lanjutan HRMS di laboratorium pusat, hitung jumlah sampel yang dirujuk.</p>
+<p>Dari <code>100</code> sampel pil sitaan yang masuk uji skrining warna BNN, jika <code>15</code> sampel positif presumtif wajib masuk konfirmasi GC-MS/LC-MS, proporsinya adalah <code>(15 / 100) x 100% = 15%</code>. Latihan: jika dari <code>150</code> sampel sitaan ada <code>12%</code> yang dirujuk ke HRMS laboratorium pusat, hitung jumlah sampel yang dirujuk.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak menguraikan kebijakan penegakan hukum aparat kepolisian di luar aspek analitik kimia.</p>
@@ -174,10 +174,10 @@
 <p>Jendela deteksi adalah rentang waktu sejak konsumsi terakhir di mana senyawa induk atau metabolitnya masih dapat diukur di atas batas cut-off metode.</p>
 
 <h4>Rumus & prosedur</h4>
-<p>Estimasi waktu dari panjang rambut (pertumbuhan rata-rata <code>1,0 cm/bulan</code>): <code>t_paparan (bulan) ≈ Panjang_segmen (cm)</code>.</p>
+<p>Perbandingan rasio jendela deteksi lintas matriks: <code>Rasio = t_deteksi_matriks_A / t_deteksi_matriks_B</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan laju tumbuh rambut 1 cm/bulan, segmen proksimal 0–3 cm mewakili riwayat paparan sekitar 3 bulan terakhir. Latihan: tentukan perkiraan bulan paparan untuk segmen 2,5–4,5 cm.</p>
+<p>Untuk metamfetamina, jendela deteksi darah sekitar <code>2 hari</code>, urin <code>5 hari</code>, dan rambut hingga <code>90 hari</code>; rasio jendela rambut terhadap darah mencapai <code>90 / 2 = 45 kali</code> (detail segmentasi rambut di Bab 10.D). Latihan: hitung rasio jendela deteksi urin terhadap darah.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas pemodelan farmakokinetika populasi medis multi-kompartemen (Bidang 05).</p>
@@ -1522,7 +1522,7 @@
 <p>Total beban toksik tidak dihitung dari satu nilai <code>C_maks</code> tertinggi, melainkan dari interaksi seluruh depresan aktif yang terukur.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada kombinasi morfin 120 ng/mL, alprazolam 60 ng/mL, dan etanol 0,12 g/dL, tiap zat berada di rentang sedang namun efek sinergisnya meningkatkan risiko depresi napas fatal. Latihan: hitung kadar etanol dalam satuan mg/dL dari 0,12 g/dL.</p>
+<p>Pada kombinasi morfin <code>120 ng/mL</code>, alprazolam <code>60 ng/mL</code>, dan etanol <code>0,12 g/dL</code>, konversi kadar etanol menjadi <code>0,12 x 1.000 = 120 mg/dL</code> (1,5x batas mengemudi 80 mg/dL) yang memperbesar risiko depresi napas fatal bersama opioid dan benzodiazepin. Latihan: konversikan etanol <code>0,08 g/dL</code> ke dalam satuan mg/dL.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perhitungan Widmark alkohol secara penuh (dibahas di Buku 31).</p>
@@ -1752,7 +1752,7 @@
 <p>Alur koleksi lapangan: verifikasi identitas &rarr; pengumpulan urin &rarr; baca strip suhu (&lt;4 menit) &rarr; segel botol &rarr; tanda tangan donor dan petugas.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika volume terkumpul hanya <code>25 mL</code> padahal protokol split specimen meminta <code>45 mL</code>, petugas mencatat <em>shy bladder</em> dan meminta koleksi ulang dalam batas waktu 3 jam. Latihan: sebutkan 3 alasan penolakan fisik wadah sampel sebelum segel dipasang.</p>
+<p>Jika volume urin terkumpul hanya <code>25 mL</code> padahal protokol split specimen meminta <code>45 mL</code>, kekurangannya adalah <code>45 - 25 = 20 mL</code> (hanya <code>55,6%</code> tercapai), sehingga petugas mencatat <em>shy bladder</em> dan meminta koleksi ulang dalam batas 3 jam. Latihan: hitung kekurangan volume bila spesimen awal <code>30 mL</code> dari target <code>45 mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas tata cara disiplin kepegawaian perusahaan.</p>
@@ -2083,7 +2083,7 @@
 <p>Reaksi sililasi: <code>R-OH + BSTFA -> R-O-Si(CH3)3 + hasil samping volatil</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>GHB yang sangat polar diubah menjadi di-TMS-GHB (<code>m/z 233, 204, 147</code>) sebelum dianalisis GC-MS. Hitungan: GHB (<code>104 Da</code>) dengan 2 gugus TMS (+72 Da/gugus) menjadi <code>248 Da</code>. Latihan: hitung massa derivat di-TMS morfin (<code>285 Da</code>).</p>
+<p>Metamfetamina (<code>Mr 149 Da</code>) diasilasi dengan pereaksi HFBA (penambahan gugus heptafluorobutiril <code>+196 Da</code>) menghasilkan derivat metamfetamina-HFB bermassa <code>149 + 196 = 345 Da</code> (contoh derivatisasi sililasi morfin di Bab 4.E dan GHB di Bab 7.D). Latihan: hitung massa derivat amfetamina-HFB bila <code>Mr amfetamina = 135 Da</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas sintesis organik preparatif.</p>
@@ -2680,7 +2680,7 @@
 <p>Persen carryover: <code>%CO = (Area_blanko_setelah_ULOQ / Area_LLOQ) x 100%</code>.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika sampel darah berkadar 5.000 ng/mL memicu puncak 15 ng/mL pada injeksi blanko berikutnya, carryover = (15 / 5.000) x 100% = 0,30% (di bawah batas LLOQ 20 ng/mL). Latihan: hitung % carryover jika blanko menunjukkan 25 ng/mL.</p>
+<p>Untuk metode dengan <code>LLOQ = 20 ng/mL</code>, jika injeksi blanko tepat setelah sampel ULOQ menunjukkan sinyal setara <code>2 ng/mL</code>, maka <code>%CO = (2 / 20) x 100% = 10%</code> (lolos syarat <code>&lt;20%</code>). Latihan: hitung <code>%CO</code> dan status kelulusan jika blanko pasca-ULOQ menunjukkan <code>6 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas perbaikan perangkat keras autosampler.</p>
@@ -3018,7 +3018,7 @@
 <p>Skor risiko kualitatif meningkat tajam bila dua depresan SSP terdeteksi bersamaan di darah.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Kadar morfin sedang disertai etanol darah tinggi dan alprazolam kerap ditemukan pada investigasi kematian mendadak. Hitungan: etanol <code>0,12 g/dL</code> bersama morfin <code>120 ng/mL</code> mempertinggi risiko depresi napas fatal. Latihan: sebutkan 2 depresan lain yang perlu diuji.</p>
+<p>Jika kasus kematian mendadak mencatat etanol <code>0,12 g/dL</code> (<code>120 mg/dL</code>), morfin <code>120 ng/mL</code> (rasio <code>1,2x</code> batas toksik awal 100 ng/mL), dan alprazolam <code>60 ng/mL</code> (rasio <code>1,5x</code> batas terapeutik 40 ng/mL), maka kombinasi <code>3</code> depresan SSP tersebut melampaui indeks risiko tunggal. Latihan: hitung rasio etanol <code>160 mg/dL</code> terhadap batas <code>80 mg/dL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas mekanisme ikatan reseptor secara mendalam (Bidang 05).</p>
@@ -3205,7 +3205,7 @@
 <p>Hasil akhir HR = verifikasi laboratorium + verifikasi penjelasan medis sah.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Positif kodein terkonfirmasi dapat diubah MRO menjadi negatif apabila pasien menunjukkan resep aktif yang valid. Hitungan: kodein <code>2.800 ng/mL</code> dengan resep aktif terverifikasi MRO berubah menjadi negatif terverifikasi. Latihan: sebutkan 1 dokumen yang dicek MRO.</p>
+<p>Pada uji tempat kerja, <code>20</code> hasil positif presumtif menghasilkan <code>16</code> positif laboratorium; setelah tinjauan MRO, <code>4</code> kasus memiliki resep kodein sah sehingga positif akhir yang dilaporkan ke HR berjumlah <code>16 - 4 = 12</code> kasus (<code>75%</code> dari konfirmasi lab). Latihan: hitung jumlah positif akhir bila <code>6</code> dari <code>18</code> kasus memiliki resep sah.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas konsultasi psikiatri perusahaan.</p>
@@ -3284,7 +3284,7 @@
 <p>Keputusan <code>AAF</code> (*Adverse Analytical Finding*) merujuk pada kategori larangan sesuai tanggal pengambilan sampel.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Morfin dalam urin memiliki *decision limit* WADA sehingga kadar rendah dari kodein/makanan tidak langsung memicu sanksi. Hitungan: sampel atlet tanggal <code>2024-06-01</code> tunduk pada larangan tramadol dalam kompetisi. Latihan: sebutkan kode kelas WADA untuk morfin.</p>
+<p>Jika <em>decision limit</em> WADA morfin urin adalah <code>1.300 ng/mL</code> (memperhitungkan ketidakpastian 30% di atas ambang 1.000 ng/mL), sampel atlet berkadar <code>1.450 ng/mL</code> melampaui batas sebesar <code>150 ng/mL</code> (<code>+11,5%</code>) sehingga berstatus AAF. Latihan: hitung selisih terhadap <code>1.300 ng/mL</code> bila kadar terukur <code>950 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas kode etik olahraga internasional.</p>
@@ -3766,7 +3766,7 @@
 <p>Pendekatan multi-parameter: konsentrasi + rasio metabolit + matriks + riwayat.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Menyebut kadar morfin darah tertentu <code>pasti mematikan</code> tanpa melihat toleransi pengguna adalah kesalahan ahli yang fatal. Hitungan: toleransi pengguna kronis dapat mencapai <code>2–3x</code> kadar toksik pengguna naif. Latihan: sebutkan 2 faktor konteks kasus wajib.</p>
+<p>Bila ambang fatal morfin pada pengguna naif berkisar <code>100 ng/mL</code>, maka pada pengguna kronis bertoleransi <code>2,5x</code> rentang efek serupa baru muncul sekitar <code>250 ng/mL</code>. Latihan: hitung estimasi ambang toleransi jika faktor toleransi <code>3,0x</code> dari <code>100 ng/mL</code>.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas farmakologi molekuler (Bidang 05).</p>
