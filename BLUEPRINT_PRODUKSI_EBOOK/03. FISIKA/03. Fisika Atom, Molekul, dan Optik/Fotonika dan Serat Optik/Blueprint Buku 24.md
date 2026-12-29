@@ -163,7 +163,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu mempartisi kisi sepanjang $L$ menjadi $M$ segmen seragam dan mengalikan matriks $2\times 2$ untuk menghitung spektrum pantulan [S-1].</p>
   <h4>Poin bahasan</h4><p>Matriks transfer segmen $F_k$, kondisi batas $R(-L/2)=1$ dan $S(+L/2)=0$, serta panjang segmen $\Delta z = L/M$.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\begin{bmatrix}R_0\S_0\end{bmatrix} = F_1 F_2 \cdots F_M \begin{bmatrix}R_M\S_M\end{bmatrix}$, dengan $r = S_0 / R_0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\begin{bmatrix}R_0 \\ S_0\end{bmatrix} = F_1 F_2 \cdots F_M \begin{bmatrix}R_M \\ S_M\end{bmatrix}$, dengan $r = S_0 / R_0$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih $M$ sehingga variasi $\Delta n$ dan $\Lambda$ pada tiap segmen cukup kecil ($M\ge 50$ untuk kisi terregang tidak seragam), lalu kalikan seluruh matriks untuk setiap titik panjang gelombang.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah FBG sepanjang $L=10\text{ mm}$ yang ditempel pada ujung retak memiliki regangan $0$ hingga $1000\,\mu\varepsilon$ ($\Delta\lambda_B \approx 1{,}21\text{ nm}$). Dengan membagi menjadi $M=50$ segmen ($\Delta z=0{,}20\text{ mm}$), tiap segmen hanya mengalami perubahan regangan $20\,\mu\varepsilon$ ($24{,}2\text{ pm}$), jauh di bawah lebar pita lokal sehingga aproksimasi seragam valid. Latihan: tentukan $M$ minimum bila gradien regangan menjadi dua kali lebih curam.</p>
   <h4>Batas Cakupan</h4><p>Tidak menyertakan kode implementasi perangkat lunak lengkap.</p>
@@ -250,7 +250,7 @@
   <p><strong>Catatan:</strong> Menurunkan respons pergeseran panjang gelombang Bragg terhadap regangan tarik maupun tekan aksial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung koefisien sensitivitas regangan $K_\varepsilon$ menggunakan konstanta fotoelastik silika [S-1], [S-2].</p>
-  <h4>Poin bahasan</h4><p>Regangan aksial $\varepsilon_z = \Delta L/L$, konstanta fotoelastik efektif $p_e$, rasio Poisson silika $\nuu=0{,}17$, koefisien Pockels $p_{11}=0{,}113$, $p_{12}=0{,}252$.</p>
+  <h4>Poin bahasan</h4><p>Regangan aksial $\varepsilon_z = \Delta L/L$, konstanta fotoelastik efektif $p_e$, rasio Poisson silika $\nu=0{,}17$, koefisien Pockels $p_{11}=0{,}113$, $p_{12}=0{,}252$.</p>
   <h4>Definisi &amp; notasi</h4><p>$\frac{\Delta\lambda_B}{\lambda_B} = (1 - p_e)\varepsilon_z$, dengan $p_e = \frac{n_{\text{eff}}^2}{2}[p_{12} - \nu(p_{11}+p_{12})] \approx 0{,}22$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan $\lambda_B$ dan $p_e$ untuk memperoleh kepekaan dalam satuan $\text{pm}/\mu\varepsilon$ ($1\,\mu\varepsilon = 10^{-6}$).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada $\lambda_B=1550\text{ nm}$ dan $p_e=0{,}22$, kepekaan teoretis adalah $K_\varepsilon = 1550\times 0{,}78\times 10^{-3} = 1{,}209\text{ pm}/\mu\varepsilon$. Bila batang mengalami regangan tarik $\varepsilon=800\,\mu\varepsilon$, pergeseran puncak Bragg adalah $\Delta\lambda_B = 800\times 1{,}209 = 967{,}2\text{ pm} = 0{,}967\text{ nm}$. Latihan: hitung $K_\varepsilon$ pada pita operasi $850\text{ nm}$ dan $1310\text{ nm}$.</p>
@@ -276,10 +276,10 @@
   <p><strong>Catatan:</strong> Menjelaskan mengapa FBG telanjang sangat tidak peka terhadap tekanan hidrostatik dan bagaimana pengemasan memperkuatnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung pergeseran Bragg akibat tekanan hidrostatik $P$ pada serat silika telanjang [S-2], [S-3].</p>
-  <h4>Poin bahasan</h4><p>Modulus Young $E=72\text{ GPa}$, rasio Poisson $\nuu=0{,}17$, kompresibilitas silika, dan transduser diafragma/polimer penguat tekanan.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\frac{\Delta\lambda_B}{\lambda_B} = -\frac{(1-2\nuu)}{E}P + \frac{n_{\text{eff}}^2}{2E}(1-2\nuu)(2p_{12}+p_{11})P$.</p>
+  <h4>Poin bahasan</h4><p>Modulus Young $E=72\text{ GPa}$, rasio Poisson $\nu=0{,}17$, kompresibilitas silika, dan transduser diafragma/polimer penguat tekanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\frac{\Delta\lambda_B}{\lambda_B} = -\frac{(1-2\nu)}{E}P + \frac{n_{\text{eff}}^2}{2E}(1-2\nu)(2p_{12}+p_{11})P$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi sensitivitas hidrostatik serat telanjang (orde $-3\text{ pm/MPa}$); bila kebutuhan resolusi adalah kPa, desain kemasan mekanik untuk mengubah tekanan menjadi regangan aksial.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $E=72\text{ GPa}$, $\nuu=0{,}17$, $p_{11}=0{,}113$, $p_{12}=0{,}252$, $n_{\text{eff}}=1{,}468$, diperoleh faktor negatif sekitar $-2{,}0\times 10^{-6}\text{ MPa}^{-1}$, sehingga pada $\lambda_B=1550\text{ nm}$ sensitivitasnya hanya $\approx -3{,}1\text{ pm/MPa}$ ($-0{,}0031\text{ pm/kPa}$). Pada tekanan $10\text{ MPa}$ ($\approx 100\text{ bar}$), pergeseran hanya $-31\text{ pm}$. Latihan: hitung tekanan yang diperlukan untuk menyamai efek suhu $1\,^\circ\text{C}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $E=72\text{ GPa}$, $\nu=0{,}17$, $p_{11}=0{,}113$, $p_{12}=0{,}252$, $n_{\text{eff}}=1{,}468$, diperoleh faktor negatif sekitar $-3{,}07\times 10^{-6}\text{ MPa}^{-1}$, sehingga pada $\lambda_B=1550\text{ nm}$ sensitivitasnya hanya $\approx -4{,}76\text{ pm/MPa}$ ($-0{,}00476\text{ pm/kPa}$). Pada tekanan $10\text{ MPa}$ ($\approx 100\text{ bar}$), pergeseran hanya $-47{,}6\text{ pm}$. Latihan: hitung tekanan yang diperlukan untuk menyamai efek suhu $1\,^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas analisis elemen hingga (FEA) rangka logam transduser secara rinci.</p>
   <h4>Keterkaitan</h4><p>Dasar bagi aplikasi tekanan sumur minyak (Bab 18) dan tekanan intrakranial/vaskular medis (Bab 19).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan FBG tanpa kemasan penguat tekanan untuk mengukur tekanan fluida orde kPa.</p>
@@ -334,7 +334,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung angka kondisi (<em>condition number</em>) matriks sensitivitas dan perambatan galat pembacaan interogator [S-1], [S-2].</p>
   <h4>Poin bahasan</h4><p>Matriks sensitivitas $\mathbf{K}$, determinan $D = K_{\varepsilon 1}K_{T2} - K_{\varepsilon 2}K_{T1}$, serta amplifikasi galat saat $D$ mendekati nol.</p>
-  <h4>Definisi &amp; notasi</h4><p>$\begin{bmatrix}\Delta\lambda_1\Delta\lambda_2\end{bmatrix} = \begin{bmatrix}K_{\varepsilon 1}&K_{T1}\K_{\varepsilon 2}&K_{T2}\end{bmatrix}\begin{bmatrix}\varepsilon\Delta T\end{bmatrix} \implies \begin{bmatrix}\varepsilon\Delta T\end{bmatrix} = \frac{1}{D}\begin{bmatrix}K_{T2}&-K_{T1}\-K_{\varepsilon 2}&K_{\varepsilon 1}\end{bmatrix}\begin{bmatrix}\Delta\lambda_1\Delta\lambda_2\end{bmatrix}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\begin{bmatrix}\Delta\lambda_1 \\ \Delta\lambda_2\end{bmatrix} = \begin{bmatrix}K_{\varepsilon 1}&K_{T1} \\ K_{\varepsilon 2}&K_{T2}\end{bmatrix}\begin{bmatrix}\varepsilon \\ \Delta T\end{bmatrix} \implies \begin{bmatrix}\varepsilon \\ \Delta T\end{bmatrix} = \frac{1}{D}\begin{bmatrix}K_{T2}&-K_{T1} \\ -K_{\varepsilon 2}&K_{\varepsilon 1}\end{bmatrix}\begin{bmatrix}\Delta\lambda_1 \\ \Delta\lambda_2\end{bmatrix}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi determinan $D$ dan galat maksimum $|\delta\varepsilon|$ serta $|\delta T|$ dari ketidakpastian bacaan $\delta\lambda_1, \delta\lambda_2$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pasangan FBG $1550\text{ nm}$ dan $850\text{ nm}$ memiliki $K_{\varepsilon 1}=1{,}21$, $K_{T1}=11{,}2$, $K_{\varepsilon 2}=0{,}66$, $K_{T2}=6{,}3$ (dalam $\text{pm}/\mu\varepsilon$ dan $\text{pm/K}$). Determinan $D = (1{,}21)(6{,}3)-(0{,}66)(11{,}2)=0{,}231$. Bila galat bacaan $\delta\lambda=1\text{ pm}$, galat terburuk suhu dapat mencapai $(1{,}21+0{,}66)/0{,}231 \approx 8{,}1\text{ K}$! Ini menunjukkan matriks buruk (<em>ill-conditioned</em>) untuk dua FBG silika murni. Latihan: hitung ulang galat suhu bila $K_{T2}$ ditingkatkan menjadi $20\text{ pm/K}$ melalui lapisan polimer.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas solusi berbasis pembelajaran mesin multi-sensor.</p>
@@ -474,9 +474,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung sensitivitas perpindahan dan memodelkan berkurangnya visibilitas rumbai akibat divergensi berkas [S-3].</p>
   <h4>Poin bahasan</h4><p>Ujung serat <em>cleaved</em>, selubung kapiler kaca/silika, diafragma elastis, serta sudut divergensi Gaussian dari NA serat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk diafragma bundar berjari-jari $a$, ketebalan $h$, modulus Young $E$, defleksi pusat akibat tekanan $P$ adalah $\Delta L_c = \frac{3(1-\nuu^2)a^4}{16 E h^3}P$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk diafragma bundar berjari-jari $a$, ketebalan $h$, modulus Young $E$, defleksi pusat akibat tekanan $P$ adalah $\Delta L_c = \frac{3(1-\nu^2)a^4}{16 E h^3}P$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jaga panjang rongga $L_c$ tetap pendek ($<150\,\mu\text{m}$) agar berkas yang memantul balik dari diafragma tetap masuk ke inti mode tunggal tanpa menurunkan kontras rumbai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: diafragma silika ($E=72\text{ GPa}$, $\nuu=0{,}17$) berjari-jari $a=1{,}0\text{ mm}$ dan tebal $h=50\,\mu\text{m}$ yang menerima tekanan $P=10\text{ kPa}$ mengalami defleksi $\Delta L_c = \frac{3(1-0{,}17^2)(10^{-3})^4(10^4)}{16(72\times 10^9)(50\times 10^{-6})^3} = 0{,}202\,\mu\text{m}$. Pada rongga $L_c=40\,\mu\text{m}$ ($\lambda=1550\text{ nm}$), ini menggeser spektrum sebesar $7{,}84\text{ nm}$. Latihan: hitung defleksi jika ketebalan diafragma digandakan menjadi $100\,\mu\text{m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: diafragma silika ($E=72\text{ GPa}$, $\nu=0{,}17$) berjari-jari $a=1{,}0\text{ mm}$ dan tebal $h=50\,\mu\text{m}$ yang menerima tekanan $P=10\text{ kPa}$ mengalami defleksi $\Delta L_c = \frac{3(1-0{,}17^2)(10^{-3})^4(10^4)}{16(72\times 10^9)(50\times 10^{-6})^3} = 0{,}202\,\mu\text{m}$. Pada rongga $L_c=40\,\mu\text{m}$ ($\lambda=1550\text{ nm}$), ini menggeser spektrum sebesar $7{,}84\text{ nm}$. Latihan: hitung defleksi jika ketebalan diafragma digandakan menjadi $100\,\mu\text{m}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas fabrikasi mikromesin MEMS silikon untuk diafragma.</p>
   <h4>Keterkaitan</h4><p>Sangat relevan untuk sensor kateter tekanan medis di Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Memakai rongga udara terlalu panjang tanpa lensa kolimator sehingga sinyal balik melemah drastis.</p>
@@ -572,7 +572,7 @@
   <h4>Poin bahasan</h4><p>Panjang koherensi $L_{\text{coh}} \approx \lambda^2/\Delta\lambda_{\text{FWHM}}$, visibilitas rumbai $V(\text{OPD})$, dan redaman termal.</p>
   <h4>Definisi &amp; notasi</h4><p>$\text{OPD} = n_{\text{eff}}|L_s - L_r| \ll L_{\text{coh}}$ untuk menjaga $V\approx 1$ (untuk sumber Gaussian, $V$ turun ke $e^{-1}$ pada $\text{OPD}\sim L_{\text{coh}}$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Sesuaikan jenis sumber dengan arsitektur: sumber SLED lebar ($L_{\text{coh}}\sim 50\,\mu\text{m}$) wajib memakai lengan hampir seimbang; laser pita sempit ($\Delta\nu\sim 10\text{ kHz}$, $L_{\text{coh}}\sim \text{km}$) memungkinkan lengan referensi pendek dan kabel sensor sangat panjang.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah SLED pada $1550\text{ nm}$ dengan lebar pita $\Delta\lambda=40\text{ nm}$ memiliki panjang koherensi $L_{\text{coh}} \approx (1550)^2/40 = 60{,}1\,\mu\text{m}$. Dalam serat ($n_{\text{eff}}=1{,}468$), selisih panjang lengan fisik $|L_s-L_r|$ harus $<40{,}9\,\mu\text{m}$ agar rumbai terlihat jelas. Latihan: hitung $L_{\text{coh}}$ untuk laser DFB berlebar pita $\Delta\nuu=1\text{ MHz}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah SLED pada $1550\text{ nm}$ dengan lebar pita $\Delta\lambda=40\text{ nm}$ memiliki panjang koherensi $L_{\text{coh}} \approx (1550)^2/40 = 60{,}1\,\mu\text{m}$. Dalam serat ($n_{\text{eff}}=1{,}468$), selisih panjang lengan fisik $|L_s-L_r|$ harus $<40{,}9\,\mu\text{m}$ agar rumbai terlihat jelas. Latihan: hitung $L_{\text{coh}}$ untuk laser DFB berlebar pita $\Delta\nu=1\text{ MHz}$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail derau fasa laser (Buku 21/25).</p>
   <h4>Keterkaitan</h4><p>Menentukan persyaratan sumber pada Bab 9 dan 10.</p>
   <h4>Kesalahan umum</h4><p>Menghubungkan SLED pita lebar ke MZI dengan selisih lengan $1\text{ cm}$ dan menganggap sistem rusak karena tidak ada rumbai.</p>
@@ -712,7 +712,7 @@
   <h4>Poin bahasan</h4><p>Rapat spektral derau fasa $S_\phi^{1/2}$ ($\text{rad}/\sqrt{\text{Hz}}$), derau tembak kuantum (<em>shot noise</em>), dan derau fasa laser $\propto \Delta\nu\cdot \tau^2$ pada interferometer tak seimbang.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas <em>shot noise</em> fasa pada kuadratur: $\delta\phi_{\text{shot}} = \sqrt{\frac{2q\Delta f}{\mathcal{R} P_0}}$ dengan $\mathcal{R}$ responsivitas detektor dan $\Delta f$ lebar pita.</p>
   <h4>Rumus &amp; prosedur</h4><p>Turunkan lebar pita deteksi $\Delta f$ bila memantau sinyal nada tunggal, dan minimalkan ketidakseimbangan jalur optik agar derau frekuensi laser tidak berubah menjadi derau fasa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: fotodetektor InGaAs ($\mathcal{R}=0{,}90\text{ A/W}$) menerima daya optik rata-rata $P_0=0{,}50\text{ mW}$ dalam lebar pita $\Delta f=1\text{ Hz}$. Batas <em>shot noise</em> fasa adalah $\delta\phi_{\text{shot}} = \sqrt{\frac{2(1{,}602\times 10^{-19})(1)}{0{,}90\times 5{,}0\times 10^{-4}}} = 8{,}44\times 10^{-8}\text{ rad}/\sqrt{\text{Hz}}$. Latihan: berapa kali lipat perbaikan SNR fasa bila daya dinaikkan menjadi $2{,}0\text{ mW}$?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: fotodetektor InGaAs ($\mathcal{R}=0{,}90\text{ A/W}$) menerima daya optik rata-rata $P_0=0{,}50\text{ mW}$ dalam lebar pita $\Delta f=1\text{ Hz}$. Batas <em>shot noise</em> fasa adalah $\delta\phi_{\text{shot}} = \sqrt{\frac{2(1{,}602\times 10^{-19})(1)}{0{,}90\times 5{,}0\times 10^{-4}}} = 2{,}67\times 10^{-8}\text{ rad}/\sqrt{\text{Hz}}$. Latihan: berapa kali lipat perbaikan SNR fasa bila daya dinaikkan menjadi $2{,}0\text{ mW}$?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas detail derau penguat elektronik (Buku 21).</p>
   <h4>Keterkaitan</h4><p>Menjadi tolok ukur kinerja sensor seismik/akustik di Bab 15 dan 18.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan spesifikasi $\delta\phi$ dua sensor tanpa menyertakan satuan akar lebar pita ($\sqrt{\text{Hz}}$).</p>
@@ -1118,7 +1118,7 @@
   <h4>Tujuan</h4><p>Mampu mengevaluasi angka kondisi matriks $2\times 2$ antara pergeseran frekuensi Brillouin dan perubahan intensitas spontan [S-4], [S-5].</p>
   <h4>Poin bahasan</h4><p>Rasio Landau–Placzek dan ketergantungan suhu yang kuat pada amplitudo Brillouin spontan.</p>
   <h4>Definisi &amp; notasi</h4><p>Sensitivitas daya $C_{P,\varepsilon} \approx -0{,}0009\%/\mu\varepsilon$ dan $C_{P,T} \approx +0{,}36\%/\text{K}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>$\begin{bmatrix}\Delta\nu_B\\Delta P_B/P_B\end{bmatrix} = \begin{bmatrix}C_\varepsilon & C_T\C_{P,\varepsilon} & C_{P,T}\end{bmatrix}\begin{bmatrix}\varepsilon\\Delta T\end{bmatrix}$; normalkan terhadap jejak Rayleigh untuk meredam fluktuasi daya sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>$\begin{bmatrix}\Delta\nu_B \\ \Delta P_B/P_B\end{bmatrix} = \begin{bmatrix}C_\varepsilon & C_T \\ C_{P,\varepsilon} & C_{P,T}\end{bmatrix}\begin{bmatrix}\varepsilon \\ \Delta T\end{bmatrix}$; normalkan terhadap jejak Rayleigh untuk meredam fluktuasi daya sumber.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: karena koefisien intensitas terhadap suhu ($+0{,}36\%/\text{K}$) sangat dominan, galat pengukuran daya relatif $0{,}36\%$ setara galat suhu $\approx 1{,}0\text{ K}$ (dan galat regangan $\approx 22\,\mu\varepsilon$). Latihan: mengapa kemunculan rugi tekuk baru ($0{,}1\text{ dB}$) merusak metode ini jika tanpa referensi <em>double-ended</em>?</p>
   <h4>Batas Cakupan</h4><p>Sensitivitas daya tidak stabil untuk BOTDA terstimulasi sehingga terbatas pada BOTDR spontan.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan kesamaan konsep matriks kondisi dengan FBG dual-parameter di Bab 5.</p>
