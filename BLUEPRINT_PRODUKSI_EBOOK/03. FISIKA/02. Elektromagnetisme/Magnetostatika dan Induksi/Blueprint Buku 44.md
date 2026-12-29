@@ -1,6282 +1,2014 @@
 <h1>Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</h1>
 
 <h2>Daftar Bab Buku 44</h2>
+<p><strong>Bidang / Cabang / Rumpun:</strong> 03. FISIKA / 02. Elektromagnetisme / Magnetostatika dan Induksi</p>
+<p><strong>Batas Cakupan:</strong> Fluks magnetik dan fluks tautan (flux linkage); hukum induksi Faraday (integral dan diferensial); hukum Lenz dan kekekalan energi; konduktor bergerak dalam medan magnet (GGL motional); medan listrik induksi; generator sederhana (AC dan DC); transformator pengantar; arus eddy (arus pusar); GGL lawan (back EMF); neraca energi dan daya; serta aplikasi (dinamo, mikrofon dinamis, dan pengisian daya nirkabel). TIDAK membahas rangkaian AC penuh dan fasor impedansi (milik Buku 46) dan TIDAK membahas induktansi diri/bersama serta energi medan magnet lengkap (milik Buku 45).</p>
 
-<p><strong>Batas Cakupan:</strong> Flux linkage; EMF induksi; hukum Lenz (arah); moving conductor dalam medan; generator sederhana; transformator pengantar; eddy currents; hambatan (back EMF); energi dan daya; aplikasi (dynamo, wireless charging). TIDAK membahas rangkaian AC penuh (milik Buku 46 (Elektromagnetisme)), tidak membahas induktansi dan medan energi (milik Buku 45 (Elektromagnetisme))</p>
+<h2>Daftar Rujukan Utama</h2>
+<ul>
+<li>Griffiths, D. J. (2024). <em>Introduction to Electrodynamics</em> (ed. ke-5). Cambridge University Press.</li>
+<li>Purcell, E. M., &amp; Morin, D. J. (2013). <em>Electricity and Magnetism</em> (ed. ke-3). Cambridge University Press.</li>
+<li>Sadiku, M. N. O. (2018). <em>Elements of Electromagnetics</em> (ed. ke-7). Oxford University Press.</li>
+<li>Jackson, J. D. (1999). <em>Classical Electrodynamics</em> (ed. ke-3). John Wiley &amp; Sons.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Peta Buku, Prasyarat, dan Lompatan ke Medan Berubah Waktu</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka menjembatani magnetostatika (Buku 42-43) menuju elektrodinamika dasar melalui hukum induksi Faraday.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>A. Kedudukan Induksi Faraday dalam Elektromagnetisme</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan Buku 44 sebagai pintu keluar dari rezim statik menuju medan dinamis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan.</p>
-
+  <p>Memetakan bagaimana perubahan fluks magnetik membangkitkan GGL dan medan listrik non-konservatif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Transisi dari div/curl terpisah ke keterkopelan E dan B; perbedaan peran Buku 44 (Faraday/Lenz) vs Buku 45 (induktansi dan energi medan) vs Buku 46 (rangkaian AC penuh).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>GGL induksi emf (volt); fluks magnetik Phi_B (weber); fluks tautan lambda_m = N Phi_B (Wb lilitan); laju perubahan dPhi_B/dt (Wb/s = V).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prinsip utama: periksa apakah B(t), luas A(t), atau orientasi sudut theta(t) berubah terhadap waktu; setiap perubahan menghasilkan dPhi_B/dt tak nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Fluks yang menembus kumparan tunggal berubah linear dari 0 menjadi 0,04 Wb dalam selang 0,02 s; besar GGL induksi adalah |emf| = 0,04/0,02 = 2,0 V. Latihan: Jika kumparan tersebut memiliki 50 lilitan identik, berapa GGL totalnya? Jawaban: 50 x 2,0 = 100 V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas rangkaian RLC fasor penuh (milik Buku 46) dan tidak menghitung induktansi diri maupun energi medan magnet lengkap (milik Buku 45).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1 membuka kajian elektrodinamika lewat percobaan induksi Faraday; Buku 42 dan Buku 43 sebagai prasyarat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira keberadaan medan magnet kuat statis saja sudah cukup menimbulkan arus induksi pada kumparan diam.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konvensi Notasi Fluks, Orientasi Luas, dan Tanda Negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menyeragamkan arah normal permukaan dA terhadap orientasi lintasan loop C.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menetapkan aturan tanda bebas galat pada persamaan emf = -N dPhi_B/dt.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Aturan tangan kanan untuk arah normal permukaan; makna fisis tanda negatif sebagai hukum Lenz; perbedaan tegangan elektrostatik V dan GGL induksi emf.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Vektor luas A = A n_hat (m^2); sudut theta antara B dan n_hat; elemen panjang loop dl (m); hambatan loop R (ohm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah tanda: (1) pilih arah positif loop; (2) tentukan n_hat lewat tangan kanan; (3) hitung Phi_B = B A cos(theta); (4) evaluasi emf = -N dPhi_B/dt.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Medan B menuju +z naik dari 0,10 T ke 0,30 T dalam 0,05 s pada loop luas 0,20 m^2 dengan n_hat = +z; dPhi_B/dt = +0,80 Wb/s sehingga emf = -0,80 V (berarah searah jarum jam jika dilihat dari +z). Latihan: Apa arti jika nilai emf bernilai positif? Jawaban: Arah GGL induksi searah dengan orientasi positif loop yang dipilih.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan relativitas khusus dari transformasi Lorentz E dan B secara lengkap.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.1-7.2 menggarisbawahi konsistensi tanda fluks dan arah emf induksi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melupakan tanda negatif ketika menentukan polaritas tegangan induksi pada kumparan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Satuan SI, Verifikasi Dimensi, dan Orde Besar Praktis</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan konsistensi konversi volt, weber per detik, dan tesla meter persegi per detik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memeriksa homogenitas satuan pada GGL motional, GGL transformator, dan daya disipasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Kesetaraan 1 V = 1 Wb/s = 1 T m^2/s = 1 J/C; skala daya pada pengisian daya nirkabel, dinamo sepeda, dan trafo distribusi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Volt (V); ampere (A); watt (W); weber (Wb); tesla (T); ohm (ohm).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Verifikasi dimensi emf motional: [B v L] = (N/(A m))(m/s)(m) = N m / (A s) = J/C = V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Batang logam L = 0,50 m bergerak v = 4,0 m/s tegak lurus medan B = 0,25 T membangkitkan GGL motional emf = B v L = 0,50 V. Latihan: Jika ujung batang dihubungkan ke resistor 2,5 ohm, berapa daya listrik yang didisipasi? Jawaban: P = V^2/R = 0,25/2,5 = 0,10 W.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggunakan satuan CGS Gaussian secara tercampur dengan SI.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.1-9.2 merangkum besaran dan satuan dasar medan berubah waktu.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghitung fluks dari diameter atau keliling tanpa mengonversi luas ke meter persegi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Tiga Eksperimen Historis Faraday</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan teori dengan tiga skenario klasik pengamatan Michael Faraday tahun 1831.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengklasifikasikan setiap fenomena induksi ke dalam kategori loop bergerak, medan berubah, atau perubahan orientasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Menarik loop dari magnet; menggerakkan magnet mendekati kumparan; mengubah arus pada kumparan primer di sebelah kumparan sekunder.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Skenario 1 (B statis, loop bergerak); Skenario 2 (loop diam, sumber bergerak); Skenario 3 (keduanya diam, B(t) berubah).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji klasifikasi: cek mana yang berubah terhadap waktu di kerangka laboratorium: geometri/posisi loop atau nilai medan magnet B(t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Menggerakkan magnet batang menuju kumparan diam menghasilkan kenaikan fluks dan pulsa arus singkat; membalik arah gerakan magnet langsung membalik tanda pulsa arus. Latihan: Jika magnet dan kumparan bergerak bersama dengan kecepatan vektor identik, berapa GGL induksinya? Jawaban: 0 V karena tidak ada perubahan fluks relatif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uraian sejarah dibatasi pada relevansi fisis model kerja Faraday.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1 membahas ketiga eksperimen sebagai dasar hukum universal fluks.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perubahan medan dari arus primer dan gerakan magnet merupakan dua hukum yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Perbedaan Medan Listrik Elektrostatik dan Medan Listrik Induksi</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan sifat non-konservatif medan listrik E_ind yang melingkar tertutup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan medan E yang dihasilkan muatan diam dari E yang dihasilkan dB/dt.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Sifat konservatif int E_stat . dl = 0 vs non-konservatif int E_ind . dl = -dPhi_B/dt; alasan voltmeter dapat membaca nilai berbeda pada dua sisi loop induksi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>E_ind (V/m atau N/C); curl(E) = -dB/dt (V/m^2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memisahkan keduanya, periksa divergensi (sumber muatan) dan curl (perubahan medan magnet terhadap waktu).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada solenoida silinder dengan dB/dt = 2,0 T/s dan radius R = 0,05 m, di dalam solenoida timbul E_ind melingkar dengan integral keliling di r = 0,02 m sebesar -2,513e-3 V. Latihan: Apakah beda potensial skalar tunggal V_ab terdefinisi unik pada medan induksi? Jawaban: Tidak, nilainya bergantung pada jalur pengukuran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum memodelkan gelombang elektromagnetik merambat bebas di vakum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.4 menjelaskan mengapa voltmeter membaca hasil bergantung posisi kabel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mendefinisikan potensial elektrostatik tunggal bagi loop yang menembus medan dB/dt.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>F. Peta Blok 18 Bab Buku 44</h3></summary>
+  <p><strong>Catatan:</strong> Menampilkan urutan pembelajaran dari fluks tautan hingga aplikasi dinamo dan pengisian daya nirkabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan.</p>
-
+  <p>Memetakan struktur empat blok materi agar pembaca dapat memilih jalur praktis maupun teoretis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Blok I Fluks, Faraday, &amp; Lenz (Bab 1-5, 26 subbab); Blok II GGL Motional &amp; Medan Listrik Induksi (Bab 6-9, 20 subbab); Blok III Generator, Transformator, &amp; Arus Eddy (Bab 10-14, 25 subbab); Blok IV Energi, Kesalahan Umum, Aplikasi, &amp; Sintesis (Bab 15-18, 20 subbab).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Struktur: 18 bab, 91 subbab (Bab 1: A-F; Bab 2-18: A-E).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jalur ringkas aplikasi: Bab 1.B -&gt; Bab 3 -&gt; Bab 4 -&gt; Bab 6 -&gt; Bab 10 -&gt; Bab 11 -&gt; Bab 17.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pembaca yang fokus pada prinsip dasar charger nirkabel dapat mengikuti Bab 1.F -&gt; Bab 3 -&gt; Bab 11 -&gt; Bab 17.B. Latihan: Bab manakah yang membahas gaya pengereman akibat arus eddy? Jawaban: Bab 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan Buku 45 (induktansi dan energi medan magnet) maupun Buku 46 (analisis rangkaian AC kompleks).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami eddy currents". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2-9.4 mendukung urutan topik dari hukum Faraday ke aplikasi transformator.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mempelajari persamaan transformator tanpa memahami hukum Lenz dan fluks tautan terlebih dahulu.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Perbandingan pendekatan dalam memahami eddy currents</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian eddy currents dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar eddy currents; Mekanisme eddy currents langkah demi langkah; Teknik pengukuran yang terkait dengan eddy currents. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami eddy currents sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Fluks Magnetik dan Fluks Tautan (Flux Linkage)</h2></summary>
+<p><strong>Catatan:</strong> Menghitung secara akurat besaran dasar yang menjadi bahan baku hukum induksi Faraday.</p>
   <details>
-  <summary><h3>A. Pengertian eddy currents dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Fluks Magnetik pada Permukaan Datar dan Medan Seragam</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 2.A: Phi_B = B A cos(theta) untuk sudut kemiringan theta.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eddy currents. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eddy currents tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menganalisis mekanisme fluks magnetik pada permukaan datar dan medan seragam untuk bahasan fluks magnetik dan fluks tautan (flux linkage).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian eddy currents dalam perbandingan pendekatan dalam memahami eddy currents</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rincian Bab 2.A mengulas Phi_B = B A cos(theta) untuk sudut kemiringan theta serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eddy currents, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (eddy currents) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami eddy currents umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi fluks magnetik pada permukaan datar dan medan seragam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eddy currents.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eddy currents, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 2.A: uji satuan volt sebelum memakai Phi_B = B A cos(theta) untuk sudut kemiringan theta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami eddy currents yang memuat eddy currents: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada eddy currents baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eddy currents diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eddy currents, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Loop seluas 0,05 m^2 berada dalam medan B = 0,40 T dengan normal membentuk sudut 60 derajat; fluks magnetiknya adalah 0,40 x 0,05 x 0,5 = 0,010 Wb. Latihan: Pada sudut theta berapa fluks magnetik bernilai tepat nol? Jawaban: theta = 90 derajat (bidang loop sejajar garis medan).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami eddy currents. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 2.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eddy currents meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami eddy currents. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar eddy currents</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eddy currents. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eddy currents tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami eddy currents</li>
-    <li>Pokok hubungan dasar eddy currents pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eddy currents, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (eddy currents) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami eddy currents umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eddy currents.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eddy currents, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami eddy currents yang memuat eddy currents: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada eddy currents baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eddy currents diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eddy currents, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami eddy currents. Ruang subbab sebelumnya ("Pengertian eddy currents dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme eddy currents langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian eddy currents dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme eddy currents langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 2.A, fluks magnetik pada permukaan datar dan medan seragam).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada eddy currents ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gauge Lorenz memisahkan persamaan gelombang potensial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di fluks magnetik pada permukaan datar dan medan seragam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme eddy currents langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Fluks pada Medan Tak Seragam Menggunakan Integrasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 2.B: integral permukaan Phi_B = int_S B . dA.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eddy currents. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eddy currents dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merumuskan prinsip fluks pada medan tak seragam menggunakan integrasi pada lingkup fluks magnetik dan fluks tautan (flux linkage).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme eddy currents langkah demi langkah dalam perbandingan pendekatan dalam memahami eddy currents</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Uraian Bab 2.B menyoroti integral permukaan Phi_B = int_S B . dA dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eddy currents sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — eddy currents — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami eddy currents, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk fluks pada medan tak seragam menggunakan integrasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eddy currents diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eddy currents pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 2.B: evaluasi integral permukaan Phi_B = int_S B . dA, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eddy currents dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada eddy currents, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eddy currents yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eddy currents dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Loop persegi sisi a = 0,10 m terletak sejajar kawat lurus 10 A mulai jarak s_1 = 0,02 m ke s_2 = 0,12 m; integrasi (mu_0 I a/2pi) ln(s_2/s_1) memberi Phi_B = 3,584e-7 Wb. Latihan: Mengapa rumus sederhana B A gagal untuk loop di samping kawat lurus? Jawaban: Karena besar medan B turun sebagai 1/s melintasi luas loop.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami eddy currents. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar eddy currents") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 2.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar eddy currents" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eddy currents sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 2.B, fluks pada medan tak seragam menggunakan integrasi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada eddy currents rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami eddy currents. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rumus Larmor bagi radiasi muatan yang dipercepat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada fluks pada medan tak seragam menggunakan integrasi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan eddy currents</h3></summary>
-
+  <summary><h3>C. Konsep Fluks Tautan lambda_m = N Phi_B</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 2.C: pengalian jumlah lilitan efektif untuk kumparan terpadu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eddy currents. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai eddy currents — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguji prediksi konsep fluks tautan lambda_m = n phi_b di dalam kajian fluks magnetik dan fluks tautan (flux linkage).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan eddy currents dalam perbandingan pendekatan dalam memahami eddy currents</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Isi utama Bab 2.C ialah pengalian jumlah lilitan efektif untuk kumparan terpadu dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eddy currents sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — eddy currents — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami eddy currents. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun konsep fluks tautan lambda_m = n phi_b.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eddy currents diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eddy currents pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur Bab 2.C: turunkan fluks lalu terapkan pengalian jumlah lilitan efektif untuk kumparan terpadu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eddy currents dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada eddy currents, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eddy currents yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eddy currents dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kumparan solenoida N = 400 lilitan memotong fluks inti sebesar 2,5e-4 Wb per lilitan; total fluks tautan mencapai lambda_m = 0,10 Wb lilitan. Latihan: Jika 10% fluks hanya menaut setengah jumlah lilitan, bagaimana cara menghitung lambda_m? Jawaban: Jumlahkan fluks masing-masing lilitan secara individual: sum Phi_k.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami eddy currents. Ruang subbab sebelumnya ("Mekanisme eddy currents langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 2.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme eddy currents langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eddy currents sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 2.C, konsep fluks tautan lambda_m = n phi_b).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada eddy currents rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami eddy currents. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di konsep fluks tautan lambda_m = n phi_b.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai eddy currents</h3></summary>
-
+  <summary><h3>D. Perubahan Fluks karena Tiga Faktor Terpisah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 2.D: ekspansi d(B A cos theta)/dt menjadi tiga suku diferensial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian perbandingan pendekatan dalam memahami eddy currents. Pada akhir subbab, pembaca sanggup membedakan eddy currents dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami eddy currents.</p>
-
+  <p>Menerapkan hukum perubahan fluks karena tiga faktor terpisah sepanjang bab fluks magnetik dan fluks tautan (flux linkage).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai eddy currents dalam perbandingan pendekatan dalam memahami eddy currents</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 2.D: ekspansi d(B A cos theta)/dt menjadi tiga suku diferensial beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eddy currents sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — eddy currents — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami eddy currents, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di perubahan fluks karena tiga faktor terpisah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eddy currents diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eddy currents pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alur kerja Bab 2.D: pilih normal permukaan pada ekspansi d(B A cos theta)/dt menjadi tiga suku diferensial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eddy currents dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada eddy currents, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eddy currents yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eddy currents dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk B = 0,20 T konstan, loop seluas 0,10 m^2 berputar dengan omega = 50 rad/s menghasilkan dPhi_B/dt = -B A omega sin(omega t) dengan amplitudo 1,00 Wb/s. Latihan: Suku mana yang dominan pada transformator diam berinti tetap? Jawaban: Suku A cos(theta) dB/dt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami eddy currents. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 2.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan eddy currents" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami eddy currents untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang EMF induksi". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eddy currents sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 2.D, perubahan fluks karena tiga faktor terpisah).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada perubahan fluks karena tiga faktor terpisah.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pengukuran Fluks dengan Search Coil (Fluksmeter)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 2.E: integrasi tegangan terhadap waktu int emf dt = delta lambda_m.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memecahkan persoalan pengukuran fluks dengan search coil (fluksmeter) dalam topik fluks magnetik dan fluks tautan (flux linkage).</p>
+  <h4>Poin bahasan</h4>
+  <p>Pokok bahasan Bab 2.E mencakup integrasi tegangan terhadap waktu int emf dt = delta lambda_m dan arah arus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah lilitan N serta hambatan R mengatur pengukuran fluks dengan search coil (fluksmeter).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skema Bab 2.E: gabungkan hukum Ohm bersama integrasi tegangan terhadap waktu int emf dt = delta lambda_m.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kumparan uji 100 lilitan luas 1,0e-4 m^2 ditarik keluar dari medan homogen dalam waktu singkat; integral tegangan tercatat 0,025 V s, sehingga B = 0,025 / (100 x 1e-4) = 2,50 T. Latihan: Apakah kecepatan penarikan kumparan memengaruhi total integral tegangan? Jawaban: Tidak, hanya memengaruhi bentuk pulsa tegangan sesaat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model ideal Bab 2.E mengabaikan kurva histeresis non-linear.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 2.E, pengukuran fluks dengan search coil (fluksmeter)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung pengukuran fluks dengan search coil (fluksmeter).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Batas keabsahan uraian tentang EMF induksi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar EMF induksi; Penerapan EMF induksi pada kasus nyata; Batas keabsahan dan kegagalan model EMF induksi; Teknik pengukuran yang terkait dengan EMF induksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang EMF induksi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Hukum Induksi Faraday dalam Bentuk Integral dan Diferensial</h2></summary>
+<p><strong>Catatan:</strong> Merumuskan hukum Faraday secara utuh beserta keterhubungannya dengan persamaan Maxwell.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar EMF induksi</h3></summary>
-
+  <summary><h3>A. Bentuk Integral Hukum Faraday emf = -N dPhi_B/dt</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 3.A: evaluasi GGL untuk fungsi B(t) linear, kuadratik, dan sinusoidal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian batas keabsahan uraian tentang EMF induksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EMF induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan hukum bentuk integral hukum faraday emf = -n dphi_b/dt sepanjang bab hukum induksi faraday dalam bentuk integral dan diferensial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang EMF induksi</li>
-    <li>Pokok hubungan dasar EMF induksi pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 3.A: evaluasi GGL untuk fungsi B(t) linear, kuadratik, dan sinusoidal beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EMF induksi dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di bentuk integral hukum faraday emf = -n dphi_b/dt.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EMF induksi bertumpu pada pakem cabang ini: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EMF induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Alur kerja Bab 3.A: pilih normal permukaan pada evaluasi GGL untuk fungsi B(t) linear, kuadratik, dan sinusoidal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang EMF induksi diambil kasus yang memuat EMF induksi, lalu EMF induksi dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EMF induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EMF induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika fluks mengikuti Phi_B(t) = 0,05 sin(100pi t) Wb pada kumparan N = 20 lilitan, maka emf(t) = -20 x 0,05 x 100pi cos(100pi t) = -314,2 cos(100pi t) V. Latihan: Pada saat Phi_B mencapai nilai maksimum, berapa besar GGL induksinya? Jawaban: 0 V, karena kemiringan dPhi_B/dt bernilai nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang EMF induksi. Ruang subbab berikutnya ("Penerapan EMF induksi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 3.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EMF induksi meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang EMF induksi. Ke depan, hasilnya diteruskan ke "Penerapan EMF induksi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang EMF induksi dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.15 (Bab 3.A, bentuk integral hukum faraday emf = -n dphi_b/dt).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada EMF induksi, kekeliruan khas pembaca adalah tertukar antara EMF induksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Sertakan faktor jumlah lilitan N saat menghitung bentuk integral hukum faraday emf = -n dphi_b/dt.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan EMF induksi pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Penurunan Bentuk Diferensial nabla x E = -dB/dt</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 3.B: penerapan Teorema Stokes pada permukaan diam S.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian batas keabsahan uraian tentang EMF induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EMF induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memecahkan persoalan penurunan bentuk diferensial nabla x e = -db/dt dalam topik hukum induksi faraday dalam bentuk integral dan diferensial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EMF induksi pada kasus nyata dalam batas keabsahan uraian tentang EMF induksi</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 3.B mencakup penerapan Teorema Stokes pada permukaan diam S dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EMF induksi, dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur penurunan bentuk diferensial nabla x e = -db/dt.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EMF induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EMF induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Skema Bab 3.B: gabungkan hukum Ohm bersama penerapan Teorema Stokes pada permukaan diam S.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang EMF induksi yang memuat EMF induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada EMF induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EMF induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EMF induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika medan magnet homogen memenuhi B(t) = (0, 0, 0,80 t^2) T, maka pada t = 2,0 s nilai curl E lokal adalah (0, 0, -3,20) V/m^2. Latihan: Apa arti fisis jika dB/dt bernilai nol di suatu ruang? Jawaban: Medan listrik di ruang itu kembali bersifat konservatif (curl E = 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang EMF induksi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar EMF induksi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 3.B mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.15 (Bab 3.B, penurunan bentuk diferensial nabla x e = -db/dt).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EMF induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode bayangan: muatan cermin pada konduktor ter-ground); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di penurunan bentuk diferensial nabla x e = -db/dt.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model EMF induksi</h3></summary>
-
+  <summary><h3>C. Hukum Faraday pada Permukaan Tertutup dan Loop Bercabang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 3.C: evaluasi Kirchhoff yang disesuaikan untuk rangkaian berinduksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian batas keabsahan uraian tentang EMF induksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EMF induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis mekanisme hukum faraday pada permukaan tertutup dan loop bercabang untuk bahasan hukum induksi faraday dalam bentuk integral dan diferensial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang EMF induksi</li>
-    <li>Pokok kegagalan model EMF induksi pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rincian Bab 3.C mengulas evaluasi Kirchhoff yang disesuaikan untuk rangkaian berinduksi serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (EMF induksi) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang EMF induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi hukum faraday pada permukaan tertutup dan loop bercabang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah Bab 3.C: uji satuan volt sebelum memakai evaluasi Kirchhoff yang disesuaikan untuk rangkaian berinduksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dalam loop dengan dua resistor berbeda R_1 = 2 ohm dan R_2 = 6 ohm mengelilingi solenoida ber-emf = 4,0 V, arus sirkulasi I = 4,0/8,0 = 0,50 A sehingga jatuh tegangan melintasi R_1 adalah 1,0 V dan R_2 adalah 3,0 V. Latihan: Mengapa dua voltmeter di luar loop yang mengukur titik sama bisa berbeda bacaan? Jawaban: Karena kabel probe membentuk loop tambahan yang menaut fluks dB/dt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang EMF induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan EMF induksi pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 3.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EMF induksi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan EMF induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian batas keabsahan uraian tentang EMF induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EMF induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan EMF induksi dalam batas keabsahan uraian tentang EMF induksi</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang EMF induksi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EMF induksi") dan subbab berikutnya ("Sintesis sementara mengenai EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.15 (Bab 3.C, hukum faraday pada permukaan tertutup dan loop bercabang).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada EMF induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang EMF induksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada hukum faraday pada permukaan tertutup dan loop bercabang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai EMF induksi</h3></summary>
-
+  <summary><h3>D. Hubungan dengan Potensial Vektor E_ind = -dA/dt</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 3.D: penurunan langsung dari substitusi B = nabla x A ke curl E = -dB/dt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian batas keabsahan uraian tentang EMF induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EMF induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Merumuskan prinsip hubungan dengan potensial vektor e_ind = -da/dt pada lingkup hukum induksi faraday dalam bentuk integral dan diferensial.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EMF induksi dalam batas keabsahan uraian tentang EMF induksi</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Uraian Bab 3.D menyoroti penurunan langsung dari substitusi B = nabla x A ke curl E = -dB/dt dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (EMF induksi) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang EMF induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk hubungan dengan potensial vektor e_ind = -da/dt.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 3.D: evaluasi penurunan langsung dari substitusi B = nabla x A ke curl E = -dB/dt, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Menggunakan B = nabla x A memberi curl(E + dA/dt) = 0, sehingga secara umum E = -grad(V) - dA/dt di mana suku kedua adalah medan listrik induksi murni. Latihan: Dalam gauge Coulomb di ruang tanpa muatan bebas, berapa besar V? Jawaban: 0, sehingga E = -dA/dt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang EMF induksi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 3.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang EMF induksi untuk dipakai pada bab berikutnya, "Mekanisme di balik hambatan (back EMF)". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.15 (Bab 3.D, hubungan dengan potensial vektor e_ind = -da/dt).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di hubungan dengan potensial vektor e_ind = -da/dt.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Hubungan Kuantitatif antara dB/dt dan Arus Induksi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 3.E: menggabungkan hukum Faraday dengan hukum Ohm I_ind = emf / R.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji prediksi hubungan kuantitatif antara db/dt dan arus induksi di dalam kajian hukum induksi faraday dalam bentuk integral dan diferensial.</p>
+  <h4>Poin bahasan</h4>
+  <p>Isi utama Bab 3.E ialah menggabungkan hukum Faraday dengan hukum Ohm I_ind = emf / R dengan contoh terhitung.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun hubungan kuantitatif antara db/dt dan arus induksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur Bab 3.E: turunkan fluks lalu terapkan menggabungkan hukum Faraday dengan hukum Ohm I_ind = emf / R.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kumparan N = 50 lilitan, luas 0,02 m^2, hambatan total 4,0 ohm mengalami perubahan B dari 0,60 T ke 0,20 T dalam 0,10 s; GGL induksi = 4,0 V dan arus induksi I = 1,0 A. Latihan: Berapa muatan total yang mengalir melintasi kawat selama perubahan tersebut? Jawaban: Q = |delta lambda_m| / R = 0,40 / 4,0 = 0,10 C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 3.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.15 (Bab 3.E, hubungan kuantitatif antara db/dt dan arus induksi).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada hubungan kuantitatif antara db/dt dan arus induksi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Mekanisme di balik hambatan (back EMF)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian hambatan (back EMF) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar hambatan (back EMF); Mekanisme hambatan (back EMF) langkah demi langkah; Penerapan hambatan (back EMF) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik hambatan (back EMF) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Hukum Lenz dan Penentuan Arah Arus Induksi</h2></summary>
+<p><strong>Catatan:</strong> Membangun intuisi konservasi energi melalui analisis arah medan induksi yang menentang perubahan fluks.</p>
   <details>
-  <summary><h3>A. Pengertian hambatan (back EMF) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pernyataan Fisis Hukum Lenz</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 4.A: arus induksi menghasilkan B_ind yang melawan perubahan fluks penyebabnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hambatan (back EMF) secara tepat dalam rangkaian mekanisme di balik hambatan (back EMF). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hambatan (back EMF) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Merumuskan prinsip pernyataan fisis hukum lenz pada lingkup hukum lenz dan penentuan arah arus induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian hambatan (back EMF) dalam mekanisme di balik hambatan (back EMF)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Uraian Bab 4.A menyoroti arus induksi menghasilkan B_ind yang melawan perubahan fluks penyebabnya dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hambatan (back EMF) dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — hambatan (back EMF) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik hambatan (back EMF), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk pernyataan fisis hukum lenz.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hambatan (back EMF) bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hambatan (back EMF) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 4.A: evaluasi arus induksi menghasilkan B_ind yang melawan perubahan fluks penyebabnya, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik hambatan (back EMF) diambil kasus yang memuat hambatan (back EMF), lalu hambatan (back EMF) dikerjakan mengikuti pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hambatan (back EMF) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hambatan (back EMF) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika medan masuk bidang (silang) semakin melemah, perubahan fluks mengarah keluar; arus induksi mengalir searah jarum jam guna membangkitkan medan masuk tambahan untuk menahan penurunan fluks. Latihan: Apakah hukum Lenz selalu melawan arah medan B awal? Jawaban: Tidak, melainkan melawan arah PERUBAHAN (dB/dt) medan tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hambatan (back EMF) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar hambatan (back EMF)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 4.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hambatan (back EMF) meletakkan bekal bagi seluruh rangkaian mekanisme di balik hambatan (back EMF). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar hambatan (back EMF)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik hambatan (back EMF) dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar hambatan (back EMF)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hambatan (back EMF) secara tepat dalam rangkaian mekanisme di balik hambatan (back EMF). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hambatan (back EMF) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik hambatan (back EMF)</li>
-    <li>Pokok hubungan dasar hambatan (back EMF) pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hambatan (back EMF) dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — hambatan (back EMF) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik hambatan (back EMF), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hambatan (back EMF) bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hambatan (back EMF) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik hambatan (back EMF) diambil kasus yang memuat hambatan (back EMF), lalu hambatan (back EMF) dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hambatan (back EMF) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hambatan (back EMF) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hambatan (back EMF). Ruang subbab sebelumnya ("Pengertian hambatan (back EMF) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme hambatan (back EMF) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian hambatan (back EMF) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hambatan (back EMF) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme hambatan (back EMF) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik hambatan (back EMF) dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.2.1 (Bab 4.A, pernyataan fisis hukum lenz).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada hambatan (back EMF), kekeliruan khas pembaca adalah tertukar antara hambatan (back EMF) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada pernyataan fisis hukum lenz.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme hambatan (back EMF) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Konsekuensi Hukum Lenz terhadap Kekekalan Energi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 4.B: uji kontradiksi bila tanda hukum Lenz positif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hambatan (back EMF) secara tepat dalam rangkaian mekanisme di balik hambatan (back EMF). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hambatan (back EMF) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguji prediksi konsekuensi hukum lenz terhadap kekekalan energi di dalam kajian hukum lenz dan penentuan arah arus induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme hambatan (back EMF) langkah demi langkah dalam mekanisme di balik hambatan (back EMF)</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Isi utama Bab 4.B ialah uji kontradiksi bila tanda hukum Lenz positif dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hambatan (back EMF) dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — hambatan (back EMF) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hambatan (back EMF). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun konsekuensi hukum lenz terhadap kekekalan energi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hambatan (back EMF) bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hambatan (back EMF) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur Bab 4.B: turunkan fluks lalu terapkan uji kontradiksi bila tanda hukum Lenz positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik hambatan (back EMF) diambil kasus yang memuat hambatan (back EMF), lalu hambatan (back EMF) dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hambatan (back EMF) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hambatan (back EMF) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika arus induksi justru memperkuat perubahan fluks, magnet yang dijatuhkan ke kumparan akan dipercepat sendiri dan menciptakan energi kinetik serta panas tak terbatas dari ketiadaan. Latihan: Bentuk energi apa yang diubah menjadi energi panas Joule pada loop konduktor? Jawaban: Kerja mekanik gaya luar yang menggerakkan magnet atau sumber daya arus primer.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik hambatan (back EMF). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar hambatan (back EMF)") dan subbab berikutnya ("Penerapan hambatan (back EMF) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 4.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar hambatan (back EMF)" sebagai bekal masuk; tanpa bekal itu, hambatan (back EMF) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan hambatan (back EMF) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik hambatan (back EMF) dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.2.1 (Bab 4.B, konsekuensi hukum lenz terhadap kekekalan energi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada hambatan (back EMF), kekeliruan khas pembaca adalah tertukar antara hambatan (back EMF) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Sertakan faktor jumlah lilitan N saat menghitung konsekuensi hukum lenz terhadap kekekalan energi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan hambatan (back EMF) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Prosedur Empat Langkah Menentukan Arah Arus Induksi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 4.C: metode cepat untuk magnet jatuh, kawat ditarik, dan saklar dibuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hambatan (back EMF) secara tepat dalam rangkaian mekanisme di balik hambatan (back EMF). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hambatan (back EMF) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan hukum prosedur empat langkah menentukan arah arus induksi sepanjang bab hukum lenz dan penentuan arah arus induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan hambatan (back EMF) pada kasus nyata dalam mekanisme di balik hambatan (back EMF)</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 4.C: metode cepat untuk magnet jatuh, kawat ditarik, dan saklar dibuka beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hambatan (back EMF), dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Pembaca dikenalkan pada kosakata pokoknya — hambatan (back EMF) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik hambatan (back EMF), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di prosedur empat langkah menentukan arah arus induksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hambatan (back EMF).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hambatan (back EMF), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur kerja Bab 4.C: pilih normal permukaan pada metode cepat untuk magnet jatuh, kawat ditarik, dan saklar dibuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik hambatan (back EMF) yang memuat hambatan (back EMF): diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada hambatan (back EMF) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hambatan (back EMF) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hambatan (back EMF), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Magnet kutub utara dijatuhkan mendekati cincin mendatar dari atas; fluks ke bawah bertambah -&gt; B_ind mengarah ke atas -&gt; jari kanan melingkar berlawanan arah jarum jam dilihat dari atas. Latihan: Bagaimana arah arus saat kutub utara magnet menjauh ke bawah meninggalkan cincin? Jawaban: Searah jarum jam dilihat dari atas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hambatan (back EMF) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme hambatan (back EMF) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model hambatan (back EMF)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 4.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme hambatan (back EMF) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, hambatan (back EMF) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hambatan (back EMF)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.2.1 (Bab 4.C, prosedur empat langkah menentukan arah arus induksi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hambatan (back EMF) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (fotolistrik Einstein E=hf dan pergeseran Compton); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di prosedur empat langkah menentukan arah arus induksi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model hambatan (back EMF)</h3></summary>
-
+  <summary><h3>D. Cincin Logam Melompat (Eksperimen Thomson)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 4.D: gaya tolak magnetik kuat saat arus AC/pulsa diaktifkan di solenoida.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hambatan (back EMF) secara tepat dalam rangkaian mekanisme di balik hambatan (back EMF). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hambatan (back EMF) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memecahkan persoalan cincin logam melompat (eksperimen thomson) dalam topik hukum lenz dan penentuan arah arus induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik hambatan (back EMF)</li>
-    <li>Pokok kegagalan model hambatan (back EMF) pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 4.D mencakup gaya tolak magnetik kuat saat arus AC/pulsa diaktifkan di solenoida dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hambatan (back EMF) sebagaimana dirumuskan pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Istilah penyusunnya — hambatan (back EMF) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik hambatan (back EMF). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur cincin logam melompat (eksperimen thomson).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hambatan (back EMF) diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hambatan (back EMF) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Skema Bab 4.D: gabungkan hukum Ohm bersama gaya tolak magnetik kuat saat arus AC/pulsa diaktifkan di solenoida.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hambatan (back EMF) dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada hambatan (back EMF), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hambatan (back EMF) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hambatan (back EMF) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Saat solenoida vertikal dialiri arus naik cepat, cincin aluminium di atasnya dialiri arus induksi berlawanan sehingga timbul kutub sejenis yang menolak cincin melompat ke atas. Latihan: Apa yang terjadi jika cincin aluminium tersebut dibelah sedikit sehingga terbuka? Jawaban: Cincin tidak melompat karena arus induksi tertutup tidak bisa terbentuk.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik hambatan (back EMF). Ruang subbab sebelumnya ("Penerapan hambatan (back EMF) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang hambatan (back EMF)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 4.D mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan hambatan (back EMF) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, hambatan (back EMF) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang hambatan (back EMF)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hambatan (back EMF) sebagai bahan mentahnya.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.2.1 (Bab 4.D, cincin logam melompat (eksperimen thomson)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada cincin logam melompat (eksperimen thomson).</p>
   </details>
-
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang hambatan (back EMF)</h3></summary>
-
+  <summary><h3>E. Hukum Lenz pada Saklar Rangkaian Induktif</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 4.E: kemunculan lonjakan tegangan (flyback) saat arus diputus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hambatan (back EMF) secara tepat dalam rangkaian mekanisme di balik hambatan (back EMF). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hambatan (back EMF) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menganalisis mekanisme hukum lenz pada saklar rangkaian induktif untuk bahasan hukum lenz dan penentuan arah arus induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang hambatan (back EMF) dalam mekanisme di balik hambatan (back EMF)</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rincian Bab 4.E mengulas kemunculan lonjakan tegangan (flyback) saat arus diputus serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hambatan (back EMF), dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (hambatan (back EMF)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik hambatan (back EMF) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi hukum lenz pada saklar rangkaian induktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hambatan (back EMF).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hambatan (back EMF), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 4.E: uji satuan volt sebelum memakai kemunculan lonjakan tegangan (flyback) saat arus diputus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik hambatan (back EMF) yang memuat hambatan (back EMF): diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada hambatan (back EMF) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hambatan (back EMF) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hambatan (back EMF), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Saat saklar solenoida DC dibuka tiba-tiba, arus jatuh drastis sehingga GGL induksi besar berusaha mempertahankan arus searah arah semula dan menimbulkan percikan api pada kontak saklar. Latihan: Komponen apa yang lazim dipasang untuk melindungi transistor dari tegangan flyback ini? Jawaban: Dioda flyback (freewheeling diode) paralel terbalik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik hambatan (back EMF) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hambatan (back EMF)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam hambatan (back EMF)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 4.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hambatan (back EMF)" sebagai bekal masuk; tanpa bekal itu, hambatan (back EMF) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam hambatan (back EMF)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.2.1 (Bab 4.E, hukum lenz pada saklar rangkaian induktif).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di hukum lenz pada saklar rangkaian induktif.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam hambatan (back EMF)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hambatan (back EMF) secara tepat dalam rangkaian mekanisme di balik hambatan (back EMF). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hambatan (back EMF) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam hambatan (back EMF) dalam mekanisme di balik hambatan (back EMF)</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hambatan (back EMF) dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (hambatan (back EMF)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik hambatan (back EMF) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hambatan (back EMF) bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hambatan (back EMF) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik hambatan (back EMF) diambil kasus yang memuat hambatan (back EMF), lalu hambatan (back EMF) dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hambatan (back EMF) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hambatan (back EMF) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik hambatan (back EMF). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang hambatan (back EMF)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang hambatan (back EMF)" sebagai bekal masuk; tanpa bekal itu, hambatan (back EMF) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik hambatan (back EMF) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar energi dan daya". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan mekanisme di balik hambatan (back EMF) dengan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Pertanyaan terbuka seputar energi dan daya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian energi dan daya dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung energi dan daya; Penerapan energi dan daya pada kasus nyata; Batas keabsahan dan kegagalan model energi dan daya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar energi dan daya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Gaya, Torsi, dan Ketidakseragaman pada Konduktor Induksi</h2></summary>
+<p><strong>Catatan:</strong> Mengaitkan hukum Lenz dengan gaya pengereman Lorentz pada muatan arus induksi.</p>
   <details>
-  <summary><h3>A. Pengertian energi dan daya dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Gaya Pengereman Magnetik pada Loop Ditarik Keluar Medan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 5.A: menghitung F_mag = B^2 L^2 v / R.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian pertanyaan terbuka seputar energi dan daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan gaya pengereman magnetik pada loop ditarik keluar medan dalam topik gaya, torsi, dan ketidakseragaman pada konduktor induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian energi dalam pertanyaan terbuka seputar energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 5.A mencakup menghitung F_mag = B^2 L^2 v / R dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti energi dan daya sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — energi; daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar energi dan daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur gaya pengereman magnetik pada loop ditarik keluar medan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur energi dan daya diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi energi dan daya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Skema Bab 5.A: gabungkan hukum Ohm bersama menghitung F_mag = B^2 L^2 v / R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus energi dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada energi dan daya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang energi dan daya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Loop persegi lebar L = 0,20 m, hambatan R = 0,50 ohm ditarik dengan v = 2,0 m/s keluar dari medan B = 0,50 T; emf = 0,20 V, I = 0,40 A, gaya pengereman F = B I L = 0,040 N melawan kecepatan. Latihan: Berapa gaya tarik luar minimum untuk menjaga kecepatan tetap 2,0 m/s? Jawaban: 0,040 N.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar energi dan daya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 5.A mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, energi dan daya meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar energi dan daya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil energi dan daya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung energi dan daya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian pertanyaan terbuka seputar energi dan daya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar energi dan daya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung energi pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti energi dan daya sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — energi; daya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar energi dan daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur energi dan daya diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi energi dan daya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus energi dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada energi dan daya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang energi dan daya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar energi dan daya. Ruang subbab sebelumnya ("Pengertian energi dan daya dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan energi dan daya pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian energi dan daya dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan energi dan daya pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil energi dan daya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan energi dan daya pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian pertanyaan terbuka seputar energi dan daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan energi dalam pertanyaan terbuka seputar energi dan daya</li>
-    <li>Pokok daya pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: energi dan daya dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Unsur istilah yang menyusunnya (energi; daya) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar energi dan daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada energi dan daya bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal energi dan daya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar energi dan daya diambil kasus yang memuat energi, lalu energi dan daya dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga energi dan daya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar energi dan daya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung energi dan daya") dan subbab berikutnya ("Batas keabsahan dan kegagalan model energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar energi dan daya dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Purcell dan Morin (2013), Bab 7.1 (Bab 5.A, gaya pengereman magnetik pada loop ditarik keluar medan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada energi dan daya, kekeliruan khas pembaca adalah tertukar antara energi dan daya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di gaya pengereman magnetik pada loop ditarik keluar medan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model energi dan daya</h3></summary>
-
+  <summary><h3>B. Kesetaraan Daya Mekanik dan Daya Disipasi Joule</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 5.B: pembuktian F v = I^2 R = B^2 L^2 v^2 / R.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian pertanyaan terbuka seputar energi dan daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menganalisis mekanisme kesetaraan daya mekanik dan daya disipasi joule untuk bahasan gaya, torsi, dan ketidakseragaman pada konduktor induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar energi dan daya</li>
-    <li>Pokok kegagalan model energi pada subbab ini</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Rincian Bab 5.B mengulas pembuktian F v = I^2 R = B^2 L^2 v^2 / R serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti energi dan daya sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — energi; daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar energi dan daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi kesetaraan daya mekanik dan daya disipasi joule.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur energi dan daya diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi energi dan daya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah Bab 5.B: uji satuan volt sebelum memakai pembuktian F v = I^2 R = B^2 L^2 v^2 / R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus energi dari awal sampai akhir: rumusan soal, penerapan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat pada energi dan daya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang energi dan daya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada contoh di atas, daya mekanik F v = 0,040 x 2,0 = 0,080 W, tepat sama dengan daya panas Joule I^2 R = (0,40)^2 x 0,50 = 0,080 W. Latihan: Apa yang terjadi pada daya tersebut jika hambatan R digandakan? Jawaban: Turun menjadi setengahnya (0,040 W).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar energi dan daya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan energi dan daya pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 5.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan energi dan daya pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil energi dan daya sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Purcell dan Morin (2013), Bab 7.1 (Bab 5.B, kesetaraan daya mekanik dan daya disipasi joule).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada kesetaraan daya mekanik dan daya disipasi joule.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang energi dan daya</h3></summary>
-
+  <summary><h3>C. Loop Jatuh Bebas Melalui Medan Magnet Lokal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 5.C: analisis kecepatan terminal v_t = m g R / (B^2 L^2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian pertanyaan terbuka seputar energi dan daya. Pada akhir subbab, pembaca sanggup membedakan energi dari daya dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar energi dan daya.</p>
-
+  <p>Merumuskan prinsip loop jatuh bebas melalui medan magnet lokal pada lingkup gaya, torsi, dan ketidakseragaman pada konduktor induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang energi dalam pertanyaan terbuka seputar energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Uraian Bab 5.C menyoroti analisis kecepatan terminal v_t = m g R / (B^2 L^2) dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti energi dan daya sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — energi; daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar energi dan daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk loop jatuh bebas melalui medan magnet lokal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur energi dan daya diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi energi dan daya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 5.C: evaluasi analisis kecepatan terminal v_t = m g R / (B^2 L^2), cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus energi dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada energi dan daya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang energi dan daya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Loop bermassa m = 0,020 kg, lebar L = 0,20 m, R = 0,40 ohm jatuh ke tepi medan B = 0,50 T; kecepatan terminal tercapai saat gaya berat sama dengan gaya rem: v_t = (0,02 x 9,8 x 0,4)/(0,25 x 0,04) = 7,84 m/s. Latihan: Mengapa percepatan awal loop saat baru mulai masuk masih mendekati g? Jawaban: Karena saat v ~ 0, arus induksi dan gaya rem magnetik masih mendekati nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar energi dan daya. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model energi dan daya") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 5.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil energi dan daya sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Purcell dan Morin (2013), Bab 7.1 (Bab 5.C, loop jatuh bebas melalui medan magnet lokal).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung loop jatuh bebas melalui medan magnet lokal.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam energi dan daya</h3></summary>
-
+  <summary><h3>D. Peran Aturan Fluks untuk Loop Tak Kaku yang Berubah Bentuk</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 5.D: kasus loop kawat melingkar yang ditarik mengerut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian pertanyaan terbuka seputar energi dan daya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguji prediksi peran aturan fluks untuk loop tak kaku yang berubah bentuk di dalam kajian gaya, torsi, dan ketidakseragaman pada konduktor induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam energi dalam pertanyaan terbuka seputar energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Isi utama Bab 5.D ialah kasus loop kawat melingkar yang ditarik mengerut dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti energi dan daya sebagaimana dirumuskan pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — energi; daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar energi dan daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun peran aturan fluks untuk loop tak kaku yang berubah bentuk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur energi dan daya diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi energi dan daya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur Bab 5.D: turunkan fluks lalu terapkan kasus loop kawat melingkar yang ditarik mengerut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus energi dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada energi dan daya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang energi dan daya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kawat lentur keliling konstan dipersempit luasnya dari 0,04 m^2 menjadi 0,01 m^2 dalam 0,10 s di dalam medan homogen B = 0,30 T; emf rata-rata = 0,30 x 0,03 / 0,10 = 0,090 V. Latihan: Apakah GGL ini berasal dari dB/dt atau gaya Lorentz motional? Jawaban: Dari gaya Lorentz motional pada segmen kawat yang bergerak menyusut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar energi dan daya. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang energi dan daya") dan subbab berikutnya ("Sintesis sementara mengenai energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 5.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil energi dan daya sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Purcell dan Morin (2013), Bab 7.1 (Bab 5.D, peran aturan fluks untuk loop tak kaku yang berubah bentuk).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di peran aturan fluks untuk loop tak kaku yang berubah bentuk.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai energi dan daya</h3></summary>
-
+  <summary><h3>E. Analogi Mekanis Peredam Induksi pada Instrumen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 5.E: pemakaian bingkai aluminium di galvanometer untuk redaman kritis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian pertanyaan terbuka seputar energi dan daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan hukum analogi mekanis peredam induksi pada instrumen sepanjang bab gaya, torsi, dan ketidakseragaman pada konduktor induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai energi dalam pertanyaan terbuka seputar energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Fokus Bab 5.E: pemakaian bingkai aluminium di galvanometer untuk redaman kritis beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah energi dan daya, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (energi; daya) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar energi dan daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di analogi mekanis peredam induksi pada instrumen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks energi dan daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada energi dan daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur kerja Bab 5.E: pilih normal permukaan pada pemakaian bingkai aluminium di galvanometer untuk redaman kritis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar energi dan daya yang memuat energi: diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada energi dan daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada energi dan daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kumparan jarum galvanometer dililit pada bingkai aluminium agar arus induksi langsung mengerem osilasi jarum tanpa gesekan mekanis. Latihan: Mengapa redaman elektromagnetik lebih awet dibanding bantalan gesek? Jawaban: Karena tidak ada keausan fisik antar permukaan yang bergesekan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar energi dan daya. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 5.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar energi dan daya untuk dipakai pada bab berikutnya, "Keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Purcell dan Morin (2013), Bab 7.1 (Bab 5.E, analogi mekanis peredam induksi pada instrumen).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada analogi mekanis peredam induksi pada instrumen.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging); Bukti, data, dan contoh pendukung aplikasi (dynamo, wireless charging); Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata; Pertanyaan terbuka terkait aplikasi (dynamo, wireless charging). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: GGL Motional: Konduktor Bergerak dalam Medan Magnet</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan GGL induksi dari gaya magnetik v x B pada pembawa muatan di dalam konduktor.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)</h3></summary>
-
+  <summary><h3>A. Penurunan emf = int (v x B) . dl pada Batang Lurus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 6.A: keseimbangan gaya listrik qE dan gaya magnet q v B di keadaan terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (dynamo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguji prediksi penurunan emf = int (v x b) . dl pada batang lurus di dalam kajian ggl motional: konduktor bergerak dalam medan magnet.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini</li>
-    <li>Pokok hubungan dasar aplikasi (dynamo pada subbab ini</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Isi utama Bab 6.A ialah keseimbangan gaya listrik qE dan gaya magnet q v B di keadaan terbuka dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (dynamo, wireless charging) dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (aplikasi (dynamo; wireless charging)) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun penurunan emf = int (v x b) . dl pada batang lurus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (dynamo, wireless charging) bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (dynamo, wireless charging) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur Bab 6.A: turunkan fluks lalu terapkan keseimbangan gaya listrik qE dan gaya magnet q v B di keadaan terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi (dynamo, lalu aplikasi (dynamo, wireless charging) dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (dynamo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (dynamo, wireless charging) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Sayap pesawat logam rentang L = 30 m terbang v = 250 m/s memotong komponen vertikal medan Bumi B_z = 5,0e-5 T; beda potensial antar ujung sayap emf = 5e-5 x 250 x 30 = 0,375 V. Latihan: Mengapa pesawat tidak bisa menyalakan lampu dari ujung sayap ke badan pesawat melalui kabel paralel? Jawaban: Karena kabel penghubung ikut bergerak dan menghasilkan GGL yang saling menghapus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 6.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (dynamo, wireless charging) meletakkan bekal bagi seluruh rangkaian keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Sadiku (2018), Bab 9.2 (Bab 6.A, penurunan emf = int (v x b) . dl pada batang lurus).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (dynamo, wireless charging), kekeliruan khas pembaca adalah tertukar antara aplikasi (dynamo dan wireless charging), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada penurunan emf = int (v x b) . dl pada batang lurus.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (dynamo, wireless charging)</h3></summary>
-
+  <summary><h3>B. Konduktor Meluncur di Atas Rel U Bermuatan Beban</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 6.B: analisis arus, tegangan terminal, dan daya seiring posisi x(t).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (dynamo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan hukum konduktor meluncur di atas rel u bermuatan beban sepanjang bab ggl motional: konduktor bergerak dalam medan magnet.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (dynamo pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 6.B: analisis arus, tegangan terminal, dan daya seiring posisi x(t) beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (dynamo, wireless charging) sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (dynamo; wireless charging) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di konduktor meluncur di atas rel u bermuatan beban.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (dynamo, wireless charging) diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (dynamo, wireless charging) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alur kerja Bab 6.B: pilih normal permukaan pada analisis arus, tegangan terminal, dan daya seiring posisi x(t).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (dynamo dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada aplikasi (dynamo, wireless charging), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (dynamo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (dynamo, wireless charging) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Batang sepanjang 0,40 m bergerak v = 5,0 m/s di atas rel tak berhambatan yang dihubungkan resistor R = 2,0 ohm di dalam B = 0,60 T; emf = 1,20 V dan I = 0,60 A. Latihan: Berapa energi yang terserap resistor selama batang bergeser 1,0 m? Jawaban: t = 0,20 s; energi = I^2 R t = 0,144 J.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)") dan subbab berikutnya ("Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 6.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (dynamo, wireless charging) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (dynamo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (dynamo dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini</li>
-    <li>Pokok wireless charging) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (dynamo, wireless charging) dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — aplikasi (dynamo; wireless charging) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (dynamo, wireless charging) bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (dynamo, wireless charging) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini diambil kasus yang memuat aplikasi (dynamo, lalu aplikasi (dynamo, wireless charging) dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (dynamo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (dynamo, wireless charging) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (dynamo, wireless charging)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Sadiku (2018), Bab 9.2 (Bab 6.B, konduktor meluncur di atas rel u bermuatan beban).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (dynamo, wireless charging), kekeliruan khas pembaca adalah tertukar antara aplikasi (dynamo dan wireless charging), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di konduktor meluncur di atas rel u bermuatan beban.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (dynamo, wireless charging)</h3></summary>
-
+  <summary><h3>C. Cakram Faraday (Generator Homopolar)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 6.C: integrasi radial int_0^R omega r B dr = (1/2) B omega R^2.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (dynamo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan cakram faraday (generator homopolar) dalam topik ggl motional: konduktor bergerak dalam medan magnet.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (dynamo dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 6.C mencakup integrasi radial int_0^R omega r B dr = (1/2) B omega R^2 dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (dynamo, wireless charging), dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (aplikasi (dynamo; wireless charging)) diurai lebih dulu, sebab kekeliruan pada keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur cakram faraday (generator homopolar).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (dynamo, wireless charging).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (dynamo, wireless charging), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Skema Bab 6.C: gabungkan hukum Ohm bersama integrasi radial int_0^R omega r B dr = (1/2) B omega R^2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini yang memuat aplikasi (dynamo: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada aplikasi (dynamo, wireless charging) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (dynamo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (dynamo, wireless charging), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Cakram tembaga radius R = 0,15 m diputar omega = 100 rad/s tegak lurus medan seragam B = 0,40 T; GGL antara poros dan tepi adalah 0,5 x 0,40 x 100 x 0,0225 = 0,45 V. Latihan: Mengapa cakram Faraday menghasilkan tegangan DC murni tanpa komutator? Jawaban: Karena garis gaya yang dipotong setiap jari-jari konstan arahnya sepanjang putaran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 6.C mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Sadiku (2018), Bab 9.2 (Bab 6.C, cakram faraday (generator homopolar)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada cakram faraday (generator homopolar).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (dynamo, wireless charging)</h3></summary>
-
+  <summary><h3>D. Bukti Aturan Fluks Konsisten dengan Gaya Lorentz</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 6.D: pembuktian matematis bahwa dPhi/dt = -int (v x B) . dl pada loop bergerak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan aplikasi (dynamo dari wireless charging) dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini.</p>
-
+  <p>Menganalisis mekanisme bukti aturan fluks konsisten dengan gaya lorentz untuk bahasan ggl motional: konduktor bergerak dalam medan magnet.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (dynamo dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rincian Bab 6.D mengulas pembuktian matematis bahwa dPhi/dt = -int (v x B) . dl pada loop bergerak serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (dynamo, wireless charging), dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — aplikasi (dynamo; wireless charging) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi bukti aturan fluks konsisten dengan gaya lorentz.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (dynamo, wireless charging).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (dynamo, wireless charging), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 6.D: uji satuan volt sebelum memakai pembuktian matematis bahwa dPhi/dt = -int (v x B) . dl pada loop bergerak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini yang memuat aplikasi (dynamo: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada aplikasi (dynamo, wireless charging) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (dynamo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (dynamo, wireless charging), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Menggunakan identitas vektor pada elemen luas v dt x dl menunjukkan bahwa laju perubahan fluks karena perpindahan batas selalu tepat sama dengan negatif integral motional (v x B) . dl. Latihan: Apakah gaya magnet sendiri melakukan usaha total pada arus motional? Jawaban: Tidak, gaya luar mekanis yang memasok usaha sementara magnet hanya membelokkan arahnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 6.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan aplikasi (dynamo, wireless charging) dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada energi dan daya". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.1.3; Sadiku (2018), Bab 9.2 (Bab 6.D, bukti aturan fluks konsisten dengan gaya lorentz).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung bukti aturan fluks konsisten dengan gaya lorentz.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kasus Konduktor Bergerak Sejajar Medan atau Tak Tegak Lurus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 6.E: pengaruh sudut antara v, B, dan vektor batang L.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan prinsip kasus konduktor bergerak sejajar medan atau tak tegak lurus pada lingkup ggl motional: konduktor bergerak dalam medan magnet.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uraian Bab 6.E menyoroti pengaruh sudut antara v, B, dan vektor batang L dan kasus batas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk kasus konduktor bergerak sejajar medan atau tak tegak lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tahap hitung Bab 6.E: evaluasi pengaruh sudut antara v, B, dan vektor batang L, cek tanda negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Batang L = 1,0 m bergerak v = 10 m/s membentuk sudut 30 derajat terhadap medan B = 0,20 T (dengan batang tegak lurus keduanya); emf = B v L sin(30 derajat) = 1,0 V. Latihan: Berapa emf jika kecepatan batang sejajar penuh dengan arah medan B? Jawaban: 0 V.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 6.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths (2024), Bab 7.1.3; Sadiku (2018), Bab 9.2 (Bab 6.E, kasus konduktor bergerak sejajar medan atau tak tegak lurus).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di kasus konduktor bergerak sejajar medan atau tak tegak lurus.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Besaran dan hubungan kunci pada energi dan daya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar energi dan daya; Bukti, data, dan contoh pendukung energi dan daya; Penerapan energi dan daya pada kasus nyata; Salah tafsir yang lazim mengenai energi dan daya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada energi dan daya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Medan Listrik Induksi E_ind akibat dB/dt</h2></summary>
+<p><strong>Catatan:</strong> Menghitung medan listrik non-konservatif yang muncul di sekitar wilayah medan magnet berubah terhadap waktu.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar energi dan daya</h3></summary>
-
+  <summary><h3>A. Analogi Formal Hukum Faraday dengan Hukum Ampère</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 7.A: pasangan int E . dl = -dPhi_B/dt versus int B . dl = mu_0 I_enc.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian besaran dan hubungan kunci pada energi dan daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis mekanisme analogi formal hukum faraday dengan hukum ampère untuk bahasan medan listrik induksi e_ind akibat db/dt.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam besaran dan hubungan kunci pada energi dan daya</li>
-    <li>Pokok hubungan dasar energi pada subbab ini</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Rincian Bab 7.A mengulas pasangan int E . dl = -dPhi_B/dt versus int B . dl = mu_0 I_enc serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah energi dan daya, dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — energi; daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada energi dan daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi analogi formal hukum faraday dengan hukum ampère.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks energi dan daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada energi dan daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 7.A: uji satuan volt sebelum memakai pasangan int E . dl = -dPhi_B/dt versus int B . dl = mu_0 I_enc.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada energi dan daya yang memuat energi: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan diterapkan pada energi dan daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada energi dan daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sebagaimana arus I_enc membangkitkan B melingkar pada Hukum Ampère, laju perubahan fluks -dPhi_B/dt membangkitkan medan listrik E_ind melingkar di sekitar sumbu simetri silinder. Latihan: Apa perbedaan tanda pokok antara kedua analogi tersebut? Jawaban: Hukum Faraday memiliki tanda negatif yang mencerminkan hukum Lenz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada energi dan daya. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 7.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, energi dan daya meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada energi dan daya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2.2; Purcell dan Morin (2013), Bab 7.4 (Bab 7.A, analogi formal hukum faraday dengan hukum ampère).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada energi dan daya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode bayangan: muatan cermin pada konduktor ter-ground); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di analogi formal hukum faraday dengan hukum ampère.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung energi dan daya</h3></summary>
-
+  <summary><h3>B. Medan E_ind di Dalam Solenoida Berubah Waktu (s &lt;= R)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 7.B: pertumbuhan linear E_phi(s) = -(s/2) dB/dt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian besaran dan hubungan kunci pada energi dan daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merumuskan prinsip medan e_ind di dalam solenoida berubah waktu (s &lt;= r) pada lingkup medan listrik induksi e_ind akibat db/dt.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada energi dan daya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung energi pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uraian Bab 7.B menyoroti pertumbuhan linear E_phi(s) = -(s/2) dB/dt dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah energi dan daya, dibaca persis dalam pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Unsur istilah yang menyusunnya (energi; daya) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada energi dan daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk medan e_ind di dalam solenoida berubah waktu (s &lt;= r).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks energi dan daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada energi dan daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 7.B: evaluasi pertumbuhan linear E_phi(s) = -(s/2) dB/dt, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada energi dan daya yang memuat energi: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada energi dan daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada energi dan daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Solenoida radius R = 0,04 m mengalami dB/dt = 5,0 T/s; di s = 0,02 m besar medan listrik induksi adalah E_phi = 0,5 x 0,02 x 5,0 = 0,050 V/m. Latihan: Berapa besar E_ind tepat di sumbu pusat solenoida (s = 0)? Jawaban: 0 V/m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada energi dan daya. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar energi dan daya") dan subbab berikutnya ("Penerapan energi dan daya pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 7.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan energi dan daya pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan energi dan daya pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian besaran dan hubungan kunci pada energi dan daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan energi dalam besaran dan hubungan kunci pada energi dan daya</li>
-    <li>Pokok daya pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah energi dan daya, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — energi; daya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada energi dan daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks energi dan daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada energi dan daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada energi dan daya yang memuat energi: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada energi dan daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada energi dan daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada energi dan daya. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung energi dan daya") dan subbab berikutnya ("Salah tafsir yang lazim mengenai energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem metode bayangan: muatan cermin pada konduktor ter-ground dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2.2; Purcell dan Morin (2013), Bab 7.4 (Bab 7.B, medan e_ind di dalam solenoida berubah waktu (s &lt;= r)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada energi dan daya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada medan e_ind di dalam solenoida berubah waktu (s &lt;= r).</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai energi dan daya</h3></summary>
-
+  <summary><h3>C. Medan E_ind di Luar Solenoida Berubah Waktu (s &gt; R)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 7.C: peluruhan 1/s yaitu E_phi(s) = -(R^2 / 2s) dB/dt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian besaran dan hubungan kunci pada energi dan daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguji prediksi medan e_ind di luar solenoida berubah waktu (s &gt; r) di dalam kajian medan listrik induksi e_ind akibat db/dt.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai energi dalam besaran dan hubungan kunci pada energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Isi utama Bab 7.C ialah peluruhan 1/s yaitu E_phi(s) = -(R^2 / 2s) dB/dt dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: energi dan daya dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — energi; daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada energi dan daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun medan e_ind di luar solenoida berubah waktu (s &gt; r).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada energi dan daya bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal energi dan daya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur Bab 7.C: turunkan fluks lalu terapkan peluruhan 1/s yaitu E_phi(s) = -(R^2 / 2s) dB/dt.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada energi dan daya diambil kasus yang memuat energi, lalu energi dan daya dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga energi dan daya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada solenoida yang sama (R = 0,04 m, dB/dt = 5,0 T/s), di s = 0,08 m (luar tabung) E_phi = (0,0016 x 5,0)/(0,16) = 0,050 V/m, sama nilainya dengan di s = 0,02 m. Latihan: Mengapa E_ind tetap hadir di luar solenoida meski B = 0 di sana? Jawaban: Karena lintasan tertutup di luar tetap melingkupi dPhi_B/dt di dalam inti.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada energi dan daya. Ruang subbab sebelumnya ("Penerapan energi dan daya pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 7.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan energi dan daya pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada energi dan daya dengan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.2.2; Purcell dan Morin (2013), Bab 7.4 (Bab 7.C, medan e_ind di luar solenoida berubah waktu (s &gt; r)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada energi dan daya, kekeliruan khas pembaca adalah tertukar antara energi dan daya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di medan e_ind di luar solenoida berubah waktu (s &gt; r).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang energi dan daya</h3></summary>
-
+  <summary><h3>D. Percepatan Partikel Bermuatan oleh Medan Induksi (Betatron)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 7.D: prinsip kondisi betatron B_avg = 2 B_orbit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian besaran dan hubungan kunci pada energi dan daya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerapkan hukum percepatan partikel bermuatan oleh medan induksi (betatron) sepanjang bab medan listrik induksi e_ind akibat db/dt.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang energi dalam besaran dan hubungan kunci pada energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Fokus Bab 7.D: prinsip kondisi betatron B_avg = 2 B_orbit beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah energi dan daya, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — energi; daya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada energi dan daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di percepatan partikel bermuatan oleh medan induksi (betatron).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks energi dan daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada energi dan daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur kerja Bab 7.D: pilih normal permukaan pada prinsip kondisi betatron B_avg = 2 B_orbit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada energi dan daya yang memuat energi: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada energi dan daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada energi dan daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Sebuah elektron di orbit radius r = 0,50 m dipercepat oleh E_ind = 100 V/m; dalam 100 putaran (keliling pi m) energi elektron bertambah 31,4 keV. Latihan: Mengapa medan rata-rata dalam orbit harus dua kali medan di posisi orbit? Jawaban: Agar jari-jari orbit elektron tetap konstan selama momentum bertambah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada energi dan daya. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai energi dan daya") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 7.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan energi dan daya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian besaran dan hubungan kunci pada energi dan daya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan energi dalam besaran dan hubungan kunci pada energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah energi dan daya, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (energi; daya) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada energi dan daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks energi dan daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada energi dan daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada energi dan daya yang memuat energi: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada energi dan daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada energi dan daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada energi dan daya. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang energi dan daya") dan subbab berikutnya ("Sintesis sementara mengenai energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2.2; Purcell dan Morin (2013), Bab 7.4 (Bab 7.D, percepatan partikel bermuatan oleh medan induksi (betatron)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada energi dan daya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gauge Lorenz memisahkan persamaan gelombang potensial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada percepatan partikel bermuatan oleh medan induksi (betatron).</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai energi dan daya</h3></summary>
-
+  <summary><h3>E. Kontinuitas E_ind di Dinding Solenoida</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 7.E: mencocokkan batas dalam dan batas luar di s = R.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian besaran dan hubungan kunci pada energi dan daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan kontinuitas e_ind di dinding solenoida dalam topik medan listrik induksi e_ind akibat db/dt.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai energi dalam besaran dan hubungan kunci pada energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 7.E mencakup mencocokkan batas dalam dan batas luar di s = R dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah energi dan daya, dibaca persis dalam pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — energi; daya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada energi dan daya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur kontinuitas e_ind di dinding solenoida.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks energi dan daya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada energi dan daya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Skema Bab 7.E: gabungkan hukum Ohm bersama mencocokkan batas dalam dan batas luar di s = R.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada energi dan daya yang memuat energi: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada energi dan daya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada energi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada energi dan daya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada s = R = 0,04 m, baik rumus dalam maupun rumus luar sama-sama menghasilkan E_phi = 0,100 V/m tanpa lompatan. Latihan: Bagaimana arah garis medan E_ind ketika dB/dt bernilai negatif (B melemah)? Jawaban: Berbalik searah dengan arah arus lilitan solenoida untuk menahan pelemahan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada energi dan daya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 7.E mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada energi dan daya untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar flux linkage". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2.2; Purcell dan Morin (2013), Bab 7.4 (Bab 7.E, kontinuitas e_ind di dinding solenoida).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung kontinuitas e_ind di dinding solenoida.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Pertanyaan terbuka seputar flux linkage</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian flux linkage dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar flux linkage; Bukti, data, dan contoh pendukung flux linkage; Pertanyaan terbuka terkait flux linkage. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar flux linkage sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Paradoks Pengukuran Tegangan pada Loop Induksi</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan mengapa hukum tegangan Kirchhoff sederhana gagal ketika terdapat fluks berubah di ruang pengukuran.</p>
   <details>
-  <summary><h3>A. Pengertian flux linkage dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Dua Resistor Tidak Identik Mengapit Satu Solenoida</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 8.A: mengapa dua voltmeter membaca angka berbeda di titik node sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flux linkage secara tepat dalam rangkaian pertanyaan terbuka seputar flux linkage. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil flux linkage dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan hukum dua resistor tidak identik mengapit satu solenoida sepanjang bab paradoks pengukuran tegangan pada loop induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian flux linkage dalam pertanyaan terbuka seputar flux linkage</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Fokus Bab 8.A: mengapa dua voltmeter membaca angka berbeda di titik node sama beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flux linkage dipahami mengikuti pakem cabang Elektromagnetisme — gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — flux linkage — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar flux linkage. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di dua resistor tidak identik mengapit satu solenoida.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flux linkage bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flux linkage dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Alur kerja Bab 8.A: pilih normal permukaan pada mengapa dua voltmeter membaca angka berbeda di titik node sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar flux linkage diambil kasus yang memuat flux linkage, lalu flux linkage dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flux linkage dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flux linkage harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Loop memiliki R_1 = 100 ohm dan R_2 = 900 ohm dengan arus induksi I = 1,0 mA (emf = 1,0 V); voltmeter di sisi R_1 membaca 0,10 V sedangkan di sisi R_2 membaca 0,90 V meski kedua probe dihubungkan ke simpul A dan B yang sama. Latihan: Faktor fisis apa yang menentukan bacaan masing-masing voltmeter? Jawaban: Lintasan kabel probe: sisi mana yang melingkupi solenoida dPhi_B/dt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar flux linkage. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar flux linkage") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 8.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, flux linkage meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar flux linkage. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar flux linkage", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar flux linkage dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar flux linkage</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flux linkage secara tepat dalam rangkaian pertanyaan terbuka seputar flux linkage. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai flux linkage — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar flux linkage</li>
-    <li>Pokok hubungan dasar flux linkage pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flux linkage dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — flux linkage — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar flux linkage. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flux linkage bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flux linkage dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar flux linkage diambil kasus yang memuat flux linkage, lalu flux linkage dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flux linkage dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flux linkage harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar flux linkage. Ruang subbab sebelumnya ("Pengertian flux linkage dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung flux linkage") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian flux linkage dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, flux linkage kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung flux linkage", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar flux linkage dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.4; Griffiths (2024), Bab 7.2.2 (Bab 8.A, dua resistor tidak identik mengapit satu solenoida).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada flux linkage, kekeliruan khas pembaca adalah tertukar antara flux linkage dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Sertakan faktor jumlah lilitan N saat menghitung dua resistor tidak identik mengapit satu solenoida.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung flux linkage</h3></summary>
-
+  <summary><h3>B. Menafsirkan Pembacaan Voltmeter sebagai int E . dl</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 8.B: memisahkan kontribusi tegangan induksi dari jatuh tegangan resistif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flux linkage secara tepat dalam rangkaian pertanyaan terbuka seputar flux linkage. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok flux linkage tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memecahkan persoalan menafsirkan pembacaan voltmeter sebagai int e . dl dalam topik paradoks pengukuran tegangan pada loop induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar flux linkage</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung flux linkage pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 8.B mencakup memisahkan kontribusi tegangan induksi dari jatuh tegangan resistif dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flux linkage dipahami mengikuti pakem cabang Elektromagnetisme — rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — flux linkage — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar flux linkage. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur menafsirkan pembacaan voltmeter sebagai int e . dl.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flux linkage bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flux linkage dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Skema Bab 8.B: gabungkan hukum Ohm bersama memisahkan kontribusi tegangan induksi dari jatuh tegangan resistif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar flux linkage diambil kasus yang memuat flux linkage, lalu flux linkage dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flux linkage dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flux linkage harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada kabel voltmeter ideal, arus hampir nol sehingga voltmeter mengukur integral garis E sepanjang kawat internalnya sendiri. Latihan: Bagaimana cara memperkecil gangguan induksi saat mengukur sinyal tegangan? Jawaban: Memilin rapat pasangan kabel probe (twisted pair) agar luas loop mendekati nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar flux linkage dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar flux linkage") dan subbab berikutnya ("Pertanyaan terbuka terkait flux linkage") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 8.B mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar flux linkage" sebagai bekal masuk; tanpa bekal itu, flux linkage kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait flux linkage", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar flux linkage dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.4; Griffiths (2024), Bab 7.2.2 (Bab 8.B, menafsirkan pembacaan voltmeter sebagai int e . dl).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di menafsirkan pembacaan voltmeter sebagai int e . dl.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait flux linkage</h3></summary>
-
+  <summary><h3>C. Hukum Tegangan Kirchhoff yang Diperluas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 8.C: sum I R = -dPhi_B/dt pada rangkaian berfrekuensi rendah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flux linkage secara tepat dalam rangkaian pertanyaan terbuka seputar flux linkage. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil flux linkage dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menganalisis mekanisme hukum tegangan kirchhoff yang diperluas untuk bahasan paradoks pengukuran tegangan pada loop induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait flux linkage dalam pertanyaan terbuka seputar flux linkage</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Rincian Bab 8.C mengulas sum I R = -dPhi_B/dt pada rangkaian berfrekuensi rendah serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flux linkage dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — flux linkage — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar flux linkage, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi hukum tegangan kirchhoff yang diperluas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flux linkage bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flux linkage dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah Bab 8.C: uji satuan volt sebelum memakai sum I R = -dPhi_B/dt pada rangkaian berfrekuensi rendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar flux linkage diambil kasus yang memuat flux linkage, lalu flux linkage dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flux linkage dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flux linkage harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Selama panjang gelombang jauh melampaui ukuran rangkaian, suku dPhi_B/dt cukup dimodelkan terpusat pada elemen induktor/trafo. Latihan: Kapan suku induksi parasit pada jalur PCB menjadi signifikan? Jawaban: Saat frekuensi sinyal naik dan laju perubahan arus dI/dt sangat tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar flux linkage. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung flux linkage") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam flux linkage") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 8.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung flux linkage" sebagai bekal masuk; tanpa bekal itu, flux linkage kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam flux linkage", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar flux linkage dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.4; Griffiths (2024), Bab 7.2.2 (Bab 8.C, hukum tegangan kirchhoff yang diperluas).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada hukum tegangan kirchhoff yang diperluas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam flux linkage</h3></summary>
-
+  <summary><h3>D. Menghindari Kesalahan Pengukuran Osiloskop pada Trafo</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 8.D: penempatan ground lead pendek untuk menekan ringing induktif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan flux linkage secara tepat dalam rangkaian pertanyaan terbuka seputar flux linkage. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok flux linkage tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Merumuskan prinsip menghindari kesalahan pengukuran osiloskop pada trafo pada lingkup paradoks pengukuran tegangan pada loop induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam flux linkage dalam pertanyaan terbuka seputar flux linkage</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uraian Bab 8.D menyoroti penempatan ground lead pendek untuk menekan ringing induktif dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: flux linkage dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (flux linkage) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar flux linkage umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk menghindari kesalahan pengukuran osiloskop pada trafo.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada flux linkage bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal flux linkage dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 8.D: evaluasi penempatan ground lead pendek untuk menekan ringing induktif, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar flux linkage diambil kasus yang memuat flux linkage, lalu flux linkage dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data flux linkage dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga flux linkage harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kabel ground buaya sepanjang 15 cm membentuk loop antena sekitar 10 cm^2 yang dengan mudah menangkap dB/dt switching sehingga menghasilkan osilasi semu puluhan milivolt. Latihan: Solusi praktis terbaik untuk menghilangkan noise tersebut? Jawaban: Menggunakan spring clip ground pendek langsung di ujung probe.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar flux linkage. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait flux linkage") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 8.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait flux linkage" sebagai bekal masuk; tanpa bekal itu, flux linkage kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar flux linkage untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada EMF induksi". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar flux linkage dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.4; Griffiths (2024), Bab 7.2.2 (Bab 8.D, menghindari kesalahan pengukuran osiloskop pada trafo).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di menghindari kesalahan pengukuran osiloskop pada trafo.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Ringkasan Aturan Praktis Saat Fluks Berubah Hadir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 8.E: memilih jalur pengukuran dan pemodelan rangkaian terpadu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji prediksi ringkasan aturan praktis saat fluks berubah hadir di dalam kajian paradoks pengukuran tegangan pada loop induksi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Isi utama Bab 8.E ialah memilih jalur pengukuran dan pemodelan rangkaian terpadu dengan contoh terhitung.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun ringkasan aturan praktis saat fluks berubah hadir.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur Bab 8.E: turunkan fluks lalu terapkan memilih jalur pengukuran dan pemodelan rangkaian terpadu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tiga langkah: (1) pastikan apakah ada dB/dt menembus loop ukur; (2) bila ada, perlakukan beda tegangan sebagai besaran bergantung lintasan; (3) laporkan spesifikasi geometri kabel uji. Latihan: Apakah arus dalam loop kawat tunggal tetap sama di seluruh titik seri meski V bergantung lintasan? Jawaban: Ya, sesuai kontinuitas muatan kuasi-statik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 8.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Purcell dan Morin (2013), Bab 7.4; Griffiths (2024), Bab 7.2.2 (Bab 8.E, ringkasan aturan praktis saat fluks berubah hadir).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada ringkasan aturan praktis saat fluks berubah hadir.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Parameter penentu dan sensitivitasnya pada EMF induksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui mekanisme EMF induksi langkah demi langkah; Bukti, data, dan contoh pendukung EMF induksi; Penerapan EMF induksi pada kasus nyata; Salah tafsir yang lazim mengenai EMF induksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada EMF induksi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Batas Antara Induksi Faraday dan Elektrodinamika Penuh</h2></summary>
+<p><strong>Catatan:</strong> Memetakan posisi hukum Faraday sebagai salah satu dari empat persamaan Maxwell sebelum transisi ke Buku 44-46.</p>
   <details>
-  <summary><h3>A. Mekanisme EMF induksi langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Induksi Magnetik vs Induksi Arus Perpindahan Maxwell</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 9.A: pasangan simetri curl E = -dB/dt dan suku baru mu_0 eps_0 dE/dt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Pada akhir subbab, pembaca sanggup membedakan EMF induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada EMF induksi.</p>
-
+  <p>Merumuskan prinsip induksi magnetik vs induksi arus perpindahan maxwell pada lingkup batas antara induksi faraday dan elektrodinamika penuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme EMF induksi langkah demi langkah dalam parameter penentu dan sensitivitasnya pada EMF induksi</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Uraian Bab 9.A menyoroti pasangan simetri curl E = -dB/dt dan suku baru mu_0 eps_0 dE/dt dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EMF induksi, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — EMF induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada EMF induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk induksi magnetik vs induksi arus perpindahan maxwell.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EMF induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EMF induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 9.A: evaluasi pasangan simetri curl E = -dB/dt dan suku baru mu_0 eps_0 dE/dt, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada EMF induksi yang memuat EMF induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada EMF induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EMF induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EMF induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Tanpa suku arus perpindahan, dB/dt hanya memutar E tanpa menghasilkan gelombang merambat; penambahan suku Maxwell mengunci kopling dua arah antara E dan B. Latihan: Buku mana yang melanjutkan bahasan persamaan Maxwell penuh dan gelombang? Jawaban: Rumpun Gelombang Elektromagnetik dan Radiasi (Buku 34-39).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada EMF induksi. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 9.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EMF induksi meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Jackson (1999), Bab 6.1; Griffiths (2024), Bab 7.3 (Bab 9.A, induksi magnetik vs induksi arus perpindahan maxwell).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EMF induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode bayangan: muatan cermin pada konduktor ter-ground); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada induksi magnetik vs induksi arus perpindahan maxwell.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung EMF induksi</h3></summary>
-
+  <summary><h3>B. Pendekatan Kuasi-Statik Magnetik (MQS)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 9.B: kondisi mengabaikan arus perpindahan pada frekuensi daya rendah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EMF induksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguji prediksi pendekatan kuasi-statik magnetik (mqs) di dalam kajian batas antara induksi faraday dan elektrodinamika penuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada EMF induksi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EMF induksi pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Isi utama Bab 9.B ialah kondisi mengabaikan arus perpindahan pada frekuensi daya rendah dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun pendekatan kuasi-statik magnetik (mqs).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur Bab 9.B: turunkan fluks lalu terapkan kondisi mengabaikan arus perpindahan pada frekuensi daya rendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada motor dan trafo 50 Hz, rasio arus perpindahan terhadap arus konduksi berada jauh di bawah 10^-12 sehingga pendekatan MQS sangat akurat. Latihan: Besaran dominan apa yang menggerakkan energi di dalam rezim MQS? Jawaban: Fluks magnetik berubah waktu dPhi_B/dt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada EMF induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme EMF induksi langkah demi langkah") dan subbab berikutnya ("Penerapan EMF induksi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 9.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme EMF induksi langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan EMF induksi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan EMF induksi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EMF induksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EMF induksi pada kasus nyata dalam parameter penentu dan sensitivitasnya pada EMF induksi</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EMF induksi dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EMF induksi bertumpu pada pakem cabang ini: metode bayangan: muatan cermin pada konduktor ter-ground. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EMF induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada EMF induksi diambil kasus yang memuat EMF induksi, lalu EMF induksi dikerjakan mengikuti pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EMF induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EMF induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada EMF induksi. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EMF induksi") dan subbab berikutnya ("Salah tafsir yang lazim mengenai EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada EMF induksi dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jackson (1999), Bab 6.1; Griffiths (2024), Bab 7.3 (Bab 9.B, pendekatan kuasi-statik magnetik (mqs)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada EMF induksi, kekeliruan khas pembaca adalah tertukar antara EMF induksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Sertakan faktor jumlah lilitan N saat menghitung pendekatan kuasi-statik magnetik (mqs).</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai EMF induksi</h3></summary>
-
+  <summary><h3>C. Kerusakan Aproksimasi Loop Tertutup pada Frekuensi Radio</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 9.C: radiasi antena dan ketidaksamaan arus sepanjang kawat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EMF induksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan hukum kerusakan aproksimasi loop tertutup pada frekuensi radio sepanjang bab batas antara induksi faraday dan elektrodinamika penuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai EMF induksi dalam parameter penentu dan sensitivitasnya pada EMF induksi</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Fokus Bab 9.C: radiasi antena dan ketidaksamaan arus sepanjang kawat beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EMF induksi, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (EMF induksi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada EMF induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di kerusakan aproksimasi loop tertutup pada frekuensi radio.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EMF induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EMF induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur kerja Bab 9.C: pilih normal permukaan pada radiasi antena dan ketidaksamaan arus sepanjang kawat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada EMF induksi yang memuat EMF induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada EMF induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EMF induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EMF induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Ketika panjang kumparan mendekati seperempat panjang gelombang, arus tidak lagi seragam di setiap lilitan dan energi terlepas sebagai radiasi gelombang. Latihan: Hitung seperempat panjang gelombang untuk frekuensi 300 MHz. Jawaban: lambda = 1,0 m, sehingga lambda/4 = 0,25 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada EMF induksi. Ruang subbab sebelumnya ("Penerapan EMF induksi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 9.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EMF induksi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Jackson (1999), Bab 6.1; Griffiths (2024), Bab 7.3 (Bab 9.C, kerusakan aproksimasi loop tertutup pada frekuensi radio).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EMF induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di kerusakan aproksimasi loop tertutup pada frekuensi radio.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang EMF induksi</h3></summary>
-
+  <summary><h3>D. Perbedaan Medan Dekat Induktif dan Medan Jauh Radiatif</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 9.D: peluruhan 1/r^3 versus 1/r pada sistem pengisian nirkabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Pada akhir subbab, pembaca sanggup membedakan EMF induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada EMF induksi.</p>
-
+  <p>Memecahkan persoalan perbedaan medan dekat induktif dan medan jauh radiatif dalam topik batas antara induksi faraday dan elektrodinamika penuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang EMF induksi dalam parameter penentu dan sensitivitasnya pada EMF induksi</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 9.D mencakup peluruhan 1/r^3 versus 1/r pada sistem pengisian nirkabel dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (EMF induksi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada EMF induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur perbedaan medan dekat induktif dan medan jauh radiatif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Skema Bab 9.D: gabungkan hukum Ohm bersama peluruhan 1/r^3 versus 1/r pada sistem pengisian nirkabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Charger nirkabel bekerja di zona medan dekat (jarak beberapa milimeter &lt;&lt; lambda) melalui kopling induktif murni sehingga sangat sedikit energi yang terpancar jauh. Latihan: Mengapa frekuensi pengisian nirkabel Qi biasanya di kisaran 100-200 kHz? Jawaban: Agar ukuran koil jauh lebih kecil dari panjang gelombang dan rugi radiasi minimal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada EMF induksi. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai EMF induksi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 9.D mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan EMF induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EMF induksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan EMF induksi dalam parameter penentu dan sensitivitasnya pada EMF induksi</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (EMF induksi) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada EMF induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada EMF induksi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang EMF induksi") dan subbab berikutnya ("Sintesis sementara mengenai EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
+  <p>Jackson (1999), Bab 6.1; Griffiths (2024), Bab 7.3 (Bab 9.D, perbedaan medan dekat induktif dan medan jauh radiatif).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada EMF induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada EMF induksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada perbedaan medan dekat induktif dan medan jauh radiatif.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai EMF induksi</h3></summary>
-
+  <summary><h3>E. Kriteria Pemilahan Buku 44 vs Buku 45 vs Buku 46</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 9.E: batas materi tegas bagi penulis naskah seri Fisika.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada EMF induksi. Pada akhir subbab, pembaca sanggup membedakan EMF induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada EMF induksi.</p>
-
+  <p>Menganalisis mekanisme kriteria pemilahan buku 44 vs buku 45 vs buku 46 untuk bahasan batas antara induksi faraday dan elektrodinamika penuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EMF induksi dalam parameter penentu dan sensitivitasnya pada EMF induksi</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rincian Bab 9.E mengulas batas materi tegas bagi penulis naskah seri Fisika serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EMF induksi, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — EMF induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada EMF induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi kriteria pemilahan buku 44 vs buku 45 vs buku 46.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EMF induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EMF induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 9.E: uji satuan volt sebelum memakai batas materi tegas bagi penulis naskah seri Fisika.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada EMF induksi yang memuat EMF induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada EMF induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EMF induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EMF induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Buku 44 membahas GGL induksi, hukum Lenz, generator sederhana, trafo dasar, eddy current, dan back EMF. Buku 45 membahas L, M, dan energi 1/2 L I^2. Buku 46 membahas impedansi Z, fasor, dan resonansi RLC. Latihan: Di buku mana rumus induktansi solenoida L = mu_0 n^2 A l diturunkan secara lengkap? Jawaban: Buku 45 (Induktansi dan Medan Energi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada EMF induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 9.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada EMF induksi untuk dipakai pada bab berikutnya, "Generator sederhana". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Jackson (1999), Bab 6.1; Griffiths (2024), Bab 7.3 (Bab 9.E, kriteria pemilahan buku 44 vs buku 45 vs buku 46).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di kriteria pemilahan buku 44 vs buku 45 vs buku 46.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Generator sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui bukti, data, dan contoh pendukung generator sederhana; Penerapan generator sederhana pada kasus nyata; Batas keabsahan dan kegagalan model generator sederhana; Salah tafsir yang lazim mengenai generator sederhana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan generator sederhana sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Generator Sederhana (AC dan DC) Berbasis Rotasi Kumparan</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan hukum Faraday secara langsung pada konversi energi mekanik menjadi energi listrik.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung generator sederhana</h3></summary>
-
+  <summary><h3>A. Penurunan GGL Sinusoidal emf(t) = N B A omega sin(omega t)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 10.A: kumparan persegi berputar konstan di medan homogen B.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian generator sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil generator sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memecahkan persoalan penurunan ggl sinusoidal emf(t) = n b a omega sin(omega t) dalam topik generator sederhana (ac dan dc) berbasis rotasi kumparan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam generator sederhana</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung generator sederhana pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 10.A mencakup kumparan persegi berputar konstan di medan homogen B dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generator sederhana dipahami mengikuti pakem cabang Elektromagnetisme — gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Istilah penyusunnya — generator sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam generator sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur penurunan ggl sinusoidal emf(t) = n b a omega sin(omega t).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generator sederhana bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generator sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Skema Bab 10.A: gabungkan hukum Ohm bersama kumparan persegi berputar konstan di medan homogen B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi generator sederhana diambil kasus yang memuat generator sederhana, lalu generator sederhana dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generator sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generator sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Generator N = 100 lilitan, luas 0,04 m^2 berputar pada frekuensi f = 50 Hz (omega = 314,16 rad/s) di medan B = 0,25 T menghasilkan tegangan puncak emf_max = 314,2 V. Latihan: Berapa tegangan puncak jika kecepatan putar digandakan menjadi 100 Hz? Jawaban: 628,3 V (tumbuh linear terhadap frekuensi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan generator sederhana pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 10.A mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, generator sederhana meletakkan bekal bagi seluruh rangkaian generator sederhana. Ke depan, hasilnya diteruskan ke "Penerapan generator sederhana pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan generator sederhana dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan generator sederhana pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian generator sederhana. Pada akhir subbab, pembaca sanggup membedakan generator sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam generator sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan generator sederhana pada kasus nyata dalam generator sederhana</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti generator sederhana sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (generator sederhana) diurai lebih dulu, sebab kekeliruan pada generator sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur generator sederhana diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi generator sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus generator sederhana dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada generator sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data generator sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang generator sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung generator sederhana") dan subbab berikutnya ("Batas keabsahan dan kegagalan model generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil generator sederhana sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 10.A, penurunan ggl sinusoidal emf(t) = n b a omega sin(omega t)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada generator sederhana rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam generator sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di penurunan ggl sinusoidal emf(t) = n b a omega sin(omega t).</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model generator sederhana</h3></summary>
-
+  <summary><h3>B. Hubungan Nilai Puncak dan Tegangan Efektif (RMS)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 10.B: perhitungan V_rms = emf_max / sqrt(2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian generator sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok generator sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menganalisis mekanisme hubungan nilai puncak dan tegangan efektif (rms) untuk bahasan generator sederhana (ac dan dc) berbasis rotasi kumparan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam generator sederhana</li>
-    <li>Pokok kegagalan model generator sederhana pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rincian Bab 10.B mengulas perhitungan V_rms = emf_max / sqrt(2) serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah generator sederhana, dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — generator sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam generator sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi hubungan nilai puncak dan tegangan efektif (rms).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks generator sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada generator sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 10.B: uji satuan volt sebelum memakai perhitungan V_rms = emf_max / sqrt(2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang generator sederhana yang memuat generator sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm diterapkan pada generator sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada generator sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada generator sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada generator di atas dengan puncak 314,2 V, tegangan efektifnya adalah 314,2 / 1,414 = 222,2 V, mendekati standar tegangan jaringan rumah tangga Indonesia 220 V. Latihan: Berapa daya rata-rata yang disuplai ke beban resistif 100 ohm? Jawaban: P = V_rms^2 / R = 493,7 W.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam generator sederhana. Ruang subbab sebelumnya ("Penerapan generator sederhana pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 10.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan generator sederhana pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai generator sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian generator sederhana. Pada akhir subbab, pembaca sanggup membedakan generator sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam generator sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai generator sederhana dalam generator sederhana</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti generator sederhana sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (generator sederhana) diurai lebih dulu, sebab kekeliruan pada generator sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur generator sederhana diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi generator sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus generator sederhana dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada generator sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data generator sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang generator sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model generator sederhana") dan subbab berikutnya ("Pertanyaan terbuka terkait generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil generator sederhana sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 10.B, hubungan nilai puncak dan tegangan efektif (rms)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada generator sederhana rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam generator sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fotolistrik Einstein E=hf dan pergeseran Compton, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada hubungan nilai puncak dan tegangan efektif (rms).</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait generator sederhana</h3></summary>
-
+  <summary><h3>C. Prinsip Cincin Belah (Komutator) pada Generator DC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 10.C: pembalikan koneksi mekanis setiap setengah putaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian generator sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil generator sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merumuskan prinsip prinsip cincin belah (komutator) pada generator dc pada lingkup generator sederhana (ac dan dc) berbasis rotasi kumparan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait generator sederhana dalam generator sederhana</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Uraian Bab 10.C menyoroti pembalikan koneksi mekanis setiap setengah putaran dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generator sederhana dipahami mengikuti pakem cabang Elektromagnetisme — dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — generator sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam generator sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk prinsip cincin belah (komutator) pada generator dc.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generator sederhana bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generator sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 10.C: evaluasi pembalikan koneksi mekanis setiap setengah putaran, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi generator sederhana diambil kasus yang memuat generator sederhana, lalu generator sederhana dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generator sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generator sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dengan mengganti dua cincin luncur penuh menjadi satu cincin belah, setengah siklus negatif dibalik menjadi pulsa positif sehingga keluaran berupa tegangan DC berdenyut |sin(omega t)|. Latihan: Bagaimana cara menghaluskan riak keluaran generator DC? Jawaban: Menambah jumlah kumparan yang terpisah sudut fase dan memakai kapasitor filter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam generator sederhana. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai generator sederhana") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 10.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan generator sederhana dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 10.C, prinsip cincin belah (komutator) pada generator dc).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung prinsip cincin belah (komutator) pada generator dc.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam generator sederhana</h3></summary>
-
+  <summary><h3>D. Frekuensi Putaran Kutub Majemuk (f = p n / 120)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 10.D: relasi kecepatan mekanis RPM terhadap frekuensi listrik 50 Hz.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian generator sederhana. Pada akhir subbab, pembaca sanggup membedakan generator sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam generator sederhana.</p>
-
+  <p>Menguji prediksi frekuensi putaran kutub majemuk (f = p n / 120) di dalam kajian generator sederhana (ac dan dc) berbasis rotasi kumparan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam generator sederhana dalam generator sederhana</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Isi utama Bab 10.D ialah relasi kecepatan mekanis RPM terhadap frekuensi listrik 50 Hz dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti generator sederhana sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — generator sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di generator sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun frekuensi putaran kutub majemuk (f = p n / 120).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur generator sederhana diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi generator sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur Bab 10.D: turunkan fluks lalu terapkan relasi kecepatan mekanis RPM terhadap frekuensi listrik 50 Hz.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus generator sederhana dari awal sampai akhir: rumusan soal, penerapan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) pada generator sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data generator sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang generator sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Generator pembangkit listrik dengan 4 kutub magnet harus diputar pada n = 120 x 50 / 4 = 1500 RPM untuk membangkitkan frekuensi tepat 50 Hz. Latihan: Berapa RPM yang diperlukan untuk generator 2 kutub pada frekuensi 50 Hz? Jawaban: 3000 RPM.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam generator sederhana. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait generator sederhana") dan subbab berikutnya ("Sintesis sementara mengenai generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 10.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil generator sederhana sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 10.D, frekuensi putaran kutub majemuk (f = p n / 120)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di frekuensi putaran kutub majemuk (f = p n / 120).</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai generator sederhana</h3></summary>
-
+  <summary><h3>E. Torsi Balik Beban saat Generator Melayani Arus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 10.E: konsekuensi hukum Lenz pada beban mekanik turbin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian generator sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai generator sederhana — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan hukum torsi balik beban saat generator melayani arus sepanjang bab generator sederhana (ac dan dc) berbasis rotasi kumparan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai generator sederhana dalam generator sederhana</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 10.E: konsekuensi hukum Lenz pada beban mekanik turbin beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generator sederhana dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (generator sederhana) diurai lebih dulu, sebab kekeliruan pada generator sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di torsi balik beban saat generator melayani arus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generator sederhana bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generator sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Alur kerja Bab 10.E: pilih normal permukaan pada konsekuensi hukum Lenz pada beban mekanik turbin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi generator sederhana diambil kasus yang memuat generator sederhana, lalu generator sederhana dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generator sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generator sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Saat generator tidak dibebani (I = 0), turbin mudah diputar; ketika beban menarik I = 10 A pada tegangan 220 V (daya 2,2 kW) dengan omega = 314 rad/s, dibutuhkan torsi mekanik tambahan tau = 2200/314 = 7,0 N m. Latihan: Dari mana energi tambahan 2,2 kW itu berasal? Jawaban: Dari usaha mekanik turbin air, uap, atau angin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 10.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal generator sederhana untuk dipakai pada bab berikutnya, "Studi kasus: moving conductor dalam medan pada sistem nyata". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan generator sederhana dengan pakem gauge Lorenz memisahkan persamaan gelombang potensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 10.E, torsi balik beban saat generator melayani arus).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada torsi balik beban saat generator melayani arus.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Studi kasus: moving conductor dalam medan pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian moving conductor dalam medan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar moving conductor dalam medan; Batas keabsahan dan kegagalan model moving conductor dalam medan; Sejarah singkat pemahaman tentang moving conductor dalam medan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: moving conductor dalam medan pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Transformator Pengantar: Prinsip Kopling Fluks Ideal</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis bagaimana dua kumparan diam saling memindahkan energi lewat fluks magnetik berubah waktu.</p>
   <details>
-  <summary><h3>A. Pengertian moving conductor dalam medan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Persamaan Rasio Tegangan V_s / V_p = N_s / N_p</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 11.A: syarat fluks inti ideal sama pada lilitan primer dan sekunder.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan moving conductor dalam medan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: moving conductor dalam medan pada sistem nyata.</p>
-
+  <p>Menguji prediksi persamaan rasio tegangan v_s / v_p = n_s / n_p di dalam kajian transformator pengantar: prinsip kopling fluks ideal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian moving conductor dalam medan dalam studi kasus: moving conductor dalam medan pada sistem nyata</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Isi utama Bab 11.A ialah syarat fluks inti ideal sama pada lilitan primer dan sekunder dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti moving conductor dalam medan sebagaimana dirumuskan pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (moving conductor dalam medan) diurai lebih dulu, sebab kekeliruan pada studi kasus: moving conductor dalam medan pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun persamaan rasio tegangan v_s / v_p = n_s / n_p.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur moving conductor dalam medan diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi moving conductor dalam medan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur Bab 11.A: turunkan fluks lalu terapkan syarat fluks inti ideal sama pada lilitan primer dan sekunder.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus moving conductor dalam medan dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada moving conductor dalam medan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data moving conductor dalam medan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang moving conductor dalam medan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Trafo penurun tegangan memiliki N_p = 1000 lilitan dan N_s = 100 lilitan; jika primer diberi tegangan 220 V RMS 50 Hz, tegangan sekunder idealnya V_s = 22 V RMS. Latihan: Mengapa transformator tidak dapat bekerja pada tegangan DC konstan? Jawaban: Karena dPhi_B/dt = 0 pada DC sehingga tidak ada GGL induksi di sekunder.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: moving conductor dalam medan pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 11.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, moving conductor dalam medan meletakkan bekal bagi seluruh rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil moving conductor dalam medan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar moving conductor dalam medan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil moving conductor dalam medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: moving conductor dalam medan pada sistem nyata</li>
-    <li>Pokok hubungan dasar moving conductor dalam medan pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti moving conductor dalam medan sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — moving conductor dalam medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: moving conductor dalam medan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur moving conductor dalam medan diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi moving conductor dalam medan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus moving conductor dalam medan dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada moving conductor dalam medan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data moving conductor dalam medan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang moving conductor dalam medan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: moving conductor dalam medan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian moving conductor dalam medan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian moving conductor dalam medan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil moving conductor dalam medan sebagai bahan mentahnya.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.5; Sadiku (2018), Bab 9.2 (Bab 11.A, persamaan rasio tegangan v_s / v_p = n_s / n_p).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada moving conductor dalam medan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: moving conductor dalam medan pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem fotolistrik Einstein E=hf dan pergeseran Compton, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada persamaan rasio tegangan v_s / v_p = n_s / n_p.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model moving conductor dalam medan</h3></summary>
-
+  <summary><h3>B. Rasio Arus dan Kekekalan Daya Ideal (V_p I_p = V_s I_s)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 11.B: penurunan I_p / I_s = N_s / N_p pada efisiensi 100%.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan moving conductor dalam medan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: moving conductor dalam medan pada sistem nyata.</p>
-
+  <p>Menerapkan hukum rasio arus dan kekekalan daya ideal (v_p i_p = v_s i_s) sepanjang bab transformator pengantar: prinsip kopling fluks ideal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: moving conductor dalam medan pada sistem nyata</li>
-    <li>Pokok kegagalan model moving conductor dalam medan pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Fokus Bab 11.B: penurunan I_p / I_s = N_s / N_p pada efisiensi 100% beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti moving conductor dalam medan sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — moving conductor dalam medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: moving conductor dalam medan pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di rasio arus dan kekekalan daya ideal (v_p i_p = v_s i_s).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur moving conductor dalam medan diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi moving conductor dalam medan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alur kerja Bab 11.B: pilih normal permukaan pada penurunan I_p / I_s = N_s / N_p pada efisiensi 100%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus moving conductor dalam medan dari awal sampai akhir: rumusan soal, penerapan pakem fotolistrik Einstein E=hf dan pergeseran Compton pada moving conductor dalam medan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data moving conductor dalam medan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang moving conductor dalam medan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada trafo 220 V ke 22 V di atas, jika beban sekunder menarik arus I_s = 5,0 A (daya 110 W), maka arus yang ditarik dari jaringan primer idealnya I_p = 0,50 A. Latihan: Apa keuntungan menaikkan tegangan transmisi listrik jarak jauh? Jawaban: Arus transmisi turun drastis sehingga rugi panas kabel I^2 R jauh lebih kecil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: moving conductor dalam medan pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar moving conductor dalam medan") dan subbab berikutnya ("Sejarah singkat pemahaman tentang moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 11.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil moving conductor dalam medan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang moving conductor dalam medan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai moving conductor dalam medan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang moving conductor dalam medan dalam studi kasus: moving conductor dalam medan pada sistem nyata</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti moving conductor dalam medan sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (moving conductor dalam medan) diurai lebih dulu, sebab kekeliruan pada studi kasus: moving conductor dalam medan pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur moving conductor dalam medan diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi moving conductor dalam medan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus moving conductor dalam medan dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada moving conductor dalam medan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data moving conductor dalam medan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang moving conductor dalam medan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: moving conductor dalam medan pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model moving conductor dalam medan") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil moving conductor dalam medan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan moving conductor dalam medan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok moving conductor dalam medan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan moving conductor dalam medan dalam studi kasus: moving conductor dalam medan pada sistem nyata</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah moving conductor dalam medan, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — moving conductor dalam medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: moving conductor dalam medan pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks moving conductor dalam medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada moving conductor dalam medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: moving conductor dalam medan pada sistem nyata yang memuat moving conductor dalam medan: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada moving conductor dalam medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada moving conductor dalam medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada moving conductor dalam medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: moving conductor dalam medan pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang moving conductor dalam medan") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.5; Sadiku (2018), Bab 9.2 (Bab 11.B, rasio arus dan kekekalan daya ideal (v_p i_p = v_s i_s)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada moving conductor dalam medan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode bayangan: muatan cermin pada konduktor ter-ground); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di rasio arus dan kekekalan daya ideal (v_p i_p = v_s i_s).</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam moving conductor dalam medan</h3></summary>
-
+  <summary><h3>C. Hitung Fluks Puncak Inti Trafo (V_rms = 4,44 f N Phi_max)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 11.C: penurunan koefisien 4,44 = 2pi / sqrt(2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan moving conductor dalam medan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: moving conductor dalam medan pada sistem nyata.</p>
-
+  <p>Memecahkan persoalan hitung fluks puncak inti trafo (v_rms = 4,44 f n phi_max) dalam topik transformator pengantar: prinsip kopling fluks ideal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam moving conductor dalam medan dalam studi kasus: moving conductor dalam medan pada sistem nyata</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 11.C mencakup penurunan koefisien 4,44 = 2pi / sqrt(2) dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah moving conductor dalam medan, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (moving conductor dalam medan) diurai lebih dulu, sebab kekeliruan pada studi kasus: moving conductor dalam medan pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur hitung fluks puncak inti trafo (v_rms = 4,44 f n phi_max).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks moving conductor dalam medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada moving conductor dalam medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Skema Bab 11.C: gabungkan hukum Ohm bersama penurunan koefisien 4,44 = 2pi / sqrt(2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: moving conductor dalam medan pada sistem nyata yang memuat moving conductor dalam medan: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada moving conductor dalam medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada moving conductor dalam medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada moving conductor dalam medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk trafo 220 V, 50 Hz, N_p = 1000 lilitan, fluks puncak inti adalah Phi_max = 220 / (4,44 x 50 x 1000) = 9,91e-4 Wb. Latihan: Jika luas penampang inti 1,0e-3 m^2, berapa kerapatan fluks puncak B_max? Jawaban: 0,991 T (di bawah titik jenuh besi sekitar 1,5 T).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: moving conductor dalam medan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan moving conductor dalam medan") dan subbab berikutnya ("Sintesis sementara mengenai moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 11.C mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.5; Sadiku (2018), Bab 9.2 (Bab 11.C, hitung fluks puncak inti trafo (v_rms = 4,44 f n phi_max)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada hitung fluks puncak inti trafo (v_rms = 4,44 f n phi_max).</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai moving conductor dalam medan</h3></summary>
-
+  <summary><h3>D. Penyebab Rugi Energi Utama pada Trafo Nyata</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 11.D: fluks bocor, hambatan tembaga, arus eddy, dan histeresis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian studi kasus: moving conductor dalam medan pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan moving conductor dalam medan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: moving conductor dalam medan pada sistem nyata.</p>
-
+  <p>Menganalisis mekanisme penyebab rugi energi utama pada trafo nyata untuk bahasan transformator pengantar: prinsip kopling fluks ideal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai moving conductor dalam medan dalam studi kasus: moving conductor dalam medan pada sistem nyata</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Rincian Bab 11.D mengulas fluks bocor, hambatan tembaga, arus eddy, dan histeresis serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: moving conductor dalam medan dipahami mengikuti pakem cabang Elektromagnetisme — resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Istilah penyusunnya — moving conductor dalam medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: moving conductor dalam medan pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi penyebab rugi energi utama pada trafo nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada moving conductor dalam medan bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal moving conductor dalam medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah Bab 11.D: uji satuan volt sebelum memakai fluks bocor, hambatan tembaga, arus eddy, dan histeresis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: moving conductor dalam medan pada sistem nyata diambil kasus yang memuat moving conductor dalam medan, lalu moving conductor dalam medan dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data moving conductor dalam medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga moving conductor dalam medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika daya masuk primer 100 W dan daya keluar sekunder 95 W, efisiensi trafo adalah 95%; kehilangan 5 W terdisipasi sebagai panas di kawat lilitan dan inti besi. Latihan: Mengapa inti trafo dilaminasi berlapis tipis terisolasi? Jawaban: Untuk memotong jalur melingkar arus eddy sehingga rugi panas inti turun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: moving conductor dalam medan pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 11.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: moving conductor dalam medan pada sistem nyata untuk dipakai pada bab berikutnya, "Teknik analisis terkait transformator pengantar". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan studi kasus: moving conductor dalam medan pada sistem nyata dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.5; Sadiku (2018), Bab 9.2 (Bab 11.D, penyebab rugi energi utama pada trafo nyata).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung penyebab rugi energi utama pada trafo nyata.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Batas Pembahasan Transformator di Buku 44</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 11.E: demarkasi menuju induktansi bersama M (Buku 45) dan rangkaian AC (Buku 46).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan prinsip batas pembahasan transformator di buku 44 pada lingkup transformator pengantar: prinsip kopling fluks ideal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uraian Bab 11.E menyoroti demarkasi menuju induktansi bersama M (Buku 45) dan rangkaian AC (Buku 46) dan kasus batas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk batas pembahasan transformator di buku 44.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tahap hitung Bab 11.E: evaluasi demarkasi menuju induktansi bersama M (Buku 45) dan rangkaian AC (Buku 46), cek tanda negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Buku 44 hanya menggunakan hukum Faraday dan konservasi daya pada trafo pengantar; model rangkaian ekuivalen impedansi pantul dibahas pada Buku 46. Latihan: Apa langkah pertama jika ingin mendesain trafo frekuensi tinggi 50 kHz? Jawaban: Menggunakan inti ferit untuk menekan rugi arus eddy.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 11.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Purcell dan Morin (2013), Bab 7.5; Sadiku (2018), Bab 9.2 (Bab 11.E, batas pembahasan transformator di buku 44).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di batas pembahasan transformator di buku 44.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Teknik analisis terkait transformator pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui mekanisme transformator pengantar langkah demi langkah; Penerapan transformator pengantar pada kasus nyata; Batas keabsahan dan kegagalan model transformator pengantar; Sejarah singkat pemahaman tentang transformator pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait transformator pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Back EMF (GGL Lawan) pada Motor Listrik DC</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan mekanisme umpan balik otomatis elektromagnetik yang mengatur arus dan efisiensi motor.</p>
   <details>
-  <summary><h3>A. Mekanisme transformator pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Asal Fisik Back EMF saat Rotor Berputar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 12.A: hukum Lenz membangkitkan GGL berlawanan dengan tegangan sumber V.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian teknik analisis terkait transformator pengantar. Pada akhir subbab, pembaca sanggup membedakan transformator pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait transformator pengantar.</p>
-
+  <p>Menganalisis mekanisme asal fisik back emf saat rotor berputar untuk bahasan back emf (ggl lawan) pada motor listrik dc.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme transformator pengantar langkah demi langkah dalam teknik analisis terkait transformator pengantar</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Rincian Bab 12.A mengulas hukum Lenz membangkitkan GGL berlawanan dengan tegangan sumber V serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti transformator pengantar sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Pembaca dikenalkan pada kosakata pokoknya — transformator pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait transformator pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi asal fisik back emf saat rotor berputar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur transformator pengantar diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi transformator pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah Bab 12.A: uji satuan volt sebelum memakai hukum Lenz membangkitkan GGL berlawanan dengan tegangan sumber V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformator pengantar dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada transformator pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data transformator pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang transformator pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Motor DC dicatu V = 24 V memiliki hambatan jangkar R = 2,0 ohm; saat berputar normal menghasilkan back EMF 20 V sehingga arus operasi turun menjadi I = (24 - 20)/2,0 = 2,0 A. Latihan: Mengapa arus saat motor baru mulai berputar (start) jauh lebih tinggi? Jawaban: Karena kecepatan masih nol sehingga back EMF = 0 dan arus start mencapai 24/2 = 12 A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait transformator pengantar. Ruang subbab berikutnya ("Penerapan transformator pengantar pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 12.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, transformator pengantar meletakkan bekal bagi seluruh rangkaian teknik analisis terkait transformator pengantar. Ke depan, hasilnya diteruskan ke "Penerapan transformator pengantar pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformator pengantar sebagai bahan mentahnya.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Sadiku (2018), Bab 9.2 (Bab 12.A, asal fisik back emf saat rotor berputar).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada transformator pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait transformator pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di asal fisik back emf saat rotor berputar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan transformator pengantar pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Kesetimbangan Daya Masuk, Daya Mekanik, dan Rugi Panas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 12.B: relasi V I = E_b I + I^2 R.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian teknik analisis terkait transformator pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformator pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merumuskan prinsip kesetimbangan daya masuk, daya mekanik, dan rugi panas pada lingkup back emf (ggl lawan) pada motor listrik dc.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan transformator pengantar pada kasus nyata dalam teknik analisis terkait transformator pengantar</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uraian Bab 12.B menyoroti relasi V I = E_b I + I^2 R dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: transformator pengantar dipahami mengikuti pakem cabang Elektromagnetisme — gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (transformator pengantar) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait transformator pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk kesetimbangan daya masuk, daya mekanik, dan rugi panas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada transformator pengantar bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal transformator pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 12.B: evaluasi relasi V I = E_b I + I^2 R, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait transformator pengantar diambil kasus yang memuat transformator pengantar, lalu transformator pengantar dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformator pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga transformator pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada operasi normal motor 24 V di atas (E_b = 20 V, I = 2,0 A), daya listrik masuk 48 W terbagi menjadi daya mekanik 40 W dan rugi panas kawat 8 W (efisiensi listrik 83,3%). Latihan: Hitung efisiensi listrik jika beban meningkat sehingga E_b turun ke 12 V. Jawaban: Efisiensi = E_b/V = 50%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait transformator pengantar. Ruang subbab sebelumnya ("Mekanisme transformator pengantar langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 12.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme transformator pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan teknik analisis terkait transformator pengantar dengan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Sadiku (2018), Bab 9.2 (Bab 12.B, kesetimbangan daya masuk, daya mekanik, dan rugi panas).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada transformator pengantar, kekeliruan khas pembaca adalah tertukar antara transformator pengantar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada kesetimbangan daya masuk, daya mekanik, dan rugi panas.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model transformator pengantar</h3></summary>
-
+  <summary><h3>C. Risiko Rotor Terkunci (Stall Condition)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 12.C: lonjakan arus dan pemanasan cepat saat E_b jatuh ke nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian teknik analisis terkait transformator pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformator pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguji prediksi risiko rotor terkunci (stall condition) di dalam kajian back emf (ggl lawan) pada motor listrik dc.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait transformator pengantar</li>
-    <li>Pokok kegagalan model transformator pengantar pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Isi utama Bab 12.C ialah lonjakan arus dan pemanasan cepat saat E_b jatuh ke nol dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transformator pengantar, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — transformator pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait transformator pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun risiko rotor terkunci (stall condition).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformator pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformator pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur Bab 12.C: turunkan fluks lalu terapkan lonjakan arus dan pemanasan cepat saat E_b jatuh ke nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait transformator pengantar yang memuat transformator pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama diterapkan pada transformator pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformator pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformator pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika poros motor macet saat terhubung ke 24 V, arus melonjak ke 12 A dan disipasi panas I^2 R naik dari 8 W menjadi 288 W (36 kali lipat!), berisiko membakar lilitan. Latihan: Komponen pengaman apa yang lazim digunakan menghadapi kondisi stall? Jawaban: Sekering arus lebih (overcurrent fuse) atau sensor arus pemutus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait transformator pengantar. Ruang subbab sebelumnya ("Penerapan transformator pengantar pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 12.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan transformator pengantar pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Sadiku (2018), Bab 9.2 (Bab 12.C, risiko rotor terkunci (stall condition)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di risiko rotor terkunci (stall condition).</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang transformator pengantar</h3></summary>
-
+  <summary><h3>D. Perubahan Arah Aliran Energi saat Motor Direm (Regenerative)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 12.D: transisi otomatis motor menjadi generator ketika E_b &gt; V.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian teknik analisis terkait transformator pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformator pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerapkan hukum perubahan arah aliran energi saat motor direm (regenerative) sepanjang bab back emf (ggl lawan) pada motor listrik dc.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang transformator pengantar dalam teknik analisis terkait transformator pengantar</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 12.D: transisi otomatis motor menjadi generator ketika E_b &gt; V beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: transformator pengantar dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — transformator pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait transformator pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di perubahan arah aliran energi saat motor direm (regenerative).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada transformator pengantar bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal transformator pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Alur kerja Bab 12.D: pilih normal permukaan pada transisi otomatis motor menjadi generator ketika E_b &gt; V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait transformator pengantar diambil kasus yang memuat transformator pengantar, lalu transformator pengantar dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformator pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga transformator pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada kendaraan listrik yang menuruni bukit, kecepatan membuat back EMF melampaui tegangan baterai sehingga arus berbalik arah dan mengisi ulang baterai. Latihan: Keuntungan tambahan pengereman regeneratif pada mobil listrik? Jawaban: Mengurangi keausan kampas rem mekanik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait transformator pengantar. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model transformator pengantar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 12.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model transformator pengantar" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan teknik analisis terkait transformator pengantar dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Sadiku (2018), Bab 9.2 (Bab 12.D, perubahan arah aliran energi saat motor direm (regenerative)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada perubahan arah aliran energi saat motor direm (regenerative).</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam transformator pengantar</h3></summary>
-
+  <summary><h3>E. Pengukuran Konstanta Motor dari Data Tanpa Beban</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 12.E: menentukan K_e dari grafik tegangan versus kecepatan sudut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian teknik analisis terkait transformator pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformator pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan pengukuran konstanta motor dari data tanpa beban dalam topik back emf (ggl lawan) pada motor listrik dc.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam transformator pengantar dalam teknik analisis terkait transformator pengantar</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 12.E mencakup menentukan K_e dari grafik tegangan versus kecepatan sudut dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transformator pengantar, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — transformator pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait transformator pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur pengukuran konstanta motor dari data tanpa beban.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformator pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformator pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Skema Bab 12.E: gabungkan hukum Ohm bersama menentukan K_e dari grafik tegangan versus kecepatan sudut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait transformator pengantar yang memuat transformator pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada transformator pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformator pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformator pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Motor tanpa beban berputar 100 rad/s pada 12 V dengan arus sangat kecil 0,1 A (R = 2 ohm), maka E_b = 11,8 V dan konstanta GGL K_e = 0,118 V s/rad. Latihan: Jika tegangan dinaikkan ke 24 V tanpa beban, berapa perkiraan kecepatannya? Jawaban: Sekitar 200 rad/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait transformator pengantar. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang transformator pengantar") dan subbab berikutnya ("Sintesis sementara mengenai transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 12.E mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang transformator pengantar" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Sadiku (2018), Bab 9.2 (Bab 12.E, pengukuran konstanta motor dari data tanpa beban).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung pengukuran konstanta motor dari data tanpa beban.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai transformator pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian teknik analisis terkait transformator pengantar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformator pengantar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai transformator pengantar dalam teknik analisis terkait transformator pengantar</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transformator pengantar, dibaca persis dalam pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — transformator pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait transformator pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformator pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformator pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait transformator pengantar yang memuat transformator pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada transformator pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformator pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformator pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait transformator pengantar. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam transformator pengantar" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait transformator pengantar untuk dipakai pada bab berikutnya, "Pendalaman: aplikasi (dynamo, wireless charging)". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Pendalaman: aplikasi (dynamo, wireless charging)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian aplikasi (dynamo, wireless charging) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging); Mekanisme aplikasi (dynamo, wireless charging) langkah demi langkah; Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: aplikasi (dynamo, wireless charging) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Arus Eddy (Arus Pusar): Fisika, Kerugian, dan Aplikasi</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis arus induksi melingkar di dalam pelat atau balok konduktor pejal.</p>
   <details>
-  <summary><h3>A. Pengertian aplikasi (dynamo, wireless charging) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Mekanisme Terbentuknya Arus Pusar dalam Konduktor Pejal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 13.A: lingkaran arus tertutup di dalam volume logam akibat dB/dt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pendalaman: aplikasi (dynamo, wireless charging). Pada akhir subbab, pembaca sanggup membedakan aplikasi (dynamo dari wireless charging) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi (dynamo, wireless charging).</p>
-
+  <p>Menerapkan hukum mekanisme terbentuknya arus pusar dalam konduktor pejal sepanjang bab arus eddy (arus pusar): fisika, kerugian, dan aplikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (dynamo dalam pendalaman: aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Fokus Bab 13.A: lingkaran arus tertutup di dalam volume logam akibat dB/dt beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (dynamo, wireless charging) sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — aplikasi (dynamo; wireless charging) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (dynamo, wireless charging). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di mekanisme terbentuknya arus pusar dalam konduktor pejal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (dynamo, wireless charging) diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (dynamo, wireless charging) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alur kerja Bab 13.A: pilih normal permukaan pada lingkaran arus tertutup di dalam volume logam akibat dB/dt.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (dynamo dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada aplikasi (dynamo, wireless charging), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (dynamo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (dynamo, wireless charging) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Ketika pelat tembaga bergerak melewati kutub magnet atau berada di dalam medan AC, gaya induksi mendorong elektron bebas membentuk pusaran tertutup. Latihan: Mengapa arus eddy sangat kecil di bahan isolator seperti kayu atau kaca? Jawaban: Karena hambatan jenis isolator sangat tinggi sehingga arus hampir nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi (dynamo, wireless charging) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 13.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (dynamo, wireless charging) meletakkan bekal bagi seluruh rangkaian pendalaman: aplikasi (dynamo, wireless charging). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (dynamo, wireless charging) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pendalaman: aplikasi (dynamo, wireless charging). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (dynamo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok hubungan dasar aplikasi (dynamo pada subbab ini</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (dynamo, wireless charging) sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — aplikasi (dynamo; wireless charging) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (dynamo, wireless charging). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (dynamo, wireless charging) diringkas oleh pakem cabang berikut: metode bayangan: muatan cermin pada konduktor ter-ground. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (dynamo, wireless charging) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (dynamo dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada aplikasi (dynamo, wireless charging), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (dynamo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (dynamo, wireless charging) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi (dynamo, wireless charging) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (dynamo, wireless charging) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi (dynamo, wireless charging) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (dynamo, wireless charging) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (dynamo, wireless charging) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (dynamo, wireless charging) sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.18 (Bab 13.A, mekanisme terbentuknya arus pusar dalam konduktor pejal).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (dynamo, wireless charging) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: aplikasi (dynamo, wireless charging). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode bayangan: muatan cermin pada konduktor ter-ground, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Sertakan faktor jumlah lilitan N saat menghitung mekanisme terbentuknya arus pusar dalam konduktor pejal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme aplikasi (dynamo, wireless charging) langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Penekanan Rugi Arus Eddy dengan Laminasi Inti</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 13.B: efek pembagian ketebalan d menjadi N lapisan (rugi turun ~ 1/N^2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pendalaman: aplikasi (dynamo, wireless charging). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (dynamo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan penekanan rugi arus eddy dengan laminasi inti dalam topik arus eddy (arus pusar): fisika, kerugian, dan aplikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (dynamo dalam pendalaman: aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 13.B mencakup efek pembagian ketebalan d menjadi N lapisan (rugi turun ~ 1/N^2) dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (dynamo, wireless charging) sebagaimana dirumuskan pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Unsur istilah yang menyusunnya (aplikasi (dynamo; wireless charging)) diurai lebih dulu, sebab kekeliruan pada pendalaman: aplikasi (dynamo, wireless charging) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur penekanan rugi arus eddy dengan laminasi inti.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (dynamo, wireless charging) diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (dynamo, wireless charging) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Skema Bab 13.B: gabungkan hukum Ohm bersama efek pembagian ketebalan d menjadi N lapisan (rugi turun ~ 1/N^2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (dynamo dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada aplikasi (dynamo, wireless charging), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (dynamo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (dynamo, wireless charging) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Rugi daya arus eddy sebanding dengan kuadrat ketebalan laminasi dan kuadrat frekuensi (P_e ~ B_max^2 f^2 t^2); membagi inti padat menjadi 10 lapisan terisolasi memangkas rugi arus eddy sekitar 100 kali lipat. Latihan: Apakah menyusun laminasi tegak lurus garis fluks magnet efektif? Jawaban: Tidak, laminasi harus sejajar arah fluks magnet agar memotong lintasan pusaran arus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (dynamo, wireless charging). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)") dan subbab berikutnya ("Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 13.B mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (dynamo, wireless charging) sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.18 (Bab 13.B, penekanan rugi arus eddy dengan laminasi inti).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (dynamo, wireless charging) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: aplikasi (dynamo, wireless charging). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di penekanan rugi arus eddy dengan laminasi inti.</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Pengereman Arus Eddy pada Kereta Cepat dan Sepeda Statis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 13.C: gaya hambat halus tanpa kontak fisik sebanding dengan kecepatan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pendalaman: aplikasi (dynamo, wireless charging). Pada akhir subbab, pembaca sanggup membedakan aplikasi (dynamo dari wireless charging) dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: aplikasi (dynamo, wireless charging).</p>
-
+  <p>Menganalisis mekanisme pengereman arus eddy pada kereta cepat dan sepeda statis untuk bahasan arus eddy (arus pusar): fisika, kerugian, dan aplikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (dynamo dalam pendalaman: aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rincian Bab 13.C mengulas gaya hambat halus tanpa kontak fisik sebanding dengan kecepatan serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (dynamo, wireless charging), dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (dynamo; wireless charging) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (dynamo, wireless charging), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi pengereman arus eddy pada kereta cepat dan sepeda statis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (dynamo, wireless charging).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (dynamo, wireless charging), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 13.C: uji satuan volt sebelum memakai gaya hambat halus tanpa kontak fisik sebanding dengan kecepatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: aplikasi (dynamo, wireless charging) yang memuat aplikasi (dynamo: diketahui dan ditanyakan ditulis lebih dulu, pakem metode bayangan: muatan cermin pada konduktor ter-ground diterapkan pada aplikasi (dynamo, wireless charging) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (dynamo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (dynamo, wireless charging), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Cakram logam berputar melewati celah magnet; pada kecepatan tinggi timbul arus pusar kuat yang mengerem cakram proporsional terhadap v tanpa keausan gesek. Latihan: Mengapa pengereman eddy tidak dapat menghentikan kendaraan tepat di v = 0? Jawaban: Karena saat v = 0 tidak ada perubahan fluks sehingga gaya rem menjadi nol.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: aplikasi (dynamo, wireless charging). Ruang subbab sebelumnya ("Mekanisme aplikasi (dynamo, wireless charging) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 13.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (dynamo, wireless charging) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.18 (Bab 13.C, pengereman arus eddy pada kereta cepat dan sepeda statis).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (dynamo, wireless charging) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada pengereman arus eddy pada kereta cepat dan sepeda statis.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model aplikasi (dynamo, wireless charging)</h3></summary>
-
+  <summary><h3>D. Pemanasan Induksi (Kompor Induksi dan Tungku Peleburan)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 13.D: pemanfaatan sengaja disipasi I^2 R arus eddy di logam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pendalaman: aplikasi (dynamo, wireless charging). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (dynamo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merumuskan prinsip pemanasan induksi (kompor induksi dan tungku peleburan) pada lingkup arus eddy (arus pusar): fisika, kerugian, dan aplikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok kegagalan model aplikasi (dynamo pada subbab ini</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uraian Bab 13.D menyoroti pemanfaatan sengaja disipasi I^2 R arus eddy di logam dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (dynamo, wireless charging) dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — aplikasi (dynamo; wireless charging) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (dynamo, wireless charging). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk pemanasan induksi (kompor induksi dan tungku peleburan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (dynamo, wireless charging) bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (dynamo, wireless charging) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 13.D: evaluasi pemanfaatan sengaja disipasi I^2 R arus eddy di logam, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (dynamo, wireless charging) diambil kasus yang memuat aplikasi (dynamo, lalu aplikasi (dynamo, wireless charging) dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (dynamo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (dynamo, wireless charging) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Kompor induksi membangkitkan medan AC frekuensi ~25 kHz yang menembus kaca dan menginduksi arus pusar besar tepat di dasar panci baja/besi feromagnetik. Latihan: Mengapa panci aluminium murni kurang efisien dipakai di kompor induksi biasa? Jawaban: Karena konduktivitasnya terlalu tinggi dan tidak feromagnetik sehingga rugi panasnya rendah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (dynamo, wireless charging). Ruang subbab sebelumnya ("Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 13.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (dynamo, wireless charging) dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pendalaman: aplikasi (dynamo, wireless charging). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (dynamo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (dynamo dalam pendalaman: aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (dynamo, wireless charging) dipahami mengikuti pakem cabang Elektromagnetisme — fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (dynamo; wireless charging) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: aplikasi (dynamo, wireless charging), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (dynamo, wireless charging) bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (dynamo, wireless charging) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: aplikasi (dynamo, wireless charging) diambil kasus yang memuat aplikasi (dynamo, lalu aplikasi (dynamo, wireless charging) dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (dynamo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (dynamo, wireless charging) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: aplikasi (dynamo, wireless charging) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (dynamo, wireless charging)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pendalaman: aplikasi (dynamo, wireless charging) dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.18 (Bab 13.D, pemanasan induksi (kompor induksi dan tungku peleburan)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (dynamo, wireless charging), kekeliruan khas pembaca adalah tertukar antara aplikasi (dynamo dan wireless charging), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di pemanasan induksi (kompor induksi dan tungku peleburan).</p>
   </details>
-
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aplikasi (dynamo, wireless charging)</h3></summary>
-
+  <summary><h3>E. Pemisahan Logam Daur Ulang (Eddy Current Separator)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 13.E: gaya tolak horizontal berbeda berdasarkan rasio konduktivitas/massa jenis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pendalaman: aplikasi (dynamo, wireless charging). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (dynamo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguji prediksi pemisahan logam daur ulang (eddy current separator) di dalam kajian arus eddy (arus pusar): fisika, kerugian, dan aplikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (dynamo dalam pendalaman: aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
+  <p>Isi utama Bab 13.E ialah gaya tolak horizontal berbeda berdasarkan rasio konduktivitas/massa jenis dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (dynamo, wireless charging) sebagaimana dirumuskan pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — aplikasi (dynamo; wireless charging) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: aplikasi (dynamo, wireless charging). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun pemisahan logam daur ulang (eddy current separator).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (dynamo, wireless charging) diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (dynamo, wireless charging) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur Bab 13.E: turunkan fluks lalu terapkan gaya tolak horizontal berbeda berdasarkan rasio konduktivitas/massa jenis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (dynamo dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada aplikasi (dynamo, wireless charging), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (dynamo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (dynamo, wireless charging) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Kaleng aluminium di atas ban berjalan yang melintasi rotor magnet berkecepatan tinggi mengalami gaya tolak arus eddy sehingga terlontar lebih jauh daripada plastik atau kaca. Latihan: Apa peran sifat non-magnetik aluminium dalam proses pemisahan ini? Jawaban: Aluminium tidak tertarik ke drum magnet sehingga langsung terpental keluar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: aplikasi (dynamo, wireless charging). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 13.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: aplikasi (dynamo, wireless charging) untuk dipakai pada bab berikutnya, "Model teoretis untuk energi dan daya". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (dynamo, wireless charging) sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2.1; Jackson (1999), Bab 5.18 (Bab 13.E, pemisahan logam daur ulang (eddy current separator)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada pemisahan logam daur ulang (eddy current separator).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Model teoretis untuk energi dan daya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui mekanisme energi dan daya langkah demi langkah; Bukti, data, dan contoh pendukung energi dan daya; Penerapan energi dan daya pada kasus nyata; Batas keabsahan dan kegagalan model energi dan daya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk energi dan daya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Energi, Daya, dan Kekekalan Kerja pada Proses Induksi</h2></summary>
+<p><strong>Catatan:</strong> Memverifikasi neraca energi lengkap tanpa mendahului penurunan energi medan magnet Buku 45.</p>
   <details>
-  <summary><h3>A. Mekanisme energi dan daya langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Neraca Daya Sesaat pada Loop Konduktor Bergerak</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 14.A: kesetaraan P_mekanik = P_listrik = P_panas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian model teoretis untuk energi dan daya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok energi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Merumuskan prinsip neraca daya sesaat pada loop konduktor bergerak pada lingkup energi, daya, dan kekekalan kerja pada proses induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme energi dalam model teoretis untuk energi dan daya</li>
-    <li>Pokok daya langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Uraian Bab 14.A menyoroti kesetaraan P_mekanik = P_listrik = P_panas dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: energi dan daya dipahami mengikuti pakem cabang Elektromagnetisme — dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Istilah penyusunnya — energi; daya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk energi dan daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk neraca daya sesaat pada loop konduktor bergerak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada energi dan daya bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal energi dan daya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 14.A: evaluasi kesetaraan P_mekanik = P_listrik = P_panas, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk energi dan daya diambil kasus yang memuat energi, lalu energi dan daya dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga energi dan daya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Batang bergerak pada rel berhambatan 4,0 ohm mengalami gaya tarik 0,25 N pada kecepatan 8,0 m/s; daya mekanik masuk = 2,0 W dan seluruhnya menjadi disipasi panas di resistor (2,0 W). Latihan: Jika hambatan rel diturunkan menjadi setengahnya dengan kecepatan sama, bagaimana daya yang dibutuhkan? Jawaban: Berlipat dua menjadi 4,0 W.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk energi dan daya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 14.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, energi dan daya meletakkan bekal bagi seluruh rangkaian model teoretis untuk energi dan daya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk energi dan daya dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.1.3 (Bab 14.A, neraca daya sesaat pada loop konduktor bergerak).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada energi dan daya, kekeliruan khas pembaca adalah tertukar antara energi dan daya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada neraca daya sesaat pada loop konduktor bergerak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung energi dan daya</h3></summary>
-
+  <summary><h3>B. Usaha Total untuk Memasukkan atau Mengeluarkan Kumparan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 14.B: integrasi P(t) dt terhadap waktu dan independensi jalur sederhana.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian model teoretis untuk energi dan daya. Pada akhir subbab, pembaca sanggup membedakan energi dari daya dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk energi dan daya.</p>
-
+  <p>Menguji prediksi usaha total untuk memasukkan atau mengeluarkan kumparan di dalam kajian energi, daya, dan kekekalan kerja pada proses induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk energi dan daya</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung energi pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Isi utama Bab 14.B ialah integrasi P(t) dt terhadap waktu dan independensi jalur sederhana dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: energi dan daya dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (energi; daya) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk energi dan daya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun usaha total untuk memasukkan atau mengeluarkan kumparan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada energi dan daya bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal energi dan daya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur Bab 14.B: turunkan fluks lalu terapkan integrasi P(t) dt terhadap waktu dan independensi jalur sederhana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk energi dan daya diambil kasus yang memuat energi, lalu energi dan daya dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga energi dan daya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Menarik loop persegi panjang dari medan magnet dalam waktu 0,5 s membutuhkan daya lebih tinggi dan usaha lebih besar dibandingkan menariknya perlahan dalam 5,0 s. Latihan: Mengapa usaha total W berbanding terbalik dengan waktu penarikan? Jawaban: Karena gaya hambat proporsional terhadap kecepatan v = L/t.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk energi dan daya. Ruang subbab sebelumnya ("Mekanisme energi dan daya langkah demi langkah") dan subbab berikutnya ("Penerapan energi dan daya pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 14.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme energi dan daya langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan energi dan daya pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk energi dan daya dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan energi dan daya pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian model teoretis untuk energi dan daya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai energi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan energi dalam model teoretis untuk energi dan daya</li>
-    <li>Pokok daya pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: energi dan daya dipahami mengikuti pakem cabang Elektromagnetisme — frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — energi; daya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk energi dan daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada energi dan daya bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal energi dan daya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk energi dan daya diambil kasus yang memuat energi, lalu energi dan daya dikerjakan mengikuti pakem metode bayangan: muatan cermin pada konduktor ter-ground sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga energi dan daya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk energi dan daya. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung energi dan daya") dan subbab berikutnya ("Batas keabsahan dan kegagalan model energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk energi dan daya dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.1.3 (Bab 14.B, usaha total untuk memasukkan atau mengeluarkan kumparan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada energi dan daya, kekeliruan khas pembaca adalah tertukar antara energi dan daya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Sertakan faktor jumlah lilitan N saat menghitung usaha total untuk memasukkan atau mengeluarkan kumparan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model energi dan daya</h3></summary>
-
+  <summary><h3>C. Konversi Daya pada Cincin Aluminium Melayang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 14.C: daya listrik AC suplai versus disipasi Joule pada cincin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian model teoretis untuk energi dan daya. Pada akhir subbab, pembaca sanggup membedakan energi dari daya dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk energi dan daya.</p>
-
+  <p>Menerapkan hukum konversi daya pada cincin aluminium melayang sepanjang bab energi, daya, dan kekekalan kerja pada proses induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk energi dan daya</li>
-    <li>Pokok kegagalan model energi pada subbab ini</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Fokus Bab 14.C: daya listrik AC suplai versus disipasi Joule pada cincin beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti energi dan daya sebagaimana dirumuskan pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Istilah penyusunnya — energi; daya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk energi dan daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di konversi daya pada cincin aluminium melayang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur energi dan daya diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi energi dan daya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Alur kerja Bab 14.C: pilih normal permukaan pada daya listrik AC suplai versus disipasi Joule pada cincin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus energi dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada energi dan daya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data energi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang energi dan daya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika sebuah cincin diam di atas kumparan AC mengonsumsi arus induksi efektif 15 A pada hambatan 0,02 ohm, daya panas yang timbul pada cincin adalah I^2 R = 4,5 W. Latihan: Dari mana suhu cincin itu meningkat secara terus-menerus? Jawaban: Dari pasokan daya AC sumber utama lewat kopling fluks magnetik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk energi dan daya. Ruang subbab sebelumnya ("Penerapan energi dan daya pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 14.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan energi dan daya pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait energi dan daya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil energi dan daya sebagai bahan mentahnya.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.1.3 (Bab 14.C, konversi daya pada cincin aluminium melayang).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di konversi daya pada cincin aluminium melayang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait energi dan daya</h3></summary>
-
+  <summary><h3>D. Efisiensi Transfer Daya pada Sistem Induksi Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 14.D: pengaruh resistansi kawat dan rasio fluks terkopel k.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan energi dan daya secara tepat dalam rangkaian model teoretis untuk energi dan daya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil energi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memecahkan persoalan efisiensi transfer daya pada sistem induksi dasar dalam topik energi, daya, dan kekekalan kerja pada proses induksi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait energi dalam model teoretis untuk energi dan daya</li>
-    <li>Pokok daya pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; kerangka kerja terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 14.D mencakup pengaruh resistansi kawat dan rasio fluks terkopel k dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: energi dan daya dipahami mengikuti pakem cabang Elektromagnetisme — fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — energi; daya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk energi dan daya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur efisiensi transfer daya pada sistem induksi dasar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada energi dan daya bertumpu pada pakem cabang ini: gauge Lorenz memisahkan persamaan gelombang potensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal energi dan daya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Skema Bab 14.D: gabungkan hukum Ohm bersama pengaruh resistansi kawat dan rasio fluks terkopel k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk energi dan daya diambil kasus yang memuat energi, lalu energi dan daya dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data energi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga energi dan daya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika hanya 60% fluks primer yang berhasil menaut sekunder, rugi tembaga primer mendominasi sehingga efisiensi turun di bawah efisiensi transformator berinti besi. Latihan: Dua cara menaikkan efisiensi kopling induktif? Jawaban: Mendekatkan jarak antar kumparan dan memakai inti permeabilitas tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk energi dan daya. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model energi dan daya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 14.D mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model energi dan daya" sebagai bekal masuk; tanpa bekal itu, energi dan daya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk energi dan daya untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar hukum Lenz (arah)". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan model teoretis untuk energi dan daya dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.1.3 (Bab 14.D, efisiensi transfer daya pada sistem induksi dasar).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada efisiensi transfer daya pada sistem induksi dasar.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Jembatan ke Energi Tersimpan pada Medan Magnet (Buku 45)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 14.E: pengantar kualitatif bahwa perubahan arus memerlukan kerja melawan back EMF.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis mekanisme jembatan ke energi tersimpan pada medan magnet (buku 45) untuk bahasan energi, daya, dan kekekalan kerja pada proses induksi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rincian Bab 14.E mengulas pengantar kualitatif bahwa perubahan arus memerlukan kerja melawan back EMF serta aspek daya.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi jembatan ke energi tersimpan pada medan magnet (buku 45).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah Bab 14.E: uji satuan volt sebelum memakai pengantar kualitatif bahwa perubahan arus memerlukan kerja melawan back EMF.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Saat arus dinyalakan dari 0 ke I pada solenoida, sumber daya melakukan kerja melawan GGL induksi diri; energi ini tidak hilang sebagai panas melainkan tersimpan dalam medan magnet (dibahas rinci di Buku 45). Latihan: Apa bentuk kerapatan energi magnetik yang akan diturunkan di Buku 45? Jawaban: u_B = B^2 / (2 mu_0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 14.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Purcell dan Morin (2013), Bab 7.2; Griffiths (2024), Bab 7.1.3 (Bab 14.E, jembatan ke energi tersimpan pada medan magnet (buku 45)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di jembatan ke energi tersimpan pada medan magnet (buku 45).</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar hukum Lenz (arah)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian hukum Lenz (arah) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model hukum Lenz (arah); Salah tafsir yang lazim mengenai hukum Lenz (arah); Pertanyaan terbuka terkait hukum Lenz (arah). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar hukum Lenz (arah) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Kesalahan Umum dalam Soal Induksi Faraday dan Hukum Lenz</h2></summary>
+<p><strong>Catatan:</strong> Mengidentifikasi jebakan konseptual tersering terkait fluks, tanda negatif, dan GGL motional.</p>
   <details>
-  <summary><h3>A. Pengertian hukum Lenz (arah) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Menyamakan Fluks Besar dengan GGL Induksi Besar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 15.A: membedakan nilai Phi_B dari laju perubahannya dPhi_B/dt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Lenz (arah) secara tepat dalam rangkaian pertanyaan terbuka seputar hukum Lenz (arah). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Lenz (arah) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan menyamakan fluks besar dengan ggl induksi besar dalam topik kesalahan umum dalam soal induksi faraday dan hukum lenz.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian hukum Lenz (arah) dalam pertanyaan terbuka seputar hukum Lenz (arah)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 15.A mencakup membedakan nilai Phi_B dari laju perubahannya dPhi_B/dt dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Lenz (arah) sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — hukum Lenz (arah) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar hukum Lenz (arah), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur menyamakan fluks besar dengan ggl induksi besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Lenz (arah) diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Lenz (arah) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Skema Bab 15.A: gabungkan hukum Ohm bersama membedakan nilai Phi_B dari laju perubahannya dPhi_B/dt.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Lenz (arah) dari awal sampai akhir: rumusan soal, penerapan pakem gauge Lorenz memisahkan persamaan gelombang potensial pada hukum Lenz (arah), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Lenz (arah) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Lenz (arah) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Fluks magnetik konstan 10 Wb menghasilkan emf = 0 V, sedangkan fluks kecil yang berubah 0,01 Wb dalam 1 ms menghasilkan emf = 10 V. Latihan: Pada grafik sinusoidal Phi_B(t), kapan |emf| mencapai nilai puncak? Jawaban: Saat kurva Phi_B(t) memotong sumbu nol (kemiringan paling curam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar hukum Lenz (arah). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model hukum Lenz (arah)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 15.A mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hukum Lenz (arah) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar hukum Lenz (arah). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model hukum Lenz (arah)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Lenz (arah) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model hukum Lenz (arah)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Lenz (arah) secara tepat dalam rangkaian pertanyaan terbuka seputar hukum Lenz (arah). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Lenz (arah) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar hukum Lenz (arah)</li>
-    <li>Pokok kegagalan model hukum Lenz (arah) pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Lenz (arah), dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Unsur istilah yang menyusunnya (hukum Lenz (arah)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar hukum Lenz (arah) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Lenz (arah).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Lenz (arah), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar hukum Lenz (arah) yang memuat hukum Lenz (arah): diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada hukum Lenz (arah) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Lenz (arah) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Lenz (arah), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar hukum Lenz (arah). Ruang subbab sebelumnya ("Pengertian hukum Lenz (arah) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai hukum Lenz (arah)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian hukum Lenz (arah) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, hukum Lenz (arah) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai hukum Lenz (arah)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai hukum Lenz (arah)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Lenz (arah) secara tepat dalam rangkaian pertanyaan terbuka seputar hukum Lenz (arah). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Lenz (arah) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai hukum Lenz (arah) dalam pertanyaan terbuka seputar hukum Lenz (arah)</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Lenz (arah), dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — hukum Lenz (arah) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar hukum Lenz (arah), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Lenz (arah).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Lenz (arah), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar hukum Lenz (arah) yang memuat hukum Lenz (arah): diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada hukum Lenz (arah) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Lenz (arah) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Lenz (arah), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar hukum Lenz (arah). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model hukum Lenz (arah)") dan subbab berikutnya ("Pertanyaan terbuka terkait hukum Lenz (arah)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model hukum Lenz (arah)" sebagai bekal masuk; tanpa bekal itu, hukum Lenz (arah) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait hukum Lenz (arah)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2; Purcell dan Morin (2013), Bab 7.2 (Bab 15.A, menyamakan fluks besar dengan ggl induksi besar).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Lenz (arah) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di menyamakan fluks besar dengan ggl induksi besar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait hukum Lenz (arah)</h3></summary>
-
+  <summary><h3>B. Melupakan Faktor Jumlah Lilitan N pada Kumparan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 15.B: kesalahan mengevaluasi -dPhi_B/dt alih-alih -N dPhi_B/dt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Lenz (arah) secara tepat dalam rangkaian pertanyaan terbuka seputar hukum Lenz (arah). Pada akhir subbab, pembaca sanggup membedakan hukum Lenz (arah) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar hukum Lenz (arah).</p>
-
+  <p>Menganalisis mekanisme melupakan faktor jumlah lilitan n pada kumparan untuk bahasan kesalahan umum dalam soal induksi faraday dan hukum lenz.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait hukum Lenz (arah) dalam pertanyaan terbuka seputar hukum Lenz (arah)</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Rincian Bab 15.B mengulas kesalahan mengevaluasi -dPhi_B/dt alih-alih -N dPhi_B/dt serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Lenz (arah) sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (hukum Lenz (arah)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar hukum Lenz (arah) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi melupakan faktor jumlah lilitan n pada kumparan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Lenz (arah) diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Lenz (arah) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah Bab 15.B: uji satuan volt sebelum memakai kesalahan mengevaluasi -dPhi_B/dt alih-alih -N dPhi_B/dt.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Lenz (arah) dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada hukum Lenz (arah), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Lenz (arah) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Lenz (arah) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada kumparan 500 lilitan, kelalaian mengalikan N menghasilkan jawaban GGL yang 500 kali terlalu kecil. Latihan: Apakah N memengaruhi arus induksi jika hambatan total R diketahui? Jawaban: Ya, I = (N / R) |dPhi_B/dt|.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar hukum Lenz (arah) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai hukum Lenz (arah)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan hukum Lenz (arah)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 15.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai hukum Lenz (arah)" sebagai bekal masuk; tanpa bekal itu, hukum Lenz (arah) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan hukum Lenz (arah)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Lenz (arah) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan hukum Lenz (arah)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Lenz (arah) secara tepat dalam rangkaian pertanyaan terbuka seputar hukum Lenz (arah). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Lenz (arah) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan hukum Lenz (arah) dalam pertanyaan terbuka seputar hukum Lenz (arah)</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Lenz (arah), dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — hukum Lenz (arah) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar hukum Lenz (arah). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Lenz (arah).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Lenz (arah), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar hukum Lenz (arah) yang memuat hukum Lenz (arah): diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan diterapkan pada hukum Lenz (arah) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Lenz (arah) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Lenz (arah), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar hukum Lenz (arah). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait hukum Lenz (arah)") dan subbab berikutnya ("Sintesis sementara mengenai hukum Lenz (arah)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait hukum Lenz (arah)" sebagai bekal masuk; tanpa bekal itu, hukum Lenz (arah) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai hukum Lenz (arah)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2; Purcell dan Morin (2013), Bab 7.2 (Bab 15.B, melupakan faktor jumlah lilitan n pada kumparan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Lenz (arah) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada melupakan faktor jumlah lilitan n pada kumparan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai hukum Lenz (arah)</h3></summary>
-
+  <summary><h3>C. Mengira B_ind Selalu Berlawanan Arah dengan B_luar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 15.C: kesalahan umum saat fluks justru sedang berkurang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Lenz (arah) secara tepat dalam rangkaian pertanyaan terbuka seputar hukum Lenz (arah). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hukum Lenz (arah) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Merumuskan prinsip mengira b_ind selalu berlawanan arah dengan b_luar pada lingkup kesalahan umum dalam soal induksi faraday dan hukum lenz.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai hukum Lenz (arah) dalam pertanyaan terbuka seputar hukum Lenz (arah)</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Uraian Bab 15.C menyoroti kesalahan umum saat fluks justru sedang berkurang dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hukum Lenz (arah) sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (hukum Lenz (arah)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar hukum Lenz (arah) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk mengira b_ind selalu berlawanan arah dengan b_luar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hukum Lenz (arah) diringkas oleh pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hukum Lenz (arah) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 15.C: evaluasi kesalahan umum saat fluks justru sedang berkurang, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hukum Lenz (arah) dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada hukum Lenz (arah), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hukum Lenz (arah) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hukum Lenz (arah) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Saat medan masuk bidang melemah dari 0,8 T ke 0,2 T, hukum Lenz memaksa B_ind mengarah MASUK bidang (searah B_luar) untuk mempertahankan fluks. Latihan: Kapan B_ind berlawanan arah dengan B_luar? Jawaban: Saat besar medan B_luar sedang bertambah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar hukum Lenz (arah) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan hukum Lenz (arah)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 15.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan hukum Lenz (arah)" sebagai bekal masuk; tanpa bekal itu, hukum Lenz (arah) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar hukum Lenz (arah) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami moving conductor dalam medan". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gauge Lorenz memisahkan persamaan gelombang potensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hukum Lenz (arah) sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2; Purcell dan Morin (2013), Bab 7.2 (Bab 15.C, mengira b_ind selalu berlawanan arah dengan b_luar).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung mengira b_ind selalu berlawanan arah dengan b_luar.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menggunakan Rumus B v L Saat Ada Sudut Kemiringan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 15.D: kelalaian menyertakan faktor sin(theta) atau proyeksi vektor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji prediksi menggunakan rumus b v l saat ada sudut kemiringan di dalam kajian kesalahan umum dalam soal induksi faraday dan hukum lenz.</p>
+  <h4>Poin bahasan</h4>
+  <p>Isi utama Bab 15.D ialah kelalaian menyertakan faktor sin(theta) atau proyeksi vektor dengan contoh terhitung.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun menggunakan rumus b v l saat ada sudut kemiringan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur Bab 15.D: turunkan fluks lalu terapkan kelalaian menyertakan faktor sin(theta) atau proyeksi vektor.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika batang bergerak dengan kecepatan membentuk sudut 0 derajat (sejajar) terhadap garis medan, gaya magnet q(v x B) nol sehingga emf = 0, bukan B v L. Latihan: Operasi vektor mana yang otomatis mencegah kesalahan sudut ini? Jawaban: Perkalian skalar rangkap tiga int (v x B) . dl.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 15.D.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths (2024), Bab 7.2; Purcell dan Morin (2013), Bab 7.2 (Bab 15.D, menggunakan rumus b v l saat ada sudut kemiringan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di menggunakan rumus b v l saat ada sudut kemiringan.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengabaikan Loop Tertutup Saat Memprediksi Arus Induksi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 15.E: membedakan munculnya GGL induksi dari mengalirnya arus induksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan hukum mengabaikan loop tertutup saat memprediksi arus induksi sepanjang bab kesalahan umum dalam soal induksi faraday dan hukum lenz.</p>
+  <h4>Poin bahasan</h4>
+  <p>Fokus Bab 15.E: membedakan munculnya GGL induksi dari mengalirnya arus induksi beserta pemeriksaan hukum Lenz.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di mengabaikan loop tertutup saat memprediksi arus induksi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur kerja Bab 15.E: pilih normal permukaan pada membedakan munculnya GGL induksi dari mengalirnya arus induksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah cincin plastik yang dipotong celah masih mengalami GGL induksi sepanjang badannya saat magnet masuk, tetapi arus induksinya tetap 0 A karena rangkaian terbuka. Latihan: Mengapa tegangan tetap terukur di ujung celah cincin konduktor terbuka? Jawaban: Karena muatan bergeser sementara membentuk medan elektrostatik penyeimbang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 15.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Griffiths (2024), Bab 7.2; Purcell dan Morin (2013), Bab 7.2 (Bab 15.E, mengabaikan loop tertutup saat memprediksi arus induksi).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada mengabaikan loop tertutup saat memprediksi arus induksi.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Perbandingan pendekatan dalam memahami moving conductor dalam medan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian moving conductor dalam medan dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar moving conductor dalam medan; Mekanisme moving conductor dalam medan langkah demi langkah; Pertanyaan terbuka terkait moving conductor dalam medan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami moving conductor dalam medan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Desain Eksperimen dan Verifikasi Hukum Faraday di Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan teori induksi dengan teknik pengukuran osiloskop dan analisis ketidakpastian.</p>
   <details>
-  <summary><h3>A. Pengertian moving conductor dalam medan dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Pengamatan Pulsa Tegangan Magnet Jatuh Melalui Kumparan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 16.A: analisis bentuk dua puncak asimetris saat magnet dipercepat gravitasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami moving conductor dalam medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil moving conductor dalam medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguji prediksi pengamatan pulsa tegangan magnet jatuh melalui kumparan di dalam kajian desain eksperimen dan verifikasi hukum faraday di laboratorium.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian moving conductor dalam medan dalam perbandingan pendekatan dalam memahami moving conductor dalam medan</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Isi utama Bab 16.A ialah analisis bentuk dua puncak asimetris saat magnet dipercepat gravitasi dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: moving conductor dalam medan dipahami mengikuti pakem cabang Elektromagnetisme — fotolistrik Einstein E=hf dan pergeseran Compton. Istilah penyusunnya — moving conductor dalam medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami moving conductor dalam medan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun pengamatan pulsa tegangan magnet jatuh melalui kumparan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada moving conductor dalam medan bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal moving conductor dalam medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Prosedur Bab 16.A: turunkan fluks lalu terapkan analisis bentuk dua puncak asimetris saat magnet dipercepat gravitasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami moving conductor dalam medan diambil kasus yang memuat moving conductor dalam medan, lalu moving conductor dalam medan dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data moving conductor dalam medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga moving conductor dalam medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Magnet yang dijatuhkan vertikal melewati kumparan menghasilkan pulsa positif lebih landai saat masuk dan pulsa negatif lebih tinggi serta lebih sempit saat keluar karena kecepatan meningkat akibat gravitasi. Latihan: Bagaimana perbandingan luas di bawah kedua pulsa tegangan tersebut? Jawaban: Sama besar dan berlawanan tanda, karena total perubahan fluks saat masuk dan keluar identik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami moving conductor dalam medan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 16.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, moving conductor dalam medan meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami moving conductor dalam medan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami moving conductor dalam medan dengan pakem metode bayangan: muatan cermin pada konduktor ter-ground; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar moving conductor dalam medan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami moving conductor dalam medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil moving conductor dalam medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami moving conductor dalam medan</li>
-    <li>Pokok hubungan dasar moving conductor dalam medan pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah moving conductor dalam medan, dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — moving conductor dalam medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami moving conductor dalam medan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks moving conductor dalam medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada moving conductor dalam medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami moving conductor dalam medan yang memuat moving conductor dalam medan: diketahui dan ditanyakan ditulis lebih dulu, pakem gauge Lorenz memisahkan persamaan gelombang potensial diterapkan pada moving conductor dalam medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada moving conductor dalam medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada moving conductor dalam medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami moving conductor dalam medan. Ruang subbab sebelumnya ("Pengertian moving conductor dalam medan dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme moving conductor dalam medan langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian moving conductor dalam medan dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme moving conductor dalam medan langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rumus Larmor bagi radiasi muatan yang dipercepat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 16.A, pengamatan pulsa tegangan magnet jatuh melalui kumparan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada moving conductor dalam medan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada pengamatan pulsa tegangan magnet jatuh melalui kumparan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme moving conductor dalam medan langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Verifikasi Linearitas emf terhadap Frekuensi pada Generator Mini</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 16.B: regresi linear emf_max vs omega dengan kemiringan N B A.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami moving conductor dalam medan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai moving conductor dalam medan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan hukum verifikasi linearitas emf terhadap frekuensi pada generator mini sepanjang bab desain eksperimen dan verifikasi hukum faraday di laboratorium.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme moving conductor dalam medan langkah demi langkah dalam perbandingan pendekatan dalam memahami moving conductor dalam medan</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Fokus Bab 16.B: regresi linear emf_max vs omega dengan kemiringan N B A beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah moving conductor dalam medan, dibaca persis dalam pakem cabang Elektromagnetisme: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Unsur istilah yang menyusunnya (moving conductor dalam medan) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami moving conductor dalam medan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di verifikasi linearitas emf terhadap frekuensi pada generator mini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks moving conductor dalam medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada moving conductor dalam medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur kerja Bab 16.B: pilih normal permukaan pada regresi linear emf_max vs omega dengan kemiringan N B A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami moving conductor dalam medan yang memuat moving conductor dalam medan: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada moving conductor dalam medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada moving conductor dalam medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada moving conductor dalam medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pengukuran pada f = 10, 20, 30, 40 Hz memberi V_max = 1,2, 2,4, 3,7, 4,8 V; gradien garis lurus memberikan estimasi langsung medan magnet stator B. Latihan: Apa sumber penyimpangan non-linear pada kecepatan putar sangat tinggi? Jawaban: Reaktansi induktif kumparan dan hambatan gesek sikat komutator.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami moving conductor dalam medan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar moving conductor dalam medan") dan subbab berikutnya ("Pertanyaan terbuka terkait moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 16.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 16.B, verifikasi linearitas emf terhadap frekuensi pada generator mini).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada moving conductor dalam medan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di verifikasi linearitas emf terhadap frekuensi pada generator mini.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait moving conductor dalam medan</h3></summary>
-
+  <summary><h3>C. Uji Ketergantungan Sudut Menggunakan Kumparan Pencari Putar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 16.C: pencocokan kurva kosinus terhadap teori fluks.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami moving conductor dalam medan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai moving conductor dalam medan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan uji ketergantungan sudut menggunakan kumparan pencari putar dalam topik desain eksperimen dan verifikasi hukum faraday di laboratorium.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait moving conductor dalam medan dalam perbandingan pendekatan dalam memahami moving conductor dalam medan</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 16.C mencakup pencocokan kurva kosinus terhadap teori fluks dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah moving conductor dalam medan, dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Pembaca dikenalkan pada kosakata pokoknya — moving conductor dalam medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami moving conductor dalam medan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur uji ketergantungan sudut menggunakan kumparan pencari putar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks moving conductor dalam medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada moving conductor dalam medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Skema Bab 16.C: gabungkan hukum Ohm bersama pencocokan kurva kosinus terhadap teori fluks.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami moving conductor dalam medan yang memuat moving conductor dalam medan: diketahui dan ditanyakan ditulis lebih dulu, pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat diterapkan pada moving conductor dalam medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada moving conductor dalam medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada moving conductor dalam medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Kumparan uji kecil diputar dalam medan homogen 0,05 T; amplitudo GGL maksimum muncul saat sumbu kumparan sejajar garis medan pada titik lewat nol dan maksimum tegangan saat tegak lurus. Latihan: Mengapa pengukuran dengan AC frekuensi tinggi lebih mudah dibaca daripada menarik magnet dengan tangan? Jawaban: Karena sinyalnya periodik dan stabil untuk diamati di osiloskop.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami moving conductor dalam medan. Ruang subbab sebelumnya ("Mekanisme moving conductor dalam medan langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 16.C mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme moving conductor dalam medan langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem fotolistrik Einstein E=hf dan pergeseran Compton dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan moving conductor dalam medan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami moving conductor dalam medan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil moving conductor dalam medan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan moving conductor dalam medan dalam perbandingan pendekatan dalam memahami moving conductor dalam medan</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: moving conductor dalam medan dipahami mengikuti pakem cabang Elektromagnetisme — rumus Larmor bagi radiasi muatan yang dipercepat. Pembaca dikenalkan pada kosakata pokoknya — moving conductor dalam medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami moving conductor dalam medan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada moving conductor dalam medan bertumpu pada pakem cabang ini: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal moving conductor dalam medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami moving conductor dalam medan diambil kasus yang memuat moving conductor dalam medan, lalu moving conductor dalam medan dikerjakan mengikuti pakem fotolistrik Einstein E=hf dan pergeseran Compton sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data moving conductor dalam medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga moving conductor dalam medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami moving conductor dalam medan. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait moving conductor dalam medan") dan subbab berikutnya ("Sintesis sementara mengenai moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai moving conductor dalam medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami moving conductor dalam medan dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 16.C, uji ketergantungan sudut menggunakan kumparan pencari putar).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada moving conductor dalam medan, kekeliruan khas pembaca adalah tertukar antara moving conductor dalam medan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada uji ketergantungan sudut menggunakan kumparan pencari putar.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai moving conductor dalam medan</h3></summary>
-
+  <summary><h3>D. Pengukuran Efisiensi Transformator Mini di Meja Lab</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 16.D: pengukuran serentak tegangan, arus, dan faktor daya beban resistif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan moving conductor dalam medan secara tepat dalam rangkaian perbandingan pendekatan dalam memahami moving conductor dalam medan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai moving conductor dalam medan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis mekanisme pengukuran efisiensi transformator mini di meja lab untuk bahasan desain eksperimen dan verifikasi hukum faraday di laboratorium.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai moving conductor dalam medan dalam perbandingan pendekatan dalam memahami moving conductor dalam medan</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Rincian Bab 16.D mengulas pengukuran serentak tegangan, arus, dan faktor daya beban resistif serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah moving conductor dalam medan, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — moving conductor dalam medan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami moving conductor dalam medan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi pengukuran efisiensi transformator mini di meja lab.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks moving conductor dalam medan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada moving conductor dalam medan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah Bab 16.D: uji satuan volt sebelum memakai pengukuran serentak tegangan, arus, dan faktor daya beban resistif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami moving conductor dalam medan yang memuat moving conductor dalam medan: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada moving conductor dalam medan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada moving conductor dalam medan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada moving conductor dalam medan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan beban resistor murni 50 ohm pada sisi sekunder 12 V (P_out = 2,88 W) dan daya input terukur 3,30 W, efisiensi trafo lab mencapai 87,3%. Latihan: Mengapa menggunakan resistor murni mempermudah perhitungan daya tanpa wattmeter? Jawaban: Karena arus dan tegangan sefase (cos phi = 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami moving conductor dalam medan. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan moving conductor dalam medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 16.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan moving conductor dalam medan" sebagai bekal masuk; tanpa bekal itu, moving conductor dalam medan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami moving conductor dalam medan untuk dipakai pada bab berikutnya, "Bukti dan data mengenai transformator pengantar". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 16.D, pengukuran efisiensi transformator mini di meja lab).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung pengukuran efisiensi transformator mini di meja lab.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Keselamatan Listrik Saat Bekerja dengan Tegangan Induksi Kejut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 16.E: prosedur pelepasan muatan dan proteksi saklar kumparan besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merumuskan prinsip keselamatan listrik saat bekerja dengan tegangan induksi kejut pada lingkup desain eksperimen dan verifikasi hukum faraday di laboratorium.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uraian Bab 16.E menyoroti prosedur pelepasan muatan dan proteksi saklar kumparan besar dan kasus batas.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk keselamatan listrik saat bekerja dengan tegangan induksi kejut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tahap hitung Bab 16.E: evaluasi prosedur pelepasan muatan dan proteksi saklar kumparan besar, cek tanda negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memutus arus 2 A secara mendadak pada kumparan berinti besi besar dapat memicu tegangan kejut ratusan hingga ribuan volt yang membahayakan alat ukur dan operator. Latihan: Langkah aman standar sebelum melepas kabel kumparan berarus DC? Jawaban: Turunkan tegangan catu daya perlahan hingga nol terlebih dahulu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 16.E.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sadiku (2018), Bab 9.2; Purcell dan Morin (2013), Bab 7.2 (Bab 16.E, keselamatan listrik saat bekerja dengan tegangan induksi kejut).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan sudut antara vektor gerak dan medan di keselamatan listrik saat bekerja dengan tegangan induksi kejut.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Bukti dan data mengenai transformator pengantar</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian transformator pengantar dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar transformator pengantar; Mekanisme transformator pengantar langkah demi langkah; Batas keabsahan dan kegagalan model transformator pengantar. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai transformator pengantar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Aplikasi Modern: Dinamo, Mikrofon Dinamis, dan Pengisian Nirkabel</h2></summary>
+<p><strong>Catatan:</strong> Menunjukkan penerapan langsung hukum Faraday pada teknologi konsumen dan transportasi.</p>
   <details>
-  <summary><h3>A. Pengertian transformator pengantar dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Dinamo Sepeda dan Generator Darurat Tangan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 17.A: penyesuaian fluks magnet terhadap kecepatan kayuh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian bukti dan data mengenai transformator pengantar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformator pengantar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menganalisis mekanisme dinamo sepeda dan generator darurat tangan untuk bahasan aplikasi modern: dinamo, mikrofon dinamis, dan pengisian nirkabel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian transformator pengantar dalam bukti dan data mengenai transformator pengantar</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: resonansi RLC saat XL=XC; f=1/(2 pi akar LC); kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Rincian Bab 17.A mengulas penyesuaian fluks magnet terhadap kecepatan kayuh serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti transformator pengantar sebagaimana dirumuskan pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — transformator pengantar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai transformator pengantar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi dinamo sepeda dan generator darurat tangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur transformator pengantar diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi transformator pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah Bab 17.A: uji satuan volt sebelum memakai penyesuaian fluks magnet terhadap kecepatan kayuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformator pengantar dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada transformator pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data transformator pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang transformator pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dinamo hub sepeda menggunakan rotor magnet permanen 28 kutub sehingga pada kecepatan rendah 15 km/jam sudah menghasilkan tegangan cukup untuk menyalakan lampu LED 6 V, 3 W. Latihan: Mengapa lampu sepeda lama meredup saat sepeda berhenti di lampu merah? Jawaban: Karena kecepatan rotasi nol sehingga dPhi_B/dt = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai transformator pengantar. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 17.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, transformator pengantar meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai transformator pengantar. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformator pengantar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar transformator pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian bukti dan data mengenai transformator pengantar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformator pengantar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam bukti dan data mengenai transformator pengantar</li>
-    <li>Pokok hubungan dasar transformator pengantar pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti transformator pengantar sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Istilah penyusunnya — transformator pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai transformator pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur transformator pengantar diringkas oleh pakem cabang berikut: gauge Lorenz memisahkan persamaan gelombang potensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi transformator pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformator pengantar dari awal sampai akhir: rumusan soal, penerapan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama pada transformator pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data transformator pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang transformator pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai transformator pengantar. Ruang subbab sebelumnya ("Pengertian transformator pengantar dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme transformator pengantar langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian transformator pengantar dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme transformator pengantar langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformator pengantar sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 17.A, dinamo sepeda dan generator darurat tangan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada transformator pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai transformator pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem gauge Lorenz memisahkan persamaan gelombang potensial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di dinamo sepeda dan generator darurat tangan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme transformator pengantar langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Pengisian Daya Nirkabel (Inductive Charging)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 17.B: prinsip trafo terpisah udara dengan koil datar tipis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian bukti dan data mengenai transformator pengantar. Pada akhir subbab, pembaca sanggup membedakan transformator pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai transformator pengantar.</p>
-
+  <p>Merumuskan prinsip pengisian daya nirkabel (inductive charging) pada lingkup aplikasi modern: dinamo, mikrofon dinamis, dan pengisian nirkabel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme transformator pengantar langkah demi langkah dalam bukti dan data mengenai transformator pengantar</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Uraian Bab 17.B menyoroti prinsip trafo terpisah udara dengan koil datar tipis dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti transformator pengantar sebagaimana dirumuskan pakem cabang Elektromagnetisme: rumus Larmor bagi radiasi muatan yang dipercepat. Istilah penyusunnya — transformator pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai transformator pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk pengisian daya nirkabel (inductive charging).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur transformator pengantar diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi transformator pengantar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 17.B: evaluasi prinsip trafo terpisah udara dengan koil datar tipis, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformator pengantar dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada transformator pengantar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data transformator pengantar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang transformator pengantar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada charger ponsel standar Qi, kumparan pemancar di alas dan penerima di ponsel terpisah sekitar 3 mm; sinyal AC ~120 kHz mentransfer daya 5 W hingga 15 W melintasi celah udara. Latihan: Mengapa pengisian nirkabel tidak bekerja menembus casing logam tebal? Jawaban: Karena logam memicu arus eddy besar yang menyaring fluks dan memanaskan casing.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai transformator pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar transformator pengantar") dan subbab berikutnya ("Batas keabsahan dan kegagalan model transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 17.B.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar transformator pengantar" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformator pengantar sebagai bahan mentahnya.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 17.B, pengisian daya nirkabel (inductive charging)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada transformator pengantar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai transformator pengantar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada pengisian daya nirkabel (inductive charging).</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model transformator pengantar</h3></summary>
-
+  <summary><h3>C. Mikrofon Dinamis dan Pembaca Kartu Magnetik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 17.C: konversi getaran mekanik atau pita magnet menjadi sinyal tegangan mikrovolt.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian bukti dan data mengenai transformator pengantar. Pada akhir subbab, pembaca sanggup membedakan transformator pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai transformator pengantar.</p>
-
+  <p>Menguji prediksi mikrofon dinamis dan pembaca kartu magnetik di dalam kajian aplikasi modern: dinamo, mikrofon dinamis, dan pengisian nirkabel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai transformator pengantar</li>
-    <li>Pokok kegagalan model transformator pengantar pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Isi utama Bab 17.C ialah konversi getaran mekanik atau pita magnet menjadi sinyal tegangan mikrovolt dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transformator pengantar, dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (transformator pengantar) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai transformator pengantar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun mikrofon dinamis dan pembaca kartu magnetik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformator pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformator pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Prosedur Bab 17.C: turunkan fluks lalu terapkan konversi getaran mekanik atau pita magnet menjadi sinyal tegangan mikrovolt.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai transformator pengantar yang memuat transformator pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada transformator pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformator pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformator pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada mikrofon dinamis, diafragma menggerakkan kumparan ringan di celah magnet permanen sehingga menghasilkan GGL motional proporsional terhadap kecepatan getaran suara. Latihan: Mengapa kartu magnetik harus digesek dengan kecepatan cukup saat melewati head pembaca? Jawaban: Agar laju perubahan fluks dPhi_B/dt melampaui ambang deteksi rangkaian penguat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai transformator pengantar. Ruang subbab sebelumnya ("Mekanisme transformator pengantar langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 17.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme transformator pengantar langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai transformator pengantar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian bukti dan data mengenai transformator pengantar. Pada akhir subbab, pembaca sanggup membedakan transformator pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai transformator pengantar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai transformator pengantar dalam bukti dan data mengenai transformator pengantar</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah transformator pengantar, dibaca persis dalam pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — transformator pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai transformator pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformator pengantar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformator pengantar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai transformator pengantar yang memuat transformator pengantar: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada transformator pengantar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformator pengantar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformator pengantar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai transformator pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model transformator pengantar") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model transformator pengantar" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam transformator pengantar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 17.C, mikrofon dinamis dan pembaca kartu magnetik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada transformator pengantar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rumus Larmor bagi radiasi muatan yang dipercepat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di mikrofon dinamis dan pembaca kartu magnetik.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam transformator pengantar</h3></summary>
-
+  <summary><h3>D. Pickup Gitar Listrik (Magnetic Pickup)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 17.D: modulasi fluks magnet akibat getaran senar baja feromagnetik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformator pengantar secara tepat dalam rangkaian bukti dan data mengenai transformator pengantar. Pada akhir subbab, pembaca sanggup membedakan transformator pengantar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai transformator pengantar.</p>
-
+  <p>Menerapkan hukum pickup gitar listrik (magnetic pickup) sepanjang bab aplikasi modern: dinamo, mikrofon dinamis, dan pengisian nirkabel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam transformator pengantar dalam bukti dan data mengenai transformator pengantar</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 17.D: modulasi fluks magnet akibat getaran senar baja feromagnetik beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: transformator pengantar dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — transformator pengantar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai transformator pengantar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di pickup gitar listrik (magnetic pickup).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada transformator pengantar bertumpu pada pakem cabang ini: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal transformator pengantar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Alur kerja Bab 17.D: pilih normal permukaan pada modulasi fluks magnet akibat getaran senar baja feromagnetik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai transformator pengantar diambil kasus yang memuat transformator pengantar, lalu transformator pengantar dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformator pengantar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga transformator pengantar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Senar nikel/baja bergetar di atas magnet kecil yang dililit ribuan kawat halus; gangguan garis fluks menghasilkan sinyal AC berfrekuensi nada senar (misalnya 440 Hz untuk nada A4). Latihan: Mengapa pickup magnetik tidak berfungsi pada senar nilon gitar klasik? Jawaban: Karena nilon non-feromagnetik dan tidak memodulasi fluks magnet.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai transformator pengantar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai transformator pengantar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 17.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai transformator pengantar" sebagai bekal masuk; tanpa bekal itu, transformator pengantar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai transformator pengantar untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang generator sederhana". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai transformator pengantar dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 17.D, pickup gitar listrik (magnetic pickup)).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada pickup gitar listrik (magnetic pickup).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kartu Pintar RFID dan NFC Pasif</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 17.E: pemanenan daya induktif dan modulasi beban pada 13,56 MHz.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memecahkan persoalan kartu pintar rfid dan nfc pasif dalam topik aplikasi modern: dinamo, mikrofon dinamis, dan pengisian nirkabel.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pokok bahasan Bab 17.E mencakup pemanenan daya induktif dan modulasi beban pada 13,56 MHz dan arah arus.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah lilitan N serta hambatan R mengatur kartu pintar rfid dan nfc pasif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skema Bab 17.E: gabungkan hukum Ohm bersama pemanenan daya induktif dan modulasi beban pada 13,56 MHz.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kartu e-money tidak memiliki baterai; saat didekatkan ke pembaca, kumparan antena internal menangkap fluks AC 13,56 MHz dan menghasilkan GGL induksi untuk menyalakan cip mikro. Latihan: Mengapa jarak baca NFC dibatasi hanya beberapa sentimeter? Jawaban: Karena kopling fluks medan dekat meluruh sangat cepat terhadap jarak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model ideal Bab 17.E mengabaikan kurva histeresis non-linear.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sadiku (2018), Bab 9.2; Griffiths (2024), Bab 7.2.1 (Bab 17.E, kartu pintar rfid dan nfc pasif).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Sertakan faktor jumlah lilitan N saat menghitung kartu pintar rfid dan nfc pasif.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Sejarah perkembangan pemahaman tentang generator sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian generator sederhana dan kedudukannya dalam bab ini; Mekanisme generator sederhana langkah demi langkah; Bukti, data, dan contoh pendukung generator sederhana; Salah tafsir yang lazim mengenai generator sederhana. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang generator sederhana sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Sintesis, Strategi Soal, dan Jembatan ke Buku 45 dan 46</h2></summary>
+<p><strong>Catatan:</strong> Menutup Buku 44 dengan merangkum persamaan inti serta membuka gerbang ke induktansi dan rangkaian AC.</p>
   <details>
-  <summary><h3>A. Pengertian generator sederhana dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tabel Sintesis Persamaan Induksi Faraday dan Lenz</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 18.A: ringkasan fluks, GGL integral, GGL motional, E_ind, dan trafo.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil generator sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan hukum tabel sintesis persamaan induksi faraday dan lenz sepanjang bab sintesis, strategi soal, dan jembatan ke buku 45 dan 46.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian generator sederhana dalam sejarah perkembangan pemahaman tentang generator sederhana</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; dimensi hitung terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Fokus Bab 18.A: ringkasan fluks, GGL integral, GGL motional, E_ind, dan trafo beserta pemeriksaan hukum Lenz.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah generator sederhana, dibaca persis dalam pakem cabang Elektromagnetisme: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Pembaca dikenalkan pada kosakata pokoknya — generator sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang generator sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kecepatan v (m/s) dan medan B (T) hadir di tabel sintesis persamaan induksi faraday dan lenz.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks generator sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada generator sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Alur kerja Bab 18.A: pilih normal permukaan pada ringkasan fluks, GGL integral, GGL motional, E_ind, dan trafo.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang generator sederhana yang memuat generator sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada generator sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada generator sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada generator sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Ringkasan: Phi_B = int B . dA; emf = -N dPhi_B/dt; emf_motional = int (v x B) . dl; curl E = -dB/dt; V_s/V_p = N_s/N_p. Latihan: Hitung GGL pada loop 10 lilitan ketika dPhi_B/dt = 0,05 Wb/s. Jawaban: 0,50 V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme generator sederhana langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Radiasi antena gelombang cepat berada di luar lingkup Bab 18.A.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, generator sederhana meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Ke depan, hasilnya diteruskan ke "Mekanisme generator sederhana langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme generator sederhana langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok generator sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme generator sederhana langkah demi langkah dalam sejarah perkembangan pemahaman tentang generator sederhana</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generator sederhana dipahami mengikuti pakem cabang Elektromagnetisme — gauge Lorenz memisahkan persamaan gelombang potensial. Unsur istilah yang menyusunnya (generator sederhana) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang generator sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generator sederhana bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generator sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang generator sederhana diambil kasus yang memuat generator sederhana, lalu generator sederhana dikerjakan mengikuti pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generator sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generator sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian generator sederhana dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian generator sederhana dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang generator sederhana dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.2.3-7.2.4; Purcell dan Morin (2013), Bab 7.5-7.8 (Bab 18.A, tabel sintesis persamaan induksi faraday dan lenz).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada generator sederhana, kekeliruan khas pembaca adalah tertukar antara generator sederhana dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Sertakan faktor jumlah lilitan N saat menghitung tabel sintesis persamaan induksi faraday dan lenz.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung generator sederhana</h3></summary>
-
+  <summary><h3>B. Panduan Diagnosis Cepat untuk Soal Campuran Induksi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 18.B: memilah kasus motional, transformator, generator, atau eddy.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai generator sederhana — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memecahkan persoalan panduan diagnosis cepat untuk soal campuran induksi dalam topik sintesis, strategi soal, dan jembatan ke buku 45 dan 46.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang generator sederhana</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung generator sederhana pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: resonansi RLC saat XL=XC; f=1/(2 pi akar LC)</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pokok bahasan Bab 18.B mencakup memilah kasus motional, transformator, generator, atau eddy dan arah arus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generator sederhana dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Pembaca dikenalkan pada kosakata pokoknya — generator sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang generator sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jumlah lilitan N serta hambatan R mengatur panduan diagnosis cepat untuk soal campuran induksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generator sederhana bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generator sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Skema Bab 18.B: gabungkan hukum Ohm bersama memilah kasus motional, transformator, generator, atau eddy.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang generator sederhana diambil kasus yang memuat generator sederhana, lalu generator sederhana dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generator sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generator sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Cek pertama: apakah ada bagian logam bergerak? Cek kedua: apakah sumber B bergantung waktu? Cek ketiga: apakah rangkaian tertutup atau terbuka? Cek keempat: terapkan hukum Lenz untuk arah. Latihan: Pada batang yang bergeser dalam medan yang juga berubah waktu, apa bentuk GGL totalnya? Jawaban: Penjumlahan suku motional dan suku dB/dt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme generator sederhana langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model ideal Bab 18.B mengabaikan kurva histeresis non-linear.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme generator sederhana langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang generator sederhana dengan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai generator sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok generator sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai generator sederhana dalam sejarah perkembangan pemahaman tentang generator sederhana</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generator sederhana dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — generator sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang generator sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generator sederhana bertumpu pada pakem cabang ini: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generator sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang generator sederhana diambil kasus yang memuat generator sederhana, lalu generator sederhana dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generator sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generator sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang generator sederhana. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung generator sederhana") dan subbab berikutnya ("Pertanyaan terbuka terkait generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang generator sederhana dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.2.3-7.2.4; Purcell dan Morin (2013), Bab 7.5-7.8 (Bab 18.B, panduan diagnosis cepat untuk soal campuran induksi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada generator sederhana, kekeliruan khas pembaca adalah tertukar antara generator sederhana dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perhatikan sudut antara vektor gerak dan medan di panduan diagnosis cepat untuk soal campuran induksi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait generator sederhana</h3></summary>
-
+  <summary><h3>C. Uji Kompetensi Terpadu: Loop Berputar di Medan Berubah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 18.C: kombinasi theta(t) = omega t dan B(t) = B_0 + k t.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok generator sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menganalisis mekanisme uji kompetensi terpadu: loop berputar di medan berubah untuk bahasan sintesis, strategi soal, dan jembatan ke buku 45 dan 46.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait generator sederhana dalam sejarah perkembangan pemahaman tentang generator sederhana</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rincian Bab 18.C mengulas kombinasi theta(t) = omega t dan B(t) = B_0 + k t serta aspek daya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: generator sederhana dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — generator sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang generator sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Frekuensi sudut omega (rad/s) dan luas A melandasi uji kompetensi terpadu: loop berputar di medan berubah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada generator sederhana bertumpu pada pakem cabang ini: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal generator sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah Bab 18.C: uji satuan volt sebelum memakai kombinasi theta(t) = omega t dan B(t) = B_0 + k t.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang generator sederhana diambil kasus yang memuat generator sederhana, lalu generator sederhana dikerjakan mengikuti pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data generator sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga generator sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Loop tunggal luas 0,10 m^2 berputar dengan omega = 10 rad/s di medan B(t) = 0,20 + 0,50 t T; dPhi_B/dt = 0,10 [0,50 cos(10t) - (0,20 + 0,50t)(10) sin(10t)]. Pada t = 0, emf = -0,050 V. Latihan: Berapa nilai emf pada saat sudut 90 derajat jika t ~ pi/20 s? Jawaban: Sekitar +0,278 V (dihitung dari suku sinus).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang generator sederhana. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai generator sederhana") dan subbab berikutnya ("Sejarah singkat pemahaman tentang generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup fasor AC penuh (Buku 46) pada Bab 18.C.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang generator sederhana dengan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang generator sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Pada akhir subbab, pembaca sanggup membedakan generator sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang generator sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang generator sederhana dalam sejarah perkembangan pemahaman tentang generator sederhana</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah generator sederhana, dibaca persis dalam pakem cabang Elektromagnetisme: fotolistrik Einstein E=hf dan pergeseran Compton. Pembaca dikenalkan pada kosakata pokoknya — generator sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang generator sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks generator sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada generator sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang generator sederhana yang memuat generator sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB diterapkan pada generator sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada generator sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada generator sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang generator sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait generator sederhana") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam generator sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam generator sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan generator sederhana secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang generator sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok generator sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam generator sederhana dalam sejarah perkembangan pemahaman tentang generator sederhana</li>
-    <li>Kerangka: gauge Lorenz memisahkan persamaan gelombang potensial; dimensi hitung terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti generator sederhana sebagaimana dirumuskan pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — generator sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang generator sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur generator sederhana diringkas oleh pakem cabang berikut: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi generator sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus generator sederhana dari awal sampai akhir: rumusan soal, penerapan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan pada generator sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data generator sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang generator sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang generator sederhana. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang generator sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang generator sederhana" sebagai bekal masuk; tanpa bekal itu, generator sederhana kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang generator sederhana untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi (dynamo, wireless charging)". Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil generator sederhana sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Pertanyaan terbuka seputar aplikasi (dynamo, wireless charging)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging); Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi (dynamo, wireless charging); Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (dynamo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok hubungan dasar aplikasi (dynamo pada subbab ini</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (dynamo, wireless charging) dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (aplikasi (dynamo; wireless charging)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (dynamo, wireless charging) bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (dynamo, wireless charging) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) diambil kasus yang memuat aplikasi (dynamo, lalu aplikasi (dynamo, wireless charging) dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (dynamo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (dynamo, wireless charging) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Ruang subbab berikutnya ("Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (dynamo, wireless charging) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Griffiths (2024), Bab 7.2.3-7.2.4; Purcell dan Morin (2013), Bab 7.5-7.8 (Bab 18.C, uji kompetensi terpadu: loop berputar di medan berubah).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (dynamo, wireless charging), kekeliruan khas pembaca adalah tertukar antara aplikasi (dynamo dan wireless charging), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Bedakan keberadaan GGL dari aliran arus tertutup pada uji kompetensi terpadu: loop berputar di medan berubah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata</h3></summary>
-
+  <summary><h3>D. Dari Fluks Induksi Menuju Induktansi Diri L dan Bersama M</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 18.D: jembatan konseptual bahwa I sendiri menghasilkan fluks penentangnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Pada akhir subbab, pembaca sanggup membedakan aplikasi (dynamo dari wireless charging) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging).</p>
-
+  <p>Merumuskan prinsip dari fluks induksi menuju induktansi diri l dan bersama m pada lingkup sintesis, strategi soal, dan jembatan ke buku 45 dan 46.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (dynamo dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: metode bayangan: muatan cermin pada konduktor ter-ground; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uraian Bab 18.D menyoroti jembatan konseptual bahwa I sendiri menghasilkan fluks penentangnya dan kasus batas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (dynamo, wireless charging), dibaca persis dalam pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (aplikasi (dynamo; wireless charging)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Medan E_ind (V/m) dan laju dB/dt membentuk dari fluks induksi menuju induktansi diri l dan bersama m.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (dynamo, wireless charging).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (dynamo, wireless charging), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tahap hitung Bab 18.D: evaluasi jembatan konseptual bahwa I sendiri menghasilkan fluks penentangnya, cek tanda negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) yang memuat aplikasi (dynamo: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada aplikasi (dynamo, wireless charging) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (dynamo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (dynamo, wireless charging), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Hukum Faraday tidak hanya berlaku untuk medan luar, tetapi juga untuk medan yang dihasilkan arus kumparan itu sendiri: Phi_B = L I memberi emf = -L dI/dt. Latihan: Buku mana yang membahas penurunan L, M, dan rangkaian RL/LC secara penuh? Jawaban: Buku 45 (Induktansi dan Medan Energi).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis induktansi diri lengkap berada di Buku 45, bukan Bab 18.D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Griffiths (2024), Bab 7.2.3-7.2.4; Purcell dan Morin (2013), Bab 7.5-7.8 (Bab 18.D, dari fluks induksi menuju induktansi diri l dan bersama m).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (dynamo, wireless charging) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jangan menyamakan fluks besar dengan laju perubahan besar di dari fluks induksi menuju induktansi diri l dan bersama m.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (dynamo, wireless charging)</h3></summary>
-
+  <summary><h3>E. Peta Kesinambungan ke Rangkaian AC dan Persamaan Maxwell</h3></summary>
+  <p><strong>Catatan:</strong> Fokus Bab 18.E: penutup cabang Magnetostatika dan Induksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (dynamo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menguji prediksi peta kesinambungan ke rangkaian ac dan persamaan maxwell di dalam kajian sintesis, strategi soal, dan jembatan ke buku 45 dan 46.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (dynamo dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Isi utama Bab 18.E ialah penutup cabang Magnetostatika dan Induksi dengan contoh terhitung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (dynamo, wireless charging) sebagaimana dirumuskan pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Unsur istilah yang menyusunnya (aplikasi (dynamo; wireless charging)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fluks Phi_B (Wb) dan GGL emf (V) menyusun peta kesinambungan ke rangkaian ac dan persamaan maxwell.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (dynamo, wireless charging) diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (dynamo, wireless charging) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Prosedur Bab 18.E: turunkan fluks lalu terapkan penutup cabang Magnetostatika dan Induksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (dynamo dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada aplikasi (dynamo, wireless charging), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (dynamo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (dynamo, wireless charging) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dengan memahami GGL sinusoidal Bab 10 dan transformator Bab 11, pembaca telah siap memasuki analisis fasor dan impedansi AC di Buku 46 serta sintesis Maxwell penuh. Latihan: Sebutkan dua sifat pokok medan listrik induksi yang membedakannya dari elektrostatika. Jawaban: Bersifat non-konservatif (curl E != 0) dan garis medannya membentuk loop tertutup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada pendekatan kuasi-statik frekuensi rendah di Bab 18.E.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (dynamo, wireless charging) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (dynamo, wireless charging) sebagai bahan mentahnya.</p>
-
+  <p>Griffiths (2024), Bab 7.2.3-7.2.4; Purcell dan Morin (2013), Bab 7.5-7.8 (Bab 18.E, peta kesinambungan ke rangkaian ac dan persamaan maxwell).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (dynamo, wireless charging) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Pastikan arah medan induksi melawan perubahan fluks pada peta kesinambungan ke rangkaian ac dan persamaan maxwell.</p>
   </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Pada akhir subbab, pembaca sanggup membedakan aplikasi (dynamo dari wireless charging) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (dynamo dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (dynamo, wireless charging) sebagaimana dirumuskan pakem cabang Elektromagnetisme: gauge Lorenz memisahkan persamaan gelombang potensial. Istilah penyusunnya — aplikasi (dynamo; wireless charging) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (dynamo, wireless charging) diringkas oleh pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (dynamo, wireless charging) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (dynamo dari awal sampai akhir: rumusan soal, penerapan pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi pada aplikasi (dynamo, wireless charging), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (dynamo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (dynamo, wireless charging) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (dynamo, wireless charging)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (dynamo, wireless charging)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem metode bayangan: muatan cermin pada konduktor ter-ground; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (dynamo, wireless charging) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (dynamo, wireless charging) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (dynamo, wireless charging)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (dynamo, wireless charging) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Pada akhir subbab, pembaca sanggup membedakan aplikasi (dynamo dari wireless charging) dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (dynamo dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging)</li>
-    <li>Pokok wireless charging) pada subbab ini</li>
-    <li>Kerangka: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; dimensi hitung terkait: metode bayangan: muatan cermin pada konduktor ter-ground</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (dynamo, wireless charging), dibaca persis dalam pakem cabang Elektromagnetisme: metode bayangan: muatan cermin pada konduktor ter-ground. Unsur istilah yang menyusunnya (aplikasi (dynamo; wireless charging)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (dynamo, wireless charging).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (dynamo, wireless charging), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) yang memuat aplikasi (dynamo: diketahui dan ditanyakan ditulis lebih dulu, pakem rumus Larmor bagi radiasi muatan yang dipercepat diterapkan pada aplikasi (dynamo, wireless charging) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (dynamo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (dynamo, wireless charging), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi (dynamo, wireless charging). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (dynamo, wireless charging)" sebagai bekal masuk; tanpa bekal itu, aplikasi (dynamo, wireless charging) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi (dynamo, wireless charging) untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang EMF induksi". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Salah tafsir yang lazim tentang EMF induksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian EMF induksi dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar EMF induksi; Penerapan EMF induksi pada kasus nyata; Batas keabsahan dan kegagalan model EMF induksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang EMF induksi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian EMF induksi dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian salah tafsir yang lazim tentang EMF induksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EMF induksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EMF induksi dalam salah tafsir yang lazim tentang EMF induksi</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EMF induksi, dibaca persis dalam pakem cabang Elektromagnetisme: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Unsur istilah yang menyusunnya (EMF induksi) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang EMF induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EMF induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EMF induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang EMF induksi yang memuat EMF induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell diterapkan pada EMF induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EMF induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EMF induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang EMF induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EMF induksi meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang EMF induksi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar EMF induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian salah tafsir yang lazim tentang EMF induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EMF induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang EMF induksi</li>
-    <li>Pokok hubungan dasar EMF induksi pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EMF induksi dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EMF induksi bertumpu pada pakem cabang ini: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EMF induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang EMF induksi diambil kasus yang memuat EMF induksi, lalu EMF induksi dikerjakan mengikuti pakem rumus Larmor bagi radiasi muatan yang dipercepat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EMF induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EMF induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang EMF induksi. Ruang subbab sebelumnya ("Pengertian EMF induksi dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan EMF induksi pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EMF induksi dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan EMF induksi pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang EMF induksi dengan pakem fotolistrik Einstein E=hf dan pergeseran Compton; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada EMF induksi, kekeliruan khas pembaca adalah tertukar antara EMF induksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan EMF induksi pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian salah tafsir yang lazim tentang EMF induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EMF induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EMF induksi pada kasus nyata dalam salah tafsir yang lazim tentang EMF induksi</li>
-    <li>Kerangka: rumus Larmor bagi radiasi muatan yang dipercepat; kerangka kerja terkait: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Unsur istilah yang menyusunnya (EMF induksi) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang EMF induksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang EMF induksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar EMF induksi") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada EMF induksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang EMF induksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model EMF induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian salah tafsir yang lazim tentang EMF induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EMF induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang EMF induksi</li>
-    <li>Pokok kegagalan model EMF induksi pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EMF induksi sebagaimana dirumuskan pakem cabang Elektromagnetisme: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EMF induksi diringkas oleh pakem cabang berikut: rumus Larmor bagi radiasi muatan yang dipercepat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EMF induksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EMF induksi dari awal sampai akhir: rumusan soal, penerapan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell pada EMF induksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EMF induksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EMF induksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang EMF induksi. Ruang subbab sebelumnya ("Penerapan EMF induksi pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EMF induksi pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EMF induksi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang EMF induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian salah tafsir yang lazim tentang EMF induksi. Pada akhir subbab, pembaca sanggup membedakan EMF induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang EMF induksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang EMF induksi dalam salah tafsir yang lazim tentang EMF induksi</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EMF induksi, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — EMF induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang EMF induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EMF induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EMF induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang EMF induksi yang memuat EMF induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada EMF induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EMF induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EMF induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang EMF induksi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EMF induksi") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan EMF induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian salah tafsir yang lazim tentang EMF induksi. Pada akhir subbab, pembaca sanggup membedakan EMF induksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang EMF induksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan EMF induksi dalam salah tafsir yang lazim tentang EMF induksi</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EMF induksi, dibaca persis dalam pakem cabang Elektromagnetisme: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Pembaca dikenalkan pada kosakata pokoknya — EMF induksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang EMF induksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EMF induksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EMF induksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang EMF induksi yang memuat EMF induksi: diketahui dan ditanyakan ditulis lebih dulu, pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan diterapkan pada EMF induksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EMF induksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EMF induksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang EMF induksi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang EMF induksi") dan subbab berikutnya ("Sintesis sementara mengenai EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EMF induksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EMF induksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai EMF induksi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EMF induksi secara tepat dalam rangkaian salah tafsir yang lazim tentang EMF induksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EMF induksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EMF induksi dalam salah tafsir yang lazim tentang EMF induksi</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EMF induksi dipahami mengikuti pakem cabang Elektromagnetisme — metode bayangan: muatan cermin pada konduktor ter-ground. Istilah penyusunnya — EMF induksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang EMF induksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EMF induksi bertumpu pada pakem cabang ini: rumus Larmor bagi radiasi muatan yang dipercepat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EMF induksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang EMF induksi diambil kasus yang memuat EMF induksi, lalu EMF induksi dikerjakan mengikuti pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EMF induksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EMF induksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang EMF induksi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan EMF induksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan EMF induksi" sebagai bekal masuk; tanpa bekal itu, EMF induksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang EMF induksi untuk dipakai pada bab berikutnya, "Bukti dan data mengenai eddy currents". Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang EMF induksi dengan pakem empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Bukti dan data mengenai eddy currents</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian eddy currents dan kedudukannya dalam bab ini; Mekanisme eddy currents langkah demi langkah; Bukti, data, dan contoh pendukung eddy currents; Pertanyaan terbuka terkait eddy currents. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai eddy currents sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian eddy currents dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian bukti dan data mengenai eddy currents. Pada akhir subbab, pembaca sanggup membedakan eddy currents dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai eddy currents.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian eddy currents dalam bukti dan data mengenai eddy currents</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB; kerangka kerja terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eddy currents sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — eddy currents — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai eddy currents. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eddy currents diringkas oleh pakem cabang berikut: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eddy currents pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eddy currents dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada eddy currents, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eddy currents yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eddy currents dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai eddy currents dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme eddy currents langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, eddy currents meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai eddy currents. Ke depan, hasilnya diteruskan ke "Mekanisme eddy currents langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rumus Larmor bagi radiasi muatan yang dipercepat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eddy currents sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme eddy currents langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian bukti dan data mengenai eddy currents. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eddy currents dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme eddy currents langkah demi langkah dalam bukti dan data mengenai eddy currents</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eddy currents dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (eddy currents) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eddy currents umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eddy currents bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eddy currents dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai eddy currents diambil kasus yang memuat eddy currents, lalu eddy currents dikerjakan mengikuti pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eddy currents dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eddy currents harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai eddy currents. Ruang subbab sebelumnya ("Pengertian eddy currents dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian eddy currents dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai eddy currents dengan pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada eddy currents, kekeliruan khas pembaca adalah tertukar antara eddy currents dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung eddy currents</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian bukti dan data mengenai eddy currents. Pada akhir subbab, pembaca sanggup membedakan eddy currents dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai eddy currents.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai eddy currents</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung eddy currents pada subbab ini</li>
-    <li>Kerangka: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dimensi hitung terkait: fotolistrik Einstein E=hf dan pergeseran Compton</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: eddy currents dipahami mengikuti pakem cabang Elektromagnetisme — rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (eddy currents) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eddy currents umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada eddy currents bertumpu pada pakem cabang ini: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal eddy currents dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai eddy currents diambil kasus yang memuat eddy currents, lalu eddy currents dikerjakan mengikuti pakem gauge Lorenz memisahkan persamaan gelombang potensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data eddy currents dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga eddy currents harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai eddy currents. Ruang subbab sebelumnya ("Mekanisme eddy currents langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme eddy currents langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai eddy currents dengan pakem rumus Larmor bagi radiasi muatan yang dipercepat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait eddy currents</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian bukti dan data mengenai eddy currents. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok eddy currents tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait eddy currents dalam bukti dan data mengenai eddy currents</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eddy currents, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (eddy currents) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eddy currents umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eddy currents.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eddy currents, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai eddy currents yang memuat eddy currents: diketahui dan ditanyakan ditulis lebih dulu, pakem fotolistrik Einstein E=hf dan pergeseran Compton diterapkan pada eddy currents baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eddy currents diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eddy currents, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai eddy currents dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung eddy currents") dan subbab berikutnya ("Sejarah singkat pemahaman tentang eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung eddy currents" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang eddy currents</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian bukti dan data mengenai eddy currents. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eddy currents dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang eddy currents dalam bukti dan data mengenai eddy currents</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dimensi hitung terkait: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eddy currents, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — eddy currents — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai eddy currents. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eddy currents.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eddy currents, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai eddy currents yang memuat eddy currents: diketahui dan ditanyakan ditulis lebih dulu, pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC) diterapkan pada eddy currents baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eddy currents diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eddy currents, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai eddy currents. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait eddy currents") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait eddy currents" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam eddy currents</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian bukti dan data mengenai eddy currents. Pada akhir subbab, pembaca sanggup membedakan eddy currents dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai eddy currents.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam eddy currents dalam bukti dan data mengenai eddy currents</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; dimensi hitung terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti eddy currents sebagaimana dirumuskan pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Istilah penyusunnya — eddy currents — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai eddy currents. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur eddy currents diringkas oleh pakem cabang berikut: fotolistrik Einstein E=hf dan pergeseran Compton. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi eddy currents pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus eddy currents dari awal sampai akhir: rumusan soal, penerapan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm pada eddy currents, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data eddy currents yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang eddy currents dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai eddy currents. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang eddy currents") dan subbab berikutnya ("Sintesis sementara mengenai eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang eddy currents" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai eddy currents", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil eddy currents sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai eddy currents</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan eddy currents secara tepat dalam rangkaian bukti dan data mengenai eddy currents. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil eddy currents dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai eddy currents dalam bukti dan data mengenai eddy currents</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: rumus Larmor bagi radiasi muatan yang dipercepat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah eddy currents, dibaca persis dalam pakem cabang Elektromagnetisme: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat. Unsur istilah yang menyusunnya (eddy currents) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai eddy currents umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks eddy currents.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada eddy currents, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai eddy currents yang memuat eddy currents: diketahui dan ditanyakan ditulis lebih dulu, pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi diterapkan pada eddy currents baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada eddy currents diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada eddy currents, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai eddy currents. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam eddy currents") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam eddy currents" sebagai bekal masuk; tanpa bekal itu, eddy currents kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai eddy currents untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan". Pada peta cabang Elektromagnetisme, pokok ini bertumpu pada pakem gauge Lorenz memisahkan persamaan gelombang potensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 22: Sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Induksi Faraday dan Hukum Lenz: Listrik dari Gerakan" (Bidang Fisika, cabang Elektromagnetisme, kelompok Magnetostatika dan Induksi). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: fotolistrik Einstein E=hf dan pergeseran Compton; kerangka kerja terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: fotolistrik Einstein E=hf dan pergeseran Compton. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dengan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; kerangka kerja terkait: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem fotolistrik Einstein E=hf dan pergeseran Compton; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; kerangka kerja terkait: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: dielektrik menaikkan kapasitansi kappa kali; kuat tembus kV/mm; dimensi hitung terkait: gauge Lorenz memisahkan persamaan gelombang potensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: resonansi RLC saat XL=XC; f=1/(2 pi akar LC). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem metode bayangan: muatan cermin pada konduktor ter-ground pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem resonansi RLC saat XL=XC; f=1/(2 pi akar LC), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; dimensi hitung terkait: gaya Lorentz F=q(E+v x B); lintasan melingkar R=mv/qB</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Elektromagnetisme — empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: frekuensi plasma hanya fungsi rapat elektron; EM di bawahnya dipantulkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem dipol setengah gelombang: impedansi ±73 ohm, gain 2,15 dBi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektromagnetisme, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dengan pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama; kerangka kerja terkait: rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Elektromagnetisme: empat persamaan Maxwell: Gauss, Gauss-magnet, Faraday, Ampere-Maxwell. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem rumus Larmor bagi radiasi muatan yang dipercepat pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Magnetostatika dan Induksi. Kedudukan subbab ini pada cabang Elektromagnetisme ditopang oleh pakem rugi inti = luas loop B-H ditambah arus eddy sebanding f kuadrat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: induksi Faraday dan Hukum Lenz: Listrik dari Gerakan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rasio lilitan trafo Vs/Vp=Ns/Np pada fluks bersama, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
