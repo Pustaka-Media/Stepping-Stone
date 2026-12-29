@@ -2,5011 +2,3631 @@
 
 <h2>Daftar Bab Buku 04</h2>
 
-<p><strong>Batas Cakupan:</strong> Operator L² dan Lz; bilangan l dan m; spin s; ms; matriks Pauli; nilai L² = l(l+1)hbar². TIDAK membahas gerak spin dalam medan magnet (dibahas di Buku 07 (Fisika Atom, Molekul, dan Optik)) dan tidak membahas TQM (milik cabang Fisika Kuantum)</p>
+<p><strong>Batas Cakupan:</strong> Operator L² dan Lz; bilangan l dan m; spin s; ms; matriks Pauli; nilai L² = l(l+1)hbar². TIDAK membahas gerak spin dalam medan magnet (dibahas di Buku 07 (Fisika Atom, Molekul, dan Optik)) dan tidak membahas TQM (milik cabang Fisika Kuantum).</p>
+
+<p><strong>Rujukan Primer Otoritatif:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> NIST CODATA (2024). 2022 CODATA Recommended Values of the Fundamental Physical Constants (NIST SP 961). National Institute of Standards and Technology. URL: https://physics.nist.gov/cuu/pdf/wall_2022.pdf</li>
+  <li><strong>[S2]</strong> Griffiths, D. J., &amp; Schroeter, D. F. (2018). Introduction to Quantum Mechanics (3rd ed.). Cambridge University Press. ISBN 978-1-107-18963-8, DOI 10.1017/9781316995433. URL: https://www.cambridge.org/highereducation/books/introduction-to-quantum-mechanics/990799CA07A83FC5312402AF6860311E</li>
+  <li><strong>[S3]</strong> Sakurai, J. J., &amp; Napolitano, J. (2020). Modern Quantum Mechanics (3rd ed.). Cambridge University Press. ISBN 978-1-108-47322-4, DOI 10.1017/9781108587280. URL: https://www.cambridge.org/highereducation/books/modern-quantum-mechanics/DF43277E8AEDF83CC12EA62887C277DC</li>
+  <li><strong>[S4]</strong> Foot, C. J. (2005). Atomic Physics (Oxford Master Series in Physics, Vol. 7). Oxford University Press. ISBN 978-0-19-850696-6. URL: https://global.oup.com/academic/product/atomic-physics-9780198506966</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</h2></summary>
+<summary><h2>Bab 1: Momentum Sudut Klasik menuju Kuantum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini menjembatani definisi vektor momentum sudut klasik L = r × p menuju operator kuantum melalui substitusi momentum kanonis, sekaligus menegaskan batas cakupan buku terhadap topik medan magnet dan teori kuantum medan penuh.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Definisi klasik momentum sudut dan kekekalan pada potensial sentral</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron.</p>
+  <p>Memahami definisi L = r × p serta mengapa momentum sudut kekal pada potensial sentral V(r) seperti gaya Coulomb dalam atom [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perkalian silang L = r × p dan arah kaidah tangan kanan</li>
+    <li>Torsi τ = r × F = dL/dt bernilai nol untuk gaya sentral</li>
+    <li>Peranan kekekalan L dalam kestabilan orbit planet dan model atom awal</li>
+    <li>Posisi buku dalam kelompok Fisika Atom</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>L = r × p dengan komponen L_x = y p_z − z p_y, L_y = z p_x − x p_z, L_z = x p_y − y p_x [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung determinan 3×3 dari vektor basis (i, j, k), posisi (x, y, z), dan momentum (p_x, p_y, p_z).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Partikel bermassa m = 1,0 kg berada pada r = (2, 0, 0) m dengan p = (0, 3, 0) kg·m/s. Hitung L. Penyelesaian: L_z = x p_y − y p_x = (2)(3) − 0 = 6,0 kg·m²/s; komponen lain nol. Kunci jawaban: L = (0, 0, 6,0) kg·m²/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan mekanika Lagrangian atau Hamiltonian klasik secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Prasyarat langsung bagi kuantisasi operator orbital pada subbab 1B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira momentum sudut hanya ada pada gerak melingkar beraturan, padahal gerak lurus tidak melalui titik asal juga memiliki L ≠ 0.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Konstanta Planck tereduksi sebagai satuan alami momentum sudut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengetahui nilai eksak ħ = h/(2π) menurut CODATA 2022 dan dimensinya yang sama persis dengan momentum sudut [S1].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Definisi ħ = h / (2π) dari konstanta Planck eksak SI 2019</li>
+    <li>Verifikasi kesamaan dimensi [J·s] = [kg·m²·s⁻¹] = [r][p]</li>
+    <li>Skala makroskopis vs skala atomik dalam satuan ħ</li>
+    <li>Kesesuaian nilai CODATA 2022 untuk seluruh perhitungan buku</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ħ = 1,054 571 817... × 10⁻³⁴ J·s = h/(2π) dengan h = 6,626 070 15 × 10⁻³⁴ J·s (eksak) [S1].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bagi setiap nilai momentum sudut klasik dengan ħ untuk mengetahui apakah sistem berada di ranah klasik atau kuantum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah roda kecil memiliki L = 1,0546 × 10⁻⁴ J·s. Berapakah momentum sudut tersebut dalam satuan ħ? Penyelesaian: L/ħ = (1,0546 × 10⁻⁴) / (1,0546 × 10⁻³⁴) = 1,0 × 10³⁰ ħ. Kunci jawaban: ≈ 1,0 × 10³⁰ ħ (sepenuhnya klasik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sejarah redefinisi SI berbasis neraca Kibble.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan sebagai satuan baku di seluruh bab operator, nilai eigen, dan spin.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (orde ikatan setengah kali (nb-na); He2 berorde nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menukar h dengan ħ sehingga meleset sebesar faktor 2π (~6,28 kali) dalam nilai eigen L_z.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Substitusi operator kuantum momentum sudut orbital</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membangun operator L̂_x, L̂_y, L̂_z dari penggantian p̂ = −iħ∇ pada koordinat Kartesius [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Aturan kuantisasi kanonis x̂ → x dan p̂_x → −iħ ∂/∂x</li>
+    <li>Bentuk eksplisit L̂_x, L̂_y, L̂_z dalam turunan parsial</li>
+    <li>Bukti bahwa tidak ada ambiguitas urutan operator (karena [x, p_y] = 0)</li>
+    <li>Bukti sifat Hermitian operator komponen L̂_k† = L̂_k</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>L̂_x = −iħ(y ∂/∂z − z ∂/∂y), L̂_y = −iħ(z ∂/∂x − x ∂/∂z), L̂_z = −iħ(x ∂/∂y − y ∂/∂x) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Substitusikan p̂_j = −iħ ∂/∂x_j langsung ke komponen perkalian silang siklik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Periksa apakah urutan x dan p_y memengaruhi L̂_z. Penyelesaian: [x̂, p̂_y] = 0 karena keduanya bekerja pada sumbu berbeda, sehingga x̂ p̂_y = p̂_y x̂ dan tidak ada ambiguitas urutan. Kunci jawaban: Tidak memengaruhi; L̂_z otomatis Hermitian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan formulasi integral lintasan Feynman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Dasar penurunan relasi komutasi [L̂_i, L̂_j] di Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasukkan tanda +iħ alih-alih −iħ sehingga seluruh nilai eigen L_z terbalik tandanya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Perbedaan konseptual momentum sudut orbital dan spin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan momentum sudut orbital L (akibat gerak ruang) dari spin intrinsik S (tanpa analog rotasi klasik benda tegar) [S2][S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Orbital L bergantung koordinat (r, p) dan menghasilkan l bilangan bulat</li>
+    <li>Spin S tidak bergantung koordinat ruang dan dapat bernilai setengah bulat (s = 1/2)</li>
+    <li>Keduanya memenuhi aljabar komutasi yang sama persis</li>
+    <li>Fokus buku tanpa masuk ke dinamika medan magnet eksternal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Orbital: l ∈ {0, 1, 2, ...}; Spin elektron: s = 1/2, m_s ∈ {−1/2, +1/2} [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Identifikasi apakah operator bekerja pada fungsi ruang ψ(r) atau pada ruang spinor dua komponen χ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mengapa spin elektron tidak dapat dimodelkan sebagai bola bermuatan klasik yang berputar? Penyelesaian: Untuk jari-jari klasik r_e ≈ 2,82 × 10⁻¹⁵ m, kecepatan ekuator yang dibutuhkan untuk menghasilkan L = ħ/2 jauh melampaui kelajuan cahaya c (~100c). Kunci jawaban: Melanggar batas relativistik c; spin adalah sifat intrinsik murni.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas gerak spin dalam medan magnet (dibahas di Buku 07).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Peta konseptual sebelum memisahkan Bab 2–8 (orbital) dan Bab 9–14 (spin &amp; Pauli).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira bilangan kuantum orbital l boleh bernilai setengah bulat seperti spin.</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Peta cakupan dan notasi standar sepanjang buku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron.</p>
+  <p>Menetapkan konvensi notasi vektor, operator bertopi, simbol bra-ket Dirac, dan batas cakupan eksplisit buku [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Notasi operator L̂, Ĵ, Ŝ dan vektor spinor |↑⟩, |↓⟩</li>
+    <li>Konvensi indeks siklik (x, y, z) ↔ (1, 2, 3) dengan tensor Levi-Civita ε_ijk</li>
+    <li>Ringkasan batas cakupan: tanpa dinamika medan magnet (Buku 07) dan tanpa TQM</li>
+    <li>Peta progresi: Bab 2–8 (orbital) → Bab 9–14 (spin &amp; Pauli) → Bab 15–19 (penjumlahan &amp; aplikasi atom)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tensor Levi-Civita: ε_123 = ε_231 = ε_312 = +1; permutasi ganjil −1; indeks berulang 0 [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem cabang ini: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan konvensi penjumlahan Einstein saat meringkas ekspresi komutator atau perkalian matriks Pauli.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Evaluasi nilai ε_yxz dan ε_xxy menurut definisi tensor Levi-Civita. Penyelesaian: (y, x, z) adalah satu pertukaran dari (x, y, z) sehingga ε_yxz = −1; (x, x, y) memiliki indeks berulang sehingga ε_xxy = 0. Kunci jawaban: ε_yxz = −1; ε_xxy = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teori grup Lie kontinu SU(2)/SO(3) secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron untuk dipakai pada bab berikutnya, "Studi kasus: matriks Pauli pada sistem nyata". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: momentum Sudut: Orbital dan Spin Elektron dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga konsistensi notasi dari Bab 1 hingga Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Bingung membedakan huruf kecil l, m (bilangan kuantum skalar) dengan huruf kapital L̂, L̂_z (operator).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Studi kasus: matriks Pauli pada sistem nyata</h2></summary>
+<summary><h2>Bab 2: Aljabar Komutasi Momentum Sudut</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui bukti, data, dan contoh pendukung matriks Pauli; Penerapan matriks Pauli pada kasus nyata; Batas keabsahan dan kegagalan model matriks Pauli; Salah tafsir yang lazim mengenai matriks Pauli. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: matriks Pauli pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan relasi komutasi fundamental antara L̂_x, L̂_y, L̂_z dan L̂², lalu menjelaskan konsekuensi fisisnya berupa ketidakpastian Heisenberg sudut serta ketiadaan keadaan eigen serempak bagi ketiga komponen.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung matriks Pauli</h3></summary>
+  <summary><h3>A. Relasi komutasi kanonis dan bukti [L̂_x, L̂_y] = iħ L̂_z</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian studi kasus: matriks Pauli pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matriks Pauli dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan secara aljabar komutator dua komponen momentum sudut dari [x̂_i, p̂_j] = iħ δ_ij [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: matriks Pauli pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matriks Pauli pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Identitas komutator [AB, C] = A[B, C] + [A, C]B</li>
+    <li>Langkah penuh ekspansi [y p_z − z p_y, z p_x − x p_z]</li>
+    <li>Generalisasi siklik [L̂_i, L̂_j] = iħ ε_ijk L̂_k</li>
+    <li>Peringatan tanda minus bila urutan indeks tidak siklik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matriks Pauli sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: matriks Pauli pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>[L̂_x, L̂_y] = iħ L̂_z; [L̂_y, L̂_z] = iħ L̂_x; [L̂_z, L̂_x] = iħ L̂_y [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matriks Pauli diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matriks Pauli pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perhatikan urutan siklik x → y → z → x; arah berlawanan selalu menghasilkan tanda negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matriks Pauli dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada matriks Pauli, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matriks Pauli yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matriks Pauli dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tentukan hasil komutator [L̂_z, L̂_y]. Penyelesaian: Karena [A, B] = −[B, A] dan [L̂_y, L̂_z] = iħ L̂_x, maka [L̂_z, L̂_y] = −iħ L̂_x. Kunci jawaban: −iħ L̂_x.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: matriks Pauli pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan matriks Pauli pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas komutator operator dengan medan potensial eksternal non-sentral.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matriks Pauli meletakkan bekal bagi seluruh rangkaian studi kasus: matriks Pauli pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan matriks Pauli pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matriks Pauli sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan matriks Pauli pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian studi kasus: matriks Pauli pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks Pauli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan matriks Pauli pada kasus nyata dalam studi kasus: matriks Pauli pada sistem nyata</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matriks Pauli dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (matriks Pauli) diurai lebih dulu, sebab kekeliruan pada studi kasus: matriks Pauli pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matriks Pauli bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matriks Pauli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: matriks Pauli pada sistem nyata diambil kasus yang memuat matriks Pauli, lalu matriks Pauli dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matriks Pauli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matriks Pauli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: matriks Pauli pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matriks Pauli") dan subbab berikutnya ("Batas keabsahan dan kegagalan model matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: matriks Pauli pada sistem nyata dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Akar tunggal dari seluruh teori momentum sudut kuantum (Bab 3–15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada matriks Pauli, kekeliruan khas pembaca adalah tertukar antara matriks Pauli dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis [L̂_x, L̂_y] = ħ L̂_z tanpa faktor bilangan imajiner i.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model matriks Pauli</h3></summary>
+  <summary><h3>B. Operator kuadrat L̂² dan komutasi terhadap komponen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian studi kasus: matriks Pauli pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks Pauli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa L̂² = L̂_x² + L̂_y² + L̂_z² berkomutasi dengan setiap komponen L̂_x, L̂_y, L̂_z [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: matriks Pauli pada sistem nyata</li>
-    <li>Pokok kegagalan model matriks Pauli pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi L̂² = L̂_x² + L̂_y² + L̂_z²</li>
+    <li>Bukti langkah demi langkah [L̂², L̂_z] = 0</li>
+    <li>Arti fisis: magnitudo kuadrat L² dan satu komponen (lazimnya L_z) dapat diukur serempak</li>
+    <li>Pemilihan konvensional sumbu z sebagai sumbu kuantisasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matriks Pauli dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (matriks Pauli) diurai lebih dulu, sebab kekeliruan pada studi kasus: matriks Pauli pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>[L̂², L̂_x] = [L̂², L̂_y] = [L̂², L̂_z] = 0 [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matriks Pauli bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matriks Pauli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan [A², B] = A[A, B] + [A, B]A untuk mengevaluasi suku demi suku tanpa melewatkan urutan operator.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: matriks Pauli pada sistem nyata diambil kasus yang memuat matriks Pauli, lalu matriks Pauli dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matriks Pauli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matriks Pauli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Buktikan bahwa suku [L̂_x², L̂_z] + [L̂_y², L̂_z] saling meniadakan. Penyelesaian: [L̂_x², L̂_z] = −iħ(L̂_x L̂_y + L̂_y L̂_x) sedangkan [L̂_y², L̂_z] = +iħ(L̂_y L̂_x + L̂_x L̂_y). Jumlah keduanya tepat nol. Kunci jawaban: Nol, sehingga [L̂², L̂_z] = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: matriks Pauli pada sistem nyata. Ruang subbab sebelumnya ("Penerapan matriks Pauli pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan operator Casimir untuk grup Lie tingkat tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan matriks Pauli pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: matriks Pauli pada sistem nyata dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai matriks Pauli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian studi kasus: matriks Pauli pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan matriks Pauli dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: matriks Pauli pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai matriks Pauli dalam studi kasus: matriks Pauli pada sistem nyata</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matriks Pauli dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: matriks Pauli pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matriks Pauli bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matriks Pauli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: matriks Pauli pada sistem nyata diambil kasus yang memuat matriks Pauli, lalu matriks Pauli dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matriks Pauli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matriks Pauli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: matriks Pauli pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model matriks Pauli") dan subbab berikutnya ("Pertanyaan terbuka terkait matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: matriks Pauli pada sistem nyata dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar langsung penamaan keadaan eigen bersama |l, m⟩ pada Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada matriks Pauli, kekeliruan khas pembaca adalah tertukar antara matriks Pauli dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira [L̂², L̂_z] = 0 berarti [L̂_x, L̂_y] juga ikut nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait matriks Pauli</h3></summary>
+  <summary><h3>C. Prinsip ketidakpastian momentum sudut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian studi kasus: matriks Pauli pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matriks Pauli — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan relasi Robertson σ_A σ_B ≥ (1/2)|⟨[Â, B̂]⟩| pada pasangan komponen momentum sudut [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait matriks Pauli dalam studi kasus: matriks Pauli pada sistem nyata</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penurunan σ_{L_x} σ_{L_y} ≥ (ħ/2)|⟨L̂_z⟩|</li>
+    <li>Nilai ⟨L̂_x⟩ = ⟨L̂_y⟩ = 0 pada keadaan eigen |l, m⟩</li>
+    <li>Evaluasi σ_{L_x} = σ_{L_y} = √[(l(l+1) − m²)/2] ħ</li>
+    <li>Kasus ekstrem m = ±l (ketidakpastian minimum) dan l = 0 (semua komponen pasti nol)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matriks Pauli sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: matriks Pauli pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>σ_{L_x} σ_{L_y} ≥ (ħ/2) |⟨L̂_z⟩| [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matriks Pauli diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matriks Pauli pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Substitusikan nilai ekspektasi ⟨L̂_x² + L̂_y²⟩ = ⟨L̂² − L̂_z²⟩ = ħ²[l(l+1) − m²] dan manfaatkan simetri silinder σ_{L_x} = σ_{L_y}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matriks Pauli dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada matriks Pauli, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matriks Pauli yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matriks Pauli dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung σ_{L_x} σ_{L_y} dan batas bawah Heisenberg untuk keadaan |l=1, m=1⟩. Penyelesaian: σ_{L_x}² = σ_{L_y}² = ħ²[1(2) − 1²]/2 = ħ²/2, sehingga σ_{L_x} σ_{L_y} = ħ²/2. Batas bawah = (ħ/2)|1·ħ| = ħ²/2. Kunci jawaban: Tepat memenuhi batas minimum ħ²/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: matriks Pauli pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai matriks Pauli") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas keadaan koheren spin (spin-squeezed states).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matriks Pauli sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan matriks Pauli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian studi kasus: matriks Pauli pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matriks Pauli — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan matriks Pauli dalam studi kasus: matriks Pauli pada sistem nyata</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matriks Pauli sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (matriks Pauli) diurai lebih dulu, sebab kekeliruan pada studi kasus: matriks Pauli pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matriks Pauli diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matriks Pauli pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matriks Pauli dari awal sampai akhir: rumusan soal, penerapan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat pada matriks Pauli, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matriks Pauli yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matriks Pauli dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: matriks Pauli pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: matriks Pauli pada sistem nyata untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar bilangan l dan m". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matriks Pauli sebagai bahan mentahnya.</p>
+  <p>Menjelaskan secara matematis model kerucut vektor L pada Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada matriks Pauli rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: matriks Pauli pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyimpulkan bahwa pada keadaan l = 0 prinsip ketidakpastian dilanggar (padahal kedua sisi sama-sama bernilai 0).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ketidakkomutasian dan implikasi pengukuran berurutan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan mengapa pengukuran L_x setelah L_z merusak kepastian nilai L_z kecuali pada keadaan l = 0 [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan pengukuran serempak (L², L_z) vs berurutan (L_z → L_x → L_z)</li>
+    <li>Interpretasi fisis operator non-komutatif sebagai rotasi berhingga yang tak komutatif</li>
+    <li>Analogi rotasi 90° buku teks pada sumbu x lalu y dibanding y lalu x</li>
+    <li>Syarat set lengkap operator berkomutasi (CSCO)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada keadaan |l, m⟩ dengan l &gt; 0, tidak mungkin L_x, L_y, dan L_z sekaligus memiliki nilai tajam [S3].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan urutan proyeksi keadaan pada setiap langkah pengukuran untuk memprediksi peluang hasil berikutnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sebuah sistem diukur dan menghasilkan l = 1, m = 1 pada sumbu z, lalu diukur L_x, bisakah hasilnya pasti satu nilai tertentu? Penyelesaian: Tidak, karena [L̂_x, L̂_z] ≠ 0 sehingga |1, 1⟩_z adalah superposisi dari keadaan eigen L̂_x (+ħ, 0, −ħ). Kunci jawaban: Tidak; hasilnya bersifat probabilistik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori pengukuran kuantum lanjutan (POVM/dekoherensi) berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan intuisi eksperimen Stern–Gerlach berurutan pada Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ketidakpastian L_x dan L_y timbul akibat keterbatasan teknis alat ukur.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan identitas komutator dengan posisi dan momentum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melengkapi tabel komutator [L̂_i, x̂_j] = iħ ε_ijk x̂_k dan [L̂_i, p̂_j] = iħ ε_ijk p̂_k sebagai operator generator rotasi [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat transformasi vektor r̂ dan p̂ di bawah L̂</li>
+    <li>Bukti [L̂_z, x̂] = iħ ŷ dan [L̂_z, ŷ] = −iħ x̂</li>
+    <li>Komutator dengan skalar rotasional: [L̂_i, r̂²] = 0 dan [L̂_i, p̂²] = 0</li>
+    <li>Implikasi langsung [L̂, Ĥ] = 0 untuk atom hidrogen</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>[L̂_i, x̂_j] = iħ ε_ijk x̂_k; [L̂_i, p̂_j] = iħ ε_ijk p̂_k; [L̂_i, r̂] = 0 [S3].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah sebuah besaran adalah skalar murni terhadap rotasi; bila ya, komutatornya dengan L̂ pasti nol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung [L̂_z, x̂² + y²]. Penyelesaian: [L̂_z, x̂²] = x̂(iħ ŷ) + (iħ ŷ)x̂ = 2iħ x̂ ŷ; [L̂_z, ŷ²] = −2iħ x̂ ŷ. Jumlahnya 0. Kunci jawaban: 0 (invarian terhadap rotasi sumbu z).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan representasi grup rotasi penuh SO(3).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Jembatan menuju komutasi L̂ dengan Hamiltonian atom sentral di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira [L̂_z, x̂] = 0 karena x̂ tidak mengandung momentum p_z.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pertanyaan terbuka seputar bilangan l dan m</h2></summary>
+<summary><h2>Bab 3: Operator Tangga L₊ dan L₋</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian bilangan l dan m dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung bilangan l dan m; Penerapan bilangan l dan m pada kasus nyata; Batas keabsahan dan kegagalan model bilangan l dan m. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar bilangan l dan m sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan metode aljabar tangga (ladder operators) untuk menurunkan seluruh spektrum nilai eigen j(j+1)ħ² dan mħ tanpa perlu menyelesaikan persamaan diferensial parsial, sehingga otomatis berlaku baik untuk momentum sudut orbital maupun spin.</p>
 
   <details>
-  <summary><h3>A. Pengertian bilangan l dan m dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Definisi operator penaik L₊ dan penurun L₋</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian pertanyaan terbuka seputar bilangan l dan m. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar bilangan l dan m.</p>
+  <p>Mendefinisikan L̂_± = L̂_x ± i L̂_y serta membuktikan sifat adjoin Hermitian L̂_±† = L̂_∓ [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian bilangan l dalam pertanyaan terbuka seputar bilangan l dan m</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi L̂_+ = L̂_x + i L̂_y dan L̂_− = L̂_x − i L̂_y</li>
+    <li>Bukan operator Hermitian: L̂_+† = L̂_−</li>
+    <li>Inversi untuk memperoleh L̂_x = (L̂_+ + L̂_−)/2 dan L̂_y = (L̂_+ − L̂_−)/(2i)</li>
+    <li>Perbandingan dengan operator tangga osilator harmonik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan l dan m sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (bilangan l) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar bilangan l dan m umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>L̂_± = L̂_x ± i L̂_y; L̂_±† = L̂_∓ [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan l dan m diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan l dan m pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu gunakan L̂_x = (L̂_+ + L̂_−)/2 dan L̂_y = (L̂_+ − L̂_−)/(2i) ketika menghitung elemen matriks ⟨L̂_x⟩ atau ⟨L̂_y⟩.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan l dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada bilangan l dan m, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan l yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan l dan m dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Nyatakan L̂_x² + L̂_y² dalam L̂_+ dan L̂_−. Penyelesaian: L̂_+ L̂_− = L̂_x² + L̂_y² − i[L̂_x, L̂_y] = L̂_x² + L̂_y² + ħ L̂_z; L̂_− L̂_+ = L̂_x² + L̂_y² − ħ L̂_z. Rata-ratanya memberi L̂_x² + L̂_y² = (L̂_+ L̂_− + L̂_− L̂_+)/2. Kunci jawaban: (L̂_+ L̂_− + L̂_− L̂_+)/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar bilangan l dan m. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas operator tangga untuk aljabar Lie selain SU(2).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bilangan l dan m meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar bilangan l dan m. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan l dan m sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung bilangan l dan m</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian pertanyaan terbuka seputar bilangan l dan m. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan l — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar bilangan l dan m</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung bilangan l pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (bilangan l) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar bilangan l dan m umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar bilangan l dan m yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar bilangan l dan m. Ruang subbab sebelumnya ("Pengertian bilangan l dan m dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan bilangan l dan m pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bilangan l dan m dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan bilangan l dan m pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan bilangan l dan m pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian pertanyaan terbuka seputar bilangan l dan m. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar bilangan l dan m.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan bilangan l dalam pertanyaan terbuka seputar bilangan l dan m</li>
-    <li>Pokok m pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — bilangan l — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar bilangan l dan m, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar bilangan l dan m yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar bilangan l dan m dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung bilangan l dan m") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Alat utama penurunan nilai eigen universal di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bilangan l dan m ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira operator L̂_+ adalah Hermitian seperti L̂_x dan L̂_y.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model bilangan l dan m</h3></summary>
+  <summary><h3>B. Komutator operator tangga dengan L̂_z dan L̂²</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian pertanyaan terbuka seputar bilangan l dan m. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan l — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan [L̂_z, L̂_±] = ±ħ L̂_± dan [L̂², L̂_±] = 0 serta [L̂_+, L̂_−] = 2ħ L̂_z [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar bilangan l dan m</li>
-    <li>Pokok kegagalan model bilangan l pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Bukti [L̂_z, L̂_+] = +ħ L̂_+ dan [L̂_z, L̂_−] = −ħ L̂_−</li>
+    <li>Bukti [L̂², L̂_±] = 0 dari sifat linier</li>
+    <li>Bukti [L̂_+, L̂_−] = 2ħ L̂_z</li>
+    <li>Makna: L̂_± menggeser nilai m sebesar ±1 tanpa mengubah l</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — bilangan l — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar bilangan l dan m. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>[L̂_z, L̂_±] = ±ħ L̂_±; [L̂², L̂_±] = 0; [L̂_+, L̂_−] = 2ħ L̂_z [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kalikan persamaan komutator pada keadaan eigen |l, m⟩ untuk melihat pergeseran nilai eigen secara langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar bilangan l dan m yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tunjukkan nilai eigen L̂_z dari keadaan L̂_+ |l, m⟩. Penyelesaian: L̂_z (L̂_+ |l, m⟩) = (L̂_+ L̂_z + ħ L̂_+) |l, m⟩ = (m + 1)ħ (L̂_+ |l, m⟩). Kunci jawaban: (m + 1)ħ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar bilangan l dan m dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan bilangan l dan m pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan identitas Baker–Campbell–Hausdorff.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan bilangan l dan m pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai bilangan l dan m</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian pertanyaan terbuka seputar bilangan l dan m. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar bilangan l dan m.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bilangan l dalam pertanyaan terbuka seputar bilangan l dan m</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — bilangan l — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar bilangan l dan m, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar bilangan l dan m yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar bilangan l dan m dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bilangan l dan m") dan subbab berikutnya ("Pertanyaan terbuka terkait bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan langsung pada langkah induksi tangga di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bilangan l dan m ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah tanda sehingga menulis [L̂_+, L̂_−] = −2ħ L̂_z.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait bilangan l dan m</h3></summary>
+  <summary><h3>C. Hubungan L̂² dengan produk L̂_∓ L̂_±</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian pertanyaan terbuka seputar bilangan l dan m. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan l — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan identitas kunci L̂² = L̂_∓ L̂_± + L̂_z² ± ħ L̂_z untuk menentukan konstanta normalisasi [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait bilangan l dalam pertanyaan terbuka seputar bilangan l dan m</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penurunan L̂_− L̂_+ = L̂² − L̂_z² − ħ L̂_z</li>
+    <li>Penurunan L̂_+ L̂_− = L̂² − L̂_z² + ħ L̂_z</li>
+    <li>Penerapan pada keadaan tertinggi |l, +l⟩ dan terendah |l, −l⟩</li>
+    <li>Evaluasi norma kuadrat ‖L̂_± |l, m⟩‖² ≥ 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (bilangan l) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar bilangan l dan m umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>L̂² = L̂_− L̂_+ + L̂_z² + ħ L̂_z = L̂_+ L̂_− + L̂_z² − ħ L̂_z [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan urutan L̂_− L̂_+ ketika menguji batas atas m_maks dan L̂_+ L̂_− untuk batas bawah m_min.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar bilangan l dan m yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika L̂_+ |l, m_maks⟩ = 0, tentukan nilai eigen λ dari L̂² dalam m_maks. Penyelesaian: 0 = L̂_− L̂_+ |l, m_maks⟩ = (L̂² − L̂_z² − ħ L̂_z) |l, m_maks⟩ = [λ − m_maks² ħ² − m_maks ħ²] |l, m_maks⟩, sehingga λ = m_maks(m_maks + 1)ħ². Kunci jawaban: λ = m_maks(m_maks + 1)ħ².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar bilangan l dan m dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bilangan l dan m") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas representasi diferensial L̂_± dalam koordinat bola (ditunda ke Bab 7).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan bilangan l dan m</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian pertanyaan terbuka seputar bilangan l dan m. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar bilangan l dan m.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan bilangan l dalam pertanyaan terbuka seputar bilangan l dan m</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bilangan l dan m dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — bilangan l — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar bilangan l dan m, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bilangan l dan m bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bilangan l dan m dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar bilangan l dan m diambil kasus yang memuat bilangan l, lalu bilangan l dan m dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bilangan l dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bilangan l dan m harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar bilangan l dan m. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar bilangan l dan m untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang spin s". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar bilangan l dan m dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penghubung paling penting menuju Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada bilangan l dan m, kekeliruan khas pembaca adalah tertukar antara bilangan l dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menukar tanda ± pada persamaan L̂_− L̂_+ dan L̂_+ L̂_−.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Aksi eksak dan konstanta normalisasi C_±(l, m)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung koefisien normalisasi L̂_± |l, m⟩ = ħ √[l(l+1) − m(m±1)] |l, m±1⟩ [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi ⟨l, m| L̂_∓ L̂_± |l, m⟩ = |C_±|²</li>
+    <li>Bentuk simetris √[l(l+1) − m(m±1)] dan bentuk terfaktor √[(l ∓ m)(l ± m + 1)]</li>
+    <li>Konvensi fasa Condon–Shortley (seluruh koefisien positif real)</li>
+    <li>Verifikasi otomatis C_+ = 0 saat m = l dan C_− = 0 saat m = −l</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>L̂_± |l, m⟩ = ħ √[l(l+1) − m(m±1)] |l, m±1⟩ [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa hasil akar harus non-negatif dan menghasilkan 0 tepat di ujung tangga.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung L̂_+ |l=2, m=−1⟩. Penyelesaian: √[2(3) − (−1)(0)] = √6. Jadi L̂_+ |2, −1⟩ = ħ√6 |2, 0⟩. Kunci jawaban: ħ√6 |2, 0⟩.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Konvensi fasa selain Condon–Shortley tidak dipakai.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dipakai langsung untuk membangun matriks L̂_x, L̂_y, dan Ŝ_x, Ŝ_y pada Bab 8 &amp; 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengganti m menjadi m + 1 pada faktor kedua m(m ± 1).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan terpandu menggunakan operator tangga</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung nilai ekspektasi ⟨L̂_x⟩, ⟨L̂_x²⟩, dan ⟨L̂_y²⟩ untuk keadaan eigen tunggal maupun superposisi sederhana [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa ⟨l, m| L̂_x |l, m⟩ = 0 selalu bernilai nol</li>
+    <li>Perhitungan ⟨l, m| L̂_x² |l, m⟩ = (1/4)⟨L̂_+ L̂_− + L̂_− L̂_+⟩</li>
+    <li>Contoh superposisi |ψ⟩ = (|1,1⟩ + |1,0⟩)/√2</li>
+    <li>Verifikasi konsistensi jumlah ⟨L̂_x²⟩ + ⟨L̂_y²⟩ + ⟨L̂_z²⟩ = l(l+1)ħ²</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>⟨l, m| L̂_x² |l, m⟩ = ⟨l, m| L̂_y² |l, m⟩ = (ħ²/2)[l(l+1) − m²] [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah L̂_x dan L̂_y ke L̂_± lalu terapkan sifat ortonormalitas ⟨l, m'|l, m⟩ = δ_{m'm}.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung ⟨L̂_x⟩ untuk keadaan |ψ⟩ = (|1, 1⟩ + |1, 0⟩)/√2. Penyelesaian: L̂_+ |1, 0⟩ = ħ√2 |1, 1⟩; L̂_− |1, 1⟩ = ħ√2 |1, 0⟩. Maka ⟨ψ| L̂_x |ψ⟩ = (1/2)(1/2)(⟨1,1|L̂_+|1,0⟩ + ⟨1,0|L̂_−|1,1⟩) = (1/4)(ħ√2 + ħ√2) = ħ/√2. Kunci jawaban: ħ/√2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan kopling dua momentum sudut memakai operator tangga dibahas di Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melatih kefasihan operasional sebelum penurunan lengkap Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ⟨L̂_x⟩ selalu nol pada sembarang keadaan superposisi |l, m⟩.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Batas keabsahan uraian tentang spin s</h2></summary>
+<summary><h2>Bab 4: Nilai Eigen Universal L² = j(j+1)ħ² dan mħ</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar spin s; Bukti, data, dan contoh pendukung spin s; Batas keabsahan dan kegagalan model spin s; Salah tafsir yang lazim mengenai spin s. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang spin s sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyelesaikan pembuktian penuh spektrum nilai eigen momentum sudut menggunakan metode tangga, memperlihatkan mengapa bilangan kuantum j hanya boleh bernilai bulat atau setengah bulat, serta menghitung nilai magnitudo dan proyeksinya.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar spin s</h3></summary>
+  <summary><h3>A. Asumsi batas atas dan bawah tangga nilai eigen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian batas keabsahan uraian tentang spin s. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spin s tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa untuk suatu λ = ⟨L̂²⟩ tetap, nilai m harus memiliki batas atas m_maks dan batas bawah m_min [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang spin s</li>
-    <li>Pokok hubungan dasar spin s pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ketaksamaan ⟨L̂_z²⟩ ≤ ⟨L̂²⟩ karena L̂_x² + L̂_y² positif semi-definit</li>
+    <li>Karena tangga melompat bulat Δm = ±1, harus ada keadaan tertinggi dan terendah</li>
+    <li>Kondisi penghentian L̂_+ |j, m_maks⟩ = 0 dan L̂_− |j, m_min⟩ = 0</li>
+    <li>Kesimpulan simetri m_min = −m_maks</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spin s, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>λ = m_maks(m_maks + 1)ħ² = m_min(m_min − 1)ħ² ⇒ m_min = −m_maks [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spin s.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spin s, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Samakan kedua ekspresi λ dan faktorkan persamaan kuadrat menjadi (m_maks + m_min)(m_maks − m_min + 1) = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang spin s yang memuat spin s: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada spin s baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spin s diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spin s, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengapa solusi m_min = m_maks + 1 harus ditolak? Penyelesaian: Secara definisi m_min ≤ m_maks, sehingga m_min = m_maks + 1 mustahil secara aljabar. Kunci jawaban: Bertentangan dengan syarat m_min ≤ m_maks.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas representasi dimensi tak hingga non-uniter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spin s meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang spin s. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Puncak pembuktian aljabar dari Bab 2–3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spin s ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira tangga m dapat berlangsung selamanya hingga ∞ seperti osilator harmonik.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung spin s</h3></summary>
+  <summary><h3>B. Mengapa j hanya boleh bulat atau setengah bulat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian batas keabsahan uraian tentang spin s. Pada akhir subbab, pembaca sanggup membedakan spin s dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang spin s.</p>
+  <p>Menurunkan kuantisasi j = 0, 1/2, 1, 3/2, 2, ... dari syarat jarak m_maks − m_min harus berupa bilangan bulat non-negatif N [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang spin s</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung spin s pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Jarak N langkah tangga: m_maks − (−m_maks) = 2j = N ∈ {0, 1, 2, ...}</li>
+    <li>Hasil j = N/2 menghasilkan dua keluarga: bulat (orbital) dan setengah bulat (spin)</li>
+    <li>Penjelasan mengapa tidak boleh ada j = 1/3 atau j = √2</li>
+    <li>Hubungan jumlah tingkat m terhadap j</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>2j = N ∈ {0, 1, 2, 3, ...} ⇒ j ∈ {0, 1/2, 1, 3/2, 2, ...} [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk setiap nilai j, cacah nilai m yang diizinkan mulai dari −j naik +1 hingga +j.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Apakah sistem kuantum terisolasi boleh memiliki nilai eigen L² = 0,75 ħ²? Penyelesaian: Uji j(j+1) = 3/4 ⇒ (2j+1)² = 4 ⇒ 2j+1 = 2 ⇒ j = 1/2. Ini diizinkan untuk spin (s = 1/2), tetapi tidak untuk orbital murni (l harus bulat). Kunci jawaban: Boleh untuk spin (j = s = 1/2); tidak untuk orbital murni.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang spin s. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar spin s") dan subbab berikutnya ("Batas keabsahan dan kegagalan model spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Anyon 2D dengan momentum sudut fraksional di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang spin s dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model spin s</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian batas keabsahan uraian tentang spin s. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spin s dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang spin s</li>
-    <li>Pokok kegagalan model spin s pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — spin s — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang spin s, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang spin s. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung spin s") dan subbab berikutnya ("Salah tafsir yang lazim mengenai spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai spin s</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian batas keabsahan uraian tentang spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai spin s dalam batas keabsahan uraian tentang spin s</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model spin s") dan subbab berikutnya ("Pertanyaan terbuka terkait spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
+  <p>Membuka pintu menuju spin s = 1/2 pada Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada spin s rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang spin s. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem orde ikatan setengah kali (nb-na); He2 berorde nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira nilai j = 1/2 melanggar aljabar komutasi (padahal justru diprediksi oleh aljabar komutasi!).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait spin s</h3></summary>
+  <summary><h3>C. Degenerasi (2l + 1) untuk setiap nilai l</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian batas keabsahan uraian tentang spin s. Pada akhir subbab, pembaca sanggup membedakan spin s dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang spin s.</p>
+  <p>Menghitung cacah keadaan eigen ortonormal berbeda dalam satu multiplet momentum sudut tetap [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait spin s dalam batas keabsahan uraian tentang spin s</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Daftar m = −l, −l+1, ..., 0, ..., l−1, l</li>
+    <li>Rumus cacah multiplet g = 2l + 1 (atau 2j + 1)</li>
+    <li>Penerapan pada subkulit atom s (1), p (3), d (5), f (7)</li>
+    <li>Penggunaan kelipatduaan ini pada tabel periodik unsur (dengan spin ×2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>g(l) = 2l + 1; dengan spin elektron s = 1/2: jumlah keadaan per subkulit = 2(2l + 1) [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung m_maks − m_min + 1 untuk memverifikasi jumlah keadaan tiap subkulit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Berapakah jumlah keadaan orbital berbeda untuk l = 3 (subkulit f), dan berapa total keadaan termasuk spin elektron? Penyelesaian: Orbital: 2(3) + 1 = 7. Termasuk spin (2): 2 × 7 = 14 elektron maksimum. Kunci jawaban: 7 orbital; 14 elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai spin s") dan subbab berikutnya ("Sintesis sementara mengenai spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan pengisian Aufbau lengkap dibahas pada Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang spin s dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penghubung langsung ke struktur kulit atom di Bab 17–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung cacah m dari −l ke +l sebagai 2l (lupa menghitung m = 0).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai spin s</h3></summary>
+  <summary><h3>D. Perbandingan √[l(l+1)]ħ terhadap lħ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian batas keabsahan uraian tentang spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan secara kuantitatif mengapa magnitudo |L| = √[l(l+1)]ħ selalu lebih besar daripada proyeksi maksimum L_z,maks = lħ [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai spin s dalam batas keabsahan uraian tentang spin s</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tabel perbandingan √[l(l+1)] vs l untuk l = 0, 1, 2, 3, 10, 100</li>
+    <li>Rasio √[l(l+1)]/l = √(1 + 1/l) → 1 pada batas klasik l → ∞</li>
+    <li>Mengapa |L| tidak pernah dapat sejajar sempurna dengan sumbu z (konsekuensi ketidakpastian)</li>
+    <li>Interpretasi prinsip korespondensi Bohr</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>|L| = √[l(l+1)] ħ &gt; l ħ untuk semua l &gt; 0 [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi selisih sudut minimum θ_min = arccos(l / √[l(l+1)]).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung sudut minimum antara vektor L dan sumbu z untuk l = 1 dan l = 100. Penyelesaian: l = 1: cos θ = 1/√2 ⇒ θ = 45,0°. l = 100: cos θ = 100/√10.100 ≈ 0,9950 ⇒ θ ≈ 5,7°. Kunci jawaban: 45,0° (l = 1) dan ≈ 5,7° (l = 100).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup gerak presesi dalam medan magnet eksternal (Buku 07).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang spin s untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang operator L² dan Lz". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang spin s dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Landasan numerik model kerucut ruang Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan besar vektor momentum sudut untuk l = 2 adalah 2ħ alih-alih √6 ħ ≈ 2,45ħ.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan pembatasan orbital l bulat vs spin s setengah bulat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum alasan topologis mengapa fungsi gelombang ruang ψ(φ + 2π) = ψ(φ) melarang nilai l setengah bulat [S2][S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat nilai tunggal fungsi gelombang orbital saat berputar penuh 2π</li>
+    <li>Faktor e^{im(φ+2π)} = e^{imφ} menuntut e^{i2πm} = 1 ⇒ m ∈ ℤ</li>
+    <li>Spin tidak memiliki fungsi ruang ψ(φ) sehingga s = 1/2 bebas dari syarat nilai tunggal ψ(r)</li>
+    <li>Kesesuaian dengan transformasi rotasi spinor e^{-iπ} = −1 pada rotasi 2π</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>e^{i2πm} = 1 ⇔ m ∈ ℤ untuk momentum sudut orbital [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan syarat periodisitas φ → φ + 2π pada Φ(φ) = e^{imφ} untuk menyaring nilai m orbital.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika m = 1/2 dicoba sebagai momentum sudut orbital, berapakah nilai e^{im(φ+2π)} dibanding e^{imφ}? Penyelesaian: e^{i(1/2)(2π)} = e^{iπ} = −1 ≠ +1, sehingga fungsi menjadi bernilai ganda. Kunci jawaban: Berubah tanda menjadi −ψ(φ), dilarang bagi fungsi ruang orbital.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas representasi ganda (double cover) SU(2) → SO(3) secara aksiomatis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan transisi ke harmonisa bola pada Bab 7 dan spin pada Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira aljabar komutasi saja sudah cukup melarang l = 1/2 (padahal yang melarang l = 1/2 adalah syarat periodisitas ruang).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Tabel acuan cepat nilai eigen L² dan L_z (l = 0 hingga 4)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun tabel verifikasi numerik cepat L²/ħ², |L|/ħ, dan rentang m untuk subkulit s, p, d, f, g [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>s (l = 0): L² = 0, |L| = 0, m = 0 (1 keadaan)</li>
+    <li>p (l = 1): L² = 2ħ², |L| = √2 ħ ≈ 1,414ħ, m = −1, 0, +1 (3 keadaan)</li>
+    <li>d (l = 2): L² = 6ħ², |L| = √6 ħ ≈ 2,449ħ, m = −2..+2 (5 keadaan)</li>
+    <li>f (l = 3): L² = 12ħ², |L| = √12 ħ ≈ 3,464ħ; g (l = 4): L² = 20ħ², |L| = √20 ħ ≈ 4,472ħ</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>L² = l(l+1)ħ²; L_z = mħ; |L| = √[l(l+1)]ħ [S1][S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan nilai CODATA 2022 ħ = 1,054 571 817 × 10⁻³⁴ J·s saat mengonversi ke satuan SI.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Berapakah nilai magnitudo |L| dalam satuan J·s untuk elektron pada orbital 3d (l = 2)? Penyelesaian: |L| = √6 × 1,054 572 × 10⁻³⁴ ≈ 2,583 × 10⁻³⁴ J·s. Kunci jawaban: ≈ 2,58 × 10⁻³⁴ J·s.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup orbital f/g dalam molekul kompleks.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Referensi hitung cepat sepanjang bab orbital dan atom.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan ħ langsung dengan l alih-alih √[l(l+1)].</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Salah tafsir yang lazim tentang operator L² dan Lz</h2></summary>
+<summary><h2>Bab 5: Kuantisasi Ruang dan Bilangan Kuantum m</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar operator L² dan Lz; Penerapan operator L² dan Lz pada kasus nyata; Batas keabsahan dan kegagalan model operator L² dan Lz; Salah tafsir yang lazim mengenai operator L² dan Lz. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang operator L² dan Lz sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menginterpretasikan bilangan kuantum magnetik m secara geometris melalui diskretisasi sudut θ antara vektor momentum sudut L dan sumbu z, sekaligus menjaga batas cakupan agar tidak masuk ke pembahasan presesi dalam medan magnet (Buku 07).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar operator L² dan Lz</h3></summary>
+  <summary><h3>A. Pengertian kuantisasi ruang (spatial quantization)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian salah tafsir yang lazim tentang operator L² dan Lz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operator L² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami mengapa vektor L tidak dapat menunjuk ke sembarang arah kontinu relatif terhadap sumbu kuantisasi z [S2][S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang operator L² dan Lz</li>
-    <li>Pokok hubungan dasar operator L² pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi sudut θ melalui cos θ = L_z / |L| = m / √[l(l+1)]</li>
+    <li>Hanya (2l + 1) sudut diskret yang diizinkan</li>
+    <li>Ketidakterbatasan azimut φ akibat ketidakpastian L_x dan L_y</li>
+    <li>Model kerucut momentum sudut</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>cos θ_m = m / √[l(l+1)] dengan m = −l, ..., +l [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung rasio m/√[l(l+1)] lalu ambil nilai arccos dalam derajat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tentukan seluruh sudut θ yang diizinkan untuk orbital p (l = 1). Penyelesaian: |L| = √2 ħ. m = +1: arccos(1/√2) = 45°; m = 0: arccos(0) = 90°; m = −1: arccos(−1/√2) = 135°. Kunci jawaban: 45°, 90°, dan 135°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang operator L² dan Lz. Ruang subbab berikutnya ("Penerapan operator L² dan Lz pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemisahan energi Zeeman dalam medan magnet (Buku 07).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, operator L² dan Lz meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang operator L² dan Lz. Ke depan, hasilnya diteruskan ke "Penerapan operator L² dan Lz pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Menyajikan visualisasi geometris bagi Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada operator L² dan Lz rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang operator L² dan Lz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira kuantisasi ruang berarti arah vektor L benar-benar diam pada satu titik garis di kerucut.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan operator L² dan Lz pada kasus nyata</h3></summary>
+  <summary><h3>B. Sebaran sudut θ untuk orbital d (l = 2) dan f (l = 3)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian salah tafsir yang lazim tentang operator L² dan Lz. Pada akhir subbab, pembaca sanggup membedakan operator L² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang operator L² dan Lz.</p>
+  <p>Menghitung tabel lengkap sudut orientasi kuantum untuk orbital d dan f guna melihat pola simetri terhadap bidang xy [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan operator L² dalam salah tafsir yang lazim tentang operator L² dan Lz</li>
-    <li>Pokok lz pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Orbital d (l = 2, |L| = √6 ħ): m = ±2, ±1, 0</li>
+    <li>Simetri pasangan θ_{−m} = 180° − θ_m</li>
+    <li>Selisih sudut yang kian rapat mendekati bidang ekuator θ = 90°</li>
+    <li>Keberadaan bidang xy (θ = 90°) selalu muncul pada semua l bulat karena m = 0 selalu ada</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk m = ±2, l = 2: cos θ = ±2/√6 = ±√(2/3) ≈ ±0,8165 [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek simetri θ_m + θ_{−m} = 180° sebagai verifikasi cepat hitungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung kelima sudut θ pada orbital d (l = 2). Penyelesaian: m = +2: arccos(0,8165) ≈ 35,3°; m = +1: arccos(0,4082) ≈ 65,9°; m = 0: 90,0°; m = −1: 114,1°; m = −2: 144,7°. Kunci jawaban: 35,3°; 65,9°; 90,0°; 114,1°; 144,7°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang operator L² dan Lz. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar operator L² dan Lz") dan subbab berikutnya ("Batas keabsahan dan kegagalan model operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas hibridisasi orbital kimia koordinasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Contoh geometris langsung dari tabel Bab 4F.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada operator L² dan Lz rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang operator L² dan Lz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa bahwa untuk spin s = 1/2 tidak ada nilai m = 0 sehingga tidak ada orientasi θ = 90°.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model operator L² dan Lz</h3></summary>
+  <summary><h3>C. Ketidakterbatasan sudut azimut φ dan model kerucut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian salah tafsir yang lazim tentang operator L² dan Lz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operator L² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghubungkan ketidakpastian L_x dan L_y dengan tidak terdefinisikannya sudut φ dari proyeksi L pada bidang xy [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang operator L² dan Lz</li>
-    <li>Pokok kegagalan model operator L² pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Proyeksi L_xy = √[l(l+1) − m²] ħ selalu positif untuk l &gt; 0</li>
+    <li>Nilai ekspektasi ⟨L_x⟩ = ⟨L_y⟩ = 0 sebagai rata-rata seluruh sudut φ ∈ [0, 2π)</li>
+    <li>Mengapa gambar kerucut adalah metafora probabilistik, bukan orbit mekanis tetap</li>
+    <li>Peran sumbu z sebagai sumbu referensi eksperimen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>L_xy = √(L² − L_z²) = √[l(l+1) − m²] ħ [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan teorema Pythagoras pada kerucut untuk memperoleh jari-jari alas kerucut L_xy.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung proyeksi bidang xy (L_xy) untuk keadaan |l=2, m=0⟩. Penyelesaian: L_xy = √[2(3) − 0] ħ = √6 ħ ≈ 2,45 ħ. Kunci jawaban: √6 ħ (seluruh momentum sudut berada di bidang xy dengan arah φ acak).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang operator L² dan Lz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan operator L² dan Lz pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gerak presesi Larmor dalam medan magnet dibahas di Buku 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan operator L² dan Lz pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai operator L² dan Lz</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian salah tafsir yang lazim tentang operator L² dan Lz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operator L² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai operator L² dalam salah tafsir yang lazim tentang operator L² dan Lz</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (operator L²) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang operator L² dan Lz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang operator L² dan Lz. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model operator L² dan Lz") dan subbab berikutnya ("Sejarah singkat pemahaman tentang operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperjelas batas fisis antara nilai tajam dan nilai tak tentu.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operator L² dan Lz ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (orde ikatan setengah kali (nb-na); He2 berorde nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap m = 0 berarti tidak ada momentum sudut sama sekali (padahal |L| tetap √[l(l+1)] ħ!).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang operator L² dan Lz</h3></summary>
+  <summary><h3>D. Perubahan sumbu kuantisasi dan rotasi orientasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian salah tafsir yang lazim tentang operator L² dan Lz. Pada akhir subbab, pembaca sanggup membedakan operator L² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang operator L² dan Lz.</p>
+  <p>Memahami bagaimana pemilihan sumbu kuantisasi baru z' merepresentasikan ulang keadaan |l, m⟩ sebagai superposisi [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang operator L² dalam salah tafsir yang lazim tentang operator L² dan Lz</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ruang hampa tanpa medan luar bersifat isotropik (sumbu z sembarang)</li>
+    <li>Keadaan |l, m⟩_z berupa kombinasi linier dari |l, m'⟩_{z'}</li>
+    <li>Kasus paling sederhana: rotasi 90° untuk l = 1 atau s = 1/2</li>
+    <li>Kaitannya dengan fungsi gelombang harmonisa bola Y_l^m(θ, φ)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>∑_{m'=−l}^{l} |⟨l, m'|l, m⟩_rot|² = 1 (unitaritas rotasi) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan transformasi basis atau matriks D-Wigner sederhana untuk memetakan ulang probabilitas proyeksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika sebuah keadaan orbital l = 1 memiliki m = +1 di sumbu z, lalu kita menanyakan L_z pada sumbu z' = −z, nilai m' berapakah yang pasti diperoleh? Penyelesaian: Membalik sumbu z → −z membalik tanda proyeksi L_z, sehingga m' = −1 dengan peluang 100%. Kunci jawaban: m' = −1 (peluang 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang operator L² dan Lz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai operator L² dan Lz") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus umum matriks D-Wigner untuk j tinggi berada di luar cakupan pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Mempersiapkan rotasi spinor pada Bab 11–12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sumbu kuantisasi z melekat secara mutlak pada alam semesta tanpa pengamat/alat.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam operator L² dan Lz</h3></summary>
+  <summary><h3>E. Transisi menuju batas kontinu klasik pada l besar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian salah tafsir yang lazim tentang operator L² dan Lz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operator L² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bagaimana selisih sudut antar kerucut menyusut menuju nol ketika l → ∞ [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam operator L² dalam salah tafsir yang lazim tentang operator L² dan Lz</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Estimasi selisih Δ(cos θ) = 1 / √[l(l+1)] ≈ 1/l</li>
+    <li>Untuk l = 10⁵, terdapat 200.001 orientasi sudut yang tampak kontinu</li>
+    <li>Mengapa partikel makroskopis tidak memperlihatkan diskretisasi sudut</li>
+    <li>Verifikasi sudut minimum θ_min ≈ 1/√l radian pada l ≫ 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>θ_min ≈ arccos(1 − 1/(2l)) ≈ 1/√l radian untuk l ≫ 1 [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan aproksimasi cos θ ≈ 1 − θ²/2 untuk menaksir sudut terkecil pada bilangan kuantum tinggi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada atom Rydberg dengan l = 50, berapa banyak orientasi kuantisasi ruang yang tersedia dan berapa kira-kira sudut minimum θ_min? Penyelesaian: Jumlah orientasi = 2(50) + 1 = 101. θ_min = arccos(50/√2.550) ≈ arccos(0,9901) ≈ 8,05° (≈ 0,141 rad ≈ 1/√50). Kunci jawaban: 101 orientasi; θ_min ≈ 8,05°.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang operator L² dan Lz. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat khusus atom Rydberg dalam medan listrik (efek Stark) di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang operator L² dan Lz untuk dipakai pada bab berikutnya, "Studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup pembahasan geometris kuantisasi ruang sebelum masuk ke fungsi gelombang bola Bab 6–7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut minimum tetap 45° untuk semua nilai l.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata</h2></summary>
+<summary><h2>Bab 6: Representasi Koordinat Bola dan Operator L̂², L̂_z</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui bukti, data, dan contoh pendukung nilai L² = l(l+1)hbar²; Penerapan nilai L² = l(l+1)hbar² pada kasus nyata; Batas keabsahan dan kegagalan model nilai L² = l(l+1)hbar²; Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar². Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan operator momentum sudut dari koordinat Kartesius ke koordinat bola (r, θ, φ), membuktikan bahwa momentum sudut murni bergantung pada sudut (θ, φ), serta menurunkan bentuk diferensial L̂_z dan L̂².</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung nilai L² = l(l+1)hbar²</h3></summary>
+  <summary><h3>A. Transformasi koordinat Kartesius ke koordinat bola</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nilai L² = l(l+1)hbar² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menuliskan hubungan x = r sin θ cos φ, y = r sin θ sin φ, z = r cos θ beserta aturan rantai turunan parsial [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung nilai L² = l(l+1)hbar² pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Konvensi fisika (r, θ = sudut polar, φ = sudut azimut)</li>
+    <li>Turunan parsial ∂/∂φ = x ∂/∂y − y ∂/∂x</li>
+    <li>Faktor metrik dan elemen volume dV = r² sin θ dr dθ dφ</li>
+    <li>Mengapa koordinat bola adalah pilihan alami bagi potensial sentral V(r)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai L² = l(l+1)hbar² dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — nilai L² = l(l+1)hbar² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>x = r sin θ cos φ; y = r sin θ sin φ; z = r cos θ [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai L² = l(l+1)hbar² bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai L² = l(l+1)hbar² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Perhatikan konvensi fisika menukar peran θ dan φ dibanding sebagian buku matematika kalkulus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata diambil kasus yang memuat nilai L² = l(l+1)hbar², lalu nilai L² = l(l+1)hbar² dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai L² = l(l+1)hbar² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai L² = l(l+1)hbar² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung ∂x/∂φ, ∂y/∂φ, dan ∂z/∂φ untuk memeriksa bentuk L̂_z. Penyelesaian: ∂x/∂φ = −r sin θ sin φ = −y; ∂y/∂φ = r sin θ cos φ = x; ∂z/∂φ = 0. Menurut aturan rantai, ∂/∂φ = −y ∂/∂x + x ∂/∂y. Kunci jawaban: L̂_z = −iħ ∂/∂φ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Ruang subbab berikutnya ("Penerapan nilai L² = l(l+1)hbar² pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan rumus umum koordinat kurvilinier ortogonal sembarang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nilai L² = l(l+1)hbar² meletakkan bekal bagi seluruh rangkaian studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Ke depan, hasilnya diteruskan ke "Penerapan nilai L² = l(l+1)hbar² pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan nilai L² = l(l+1)hbar² pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan nilai L² = l(l+1)hbar² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan nilai L² = l(l+1)hbar² pada kasus nyata dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai L² = l(l+1)hbar² sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — nilai L² = l(l+1)hbar² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai L² = l(l+1)hbar² diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai L² = l(l+1)hbar² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai L² = l(l+1)hbar² dari awal sampai akhir: rumusan soal, penerapan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan pada nilai L² = l(l+1)hbar², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai L² = l(l+1)hbar² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai L² = l(l+1)hbar² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung nilai L² = l(l+1)hbar²") dan subbab berikutnya ("Batas keabsahan dan kegagalan model nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai L² = l(l+1)hbar² sebagai bahan mentahnya.</p>
+  <p>Dasar langsung seluruh Bab 6 dan 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada nilai L² = l(l+1)hbar² rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menukar sudut polar θ dan sudut azimut φ sehingga rumus L̂_z salah variabel.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model nilai L² = l(l+1)hbar²</h3></summary>
+  <summary><h3>B. Bentuk diferensial sederhana L̂_z = −iħ ∂/∂φ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nilai L² = l(l+1)hbar² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan persamaan nilai eigen −iħ dΦ/dφ = mħ Φ(φ) untuk memperoleh fungsi eigen azimut Φ_m(φ) [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata</li>
-    <li>Pokok kegagalan model nilai L² = l(l+1)hbar² pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Persamaan diferensial orde 1 dan solusi eksponensial e^{imφ}</li>
+    <li>Normalisasi 1/√(2π) pada interval [0, 2π]</li>
+    <li>Syarat batas periodik Φ(φ + 2π) = Φ(φ) → m bulat</li>
+    <li>Bukti ortogonalitas fungsi Φ_m(φ)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai L² = l(l+1)hbar² dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (nilai L² = l(l+1)hbar²) diurai lebih dulu, sebab kekeliruan pada studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Φ_m(φ) = (1/√(2π)) e^{imφ}, dengan m ∈ ℤ [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai L² = l(l+1)hbar² bertumpu pada pakem cabang ini: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai L² = l(l+1)hbar² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Integralkan Φ_m*(φ) Φ_{m'}(φ) dari 0 hingga 2π untuk membuktikan δ_{mm'}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata diambil kasus yang memuat nilai L² = l(l+1)hbar², lalu nilai L² = l(l+1)hbar² dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai L² = l(l+1)hbar² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai L² = l(l+1)hbar² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Verifikasi apakah Φ_m(φ) = (1/√(2π)) e^{imφ} ternormalisasi. Penyelesaian: ∫₀^{2π} |Φ_m(φ)|² dφ = (1/2π) ∫₀^{2π} 1 dφ = (2π)/(2π) = 1. Kunci jawaban: Ya, ternormalisasi penuh (= 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Ruang subbab sebelumnya ("Penerapan nilai L² = l(l+1)hbar² pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas deret Fourier umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan nilai L² = l(l+1)hbar² pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan nilai L² = l(l+1)hbar² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar² dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai L² = l(l+1)hbar² sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — nilai L² = l(l+1)hbar² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai L² = l(l+1)hbar² diringkas oleh pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai L² = l(l+1)hbar² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai L² = l(l+1)hbar² dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada nilai L² = l(l+1)hbar², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai L² = l(l+1)hbar² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai L² = l(l+1)hbar² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model nilai L² = l(l+1)hbar²") dan subbab berikutnya ("Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai L² = l(l+1)hbar² sebagai bahan mentahnya.</p>
+  <p>Menjelaskan secara analitis syarat m bulat dari Bab 4E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada nilai L² = l(l+1)hbar² rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa faktor normalisasi 1/√(2π) sehingga integral kuadratnya menghasilkan 2π.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²</h3></summary>
+  <summary><h3>C. Bentuk koordinat bola L̂_x, L̂_y, dan operator tangga L̂_±</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nilai L² = l(l+1)hbar² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan ekspresi L̂_± = ±ħ e^{±iφ} (∂/∂θ ± i cot θ ∂/∂φ) untuk membangun harmonisa bola secara rekursif [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait nilai L² = l(l+1)hbar² dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Bentuk L̂_x dan L̂_y dalam θ dan φ</li>
+    <li>Kombinasi linier L̂_x ± i L̂_y yang jauh lebih ringkas</li>
+    <li>Pemisahan faktor sudut azimut e^{±iφ}</li>
+    <li>Keunggulan L̂_± untuk menaikkan/menurunkan m pada Y_l^m</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai L² = l(l+1)hbar² dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — nilai L² = l(l+1)hbar² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>L̂_± = ±ħ e^{±iφ} (∂/∂θ ± i cot θ ∂/∂φ) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai L² = l(l+1)hbar² bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai L² = l(l+1)hbar² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Perhatikan tanda + untuk L̂_+ dan − untuk L̂_− pada faktor depan maupun koefisien cot θ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata diambil kasus yang memuat nilai L² = l(l+1)hbar², lalu nilai L² = l(l+1)hbar² dikerjakan mengikuti pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai L² = l(l+1)hbar² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai L² = l(l+1)hbar² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Terapkan L̂_+ pada fungsi konstan Y₀⁰ = 1/√(4π). Penyelesaian: Turunan terhadap θ dan φ dari konstanta keduanya 0, sehingga L̂_+ Y₀⁰ = 0 (sesuai batas atas l = 0, m = 0). Kunci jawaban: 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas penurunan manual aturan rantai 3 halaman penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang matriks Pauli". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan studi kasus: nilai L² = l(l+1)hbar² pada sistem nyata dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan langsung untuk menurunkan Y_l^m(θ, φ) pada Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan tanda minus yang sama untuk kedua suku di dalam kurung pada L̂_+.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bentuk koordinat bola operator L̂²</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan L̂² = −ħ² [(1/sin θ) ∂/∂θ (sin θ ∂/∂θ) + (1/sin² θ) ∂²/∂φ²] serta kaitannya dengan Laplacian ∇² [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan Laplacian ∇² menjadi bagian radial dan bagian sudut</li>
+    <li>Identitas ∇² = (1/r²) ∂/∂r(r² ∂/∂r) − L̂²/(ħ² r²)</li>
+    <li>Istilah penghalang sentrifugal L²/(2μr²) pada persamaan radial</li>
+    <li>Makna: L̂² tidak mengandung r ataupun ∂/∂r</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>L̂² = −ħ² [(1/sin θ) ∂/∂θ(sin θ ∂/∂θ) + (1/sin² θ) ∂²/∂φ²] [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi suku sudut di dalam Laplacian bola ∇² dan kalikan dengan −ħ² r².</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tulis suku energi kinetik rotasional dalam Hamiltonian partikel bermassa μ yang bergerak dalam potensial sentral V(r). Penyelesaian: T_rot = −(ħ²/2μr²)[bagian sudut] = L̂² / (2μr²). Untuk keadaan l, nilainya l(l+1)ħ² / (2μr²). Kunci jawaban: L̂²/(2μr²) = l(l+1)ħ²/(2μr²).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penyelesaian persamaan radial atom hidrogen lengkap diulas ringkas pada Bab 17.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Penghubung fundamental antara teori momentum sudut dan energi atom hidrogen.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa tanda negatif di depan ħ² sehingga energi kinetik rotasional menjadi negatif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penghalang sentrifugal dan perilaku dekat inti r → 0</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bagaimana suku l(l+1)ħ²/(2μr²) mendorong elektron menjauhi inti untuk l &gt; 0 [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Untuk l = 0 (orbital s): tidak ada penghalang sentrifugal, |ψ(0)|² ≠ 0</li>
+    <li>Untuk l ≥ 1 (orbital p, d, f): R(r) ∝ r^l → 0 di pusat atom</li>
+    <li>Dampak pada kerapatan peluang di inti atom</li>
+    <li>Peran potensial efektif V_eff(r) = V(r) + l(l+1)ħ²/(2μr²)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>V_eff(r) = −e²/(4πε₀ r) + l(l+1)ħ² / (2μ r²) [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan pangkat 1/r² (tolakan sentrifugal) dengan 1/r (tarikan Coulomb) saat r → 0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Berapakah nilai potensial sentrifugal untuk elektron orbital 2p (l = 1) pada jarak satu jari-jari Bohr r = a₀ = 5,292 × 10⁻¹¹ m? Penyelesaian: V_cent = 1(2) ħ² / (2 m_e a₀²) = ħ² / (m_e a₀²) = 2 × 13,606 eV ≈ 27,21 eV. Kunci jawaban: ≈ 27,2 eV (1 Hartree).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan energi koreksi relativistik Darwin.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan nilai eigen L² dengan struktur fisis orbital atom di Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira penghalang sentrifugal ada pada semua orbital termasuk orbital s (l = 0).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Salah tafsir yang lazim tentang matriks Pauli</h2></summary>
+<summary><h2>Bab 7: Fungsi Harmonisa Bola Y_l^m(θ, φ)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian matriks Pauli dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung matriks Pauli; Penerapan matriks Pauli pada kasus nyata; Batas keabsahan dan kegagalan model matriks Pauli. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang matriks Pauli sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas fungsi eigen bersama operator L̂² dan L̂_z pada bola satuan, yakni harmonisa bola Y_l^m(θ, φ), sifat ortonormalitas, paritas, serta bentuk geometrisnya sebagai orbital s, p, dan d.</p>
 
   <details>
-  <summary><h3>A. Pengertian matriks Pauli dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Persamaan diferensial Legendre dan solusi Y_l^m</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian salah tafsir yang lazim tentang matriks Pauli. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks Pauli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami bagaimana substitusi pemisahan variabel θ dan φ menghasilkan persamaan Legendre terkait [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian matriks Pauli dalam salah tafsir yang lazim tentang matriks Pauli</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Substitusi u = cos θ ke persamaan L̂² Y = l(l+1)ħ² Y</li>
+    <li>Hubungan Y_l^m dengan polinomial Legendre terkait P_l^m(cos θ)</li>
+    <li>Rumus umum dengan konvensi fasa Condon–Shortley</li>
+    <li>Mengapa solusi terbatas pada θ = 0 dan θ = π menuntut l bulat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang matriks Pauli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Y_l^m(θ, φ) = ε √[((2l+1)/(4π)) ((l−|m|)! / (l+|m|)!)] P_l^{|m|}(cos θ) e^{imφ} [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk m positif pakai ε = (−1)^m; untuk m ≤ 0 pakai ε = 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung faktor normalisasi untuk Y₀⁰ (l = 0, m = 0, P₀⁰ = 1). Penyelesaian: √[(1/(4π)) (0!/0!)] = 1/√(4π). Kunci jawaban: Y₀⁰ = 1/√(4π).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang matriks Pauli dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan penyelesaian deret Frobenius untuk persamaan Legendre.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matriks Pauli meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang matriks Pauli. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung matriks Pauli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian salah tafsir yang lazim tentang matriks Pauli. Pada akhir subbab, pembaca sanggup membedakan matriks Pauli dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang matriks Pauli.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang matriks Pauli</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matriks Pauli pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matriks Pauli dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (matriks Pauli) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang matriks Pauli umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matriks Pauli bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matriks Pauli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang matriks Pauli diambil kasus yang memuat matriks Pauli, lalu matriks Pauli dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matriks Pauli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matriks Pauli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang matriks Pauli dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian matriks Pauli dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan matriks Pauli pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian matriks Pauli dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan matriks Pauli pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang matriks Pauli dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan matriks Pauli pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian salah tafsir yang lazim tentang matriks Pauli. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks Pauli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan matriks Pauli pada kasus nyata dalam salah tafsir yang lazim tentang matriks Pauli</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matriks Pauli sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang matriks Pauli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matriks Pauli diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matriks Pauli pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matriks Pauli dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada matriks Pauli, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matriks Pauli yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matriks Pauli dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang matriks Pauli. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matriks Pauli") dan subbab berikutnya ("Batas keabsahan dan kegagalan model matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matriks Pauli sebagai bahan mentahnya.</p>
+  <p>Bentuk eksplisit fungsi eigen orbital dari Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada matriks Pauli rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang matriks Pauli. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melupakan faktor (−1)^m Condon–Shortley sehingga tanda Y_l^{+m} dan Y_l^{−m} tidak konsisten.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model matriks Pauli</h3></summary>
+  <summary><h3>B. Membangun Y_l^m untuk l = 0, 1, dan 2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian salah tafsir yang lazim tentang matriks Pauli. Pada akhir subbab, pembaca sanggup membedakan matriks Pauli dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang matriks Pauli.</p>
+  <p>Menuliskan dan memverifikasi fungsi harmonisa bola untuk orbital s, p, dan d [S2][S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang matriks Pauli</li>
-    <li>Pokok kegagalan model matriks Pauli pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Y₀⁰ = 1/√(4π) (simetris bola sempurna)</li>
+    <li>Y₁⁰ = √(3/4π) cos θ; Y₁^{±1} = ∓√(3/8π) sin θ e^{±iφ}</li>
+    <li>Y₂⁰ = √(5/16π)(3 cos² θ − 1)</li>
+    <li>Pembangunan rekursif dari keadaan tertinggi memakai L̂_−</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Istilah penyusunnya — matriks Pauli — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang matriks Pauli. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Y₁^0 = √(3 / 4π) cos θ; Y₁^{±1} = ∓ √(3 / 8π) sin θ e^{±iφ} [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Terapkan L̂_− pada Y₁^{1} dan normalisasi ulang untuk menghasilkan Y₁⁰ dan Y₁^{−1}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Periksa apakah Y₁⁰ merupakan fungsi eigen L̂_z dengan nilai eigen 0. Penyelesaian: L̂_z Y₁⁰ = −iħ ∂/∂φ [√(3/4π) cos θ] = 0 = 0·ħ Y₁⁰. Kunci jawaban: Ya, m = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang matriks Pauli. Ruang subbab sebelumnya ("Penerapan matriks Pauli pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tabel harmonisa bola hingga l ≥ 4 hanya dirujuk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan matriks Pauli pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dasar bentuk geometris orbital kimia dan fisika atom.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Y₁^{±1} sama persis dengan orbital p_x dan p_y real (p_x, p_y adalah kombinasi liniernya).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait matriks Pauli</h3></summary>
+  <summary><h3>C. Ortonormalitas dan kelengkapan pada permukaan bola</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian salah tafsir yang lazim tentang matriks Pauli. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matriks Pauli — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan ∫ |Y_l^m|² dΩ = 1 dan sifat ortogonal untuk pasangan (l, m) berbeda [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait matriks Pauli dalam salah tafsir yang lazim tentang matriks Pauli</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Elemen sudut ruang dΩ = sin θ dθ dφ</li>
+    <li>Integral ortonormalitas ∫₀^{2π} ∫₀^{π} Y_{l'}^{m'}* Y_l^m sin θ dθ dφ = δ_{l'l} δ_{m'm}</li>
+    <li>Teorema kelengkapan untuk mengekspansi sembarang fungsi sudut f(θ, φ)</li>
+    <li>Teorema penjumlahan harmonisa bola Σ_{m=−l}^l |Y_l^m|² = (2l+1)/(4π)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (matriks Pauli) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang matriks Pauli umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>∫ Y_{l'}^{m'}* Y_l^m dΩ = δ_{l'l} δ_{m'm} [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu sertakan faktor Jacobian sin θ saat mengintegrasikan terhadap θ dari 0 hingga π.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Verifikasi normalisasi Y₁⁰ = √(3/4π) cos θ. Penyelesaian: ∫₀^{2π} dφ ∫₀^{π} (3/4π) cos² θ sin θ dθ = 2π (3/4π) [−cos³ θ / 3]₀^π = (3/2)(2/3) = 1. Kunci jawaban: Tepat 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang matriks Pauli. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model matriks Pauli") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas ekspansi multipol elektrostatik panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengonfirmasi sifat eigen Hermitian dari Bab 2 dan 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan sin θ di dalam integral θ sehingga hasilnya salah.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam matriks Pauli</h3></summary>
+  <summary><h3>D. Simetri paritas harmonisa bola</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian salah tafsir yang lazim tentang matriks Pauli. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matriks Pauli dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa di bawah inversi ruang (r → −r, θ → π − θ, φ → φ + π), harmonisa bola memiliki paritas (−1)^l [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam matriks Pauli dalam salah tafsir yang lazim tentang matriks Pauli</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Transformasi inversi ruang dalam koordinat bola</li>
+    <li>Sifat P_l^m(−cos θ) = (−1)^{l+m} P_l^m(cos θ) dan e^{im(φ+π)} = (−1)^m e^{imφ}</li>
+    <li>Gabungan menghasilkan paritas (−1)^l tak bergantung m</li>
+    <li>Implikasi pada aturan seleksi transisi dipol listrik Δl = ±1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Istilah penyusunnya — matriks Pauli — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang matriks Pauli. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Y_l^m(π − θ, φ + π) = (−1)^l Y_l^m(θ, φ) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek apakah l genap (paritas genap: s, d, g) atau l ganjil (paritas ganjil: p, f).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan paritas orbital 3d (l = 2) dan 4f (l = 3). Penyelesaian: 3d: (−1)² = +1 (genap). 4f: (−1)³ = −1 (ganjil). Kunci jawaban: 3d genap (+1); 4f ganjil (−1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang matriks Pauli dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan seleksi spektroskopi lengkap berada di cabang Spektroskopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang matriks Pauli untuk dipakai pada bab berikutnya, "Bilangan l dan m". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan simetri lobus positif-negatif pada gambar orbital atom.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira paritas bergantung pada bilangan kuantum m alih-alih l.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kombinasi real: orbital p_x, p_y, p_z dan d real</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membentuk fungsi gelombang real yang umum dipakai dalam kimia dan fisika zat padat dari superposisi Y_l^{+m} dan Y_l^{−m} [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>p_z = Y₁⁰</li>
+    <li>p_x = (Y₁^{−1} − Y₁^{1})/√2 ∝ sin θ cos φ = x/r</li>
+    <li>p_y = i(Y₁^{−1} + Y₁^{1})/√2 ∝ sin θ sin φ = y/r</li>
+    <li>Sifat penting: p_x dan p_y tetap eigen L̂² tetapi bukan eigen L̂_z</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>p_x = √(3/4π) (x/r); p_y = √(3/4π) (y/r); p_z = √(3/4π) (z/r) [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan atau kurangkan pasangan ±m lalu bagi √2 untuk memperoleh fungsi real ternormalisasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika elektron berada pada orbital real p_x, berapa nilai ekspektasi ⟨L̂_z⟩ dan peluang mengukur L_z = +ħ? Penyelesaian: Karena p_x = (Y₁^{−1} − Y₁^{1})/√2, peluang masing-masing m = ±1 adalah |±1/√2|² = 1/2, sehingga ⟨L̂_z⟩ = 0. Kunci jawaban: ⟨L̂_z⟩ = 0; peluang +ħ sebesar 50%.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan kelima bentuk real orbital d secara panjang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan perbedaan antara orbital eigen L_z (kompleks) dan orbital real buku kimia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira orbital p_x memiliki nilai eigen L_z = 0 (padahal yang memiliki L_z = 0 adalah p_z!).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Bilangan l dan m</h2></summary>
+<summary><h2>Bab 8: Representasi Matriks Momentum Sudut Orbital</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar bilangan l dan m; Mekanisme bilangan l dan m langkah demi langkah; Batas keabsahan dan kegagalan model bilangan l dan m; Salah tafsir yang lazim mengenai bilangan l dan m. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan l dan m sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan operator abstrak L̂_x, L̂_y, L̂_z, dan L̂² ke dalam matriks berdimensi (2l + 1) × (2l + 1) pada basis |l, m⟩, memberikan contoh eksplisit untuk l = 1 (matriks 3×3) dan melatih operasi aljabar matriksnya.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar bilangan l dan m</h3></summary>
+  <summary><h3>A. Aturan elemen matriks operator momentum sudut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian bilangan l dan m. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan l dan m.</p>
+  <p>Membangun elemen matriks ⟨l, m'| L̂_z |l, m⟩ dan ⟨l, m'| L̂_± |l, m⟩ pada basis terurut dari m tertinggi ke terendah [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam bilangan l dan m</li>
-    <li>Pokok hubungan dasar bilangan l pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Matriks L̂_z bersifat diagonal murni</li>
+    <li>Matriks L̂² bersifat kelipatan matriks identitas l(l+1)ħ² I</li>
+    <li>Matriks L̂_+ hanya memiliki entri tepat di atas diagonal utama</li>
+    <li>Matriks L̂_− hanya memiliki entri tepat di bawah diagonal utama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — bilangan l — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan l dan m. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>(L̂_z)_{m'm} = mħ δ_{m'm}; (L̂_±)_{m'm} = ħ √[l(l+1) − m(m±1)] δ_{m', m±1} [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu sepakati urutan baris/kolom basis dari m = +l turun hingga m = −l.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan l dan m yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk l = 2 (basis 5×5 terurut +2, +1, 0, −1, −2), di baris dan kolom ke berapakah elemen tak-nol pertama dari matriks L̂_+ berada? Penyelesaian: L̂_+ |2, +1⟩ = ħ√6 |2, +2⟩. Jadi pada baris 1 (m'=+2), kolom 2 (m=+1). Kunci jawaban: Baris 1, kolom 2 (bernilai ħ√6).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan l dan m dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme bilangan l dan m langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas representasi matriks berdimensi besar l &gt; 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bilangan l dan m meletakkan bekal bagi seluruh rangkaian bilangan l dan m. Ke depan, hasilnya diteruskan ke "Mekanisme bilangan l dan m langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Transisi aljabar dari operator diferensial menuju matriks Pauli (Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bilangan l dan m ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menaruh entri L̂_+ di bawah diagonal utama (terbalik dengan L̂_−).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme bilangan l dan m langkah demi langkah</h3></summary>
+  <summary><h3>B. Matriks eksplisit 3×3 untuk l = 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian bilangan l dan m. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bilangan l dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan matriks L̂_x, L̂_y, L̂_z, dan L̂² untuk orbital p (l = 1) serta memverifikasi komutatornya [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme bilangan l dalam bilangan l dan m</li>
-    <li>Pokok m langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>L̂_z = ħ diag(1, 0, −1)</li>
+    <li>L̂_+ dan L̂_− dengan entri √2 ħ</li>
+    <li>L̂_x = (ħ/√2) [[0,1,0],[1,0,1],[0,1,0]]</li>
+    <li>L̂_y = (ħ/√2) [[0,−i,0],[i,0,−i],[0,i,0]]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan l dan m sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — bilangan l — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan l dan m. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk l = 1: L̂_x L̂_y − L̂_y L̂_x = iħ L̂_z; L̂_x² + L̂_y² + L̂_z² = 2ħ² I₃ [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan l dan m diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan l dan m pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan matriks secara manual untuk memeriksa sifat Hermitian (L̂_k† = L̂_k) dan jejak (trace) bernilai nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan l dari awal sampai akhir: rumusan soal, penerapan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 pada bilangan l dan m, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan l yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan l dan m dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung kuadrat matriks L̂_z untuk l = 1 dan nilai jejaknya (trace). Penyelesaian: L̂_z² = ħ² diag(1, 0, 1). Trace(L̂_z²) = 2ħ². Kunci jawaban: diag(ħ², 0, ħ²); Trace = 2ħ².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bilangan l dan m. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar bilangan l dan m") dan subbab berikutnya ("Batas keabsahan dan kegagalan model bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas matriks 5×5 untuk l = 2 secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan l dan m sebagai bahan mentahnya.</p>
+  <p>Padanan langsung 3×3 sebelum masuk ke spin-1/2 (matriks Pauli 2×2) di Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada bilangan l dan m rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bilangan l dan m. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa tanda imajiner negatif (−i) pada baris atas matriks L̂_y.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model bilangan l dan m</h3></summary>
+  <summary><h3>C. Nilai eigen dan vektor eigen matriks L̂_x (l = 1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian bilangan l dan m. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan l — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan persamaan karakteristik det(L̂_x − λI) = 0 untuk membuktikan spektrum L̂_x identik dengan L̂_z [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bilangan l dan m</li>
-    <li>Pokok kegagalan model bilangan l pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Polinomial karakteristik λ(λ² − ħ²) = 0</li>
+    <li>Nilai eigen: +ħ, 0, −ħ</li>
+    <li>Vektor eigen ternormalisasi untuk +ħ: (1/2)[1, √2, 1]^T</li>
+    <li>Peluang proyeksi bila keadaan awal |1, 1⟩_z diukur pada sumbu x</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bilangan l dan m dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — bilangan l — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan l dan m. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Nilai eigen L̂_x untuk l = 1 adalah {+ħ, 0, −ħ} [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bilangan l dan m bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bilangan l dan m dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan |⟨1, m_x | 1, m_z⟩|² untuk menghitung peluang hasil pengukuran L_x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan l dan m diambil kasus yang memuat bilangan l, lalu bilangan l dan m dikerjakan mengikuti pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bilangan l dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bilangan l dan m harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah sistem berada pada keadaan |1, 1⟩_z = [1, 0, 0]^T. Berapakah peluang mengukur L_x = +ħ, 0, dan −ħ? Penyelesaian: Vektor eigen +ħ: (1/2)[1, √2, 1]^T ⇒ P(+ħ) = 1/4; vektor 0: (1/√2)[1, 0, −1]^T ⇒ P(0) = 1/2; vektor −ħ: (1/2)[1, −√2, 1]^T ⇒ P(−ħ) = 1/4. Kunci jawaban: 25%, 50%, dan 25%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan l dan m dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme bilangan l dan m langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagonalisasi numerik matriks besar dilewati.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme bilangan l dan m langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bilangan l dan m dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai bilangan l dan m</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian bilangan l dan m. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan l dan m.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai bilangan l dalam bilangan l dan m</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bilangan l dan m dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — bilangan l — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bilangan l dan m. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bilangan l dan m bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bilangan l dan m dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bilangan l dan m diambil kasus yang memuat bilangan l, lalu bilangan l dan m dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bilangan l dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bilangan l dan m harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bilangan l dan m. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bilangan l dan m") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan bilangan l dan m dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melatih teknik proyeksi yang akan dipakai berulang pada Bab 11–12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada bilangan l dan m, kekeliruan khas pembaca adalah tertukar antara bilangan l dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira peluang memperoleh +ħ, 0, −ħ pada pengukuran L_x dari |1, 1⟩_z masing-masing sama rata 1/3.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam bilangan l dan m</h3></summary>
+  <summary><h3>D. Jejak (trace) dan determinan matriks momentum sudut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian bilangan l dan m. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bilangan l dan m.</p>
+  <p>Membuktikan sifat invarian basis: Tr(L̂_k) = 0 dan Tr(L̂_k²) = (1/3) j(j+1)(2j+1) ħ² [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bilangan l dalam bilangan l dan m</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Jumlah nilai eigen dari −j hingga +j selalu nol → Tr(L̂_k) = 0</li>
+    <li>Invariansi jejak terhadap rotasi sumbu</li>
+    <li>Determinan L̂_z = 0 untuk semua l bulat (karena memuat nilai eigen 0)</li>
+    <li>Determinan ≠ 0 untuk semua j setengah bulat (seperti spin 1/2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — bilangan l — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bilangan l dan m, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tr(L̂_x²) = Tr(L̂_y²) = Tr(L̂_z²) = (1/3) j(j+1)(2j+1) ħ² [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan rumus deret kuadrat 1² + 2² + ... + l² = l(l+1)(2l+1)/6 untuk memverifikasi Tr(L̂_z²).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bilangan l dan m yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Hitung Tr(L̂_z²) untuk l = 2 menggunakan rumus cepat. Penyelesaian: (1/3)(2)(3)(5)ħ² = 10ħ². Verifikasi manual: (−2)² + (−1)² + 0² + 1² + 2² = 10ħ². Kunci jawaban: 10ħ².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bilangan l dan m dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan identitas jejak untuk produk empat operator atau lebih.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bilangan l dan m untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang matriks Pauli". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Cek silang cepat untuk mendeteksi salah ketik matriks.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira determinan L̂_z sama dengan nol untuk semua momentum sudut termasuk spin-1/2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Komponen arah sembarang n̂ · L̂</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membentuk matriks proyeksi momentum sudut sepanjang vektor satuan n̂ = (sin θ cos φ, sin θ sin φ, cos θ) [S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi L̂_n = n_x L̂_x + n_y L̂_y + n_z L̂_z</li>
+    <li>Sifat spektrum L̂_n selalu sama dengan L̂_z akibat isotropi ruang</li>
+    <li>Evaluasi matriks untuk arah diagonal n̂ = (1, 1, 0)/√2</li>
+    <li>Kaitannya dengan pengukuran Stern–Gerlach miring pada Bab 12</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>L̂_n = L̂_x sin θ cos φ + L̂_y sin θ sin φ + L̂_z cos θ [S3].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan vektor arah ternormalisasi n_x² + n_y² + n_z² = 1 sebelum menghitung nilai eigen.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung nilai eigen operator L̂_n = (L̂_x + L̂_z)/√2 untuk l = 1. Penyelesaian: Karena n̂ = (1/√2, 0, 1/√2) adalah vektor satuan, nilai eigennya tetap {+ħ, 0, −ħ}. Kunci jawaban: {+ħ, 0, −ħ}.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas operator rotasi berhingga exp(−iθ n̂·L̂/ħ) secara panjang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Jembatan langsung menuju operator σ · n̂ pada Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi vektor arah (1, 1, 0) dengan √2 sehingga spektrum meleset faktor √2.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Sejarah perkembangan pemahaman tentang matriks Pauli</h2></summary>
+<summary><h2>Bab 9: Spin Elektron Intrinsik (s = 1/2 dan m_s = ±1/2)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar matriks Pauli; Bukti, data, dan contoh pendukung matriks Pauli; Batas keabsahan dan kegagalan model matriks Pauli; Salah tafsir yang lazim mengenai matriks Pauli. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang matriks Pauli sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan momentum sudut intrinsik elektron s = 1/2, bilangan kuantum m_s = ±1/2, struktur ruang Hilbert dua dimensi (spinor), serta batas tegas bahwa dinamika spin dalam medan magnet dibahas terpisah di Buku 07.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar matriks Pauli</h3></summary>
+  <summary><h3>A. Pengantar konsep spin intrinsik elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks Pauli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami alasan historis dan eksperimental perlunya momentum sudut intrinsik dua keadaan bagi elektron (Uhlenbeck–Goudsmit, 1925) [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang matriks Pauli</li>
-    <li>Pokok hubungan dasar matriks Pauli pada subbab ini</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dua hasil diskret eksperimen pemisahan berkas atom perak (Stern–Gerlach)</li>
+    <li>Kebutuhan menjelaskan struktur halus (fine structure) garis spektrum atom</li>
+    <li>Tidak adanya variabel posisi (r, p) dalam operator spin Ŝ</li>
+    <li>Nilai eigen intrinsik tetap: s = 1/2 dan S² = (3/4)ħ²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matriks Pauli dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — matriks Pauli — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang matriks Pauli. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>s = 1/2; S² = s(s+1)ħ² = (3/4)ħ²; |S| = (√3/2)ħ ≈ 0,866ħ [S1][S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matriks Pauli bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matriks Pauli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jangan pernah mencoba menurunkan Ŝ dari r̂ × p̂; perlakukan Ŝ sebagai postulat aljabar murni.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang matriks Pauli diambil kasus yang memuat matriks Pauli, lalu matriks Pauli dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matriks Pauli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matriks Pauli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung nilai magnitudo spin elektron |S| dalam satuan J·s memakai CODATA 2022. Penyelesaian: |S| = (√3/2) × 1,054 572 × 10⁻³⁴ ≈ 0,866 025 × 1,054 572 × 10⁻³⁴ ≈ 9,133 × 10⁻³⁵ J·s. Kunci jawaban: ≈ 9,13 × 10⁻³⁵ J·s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang matriks Pauli. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas persamaan Dirac relativistik yang memunculkan spin secara alami.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matriks Pauli meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang matriks Pauli dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penerapan langsung j = 1/2 yang sebelumnya muncul secara matematis di Bab 4B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada matriks Pauli, kekeliruan khas pembaca adalah tertukar antara matriks Pauli dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyatakan nilai magnitudo spin elektron sebagai (1/2)ħ (itu adalah nilai proyeksi |S_z|, bukan |S|!).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung matriks Pauli</h3></summary>
+  <summary><h3>B. Bilangan kuantum m_s = ±1/2 dan sudut orientasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matriks Pauli — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung nilai proyeksi S_z = ±ħ/2 serta sudut kerucut orientasi spin relatif terhadap sumbu z [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang matriks Pauli</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matriks Pauli pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hanya ada 2s + 1 = 2 keadaan dasar: spin up (+1/2) dan spin down (−1/2)</li>
+    <li>Sudut θ_+ = arccos(1/√3) ≈ 54,7°</li>
+    <li>Sudut θ_− = arccos(−1/√3) ≈ 125,3°</li>
+    <li>Tidak ada keadaan m_s = 0 sehingga spin tidak pernah tegak lurus sumbu z</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Unsur istilah yang menyusunnya (matriks Pauli) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang matriks Pauli umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>S_z = m_s ħ = ±(1/2) ħ; cos θ = ±1/√3 [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi bahwa θ_+ + θ_− = 180°.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Berapakah selisih sudut antara kedua orientasi kerucut spin elektron m_s = +1/2 dan m_s = −1/2? Penyelesaian: θ_− − θ_+ = 125,26° − 54,74° ≈ 70,5°. Kunci jawaban: ≈ 70,5° (sudut tetrahedral!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang matriks Pauli dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar matriks Pauli") dan subbab berikutnya ("Batas keabsahan dan kegagalan model matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas interaksi momen magnetik spin dengan medan magnet B (Buku 07).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model matriks Pauli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks Pauli tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang matriks Pauli</li>
-    <li>Pokok kegagalan model matriks Pauli pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — matriks Pauli — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang matriks Pauli. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang matriks Pauli. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matriks Pauli") dan subbab berikutnya ("Salah tafsir yang lazim mengenai matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai matriks Pauli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matriks Pauli dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai matriks Pauli dalam sejarah perkembangan pemahaman tentang matriks Pauli</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matriks Pauli sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang matriks Pauli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matriks Pauli diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matriks Pauli pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matriks Pauli dari awal sampai akhir: rumusan soal, penerapan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR pada matriks Pauli, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matriks Pauli yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matriks Pauli dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang matriks Pauli. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model matriks Pauli") dan subbab berikutnya ("Pertanyaan terbuka terkait matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matriks Pauli sebagai bahan mentahnya.</p>
+  <p>Melanjutkan analisis kuantisasi ruang Bab 5 ke sistem dua tingkat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada matriks Pauli rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang matriks Pauli. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira spin 'up' dan 'down' menunjuk tepat 0° dan 180° terhadap sumbu z.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait matriks Pauli</h3></summary>
+  <summary><h3>C. Basis spinor dua komponen |↑⟩ dan |↓⟩</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matriks Pauli dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merepresentasikan keadaan spin umum sebagai vektor kolom kompleks berdimensi dua χ = [α, β]^T [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait matriks Pauli dalam sejarah perkembangan pemahaman tentang matriks Pauli</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Definisi χ_+ = |↑⟩ = [1, 0]^T dan χ_− = |↓⟩ = [0, 1]^T</li>
+    <li>Syarat normalisasi |α|² + |β|² = 1</li>
+    <li>Makna fisis |α|² = peluang spin up dan |β|² = peluang spin down</li>
+    <li>Ketidakrelevanan fasa global e^{iγ}</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Unsur istilah yang menyusunnya (matriks Pauli) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang matriks Pauli umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>χ = α |↑⟩ + β |↓⟩ = [α, β]^T dengan |α|² + |β|² = 1 [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk menormalisasi spinor tak ternormalisasi [a, b]^T, bagi dengan √(|a|² + |b|²).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Normalisasikan spinor χ = [3, 4i]^T dan hitung peluang memperoleh S_z = −ħ/2. Penyelesaian: Norma = √(3² + |4i|²) = √(9 + 16) = 5. Maka χ = [3/5, 4i/5]^T. P(−ħ/2) = |4i/5|² = 16/25 = 0,64. Kunci jawaban: χ = [3/5, 4i/5]^T; peluang 64%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang matriks Pauli. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai matriks Pauli") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas spinor Lorentz 4-komponen (bispinor Dirac).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan matriks Pauli</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Pada akhir subbab, pembaca sanggup membedakan matriks Pauli dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang matriks Pauli.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan matriks Pauli dalam sejarah perkembangan pemahaman tentang matriks Pauli</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matriks Pauli, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang matriks Pauli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matriks Pauli.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matriks Pauli, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang matriks Pauli yang memuat matriks Pauli: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada matriks Pauli baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matriks Pauli diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matriks Pauli, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang matriks Pauli dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait matriks Pauli") dan subbab berikutnya ("Sintesis sementara mengenai matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai matriks Pauli", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Notasi wajib untuk seluruh Bab 10–14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada matriks Pauli ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung peluang dengan menguadratkan bilangan kompleks β² alih-alih modulus kuadrat |β|².</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai matriks Pauli</h3></summary>
+  <summary><h3>D. Aljabar komutasi dan operator tangga spin Ŝ_+, Ŝ_−</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks Pauli secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang matriks Pauli. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matriks Pauli dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan ulang relasi [Ŝ_x, Ŝ_y] = iħ Ŝ_z dan matriks 2×2 dari operator penaik/penurun spin [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai matriks Pauli dalam sejarah perkembangan pemahaman tentang matriks Pauli</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Aksi Ŝ_+ |↓⟩ = ħ |↑⟩ dan Ŝ_+ |↑⟩ = 0</li>
+    <li>Aksi Ŝ_− |↑⟩ = ħ |↓⟩ dan Ŝ_− |↓⟩ = 0</li>
+    <li>Sifat nilpoten: Ŝ_+² = Ŝ_−² = 0</li>
+    <li>Kaitannya langsung dengan matriks Pauli σ_±</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matriks Pauli dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — matriks Pauli — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang matriks Pauli, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ŝ_+ = ħ [[0, 1], [0, 0]]; Ŝ_− = ħ [[0, 0], [1, 0]] [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matriks Pauli bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matriks Pauli dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan fakta Ŝ_+ |↑⟩ = 0 dan Ŝ_− |↓⟩ = 0 sebagai cara cepat menyederhanakan aljabar spin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang matriks Pauli diambil kasus yang memuat matriks Pauli, lalu matriks Pauli dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matriks Pauli dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matriks Pauli harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Evaluasi Ŝ_+ Ŝ_− + Ŝ_− Ŝ_+ untuk spin-1/2. Penyelesaian: Ŝ_+ Ŝ_− = ħ² [[1,0],[0,0]]; Ŝ_− Ŝ_+ = ħ² [[0,0],[0,1]]. Jumlahnya ħ² I₂. Kunci jawaban: ħ² I₂.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang matriks Pauli dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan matriks Pauli") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas operator tangga bosonik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan matriks Pauli" sebagai bekal masuk; tanpa bekal itu, matriks Pauli kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang matriks Pauli untuk dipakai pada bab berikutnya, "Teknik analisis terkait operator L² dan Lz". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang matriks Pauli dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mempersiapkan penurunan eksplisit ketiga matriks Pauli di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Ŝ_+ menghasilkan faktor √2 seperti pada orbital l = 1 (untuk s = 1/2, faktornya tepat 1!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan spin partikel dasar lain sebagai pembanding</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan spin elektron (s = 1/2) dengan foton (s = 1), pion (s = 0), dan partikel komposit lain [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fermion (s setengah bulat: 1/2, 3/2, ...): elektron, proton, neutron</li>
+    <li>Boson (s bulat: 0, 1, 2, ...): foton, pion, Higgs</li>
+    <li>Hubungan langsung dengan prinsip larangan Pauli (dibahas ringkas di Bab 14)</li>
+    <li>Keunikan elektron sebagai fermion bermuatan paling ringan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyaknya proyeksi m_s: proton/elektron (2), deuteron s=1 (3), partikel Δ s=3/2 (4) [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung 2s + 1 untuk menentukan dimensi ruang spin internal setiap partikel.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Berapakah nilai eigen S² untuk partikel ber-spin s = 3/2? Penyelesaian: S² = (3/2)(3/2 + 1)ħ² = (3/2)(5/2)ħ² = (15/4)ħ² = 3,75ħ². Kunci jawaban: (15/4)ħ² (dengan 4 proyeksi: ±3/2, ±1/2).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori model standar partikel elementer di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menempatkan elektron s = 1/2 dalam lanskap fisika modern.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua partikel elementer memiliki spin s = 1/2.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Nilai ekspektasi dan ketidakpastian pada spinor sembarang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung ⟨Ŝ_z⟩ dan σ_{S_z} langsung dari koefisien spinor α dan β [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>⟨Ŝ_z⟩ = (ħ/2)(|α|² − |β|²)</li>
+    <li>Ŝ_z² = (ħ²/4) I₂ sehingga ⟨Ŝ_z²⟩ = ħ²/4 selalu konstan</li>
+    <li>Simpangan baku σ_{S_z} = ħ |α| |β|</li>
+    <li>Kasus ekstrem α = β = 1/√2 memberikan σ_{S_z} = ħ/2 maksimum</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>⟨Ŝ_z⟩ = (ħ/2)(|α|² − |β|²); σ_{S_z} = ħ |α β| [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Manfaatkan fakta Ŝ_k² = (ħ²/4) I₂ untuk menyederhanakan perhitungan varians.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung ⟨Ŝ_z⟩ dan σ_{S_z} untuk spinor χ = [3/5, 4i/5]^T. Penyelesaian: ⟨Ŝ_z⟩ = (ħ/2)(9/25 − 16/25) = −(7/50)ħ. σ_{S_z} = ħ(3/5)(4/5) = (12/25)ħ = 0,48ħ. Kunci jawaban: ⟨Ŝ_z⟩ = −0,14ħ; σ_{S_z} = 0,48ħ.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup matriks densitas untuk keadaan campuran.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melatih kefasihan matriks sebelum masuk ke sifat aljabar Pauli Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira nilai ⟨Ŝ_z⟩ hanya boleh bernilai ±ħ/2 (nilai ekspektasi rata-rata boleh berada di antara −ħ/2 dan +ħ/2!).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Teknik analisis terkait operator L² dan Lz</h2></summary>
+<summary><h2>Bab 10: Matriks Pauli dan Aljabar Spin-1/2</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui bukti, data, dan contoh pendukung operator L² dan Lz; Penerapan operator L² dan Lz pada kasus nyata; Batas keabsahan dan kegagalan model operator L² dan Lz; Pertanyaan terbuka terkait operator L² dan Lz. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait operator L² dan Lz sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah ketiga matriks Pauli σ_x, σ_y, σ_z secara menyeluruh: sifat Hermitian, uniter, involutif, relasi komutasi dan antikomutasi, hingga ekspansi operator 2×2 sembarang dan bola Bloch.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung operator L² dan Lz</h3></summary>
+  <summary><h3>A. Definisi eksplisit ketiga matriks Pauli</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian teknik analisis terkait operator L² dan Lz. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operator L² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan Ŝ = (ħ/2) σ serta menuliskan σ_x, σ_y, σ_z dalam bentuk standar 2×2 [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam teknik analisis terkait operator L² dan Lz</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung operator L² pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>σ_x = [[0, 1], [1, 0]]</li>
+    <li>σ_y = [[0, −i], [i, 0]]</li>
+    <li>σ_z = [[1, 0], [0, −1]]</li>
+    <li>Jejak nol (Tr σ_k = 0) dan determinan det(σ_k) = −1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operator L² dan Lz dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ŝ_k = (ħ/2) σ_k; Tr(σ_k) = 0; det(σ_k) = −1 [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operator L² dan Lz bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operator L² dan Lz dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan basis {|↑⟩, |↓⟩} dan hafalkan posisi elemen +1, −1, −i, +i secara tepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait operator L² dan Lz diambil kasus yang memuat operator L², lalu operator L² dan Lz dikerjakan mengikuti pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operator L² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operator L² dan Lz harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Verifikasi determinan dan jejak untuk σ_y = [[0, −i], [i, 0]]. Penyelesaian: Tr(σ_y) = 0 + 0 = 0. det(σ_y) = (0)(0) − (−i)(i) = −(−i²) = −(+1) = −1. Kunci jawaban: Tr = 0; det = −1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait operator L² dan Lz. Ruang subbab berikutnya ("Penerapan operator L² dan Lz pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas matriks Dirac gamma 4×4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, operator L² dan Lz meletakkan bekal bagi seluruh rangkaian teknik analisis terkait operator L² dan Lz. Ke depan, hasilnya diteruskan ke "Penerapan operator L² dan Lz pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan teknik analisis terkait operator L² dan Lz dengan pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan operator L² dan Lz pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian teknik analisis terkait operator L² dan Lz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operator L² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan operator L² dalam teknik analisis terkait operator L² dan Lz</li>
-    <li>Pokok lz pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait operator L² dan Lz. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung operator L² dan Lz") dan subbab berikutnya ("Batas keabsahan dan kegagalan model operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Peralatan matematika inti untuk Bab 11–14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada operator L² dan Lz ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis det(σ_y) = +1 akibat salah tanda saat mengalikan (−i)(i) = +1.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model operator L² dan Lz</h3></summary>
+  <summary><h3>B. Sifat Hermitian, uniter, dan involutif (σ_k² = I)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian teknik analisis terkait operator L² dan Lz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operator L² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa matriks Pauli adalah satu-satunya set matriks 2×2 dasar yang sekaligus Hermitian, uniter, dan berkuadrat identitas [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam teknik analisis terkait operator L² dan Lz</li>
-    <li>Pokok kegagalan model operator L² pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>σ_k† = σ_k (Hermitian)</li>
+    <li>σ_k² = I₂ (involutif)</li>
+    <li>σ_k† σ_k = σ_k² = I₂ (uniter)</li>
+    <li>Nilai eigen setiap σ_k adalah +1 dan −1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (operator L²) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait operator L² dan Lz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>σ_x² = σ_y² = σ_z² = I₂ [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan σ_k² = I₂ untuk memotong pangkat tinggi matriks Pauli secara langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sederhanakan σ_y⁵ dan σ_x⁸. Penyelesaian: Karena σ² = I, σ_y⁵ = (σ_y²)² σ_y = σ_y; σ_x⁸ = (σ_x²)⁴ = I₂. Kunci jawaban: σ_y dan I₂.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait operator L² dan Lz. Ruang subbab sebelumnya ("Penerapan operator L² dan Lz pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ekstensi matriks Gell-Mann 3×3 untuk SU(3).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan operator L² dan Lz pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadikan perhitungan eksponensial matriks e^{−iθ σ_k / 2} sangat sederhana di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sifat σ_k² = I berlaku untuk operator orbital l = 1 (tidak berlaku untuk l &gt; 1/2!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait operator L² dan Lz</h3></summary>
+  <summary><h3>C. Relasi komutasi, antikomutasi, dan produk terpadu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian teknik analisis terkait operator L² dan Lz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operator L² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan identitas tunggal σ_i σ_j = δ_ij I + i ε_ijk σ_k [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait operator L² dalam teknik analisis terkait operator L² dan Lz</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Komutator: [σ_i, σ_j] = 2i ε_ijk σ_k</li>
+    <li>Antikomutator: {σ_i, σ_j} = 2 δ_ij I</li>
+    <li>Produk siklik: σ_x σ_y = i σ_z, σ_y σ_z = i σ_x, σ_z σ_x = i σ_y</li>
+    <li>Konsekuensi faktor 2 dari hubungan Ŝ = (ħ/2) σ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (operator L²) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait operator L² dan Lz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>σ_i σ_j = δ_ij I₂ + i ε_ijk σ_k [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji setiap hasil perkalian menggunakan i = x, j = y, k = z lalu tukar urutan indeks untuk mengecek tanda negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sederhanakan produk σ_x σ_y σ_z. Penyelesaian: σ_x σ_y = i σ_z, sehingga (i σ_z) σ_z = i σ_z² = i I₂. Kunci jawaban: i I₂.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait operator L² dan Lz. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model operator L² dan Lz") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas aljabar Clifford abstrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Identitas yang paling sering dipakai dalam manipulasi spinor dan gerbang kuantum.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor 2 pada [σ_x, σ_y] = 2i σ_z (sering tertukar dengan [Ŝ_x, Ŝ_y] = iħ Ŝ_z).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam operator L² dan Lz</h3></summary>
+  <summary><h3>D. Proyeksi σ · n̂ dan vektor eigen arah sembarang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian teknik analisis terkait operator L² dan Lz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operator L² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai eigen ±1 serta vektor eigen dari operator σ · n̂ untuk vektor satuan n̂(θ, φ) [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam operator L² dalam teknik analisis terkait operator L² dan Lz</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Bentuk matriks σ · n̂ = [[cos θ, sin θ e^{−iφ}], [sin θ e^{iφ}, −cos θ]]</li>
+    <li>Bukti (σ · n̂)² = |n̂|² I₂</li>
+    <li>Vektor eigen +1: |+n̂⟩ = [cos(θ/2), sin(θ/2) e^{iφ}]^T</li>
+    <li>Vektor eigen −1: |−n̂⟩ = [−sin(θ/2), cos(θ/2) e^{iφ}]^T</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (operator L²) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait operator L² dan Lz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>|+n̂⟩ = [cos(θ/2), sin(θ/2) e^{iφ}]^T [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perhatikan munculnya sudut setengah θ/2 yang menjadi ciri khas spinor spin-1/2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem holografi merekam amplitudo dan fase sekaligus diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Peroleh vektor eigen |+x⟩ (θ = 90°, φ = 0) dan |+y⟩ (θ = 90°, φ = 90°) dari rumus umum. Penyelesaian: θ/2 = 45°, cos 45° = sin 45° = 1/√2. Untuk x (φ=0): (1/√2)[1, 1]^T. Untuk y (φ=π/2, e^{iπ/2}=i): (1/√2)[1, i]^T. Kunci jawaban: |+x⟩ = [1, 1]^T/√2; |+y⟩ = [1, i]^T/√2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait operator L² dan Lz. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait operator L² dan Lz") dan subbab berikutnya ("Sintesis sementara mengenai operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dinamika osilasi Rabi dalam medan luar tidak dibahas (Buku 07).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penghubung langsung menuju bola Bloch pada subbab 10E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan sudut θ penuh alih-alih θ/2 ke dalam komponen spinor.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai operator L² dan Lz</h3></summary>
+  <summary><h3>E. Ekspansi matriks 2×2 dan representasi bola Bloch</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian teknik analisis terkait operator L² dan Lz. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok operator L² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memetakan setiap keadaan spin murni ke satu titik unik pada permukaan bola Bloch berjari-jari 1 [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai operator L² dalam teknik analisis terkait operator L² dan Lz</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Setiap matriks 2×2 dapat ditulis sebagai M = c₀ I + c · σ</li>
+    <li>Koefisien c₀ = (1/2) Tr(M) dan c_k = (1/2) Tr(M σ_k)</li>
+    <li>Vektor Bloch r = (⟨σ_x⟩, ⟨σ_y⟩, ⟨σ_z⟩) dengan |r| = 1 untuk keadaan murni</li>
+    <li>Pemetaan 6 kutub utama: ±x, ±y, ±z</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>r = (⟨σ_x⟩, ⟨σ_y⟩, ⟨σ_z⟩) = (sin θ cos φ, sin θ sin φ, cos θ) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: holografi merekam amplitudo dan fase sekaligus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung nilai ekspektasi ketiga matriks Pauli untuk menentukan koordinat titik pada bola Bloch.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan koordinat vektor Bloch untuk keadaan |+y⟩ = (1/√2)[1, i]^T. Penyelesaian: ⟨σ_x⟩ = 0, ⟨σ_y⟩ = +1, ⟨σ_z⟩ = 0. Kunci jawaban: r = (0, 1, 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait operator L² dan Lz. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bola Bloch keadaan campuran (|r| &lt; 1) di ranah informasi kuantum hanya disebut singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait operator L² dan Lz untuk dipakai pada bab berikutnya, "Mekanisme di balik spin s". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Alat visualisasi paling intuitif untuk rotasi spinor di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira keadaan ortogonal |↑⟩ dan |↓⟩ berjarak 90° di bola Bloch (keduanya berlawanan 180° sebagai kutub utara dan selatan!).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Mekanisme di balik spin s</h2></summary>
+<summary><h2>Bab 11: Rotasi Spinor dan Tanda Negatif 360°</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar spin s; Mekanisme spin s langkah demi langkah; Penerapan spin s pada kasus nyata; Salah tafsir yang lazim mengenai spin s. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik spin s sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan operator rotasi uniter spin-1/2 U(n̂, φ) = exp(−i φ σ · n̂ / 2) serta menjelaskan fenomena unik bahwa spinor berubah tanda menjadi −χ pada rotasi penuh 360° dan baru kembali ke +χ pada rotasi 720°.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar spin s</h3></summary>
+  <summary><h3>A. Operator rotasi spin-1/2 dan rumus Euler matriks Pauli</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian mekanisme di balik spin s. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spin s tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan identitas exp(−i φ σ · n̂ / 2) = cos(φ/2) I − i sin(φ/2) (σ · n̂) menggunakan sifat involutif (σ · n̂)² = I [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik spin s</li>
-    <li>Pokok hubungan dasar spin s pada subbab ini</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ekspansi deret Taylor eksponensial matriks</li>
+    <li>Pemisahan suku pangkat genap (cos) dan ganjil (−i sin)</li>
+    <li>Sifat uniter U† U = I dan det(U) = +1</li>
+    <li>Verifikasi struktur grup SU(2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — spin s — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik spin s, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>U(n̂, φ) = cos(φ/2) I₂ − i sin(φ/2) (σ · n̂) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Substitusikan sumbu n̂ (x, y, atau z) dan sudut φ dalam radian ke dalam rumus tertutup Euler.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tuliskan matriks eksplisit rotasi R_z(π/2) sebesar 90° mengelilingi sumbu z. Penyelesaian: φ/2 = π/4, cos(π/4) = sin(π/4) = 1/√2. R_z(π/2) = (1/√2) diag(1 − i, 1 + i) = diag(e^{−iπ/4}, e^{+iπ/4}). Kunci jawaban: diag(e^{−iπ/4}, e^{+iπ/4}).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme spin s langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan homomorfisme grup Lie SU(2) → SO(3) secara abstrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spin s meletakkan bekal bagi seluruh rangkaian mekanisme di balik spin s. Ke depan, hasilnya diteruskan ke "Mekanisme spin s langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik spin s dengan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggunakan langsung sifat σ_k² = I₂ dari Bab 10B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada spin s, kekeliruan khas pembaca adalah tertukar antara spin s dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasukkan sudut φ penuh alih-alih φ/2 ke dalam argumen cos dan sin.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme spin s langkah demi langkah</h3></summary>
+  <summary><h3>B. Rotasi 2π menghasilkan tanda minus (−χ) pada spinor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian mekanisme di balik spin s. Pada akhir subbab, pembaca sanggup membedakan spin s dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik spin s.</p>
+  <p>Membuktikan bahwa U(n̂, 2π) = −I₂ sehingga spinor baru kembali ke keadaan semula setelah rotasi 4π (720°) [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme spin s langkah demi langkah dalam mekanisme di balik spin s</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Substitusi φ = 2π menghasilkan cos π = −1 dan sin π = 0</li>
+    <li>Perbedaan fasa global −1 tidak mengubah peluang |⟨χ⟩|² untuk spin tunggal</li>
+    <li>Namun fasa relatif −1 terukur nyata pada interferometri neutron (Rauch et al., 1975)</li>
+    <li>Analogi sabuk Dirac / trik piring untuk memahami rotasi 720°</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>U(n̂, 2π) = −I₂; U(n̂, 4π) = +I₂ [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji efek fasa relatif dengan merotasi hanya satu cabang interferensi sebesar 2π.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah berkas spinor terbelah menjadi dua jalur: jalur A tidak dirotasi, jalur B dirotasi 2π lalu digabungkan kembali. Bagaimana pola interferensinya? Penyelesaian: Jalur B memperoleh faktor −1 sehingga amplitudo totalnya ψ_A + (−ψ_B) = ψ_A − ψ_B, berubah dari konstruktif menjadi destruktif. Kunci jawaban: Terjadi pergeseran fasa π (interferensi destruktif di pusat).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik spin s. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar spin s") dan subbab berikutnya ("Penerapan spin s pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail teknis interferometer kristal silikon tunggal neutron di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan spin s pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
+  <p>Konfirmasi langsung sifat ganda spin-1/2 dari Bab 4E dan 10D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada spin s rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik spin s. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira tanda minus pada rotasi 360° tidak pernah bisa teramati secara eksperimental.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Penerapan spin s pada kasus nyata</h3></summary>
+  <summary><h3>C. Transformasi nilai ekspektasi vektor spin di bawah rotasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian mekanisme di balik spin s. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spin s tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa meski spinor χ bertransformasi dengan sudut φ/2, nilai ekspektasi vektor ⟨σ⟩ berputar tepat sebesar sudut klasik φ [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan spin s pada kasus nyata dalam mekanisme di balik spin s</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Evaluasi U† σ_x U untuk rotasi sumbu z sebesar φ</li>
+    <li>Hasil: σ_x cos φ − σ_y sin φ (rotasi klasik penuh)</li>
+    <li>Kesesuaian dengan teorema Ehrenfest dan bola Bloch</li>
+    <li>Rekonsiliasi tanda minus 2π: (−I)† σ_k (−I) = +σ_k</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>U† (σ · v) U = σ · (R_SO(3) v) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan R_z(φ) pada keadaan |+x⟩ = [1, 1]^T/√2 untuk memverifikasi putaran pada bidang ekuator bola Bloch.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Keadaan awal |+x⟩ dirotasi 90° mengelilingi sumbu z dengan R_z(π/2). Keadaan manakah yang dihasilkan? Penyelesaian: R_z(π/2)|+x⟩ = (1/√2)[e^{−iπ/4}, e^{+iπ/4}]^T = e^{−iπ/4} (1/√2)[1, i]^T = e^{−iπ/4} |+y⟩. Kunci jawaban: |+y⟩ (hingga fasa global).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik spin s. Ruang subbab sebelumnya ("Mekanisme spin s langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dinamika presesi waktu akibat medan magnet dibahas di Buku 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme spin s langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
+  <p>Menghubungkan aljabar spinor Bab 10 dengan rotasi ruang tiga dimensi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada spin s rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik spin s. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira vektor ekspektasi ⟨S⟩ juga hanya berputar 180° saat sistem diputar 360°.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai spin s</h3></summary>
+  <summary><h3>D. Matriks rotasi R_x(φ) dan R_y(φ) untuk manipulasi spin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian mekanisme di balik spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menuliskan matriks eksplisit rotasi terhadap sumbu x dan y serta penerapannya pada keadaan |↑⟩ dan |↓⟩ [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai spin s dalam mekanisme di balik spin s</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>R_y(φ) = [[cos(φ/2), −sin(φ/2)], [sin(φ/2), cos(φ/2)]] (bernilai real murni)</li>
+    <li>R_x(φ) = [[cos(φ/2), −i sin(φ/2)], [−i sin(φ/2), cos(φ/2)]]</li>
+    <li>Pemetaan |↑⟩ oleh R_y(π/2) → |+x⟩</li>
+    <li>Pemetaan |↑⟩ oleh R_y(π) → |↓⟩ (pembalikan spin penuh)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_y(φ) = [[cos(φ/2), −sin(φ/2)], [sin(φ/2), cos(φ/2)]] [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa apakah R_y(π) menukar |↑⟩ menjadi |↓⟩ dengan tanda sesuai konvensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung hasil aksi R_y(π) pada keadaan |↑⟩ = [1, 0]^T. Penyelesaian: cos(π/2) = 0, sin(π/2) = 1. R_y(π)|↑⟩ = [[0, −1], [1, 0]][1, 0]^T = [0, 1]^T = |↓⟩. Kunci jawaban: |↓⟩ (spin terbalik 180°).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik spin s. Ruang subbab sebelumnya ("Penerapan spin s pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas pulsa NMR/ESR fisik untuk melaksanakan rotasi tersebut (Buku 07).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan spin s pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik spin s dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Peralatan hitung langsung untuk eksperimen filter berurutan di Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada spin s, kekeliruan khas pembaca adalah tertukar antara spin s dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah menempatkan tanda minus pada elemen baris pertama kolom kedua matriks R_y(φ).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang spin s</h3></summary>
+  <summary><h3>E. Sudut Euler dan dekomposisi rotasi umum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian mekanisme di balik spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami bagaimana sembarang rotasi 3D dapat disusun sebagai hasil kali tiga rotasi berurutan R_z(α) R_y(β) R_z(γ) [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang spin s dalam mekanisme di balik spin s</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Urutan konvensi z–y–z dalam mekanika kuantum</li>
+    <li>Keunggulan sudut Euler dalam memisahkan ketergantungan azimut dan polar</li>
+    <li>Pengecekan determinan det(R_Euler) = 1</li>
+    <li>Bentuk singkat R_y(β) untuk memetakan |↑⟩ ke sembarang arah polar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>U(α, β, γ) = R_z(α) R_y(β) R_z(γ) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan operator paling kanan terlebih dahulu ketika mengevaluasi aksi pada sebuah ket spinor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika U(α, β, γ) diterapkan pada |↑⟩, bagaimana pengaruh rotasi pertama R_z(γ)? Penyelesaian: Karena |↑⟩ adalah keadaan eigen σ_z dengan nilai eigen +1, R_z(γ)|↑⟩ = e^{−iγ/2} |↑⟩ (hanya menyumbang fasa global). Kunci jawaban: Hanya menambahkan fasa global e^{−iγ/2}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik spin s. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai spin s") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan lengkap matriks Wigner d^j_{m'm}(β) untuk j ≥ 1 di luar cakupan pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan spin s</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian mekanisme di balik spin s. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spin s dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan spin s dalam mekanisme di balik spin s</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — spin s — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik spin s, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik spin s. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik spin s untuk dipakai pada bab berikutnya, "Keterkaitan bilangan l dan m dengan bahasan lain di buku ini". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan mekanisme di balik spin s dengan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup pembahasan kinematika rotasi spin-1/2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada spin s, kekeliruan khas pembaca adalah tertukar antara spin s dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menerapkan matriks rotasi dari kiri ke kanan alih-alih kanan ke kiri.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Keterkaitan bilangan l dan m dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 12: Pengukuran Proyeksi Spin dan Analogi Filter Berurutan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian bilangan l dan m dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model bilangan l dan m; Sejarah singkat pemahaman tentang bilangan l dan m; Perbandingan dengan pendekatan lain dalam bilangan l dan m. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan bilangan l dan m dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengilustrasikan sifat non-komutatif spin-1/2 melalui skema filter Stern–Gerlach berurutan secara murni konseptual dan probabilistik, tanpa membahas gaya magnetik atau dinamika lintasan dalam medan magnet (yang menjadi cakupan Buku 07).</p>
 
   <details>
-  <summary><h3>A. Pengertian bilangan l dan m dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Aturan Born untuk pengukuran spin sepanjang sumbu sembarang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bilangan l — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung peluang memperoleh +ħ/2 atau −ħ/2 sepanjang arah n̂ menggunakan proyeksi |⟨±n̂ | χ⟩|² [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian bilangan l dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Prinsip kolaps keadaan pasca-pengukuran ke |+n̂⟩ atau |−n̂⟩</li>
+    <li>Rumus cepat cos²(θ/2) dan sin²(θ/2) bila sudut antara sumbu persiapan dan ukur adalah θ</li>
+    <li>Verifikasi cos²(θ/2) + sin²(θ/2) = 1</li>
+    <li>Kesesuaian dengan nilai ekspektasi ⟨σ · n̂⟩ = cos θ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan l dan m sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — bilangan l — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(+ħ/2 | n̂) = cos²(θ/2); P(−ħ/2 | n̂) = sin²(θ/2) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan l dan m diringkas oleh pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan l dan m pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung sudut θ antara vektor Bloch keadaan awal dan sumbu ukur n̂, lalu gunakan rumus setengah sudut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan l dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada bilangan l dan m, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan l yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan l dan m dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Suatu elektron disiapkan dalam keadaan |+z⟩ lalu diukur komponen spinnya pada arah n̂ bersudut θ = 60° dari sumbu z. Hitung peluang memperoleh +ħ/2 dan −ħ/2. Penyelesaian: θ/2 = 30°. P(+) = cos²(30°) = 3/4 = 75%; P(−) = sin²(30°) = 1/4 = 25%. Kunci jawaban: 75% (+ħ/2) dan 25% (−ħ/2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan bilangan l dan m dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan gaya Gradien medan magnet F_z = μ_z ∂B_z/∂z (Buku 07).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bilangan l dan m meletakkan bekal bagi seluruh rangkaian keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan l dan m sebagai bahan mentahnya.</p>
+  <p>Penerapan langsung vektor eigen Bab 10D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis peluang sebagai cos² θ alih-alih cos²(θ/2).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model bilangan l dan m</h3></summary>
+  <summary><h3>B. Rangkaian dua filter ortogonal (SG-z diikuti SG-x)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan bilangan l dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini.</p>
+  <p>Menganalisis mengapa berkas murni |+z⟩ terbelah tepat 50%–50% saat memasuki filter sumbu x yang tegak lurus [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini</li>
-    <li>Pokok kegagalan model bilangan l pada subbab ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Filter pertama memilih murni |+z⟩</li>
+    <li>Filter kedua pada sumbu x membagi ulang menjadi |+x⟩ (50%) dan |−x⟩ (50%)</li>
+    <li>Pengukuran sumbu x menghapus kepastian nilai sumbu z sebelumnya</li>
+    <li>Analogi dengan polarisator cahaya terpolarisasi linear pada sudut 45°</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bilangan l dan m, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (bilangan l) diurai lebih dulu, sebab kekeliruan pada keterkaitan bilangan l dan m dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>|&lt;+x|+z&gt;|² = |&lt;−x|+z&gt;|² = 1/2 [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bilangan l dan m.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bilangan l dan m, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kalikan peluang tiap tahap secara berurutan bila filter memblokir salah satu cabang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan bilangan l dan m dengan bahasan lain di buku ini yang memuat bilangan l: diketahui dan ditanyakan ditulis lebih dulu, pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4 diterapkan pada bilangan l dan m baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bilangan l diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bilangan l dan m, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika 1.000 elektron dalam keadaan |+z⟩ melewati filter SG-x yang hanya meloloskan |+x⟩, rata-rata berapa elektron yang lolos? Penyelesaian: 1.000 × 1/2 = 500 elektron (semuanya kini berkeadaan |+x⟩). Kunci jawaban: ≈ 500 elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan bilangan l dan m dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian bilangan l dan m dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain teknis kumparan elektomagnet laboratorium.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian bilangan l dan m dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Manifestasi eksperimental paling tajam dari [Ŝ_x, Ŝ_z] ≠ 0 (Bab 2).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira spin |+z⟩ juga membawa label pasti tersembunyi untuk nilai S_x.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang bilangan l dan m</h3></summary>
+  <summary><h3>C. Tiga filter berurutan (SG-z → SG-x → SG-z)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bilangan l tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan kemunculan kembali hasil |−z⟩ sebesar 25% dari berkas awal meski sebelumnya telah disaring murni menjadi |+z⟩ [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang bilangan l dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tahap 1: |+z⟩ murni (100%)</li>
+    <li>Tahap 2: hanya |+x⟩ diloloskan (50% dari awal)</li>
+    <li>Tahap 3: |+x⟩ diukur ulang pada z → 50% menjadi |+z⟩ dan 50% menjadi |−z⟩</li>
+    <li>Peluang total melewati ketiga filter menjadi |−z⟩ adalah 0,5 × 0,5 = 25%</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan l dan m sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (bilangan l) diurai lebih dulu, sebab kekeliruan pada keterkaitan bilangan l dan m dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(+z → +x → −z) = |⟨−z|+x⟩|² |⟨+x|+z⟩|² = (1/2)(1/2) = 1/4 [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan l dan m diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan l dan m pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan aturan probabilitas rantai karena keadaan telah diukur (kolaps) di tahap kedua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan l dari awal sampai akhir: rumusan soal, penerapan pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm pada bilangan l dan m, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan l yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan l dan m dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dari 1.000 elektron |+z⟩ awal yang melewati SG-z(+) → SG-x(+) → SG-z(−), rata-rata berapa elektron yang keluar? Penyelesaian: 1.000 × (1/2) × (1/2) = 250 elektron. Kunci jawaban: ≈ 250 elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model bilangan l dan m") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas varian interferensi koheren tanpa kolaps (kaca balok Stern–Gerlach penuh).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan l dan m sebagai bahan mentahnya.</p>
+  <p>Menunjukkan perbedaan radikal mekanika kuantum dari penyaringan klasik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hasil SG-z terakhir harus tetap 100% |+z⟩ karena elektron sudah lulus filter z di awal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam bilangan l dan m</h3></summary>
+  <summary><h3>D. Rekonstruksi keadaan spin (tomografi spin-1/2 sederhana)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bilangan l dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa pengukuran pada tiga sumbu ortogonal (x, y, z) diperlukan dan cukup untuk menentukan keadaan spin murni tak diketahui [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam bilangan l dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Hubungan nilai ekspektasi dengan komponen vektor Bloch (r_x, r_y, r_z)</li>
+    <li>Mengapa mengukur sumbu z saja tidak bisa membedakan |+x⟩ dari |+y⟩</li>
+    <li>Jumlah pengukuran berulang N untuk menekan galat statistik ~1/√N</li>
+    <li>Ringkasan batas tomografi keadaan murni vs campuran</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bilangan l dan m dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — bilangan l — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan bilangan l dan m dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>r_k = P(+k) − P(−k) untuk k ∈ {x, y, z} [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bilangan l dan m bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bilangan l dan m dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung selisih frekuensi relatif hasil + dan − pada ketiga sumbu untuk menyusun vektor Bloch r.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan bilangan l dan m dengan bahasan lain di buku ini diambil kasus yang memuat bilangan l, lalu bilangan l dan m dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bilangan l dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bilangan l dan m harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah sumber menghasilkan elektron dengan P(+z) = 0,5, P(+x) = 0,5, dan P(+y) = 1,0. Tentukan keadaan spinornya. Penyelesaian: r_z = 0, r_x = 0, r_y = +1 ⇒ r = (0, 1, 0), yaitu keadaan |+y⟩ = [1, i]^T/√2. Kunci jawaban: |+y⟩.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang bilangan l dan m") dan subbab berikutnya ("Sintesis sementara mengenai bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi kemungkinan maksimum (maximum likelihood) untuk sistem multi-kubit di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai bilangan l dan m", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan keterkaitan bilangan l dan m dengan bahasan lain di buku ini dengan pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penerapan kebalikan dari representasi bola Bloch Bab 10E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira cukup mengukur satu sumbu saja untuk mengetahui fasa relatif α dan β.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai bilangan l dan m</h3></summary>
+  <summary><h3>E. Ringkasan ketidakpastian dan prinsip komplementaritas Bohr</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bilangan l dan m secara tepat dalam rangkaian keterkaitan bilangan l dan m dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil bilangan l dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menutup analisis pengukuran dengan sintesis bagaimana sifat tak-komutatif S_x, S_y, S_z melindungi komplementaritas pengukuran kuantum [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai bilangan l dalam keterkaitan bilangan l dan m dengan bahasan lain di buku ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Setiap kali satu komponen spin diketahui pasti, dua komponen ortogonal lain memiliki varians maksimum ħ²/4</li>
+    <li>Bukti konsistensi σ_{S_x}² + σ_{S_y}² + σ_{S_z}² = ħ²/2 untuk setiap keadaan murni spin-1/2</li>
+    <li>Kaitannya dengan batas cakupan buku sebelum masuk ke teori dua elektron Bab 13</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bilangan l dan m sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Pembaca dikenalkan pada kosakata pokoknya — bilangan l — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan bilangan l dan m dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>σ_{S_x}² + σ_{S_y}² + σ_{S_z}² = (3/4)ħ² − (1/4)ħ² |r|² = ħ²/2 (keadaan murni) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bilangan l dan m diringkas oleh pakem cabang berikut: orde ikatan setengah kali (nb-na); He2 berorde nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bilangan l dan m pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan |r| = 1 untuk memeriksa kekekalan jumlah varians pada seluruh tiga sumbu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bilangan l dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada bilangan l dan m, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bilangan l yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bilangan l dan m dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada keadaan |+z⟩, berapakah σ_{S_x}, σ_{S_y}, dan σ_{S_z}? Penyelesaian: σ_{S_z} = 0; σ_{S_x} = σ_{S_y} = ħ/2. Jumlah kuadrat = 0 + ħ²/4 + ħ²/4 = ħ²/2. Kunci jawaban: 0, ħ/2, dan ħ/2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keterkaitan bilangan l dan m dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam bilangan l dan m") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diskusi interpretasi filosofis (Kopenhagen vs banyak dunia) di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam bilangan l dan m" sebagai bekal masuk; tanpa bekal itu, bilangan l dan m kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan bilangan l dan m dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang spin s". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bilangan l dan m sebagai bahan mentahnya.</p>
+  <p>Merangkum seluruh perilaku spin tunggal Bab 9–12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ada keadaan spin-1/2 yang sekaligus memiliki σ_{S_x} = σ_{S_y} = 0.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Sejarah perkembangan pemahaman tentang spin s</h2></summary>
+<summary><h2>Bab 13: Basis Dua Spin-1/2: Keadaan Singlet dan Triplet</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar spin s; Salah tafsir yang lazim mengenai spin s; Pertanyaan terbuka terkait spin s; Sejarah singkat pemahaman tentang spin s. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang spin s sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas ruang Hilbert dari satu elektron (2 dimensi) ke dua elektron (4 dimensi), membangun basis terkopel total S = s₁ + s₂ yang terbagi menjadi satu keadaan singlet antisimetris (S = 0) dan tiga keadaan triplet simetris (S = 1).</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar spin s</h3></summary>
+  <summary><h3>A. Hasil kali tensor ruang spin dua elektron</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membangun basis tak-terkopel berdimensi 2 × 2 = 4: |↑↑⟩, |↑↓⟩, |↓↑⟩, |↓↓⟩ [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang spin s</li>
-    <li>Pokok hubungan dasar spin s pada subbab ini</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi operator total Ŝ = Ŝ₁ + Ŝ₂ (dengan Ŝ₁ = Ŝ ⊗ I, Ŝ₂ = I ⊗ Ŝ)</li>
+    <li>Aksi Ŝ_z pada keempat keadaan basis</li>
+    <li>Nilai M_S = +1 (1 keadaan), M_S = 0 (2 keadaan), M_S = −1 (1 keadaan)</li>
+    <li>Sifat [Ŝ₁, Ŝ₂] = 0 karena bekerja pada partikel berbeda</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ŝ = Ŝ₁ + Ŝ₂; Ŝ_z = Ŝ_{1z} + Ŝ_{2z}; M_S = m_{s1} + m_{s2} [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jumlahkan nilai eigen m_{s1} dan m_{s2} secara langsung untuk memperoleh nilai eigen M_S.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem holografi merekam amplitudo dan fase sekaligus pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Hitung nilai eigen Ŝ_z pada keadaan |↑↓⟩ dan |↓↓⟩. Penyelesaian: |↑↓⟩: (+1/2 − 1/2)ħ = 0. |↓↓⟩: (−1/2 − 1/2)ħ = −ħ. Kunci jawaban: 0 dan −ħ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang spin s. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sistem tiga atau lebih elektron secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spin s meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang spin s. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
+  <p>Dasar langsung penurunan singlet dan triplet pada subbab 13B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada spin s rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang spin s. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira dimensi ruang spin dua elektron adalah 2 + 2 = 4 secara kebetulan (untuk tiga elektron dimensinya 2³ = 8, bukan 6!).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai spin s</h3></summary>
+  <summary><h3>B. Penurunan operator Ŝ² dan hasil kali titik Ŝ₁ · Ŝ₂</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spin s. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spin s tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan identitas aljabar kunci Ŝ₁ · Ŝ₂ = (1/2)(Ŝ² − Ŝ₁² − Ŝ₂²) untuk mengevaluasi nilai eigen S total [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai spin s dalam sejarah perkembangan pemahaman tentang spin s</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ekspansi Ŝ² = Ŝ₁² + Ŝ₂² + 2 Ŝ₁ · Ŝ₂</li>
+    <li>Substitusi Ŝ₁² = Ŝ₂² = (3/4)ħ²</li>
+    <li>Nilai eigen Ŝ₁ · Ŝ₂ = +(1/4)ħ² untuk triplet (S = 1)</li>
+    <li>Nilai eigen Ŝ₁ · Ŝ₂ = −(3/4)ħ² untuk singlet (S = 0)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — spin s — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang spin s, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ŝ₁ · Ŝ₂ = (1/2)[S(S+1) − 3/2] ħ² [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi nilai Ŝ₁ · Ŝ₂ langsung dari S total: S = 1 → +ħ²/4; S = 0 → −3ħ²/4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Verifikasi apakah nilai eigen Ŝ₁ · Ŝ₂ pada keadaan triplet dan singlet konsisten dengan Tr(Ŝ₁ · Ŝ₂) = 0. Penyelesaian: Ada 3 keadaan triplet (+1/4) dan 1 keadaan singlet (−3/4). Jumlah = 3(1/4) + 1(−3/4) = 0. Kunci jawaban: Tepat nol (konsisten).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang spin s. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar spin s") dan subbab berikutnya ("Pertanyaan terbuka terkait spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas energi pertukaran (exchange integral) molekul H₂ secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang spin s dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan dalam perhitungan koreksi spin-orbit dan hiperhalus di Bab 16–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada spin s, kekeliruan khas pembaca adalah tertukar antara spin s dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira Ŝ₁ · Ŝ₂ = (Ŝ_{1z} Ŝ_{2z}) saja (suku Ŝ_{1x} Ŝ_{2x} + Ŝ_{1y} Ŝ_{2y} tidak boleh diabaikan!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait spin s</h3></summary>
+  <summary><h3>C. Konstruksi eksplisit keadaan triplet (S = 1) dan singlet (S = 0)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spin s. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spin s tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan operator tangga Ŝ_− = Ŝ_{1−} + Ŝ_{2−} pada |↑↑⟩ untuk menurunkan seluruh keadaan triplet, lalu mencari ortogonalnya sebagai singlet [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait spin s dalam sejarah perkembangan pemahaman tentang spin s</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>|1, +1⟩ = |↑↑⟩</li>
+    <li>|1, 0⟩ = (|↑↓⟩ + |↓↑⟩)/√2</li>
+    <li>|1, −1⟩ = |↓↓⟩</li>
+    <li>|0, 0⟩ = (|↑↓⟩ − |↓↑⟩)/√2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spin s, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — spin s — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang spin s, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Triplet (simetris tukar): 3 keadaan; Singlet (antisimetris tukar): 1 keadaan [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spin s.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spin s, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji simetri pertukaran partikel 1 ↔ 2: triplet tetap (+1), singlet berubah tanda (−1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang spin s yang memuat spin s: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada spin s baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spin s diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spin s, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Terapkan Ŝ_− = Ŝ_{1−} + Ŝ_{2−} pada |1, +1⟩ = |↑↑⟩ dan normalisasikan. Penyelesaian: Ŝ_− |↑↑⟩ = ħ(|↓↑⟩ + |↑↓⟩). Karena norma √2 ħ, maka |1, 0⟩ = (|↑↓⟩ + |↓↑⟩)/√2. Kunci jawaban: (|↑↓⟩ + |↓↑⟩)/√2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai spin s") dan subbab berikutnya ("Sejarah singkat pemahaman tentang spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas matriks densitas keterkaitan (entanglement).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang spin s</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang spin s dalam sejarah perkembangan pemahaman tentang spin s</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spin s, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spin s.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spin s, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang spin s yang memuat spin s: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada spin s baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spin s diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spin s, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang spin s. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait spin s") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan spin s</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan spin s dalam sejarah perkembangan pemahaman tentang spin s</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang spin s. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang spin s") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang spin s dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kasus khusus paling terkenal dari kopling Clebsch–Gordan (Bab 15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada spin s, kekeliruan khas pembaca adalah tertukar antara spin s dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira keadaan |↑↓⟩ tunggal adalah keadaan eigen Ŝ² (padahal |↑↓⟩ adalah campuran 50% triplet + 50% singlet!).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam spin s</h3></summary>
+  <summary><h3>D. Bukti keterikatan (entanglement) pada keadaan singlet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spin s. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spin s tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bahwa keadaan singlet (|↑↓⟩ − |↓↑⟩)/√2 tidak dapat difaktorkan menjadi hasil kali tensor |χ₁⟩ ⊗ |χ₂⟩ [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam spin s dalam sejarah perkembangan pemahaman tentang spin s</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji faktorisasi [α₁, β₁]^T ⊗ [α₂, β₂]^T menuntut ad = bc</li>
+    <li>Untuk singlet: a = 0, b = 1/√2, c = −1/√2, d = 0 ⇒ ad = 0 ≠ bc = −1/2</li>
+    <li>Invariansi rotasi: singlet tetap berwujud singlet di sumbu kuantisasi mana pun</li>
+    <li>Korelasi sempurna anti-paralel pada setiap arah n̂</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spin s, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Pembaca dikenalkan pada kosakata pokoknya — spin s — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang spin s, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>⟨Ŝ₁ · Ŝ₂⟩_singlet = −(3/4)ħ² pada sumbu acuan mana pun [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spin s.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spin s, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cek determinan matriks koefisien [[α_{↑↑}, α_{↑↓}], [α_{↓↑}, α_{↓↓}]]; keadaan terpisah jika dan hanya jika determinan = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang spin s yang memuat spin s: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada spin s baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spin s diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spin s, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Periksa apakah keadaan (|↑↓⟩ + |↓↑⟩)/√2 dapat dipisahkan (product state). Penyelesaian: Matriks koefisien [[0, 1/√2], [1/√2, 0]] memiliki determinan −1/2 ≠ 0, sehingga merupakan keadaan terikat (entangled). Kunci jawaban: Tidak dapat dipisahkan (terikat).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan spin s") dan subbab berikutnya ("Sintesis sementara mengenai spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema Bell dan uji eksperimental non-lokalitas di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem orde ikatan setengah kali (nb-na); He2 berorde nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan kekayaan konseptual dari aljabar spin dua elektron.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hanya keadaan singlet yang terikat (keadaan triplet |1, 0⟩ juga terikat!).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai spin s</h3></summary>
+  <summary><h3>E. Ringkasan aturan penjumlahan simetri dua fermion identik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang spin s. Pada akhir subbab, pembaca sanggup membedakan spin s dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang spin s.</p>
+  <p>Menghubungkan simetri tukar spin singlet/triplet dengan syarat antisimetri total fungsi gelombang dua elektron (Bab 14) [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai spin s dalam sejarah perkembangan pemahaman tentang spin s</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Total fungsi gelombang Ψ(1, 2) = ψ_ruang(r₁, r₂) χ_spin(1, 2)</li>
+    <li>Jika spin singlet (antisimetris), bagian ruang wajib simetris (para-helium)</li>
+    <li>Jika spin triplet (simetris), bagian ruang wajib antisimetris (orto-helium)</li>
+    <li>Konsekuensi fisis pada energi atom helium tanpa gaya magnetik langsung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P₁₂ Ψ(1, 2) = −Ψ(1, 2) (postulat antisimetri fermion) [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan paritas tukar ruang (±1) dengan paritas tukar spin (±1) dan pastikan hasilnya −1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada keadaan dasar atom helium (1s²), kedua elektron menempati fungsi ruang identik simetris ψ_1s(r₁) ψ_1s(r₂). Keadaan spin manakah yang diizinkan? Penyelesaian: Karena ruang simetris (+1), spin wajib antisimetris (−1), yakni keadaan singlet |0, 0⟩. Kunci jawaban: Singlet (S = 0, anti-paralel).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang spin s. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan energi koreksi elektrostatik helium lengkap di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang spin s untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami operator L² dan Lz". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
+  <p>Jembatan langsung menuju Prinsip Larangan Pauli pada Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira elektron 1s² helium boleh berada pada keadaan triplet S = 1.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Perbandingan pendekatan dalam memahami operator L² dan Lz</h2></summary>
+<summary><h2>Bab 14: Spin, Prinsip Larangan Pauli, dan Bilangan Kuantum Elektron</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui besaran penentu dan hubungan dasar operator L² dan Lz; Penerapan operator L² dan Lz pada kasus nyata; Batas keabsahan dan kegagalan model operator L² dan Lz; Pertanyaan terbuka terkait operator L² dan Lz. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami operator L² dan Lz sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengaitkan sifat spin s = 1/2 dengan prinsip larangan Pauli serta keempat bilangan kuantum (n, l, m_l, m_s), memperlihatkan bagaimana aljabar momentum sudut menentukan seluruh kapasitas subkulit atom pada tabel periodik.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar operator L² dan Lz</h3></summary>
+  <summary><h3>A. Empat bilangan kuantum elektron dalam atom</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Pada akhir subbab, pembaca sanggup membedakan operator L² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami operator L² dan Lz.</p>
+  <p>Menyusun peran lengkap (n, l, m_l, m_s) beserta rentang nilai yang diizinkan [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami operator L² dan Lz</li>
-    <li>Pokok hubungan dasar operator L² pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; kerangka kerja terkait: orde ikatan setengah kali (nb-na); He2 berorde nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>n = 1, 2, 3, ... (bilangan kuantum utama / kulit)</li>
+    <li>l = 0, 1, ..., n − 1 (orbital)</li>
+    <li>m_l = −l, ..., +l (proyeksi orbital)</li>
+    <li>m_s = −1/2, +1/2 (proyeksi spin)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen. Unsur istilah yang menyusunnya (operator L²) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami operator L² dan Lz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Syarat lengkap: n ≥ 1; 0 ≤ l ≤ n − 1; |m_l| ≤ l; m_s = ±1/2 [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji keempat ketaksamaan tersebut secara berurutan untuk memvalidasi setiap set bilangan kuantum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Manakah set bilangan kuantum (n, l, m_l, m_s) yang terlarang: (a) (3, 2, −2, +1/2) atau (b) (2, 2, 0, −1/2)? Penyelesaian: (a) Memenuhi seluruh syarat. (b) Melanggar syarat l ≤ n − 1 karena l = 2 = n. Kunci jawaban: (b) terlarang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Ruang subbab berikutnya ("Penerapan operator L² dan Lz pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek kopling spin-orbit (n, l, j, m_j) dibahas pada Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, operator L² dan Lz meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Ke depan, hasilnya diteruskan ke "Penerapan operator L² dan Lz pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Menyatukan bilangan kuantum orbital (Bab 4–5) dan spin (Bab 9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada operator L² dan Lz rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira nilai l boleh sama dengan n (mis. orbital 2d).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Penerapan operator L² dan Lz pada kasus nyata</h3></summary>
+  <summary><h3>B. Prinsip larangan Pauli sebagai akibat antisimetri fermion</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Pada akhir subbab, pembaca sanggup membedakan operator L² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami operator L² dan Lz.</p>
+  <p>Menjelaskan mengapa dua elektron identik dalam atom tidak boleh memiliki keempat bilangan kuantum yang sama persis [S2][S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan operator L² dalam perbandingan pendekatan dalam memahami operator L² dan Lz</li>
-    <li>Pokok lz pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Konstruksi determinan Slater 2×2 untuk dua fermion</li>
+    <li>Jika keadaan α = β, dua baris/kolom determinan identik sehingga Ψ = 0</li>
+    <li>Bandingkan dengan boson (seperti foton) yang menyukai keadaan sama</li>
+    <li>Peranan s = 1/2 dalam kestabilan materi makroskopis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ψ(1, 2) = (1/√2)[ψ_a(1) ψ_b(2) − ψ_b(1) ψ_a(2)] = 0 bila a = b [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa apakah minimal satu dari empat bilangan kuantum (n, l, m_l, m_s) berbeda di antara setiap pasang elektron.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dua elektron berada pada orbital 2p_z (n = 2, l = 1, m_l = 0). Mengapa tidak ada elektron ketiga yang dapat masuk ke orbital yang sama? Penyelesaian: Hanya ada 2 nilai m_s (+1/2 dan −1/2); elektron ketiga terpaksa menduplikasi salah satu himpunan (n, l, m_l, m_s). Kunci jawaban: Hanya tersedia 2 nilai m_s untuk tiap orbital ruang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar operator L² dan Lz") dan subbab berikutnya ("Batas keabsahan dan kegagalan model operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian teorema spin-statistik dalam QFT berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Penerapan langsung sifat antisimetri Bab 13E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada operator L² dan Lz rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap larangan Pauli sebagai gaya tolak elektrostatik klasik (ini adalah efek murni statistik kuantum!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model operator L² dan Lz</h3></summary>
+  <summary><h3>C. Kapasitas maksimum subkulit 2(2l + 1) dan kulit 2n²</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operator L² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan rumus jumlah maksimum elektron tiap subkulit dan kulit utama atom dari penjumlahan degenerasi [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami operator L² dan Lz</li>
-    <li>Pokok kegagalan model operator L² pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kapasitas subkulit: 2(2l + 1) → s: 2, p: 6, d: 10, f: 14</li>
+    <li>Penjumlahan deret ganjil ∑_{l=0}^{n−1} (2l + 1) = n²</li>
+    <li>Total kapasitas kulit utama ke-n adalah 2n² (2, 8, 18, 32)</li>
+    <li>Kesesuaian dengan struktur baris tabel periodik unsur</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kapasitas kulit n = ∑_{l=0}^{n−1} 2(2l + 1) = 2n² [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan 2(2l+1) untuk subkulit tertentu dan 2n² untuk kulit penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Berapakah jumlah elektron maksimum yang dapat menempati kulit n = 4, dan subkulit apa saja penyusunnya? Penyelesaian: 2(4)² = 32 elektron. Rincian: 4s (2) + 4p (6) + 4d (10) + 4f (14) = 32. Kunci jawaban: 32 elektron.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Ruang subbab sebelumnya ("Penerapan operator L² dan Lz pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan Madelung urutan pengisian energi dibahas di Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan operator L² dan Lz pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait operator L² dan Lz</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operator L² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait operator L² dalam perbandingan pendekatan dalam memahami operator L² dan Lz</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Unsur istilah yang menyusunnya (operator L²) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami operator L² dan Lz umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami operator L² dan Lz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model operator L² dan Lz") dan subbab berikutnya ("Sejarah singkat pemahaman tentang operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang operator L² dan Lz</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operator L² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang operator L² dalam perbandingan pendekatan dalam memahami operator L² dan Lz</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami operator L² dan Lz. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait operator L² dan Lz") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan operator L² dan Lz</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operator L² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan operator L² dalam perbandingan pendekatan dalam memahami operator L² dan Lz</li>
-    <li>Kerangka: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operator L² dan Lz dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operator L² dan Lz bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operator L² dan Lz dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami operator L² dan Lz diambil kasus yang memuat operator L², lalu operator L² dan Lz dikerjakan mengikuti pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operator L² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operator L² dan Lz harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami operator L² dan Lz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang operator L² dan Lz") dan subbab berikutnya ("Sintesis sementara mengenai operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami operator L² dan Lz dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Penguatan langsung Bab 4C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada operator L² dan Lz, kekeliruan khas pembaca adalah tertukar antara operator L² dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa faktor 2 dari spin elektron sehingga menghitung kapasitas kulit n sebagai n².</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai operator L² dan Lz</h3></summary>
+  <summary><h3>D. Aturan Hund pertama (maksimalkan spin total S)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian perbandingan pendekatan dalam memahami operator L² dan Lz. Pada akhir subbab, pembaca sanggup membedakan operator L² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami operator L² dan Lz.</p>
+  <p>Memahami bagaimana elektron-elektron dalam satu subkulit degenerat cenderung mengisi orbital berbeda dengan spin sejajar untuk meminimalkan tolakan Coulomb [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai operator L² dalam perbandingan pendekatan dalam memahami operator L² dan Lz</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Alasan fisis: spin paralel memaksa fungsi ruang antisimetris sehingga elektron saling menjauh</li>
+    <li>Contoh karbon (2p²): 2 elektron tak berpasangan, S = 1 (triplet)</li>
+    <li>Contoh nitrogen (2p³): 3 elektron tak berpasangan, S = 3/2 (kuartet)</li>
+    <li>Contoh oksigen (2p⁴): 2 elektron tak berpasangan, S = 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: orde ikatan setengah kali (nb-na); He2 berorde nol. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keadaan dasar memaksimalkan S = ∑ m_s sebelum memasangkan spin berlawanan [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Isi tiap kotak orbital (2l + 1) dengan satu panah atas (↑) terlebih dahulu sebelum menambah panah bawah (↓).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Berapa nilai spin total maksimum S untuk atom besi (Fe, konfigurasi valensi 3d⁶)? Penyelesaian: Lima orbital d diisi masing-masing ↑ (5 elektron), elektron ke-6 mengisi satu orbital ↓. Elektron tak berpasangan = 4 ⇒ S = 4 × (1/2) = 2. Kunci jawaban: S = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami operator L² dan Lz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung integral Slater F^k dan G^k secara numerik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami operator L² dan Lz untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar spin s". Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Persiapan penting menuju notasi istilah spektroskopi LS-coupling pada Bab 16–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira aturan Hund disebabkan oleh tarikan magnetik antar spin (efek dominannya justru tolakan elektrostatik Coulomb akibat simetri tukar!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh aplikasi: mengapa gas mulia bersifat inert</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengaitkan penuhnya subkulit (M_L = 0, M_S = 0 ⇒ L = 0, S = 0) dengan simetri bola sempurna dan kestabilan kimia gas mulia [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pada subkulit penuh, seluruh +m dan −m saling meniadakan</li>
+    <li>L_total = 0 dan S_total = 0 ⇒ J_total = 0</li>
+    <li>Distribusi muatan simetris bola (teorema Unsöld)</li>
+    <li>Perbandingan dengan atom alkali (1 elektron valensi di luar inti tertutup)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Subkulit penuh selalu memiliki L = 0, S = 0, dan J = 0 [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cukup jumlahkan momentum sudut elektron valensi di luar kulit gas mulia tertutup.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Atom neon (1s² 2s² 2p⁶) memiliki seluruh kulit terisi penuh. Berapakah momentum sudut orbital total L, spin total S, dan momentum sudut total J keadaan dasarnya? Penyelesaian: Semua pasangan ±m_l dan ±m_s saling meniadakan sehingga L = 0, S = 0, J = 0. Kunci jawaban: L = 0, S = 0, J = 0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas kimia senyawa gas mulia berat (seperti XeF₄).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan elektron tunggal &amp; larangan Pauli sebelum masuk ke penjumlahan umum J = L + S.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan L dan S dari seluruh kulit dalam padahal kontribusi kulit tertutup selalu tepat nol.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Pertanyaan terbuka seputar spin s</h2></summary>
+<summary><h2>Bab 15: Penjumlahan Momentum Sudut dan Koefisien Clebsch–Gordan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui penerapan spin s pada kasus nyata; Sejarah singkat pemahaman tentang spin s; Teknik pengukuran yang terkait dengan spin s; Perbandingan dengan pendekatan lain dalam spin s. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar spin s sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menggeneralisasi penggabungan dua spin-1/2 (Bab 13) menjadi penjumlahan sebarang dua momentum sudut J = J₁ + J₂, menyajikan aturan segitiga |j₁ − j₂| ≤ j ≤ j₁ + j₂ serta cara menggunakan koefisien Clebsch–Gordan.</p>
 
   <details>
-  <summary><h3>A. Penerapan spin s pada kasus nyata</h3></summary>
+  <summary><h3>A. Aturan segitiga nilai j total yang diizinkan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian pertanyaan terbuka seputar spin s. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spin s tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan rentang nilai eigen momentum sudut total j = |j₁ − j₂|, |j₁ − j₂| + 1, ..., j₁ + j₂ [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan spin s pada kasus nyata dalam pertanyaan terbuka seputar spin s</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Batas atas j_maks = j₁ + j₂ dari keadaan terentang |j₁, j₁⟩|j₂, j₂⟩</li>
+    <li>Batas bawah j_min = |j₁ − j₂| dari pelestarian dimensi ruang Hilbert</li>
+    <li>Cek kekekalan dimensi: ∑_{j=|j₁−j₂|}^{j₁+j₂} (2j + 1) = (2j₁ + 1)(2j₂ + 1)</li>
+    <li>Konservasi proyeksi M = m₁ + m₂</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spin s sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>|j₁ − j₂| ≤ j ≤ j₁ + j₂ (langkah Δj = 1); M = m₁ + m₂ [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spin s diringkas oleh pakem cabang berikut: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spin s pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu lakukan pengecekan jumlah dimensi ∑(2j + 1) = (2j₁ + 1)(2j₂ + 1) setelah mendaftar seluruh nilai j.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spin s dari awal sampai akhir: rumusan soal, penerapan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen pada spin s, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spin s yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spin s dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tentukan seluruh nilai j yang mungkin untuk penjumlahan j₁ = 2 dan j₂ = 1, lalu verifikasi jumlah keadaannya. Penyelesaian: j ∈ {1, 2, 3}. Total keadaan terkopel = (2·1+1)+(2·2+1)+(2·3+1) = 3 + 5 + 7 = 15. Dimensi awal = (5)(3) = 15. Kunci jawaban: j = 1, 2, 3 (total 15 keadaan, cocok!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar spin s. Ruang subbab berikutnya ("Sejarah singkat pemahaman tentang spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penjumlahan tiga momentum sudut (simbol 6-j Wigner).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spin s meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar spin s. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spin s sebagai bahan mentahnya.</p>
+  <p>Generalisasi langsung Bab 13A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada spin s rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar spin s. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira j boleh melangkah 1/2 (langkah Δj selalu 1 bulat!).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Sejarah singkat pemahaman tentang spin s</h3></summary>
+  <summary><h3>B. Kasus kunci atom: orbital l digabung spin s = 1/2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian pertanyaan terbuka seputar spin s. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spin s dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan aturan segitiga pada satu elektron dengan orbital l dan spin s = 1/2 sehingga menghasilkan dua nilai j = l ± 1/2 [S2][S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang spin s dalam pertanyaan terbuka seputar spin s</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Untuk l = 0 (orbital s): hanya j = 1/2 (tidak ada pemisahan doublet)</li>
+    <li>Untuk l = 1 (orbital p): j = 3/2 (4 keadaan) dan j = 1/2 (2 keadaan)</li>
+    <li>Untuk l = 2 (orbital d): j = 5/2 (6 keadaan) dan j = 3/2 (4 keadaan)</li>
+    <li>Cek dimensi total: [2(l+1/2)+1] + [2(l−1/2)+1] = 2(2l+1)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Unsur istilah yang menyusunnya (spin s) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar spin s umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk l ≥ 1 dan s = 1/2: j = l + 1/2 atau j = l − 1/2 [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ingat pengecualian khusus l = 0 yang hanya menghasilkan j = 1/2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem holografi merekam amplitudo dan fase sekaligus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung nilai J² dan jumlah degenerasi untuk dua tingkat momentum sudut total dari elektron 3d (l = 2, s = 1/2). Penyelesaian: j = 5/2: J² = (35/4)ħ², g = 6; j = 3/2: J² = (15/4)ħ², g = 4. Total 10 = 2(5). Kunci jawaban: j = 5/2 (g = 6) dan j = 3/2 (g = 4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar spin s. Ruang subbab sebelumnya ("Penerapan spin s pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Besar energi pemisahan spin-orbit dibahas di Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan spin s pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar spin s dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan spin s</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian pertanyaan terbuka seputar spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan spin s dalam pertanyaan terbuka seputar spin s</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; kerangka kerja terkait: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang spin s") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar spin s dengan pakem holografi merekam amplitudo dan fase sekaligus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep inti di balik doublet garis natrium dan struktur halus hidrogen.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada spin s, kekeliruan khas pembaca adalah tertukar antara spin s dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menuliskan j = −1/2 sebagai solusi kedua untuk orbital s (l = 0).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam spin s</h3></summary>
+  <summary><h3>C. Konsep dan sifat ortogonalitas koefisien Clebsch–Gordan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian pertanyaan terbuka seputar spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami koefisien ⟨j₁, j₂; m₁, m₂ | j, m⟩ sebagai amplitudo transformasi uniter antara basis tak-terkopel dan basis terkopel [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam spin s dalam pertanyaan terbuka seputar spin s</li>
-    <li>Kerangka: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; dimensi hitung terkait: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ekspansi |j, m⟩ = ∑_{m₁+m₂=m} C^{j,m}_{j₁,m₁;j₂,m₂} |j₁, m₁⟩|j₂, m₂⟩</li>
+    <li>Aturan seleksi nol: koefisien = 0 jika m ≠ m₁ + m₂ atau j di luar aturan segitiga</li>
+    <li>Konvensi Condon–Shortley: semua koefisien Clebsch–Gordan bernilai real</li>
+    <li>Hubungan normalisasi ∑ |C|² = 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Pembaca dikenalkan pada kosakata pokoknya — spin s — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar spin s, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>|j, m⟩ = ∑_{m₁+m₂=m} ⟨j₁, m₁; j₂, m₂ | j, m⟩ |j₁, m₁⟩ |j₂, m₂⟩ [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan nilai M = m₁ + m₂ terlebih dahulu untuk menyaring hanya pasangan suku yang berkontribusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk j₁ = 1 dan j₂ = 1/2, berapakah nilai koefisien ⟨1, 1; 1/2, 1/2 | 3/2, 3/2⟩? Penyelesaian: Hanya satu pasangan (m₁ = 1, m₂ = 1/2) yang menghasilkan M = 3/2, sehingga normalisasi dan konvensi fasa memberi tepat +1. Kunci jawaban: +1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar spin s. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan spin s") dan subbab berikutnya ("Sintesis sementara mengenai spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus analitis Racah tertutup umum berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai spin s", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar spin s dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Alat hitung kuantitatif untuk kasus atom multi-elektron.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira koefisien Clebsch–Gordan adalah peluang (amplitudo yang harus dikuadratkan untuk memperoleh peluang!).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai spin s</h3></summary>
+  <summary><h3>D. Membangun koefisien l = 1, s = 1/2 dengan operator tangga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spin s secara tepat dalam rangkaian pertanyaan terbuka seputar spin s. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spin s — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan secara eksplisit kombinasi keadaan |3/2, +1/2⟩ dan |1/2, +1/2⟩ menggunakan Ĵ_− = L̂_− + Ŝ_− dan ortogonalitas [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai spin s dalam pertanyaan terbuka seputar spin s</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>|3/2, +3/2⟩ = |1, +1⟩|↑⟩</li>
+    <li>Terapkan Ĵ_− → |3/2, +1/2⟩ = √(2/3)|1, 0⟩|↑⟩ + √(1/3)|1, +1⟩|↓⟩</li>
+    <li>Syarat ortogonalitas → |1/2, +1/2⟩ = √(1/3)|1, 0⟩|↑⟩ − √(2/3)|1, +1⟩|↓⟩</li>
+    <li>Verifikasi kuadrat amplitudo: 2/3 + 1/3 = 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spin s dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — spin s — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar spin s. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>|3/2, +1/2⟩ = √(2/3)|1, 0⟩|↑⟩ + √(1/3)|1, +1⟩|↓⟩ [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spin s bertumpu pada pakem cabang ini: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spin s dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu cek hasil kali titik antara dua keadaan ber-M sama untuk memastikan tepat bernilai 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar spin s diambil kasus yang memuat spin s, lalu spin s dikerjakan mengikuti pakem orde ikatan setengah kali (nb-na); He2 berorde nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spin s dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spin s harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika elektron berada pada keadaan |j=3/2, m=1/2⟩, berapa peluang mengukur proyeksi orbital l_z = 0 dan spin m_s = +1/2? Penyelesaian: Koefisien |1, 0⟩|↑⟩ adalah √(2/3), sehingga peluangnya |√(2/3)|² = 2/3 (≈ 66,7%). Kunci jawaban: 2/3 (66,7%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar spin s dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam spin s") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tabel Clebsch–Gordan untuk j₁, j₂ ≥ 2 cukup dirujuk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam spin s" sebagai bekal masuk; tanpa bekal itu, spin s kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar spin s untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada operator L² dan Lz". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar spin s dengan pakem Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Latihan puncak teknik operator tangga (Bab 3) dan ortogonalitas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menguadratkan √(2/3) saat menyatakan probabilitas pengukuran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Evaluasi nilai ekspektasi ⟨L̂ · Ŝ⟩ untuk keadaan |j, l, s⟩</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan identitas 2 L̂ · Ŝ = Ĵ² − L̂² − Ŝ² untuk menghitung proyeksi kopling spin-orbit secara langsung [S2][S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Nilai untuk j = l + 1/2: ⟨L̂ · Ŝ⟩ = +(l/2) ħ²</li>
+    <li>Nilai untuk j = l − 1/2: ⟨L̂ · Ŝ⟩ = −((l+1)/2) ħ²</li>
+    <li>Selisih antara kedua tingkat doublet: (l + 1/2) ħ²</li>
+    <li>Verifikasi jumlah berbobot degenerasi (2j+1) selalu tepat nol</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>⟨L̂ · Ŝ⟩ = (ħ²/2) [j(j+1) − l(l+1) − s(s+1)] [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan s = 1/2 (s(s+1) = 3/4) untuk menyederhanakan rumus menjadi bentuk linier dalam l.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung ⟨L̂ · Ŝ⟩ untuk kedua tingkat keadaan orbital p (l = 1, s = 1/2). Penyelesaian: j = 3/2: +(1/2)ħ². j = 1/2: −(2/2)ħ² = −ħ². Cek berbobot: 4(+1/2) + 2(−1) = 0. Kunci jawaban: +ħ²/2 (j = 3/2) dan −ħ² (j = 1/2).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menghitung pergeseran energi eV penuh (dibahas ringkas di Bab 16).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan aljabar penjumlahan J dengan struktur halus atom.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira j = l + 1/2 dan j = l − 1/2 memiliki selisih nilai ⟨L̂ · Ŝ⟩ sebesar 1ħ² untuk semua l.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Parameter penentu dan sensitivitasnya pada operator L² dan Lz</h2></summary>
+<summary><h2>Bab 16: Kopling Spin–Orbit dan Momentum Sudut Total J</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui bukti, data, dan contoh pendukung operator L² dan Lz; Penerapan operator L² dan Lz pada kasus nyata; Pertanyaan terbuka terkait operator L² dan Lz; Sejarah singkat pemahaman tentang operator L² dan Lz. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada operator L² dan Lz sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan implikasi utama kopling momentum sudut orbital dan spin menjadi momentum sudut total J = L + S dalam atom, termasuk notasi istilah spektroskopi ²ˢ⁺¹L_J dan mengapa bilangan kuantum j menggantikan m_l dan m_s.</p>
 
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung operator L² dan Lz</h3></summary>
+  <summary><h3>A. Pengertian konseptual kopling spin–orbit (tanpa medan luar)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada operator L² dan Lz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operator L² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami interaksi internal antara momentum sudut spin dan orbital elektron yang menjadikan Ĵ = L̂ + Ŝ sebagai besaran kekal sejati atom [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung operator L² pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: holografi merekam amplitudo dan fase sekaligus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Asal internal L̂ · Ŝ dari gerak elektron mengelilingi inti bermuatan</li>
+    <li>Hilangnya kekekalan terpisah L̂_z dan Ŝ_z: [Ĥ_so, L̂_z] ≠ 0 dan [Ĥ_so, Ŝ_z] ≠ 0</li>
+    <li>Kekekalan bersama L̂², Ŝ², Ĵ², dan Ĵ_z</li>
+    <li>Penegasan batas cakupan: tanpa medan magnet eksternal (Buku 07)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ĥ_so = ξ(r) L̂ · Ŝ; [Ĥ_so, Ĵ²] = [Ĥ_so, Ĵ_z] = 0 [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ganti basis keadaan eigen atom dari |n, l, m_l, s, m_s⟩ menjadi |n, l, s, j, m_j⟩.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Mengapa keadaan |n, l, m_l, m_s⟩ tidak lagi menjadi keadaan eigen eksak ketika suku Ĥ_so ∝ L̂ · Ŝ hadir? Penyelesaian: Karena L̂ · Ŝ memuat suku L̂_x Ŝ_x + L̂_y Ŝ_y yang tidak berkomutasi dengan L̂_z maupun Ŝ_z. Kunci jawaban: Karena [L̂ · Ŝ, L̂_z] ≠ 0 dan [L̂ · Ŝ, Ŝ_z] ≠ 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz. Ruang subbab berikutnya ("Penerapan operator L² dan Lz pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan faktor presesi Thomas 1/2 relativistik secara panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, operator L² dan Lz meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada operator L² dan Lz. Ke depan, hasilnya diteruskan ke "Penerapan operator L² dan Lz pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan operator L² dan Lz pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada operator L² dan Lz. Pada akhir subbab, pembaca sanggup membedakan operator L² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan operator L² dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz</li>
-    <li>Pokok lz pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; kerangka kerja terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti operator L² dan Lz sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur operator L² dan Lz diringkas oleh pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi operator L² dan Lz pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus operator L² dari awal sampai akhir: rumusan soal, penerapan pakem orde ikatan setengah kali (nb-na); He2 berorde nol pada operator L² dan Lz, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data operator L² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang operator L² dan Lz dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada operator L² dan Lz dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung operator L² dan Lz") dan subbab berikutnya ("Pertanyaan terbuka terkait operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil operator L² dan Lz sebagai bahan mentahnya.</p>
+  <p>Penerapan langsung identitas Bab 15E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada operator L² dan Lz rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira kopling spin-orbit memerlukan medan magnet luar (ini adalah interaksi murni internal atom!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait operator L² dan Lz</h3></summary>
+  <summary><h3>B. Notasi istilah spektroskopi ²ˢ⁺¹L_J</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada operator L² dan Lz. Pada akhir subbab, pembaca sanggup membedakan operator L² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz.</p>
+  <p>Membaca dan menuliskan notasi standar atom: multiplisitas spin (2S+1), huruf orbital (S, P, D, F, ...), dan subskrip J [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait operator L² dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kode huruf L: 0 → S, 1 → P, 2 → D, 3 → F, 4 → G</li>
+    <li>Multiplisitas 2S + 1: singlet (1), doublet (2), triplet (3), kuartet (4)</li>
+    <li>Nilai subskrip J = |L − S|, ..., L + S</li>
+    <li>Contoh klasik: natrium ²P_{1/2} dan ²P_{3/2}</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah operator L² dan Lz, dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Format baku: ²ˢ⁺¹L_J (contoh: ²D_{5/2} berarti S = 1/2, L = 2, J = 5/2) [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks operator L² dan Lz.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada operator L² dan Lz, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Urai dari kanan ke kiri atau baca satu per satu: pangkat → S, huruf → L, indeks bawah → J.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada operator L² dan Lz yang memuat operator L²: diketahui dan ditanyakan ditulis lebih dulu, pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P diterapkan pada operator L² dan Lz baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada operator L² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada operator L² dan Lz, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tentukan nilai (S, L, J) dan jumlah degenerasi (2J + 1) untuk istilah spektroskopi ³F₄. Penyelesaian: 2S + 1 = 3 ⇒ S = 1; huruf F ⇒ L = 3; subskrip J = 4. Degenerasi = 2(4) + 1 = 9. Kunci jawaban: S = 1, L = 3, J = 4 (9 keadaan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz. Ruang subbab sebelumnya ("Penerapan operator L² dan Lz pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan seleksi transisi foton antar istilah dibahas di cabang Spektroskopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan operator L² dan Lz pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang operator L² dan Lz</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada operator L² dan Lz. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai operator L² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang operator L² dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operator L² dan Lz dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — operator L² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada operator L² dan Lz, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operator L² dan Lz bertumpu pada pakem cabang ini: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operator L² dan Lz dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada operator L² dan Lz diambil kasus yang memuat operator L², lalu operator L² dan Lz dikerjakan mengikuti pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operator L² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operator L² dan Lz harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait operator L² dan Lz") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan operator L² dan Lz", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada operator L² dan Lz dengan pakem orde ikatan setengah kali (nb-na); He2 berorde nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan operator L² dan Lz</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan operator L² dan Lz secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada operator L² dan Lz. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil operator L² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan operator L² dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: operator L² dan Lz dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P. Istilah penyusunnya — operator L² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada operator L² dan Lz bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal operator L² dan Lz dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada operator L² dan Lz diambil kasus yang memuat operator L², lalu operator L² dan Lz dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data operator L² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga operator L² dan Lz harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada operator L² dan Lz. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang operator L² dan Lz") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang operator L² dan Lz" sebagai bekal masuk; tanpa bekal itu, operator L² dan Lz kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada operator L² dan Lz untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan nilai L² = l(l+1)hbar²". Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada operator L² dan Lz dengan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bahasa universal seluruh katalog fisika atom.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada operator L² dan Lz, kekeliruan khas pembaca adalah tertukar antara operator L² dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bingung membedakan huruf S kapital untuk L = 0 dengan spin total S.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Skema kopling LS (Russell–Saunders) vs kopling jj</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan kapan elektron-elektron lebih dulu menggabungkan sesama l dan sesama s (atom ringan) dibanding menggabungkan l_i + s_i masing-masing terlebih dahulu (atom berat) [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>LS-coupling (atom ringan, Z rendah): tolakan Coulomb &gt; spin-orbit</li>
+    <li>jj-coupling (atom berat, Z tinggi): spin-orbit ~ Z⁴ mendominasi</li>
+    <li>Kekekalan jumlah total keadaan pada kedua skema</li>
+    <li>Contoh transisi antara C (LS) dan Pb (jj)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Energi spin-orbit menskala tajam terhadap nomor atom Z (∝ Z⁴ untuk hidrogenik) [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan skema LS untuk sebagian besar unsur ringan hingga pertengahan tabel periodik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah atom memiliki dua elektron non-ekivalen p¹ d¹. Tentukan jumlah total keadaan mikro dan daftar nilai L serta S pada skema LS. Penyelesaian: Total keadaan = 6 × 10 = 60. L ∈ {1, 2, 3} (P, D, F); S ∈ {0, 1} (singlet, triplet). Kunci jawaban: 60 keadaan; L = 1, 2, 3 dan S = 0, 1.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menghitung matriks energi menengah (intermediate coupling).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan penerapan Bab 15 pada atom multi-elektron nyata.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira skema jj menghasilkan jumlah keadaan kuantum yang berbeda dari skema LS.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Aturan interval Landé untuk multiplet LS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami rasio jarak energi antar tingkat J yang berdekatan ΔE(J, J−1) ∝ J pada multiplet spin-orbit murni [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dari 2 L · S = J(J+1) − L(L+1) − S(S+1)</li>
+    <li>Selisih antara tingkat J dan J − 1 tepat sama dengan A·J</li>
+    <li>Perbandingan rasio jarak pada istilah ³P (J = 0, 1, 2): ΔE(2,1) : ΔE(1,0) = 2 : 1</li>
+    <li>Kegagalan aturan Landé sebagai tanda adanya kopling jj atau konfigurasi campur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>E(J) − E(J − 1) = A · J [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi dua selisih energi berurutan dari spektrum multiplet untuk menguji kesesuaian dengan rasio J : (J−1).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah atom memiliki multiplet ³D (J = 1, 2, 3) yang mengikuti aturan interval Landé sempurna. Berapakah rasio jarak energi [E(3) − E(2)] terhadap [E(2) − E(1)]? Penyelesaian: E(3) − E(2) = 3A; E(2) − E(1) = 2A. Rasionya 3 : 2 = 1,5. Kunci jawaban: 3 : 2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas efek medan magnet (faktor g Landé dibahas di Buku 07).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Uji kuantitatif langsung rumus J² − L² − S² Bab 15E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh tingkat dalam triplet ³P terpisah dengan jarak energi yang sama rata.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan kekekalan J dan paritas total atom</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum mengapa J dan paritas total P = (−1)^{∑ l_i} selalu menjadi label yang paling kokoh pada atom terisolasi [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Paritas total ditentukan oleh penjumlahan bilangan orbital seluruh elektron</li>
+    <li>Konservasi J total pada ruang isotropik tanpa gaya eksternal</li>
+    <li>Peran paritas dalam melarang pencampuran konfigurasi berparitas berlawanan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Paritas total P = (−1)^{∑ l_i} [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cukup jumlahkan nilai l elektron pada subkulit yang terisi ganjil (karena subkulit penuh berisi jumlah elektron genap).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan paritas total konfigurasi keadaan dasar karbon (1s² 2s² 2p²) dan nitrogen (1s² 2s² 2p³). Penyelesaian: Karbon: 2(1) = 2 (genap) ⇒ P = +1. Nitrogen: 3(1) = 3 (ganjil) ⇒ P = −1. Kunci jawaban: Karbon genap (+1); nitrogen ganjil (−1).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pelanggaran paritas lemah (weak force) di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan teori kopling momentum sudut sebelum aplikasi terpadu Bab 17–19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghitung elektron pada subkulit ganjil (seperti p³) saat menentukan paritas.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Contoh penerapan gagasan nilai L² = l(l+1)hbar²</h2></summary>
+<summary><h2>Bab 17: Momentum Sudut dalam Atom Hidrogen</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui pengertian nilai L² = l(l+1)hbar² dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar nilai L² = l(l+1)hbar²; Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²; Pertanyaan terbuka terkait nilai L² = l(l+1)hbar². Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan nilai L² = l(l+1)hbar² sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengaitkan seluruh struktur operator L̂², L̂_z, dan harmonisa bola Y_l^m ke fungsi gelombang lengkap atom hidrogen ψ_{n,l,m}(r, θ, φ) = R_{n,l}(r) Y_l^m(θ, φ), menjelaskan degenerasi energi dan bentuk kerapatan peluang orbital.</p>
 
   <details>
-  <summary><h3>A. Pengertian nilai L² = l(l+1)hbar² dan kedudukannya dalam bab ini</h3></summary>
+  <summary><h3>A. Pemisahan variabel dan degenerasi Coulomb n²</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai L² = l(l+1)hbar² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami mengapa energi atom hidrogen non-relativistik E_n = −13,6 eV / n² hanya bergantung pada n dan tidak bergantung pada l maupun m [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian nilai L² = l(l+1)hbar² dalam contoh penerapan gagasan nilai L² = l(l+1)hbar²</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: holografi merekam amplitudo dan fase sekaligus; kerangka kerja terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pemisahan fungsi ψ_{n,l,m}(r, θ, φ) = R_{n,l}(r) Y_l^m(θ, φ)</li>
+    <li>Simpul radial (n − l − 1) dan simpul sudut (l)</li>
+    <li>Total simpul seluruh orbital = n − 1</li>
+    <li>Degenerasi orbital n² dan degenerasi spin-termasuk 2n²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai L² = l(l+1)hbar² dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — holografi merekam amplitudo dan fase sekaligus. Istilah penyusunnya — nilai L² = l(l+1)hbar² — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan nilai L² = l(l+1)hbar². Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E_n = −13,606 eV / n²; total simpul = (n − l − 1) + l = n − 1 [S2][S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai L² = l(l+1)hbar² bertumpu pada pakem cabang ini: orde ikatan setengah kali (nb-na); He2 berorde nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai L² = l(l+1)hbar² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung jumlah simpul sudut dari l dan simpul radial dari n − l − 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan nilai L² = l(l+1)hbar² diambil kasus yang memuat nilai L² = l(l+1)hbar², lalu nilai L² = l(l+1)hbar² dikerjakan mengikuti pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai L² = l(l+1)hbar² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai L² = l(l+1)hbar² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Berapakah jumlah simpul radial, simpul sudut, dan energi tingkat orbital 3p (n = 3, l = 1) pada atom hidrogen? Penyelesaian: Simpul radial = 3 − 1 − 1 = 1; simpul sudut = 1; energi = −13,606 / 9 ≈ −1,512 eV. Kunci jawaban: 1 simpul radial, 1 simpul sudut, E ≈ −1,51 eV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan nilai L² = l(l+1)hbar² dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan polinomial Laguerre terkait untuk R_{n,l}(r).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nilai L² = l(l+1)hbar² meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan nilai L² = l(l+1)hbar² dengan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar nilai L² = l(l+1)hbar²</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nilai L² = l(l+1)hbar² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan nilai L² = l(l+1)hbar²</li>
-    <li>Pokok hubungan dasar nilai L² = l(l+1)hbar² pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nilai L² = l(l+1)hbar², dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (nilai L² = l(l+1)hbar²) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan nilai L² = l(l+1)hbar² umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nilai L² = l(l+1)hbar².</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nilai L² = l(l+1)hbar², lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nilai L² = l(l+1)hbar² yang memuat nilai L² = l(l+1)hbar²: diketahui dan ditanyakan ditulis lebih dulu, pakem deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR diterapkan pada nilai L² = l(l+1)hbar² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nilai L² = l(l+1)hbar² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nilai L² = l(l+1)hbar², lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan nilai L² = l(l+1)hbar². Ruang subbab sebelumnya ("Pengertian nilai L² = l(l+1)hbar² dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian nilai L² = l(l+1)hbar² dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem holografi merekam amplitudo dan fase sekaligus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penghubung langsung Bab 6–7 dengan sistem fisika atom paling fundamental.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nilai L² = l(l+1)hbar² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira energi orbital 2p lebih tinggi daripada 2s pada atom hidrogen murni tanpa koreksi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²</h3></summary>
+  <summary><h3>B. Simetri kerapatan peluang |Y_l^m(θ, φ)|² pada orbital s, p, d</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Pada akhir subbab, pembaca sanggup membedakan nilai L² = l(l+1)hbar² dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan nilai L² = l(l+1)hbar².</p>
+  <p>Menganalisis profil sudut orbital |ψ|² untuk melihat mengapa orbital s bulat sempurna sementara orbital p dan d berarah [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar² dalam contoh penerapan gagasan nilai L² = l(l+1)hbar²</li>
-    <li>Kerangka: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>|Y₀⁰|² = 1/(4π) (konstan, tidak bergantung sudut)</li>
+    <li>|Y₁⁰|² = (3/4π) cos² θ (lobus sepanjang sumbu z)</li>
+    <li>|Y₁^{±1}|² = (3/8π) sin² θ (berbentuk torus/donat di sekitar sumbu z)</li>
+    <li>Teorema Unsöld: jumlah |Y_l^m|² atas seluruh m selalu bulat sempurna</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nilai L² = l(l+1)hbar², dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — nilai L² = l(l+1)hbar² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan nilai L² = l(l+1)hbar², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>∑_{m=−l}^{l} |Y_l^m(θ, φ)|² = (2l + 1) / (4π) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nilai L² = l(l+1)hbar².</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nilai L² = l(l+1)hbar², lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan fakta |e^{imφ}|² = 1 untuk menunjukkan seluruh keadaan eigen L_z bersifat simetris aksial terhadap sumbu z.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nilai L² = l(l+1)hbar² yang memuat nilai L² = l(l+1)hbar²: diketahui dan ditanyakan ditulis lebih dulu, pakem orde ikatan setengah kali (nb-na); He2 berorde nol diterapkan pada nilai L² = l(l+1)hbar² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nilai L² = l(l+1)hbar² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nilai L² = l(l+1)hbar², lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Verifikasi teorema Unsöld secara langsung untuk l = 1. Penyelesaian: |Y₁⁰|² + |Y₁^{+1}|² + |Y₁^{−1}|² = (3/4π) cos² θ + 2(3/8π) sin² θ = (3/4π)(cos² θ + sin² θ) = 3/(4π). Kunci jawaban: Tepat 3/(4π) (simetris bola).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan nilai L² = l(l+1)hbar². Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar nilai L² = l(l+1)hbar²") dan subbab berikutnya ("Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Visualisasi 3D grafis poligonal tidak dicetak dalam buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan langsung Bab 7B–7C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nilai L² = l(l+1)hbar² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira keadaan |Y₁^{+1}|² memiliki lobus menunjuk sumbu x (sebenarnya simetris silinder mengelilingi sumbu z!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²</h3></summary>
+  <summary><h3>C. Nilai ekspektasi ⟨r⟩ dan ketergantungan pada l</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai L² = l(l+1)hbar² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan rumus eksak ⟨r⟩ = (a₀/2)[3n² − l(l+1)] untuk menunjukkan bahwa pada n yang sama, orbital dengan l besar lebih terkonsentrasi di sekitar jari-jari Bohr melingkar [S2][S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait nilai L² = l(l+1)hbar² dalam contoh penerapan gagasan nilai L² = l(l+1)hbar²</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rumus ⟨r⟩_{n,l} = (a₀/2)[3n² − l(l+1)]</li>
+    <li>Untuk n = 3: 3s (13,5 a₀), 3p (12,5 a₀), 3d (10,5 a₀)</li>
+    <li>Mengapa orbital s menembus lebih dekat ke inti namun ekornya lebih jauh</li>
+    <li>Hubungan dengan pemisahan energi pada atom multi-elektron</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: nilai L² = l(l+1)hbar² dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — nilai L² = l(l+1)hbar² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan nilai L² = l(l+1)hbar², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>⟨r⟩_{n,l} = (a₀ / 2) [3n² − l(l+1)] [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada nilai L² = l(l+1)hbar² bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal nilai L² = l(l+1)hbar² dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Substitusikan n dan l langsung; gunakan a₀ ≈ 5,292 × 10⁻¹¹ m bila perlu satuan meter.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan nilai L² = l(l+1)hbar² diambil kasus yang memuat nilai L² = l(l+1)hbar², lalu nilai L² = l(l+1)hbar² dikerjakan mengikuti pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data nilai L² = l(l+1)hbar² dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga nilai L² = l(l+1)hbar² harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung ⟨r⟩ untuk orbital 2s (n = 2, l = 0) dan 2p (n = 2, l = 1) dalam satuan a₀. Penyelesaian: 2s: (1/2)[12 − 0] = 6 a₀. 2p: (1/2)[12 − 2] = 5 a₀. Kunci jawaban: 6 a₀ (2s) dan 5 a₀ (2p).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan nilai L² = l(l+1)hbar². Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan relasi rekursi Kramers secara umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan nilai L² = l(l+1)hbar² dengan pakem serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan nilai L² = l(l+1)hbar²</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nilai L² = l(l+1)hbar² — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan nilai L² = l(l+1)hbar² dalam contoh penerapan gagasan nilai L² = l(l+1)hbar²</li>
-    <li>Kerangka: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nilai L² = l(l+1)hbar², dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Pembaca dikenalkan pada kosakata pokoknya — nilai L² = l(l+1)hbar² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan nilai L² = l(l+1)hbar², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nilai L² = l(l+1)hbar².</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nilai L² = l(l+1)hbar², lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nilai L² = l(l+1)hbar² yang memuat nilai L² = l(l+1)hbar²: diketahui dan ditanyakan ditulis lebih dulu, pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding diterapkan pada nilai L² = l(l+1)hbar² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nilai L² = l(l+1)hbar² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nilai L² = l(l+1)hbar², lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan nilai L² = l(l+1)hbar² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguatkan intuisi penghalang sentrifugal Bab 6E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada nilai L² = l(l+1)hbar² ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira orbital 2p selalu lebih jauh rata-rata daripada 2s.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam nilai L² = l(l+1)hbar²</h3></summary>
+  <summary><h3>D. Batas orbit melingkar Bohr pada keadaan l = n − 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nilai L² = l(l+1)hbar² tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bahwa keadaan momentum sudut maksimum (l = n − 1, m = ±l) memiliki distribusi radial paling tajam mendekati orbit melingkar Bohr r_n = n² a₀ [S2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam nilai L² = l(l+1)hbar² dalam contoh penerapan gagasan nilai L² = l(l+1)hbar²</li>
-    <li>Kerangka: serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4; dimensi hitung terkait: Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Puncak probabilitas radial P(r) = r² |R_{n, n−1}(r)|² tepat di r = n² a₀</li>
+    <li>Rasio simpangan baku radial σ_r / ⟨r⟩ → 0 saat n → ∞</li>
+    <li>Penyelarasan model kuantum dengan model Bohr klasik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai L² = l(l+1)hbar² sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Pembaca dikenalkan pada kosakata pokoknya — nilai L² = l(l+1)hbar² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan nilai L² = l(l+1)hbar², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk l = n − 1: r_maks = n² a₀ [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai L² = l(l+1)hbar² diringkas oleh pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai L² = l(l+1)hbar² pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji kasus l = n − 1 dengan menurunkan d(r² R²)/dr = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai L² = l(l+1)hbar² dari awal sampai akhir: rumusan soal, penerapan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis pada nilai L² = l(l+1)hbar², sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai L² = l(l+1)hbar² yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai L² = l(l+1)hbar² dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk orbital 3d (n = 3, l = 2 = n − 1), di manakah lokasi puncak kerapatan peluang radial P(r)? Penyelesaian: r_maks = 3² a₀ = 9 a₀. Kunci jawaban: 9 a₀ (tepat di jari-jari orbit Bohr n = 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan nilai L² = l(l+1)hbar² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan nilai L² = l(l+1)hbar²") dan subbab berikutnya ("Sintesis sementara mengenai nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas paket gelombang Rydberg bergantung waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai nilai L² = l(l+1)hbar²", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem holografi merekam amplitudo dan fase sekaligus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai L² = l(l+1)hbar² sebagai bahan mentahnya.</p>
+  <p>Kesesuaian klasik-kuantum pada bilangan kuantum tinggi (Bab 4D dan 5E).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan nilai ekspektasi ⟨r⟩ (10,5 a₀ untuk 3d) dengan nilai paling mungkin r_maks (9 a₀).</p>
 
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai nilai L² = l(l+1)hbar²</h3></summary>
+  <summary><h3>E. Contoh ringkas pemisahan doublet struktur halus hidrogen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai L² = l(l+1)hbar² secara tepat dalam rangkaian contoh penerapan gagasan nilai L² = l(l+1)hbar². Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nilai L² = l(l+1)hbar² dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan hasil j = l ± 1/2 (Bab 15–16) untuk memahami mengapa tingkat 2p atom hidrogen terpisah menjadi 2²P_{1/2} dan 2²P_{3/2} [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai nilai L² = l(l+1)hbar² dalam contoh penerapan gagasan nilai L² = l(l+1)hbar²</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; kerangka kerja terkait: Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Nilai pemisahan 2p sangat kecil (~4,5 × 10⁻⁵ eV)</li>
+    <li>Kesesuaian skala α² E_n dengan konstanta struktur halus α ≈ 1/137</li>
+    <li>Mengapa j yang sama (2²S_{1/2} dan 2²P_{1/2}) hampir tepat sama energi menurut Dirac</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nilai L² = l(l+1)hbar², dibaca persis dalam pakem cabang Fisika Atom, Molekul, dan Optik: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Pembaca dikenalkan pada kosakata pokoknya — nilai L² = l(l+1)hbar² — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan nilai L² = l(l+1)hbar², perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ΔE_fs(n = 2) ≈ 4,53 × 10⁻⁵ eV (skala α² |E₂|) [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nilai L² = l(l+1)hbar².</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nilai L² = l(l+1)hbar², lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan skala pemisahan struktur halus (~10⁻⁵ eV) dengan energi ikat Coulomb (~3,4 eV).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan nilai L² = l(l+1)hbar² yang memuat nilai L² = l(l+1)hbar²: diketahui dan ditanyakan ditulis lebih dulu, pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm diterapkan pada nilai L² = l(l+1)hbar² baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nilai L² = l(l+1)hbar² diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nilai L² = l(l+1)hbar², lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kira-kira berapa orde besaran lebih kecil pemisahan struktur halus 2p dibanding energi ionisasi tingkat n = 2 (3,4 eV)? Penyelesaian: 4,5 × 10⁻⁵ / 3,4 ≈ 1,3 × 10⁻⁵ (≈ α²/4, sekitar lima orde besaran lebih kecil). Kunci jawaban: ≈ 10⁻⁵ kali lebih kecil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan nilai L² = l(l+1)hbar² dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam nilai L² = l(l+1)hbar²") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pergeseran Lamb QED (milik TQM/Fisika Kuantum).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam nilai L² = l(l+1)hbar²" sebagai bekal masuk; tanpa bekal itu, nilai L² = l(l+1)hbar² kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan nilai L² = l(l+1)hbar² untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron". Pada peta cabang Fisika Atom, Molekul, dan Optik, pokok ini bertumpu pada pakem Lamb shift 1057,8 MHz mengangkat degenerasi Dirac 2S-2P dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Aplikasi langsung penjumlahan L + S pada atom paling sederhana.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pemisahan spin-orbit hidrogen sebesar pergeseran orbital utama (~eV).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron</h2></summary>
+<summary><h2>Bab 18: Latihan Terpadu dan Strategi Pemecahan Soal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Momentum Sudut: Orbital dan Spin Elektron" (Bidang Fisika, cabang Fisika Atom, Molekul, dan Optik, kelompok Fisika Atom). Isi bab bergerak melalui mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghimpun alur pemecahan soal terpadu lintas operator L̂, matriks Pauli, spinor, Clebsch–Gordan, dan notasi istilah spektroskopi ²ˢ⁺¹L_J agar pembaca terlatih melakukan cek dimensi dan verifikasi diri.</p>
 
   <details>
-  <summary><h3>A. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
+  <summary><h3>A. Pohon keputusan memilih metode (diferensial, tangga, atau matriks)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan secara cepat kapan memakai bentuk diferensial (θ, φ), aljabar tangga L̂_±, atau matriks Pauli 2×2 [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: orde ikatan setengah kali (nb-na); He2 berorde nol; dimensi hitung terkait: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Jika j = 1/2: selalu gunakan matriks Pauli 2×2 dan identitas σ_i σ_j</li>
+    <li>Jika ditanya nilai eigen/ekspektasi tanpa fungsi sudut: gunakan operator tangga</li>
+    <li>Jika ditanya simetri ruang/lobus/paritas: gunakan harmonisa bola Y_l^m</li>
+    <li>Jika menggabungkan dua partikel: gunakan aturan segitiga + Clebsch–Gordan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kriteria efisiensi: pilih representasi dengan jumlah operasi paling sedikit [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Identifikasi apakah soal meminta nilai skalar (pakai aljabar) atau fungsi ruang (pakai koordinat bola).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk menghitung ⟨l=3, m=1| L̂_x² |l=3, m=1⟩, metode mana yang paling efisien? Penyelesaian: Aljabar tangga memberi langsung (ħ²/2)[3(4) − 1²] = (11/2)ħ² = 5,5ħ² tanpa membangun matriks 7×7. Kunci jawaban: Metode operator tangga; hasil 5,5ħ².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas paket komputasi simbolik tertentu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Merangkum keahlian teknis Bab 2–16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membangun matriks penuh 7×7 hanya untuk menghitung satu nilai ekspektasi sederhana.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>B. Verifikasi diri menggunakan cek dimensi, trace, dan satuan ħ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron.</p>
+  <p>Menerapkan daftar periksa tiga langkah untuk menangkap kesalahan tanda, faktor 2, atau pangkat ħ sebelum menyelesaikan soal [S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Cek satuan: L̂_k berpangkat ħ¹, L̂² berpangkat ħ², σ_k tak berdimensi</li>
+    <li>Cek jejak (trace): Tr(L̂_k) = 0, Tr(σ_k) = 0, Tr(L̂_k²) = (1/3)j(j+1)(2j+1)ħ²</li>
+    <li>Cek batas normalisasi: jumlah peluang selalu tepat 1</li>
+    <li>Cek kekekalan dimensi pada penjumlahan j₁ + j₂</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji wajib: satuan ħ konsisten + Tr(M_k) = 0 + ∑ P_i = 1 [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jalankan cek cepat di akhir setiap soal matriks maupun proyeksi probabilitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sebuah jawaban mengklaim bahwa penjumlahan j₁ = 3/2 dan j₂ = 1 menghasilkan j ∈ {1/2, 3/2, 5/2} dengan masing-masing degenerasi 2, 4, 6. Apakah lolos cek dimensi? Penyelesaian: Dimensi awal = (2·1,5+1)(2·1+1) = 4 × 3 = 12. Jumlah degenerasi = 2 + 4 + 6 = 12. Lolos! Kunci jawaban: Ya, lolos (12 = 12).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan pembuktian langkah aljabar penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat; dimensi hitung terkait: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron dengan pakem Beer-Lambert A=epsilon b c pada spektroskopi UV-Vis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding; kerangka kerja terkait: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron dengan pakem tiga bilangan kuantum n, l, m dari Schrödinger hidrogen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kebiasaan kerja rigor ilmuwan dan insinyur.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melewatkan pengecekan satuan sehingga mencampur σ dan Ŝ (hilang faktor ħ/2).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. Studi kasus 1: analisis keadaan superposisi spin-1/2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron.</p>
+  <p>Menyelesaikan paket soal lengkap dari normalisasi, vektor Bloch, peluang arah miring, hingga rotasi [S2][S3].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; dimensi hitung terkait: tiga bilangan kuantum n, l, m dari Schrödinger hidrogen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Diberikan χ_0 = [1, 1 + i]^T</li>
+    <li>Langkah 1: normalisasi menjadi [1, 1+i]^T / √3</li>
+    <li>Langkah 2: hitung ⟨σ_x⟩, ⟨σ_y⟩, ⟨σ_z⟩</li>
+    <li>Langkah 3: verifikasi |r|² = 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem cabang Fisika Atom, Molekul, dan Optik — serat mode tunggal ±0,20 dB/km pada 1550 nm; Rayleigh 1/lambda^4. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>r_x = 2 Re(α* β); r_y = 2 Im(α* β); r_z = |α|² − |β|² [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem cabang ini: Laser menuntut emisi terstimulasi, inversi populasi, rongga resonan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung α* β terlebih dahulu untuk langsung membaca r_x dan r_y sekaligus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk χ = [1, 1+i]^T / √3, hitung ketiga komponen vektor Bloch r. Penyelesaian: α* β = (1 + i)/3 ⇒ r_x = 2/3, r_y = 2/3. r_z = (1 − 2)/3 = −1/3. Verifikasi: (2/3)² + (2/3)² + (−1/3)² = 9/9 = 1. Kunci jawaban: r = (2/3, 2/3, −1/3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup evolusi Hamiltonian bergantung waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Fisika Atom, Molekul, dan Optik, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron dengan pakem rotor kaku EJ=BJ(J+1); seleksi delta-J menuntut dipol permanen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Integrasi menyeluruh Bab 9–12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengambil konjugat kompleks α* saat menghitung α* β.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Studi kasus 2: istilah spektroskopi keadaan dasar konfigurasi p²</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan istilah spektroskopi keadaan dasar yang diizinkan oleh prinsip larangan Pauli untuk dua elektron ekivalen 2p² (atom karbon) [S4].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: SHG butuh kristal tak bersimetri inversi: BBO, LBO, KTP; dimensi hitung terkait: DWDM berjarak 0,8 nm memuat 40-160+ kanal per serat</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Total kombinasi Pauli: C(6, 2) = 15 keadaan mikro</li>
+    <li>Pilah menjadi triplet (S = 1) dan singlet (S = 0)</li>
+    <li>Istilah terizinkan: ³P (9), ¹D (5), ¹S (1) → 9 + 5 + 1 = 15</li>
+    <li>Aturan Hund memilih ³P₀ sebagai keadaan dasar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem cabang Fisika Atom, Molekul, dan Optik: EDFA: erbium dipompa 980/1480 nm menguatkan pita-C 1550 nm. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>C(6, 2) = 15 = g(³P) + g(¹D) + g(¹S) = 9 + 5 + 1 [S4].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem cabang berikut: deret Balmer tampak H-alfa 656,3 nm; Lyman UV, Paschen IR. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan C(2(2l+1), k) untuk menghitung total keadaan mikro Pauli sebelum memilah istilah LS.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem energi Bohr E1=-13,6 eV; hamburan alfa menggugurkan plum-pudding pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Mengapa istilah ³D tidak diizinkan untuk konfigurasi 2p² meski penjumlahan dua l = 1 membolehkan L = 2? Penyelesaian: L = 2 bersifat simetris tukar ruang; karena elektron ekivalen, prinsip Pauli menuntut spin antisimetris (S = 0, singlet ¹D), sehingga triplet ³D terlarang. Kunci jawaban: Melanggar antisimetri prinsip larangan Pauli.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: momentum Sudut: Orbital dan Spin Elektron dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan lengkap tabel istilah d² (45 keadaan) dirujuk ke buku teks Foot.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Fisika Atom. Kedudukan subbab ini pada cabang Fisika Atom, Molekul, dan Optik ditopang oleh pakem orde ikatan setengah kali (nb-na); He2 berorde nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Sintesis paling lengkap dari Bab 13, 14, 15, dan 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aturan segitiga l₁ + l₂ secara mentah pada elektron ekivalen tanpa menyaring larangan Pauli.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Studi kasus 3: transisi kopling dua spin-1/2 ke arah ukur berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi peluang menemukan kedua elektron paralel/anti-paralel bila berada pada keadaan singlet vs triplet [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Evaluasi nilai ekspektasi Ŝ_{1z} Ŝ_{2z} pada singlet dan triplet</li>
+    <li>Mengapa singlet selalu menghasilkan hasil berlawanan tanda saat diukur pada sumbu sama</li>
+    <li>Bandingkan dengan triplet |1, 0⟩ yang berlawanan di z tetapi sama di x!</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Singlet: Ŝ₁ · Ŝ₂ = −(3/4)ħ²; Triplet: Ŝ₁ · Ŝ₂ = +(1/4)ħ² [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji aksi σ_{1x} σ_{2x} langsung pada |1, 0⟩ = (|↑↓⟩ + |↓↑⟩)/√2.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Apa hasil aksi σ_{1x} σ_{2x} pada keadaan triplet |1, 0⟩ = (|↑↓⟩ + |↓↑⟩)/√2? Penyelesaian: σ_{1x} σ_{2x} |↑↓⟩ = |↓↑⟩ dan σ_{1x} σ_{2x} |↓↑⟩ = |↑↓⟩. Jumlahnya tetap +|1, 0⟩ (nilai eigen +1!). Kunci jawaban: +|1, 0⟩ (berkorelasi paralel pada sumbu x!).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup analisis ketaksamaan Bell penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan keunikan aljabar kuantum Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira |1, 0⟩ selalu anti-paralel pada semua sumbu seperti halnya singlet |0, 0⟩.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Sintesis Konsep dan Peta Cabang Lanjutan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh perjalanan buku dari operator L̂² dan L̂_z hingga matriks Pauli dan penjumlahan J = L + S, menegaskan kembali batas cakupan terhadap Buku 07 dan cabang Fisika Kuantum, serta memetakan rujukan primer lanjutan.</p>
+
+  <details>
+  <summary><h3>A. Peta besar hierarki rumus momentum sudut</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum keterkaitan satu arah dari satu relasi komutasi [Ĵ_i, Ĵ_j] = iħ ε_ijk Ĵ_k menuju seluruh spektrum, matriks, dan aturan penjumlahan [S2][S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Akar: [Ĵ_i, Ĵ_j] = iħ ε_ijk Ĵ_k</li>
+    <li>Turunan 1: L̂² = l(l+1)ħ², L̂_z = mħ (l bulat dari periodisitas ruang)</li>
+    <li>Turunan 2: s = 1/2, m_s = ±1/2, matriks Pauli σ_k</li>
+    <li>Turunan 3: J = L + S, kopling spin-orbit, dan istilah ²ˢ⁺¹L_J</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu aljabar Lie SU(2) memayungi baik orbital maupun spin elektron [S3].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan peta hierarki ini sebagai lembar ringkasan belajar sebelum beralih ke buku lanjutan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Besaran kuantum manakah yang membedakan batas spektrum l (hanya bulat) dari s (boleh setengah bulat) padahal keduanya memenuhi komutator yang identik? Penyelesaian: Fungsi gelombang orbital harus bernilai tunggal pada rotasi ruang 2π (e^{i2πm} = 1), sedangkan spin intrinsik tidak memiliki fungsi gelombang koordinat ruang. Kunci jawaban: Syarat nilai tunggal (periodisitas) fungsi gelombang ruang.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menambah materi baru di luar cakupan bab 1–18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh 19 bab menjadi satu kerangka mental yang utuh.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal rumus orbital, spin, dan penjumlahan sebagai tiga teori terpisah tanpa kaitan aljabar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Ringkasan perbandingan cepat orbital L vs spin S vs total J</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan tabel ringkas perbedaan notasi, spektrum, fungsi/vektor keadaan, dan aplikasi masing-masing [S2][S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Orbital L: l bulat, 2l+1 keadaan, harmonisa bola Y_l^m</li>
+    <li>Spin S: s = 1/2, 2 keadaan, spinor 2 komponen &amp; matriks Pauli</li>
+    <li>Total J: |L−S| ≤ J ≤ L+S, 2J+1 keadaan, istilah ²ˢ⁺¹L_J</li>
+    <li>Konstanta baku CODATA 2022 ħ = 1,054 571 817 × 10⁻³⁴ J·s</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S² = (3/4)ħ²; L² = l(l+1)ħ²; J² = j(j+1)ħ² [S1][S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa huruf kecil/besar dan konteks partikel saat beralih antar ketiga jenis momentum sudut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Berapakah nilai eigen kuadrat S² (elektron), L² (orbital p), dan J² (istilah ²P_{3/2}) dalam satuan ħ²? Penyelesaian: S² = (1/2)(3/2) = 3/4 ħ²; L² = 1(2) = 2 ħ²; J² = (3/2)(5/2) = 15/4 ħ². Kunci jawaban: 0,75 ħ²; 2 ħ²; dan 3,75 ħ².</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas momentum sudut nuklir I (dibahas di topik struktur hiperhalus lanjutan).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Referensi cepat untuk mempersiapkan transisi ke Buku 07.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan magnitudo |J| untuk j = 3/2 sebagai 1,5ħ alih-alih √(15/4)ħ ≈ 1,94ħ.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas cakupan tegas menuju Buku 07 (spin dalam medan magnet)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara jelas topik lanjutan apa yang sengaja ditunda ke Buku 07 pada kelompok Fisika Atom yang sama [S4].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Momen magnetik spin μ_s = −g_s (e/2m_e) S dan magneton Bohr μ_B</li>
+    <li>Presesi Larmor dalam medan magnet homogen B</li>
+    <li>Efek Zeeman normal dan anomal serta faktor g Landé</li>
+    <li>Resonansi spin elektron (ESR) dan NMR</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku ini membatasi diri pada kinematika dan aljabar momentum sudut tanpa medan magnet luar [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lanjutkan ke Buku 07 segera setelah menguasai matriks Pauli dan kopling J = L + S pada buku ini.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengapa penjelasan presesi Larmor dan efek Zeeman sangat mudah dipahami setelah menguasai Bab 10–11 buku ini? Penyelesaian: Karena evolusi waktu dalam medan B sejajar z persis berbentuk operator rotasi R_z(ω_L t) = exp(−i ω_L t σ_z / 2). Kunci jawaban: Evolusi medan magnetik berbentuk operator rotasi spinor yang sudah dikuasai.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perhitungan angka efek Zeeman di sini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga kesinambungan seri buku Fisika Atom tanpa duplikasi materi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira studi momentum sudut selesai tanpa mempelajari interaksi magnetik di Buku 07.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Jembatan ke cabang Fisika Kuantum dan Teori Kuantum Medan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan hubungan buku ini dengan cabang Fisika Kuantum (teori formal, teori perturbasi) dan batas terhadap TQM [S2][S3].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Topik lanjutan di Fisika Kuantum: simetri kontinu, teorema Wigner–Eckart, teori perturbasi degenerat</li>
+    <li>Topik lanjutan di Informasi Kuantum: kubit, gerbang Pauli X/Y/Z, keterikatan Bell</li>
+    <li>Asal mula spin relativistik dari persamaan Dirac di cabang TQM</li>
+    <li>Rekomendasi urutan bacaan buku teks</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rujukan terverifikasi: NIST CODATA 2022 [S1], Griffiths &amp; Schroeter (2018) [S2], Sakurai &amp; Napolitano (2020) [S3], Foot (2005) [S4].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih cabang lanjutan sesuai minat: spektroskopi atom, komputasi kuantum, atau fisika partikel.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cabang fisika manakah yang pertama kali memunculkan spin s = 1/2 secara alami tanpa mempostulatkannya? Penyelesaian: Persamaan Dirac dalam mekanika kuantum relativistik dan teori kuantum medan (TQM). Kunci jawaban: Fisika kuantum relativistik / Teori Kuantum Medan (TQM).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas isi cabang TQM maupun komputasi kuantum secara mendalam.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga disiplin batas cakupan sesuai tajuk awal berkas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira teori Schrödinger non-relativistik dapat menurunkan keberadaan spin elektron tanpa postulat tambahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa penguasaan akhir dan rekomendasi latihan mandiri</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memberikan daftar indikator penguasaan kuantitatif yang siap digunakan pembaca atau penulis buku untuk evaluasi mandiri [S2].</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mampu menurunkan [L̂_x, L̂_y] = iħ L̂_z dari nol</li>
+    <li>Mampu membuktikan spektrum j(j+1)ħ² memakai operator tangga</li>
+    <li>Mampu menghitung seluruh manipulasi σ_x, σ_y, σ_z dan rotasi spinor R_n(φ)</li>
+    <li>Mampu menyusun singlet/triplet dan membaca notasi ²ˢ⁺¹L_J</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Standar penguasaan tuntas: minimal 80% akurasi aljabar dan verifikasi numerik tanpa melihat kunci [S2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kembali soal latihan utama Bab 2, 4, 10, 12, 13, dan 15 tanpa panduan catatan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sebuah spinor |ψ⟩ memberikan ⟨σ_x⟩ = 0, ⟨σ_y⟩ = 0, dan ⟨σ_z⟩ = −1, pastikan tiga fakta sekaligus: (1) nama keadaannya, (2) nilai eigen Ŝ_z, dan (3) peluang mengukur S_x = +ħ/2. Penyelesaian: (1) |↓⟩, (2) −ħ/2, (3) 50%. Kunci jawaban: |↓⟩; −ħ/2; 50%.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyediakan bank soal eksternal tambahan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Penutup resmi seluruh struktur Blueprint Buku 04.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lulus membaca konsep tanpa berlatih penurunan aljabar dan cek numerik mandiri.</p>
 
   </details>
 
